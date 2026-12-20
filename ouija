@@ -1,0 +1,367 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Ouija" data-title-ar="Ouija"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ouija &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/ouija"><meta property="og:url" content="https://strange-history.pages.dev/ouija"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Ouija"><meta property="og:description" content="In a further mystery to the name&#x27;s origin, Nosworthy later acknowledged that during the reading she had been wearing a locket with a picture of English author &quot;Ouida&quot;.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/f/f1/Ouija_board_-_Kennard_Novelty_Company.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Occult" data-ar="السحر والتنجيم">Occult</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Ouija_board_-_Kennard_Novelty_Company.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Occult" data-ar="السحر والتنجيم">Occult</div><h1 data-en="Ouija" data-ar="Ouija">Ouija</h1>
+<p class="hook" data-en="The Ouija (/ˈwiːdʒə/ ⓘ WEE-jə, /-dʒi/ -⁠jee), also known as a Ouija board, spirit board, talking board, or witch board, is a flat board marked with the letters of the Latin alphabet, the numbers 0–9, the words yes,…" data-ar="">The Ouija (/ˈwiːdʒə/ ⓘ WEE-jə, /-dʒi/ -⁠jee), also known as a Ouija board, spirit board, talking board, or witch board, is a flat board marked with the letters of the Latin alphabet, the numbers 0–9, the words yes,…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>15 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,410 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Norman_Rockwell_Ouija_board_painting.jpg/250px-Norman_Rockwell_Ouija_board_painting.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Norman Rockwell cover of the May 1, 1920, issue of The Saturday Evening Post, showing a Ouija board in use - Norman Rockwell, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Norman_Rockwell_Ouija_board_painting.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>The Ouija (/ˈwiːdʒə/ ⓘ WEE-jə, /-dʒi/ -⁠jee), also known as a Ouija board, spirit board, talking board, or witch board, is a flat board marked with the letters of the Latin alphabet, the numbers 0–9, the words yes, no, and occasionally hello and goodbye, along with various symbols and graphics. It uses a planchette (a small heart-shaped piece of wood or plastic) as a movable indicator to spell out messages during a séance. Participants place their fingers on the planchette, which is moved about the board to spell words. The name &quot;Ouija&quot; is a trademark of Hasbro (inherited from Parker Brothers), but is often used generically to refer to any talking board.</p></section>
+<section class="part"><p>Spiritualists in the United States believed that the dead were able to contact the living, and reportedly used a talking board very similar to the modern Ouija board at their camps in Ohio during 1886 with the intent of enabling faster communication with spirits. Following its commercial patent by Baltimore lawyer Elijah Bond in 1891, the Ouija board was regarded as an innocent parlor game unrelated to the occult until American spiritualist Pearl Curran popularized its use as a divining tool during World War I.</p></section>
+<section class="part"><p>Paranormal and supernatural beliefs associated with Ouija have been criticized by the scientific community and are characterized as pseudoscience. The action of the board can be most easily explained by unconscious movements of those controlling the pointer, a psychophysiological phenomenon known as the ideomotor effect.</p></section>
+<section class="part"><p>Catholicism and many Protestant Christian denominations have warned against the use of Ouija boards, considering their use in Satanic practices, while other religious groups hold that they can lead to demonic possession. Occultists, on the other hand, are divided on the issue, with some claiming it can be a tool for positive transformation, while others reiterate the warnings of many Christians and caution &quot;inexperienced users&quot; against it.</p></section>
+<section class="part"><h2>Etymology</h2></section>
+<section class="part"><p>Ouija is a product name first used in the United States in the early 1890s. It has no established origin or meaning; although, there are numerous claimants all connected to the same Baltimore, Maryland, company that marketed and sold the boards.</p></section>
+<section class="part"><p>The principal of the Baltimore company that originally made Ouija boards, William Fuld, claimed to have invented the name by combining the words for yes in French (oui) and German (ja); however, another principal of the same company, C. W. Kennard, claimed it was Egyptian for &quot;good luck&quot;. Both men said the board itself gave them the name. According to historian Robert Murch, the name &quot;Ouija&quot; was provided by medium Helen Peters Nosworthy, the sister in-law of Baltimore lawyer Elijah Bond, connected to the same Baltimore company. During one session, Nosworthy asked the board what they should name it, and the board spelled out &quot;Ouija&quot;. When she asked the board what the word meant, the answer she found was &quot;good luck&quot;. In a further mystery to the name&#x27;s origin, Nosworthy later acknowledged that during the reading she had been wearing a locket with a picture of English author &quot;Ouida&quot;.</p></section>
+<section class="part"><h2>Precursors</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Group_of_model_figures_showing_a_worshipper._Wellcome_L0004641.jpg/250px-Group_of_model_figures_showing_a_worshipper._Wellcome_L0004641.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A model of a scene depicting divination - https://wellcomeimages.org/indexplus/obf_images/5c/45/595c5f67d0181347, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Group_of_model_figures_showing_a_worshipper._Wellcome_L0004641.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Changchun-Temple-Master-and-disciples-painting-0316.jpg/250px-Changchun-Temple-Master-and-disciples-painting-0316.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Wang Chongyang, founder of the Quanzhen School, depicted in Changchun Temple, Wuhan - Photo taken by User:Vmenkov. Painter&#x27;s name is not known to the photog, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Changchun-Temple-Master-and-disciples-painting-0316.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Fuji writing, a form of automatic writing similar to the method later used by the Ouija board, was first recorded in China around 1100 AD. It was used as a method for contacting the spirit world. It was practiced by the Quanzhen School until the Qing dynasty forbade it.</p></section>
+<section class="part"><p>The American Spiritualist movement began around 1848 notably when Fox sisters claimed to hear a spirit rapping in their home in Hydesville, New York. Séance circles would spell out messages with alphabet cards, pointing to one letter at a time and wait for a rap or a tilt of the table as a signal from the spirit world. The popular interest in &quot;table-tipping&quot; in the early 1850s set off a craze for devices designed to make this quicker. One of these was the planchette, invented in Paris, a small heart-shaped board on wheels that held a pencil. In 1886, spiritualist groups in northern Ohio began pairing modified planchettes with printed alphabets. Initially called the &quot;New Planchette&quot; and later the &quot;talking board&quot;.</p></section>
+<section class="part"><h2>Kennard Novelty Company</h2></section>
+<section class="part"><p>By 1890 talking boards had become popular and investors sought to capitalize on the trend. The Kennard Novelty Company was incorporated in Baltimore, Maryland, on 30 October 1890 with its primary product a talking board. As background, the company went through a series of changes during its formative years involving the company officials. It had five incorporators: Charles Kennard, Washington Bowie, Harry Welles Rusk, William H. A. Maupin and John F. Green. Rusk was president, Bowie treasurer, and Kennard general manager; Bowie put up most of the starting capital. Elijah Bond, a Baltimore lawyer, applied for a patent on it on 28 May 1890, and US Patent 446,054, for a &quot;toy or game&quot;, was issued on 10 February 1891, naming Bond as inventor and Kennard and Maupin as assignees. A story told by the Talking Board Historical Society recounts that the patent office turned the application down until the chief patent officer asked the board to spell his name, which it supposedly did.</p></section>
+<section class="part"><p>According to the founders of Kennard Novelty Company, the board chose its name: asked what it wanted to be called, it spelled out O-U-I-J-A under the hands of Bond&#x27;s sister-in-law, the medium Helen Peters Nosworthy. Kennard said the word was Egyptian for &quot;good luck&quot;; Fuld took credit for the name saying he had joined oui and ja, the French and German words for &quot;yes&quot;.</p></section>
+<section class="part"><p>Who invented the board was disputed for decades. Kennard claimed to have invented it with Bond, saying he had made a crude version from a cake board in 1886; however, drawings of the original Ohio boards published that year closely resemble the Ouija design. In 1920, at the height of the board&#x27;s popularity, Kennard, Bond and several former employees each wrote to the Baltimore Evening Sun claiming to be its inventor. Dorian Cole of the Strong National Museum of Play rather names the Maryland cabinetmaker E. C. Reiche (d. 1899) as the most likely candidate.</p></section>
+<section class="part"><h2>Ouija Novelty Company and William Fuld</h2></section>
+<section class="part"><p>Kennard did not stay long at the company that carried his name. In 1891 or 1892, Bowie and Rusk reorganized the business and dismissed the other founders, Kennard among them. The Hustle describes Kennard and Maupin as having &quot;cashed out&quot; in 1892, although forced, willingly, or why, is unstated. On 8 March 1892 the company was renamed the Ouija Novelty Company and moved to 909 East Pratt Street. Bowie put William Fuld, a friend of his who had worked at the company as a varnisher, in charge of making the boards.</p></section>
+<section class="part"><p>Kennard went on to make rival boards: the Volo, sold by the Northwestern Toy and Manufacturing Company, which he set up in Chicago in 1892, and the Igili, sold by the American Toy Company of Baltimore in 1897. Bowie and Fuld fought both with lawsuits, which ended Kennard&#x27;s involvement in talking boards. Bond also left the company, after a failed attempt to run its factory in the United Kingdom.</p></section>
+<section class="part"><p>William Fuld and his brother Isaac, who joined him in 1897, made the boards for the Ouija Novelty Company until 1901. That year the company gave William an exclusive agreement to produce the board, and Isaac was forced out, beginning a feud that lasted decades. William re-established the business as the William Fuld Manufacturing Company, and Isaac brought out a near-identical board he called the Oriole. William Fuld held the production rights and the Ouija trademark, which he defended in court against imitators, but he never held the patent. When the patent expired in 1908, Bond brought out a rival, the Nirvana board, and stated publicly that Fuld had &quot;never had any title in said patent&quot;.</p></section>
+<section class="part"><p>Fuld advertised himself as the &quot;inventor and exclusive manufacturer&quot; of the board. Asked by the Baltimore Sun in 1920 whether he believed in it, he replied: &quot;I should say not. I&#x27;m no spiritualist. I&#x27;m Presbyterian.&quot; He died in 1927 after falling from the roof of his factory while supervising the installation of a flagpole, and his children carried on the business.</p></section>
+<section class="part"><h2>Popularity</h2></section>
+<section class="part"><p>In July 1913, Pearl Curran of St. Louis began receiving messages through the board from a spirit who called herself Patience Worth, a 17th-century Puritan Englishwoman. Over the next two decades Curran produced The Sorry Tale, six more books and thousands of poems. The public argued over whether Patience was a spirit or a part of Curran&#x27;s own mind. Emily Grant Hutchings, an acquaintance of Curran, published Jap Herron (1917), which she said had been dictated by the late Mark Twain. Sales rose during World War I, as families tried to reach dead sons and husbands.</p></section>
+<section class="part"><p>The board reached a height of popularity in 1920, with Fuld&#x27;s largest factory at 1508 Harford Avenue plant. One writer that year said it produced &quot;a national industry which bids fair to rival that in chewing gum&quot;, and the Baltimore Sun appointed an Ouija editor to keep up with readers&#x27; letters. Norman Rockwell painted a couple with a board across their knees for a 1920 cover of The Saturday Evening Post. Interest fell away in the late 1920s and revived after the attack on Pearl Harbor; by 1944 Macy&#x27;s was selling thousands of boards.</p></section>
+<section class="part"><h2>Parker Brothers and Hasbro</h2></section>
+<section class="part"><p>The Fuld family made the board until 1966, when they sold the rights to Parker Brothers for about $975,000, according to a 1986 interview with the company&#x27;s president. The following year Ouija outsold Parker Brothers&#x27; Monopoly. By the 1970s it became &quot;the most feared spirit board in history&quot;, in part because of William Peter Blatty&#x27;s popular 1971 novel The Exorcist that was based on a 1949 case in which a boy was said to have been possessed after using the board. The 1973 film version portrayed a girl playing with the board and later becoming possessed. Hasbro now owns it but as of 2024 does not regularly sell it. Hasbro has occasionally issued special editions tied to other media, for example the Stranger Things edition in 2017.</p></section>
+<section class="part"><h2>Scientific investigation</h2></section>
+<section class="part"><p>The scientific community considers the Ouija phenomenon to be the result of the ideomotor phenomenon. Michael Faraday first described this effect in 1853, while investigating table-turning.</p></section>
+<section class="part"><p>Various studies have been conducted, recreating the effects of the Ouija board in the lab and showing that, under laboratory conditions, the subjects were moving the planchette involuntarily. A 2012 study found that when answering yes or no questions, Ouija use was significantly more accurate than guesswork, suggesting that it might draw on the unconscious mind. Skeptics have described Ouija board users as &quot;operators&quot;. Some critics have noted that the messages ostensibly spelled out by spirits were similar to whatever was going through the minds of the subjects such as where a knife was hidden in the room by one of the participants. In one study, researchers used cameras to monitor the eye movements of board users, noting eye direction predicted where the board would go in what the researchers called &quot;voluntary conditions.&quot; According to professor of neurology Terence Hines in his book Pseudoscience and the Paranormal (2003):</p></section>
+<section class="part"><p>The planchette is guided by unconscious muscular exertions like those responsible for table movement. Nonetheless, in both cases, the illusion that the object (table or planchette) is moving under its own control is often extremely powerful and sufficient to convince many people that spirits are truly at work. The unconscious muscle movements responsible for the moving tables and Ouija board phenomena seen at seances are examples of a class of phenomena due to what psychologists call a dissociative state. A dissociative state is one in which consciousness is somehow divided or cut off from some aspects of the individual&#x27;s normal cognitive, motor, or sensory functions.</p></section>
+<section class="part"><p>This correlates with the ideomotor phenomenon because both rely on unconscious movement. The difference is that the ideomotor phenomenon is based on the idea that just the idea that something can happen tricks the brain into doing it. For example, thinking about not moving the planchette leads to the possibility of the planchette moving, which then makes someone unconsciously move the planchette. Studies also show a strong correlation between the action of the board and prior belief in its authenticity.</p></section>
+<section class="part"><p>Ouija boards were already criticized by scholars early on, being described in a 1927 journal as &quot;&#x27;vestigial remains&#x27; of primitive belief-systems&quot; and a con to part fools from their money. Another 1921 journal described reports of Ouija board findings as &#x27;half truths&#x27; and suggested that their inclusion in national newspapers at the time lowered the national discourse overall.</p></section>
+<section class="part"><h2>Religious responses</h2></section>
+<section class="part"><p>Since early in the Ouija board&#x27;s history, it has been criticized by several Christian denominations. The Catholic Church in the Catechism of the Catholic Church explicitly forbids any practice of divination, which includes the usage of Ouija boards. Catholic Answers, a Roman Catholic Christian apologetics organization, claims that &quot;The Ouija board is far from harmless, as it is a form of divination (seeking information from supernatural sources).&quot;</p></section>
+<section class="part"><p>In 2005, Catholic bishops in the Chuuk State of the Federated States of Micronesia called for the boards to be banned and warned congregations that they were talking to demons when using Ouija boards The Catholic Church and the Wisconsin Evangelical Lutheran Synod both forbid its faithful from using Ouija boards as a violation of the Ten Commandments. Earlier in a 1995 pastoral letter, The Dutch Reformed Churches encouraged its communicants to avoid Ouija boards, as it is a practice &quot;related to the occult&quot;.</p></section>
+<section class="part"><p>In 2001, Ouija boards were burned in Alamogordo, New Mexico, by fundamentalist groups as &quot;symbols of witchcraft&quot;. Religious criticism has expressed beliefs that the Ouija board reveals information which should only be in God&#x27;s hands, and thus it is a tool of Satan. A spokesperson for Human Life International described the boards as a portal to talk to spirits and called for Hasbro to be prohibited from marketing them.</p></section>
+<section class="part"><p>These religious objections to use of the Ouija board have given rise to ostension type folklore in the communities where they circulate. Cautionary tales that the board opens a door to evil spirits turn the game into the subject of a supernatural dare, especially for young people.</p></section>
+<section class="part"><h2>Literature</h2></section>
+<section class="part"><p>Ouija boards have been the source of inspiration for literary works, used as guidance in writing or as a form of channeling literary works. As a result of Ouija boards&#x27; becoming popular in the early 20th century, by the 1920s many &quot;psychic&quot; books were written of varying quality often initiated by Ouija board use.</p></section>
+<section class="part"><h2>Aleister Crowley</h2></section>
+<section class="part"><p>Aleister Crowley had great admiration for the use of the ouija board and it played a passing role in his magical workings. Jane Wolfe, who lived with Crowley at Abbey of Thelema, also used the Ouija board. She credits some of her greatest spiritual communications to use of this implement. Crowley also discussed the Ouija board with another of his students, and the most ardent of them, Frater Achad (Charles Stansfeld Jones): it is frequently mentioned in their unpublished letters. In 1917 Achad experimented with the board as a means of summoning Angels, as opposed to Elementals. In one letter Crowley told Jones:</p></section>
+<section class="part"><p>Your Ouija board experiment is rather fun. You see how very satisfactory it is, but I believe things improve greatly with practice. I think you should keep to one angel, and make the magical preparations more elaborate.</p></section>
+<section class="part"><p>Over the years, both became so fascinated by the board that they discussed marketing their own design. Their discourse culminated in a letter, dated 21 February 1919, in which Crowley tells Jones,</p></section>
+<section class="part"><p>Re: Ouija Board. I offer you the basis of ten percent of my net profit. You are, if you accept this, responsible for the legal protection of the ideas, and the marketing of the copyright designs. I trust that this may be satisfactory to you. I hope to let you have the material in the course of a week.</p></section>
+<section class="part"><p>In March, Crowley wrote to Achad to inform him, &quot;I&#x27;ll think up another name for Ouija&quot;. But their business venture never came to fruition and Crowley&#x27;s new design, along with his name for the board, has not survived. Crowley has stated, of the Ouija Board, that</p></section>
+<section class="part"><p>There is, however, a good way of using this instrument to get what you want, and that is to perform the whole operation in a consecrated circle, so that undesirable aliens cannot interfere with it. You should then employ the proper magical invocation in order to get into your circle just the one spirit you want. It is comparatively easy to do this. A few simple instructions are all that is necessary, and I shall be pleased to give these, free of charge, to any one who cares to apply.</p></section>
+<section class="part"><h2>In popular culture</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ouija_Board_~_Austin%2C_Texas.jpg/250px-Ouija_Board_~_Austin%2C_Texas.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Ouija board painted on a two-story building in downtown Austin, Texas - Mitchellhobbs, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Ouija_Board_~_Austin%2C_Texas.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Ouija boards have figured prominently in horror tales in various media as devices enabling malevolent spirits to scare their users.</p></section>
+<section class="part"><p>In the 1919 American comedy film When the Clouds Roll By, Douglas Fairbanks asks his board: &quot;Ouija - can two live as cheaply as one?&quot;</p></section>
+<section class="part"><p>In the 1960 supernatural horror film 13 Ghosts, the Zorba family plays the game &quot;Ouija, the mystifying oracle&quot;.</p></section>
+<section class="part"><p>Episodes of Lost in Space (&quot;Ghost in Space&quot; (1966)) and The Waltons (&quot;The Ghost Story&quot; (1974)) have spirit boards as part of their plots.</p></section>
+<section class="part"><p>A Ouija board is an early part of the plot of the 1973 horror film The Exorcist. Using a Ouija board the young girl Regan makes what first appears to be harmless contact with an entity named &quot;Captain Howdy&quot;. She later becomes possessed by a demon.</p></section>
+<section class="part"><p>Based on Ouija Board, a song and album of the name, Ojah Awake, by Osibisa, was released in 1976.</p></section>
+<section class="part"><p>The 1986 film Witchboard and its sequels center on the use of Ouija. The 1991 film And You Thought Your Parents Were Weird features use of a Ouija board in an important early scene. What Lies Beneath (2000) includes a séance scene with a board. Paranormal Activity (2007) involves a violent entity haunting a couple that becomes more powerful when the Ouija board is used.</p></section>
+<section class="part"><p>Since the early 1990s, Metallica guitarist Kirk Hammett has used several guitars featuring Ouija board graphics on the body of the guitar itself. These have been produced by both ESP and their subsidiary LTD.</p></section>
+<section class="part"><p>Aparichithan (The Stranger) is a 2004 Indian Malayalam-language horror film. The plot centers around a Ouija board and spiritualism.</p></section>
+<section class="part"><p>Another 2007 film, Ouija, depicted a group of adolescents whose use of the board causes a murderous spirit to follow them. In 2011, The Ouija Experiment portrayed a group of friends whose use of the board opens, and fails to close, a portal between the worlds of the living and the dead. The 2012 film I Am Zozo follows a group of people that run afoul of a demon, based on Pazuzu, after using a Ouija board. The 2014 film Ouija features a group of friends whose use of the board prompts a series of deaths. A 2016 prequel, Ouija: Origin of Evil, also features the device.</p></section>
+<section class="part"><p>Romancham (Goosebumps) is a 2023 Malayalam-language horror-comedy film. The plot involves several bachelors from Bangalore who improvise a Ouija board from a Carrom game.</p></section>
+<section class="part"><p>The British singer Morrissey released a controversial single titled &quot;Ouija Board, Ouija Board&quot; in 1989. The lyrics and the video of the song mockingly play with the idea of supernaturally contacting dead persons.</p></section>
+<section class="part"><p>The rap group Bone Thugs-n-Harmony referted to Ouija on their Horrorcore albums Creepin on ah Come Up and E. 1999 Eternal, having been inspired by seeing the board at Toys &quot;R&quot; Us.</p></section>
+<section class="part"><p>Jeremy Gans&#x27;s 2017 nonfiction book, The Ouija Board Jurors: Mystery, Mischief and Misery in the Jury System, based on an article he wrote for the University of Melbourne, recounts an incident in which four jurors sought the help of a Ouija board during a double murder trial, both for guidance and to relieve the stress precipitated by the brutal images of evidence.</p></section>
+<section class="part"><p>The National Geographic show Brain Games Season 5 episode &quot;Paranormal&quot; clearly showed the board did not work when all participants were blindfolded.</p></section>
+<section class="part"><p>The sitcom Steptoe and Son in Series 8 Episode 6, includes a scene with a Ouija board where Harold briefly fools Albert into believing that they are in contact with the ghost of Adolf Hitler.</p></section>
+<section class="part"><p>Ouija boards appear in the video game Phasmophobia as an item investigators can use to communicate with the ghost, although using it can prove dangerous.</p></section>
+<section class="part"><p>Ouija Board ( ওইজা বোর্ড ) is a Bangladeshi television drama directed by Humayun Ahmed and starring Bipasha Hayat, Shila Ahmed, Al Monsoor, Dilara Zaman, Abul Hayat and others.</p></section>
+<section class="part"><p>The novel The Stand by Stephen King features a Ouija board (referred to only as a planchette) as a plot device.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Norman_Rockwell_Ouija_board_painting.jpg/250px-Norman_Rockwell_Ouija_board_painting.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Norman Rockwell cover of the May 1, 1920, issue of The Saturday Evening Post, showing a Ouija board in use - Norman Rockwell, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Norman_Rockwell_Ouija_board_painting.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>الويجا (/ˈwiːdʒə/ ⓘ WEE-jə, / -dʒi/ -⁠jee)، والمعروفة أيضًا باسم لوحة الويجا، أو لوحة الروح، أو لوحة التحدث، أو لوحة الساحرة، هي لوحة مسطحة عليها حروف الأبجدية اللاتينية، والأرقام من 0 إلى 9، والكلمات نعم، لا، وأحيانًا مرحبًا وداعًا، بالإضافة إلى العديد من الرموز والرسومات. ويستخدم بلانشيت (قطعة صغيرة من الخشب أو البلاستيك على شكل قلب) كمؤشر متحرك لتوضيح الرسائل أثناء جلسة تحضير الأرواح. يضع المشاركون أصابعهم على اللوح، الذي يتم تحريكه حول اللوحة لتهجئة الكلمات. الاسم "Ouija" هو علامة تجارية لشركة Hasbro (موروثة من Parker Brothers)، ولكنه غالبًا ما يستخدم بشكل عام للإشارة إلى أي لوحة نقاش.</p></section>
+<section class="part"><p>اعتقد الروحانيون في الولايات المتحدة أن الموتى كانوا قادرين على الاتصال بالأحياء، وبحسب ما ورد استخدموا لوحة التحدث مشابهة جدًا للوحة الويجا الحديثة في معسكراتهم في أوهايو خلال عام 1886 بهدف تمكين التواصل بشكل أسرع مع الأرواح. بعد براءة اختراعها التجارية من قبل محامي بالتيمور إيليا بوند في عام 1891، اعتُبرت لوحة الويجا بمثابة لعبة صالون بريئة لا علاقة لها بالسحر والتنجيم حتى شاع الروحاني الأمريكي بيرل كوران استخدامها كأداة للتكهن خلال الحرب العالمية الأولى.</p></section>
+<section class="part"><p>تم انتقاد المعتقدات الخارقة للطبيعة والخارقة للطبيعة المرتبطة بالويجا من قبل المجتمع العلمي ووصفت بأنها علم زائف. يمكن تفسير عمل اللوحة بسهولة أكبر من خلال الحركات اللاواعية لأولئك الذين يتحكمون في المؤشر، وهي ظاهرة نفسية فيزيولوجية تُعرف باسم التأثير الفكري الحركي.</p></section>
+<section class="part"><p>حذرت الكاثوليكية والعديد من الطوائف المسيحية البروتستانتية من استخدام ألواح الويجا، معتبرة استخدامها في الممارسات الشيطانية، بينما ترى الجماعات الدينية الأخرى أنها يمكن أن تؤدي إلى المس الشيطاني. من ناحية أخرى، ينقسم علماء السحر والتنجيم حول هذه القضية، حيث يدعي البعض أنها يمكن أن تكون أداة للتحول الإيجابي، بينما يكرر آخرون تحذيرات العديد من المسيحيين ويحذرون "المستخدمين عديمي الخبرة" منها.</p></section>
+<section class="part"><h2>أصل الكلمة</h2></section>
+<section class="part"><p>ويجا هو اسم منتج تم استخدامه لأول مرة في الولايات المتحدة في أوائل تسعينيات القرن التاسع عشر. ليس لها أصل أو معنى ثابت؛ على الرغم من وجود العديد من المطالبين جميعهم مرتبطون بنفس الشركة في بالتيمور، ماريلاند، التي قامت بتسويق اللوحات وبيعها.</p></section>
+<section class="part"><p>ادعى مدير شركة بالتيمور التي صنعت لوحات الويجا في الأصل، ويليام فولد، أنه اخترع الاسم من خلال الجمع بين الكلمات "نعم" بالفرنسية (oui) والألمانية (ja)؛ ومع ذلك، ادعى مدير آخر لنفس الشركة، سي دبليو كينارد، أنها مصرية من أجل "حظ سعيد". قال كلا الرجلين إن مجلس الإدارة نفسه أعطاهما الاسم. وفقًا للمؤرخ روبرت مورتش، تم تقديم اسم "ويجا" من قبل الوسيطة هيلين بيترز نوسوورثي، أخت زوجة محامي بالتيمور إيليا بوند، المرتبط بنفس شركة بالتيمور. خلال إحدى الجلسات، سأل نوسوورثي المجلس عن الاسم الذي يجب أن يسموه به، وقام المجلس بكتابة كلمة "ويجا". وعندما سألت اللوحة عن معنى الكلمة، كانت الإجابة التي وجدتها هي "حظا سعيدا". وفي لغز آخر حول أصل الاسم، اعترفت نوسوورثي لاحقًا بأنها كانت ترتدي خلال القراءة مدلاة عليها صورة المؤلف الإنجليزي "Ouida".</p></section>
+<section class="part"><h2>السلائف</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Group_of_model_figures_showing_a_worshipper._Wellcome_L0004641.jpg/250px-Group_of_model_figures_showing_a_worshipper._Wellcome_L0004641.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A model of a scene depicting divination - https://wellcomeimages.org/indexplus/obf_images/5c/45/595c5f67d0181347, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Group_of_model_figures_showing_a_worshipper._Wellcome_L0004641.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Changchun-Temple-Master-and-disciples-painting-0316.jpg/250px-Changchun-Temple-Master-and-disciples-painting-0316.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Wang Chongyang, founder of the Quanzhen School, depicted in Changchun Temple, Wuhan - Photo taken by User:Vmenkov. Painter&#x27;s name is not known to the photog, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Changchun-Temple-Master-and-disciples-painting-0316.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تم تسجيل كتابة فوجي، وهي شكل من أشكال الكتابة التلقائية المشابهة للطريقة التي استخدمتها لوحة الويجا لاحقًا، لأول مرة في الصين حوالي عام 1100 ميلادي. تم استخدامه كوسيلة للاتصال بعالم الروح. كانت تمارسها مدرسة تشيوانزين حتى حظرتها أسرة تشينغ.</p></section>
+<section class="part"><p>بدأت الحركة الروحانية الأمريكية حوالي عام 1848، لا سيما عندما زعمت الأخوات فوكس أنهن سمعن موسيقى الراب الروحية في منزلهن في هيدسفيل، نيويورك. تقوم دوائر Séance بتهجئة الرسائل باستخدام بطاقات الأبجدية، مع الإشارة إلى حرف واحد في كل مرة، وتنتظر نقرة راب أو إمالة الطاولة كإشارة من عالم الروح. أثار الاهتمام الشعبي بـ "قلب الطاولة" في أوائل خمسينيات القرن التاسع عشر جنونًا للأجهزة المصممة لجعل هذا الأمر أسرع. واحدة منها كانت اللوح الخشبي، الذي تم اختراعه في باريس، وهو عبارة عن لوح صغير على شكل قلب على عجلات يحمل قلم رصاص. في عام 1886، بدأت المجموعات الروحانية في شمال أوهايو في ربط الألواح المعدلة بالأبجدية المطبوعة. كانت تسمى في البداية "بلانشيت الجديدة" ولاحقًا "لوحة التحدث".</p></section>
+<section class="part"><h2>شركة كينارد نوفيلتي</h2></section>
+<section class="part"><p>بحلول عام 1890، أصبحت لوحات التحدث شائعة وسعى المستثمرون إلى الاستفادة من هذا الاتجاه. تأسست شركة Kennard Novelty Company في بالتيمور، ماريلاند، في 30 أكتوبر 1890 وكان منتجها الأساسي هو لوحة التحدث. كخلفية، مرت الشركة بسلسلة من التغييرات خلال سنوات تكوينها والتي شملت مسؤولي الشركة. كان لديها خمسة مؤسسين: تشارلز كينارد، واشنطن باوي، هاري ويليس راسك، ويليام إتش إيه موبين، وجون إف جرين. كان راسك رئيسًا وأمين صندوق بوي ومديرًا عامًا لكينارد. وضع باوي معظم رأس المال المبدئي. تقدم إيليا بوند، وهو محام من بالتيمور، بطلب للحصول على براءة اختراع في 28 مايو 1890، وتم إصدار براءة الاختراع الأمريكية رقم 446.054، لـ "لعبة أو لعبة"، في 10 فبراير 1891، حيث تم تسمية بوند كمخترع وكينارد وموبين كمتنازلين. تروي قصة رواها مجلس الحديث التاريخي أن مكتب براءات الاختراع رفض الطلب حتى طلب كبير موظفي براءات الاختراع من المجلس تهجئة اسمه، وهو ما يفترض أنه حدث.</p></section>
+<section class="part"><p>وفقًا لمؤسسي شركة Kennard Novelty، اختار مجلس الإدارة اسمه: سئل عما يريد أن يطلق عليه، وكتب O-U-I-J-A تحت يدي أخت زوجة بوند، الوسيطة هيلين بيترز نوسوورثي. وقال كينارد إن الكلمة مصرية وتعني "حظا سعيدا". حصل فولد على الفضل في الاسم قائلاً إنه انضم إلى oui و ja، الكلمات الفرنسية والألمانية التي تعني "نعم".</p></section>
+<section class="part"><p>كان من اخترع اللوحة محل نزاع لعقود من الزمن. ادعى كينارد أنه اخترعها مع بوند، قائلاً إنه صنع نسخة خام من لوح الكعك في عام 1886؛ ومع ذلك، فإن رسومات لوحات أوهايو الأصلية المنشورة في ذلك العام تشبه إلى حد كبير تصميم الويجا. في عام 1920، وفي ذروة شعبية مجلس الإدارة، كتب كل من كينارد وبوند والعديد من الموظفين السابقين إلى صحيفة بالتيمور إيفنينج صن مدعين أنهم مخترعه. دوريان كول من المتحف الوطني القوي للعب يسمي بدلاً من ذلك صانع الخزائن في ماريلاند إي سي رايش (ت 1899) باعتباره المرشح الأكثر ترجيحًا.</p></section>
+<section class="part"><h2>شركة ويجا نوفيلتي وويليام فولد</h2></section>
+<section class="part"><p>لم يبق كينارد طويلاً في الشركة التي تحمل اسمه. في عام 1891 أو 1892، أعاد باوي وراسك تنظيم الشركة وطردا المؤسسين الآخرين، ومن بينهم كينارد. يصف The Hustle كينارد وماوبين بأنهما "صرفا" في عام 1892، على الرغم من عدم ذكر الإجبار أو الرغبة أو السبب. في 8 مارس 1892، تم تغيير اسم الشركة إلى شركة Ouija Novelty وانتقلت إلى 909 East Pratt Street. عين بوي ويليام فولد، وهو صديق له كان يعمل في الشركة كعامل طلاء، مسؤولاً عن صنع الألواح.</p></section>
+<section class="part"><p>استمر كينارد في صنع لوحات منافسة: فولو، التي باعتها شركة Northwestern Toy and Manufacturing Company، التي أسسها في شيكاغو عام 1892، وIgili، التي باعتها شركة الألعاب الأمريكية في بالتيمور في عام 1897. خاض بوي وفولد دعوى قضائية ضد كليهما، مما أنهى مشاركة كينارد في لوحات التحدث. كما ترك بوند الشركة بعد محاولة فاشلة لتشغيل مصنعها في المملكة المتحدة.</p></section>
+<section class="part"><p>قام ويليام فولد وشقيقه إسحاق، الذي انضم إليه في عام 1897، بتصنيع الألواح لشركة Ouija Novelty Company حتى عام 1901. وفي ذلك العام، منحت الشركة ويليام اتفاقية حصرية لإنتاج اللوحة، وتم إجبار إسحاق على الخروج، مما أدى إلى عداء استمر لعقود. أعاد ويليام تأسيس الشركة باسم شركة ويليام فولد للتصنيع، وأخرج إسحاق لوحة شبه متطابقة أطلق عليها اسم أوريول. كان ويليام فولد يمتلك حقوق الإنتاج وعلامة الويجا التجارية، والتي دافع عنها في المحكمة ضد المقلدين، لكنه لم يحصل على براءة الاختراع مطلقًا. عندما انتهت صلاحية براءة الاختراع في عام 1908، قدم بوند منافسًا له، وهو مجلس إدارة نيرفانا، وصرح علنًا أن فولد "لم يكن لديه أي حق في براءة الاختراع المذكورة".</p></section>
+<section class="part"><p>أعلن فولد عن نفسه على أنه "المخترع والمصنع الحصري" للوحة. عندما سألته صحيفة بالتيمور صن عام 1920 عما إذا كان يؤمن بها، أجاب: "يجب أن أقول لا. أنا لست روحانيًا. أنا مشيخي". توفي عام 1927 بعد سقوطه من سطح مصنعه أثناء إشرافه على تركيب سارية العلم، وواصل أطفاله العمل.</p></section>
+<section class="part"><h2>الشعبية</h2></section>
+<section class="part"><p>في يوليو 1913، بدأت بيرل كوران من سانت لويس في تلقي رسائل عبر اللوحة من روح أطلقت على نفسها اسم بيشنس وورث، وهي امرأة إنجليزية بيوريتانية من القرن السابع عشر. على مدى العقدين التاليين، أنتج كوران "الحكاية العذرية" وستة كتب أخرى وآلاف القصائد. جادل الجمهور حول ما إذا كان الصبر روحًا أم جزءًا من عقل كوران. نشرت إميلي جرانت هاتشينجز، إحدى معارف كوران، كتاب جاب هيرون (1917)، والذي قالت إنه أملاه الراحل مارك توين. ارتفعت المبيعات خلال الحرب العالمية الأولى، حيث حاولت العائلات الوصول إلى الأبناء والأزواج القتلى.</p></section>
+<section class="part"><p>وصلت اللوحة إلى ذروة شعبيتها في عام 1920، مع وجود أكبر مصنع لفولد في 1508 مصنع هارفورد أفينيو. قال أحد الكتاب في ذلك العام إنها أنتجت "صناعة وطنية تقدم عروضًا عادلة لمنافسة صناعة العلكة"، وعينت صحيفة بالتيمور صن محررًا للويجا لمواكبة رسائل القراء. رسم نورمان روكويل زوجين مع لوحة على ركبهما لغلاف عام 1920 لصحيفة The Saturday Evening Post. تراجع الاهتمام في أواخر العشرينيات من القرن الماضي، وانتعش بعد الهجوم على بيرل هاربور؛ بحلول عام 1944، كانت شركة Macy's تبيع آلاف اللوحات.</p></section>
+<section class="part"><h2>باركر براذرز وهاسبرو</h2></section>
+<section class="part"><p>قامت عائلة فولد بتكوين مجلس الإدارة حتى عام 1966، عندما باعوا الحقوق لشركة باركر براذرز مقابل حوالي 975 ألف دولار، وفقًا لمقابلة أجريت عام 1986 مع رئيس الشركة. في العام التالي تفوقت مبيعات Ouija على احتكار Parker Brothers. بحلول سبعينيات القرن الماضي، أصبحت "لوحة الأرواح الأكثر رعبًا في التاريخ"، ويرجع ذلك جزئيًا إلى رواية ويليام بيتر بلاتي الشهيرة "طارد الأرواح الشريرة" عام 1971 والتي استندت إلى قضية عام 1949 قيل فيها إن صبيًا قد تم ممسوسًا بعد استخدام اللوحة. صورت نسخة الفيلم لعام 1973 فتاة تلعب باللوحة ثم أصبحت ممسوسة فيما بعد. تمتلكها شركة Hasbro الآن ولكن اعتبارًا من عام 2024 لم تبيعها بانتظام. أصدرت هاسبرو أحيانًا إصدارات خاصة مرتبطة بوسائط أخرى، على سبيل المثال إصدار Stranger Things في عام 2017.</p></section>
+<section class="part"><h2>التحقيق العلمي</h2></section>
+<section class="part"><p>يعتبر المجتمع العلمي أن ظاهرة الويجا هي نتيجة للظاهرة الفكرية الحركية. وصف مايكل فاراداي هذا التأثير لأول مرة في عام 1853، أثناء دراسته لقلب الطاولة.</p></section>
+<section class="part"><p>تم إجراء دراسات مختلفة، لإعادة إنشاء تأثيرات لوحة الويجا في المختبر، وأظهرت أنه في ظل ظروف المختبر، كان الأشخاص يحركون اللوح بشكل لا إرادي. وجدت دراسة أجريت عام 2012 أنه عند الإجابة على الأسئلة بنعم أو لا، كان استخدام الويجا أكثر دقة من التخمين، مما يشير إلى أنه قد يعتمد على العقل اللاواعي. وقد وصف المتشككون مستخدمي لوحة الويجا بأنهم "مشغلون". لاحظ بعض النقاد أن الرسائل التي تم توضيحها ظاهريًا بواسطة الأرواح كانت مشابهة لكل ما كان يدور في أذهان الأشخاص مثل حيث تم إخفاء سكين في الغرفة بواسطة أحد المشاركين. في إحدى الدراسات، استخدم الباحثون كاميرات لمراقبة حركات أعين مستخدمي اللوحة، مع الإشارة إلى أن اتجاه العين يتنبأ بالمكان الذي ستذهب إليه اللوحة فيما أسماه الباحثون "الظروف الطوعية". وفقا لأستاذ علم الأعصاب تيرينس هاينز في كتابه العلوم الزائفة والخوارق (2003):</p></section>
+<section class="part"><p>يتم توجيه اللوح من خلال مجهودات عضلية غير واعية مثل تلك المسؤولة عن حركة الطاولة. ومع ذلك، في كلتا الحالتين، فإن الوهم بأن الجسم (الطاولة أو اللوحة) يتحرك تحت سيطرته غالبًا ما يكون قويًا للغاية وكافيًا لإقناع العديد من الناس بأن الأرواح تعمل حقًا. إن حركات العضلات اللاواعية المسؤولة عن تحريك الطاولات وظواهر لوح الويجا التي تظهر أثناء جلسات تحضير الأرواح هي أمثلة على فئة من الظواهر ترجع إلى ما يسميه علماء النفس الحالة الانفصالية. الحالة الانفصالية هي الحالة التي يتم فيها تقسيم الوعي أو قطعه بطريقة أو بأخرى عن بعض جوانب الوظائف المعرفية أو الحركية أو الحسية الطبيعية للفرد.</p></section>
+<section class="part"><p>ويرتبط هذا بالظاهرة الفكرية الحركية لأن كلاهما يعتمد على الحركة اللاواعية. الفرق هو أن الظاهرة الحركية تعتمد على فكرة أن مجرد فكرة حدوث شيء ما تخدع الدماغ للقيام بذلك. على سبيل المثال، يؤدي التفكير في عدم تحريك اللوح إلى احتمالية تحريك اللوح، مما يجعل الشخص يحرك اللوح دون وعي. تظهر الدراسات أيضًا وجود علاقة قوية بين عمل المجلس والاعتقاد المسبق بصحته.</p></section>
+<section class="part"><p>تعرضت لوحات الويجا بالفعل لانتقادات من قبل العلماء في وقت مبكر، حيث تم وصفها في مجلة عام 1927 بأنها ""بقايا أثرية" لأنظمة معتقدات بدائية" وخدعة لإبعاد الحمقى عن أموالهم. وصفت مجلة أخرى صدرت عام 1921 تقارير نتائج مجلس الويجا بأنها "نصف حقائق" واقترحت أن إدراجها في الصحف الوطنية في ذلك الوقت أدى إلى خفض الخطاب الوطني بشكل عام.</p></section>
+<section class="part"><h2>ردود دينية</h2></section>
+<section class="part"><p>منذ وقت مبكر من تاريخ لوحة الويجا، تعرضت لانتقادات من قبل العديد من الطوائف المسيحية. تحظر الكنيسة الكاثوليكية في التعليم المسيحي للكنيسة الكاثوليكية صراحة أي ممارسة للعرافة، والتي تشمل استخدام لوحات الويجا. تدعي منظمة الكاثوليكية للإجابات، وهي منظمة اعتذارية مسيحية كاثوليكية، أن "لوحة الويجا ليست ضارة على الإطلاق، لأنها شكل من أشكال العرافة (البحث عن معلومات من مصادر خارقة للطبيعة)."</p></section>
+<section class="part"><p>في عام 2005، دعا الأساقفة الكاثوليك في ولاية تشوك في ولايات ميكرونيزيا الموحدة إلى حظر الألواح وحذروا التجمعات من أنهم يتحدثون إلى الشياطين عند استخدام لوحات الويجا. الكنيسة الكاثوليكية والمجمع الإنجيلي اللوثري في ولاية ويسكونسن يمنعان المؤمنين من استخدام لوحات الويجا كانتهاك للوصايا العشر. في وقت سابق من عام 1995، في رسالة رعوية، شجعت الكنائس الإصلاحية الهولندية متواصليها على تجنب لوحات الويجا، لأنها ممارسة "تتعلق بالسحر".</p></section>
+<section class="part"><p>في عام 2001، تم حرق ألواح الويجا في ألاموغوردو، نيو مكسيكو، من قبل الجماعات الأصولية باعتبارها "رموز للسحر". أعرب النقد الديني عن اعتقاده بأن لوحة الويجا تكشف معلومات لا ينبغي أن تكون إلا في يد الله، وبالتالي فهي أداة من أدوات الشيطان. وصف متحدث باسم Human Life International اللوحات بأنها بوابة للتحدث مع الأرواح ودعا إلى منع Hasbro من تسويقها.</p></section>
+<section class="part"><p>أدت هذه الاعتراضات الدينية على استخدام لوحة الويجا إلى ظهور فولكلور من النوع الظاهري في المجتمعات التي تنتشر فيها. الحكايات التحذيرية التي تقول إن اللوحة تفتح بابًا للأرواح الشريرة تحول اللعبة إلى موضوع جرأة خارقة للطبيعة، خاصة للشباب.</p></section>
+<section class="part"><h2>الأدب</h2></section>
+<section class="part"><p>كانت لوحات الويجا مصدر إلهام للأعمال الأدبية، وتستخدم كتوجيه في الكتابة أو كشكل من أشكال توجيه الأعمال الأدبية. نتيجة لشعبية لوحات الويجا في أوائل القرن العشرين، بحلول عشرينيات القرن العشرين، تمت كتابة العديد من الكتب "النفسية" بجودة متفاوتة والتي غالبًا ما كانت تبدأ باستخدام لوحات الويجا.</p></section>
+<section class="part"><h2>أليستر كراولي</h2></section>
+<section class="part"><p>كان لدى أليستر كراولي إعجاب كبير باستخدام لوحة الويجا ولعبت دورًا عابرًا في أعماله السحرية. جين وولف، التي عاشت مع كراولي في دير ثيليما، استخدمت أيضًا لوحة الويجا. إنها تنسب بعضًا من أعظم اتصالاتها الروحية لاستخدام هذه الأداة. ناقش كراولي أيضًا لوحة الويجا مع طالب آخر من طلابه، وأكثرهم حماسًا، فراتر آتشاد (تشارلز ستانسفيلد جونز): كثيرًا ما يتم ذكرها في رسائلهم غير المنشورة. في عام 1917، جرب آتشاد اللوحة كوسيلة لاستدعاء الملائكة، بدلاً من العناصر الأولية. في إحدى الرسائل قال كراولي لجونز:</p></section>
+<section class="part"><p>تجربة لوحة الويجا الخاصة بك ممتعة إلى حد ما. ترى كم هو مرضٍ للغاية، لكنني أعتقد أن الأمور تتحسن بشكل كبير مع الممارسة. أعتقد أنه يجب عليك الاحتفاظ بملاك واحد، وإجراء الاستعدادات السحرية بشكل أكثر تفصيلاً.</p></section>
+<section class="part"><p>على مر السنين، أصبح كلاهما مفتونًا جدًا بمجلس الإدارة لدرجة أنهما ناقشا تسويق تصميمهما الخاص. وبلغ خطابهم ذروته في رسالة بتاريخ 21 فبراير 1919، أخبر فيها كراولي جونز،</p></section>
+<section class="part"><p>رد: لوحة الويجا. أقدم لك أساسًا بنسبة عشرة بالمائة من صافي أرباحي. إذا قبلت هذا، فأنت مسؤول عن الحماية القانونية للأفكار، وتسويق تصميمات حقوق الطبع والنشر. وأنا على ثقة من أن هذا قد يكون مرضيا لك. آمل أن أتيح لك الحصول على المادة خلال أسبوع.</p></section>
+<section class="part"><p>في مارس، كتب كراولي إلى أشاد لإبلاغه، "سأفكر في اسم آخر لويجا". لكن مشروعهم التجاري لم يؤت ثماره أبدًا ولم ينجو تصميم كراولي الجديد، إلى جانب اسمه في مجلس الإدارة. صرح كراولي عن لوحة الويجا بذلك</p></section>
+<section class="part"><p>ومع ذلك، هناك طريقة جيدة لاستخدام هذه الأداة للحصول على ما تريد، وهي إجراء العملية بأكملها في دائرة مكرسة، بحيث لا يمكن للأجانب غير المرغوب فيهم التدخل فيها. يجب عليك بعد ذلك استخدام الاستدعاء السحري المناسب للوصول إلى دائرتك بالروح الوحيدة التي تريدها. من السهل نسبيًا القيام بذلك. كل ما هو ضروري هو بعض التعليمات البسيطة، وسيكون من دواعي سروري أن أقدمها مجانًا لأي شخص يرغب في التقديم.</p></section>
+<section class="part"><h2>في الثقافة الشعبية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ouija_Board_~_Austin%2C_Texas.jpg/250px-Ouija_Board_~_Austin%2C_Texas.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Ouija board painted on a two-story building in downtown Austin, Texas - Mitchellhobbs, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Ouija_Board_~_Austin%2C_Texas.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>برزت لوحات الويجا بشكل بارز في قصص الرعب في وسائل الإعلام المختلفة باعتبارها أجهزة تمكن الأرواح الشريرة من تخويف مستخدميها.</p></section>
+<section class="part"><p>في الفيلم الكوميدي الأمريكي عام 1919 عندما تتدحرج الغيوم، يسأل دوجلاس فيربانكس مجلس إدارته: "ويجا - هل يمكن لشخصين أن يعيشا بسعر رخيص مثل شخص واحد؟"</p></section>
+<section class="part"><p>في فيلم الرعب الخارق للطبيعة 13 شبحًا عام 1960، تلعب عائلة زوربا لعبة "ويجا، الوحي المحير".</p></section>
+<section class="part"><p>تحتوي حلقات Lost in Space ("Ghost in Space" (1966)) وThe Waltons ("The Ghost Story" (1974)) على لوحات روحية كجزء من مؤامراتها.</p></section>
+<section class="part"><p>تعد لوحة الويجا جزءًا مبكرًا من حبكة فيلم الرعب The Exorcist لعام 1973. باستخدام لوحة الويجا، تقوم الفتاة الصغيرة ريجان بإجراء ما يبدو للوهلة الأولى أنه اتصال غير ضار بكيان يُدعى "الكابتن هودي". أصبحت فيما بعد ممسوسة بالشيطان.</p></section>
+<section class="part"><p>استنادًا إلى لوحة الويجا، تم إصدار أغنية وألبوم باسم Ojah Awake، من تأليف Osibisa، في عام 1976.</p></section>
+<section class="part"><p>يركز فيلم Witchboard لعام 1986 وتوابعه على استخدام الويجا. فيلم 1991 وأنت تعتقد أن والديك كانا غريبين يعرض استخدام لوحة الويجا في مشهد مبكر مهم. ما يكمن تحت (2000) يتضمن مشهد جلسة تحضير الأرواح مع لوحة. نشاط خارق للطبيعة (2007) يتضمن كيانًا عنيفًا يطارد الزوجين ويصبح أكثر قوة عند استخدام لوحة الويجا.</p></section>
+<section class="part"><p>منذ أوائل التسعينيات، استخدم عازف الجيتار في فريق Metallica كيرك هاميت العديد من القيثارات التي تتميز برسومات لوحة الويجا على جسم الجيتار نفسه. تم إنتاجها بواسطة كل من شركة ESP وشركتها الفرعية LTD.</p></section>
+<section class="part"><p>أباريتشيثان (الغريب) هو فيلم رعب هندي باللغة المالايالامية عام 2004. تتمحور الحبكة حول لوحة الويجا والروحانية.</p></section>
+<section class="part"><p>فيلم آخر عام 2007، ويجا، يصور مجموعة من المراهقين الذين يتسبب استخدامهم للوحة في ملاحقتهم بروح قاتلة. في عام 2011، صورت تجربة الويجا مجموعة من الأصدقاء الذين يفتح استخدامهم لللوحة، ويفشل في إغلاق، بوابة بين عالمي الأحياء والأموات. فيلم 2012 أنا زوزو يتبع مجموعة من الأشخاص الذين يتعارضون مع شيطان، بناءً على بازوزو، بعد استخدام لوحة الويجا. يعرض فيلم Ouija لعام 2014 مجموعة من الأصدقاء الذين يؤدي استخدامهم للوحة إلى سلسلة من الوفيات. برقول 2016، ويجا: أصل الشر، يتميز أيضًا بالجهاز.</p></section>
+<section class="part"><p>Romancham (Goosebumps) هو فيلم رعب كوميدي باللغة المالايالامية لعام 2023. تتضمن الحبكة العديد من العزاب من بنغالور الذين يرتجلون لوحة ويجا من لعبة كاروم.</p></section>
+<section class="part"><p>أصدر المغني البريطاني موريسي أغنية مثيرة للجدل بعنوان "Ouija Board، Ouija Board" في عام 1989. تتلاعب كلمات الأغنية والفيديو الخاص بها بشكل ساخر بفكرة الاتصال بالموتى بطريقة خارقة للطبيعة.</p></section>
+<section class="part"><p>أشارت مجموعة الراب Bone Thugs-n-Harmony إلى Ouija في ألبوماتهم Horrorcore Creepin on ah Come Up وE.1999 Eternal، بعد أن استلهمت من رؤية اللوحة في Toys "R" Us.</p></section>
+<section class="part"><p>يروي كتاب جيريمي غانز الواقعي لعام 2017، محلفو مجلس الويجا: الغموض والأذى والبؤس في نظام المحلفين، استنادًا إلى مقال كتبه لجامعة ملبورن، حادثة طلب فيها أربعة محلفين المساعدة من مجلس الويجا خلال محاكمة قتل مزدوجة، سواء من أجل التوجيه أو تخفيف التوتر الناجم عن الصور الوحشية للأدلة.</p></section>
+<section class="part"><p>أظهرت حلقة الموسم الخامس من برنامج ناشيونال جيوغرافيك لألعاب الدماغ بعنوان "خوارق" بوضوح أن اللوحة لم تعمل عندما كان جميع المشاركين معصوبي الأعين.</p></section>
+<section class="part"><p>المسرحية الهزلية Steptoe and Son في السلسلة 8 الحلقة 6، تتضمن مشهدًا مع لوحة الويجا حيث يخدع هارولد ألبرت لفترة وجيزة ليعتقد أنهم على اتصال بشبح أدولف هتلر.</p></section>
+<section class="part"><p>تظهر لوحات الويجا في لعبة الفيديو Phasmophobia كعنصر يمكن للمحققين استخدامه للتواصل مع الشبح، على الرغم من أن استخدامه قد يكون خطيرًا.</p></section>
+<section class="part"><p>لوحة الويجا ( ওইজLA বোर্ড ) هي دراما تلفزيونية بنجلاديشية من إخراج همايون أحمد وبطولة بيباشا حياة، شيلا أحمد، المنصور، ديلارا زمان، أبو الحياة وآخرين.</p></section>
+<section class="part"><p>تتميز رواية The Stand بقلم ستيفن كينج بلوحة الويجا (يُشار إليها فقط باللوحة الصغيرة) كأداة للرسم.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="nostradamus">Nostradamus</a></div></div></div>
+
+<div class="rate" data-k="ouija" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Ouija" target="_blank" rel="noopener">Wikipedia &mdash; Ouija</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Elijah Bond (1847–1921) and Charles Kennard (1856–1925), Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Ouija" target="_blank" rel="noopener">ويكيبيديا &mdash; Ouija</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Elijah Bond (1847–1921) and Charles Kennard (1856–1925), Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

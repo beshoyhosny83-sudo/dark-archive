@@ -1,0 +1,271 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Omai Mine" data-title-ar="الألغام من طراز Oma"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Omai Mine &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/omai-mine"><meta property="og:url" content="https://strange-history.pages.dev/omai-mine"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Omai Mine"><meta property="og:description" content="Access to Omai is by road from the capital of Georgetown on the coast, and from the town of Linden approximately 60 km away.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Collapses" data-ar="الانهيارات">Collapses</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Collapses" data-ar="الانهيارات">Collapses</div><h1 data-en="Omai Mine" data-ar="الألغام من طراز Oma">Omai Mine</h1>
+<p class="hook" data-en="The Omai Mine is located in Guyana on the north coast of South America near the west bank of the Essequibo River in the interior of the country." data-ar="يقع منجم أوماي في غيانا على الساحل الشمالي لأمريكا الجنوبية بالقرب من الضفة الغربية لنهر إيسكيبو في المناطق الداخلية من البلد.">The Omai Mine is located in Guyana on the north coast of South America near the west bank of the Essequibo River in the interior of the country.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>5 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,240 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Omai Mine is located in Guyana on the north coast of South America near the west bank of the Essequibo River in the interior of the country. Access to Omai is by road from the capital of Georgetown on the coast, and from the town of Linden approximately 60 km away. There is an operational airstrip on site which can accommodate aircraft from Georgetown (40 min. flight). Gold mining at Omai is known from at least the 1880s, and when it was developed as a large scale mine in 1992 by Cambior, the mine was the largest gold mine in the Guiana Shield and a major source of income and employment in Guyana. During the period from 1992 – 2005, Omai produced 3.7 Moz of gold at an average grade of 1.5 g/t Au from the Fennell and the Wenot open pits.</p></section>
+<section class="part"><h2>History</h2></section>
+<section class="part"><p>Omai has been known for over 130 years. In the period 1886-1896 some 1890 kg (60,000 ozs.) of gold was extracted from the placer deposits of Gilt, Dunclain and L&#x27;Esperence creeks by small-scale miners (also known as pork-knockers) using primitive hand methods. The German Syndicate leased the concession in 1896 and carried out extensive investigation of bedrock quartz lodes by primitive drilling and tunneling and produced 1860 kg (59,800 oz) of gold. After limited success in dredging the alluvial flats, the Syndicate surrendered the property to the pork-knockers in 1907. By 1911 most of the workable ground was considered exhausted, based on the prevailing gold price and mining methods of the period.</p></section>
+<section class="part"><p>Anaconda (British Guiana Mines Ltd.) acquired rights to the area in 1946. Iп order to define reserves, close spaced diamond drilling focused on the primary mineralization in the Omai Stock. Seventy-three AX-diameter boreholes were drilled for a total of 12,400 m. On the basis of surface drilling assay results, a 120 m shaft was sunk near Red Hill and 900 m of cross-cuts were made at the 62 meter level. By 1950, Anaconda had identified a primary ore body with reserves of 54.4 million tonnes grading 1.19 g/t Au. However, due to a combination of low gold prices and a favorable соррег market at the advent of the Korean War, the company decided to relinquish the property in 1951. The detailed mapping and sampling by Anaconda geologists (the best trained in the world at that time) is still of great value.</p></section>
+<section class="part"><p>In May 1985, Golden Star Resources Ltd. (GSR), a junior mineral exploration company listed on the Alberta stock exchange, signed an Exclusive Exploration Permit (EEP) with the Guyana government over the Omai area, and retained Canadian engineering consultancy SNC Inc. to undertake an evaluation-feasibility study of the oxidized zone. They initiated a systematic alluvial and saprolite evaluation program, which included extensive augering and test-pitting to depths of about 4 m. Indicated alluvial reserves of 750,000 tons grading 3.2 g/t Au and indicated saprolite reserves of 1.2 million tonnes grading at 1.44 g/t Au were defined. On the basis of these encouraging surface results, GSR bored six deep diamond drill-holes, totalling 2125 m, to test mineralization in the Omai Intrusive Stock (later to become the Fennell pit).</p></section>
+<section class="part"><p>In March 1987, GSR optioned the property to Placer Dome Inc. of Vancouver, British Columbia, which became the senior joint-venture partner at Omai. Over a three-year period Placer conducted a comprehensive integrated exploration program of surface mapping, trenching, soil geochemistry and ground geophysics, and approximately 24,000 m of diamond drilling. The alluvial deposits in the vicinity of Gilt and Dunclain Creeks were tested using Banka and sonic drilling techniques.</p></section>
+<section class="part"><p>In February 1989, overlapping geochemical and radiometric anomalies drew attention to the Wenot Lake area some 800 m to the south of the Omai Stock. Subsequentlv, eight exploratory holes were drilled leading to the discovery of a second orebody overlain by a supergene-enriched saprolite blanket. In total, 130 &quot;SAP&quot; and &quot;DDH&quot; holes totalling 10,550 m were drilled in order to accurately define the Wenot Lake ore zone. Placer estimated the combined primary, saprolite and alluvial reserves of the Omai gold deposits. Using a 0.7 g/t and 0.5 g/t cutoff value for hard rock and saprolite respectively, geological (indicated) reserves were calculated at 52.8 million tonnes grading 1.35 g/t Au. However, Placer withdrew from the joint-venture for &quot;economic reasons&quot; and complete control of the Omai EEP reverted to GSR.</p></section>
+<section class="part"><p>GSR then entered into a joint-venture agreement with Cambior Inc in May, 1990. Cambior completed 8,500 m of definition drilling to confirm grade, continuity and geological boundaries in the mineralized zones. Following the completion of a successful feasibility study at the end of 1990, Cambior and GSR signed a deal with the government of Guyana to develop Omai by a subsidiary, Omai Gold Mines Ltd. Construction started and the first gold was poured at the end of 1992, a very rapid startup. The published mining reserves were 44.8 million tonnes grading 1.43 g/t Au, and planned gold production of 255,000 oz per year over the first three years (Mining Magazine, September, 1991).</p></section>
+<section class="part"><p>In 2019, Avalon Gold Exploration acquired a PL license from the Government of Guyana and will conduct exploration at Omai for new gold resources.</p></section>
+<section class="part"><h2>Geology</h2></section>
+<section class="part"><p>The geology whole region is considered to be part of the Mazaruni Group. The Wenot zone occurs along an approximately east-west regional shear dividing tuffaceous meta-sediments in the south from andesitic and basaltic meta-volcanics in the north. Small elongate vertical felsic intrusions with quartz veinlets within 100m of the shear contact host most of the gold. Much of this zone is hidden under later palaeo-alluvial sediments, and has been saprolitised to depths of up to 50m below the surface.</p></section>
+<section class="part"><p>The Fennell zone is located approximately 500m further north and is hosted in a carrot-shaped granitoid plug hosted in andesitic and mafic meta-volcanics. The free gold is contained within narrow low-angle quartz-scheelite veins which locally extend into the country rock.</p></section>
+<section class="part"><h2>Mineralisation</h2></section>
+<section class="part"><p>The orogenic Omai gold deposit is a slightly younger (Paleoproterozoic) analogue to similar Archean deposits found in other cratonic areas such as the Canadian Shield.</p></section>
+<section class="part"><p>The twin Wenot and Fennell deposits were mined concurrently from 1993 to 2005 from surface open pits T.</p></section>
+<section class="part"><p>Local prospectors continue to work saprolite in the mine area for gold nuggets. Additional gold ore is likely to remain beneath the Fennell pit and along strike from the Wenot zone.</p></section>
+<section class="part"><h2>Environmental incident</h2></section>
+<section class="part"><p>On 19 August 1995 a tailings dam broke and leaked tailings into the Essequibo River. 4.2 million cubic metres of cyanide-containing slurry escaped. Eighty kilometres of the Essequibo River were declared an environmental disaster zone. Large numbers of fish were killed. Production at the mine was halted for several months while the spill was investigated. The principal mine owners were Cambior Inc., based in Canada; Golden Star Resources Inc, based in Colorado, USA; and the government of Guyana. Cambior owned 65%, and Golden Star 30%, of the mine. Attempts were made in Guyana and in Canada to sue the companies. The Guyana case sought $2 billion in damages. These cases were dismissed in Canada in 1998, and in Guyana in 2002 and 2006. According to a 2002 article in Geotechnical News, the dilute contaminant could not have caused all of the alleged environmental effects.</p></section>
+<section class="part"><p>The environmental alert on the river was lifted after one week, but Indigenous villagers on the river were still using alternative water sources, at considerable inconvenience, seven years after the spill.</p></section>
+<section class="part"><p>The spill was preceded by a smaller sodium cyanide spill in May that killed hundreds of fish.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>يقع منجم أوماي في غيانا على الساحل الشمالي لأمريكا الجنوبية بالقرب من الضفة الغربية لنهر إيسكيبو في المناطق الداخلية من البلد. ويُسمح بالوصول إلى أوماي برا من عاصمة جورج تاون على الساحل، ومن مدينة ليندن على بعد 60 كيلومترا تقريبا. ويوجد مهبط للطائرات العاملة في الموقع يمكن أن يستوعب طائرات من جورج تاون (40 دقيقة). (ه) (كذاف) ومن المعروف أن تعدين الذهب في أوماي كان من بين ما لا يقل عن ثمانينات القرن الماضي، وعندما طوره كمنجم واسع النطاق في عام 1992 كمنجم من قبل كامبيور، كان المنجم أكبر منجم ذهب في درع غيانا ومصدرا رئيسيا للدخل والعمالة في غيانا. وخلال الفترة من 1992 إلى 2005، أنتج أوماي 3.7 من الذهب بوزن 3.7 من الذهب بمتوسط درجة 1.5 غرام/طن من الأورو من حفر فينيل ووينوس المفتوحة.</p></section>
+<section class="part"><h2>تاريخ التاريخ</h2></section>
+<section class="part"><p>(أوماي) معروف منذ أكثر من 130 سنة وفي الفترة 1886-1896، استخرج عمال المناجم الصغيرة الحجم (المعروفة أيضا باسم مضرب لحم الخنزير) من رواسب الذهب من رواسب أحواض أحواض أحواض Gelt و Dunclin و L&#x27;Esperence باستخدام أساليب اليد البدائية. وقد استأجرت النقابة الألمانية هذا الامتياز في عام 1896 وأجرت تحقيقاً مستفيضاً في كواتز الأساس من خلال الحفر البدائية والحفر في الأنفاق وأنتجت 1860 كيلوغراماً (800 59 أوز) من الذهب. بعد نجاح محدود في حفر الشقق الغرينية، سلمت النقابة الملكية إلى ضفادع لحم الخنزير في 1907. وبحلول عام 1911، كان معظم المساحات الصالحة للعمل قد اعتبرت مُستنفدة، استنادا إلى أسعار الذهب السائدة وأساليب التعدين السائدة في الفترة.</p></section>
+<section class="part"><p>وحصلت شركة Anaconda (Brelish Guiana Mines Ltd.) على حقوق في المنطقة في عام 1946. من أجل تحديد المحميات، وإغلاق الحفريات المباعدة للماس التي تركز على عملية التعدين الأولية في مخزون أوماي. وتم حفر ثلاثة وسبعين بئراً من آبار الآكس للمسح بمساحة إجمالية تبلغ 400 12 متر. واستنادا إلى نتائج الفحص السطحي، تم حفر طوق طوله 120 مترا بالقرب من ريد هيل، و 900 متر من المقاطع على مستوى 62 مترا. وبحلول عام 1950، كانت أناكوندا قد حددت هيئة خام أولي باحتياطي قدره 54.4 مليون طن من الدرجة 1.19 غرام/طن من مكافئات الأوزون. غير أنه نظراً إلى مزيج من انخفاض أسعار الذهب ووجود سوق مواتية في بداية الحرب الكورية، قررت الشركة التخلي عن الملكية في عام 1951. ولا تزال عملية رسم الخرائط وأخذ العينات المفصلة التي قام بها جيولوجيو أناكوندا (وهي أفضل من تدرب في العالم في ذلك الوقت) ذات قيمة كبيرة.</p></section>
+<section class="part"><p>في مايو 1985، شركة Golden Star Resources Ltd. (GSR)، وهي شركة صغيرة لاستكشاف المعادن مدرجة في سوق ألبرتا للأوراق المالية، وقعت على تصريح استكشاف حصري مع حكومة غيانا بشأن منطقة أوماي، واستعانت بمستشار هندسي كندي من شركة SNC Inc. إجراء دراسة لتقييم جدوى المنطقة المؤكسدة. وقد شرعت في برنامج منهجي لتقييم الغرينيات والسوغروليت، شمل إجراء عمليات مد وابتكار واسعة النطاق لحفر واختبارات إلى أعماق تبلغ نحو 4 أمتار. وقد حددت احتياطيات الغضروف المغنطيسية الموضحة البالغة 1.2 مليون طن في 1.44 غرام في التترنت. وعلى أساس هذه النتائج السطحية المشجعة، قامت الشركة بضجر ستة حفرات عميقة للماس، يبلغ مجموعها 2125 مترا، لاختبار معدن المخزون الاقتحامي في أوماي (والتي أصبحت فيما بعد حفرة فينيل).</p></section>
+<section class="part"><p>وفي آذار/مارس 1987، اختارت شركة GSR الممتلكات لشركة Leser Dome Inc. من فانكوفر، كولومبيا البريطانية، التي أصبحت الشريك الرئيسي في المشروع المشترك في أوماي. وعلى مدى فترة ثلاث سنوات، نفذت المنظمة برنامجا شاملا متكاملا لاستكشاف رسم الخرائط السطحية، والحفر، والكيمياء الجيولوجية للتربة، والفيزياء الأرضية، وحفر الماس على بعد حوالي 000 24 متر. واختبرت الرواسب الغرينية بالقرب من غيلت ودانكلين كريكس باستخدام تقنيات الحفر في البنكا والحفر الصوتي.</p></section>
+<section class="part"><p>وفي شباط/فبراير 1989، لفتت المفارقات الجيوكيميائية والإشعاعية المتداخلة الانتباه إلى منطقة بحيرة ونوت على بعد حوالي 800 متر جنوبي مخزون أوماي. وبعد ذلك، تم حفر ثمانية حفر استكشافية مما أدى إلى اكتشاف ثامن أوربودي آخر ممتد على بطانية من الستيروليت المغنطيسي المثرى. وفي المجموع، تم حفر 130 ثقباً من &quot;SAP&quot; و&quot;DDH&quot; يبلغ مجموع قطرها 550 10 متراً من أجل تحديد منطقة خام بحيرة ونوت بدقة. وقدر جهاز تحديد الأماكن مجموع احتياطيات أوماي من الذهب الأولية والسلفية والطفيلية. وباستخدام قيمة قطعية قدرها 0.7 غم/ت و0.5 غ/ط بالنسبة للصخور الصلبة وSegrolet على التوالي، حسبت الاحتياطيات الجيولوجية (المخصصة) عند 52.8 مليون طن من الدرجة 1.35 غ/ط من مكافئات التطبيع. ومع ذلك، انسحبت بليسر من المشروع المشترك لأسباب اقتصادية، وعادت السيطرة الكاملة على أوماي EEP إلى GSR.</p></section>
+<section class="part"><p>ثم أبرمت الشركة اتفاقاً بشأن مشروع مشترك مع شركة كامبيور في أيار/مايو 1990. وأنجزت شركة Campor حفراً تعريفياً طوله 500 8 متر لتأكيد حدود الرتب والاستمرارية والجيولوجيا في المناطق المعدنية. وبعد إنجاز دراسة جدوى ناجحة في نهاية عام 1990، وقعت شركتا كامبيور وجي إس آر اتفاقا مع حكومة غيانا لتطوير أوماي من جانب شركة فرعية، هي شركة أوماي غولد مينز المحدودة. وقد بدأ البناء وصب أول ذهب في نهاية عام ١٩٩٢، وهو بدء سريع جدا. وكانت احتياطيات التعدين المنشورة تبلغ 44.8 مليون طن من الدرجة 1.43 غرام/طن من الأطلنطي، وكان من المقرر إنتاج الذهب بمبلغ 000 255 أووز سنويا خلال السنوات الثلاث الأولى (مجلة مينينغ، أيلول/سبتمبر 1991).</p></section>
+<section class="part"><p>وفي عام 2019، حصلت شركة أفالون غولد لاستكشاف الذهب على رخصة ترخيص من حكومة غيانا، وستقوم بالاستكشاف في أوماي للحصول على موارد ذهبية جديدة.</p></section>
+<section class="part"><h2>:</h2></section>
+<section class="part"><p>وتعتبر المنطقة الجيولوجية بأكملها جزءا من مجموعة المزاروني. وتحدث منطقة الوينوت على طول مقص إقليمي شبه شرقي غربي إقليمي يقسم بين مسامير التوابل الفوقية الفوقية في الجنوب من المثقبيات العليا في الشمال. التوغلات الصغيرة في الأسطوانة الرأسية مع وريد الكوارتز ضمن 100 متر من ملامسة المقص تحتضن معظم الذهب. ويُخبأ جزء كبير من هذه المنطقة في رواسب لاحقة من الرواسب الغرينية التي لا تزال في باطن الأرض، وقد تم تخضيبها إلى أعماق تصل إلى 50 متراً تحت السطح.</p></section>
+<section class="part"><p>وتقع منطقة فينيل على بعد 500 متر تقريباً شمالاً، وتُستضاف في ملحقة ذات شكل جزري لغرانيتويد يُستضاف في فولكانيات ماسيتك ومافيك. والذهب الحر موجود في عروق صغيرة منخفضة الزوال من الكوارتز - الشليليت تمتد محليا إلى صخرة البلد.</p></section>
+<section class="part"><h2>المي</h2></section>
+<section class="part"><p>وترسب أوماي الذهبي أوروجينيغ هو تناظر أصغر قليلا (Paleoprotrozoic) إلى رواسب أخشاب مماثلة وجدت في مناطق أخرى من الجمجمة مثل الدرع الكندي.</p></section>
+<section class="part"><p>وقد تم استخراج الرواسب التوأم في الوينوت وفينيل في وقت واحد من عام 1993 إلى عام 2005 من حفر سطح مفتوحة T.</p></section>
+<section class="part"><p>ويواصل المنقبون المحليون العمل في مجال الاستنقيب عن الذهب في منطقة التعدين من أجل قطع الذهب. ومن المرجح أن يظل خام الذهب الإضافي تحت حفرة فينيل وعلى طول فترة الضربة من منطقة وينوت.</p></section>
+<section class="part"><h2>البيئة</h2></section>
+<section class="part"><p>وفي 19 آب/أغسطس 1995، انكسر سد لمخلفات النفايات وتسرب إلى نهر اسيكيبو. وهربت من هذا المرفأ 4.2 ملايين متر مكعب من مطاعم تحتوي على السيانيد. وأعلن أن 80 كيلومترا من نهر اسيكيبو منطقة كارثة بيئية. وقد قُتل عدد كبير من الأسماك. وأوقف الإنتاج في اللغم لعدة أشهر أثناء التحقيق في الانسكاب. وكان أصحاب المناجم الرئيسيون هم شركة كامبيور المحدودة، التي تتخذ من كندا مقرا لها؛ وشركة غولدن ستار ريسورسز، التي تتخذ من كولورادو، الولايات المتحدة الأمريكية مقرا لها؛ وحكومة غيانا. كان (كامبور) يملك 65% من المنجم و (غولدن ستار 30%) من المنجم وقد جرت محاولات في غيانا وكندا لمقاضاة الشركات. وطلبت قضية غيانا تعويضاً بمبلغ ملياري دولار. وقد رُفضت هذه القضايا في كندا في عام 1998، وفي غيانا في عامي 2002 و 2006. ووفقاً لمقال صدر في عام 2002 في صحيفة جيوتكان نيوز، فإن الملوثات المخففة لا يمكن أن تكون قد تسببت في جميع الآثار البيئية المزعومة.</p></section>
+<section class="part"><p>وقد رُفع الإنذار البيئي على النهر بعد أسبوع واحد، ولكن القرويين من السكان الأصليين في النهر كانوا لا يزالون يستخدمون مصادر مياه بديلة، على نحو مزعج إلى حد كبير، بعد سبع سنوات من الانسكاب.</p></section>
+<section class="part"><p>وقد سبق هذا الانسكاب انسكاب أصغر حجماً من السيانيد الصوديوم في أيار/مايو أدى إلى مقتل مئات الأسماك.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="cable-bridge-surat-india">Cable Bridge (Surat, India)</a></div></div></div>
+
+<div class="rate" data-k="omai-mine" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=5.43,-58.763" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Omai_Mine" target="_blank" rel="noopener">Wikipedia &mdash; Omai Mine</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Omai_Mine" target="_blank" rel="noopener">ويكيبيديا &mdash; Omai Mine</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

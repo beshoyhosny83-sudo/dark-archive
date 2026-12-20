@@ -1,0 +1,317 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Spitak" data-title-ar="Spitak"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spitak &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/spitak"><meta property="og:url" content="https://strange-history.pages.dev/spitak"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Spitak"><meta property="og:description" content="It is 96 km (60 mi) north of the capital, Yerevan, and 22 km (14 mi) west of the provincial center, Vanadzor.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/a/ad/Spitak_%D0%A1%D0%BF%D0%B8%D1%82%D0%B0%D0%BA%2C_%D0%90%D1%80%D0%BC%D0%B5%D0%BD%D0%B8%D1%8F.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Earthquakes" data-ar="الزلازل">Earthquakes</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Spitak_%D0%A1%D0%BF%D0%B8%D1%82%D0%B0%D0%BA%2C_%D0%90%D1%80%D0%BC%D0%B5%D0%BD%D0%B8%D1%8F.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Earthquakes" data-ar="الزلازل">Earthquakes</div><h1 data-en="Spitak" data-ar="Spitak">Spitak</h1>
+<p class="hook" data-en="Spitak (Armenian: Սպիտակ), is a city and urban municipal community in the northern Lori Province of Armenia." data-ar="">Spitak (Armenian: Սպիտակ), is a city and urban municipal community in the northern Lori Province of Armenia.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>5 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,131 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Spitak (Armenian: Սպիտակ), is a city and urban municipal community in the northern Lori Province of Armenia. It is 96 km (60 mi) north of the capital, Yerevan, and 22 km (14 mi) west of the provincial center, Vanadzor. Spitak was entirely destroyed during the devastating 1988 Armenian earthquake, and it was rebuilt in a slightly different location. Currently, the town has an approximate population of 13,133 as per the 2022 census.</p></section>
+<section class="part"><h2>Etymology</h2></section>
+<section class="part"><p>Spitak, meaning white in Armenian because of the presence of white limestone rocks in the area. The word spitak itself derives from Middle Persian spēdag (compare Parthian ispēd).</p></section>
+<section class="part"><h2>History</h2></section>
+<section class="part"><p>The area of modern-day Spitak was probably inhabited since the 4th millennium BC, based on ancient settlements found on the surrounding hills. Many remnants are found on the Sardar hill dating back to the Bronze Age. Later, the region was included within the kingdom of Urartu during the 7th century BC. Between the 4th and 2nd centuries BC, the region was part of the Orontid Armenia, followed by the Artaxiad ruled in 189 BC. The region was included within the Tashir (Armenian: Տաշիր) canton of the historic Gugark province, the 13th province of Greater Armenia.</p></section>
+<section class="part"><p>In the 9th century, the territory of Tashir became part of the newly founded Bagratid Kingdom of Armenia in 885. With the establishment of the Kingdom of Tashir-Dzoraget 979 under the protectorate of the Bagratids, the region of Tashir became part of the kingdom ruled by the Kiurikians until its dissolution in 1118.</p></section>
+<section class="part"><p>After a brief Byzantine rule over Armenia between 1045 and 1064, the invading Seljuks ruled over the entire region, including Tashir. However, with the establishment of the Zakarid Principality of Armenia in 1201 under the Georgian protectorate, the Eastern Armenian territories including Gugark had significantly grown. After the Mongols captured Ani in 1236, Tashir became part of the Ilkhanate as a Mongol protectorate, and the Zakarids became vassals to the Mongols. After the fall of the Ilkhanate in the mid-14th century, the Zakarid princes ruled over Tashir until 1360 when they fell to the invading Turkic tribes.</p></section>
+<section class="part"><p>In 1501, most of the Eastern Armenian territories including Tashir were occupied by Safavid Iran. In mid 17th century, the small village Hamamlu was founded in the historic region of Tashir, within the newly formed administrative territory of Erivan Khanate under the Afsharid dynasty of Iran. The first residents of the village were Armenian migrants from the Iranian town of Khoy.</p></section>
+<section class="part"><p>In 1828, the Erivan Khanate -including Hamamlu- was annexed by the Russian Empire. The region became officially part of the Russian Empire at the Treaty of Turkmenchay signed on 10 February 1828 between Imperial Russia and Qajar Persia. Hamamlu became part of the Alexandropol uyezd within the Erivan Governorate of the Russian Empire.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Armenia1.jpg/250px-Armenia1.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Spitak devastated after the 1988 earthquake - LoMit, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Armenia1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In November 1918, Hamamlu was included within the newly formed Republic of Armenia. Following the Sovietization of Armenia in December 1920, Hamamlu was finally incorporated into Soviet Armenia on 11 February 1921.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Spitak_suare.JPG/250px-Spitak_suare.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Spitak central square - Leon petrosyan, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Spitak_suare.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In 1937 the Hamamlu raion was established, with the village of Hamamlu as the centre of the newly formed administrative region. The dairy products factory of 1937 was the 1st industrial firm opened in Hamamlu under the Soviet rule, followed by the sugar plant in 1947. In 1949, Hamamlu was renamed Spitak along with its raion. In 1960, Spitak received the status of a town. In 1971, it became a town of republican subordination.</p></section>
+<section class="part"><p>The 1st urban development plan of the town was introduced in 1965 by architect A. Harutyanyan, followed by the 2nd plan in 1974 composed by architects K. Ghazaryan and H. Mirzakhanyan. Many large factories were opened in Spitak, mainly for knitwear and dairy products. In 1980, a new urban plan was approved and the sports complex of the town was opened later in 1983.</p></section>
+<section class="part"><p>During the 1988 earthquake, Spitak was entirely destroyed and one third of the town&#x27;s 15,000 population were killed, while the rest became homeless. The city was gradually rebuilt through the efforts of the Soviet and post-Soviet state governments as well as the Armenian diaspora, with the assistance of many countries.</p></section>
+<section class="part"><h2>Geography</h2></section>
+<section class="part"><p>Spitak covers an area of 57.6 km2 (22 sq mi) on the shores of Pambak River, at a height of 1650 meters above sea level. It is dominated by the Bazum mountains from the north and Pambak mountains from the south.</p></section>
+<section class="part"><h2>Climate</h2></section>
+<section class="part"><p>Spitak is characterized with extremely cold winter and mild summer. The annual precipitation level reaches up to 440 mm (17 in).</p></section>
+<section class="part"><h2>Demographics</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Raffi_Kojian-AM2002-04025.jpg/250px-Raffi_Kojian-AM2002-04025.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Holy Resurrection Church - Raffi Kojian, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Raffi_Kojian-AM2002-04025.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In the 2011 census, the population of the town was 12,881. Currently, the town has an approximate population of 13,133 as per the 2022 census. Spitak has a population of ethnic Armenians who belong to the Armenian Apostolic Church. The regulating body of the church is the Diocese of Gougark, seated in Vanadzor. The church of Holy Resurrection opened in 2001 is the town&#x27;s church.</p></section>
+<section class="part"><p>At the beginning of the 19th century, many Armenian migrants from Khoy and Muş who were resettled in the town. In December 1988, around 4,000 people were killed in Spitak as a result of the devastating earthquake. Upon the breakout of the First Nagorno-Karabakh War in 1988, around 500 Armenian refugees from Azerbaijan were resettled in Spitak.</p></section>
+<section class="part"><h2>Culture</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Spitak_cemetery.jpeg/250px-Spitak_cemetery.jpeg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The metallic church in Spitak cemetery - mcsochi, CC BY-SA 1.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Spitak_cemetery.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Spitak has a cultural house, 3 public libraries, many cinema theatres, a municipal theater, and an ethnographic museum.</p></section>
+<section class="part"><p>The cultural heritage of the town includes an archaeological site from the 2nd millennium BC, the ruins of an ancient settlement on the nearby Sardar hill from the 1st millennium BC, as well as a bridge on the Pambak river dating back to the 19th century.</p></section>
+<section class="part"><h2>Transportation</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Spitak_church.JPG/250px-Spitak_church.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Downtown Spitak - Leon petrosyan, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Spitak_church.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Spitak is an important hub for transportation in Armenia. The M-3 Motorway that connects Yerevan with Tbilisi passes through the town. The M-7 Motorway the connects Gyumri with Vanadzor starts from Spitak.</p></section>
+<section class="part"><p>The town is also home to the Spitak railway station, almost midway between Yerevan and Tbilisi.</p></section>
+<section class="part"><h2>Economy</h2></section>
+<section class="part"><p>Under the Soviet rule, Spitak became a major industrial hub in northern Armenia. The Spitak dairy factory was opened in 1937, while the sugar factory was opened in 1947. However, after the earthquake, the town lost its significance as an industrial centre in Lori.</p></section>
+<section class="part"><p>The town has a flour mill and a building materials manufacturing plant.</p></section>
+<section class="part"><h2>Education</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Spitak%2C_Armenia_14_May_2015_b.jpg/250px-Spitak%2C_Armenia_14_May_2015_b.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Spitak central park - Govorkov, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Spitak%2C_Armenia_14_May_2015_b.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In 2015, Spitak had 7 public education schools, one boarding school and 7 kindergartens. The town is also home to a musical academy and a school of art.</p></section>
+<section class="part"><p>A branch of the Yerevan electro-technical intermediate college is also operating in the town.</p></section>
+<section class="part"><h2>Sport</h2></section>
+<section class="part"><p>Football is the most popular sport in the town. FC Spitak represented the town in the domestic competitions between 1990 and 1998. However, like most Armenian football teams, the club was dissolved in 1999 due to financial difficulties.</p></section>
+<section class="part"><p>Spitak has children&#x27;s and youth&#x27;s sport school, specialized in six types of sports: football, chess, sambo, judo, wrestling and boxing.</p></section>
+<section class="part"><h2>Twin towns – sister cities</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Spitak%2C_Armenia_14_May_2015_a.jpg/250px-Spitak%2C_Armenia_14_May_2015_a.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Spitak at dusk - Govorkov, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Spitak%2C_Armenia_14_May_2015_a.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>سبيتاك (بالأرمينية: ፍԺԫԼ)، هي مدينة ومجتمع بلدي حضري في مقاطعة لوري الشمالية في أرمينيا. تقع على بعد 96 كم (60 ميل) شمال العاصمة يريفان، و 22 كم (14 ميل) غرب مركز المقاطعة فانادزور. تم تدمير سبيتاك بالكامل خلال الزلزال المدمر الذي ضرب أرمينيا عام 1988، وأعيد بناؤها في موقع مختلف قليلاً. يبلغ عدد سكان المدينة حاليًا 13.133 نسمة حسب تعداد عام 2022.</p></section>
+<section class="part"><h2>أصل الكلمة</h2></section>
+<section class="part"><p>سبيتاك وتعني الأبيض باللغة الأرمينية بسبب وجود صخور الحجر الجيري الأبيض في المنطقة. كلمة spitak نفسها مشتقة من اللغة الفارسية الوسطى spēdag (قارن ispēd البارثية).</p></section>
+<section class="part"><h2>التاريخ</h2></section>
+<section class="part"><p>من المحتمل أن منطقة سبيتاك الحديثة كانت مأهولة بالسكان منذ الألفية الرابعة قبل الميلاد، بناءً على المستوطنات القديمة الموجودة على التلال المحيطة. تم العثور على العديد من البقايا على تل سردار يعود تاريخها إلى العصر البرونزي. وفي وقت لاحق، تم ضم المنطقة إلى مملكة أورارتو خلال القرن السابع قبل الميلاد. بين القرنين الرابع والثاني قبل الميلاد، كانت المنطقة جزءًا من أرمينيا الأورونتية، وتبعها حكم أرتاسياد عام 189 قبل الميلاد. أدرجت المنطقة ضمن كانتون تاشير (بالأرمينية: κριστος) التابع لمقاطعة غوغارك التاريخية، المقاطعة الثالثة عشرة في أرمينيا الكبرى.</p></section>
+<section class="part"><p>في القرن التاسع، أصبحت أراضي تاشير جزءًا من مملكة باجراتيد الأرمينية المؤسسة حديثًا في عام 885. مع إنشاء مملكة تاشير-دزوراجيت عام 979 تحت حماية الباغراتيين، أصبحت منطقة تاشير جزءًا من المملكة التي يحكمها الكيوريكيون حتى حلها عام 1118.</p></section>
+<section class="part"><p>بعد حكم بيزنطي قصير على أرمينيا بين عامي 1045 و1064، حكم السلاجقة الغزاة المنطقة بأكملها، بما في ذلك تاشير. ومع ذلك، مع إنشاء إمارة زكاريد في أرمينيا عام 1201 تحت الحماية الجورجية، نمت الأراضي الأرمنية الشرقية بما في ذلك غوجارك بشكل ملحوظ. بعد أن استولى المغول على آني عام 1236، أصبحت تاشير جزءًا من الإلخانات كمحمية مغولية، وأصبح الزكاريون تابعين للمغول. بعد سقوط الإلخانات في منتصف القرن الرابع عشر، حكم الأمراء الزكاريون تاشير حتى عام 1360 عندما سقطوا في أيدي القبائل التركية الغازية.</p></section>
+<section class="part"><p>في عام 1501، احتلت إيران الصفوية معظم الأراضي الأرمينية الشرقية بما في ذلك تاشير. في منتصف القرن السابع عشر، تأسست قرية هاماملو الصغيرة في منطقة تاشير التاريخية، داخل المنطقة الإدارية التي تم تشكيلها حديثًا لخانات يريفان تحت حكم الأسرة الأفشارية في إيران. كان أول سكان القرية من المهاجرين الأرمن من مدينة خوي الإيرانية.</p></section>
+<section class="part"><p>في عام 1828، تم ضم خانية يريفان - بما في ذلك حماملو - إلى الإمبراطورية الروسية. أصبحت المنطقة رسميًا جزءًا من الإمبراطورية الروسية بموجب معاهدة تركمانجاي الموقعة في 10 فبراير 1828 بين الإمبراطورية الروسية وبلاد فارس القاجارية. أصبحت حماملو جزءًا من منطقة ألكسندروبول داخل محافظة يريفان التابعة للإمبراطورية الروسية.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Armenia1.jpg/250px-Armenia1.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Spitak devastated after the 1988 earthquake - LoMit, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Armenia1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في نوفمبر 1918، تم ضم حماملو إلى جمهورية أرمينيا المشكلة حديثًا. بعد سوفيتة أرمينيا في ديسمبر 1920، تم دمج حماملو أخيرًا في أرمينيا السوفيتية في 11 فبراير 1921.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Spitak_suare.JPG/250px-Spitak_suare.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Spitak central square - Leon petrosyan, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Spitak_suare.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في عام 1937 تم إنشاء منطقة حماملو، وكانت قرية حماملو مركزًا للمنطقة الإدارية المشكلة حديثًا. كان مصنع منتجات الألبان في عام 1937 هو أول شركة صناعية تم افتتاحها في حماملو تحت الحكم السوفيتي، تلاه مصنع السكر في عام 1947. وفي عام 1949، تم تغيير اسم حماملو إلى سبيتاك مع الرايون الخاص بها. في عام 1960، حصلت سبيتاك على وضع المدينة. وفي عام 1971، أصبحت مدينة تابعة للجمهورية.</p></section>
+<section class="part"><p>تم تقديم خطة التطوير الحضري الأولى للمدينة في عام 1965 من قبل المهندس المعماري أ. هاروتيانيان، تليها الخطة الثانية في عام 1974 من قبل المهندسين المعماريين ك. غازاريان وه. ميرزاخانيان. تم افتتاح العديد من المصانع الكبيرة في سبيتاك، خاصة لصناعة الملابس المحبوكة ومنتجات الألبان. وفي عام 1980، تمت الموافقة على المخطط الحضري الجديد وافتتح المجمع الرياضي للمدينة في وقت لاحق من عام 1983.</p></section>
+<section class="part"><p>خلال زلزال عام 1988، دمرت سبيتاك بالكامل وقتل ثلث سكان المدينة البالغ عددهم 15000 نسمة، بينما أصبح الباقون بلا مأوى. أعيد بناء المدينة تدريجيًا من خلال جهود حكومات الاتحاد السوفيتي وما بعد الاتحاد السوفيتي بالإضافة إلى الشتات الأرمني، بمساعدة العديد من البلدان.</p></section>
+<section class="part"><h2>الجغرافيا</h2></section>
+<section class="part"><p>تغطي سبيتاك مساحة 57.6 كيلومتر مربع (22 ميل مربع) على ضفاف نهر بامباك، على ارتفاع 1650 مترًا فوق مستوى سطح البحر. وتهيمن عليها جبال بازوم من الشمال وجبال بامباك من الجنوب.</p></section>
+<section class="part"><h2>المناخ</h2></section>
+<section class="part"><p>تتميز سبيتاك بشتاء شديد البرودة وصيف معتدل. يصل مستوى هطول الأمطار السنوي إلى 440 ملم (17 بوصة).</p></section>
+<section class="part"><h2>التركيبة السكانية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Raffi_Kojian-AM2002-04025.jpg/250px-Raffi_Kojian-AM2002-04025.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Holy Resurrection Church - Raffi Kojian, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Raffi_Kojian-AM2002-04025.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في تعداد عام 2011، بلغ عدد سكان البلدة 12881 نسمة. يبلغ عدد سكان المدينة حاليًا 13.133 نسمة حسب تعداد عام 2022. يوجد في سبيتاك سكان من أصل أرمني ينتمون إلى الكنيسة الرسولية الأرمنية. الهيئة المنظمة للكنيسة هي أبرشية جوجارك، ومقرها فانادزور. كنيسة القيامة المقدسة التي افتتحت عام 2001 هي كنيسة البلدة.</p></section>
+<section class="part"><p>في بداية القرن التاسع عشر، تم توطين العديد من المهاجرين الأرمن من خوي وموش في المدينة. وفي ديسمبر 1988، قُتل حوالي 4000 شخص في سبيتاك نتيجة للزلزال المدمر. عند اندلاع حرب ناغورنو كاراباخ الأولى في عام 1988، أُعيد توطين حوالي 500 لاجئ أرمني من أذربيجان في سبيتاك.</p></section>
+<section class="part"><h2>الثقافة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Spitak_cemetery.jpeg/250px-Spitak_cemetery.jpeg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The metallic church in Spitak cemetery - mcsochi, CC BY-SA 1.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Spitak_cemetery.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يوجد في سبيتاك دار ثقافية و3 مكتبات عامة والعديد من دور السينما ومسرح بلدي ومتحف إثنوغرافي.</p></section>
+<section class="part"><p>يشمل التراث الثقافي للمدينة موقعًا أثريًا من الألفية الثانية قبل الميلاد، وأطلال مستوطنة قديمة على تل سردار القريب من الألفية الأولى قبل الميلاد، بالإضافة إلى جسر على نهر بامباك يعود تاريخه إلى القرن التاسع عشر.</p></section>
+<section class="part"><h2>النقل</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Spitak_church.JPG/250px-Spitak_church.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Downtown Spitak - Leon petrosyan, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Spitak_church.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تعتبر سبيتاك مركزًا مهمًا للنقل في أرمينيا. يمر الطريق السريع M-3 الذي يربط يريفان بتبليسي عبر المدينة. يبدأ الطريق السريع M-7 الذي يربط غيومري مع فانادزور من سبيتاك.</p></section>
+<section class="part"><p>تعد المدينة أيضًا موطنًا لمحطة سكة حديد سبيتاك، في منتصف الطريق تقريبًا بين يريفان وتبليسي.</p></section>
+<section class="part"><h2>الاقتصاد</h2></section>
+<section class="part"><p>وفي ظل الحكم السوفييتي، أصبحت سبيتاك مركزًا صناعيًا رئيسيًا في شمال أرمينيا. تم افتتاح مصنع ألبان سبيتاك في عام 1937، بينما تم افتتاح مصنع السكر في عام 1947. ومع ذلك، بعد الزلزال، فقدت المدينة أهميتها كمركز صناعي في لوري.</p></section>
+<section class="part"><p>يوجد في المدينة مطحنة دقيق ومصنع لتصنيع مواد البناء.</p></section>
+<section class="part"><h2>التعليم</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Spitak%2C_Armenia_14_May_2015_b.jpg/250px-Spitak%2C_Armenia_14_May_2015_b.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Spitak central park - Govorkov, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Spitak%2C_Armenia_14_May_2015_b.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في عام 2015، كان لدى سبيتاك 7 مدارس للتعليم العام ومدرسة داخلية واحدة و7 رياض أطفال. تعد المدينة أيضًا موطنًا لأكاديمية موسيقية ومدرسة للفنون.</p></section>
+<section class="part"><p>ويعمل أيضًا فرع من كلية يريفان المتوسطة للتقنية الكهربائية في المدينة.</p></section>
+<section class="part"><h2>رياضة</h2></section>
+<section class="part"><p>كرة القدم هي الرياضة الأكثر شعبية في المدينة. مثل إف سي سبيتاك المدينة في المسابقات المحلية بين عامي 1990 و1998. ومع ذلك، مثل معظم فرق كرة القدم الأرمنية، تم حل النادي في عام 1999 بسبب الصعوبات المالية.</p></section>
+<section class="part"><p>يوجد في سبيتاك مدرسة رياضية للأطفال والشباب، متخصصة في ستة أنواع من الألعاب الرياضية: كرة القدم والشطرنج والسامبو والجودو والمصارعة والملاكمة.</p></section>
+<section class="part"><h2>المدن التوأم – المدن الشقيقة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Spitak%2C_Armenia_14_May_2015_a.jpg/250px-Spitak%2C_Armenia_14_May_2015_a.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Spitak at dusk - Govorkov, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Spitak%2C_Armenia_14_May_2015_a.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="1934-nepal-india-earthquake">1934 Nepal–India earthquake</a></div></div></div>
+
+<div class="rate" data-k="spitak" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=40.8372,44.2675" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Spitak" target="_blank" rel="noopener">Wikipedia &mdash; Spitak</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Mariannaqwe, CC BY-SA 3.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Spitak" target="_blank" rel="noopener">ويكيبيديا &mdash; Spitak</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Mariannaqwe, CC BY-SA 3.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

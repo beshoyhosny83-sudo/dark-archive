@@ -1,0 +1,331 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Skara Brae" data-title-ar="Skara Brae"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skara Brae &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/skara-brae"><meta property="og:url" content="https://strange-history.pages.dev/skara-brae"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Skara Brae"><meta property="og:description" content="The site remained undisturbed until 1913, when during a single weekend, the site was plundered by a party with shovels who took away an unknown quantity of artefacts.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/2/22/2018_07_12_Schottland_%2894%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Lost cities" data-ar="المدن المفقودة">Lost cities</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/2/22/2018_07_12_Schottland_%2894%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Lost cities" data-ar="المدن المفقودة">Lost cities</div><h1 data-en="Skara Brae" data-ar="Skara Brae">Skara Brae</h1>
+<p class="hook" data-en="Skara Brae (/ˈskærə ˈbreɪ/) is a stone-built Neolithic settlement located along the Bay of Skaill on the west coast of Mainland, Orkney." data-ar="">Skara Brae (/ˈskærə ˈbreɪ/) is a stone-built Neolithic settlement located along the Bay of Skaill on the west coast of Mainland, Orkney.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>10 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,366 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Skara Brae (/ˈskærə ˈbreɪ/) is a stone-built Neolithic settlement located along the Bay of Skaill on the west coast of Mainland, Orkney. The site was discovered following a storm exposing the presence of stone structures within the coastal sand dunes. Today, ten structures and four passageways are visible, as well as the remains of stone furniture and fixtures.</p></section>
+<section class="part"><p>The site was occupied from roughly 3180 BC to around 2500 BC and is Europe&#x27;s most complete Neolithic village. Skara Brae gained UNESCO World Heritage Site status as one of four sites making up &quot;The Heart of Neolithic Orkney&quot;.</p></section>
+<section class="part"><p>Care of the site is the responsibility of Historic Environment Scotland which works with partners in managing the site: Orkney Islands Council, NatureScot (Scottish Natural Heritage), and the Royal Society for the Protection of Birds. Visitors to the site are welcome year-round.</p></section>
+<section class="part"><h2>Name and etymology</h2></section>
+<section class="part"><p>The modern name Skara Brae reflects the layered linguistic history of Orkney, where elements from Old Norse and Scots frequently appear in place names. The word brae is a Scots term meaning &quot;slope&quot; or &quot;hillside&quot;, commonly used in Scotland to describe rising ground or a bank above lower land.</p></section>
+<section class="part"><p>The first element, Skara, derives from earlier recorded forms such as Skerrabra or Styerrabrae, names originally applied to the grassy mound that once covered the buried settlement. Since the archeological site&#x27;s discovery and excavation, the name has been adopted in referring to the Neolithic village.</p></section>
+<section class="part"><h2>Discovery and early exploration</h2></section>
+<section class="part"><p>In the winter of 1850, a severe storm hit Scotland, causing widespread damage and over 200 deaths. In the Bay of Skaill, the storm stripped earth from a large irregular knoll. When the storm cleared, local villagers found the outline of a village consisting of several small houses without roofs. William Graham Watt of Skaill House, a son of the local laird who was a self-taught geologist, began an amateur excavation of the site, but after four houses were uncovered, work was abandoned in 1868.</p></section>
+<section class="part"><p>The site remained undisturbed until 1913, when during a single weekend, the site was plundered by a party with shovels who took away an unknown quantity of artefacts. In 1924, another storm swept away part of one of the houses, and it was determined the site should be secured and properly investigated. The job was given to the University of Edinburgh&#x27;s Professor V. Gordon Childe, who travelled to Skara Brae for the first time in mid-1927.</p></section>
+<section class="part"><p>In 2019, a series of photographs showing Childe and four women at the site of the excavation were re-examined. It had been widely believed that the women were tourists or local women visiting the excavation site, but a note on the back of the photographs identified the women as &quot;4 of [Childe&#x27;s] lady students&quot;, and it seems that they were active participants in the excavation. The women have been tentatively identified as Margaret Simpson (who was acknowledged in Childe&#x27;s monographs about Skara Brae), Margaret Mitchell, Mary Kennedy, and Margaret Cole.</p></section>
+<section class="part"><h2>Neolithic lifestyle</h2></section>
+<section class="part"><p>The inhabitants of Skara Brae were makers and users of grooved ware, a distinctive style of pottery that had recently appeared in northern Scotland. Once thought to be an underground settlement, the structures are now understood as free-standing stone houses insulated and stabilised with midden. The buildings follow a similar layout with a central hearth, beds on either side of the hearth, and a dresser opposite the entrance.</p></section>
+<section class="part"><p>Each dwelling was entered through a low doorway with a stone slab door which could be shut &quot;by a bar made of bone that slid in bar-holes cut in the stone door jambs.&quot; A series of drains have been built underneath at least five of the houses, although the extent of this system has not been fully mapped.</p></section>
+<section class="part"><p>Seven of the houses have similar furniture, with the beds and dressers in the same places in each house. The dresser stands against the wall opposite the door and is the first thing anyone entering the dwelling sees. Each of these houses had a larger bed on the right side of the doorway and a smaller one on the left. Lloyd Laing noted that this pattern accorded with Hebridean custom up to the early 20th century, suggesting that the husband&#x27;s bed was the larger and the wife&#x27;s was the smaller. The discovery of beads and paint pots in some of the smaller beds may support this interpretation. Additional support may come from the recognition that stone boxes are located to the left of most doorways, forcing the person entering the house to turn to the right-hand, &quot;male&quot; side of the dwelling. At the front of each bed lie the stumps of stone pillars that may have supported a canopy of fur, another link with recent Hebridean style.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Skara_Brae_house_1_5.jpg/250px-Skara_Brae_house_1_5.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Evidence of home furnishings - Wknight94, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Skara_Brae_house_1_5.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>House 8 has no storage boxes or dressers and has been divided into something resembling small cubicles. Fragments of stone, bone, and antler were excavated, suggesting House 8 may have been used to make tools such as bone needles or flint axes. The presence of heat-damaged volcanic rocks, and what appears to be a flue, supports this interpretation. House 8 is distinctive in other ways as well: it is a stand-alone structure not surrounded by midden; instead it is above ground with walls over 2 metres (6.6 ft) thick and has a &quot;porch&quot; protecting the entrance.</p></section>
+<section class="part"><p>It is not clear what material the inhabitants burned in their hearths. Childe was sure that the fuel was peat, but a detailed analysis of vegetation patterns and trends suggests climatic conditions conducive to the development of thick beds of peat did not develop in this part of Orkney until after Skara Brae was abandoned. Other possible fuels include driftwood and animal dung. There is evidence that dried seaweed was widely used. At some sites in Orkney, investigators have found a glassy, slag-like material called &quot;kelp&quot; or &quot;cramp&quot; which may be residual burnt seaweed.</p></section>
+<section class="part"><p>The site provided the earliest known record of the human flea (Pulex irritans) in Europe.</p></section>
+<section class="part"><p>The Grooved Ware People who built Skara Brae were primarily pastoralists who raised cattle, pigs, and sheep. Childe originally believed that the inhabitants did not farm, but excavations in 1972 unearthed seed grains from a midden, suggesting that barley was cultivated. Fish bones and shells are common in the midden, indicating that dwellers ate seafood. Limpet shells are common and may have been used as fish bait, kept in stone boxes in the homes. The boxes were formed from thin slabs with joints carefully sealed with clay to render them waterproof.</p></section>
+<section class="part"><p>This pastoral lifestyle stands in sharp contrast to some of the more exotic interpretations of the Skara Brae people&#x27;s culture. Euan MacKie suggested that Skara Brae might be the home of a privileged theocratic class of wise men who engaged in astronomical and magical ceremonies at nearby Ring of Brodgar and the Standing Stones of Stenness. Graham and Anna Ritchie cast doubt on this interpretation noting there is no archaeological evidence for this claim, although a Neolithic &quot;low road&quot; that goes from Skara Brae passes near both these sites and ends at the chambered tomb of Maeshowe. Low roads connect Neolithic ceremonial sites throughout Britain.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Skara_Brae_house_7.jpg/250px-Skara_Brae_house_7.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>View over the settlement, showing covering to house No. 7 and proximity to modern shore line. The glass roof has now been replaced by a turf one, as the humidity and heat caused by the glass roof were hindering preservation. - Wknight94, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Skara_Brae_house_7.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Dating and abandonment</h2></section>
+<section class="part"><p>Originally, Childe believed that the settlement dated from around 500 BC. This interpretation was coming under increasing challenge by the time new excavations in 1972–73 settled the question. Radiocarbon results obtained from samples collected during these excavations indicate that occupation of Skara Brae began about 3180 BC with occupation continuing for about six hundred years. Around 2500 BC, after the climate changed, becoming much colder and wetter, the settlement may have been abandoned by its inhabitants. There are many theories as to why the people of Skara Brae left; particularly popular interpretations involve a major storm. Evan Hadingham combined evidence from found objects with the storm scenario to imagine a dramatic end to the settlement:</p></section>
+<section class="part"><p>As was the case at Pompeii, the inhabitants seem to have been taken by surprise and fled in haste, for many of their prized possessions, such as necklaces made from animal teeth and bone, or pins of walrus ivory, were left behind. The remains of choice meat joints were discovered in some of the beds, presumably forming part of the villagers&#x27; last supper. One woman was in such haste that her necklace broke as she squeezed through the narrow doorway of her home, scattering a stream of beads along the passageway outside as she fled the encroaching sand.</p></section>
+<section class="part"><p>Anna Ritchie strongly disagrees with catastrophic interpretations of the village&#x27;s abandonment:</p></section>
+<section class="part"><p>A popular myth would have the village abandoned during a massive storm that threatened to bury it in sand instantly, but the truth is that its burial was gradual and that it had already been abandoned – for what reason, no one can tell.</p></section>
+<section class="part"><p>The site was farther from the sea than it is today, and it is possible that Skara Brae was built adjacent to a fresh water lagoon protected by dunes. Although the visible buildings give an impression of an organic whole, an unknown quantity of additional structures may already been lost to sea erosion before the site&#x27;s rediscovery. Uncovered remains are known to exist immediately adjacent to the ancient monument in areas presently covered by fields, and others, of uncertain date, can be seen eroding out of the cliff edge a little to the south of the enclosed area.</p></section>
+<section class="part"><h2>Artefacts</h2></section>
+<section class="part"><p>Enigmatic carved stone balls have been found at the site and some are on display in the museum. Similar objects have been found throughout northern Scotland. The spiral ornamentation on some of these &quot;balls&quot; has been stylistically linked to objects found in the Boyne Valley in Ireland. Similar symbols have been found carved into stone lintels and bed posts. These symbols, sometimes referred to as &quot;runic writings&quot;, have been subjected to controversial translations. For example, author Rodney Castleden suggested that &quot;colons&quot; found punctuating vertical and diagonal symbols may represent separations between words.</p></section>
+<section class="part"><p>Lumps of red ochre found here and at other Neolithic sites have been interpreted as evidence that body painting may have been practised.</p></section>
+<section class="part"><p>Nodules of haematite with polished surfaces have been found as well; the shiny surfaces suggest that the nodules were used to finish leather.</p></section>
+<section class="part"><p>Pottery jars with a volume of up to 30 litres were discovered in a number of the Skara Brae dwellings.</p></section>
+<section class="part"><p>Other artefacts excavated on site made of animal, fish, bird, and whalebone, whale and walrus ivory, and orca teeth included awls, needles, knives, beads, adzes, shovels, small bowls and, remarkably, ivory pins up to 25 centimetres (9.8 in) long. These pins are similar to examples found in passage graves in the Boyne Valley, another piece of evidence suggesting a linkage between the two cultures. The eponymous Skaill knife was a commonly used tool in Skara Brae; it consists of a large stone flake, with a sharp edge used for cutting, knocked off a sandstone cobble. This neolithic tool is named after Skara Brae&#x27;s location in the Bay of Skaill on Orkney. Skaill knives have been found throughout Orkney and Shetland.</p></section>
+<section class="part"><p>The 1972 excavations reached layers that had remained waterlogged and had preserved items that otherwise would have been destroyed. These include a twisted skein of heather, one of a very few known examples of Neolithic rope, and a wooden handle.</p></section>
+<section class="part"><p>In 2016, a carved whalebone figurine dubbed &#x27;Skara Brae Buddo&#x27; was rediscovered in a box at Stromness Museum. Thought to be 5,000 years old, the artefact has four holes, in similar positioning to eyes, a mouth and a navel. The figurine was only known about because of a sketch recorded by antiquarian George Petrie in the 19th century.</p></section>
+<section class="part"><h2>Related sites in Orkney</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Skarabrae5.jpg/250px-Skarabrae5.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Skara Brae in the sunshine - Melissa Highton, CC0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Skarabrae5.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Knap of Howar, on the Orkney island of Papa Westray, is a well-preserved Neolithic farmstead. Dating from 3500 BC to 3100 BC, it is similar in design to Skara Brae, but from an earlier period, and it is thought to be the oldest preserved standing building in northern Europe.</p></section>
+<section class="part"><p>The Barnhouse Settlement is by Loch of Harray on the Orkney Mainland, not far from the Standing Stones of Stenness. Excavations were conducted between 1986 and 1991, over time revealing the base courses of at least 15 houses. The houses have similarities to those of the early phase of Skara Brae in that they have central hearths, beds built against the walls and stone dressers, and internal drains, but differ in that the houses seem to have been free-standing. The settlement dates back to circa 3000 BC.: 52</p></section>
+<section class="part"><p>A comparable, though smaller, site exists at Rinyo on Rousay, Orkney. Unusually, no Maeshowe-type tombs have been found on Rousay and although there are a large number of Orkney–Cromarty chambered cairns, these were built by Unstan ware people.</p></section>
+<section class="part"><p>There is also a site currently under excavation at Links of Noltland on Westray that appears to have similarities to Skara Brae.</p></section>
+<section class="part"><h2>World Heritage status</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Skara_Brae_ground_plan_1950.jpg/250px-Skara_Brae_ground_plan_1950.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Site Plan - V. Gordon Childe, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Skara_Brae_ground_plan_1950.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>&quot;The Heart of Neolithic Orkney&quot; was inscribed as a World Heritage site in December 1999. In addition to Skara Brae the site includes Maeshowe, the Ring of Brodgar, the Standing Stones of Stenness and other nearby sites. It is managed by Historic Environment Scotland, whose &quot;Statement of Significance&quot; for the site begins:</p></section>
+<section class="part"><p>The monuments at the heart of Neolithic Orkney and Skara Brae proclaim the triumphs of the human spirit in early ages and isolated places. They were approximately contemporary with the mastabas of the archaic period of Egypt (first and second dynasties), the brick temples of Sumeria, and the first cities of the Harappa culture in India, and a century or two earlier than the Golden Age of China. Unusually fine for their early date, and with a remarkably rich survival of evidence, these sites stand as a visible symbol of the achievements of early peoples away from the traditional centres of civilisation.</p></section>
+<section class="part"><p>Some areas and facilities were closed due to the worldwide COVID-19 pandemic during parts of 2020 and into 2021.</p></section>
+<section class="part"><h2>Risk from climate change</h2></section>
+<section class="part"><p>In 2019, a risk assessment was performed to assess the site&#x27;s vulnerability to climate change. The report by Historic Environment Scotland, the Orkney Islands Council and others concludes that the entire Heart of Neolithic Orkney World Heritage Site, and in particular Skara Brae, is &quot;extremely vulnerable&quot; to climate change due to rising sea levels, increased rainfall and other factors; it also highlights the risk that Skara Brae could be partially destroyed by one unusually severe storm.</p></section>
+<section class="part"><h2>External links</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Mousa_Broch_20080821_02.jpg/120px-Mousa_Broch_20080821_02.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Otter, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Mousa_Broch_20080821_02.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>سكارا براي (/ˈskærə ˈbreɪ/) هي مستوطنة مبنية بالحجارة من العصر الحجري الحديث تقع على طول خليج سكايل على الساحل الغربي للبر الرئيسي، أوركني. تم اكتشاف الموقع بعد عاصفة كشفت عن وجود هياكل حجرية داخل الكثبان الرملية الساحلية. ويمكن رؤية اليوم عشرة مباني وأربعة ممرات، بالإضافة إلى بقايا أثاث وتركيبات حجرية.</p></section>
+<section class="part"><p>تم احتلال الموقع من حوالي 3180 قبل الميلاد إلى حوالي 2500 قبل الميلاد، وهي قرية العصر الحجري الحديث الأكثر اكتمالا في أوروبا. حصلت سكارا براي على مكانة موقع التراث العالمي لليونسكو باعتبارها واحدة من المواقع الأربعة التي تشكل "قلب أوركني في العصر الحجري الحديث".</p></section>
+<section class="part"><p>تقع مسؤولية رعاية الموقع على عاتق هيئة البيئة التاريخية في اسكتلندا التي تعمل مع شركاء في إدارة الموقع: مجلس جزر أوركني، وNatureScot (التراث الطبيعي الاسكتلندي)، والجمعية الملكية لحماية الطيور. زوار الموقع مرحب بهم على مدار السنة.</p></section>
+<section class="part"><h2>الاسم وأصل الكلمة</h2></section>
+<section class="part"><p>يعكس الاسم الحديث Skara Brae التاريخ اللغوي متعدد الطبقات لأوركني، حيث تظهر عناصر من الإسكندنافية القديمة والاسكتلندية بشكل متكرر في أسماء الأماكن. كلمة براي هي مصطلح اسكتلندي يعني "المنحدر" أو "جانب التل"، ويستخدم عادة في اسكتلندا لوصف الأرض المرتفعة أو الضفة فوق الأراضي المنخفضة.</p></section>
+<section class="part"><p>العنصر الأول، سكارا، مشتق من أشكال مسجلة سابقة مثل Skerrabra أو Styerrabrae، وهي أسماء تم تطبيقها في الأصل على التلة العشبية التي كانت تغطي المستوطنة المدفونة ذات يوم. ومنذ اكتشاف الموقع الأثري والتنقيب فيه، تم اعتماد الاسم في إشارة إلى قرية العصر الحجري الحديث.</p></section>
+<section class="part"><h2>الاكتشاف والاستكشاف المبكر</h2></section>
+<section class="part"><p>في شتاء عام 1850، ضربت عاصفة شديدة اسكتلندا، مما تسبب في أضرار واسعة النطاق وأكثر من 200 حالة وفاة. في خليج سكايل، جردت العاصفة الأرض من هضبة كبيرة غير منتظمة. وعندما هدأت العاصفة، وجد القرويون المحليون مخططًا لقرية تتكون من عدة منازل صغيرة بلا أسقف. بدأ ويليام جراهام وات من Skaill House، وهو ابن أحد المخبأ المحلي الذي كان جيولوجيًا علم نفسه بنفسه، أعمال التنقيب للهواة في الموقع، ولكن بعد اكتشاف أربعة منازل، تم التخلي عن العمل في عام 1868.</p></section>
+<section class="part"><p>ظل الموقع دون عائق حتى عام 1913، عندما تم نهب الموقع خلال عطلة نهاية أسبوع واحدة من قبل مجموعة بالمجارف وأخذت كمية غير معروفة من القطع الأثرية. في عام 1924، اجتاحت عاصفة أخرى جزءًا من أحد المنازل، وتقرر ضرورة تأمين الموقع والتحقيق فيه بشكل صحيح. تم منح الوظيفة لأستاذ جامعة إدنبرة في. جوردون تشايلد، الذي سافر إلى سكارا براي لأول مرة في منتصف عام 1927.</p></section>
+<section class="part"><p>وفي عام 2019، تمت إعادة فحص سلسلة من الصور التي تظهر تشايلد وأربع نساء في موقع التنقيب. كان من المعتقد على نطاق واسع أن النساء كن سائحات أو نساء محليات يزرن موقع التنقيب، لكن ملاحظة على الجزء الخلفي من الصور حددت النساء على أنهن "4 من طالبات [تشايلد]"، ويبدو أنهن كن مشاركين نشطين في التنقيب. تم التعرف على النساء مبدئيًا على أنهن مارغريت سيمبسون (التي تم الاعتراف بها في دراسات تشايلد حول سكارا براي)، ومارغريت ميتشل، وماري كينيدي، ومارغريت كول.</p></section>
+<section class="part"><h2>أسلوب الحياة في العصر الحجري الحديث</h2></section>
+<section class="part"><p>كان سكان سكارا براي من صانعي ومستخدمي الأواني المحززة، وهو نمط مميز من الفخار ظهر مؤخرًا في شمال اسكتلندا. كان يُعتقد في السابق أنها مستوطنة تحت الأرض، أما الآن فقد أصبحت الهياكل تُفهم على أنها منازل حجرية قائمة بذاتها معزولة ومستقرة بالوسط. تتبع المباني تصميمًا مشابهًا مع موقد مركزي وأسرة على جانبي الموقد وخزانة ملابس مقابل المدخل.</p></section>
+<section class="part"><p>تم الدخول إلى كل مسكن من خلال مدخل منخفض بباب حجري يمكن إغلاقه "بواسطة قضيب مصنوع من العظم ينزلق في فتحات القضبان المقطوعة في عضادات الباب الحجري". وقد تم بناء سلسلة من المصارف تحت خمسة منازل على الأقل، على الرغم من عدم تحديد نطاق هذا النظام بشكل كامل.</p></section>
+<section class="part"><p>سبعة من المنازل لديها أثاث مماثل، مع وجود الأسرة وخزائن الملابس في نفس الأماكن في كل منزل. خزانة الملابس تقف على الحائط المقابل للباب وهي أول ما يراه أي شخص يدخل المسكن. كان لكل منزل من هذه المنازل سرير أكبر على الجانب الأيمن من المدخل وسرير أصغر على اليسار. وأشار لويد لينغ إلى أن هذا النمط يتوافق مع العادات العبرية حتى أوائل القرن العشرين، مما يشير إلى أن سرير الزوج كان أكبر وسرير الزوجة كان أصغر. إن اكتشاف الخرز وأواني الطلاء في بعض الأسرّة الصغيرة قد يدعم هذا التفسير. قد يأتي دعم إضافي من إدراك أن الصناديق الحجرية تقع على يسار معظم المداخل، مما يجبر الشخص الذي يدخل المنزل على التوجه إلى الجانب الأيمن "للذكور" من المسكن. في الجزء الأمامي من كل سرير توجد جذوع الأعمدة الحجرية التي ربما كانت تدعم مظلة من الفراء، وهي رابط آخر مع الطراز الهبريدي الحديث.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Skara_Brae_house_1_5.jpg/250px-Skara_Brae_house_1_5.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Evidence of home furnishings - Wknight94, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Skara_Brae_house_1_5.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>لا يحتوي المنزل 8 على صناديق تخزين أو خزائن، وقد تم تقسيمه إلى ما يشبه المقصورات الصغيرة. تم التنقيب عن أجزاء من الحجر والعظام وقرون الوعل، مما يشير إلى أنه ربما تم استخدام المنزل 8 لصنع أدوات مثل إبر العظام أو فؤوس الصوان. إن وجود صخور بركانية متضررة بالحرارة، وما يبدو أنه مداخن، يدعم هذا التفسير. يتميز المنزل 8 بطرق أخرى أيضًا: فهو عبارة عن هيكل قائم بذاته غير محاط بالوسط؛ بدلاً من ذلك، فهو فوق الأرض ويبلغ سمك جدرانه أكثر من مترين (6.6 قدم) وله "شرفة" تحمي المدخل.</p></section>
+<section class="part"><p>ليس من الواضح ما هي المواد التي أحرقها السكان في مواقدهم. كان تشايلد متأكدًا من أن الوقود كان من الخث، لكن التحليل التفصيلي لأنماط واتجاهات الغطاء النباتي يشير إلى أن الظروف المناخية المواتية لنمو طبقات سميكة من الخث لم تتطور في هذا الجزء من أوركني إلا بعد هجر سكارا براي. وتشمل أنواع الوقود المحتملة الأخرى الأخشاب الطافية وروث الحيوانات. هناك أدلة على أن الأعشاب البحرية المجففة كانت تستخدم على نطاق واسع. في بعض المواقع في أوركني، عثر المحققون على مادة زجاجية تشبه الخبث تسمى "عشب البحر" أو "التشنج" والتي قد تكون بقايا أعشاب بحرية محترقة.</p></section>
+<section class="part"><p>قدم الموقع أول سجل معروف للبرغوث البشري (Pulex irritans) في أوروبا.</p></section>
+<section class="part"><p>كان سكان Grooved Ware الذين بنوا Skara Brae في المقام الأول من الرعاة الذين قاموا بتربية الماشية والخنازير والأغنام. اعتقد تشايلد في الأصل أن السكان لا يزرعون، لكن الحفريات التي أجريت في عام 1972 اكتشفت حبوبًا من وسط الأرض، مما يشير إلى أن الشعير كان مزروعًا. وتنتشر عظام الأسماك وأصدافها في الوسط، مما يشير إلى أن السكان كانوا يتناولون المأكولات البحرية. تعتبر أصداف البطلينوس شائعة وربما تم استخدامها كطعم للأسماك، ويتم حفظها في صناديق حجرية في المنازل. تم تشكيل الصناديق من ألواح رقيقة مع وصلات محكمة الغلق بعناية بالطين لجعلها مقاومة للماء.</p></section>
+<section class="part"><p>يتناقض أسلوب الحياة الرعوي هذا بشكل حاد مع بعض التفسيرات الأكثر غرابة لثقافة شعب سكارا براي. اقترح إيوان ماكي أن سكارا براي قد تكون موطنًا لفئة ثيوقراطية مميزة من الحكماء الذين شاركوا في احتفالات فلكية وسحرية في Ring of Brodgar القريبة وStanding Stones of Stenness. شكك جراهام وآنا ريتشي في هذا التفسير مشيرين إلى عدم وجود دليل أثري على هذا الادعاء، على الرغم من أن "الطريق المنخفض" من العصر الحجري الحديث الذي يمتد من سكارا براي يمر بالقرب من هذين الموقعين وينتهي عند قبر مايشو المغطى بالغرفة. تربط الطرق المنخفضة المواقع الاحتفالية من العصر الحجري الحديث في جميع أنحاء بريطانيا.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Skara_Brae_house_7.jpg/250px-Skara_Brae_house_7.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>View over the settlement, showing covering to house No. 7 and proximity to modern shore line. The glass roof has now been replaced by a turf one, as the humidity and heat caused by the glass roof were hindering preservation. - Wknight94, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Skara_Brae_house_7.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>التعارف والهجر</h2></section>
+<section class="part"><p>في الأصل، يعتقد تشايلد أن المستوطنة تعود إلى حوالي 500 قبل الميلاد. كان هذا التفسير يتعرض لتحدي متزايد بحلول الوقت الذي حسمت فيه الحفريات الجديدة في 1972-1973 هذا السؤال. تشير نتائج الكربون المشع التي تم الحصول عليها من العينات التي تم جمعها خلال هذه الحفريات إلى أن احتلال سكارا براي بدأ حوالي عام 3180 قبل الميلاد مع استمرار الاحتلال لمدة ستمائة عام تقريبًا. حوالي عام 2500 قبل الميلاد، بعد تغير المناخ، حيث أصبح أكثر برودة ورطوبة، ربما تم هجر المستوطنة من قبل سكانها. هناك العديد من النظريات حول سبب مغادرة سكان سكارا براي. التفسيرات الشائعة بشكل خاص تنطوي على عاصفة كبيرة. قام إيفان هادينغهام بدمج الأدلة من الأشياء التي تم العثور عليها مع سيناريو العاصفة لتخيل نهاية دراماتيكية للمستوطنة:</p></section>
+<section class="part"><p>كما كان الحال في بومبي، يبدو أن السكان قد أخذوا على حين غرة وفروا على عجل، لأن العديد من ممتلكاتهم الثمينة، مثل القلائد المصنوعة من أسنان وعظام الحيوانات، أو دبابيس من عاج الفظ، قد تركت وراءهم. تم اكتشاف بقايا مفاصل اللحوم المختارة في بعض الأسرة، ومن المفترض أنها تشكل جزءًا من العشاء الأخير للقرويين. وكانت إحدى النساء في عجلة من أمرها لدرجة أن عقدها انكسر عندما كانت تضغط عبر المدخل الضيق لمنزلها، مما أدى إلى تناثر تيار من الخرز على طول الممر بالخارج أثناء فرارها من الرمال الزاحفة.</p></section>
+<section class="part"><p>آنا ريتشي لا تتفق بشدة مع التفسيرات الكارثية لترك القرية:</p></section>
+<section class="part"><p>هناك أسطورة شائعة مفادها أن القرية قد هجرتها عاصفة شديدة هددت بدفنها في الرمال على الفور، ولكن الحقيقة هي أن دفنها كان تدريجيًا وأنها كانت مهجورة بالفعل - ولا يمكن لأحد أن يعرف السبب.</p></section>
+<section class="part"><p>كان الموقع بعيدًا عن البحر عما هو عليه اليوم، ومن الممكن أن يكون سكارا براي قد تم بناؤه بجوار بحيرة مياه عذبة محمية بالكثبان الرملية. على الرغم من أن المباني المرئية تعطي انطباعًا بأنها كلية عضوية، إلا أن كمية غير معروفة من الهياكل الإضافية ربما تكون قد فقدت بالفعل بسبب التآكل البحري قبل إعادة اكتشاف الموقع. من المعروف أن البقايا غير المغطاة موجودة بجوار النصب التذكاري القديم مباشرةً في المناطق المغطاة حاليًا بالحقول، ويمكن رؤية بقايا أخرى غير مؤكدة تتآكل من حافة الجرف قليلاً إلى الجنوب من المنطقة المغلقة.</p></section>
+<section class="part"><h2>المصنوعات اليدوية</h2></section>
+<section class="part"><p>تم العثور على كرات حجرية منحوتة غامضة في الموقع وبعضها معروض في المتحف. تم العثور على أشياء مماثلة في جميع أنحاء شمال اسكتلندا. تم ربط الزخرفة الحلزونية على بعض هذه "الكرات" من الناحية الأسلوبية بالأشياء الموجودة في وادي بوين في أيرلندا. تم العثور على رموز مماثلة منحوتة في العتبات الحجرية وأعمدة السرير. وقد تعرضت هذه الرموز، التي يشار إليها أحيانًا باسم "الكتابات الرونية"، لترجمات مثيرة للجدل. على سبيل المثال، اقترح المؤلف رودني كاسلدن أن "النقطتين" الموجودتين في الرموز الرأسية والقطرية المتقطعة قد تمثل الفواصل بين الكلمات.</p></section>
+<section class="part"><p>تم تفسير كتل المغرة الحمراء الموجودة هنا وفي مواقع أخرى من العصر الحجري الحديث على أنها دليل على احتمال ممارسة الرسم على الجسد.</p></section>
+<section class="part"><p>كما تم العثور على عقيدات من الهيماتيت ذات أسطح مصقولة؛ تشير الأسطح اللامعة إلى أن العقيدات استخدمت لإنهاء الجلد.</p></section>
+<section class="part"><p>تم اكتشاف أواني فخارية يصل حجمها إلى 30 لترًا في عدد من مساكن سكارا براي.</p></section>
+<section class="part"><p>تم التنقيب عن المصنوعات اليدوية الأخرى في الموقع المصنوعة من عاج الحيوانات والأسماك والطيور وعظام الحوت والحيتان والفظ وأسنان الأوركا، بما في ذلك المثاقب والإبر والسكاكين والخرز والقدوم والمجارف والأوعية الصغيرة، وبشكل ملحوظ، دبابيس عاجية يصل طولها إلى 25 سم (9.8 بوصة). تشبه هذه الدبابيس الأمثلة الموجودة في مقابر الممرات في وادي بوين، وهو دليل آخر يشير إلى وجود صلة بين الثقافتين. كان سكين Skaill الذي يحمل نفس الاسم أداة شائعة الاستخدام في Skara Brae؛ وهي تتكون من رقاقة حجرية كبيرة، ذات حافة حادة تستخدم للقطع، مقطوعة من حصاة من الحجر الرملي. تمت تسمية هذه الأداة من العصر الحجري الحديث على اسم موقع سكارا براي في خليج سكايل في أوركني. تم العثور على سكاكين Skaill في جميع أنحاء أوركني وشتلاند.</p></section>
+<section class="part"><p>وصلت حفريات عام 1972 إلى الطبقات التي ظلت مشبعة بالمياه وحافظت على العناصر التي كان من الممكن تدميرها لولا ذلك. وتشمل هذه خصلة ملتوية من نبات الخلنج، وهي واحدة من الأمثلة القليلة جدًا المعروفة لحبل العصر الحجري الحديث، ومقبض خشبي.</p></section>
+<section class="part"><p>في عام 2016، تم اكتشاف تمثال منحوت من عظم الحوت يُطلق عليه اسم "Skara Brae Buddo" في صندوق في متحف سترومنيس. ويعتقد أن عمرها 5000 سنة، وتحتوي هذه القطعة الأثرية على أربعة ثقوب، في وضع مماثل للعينين والفم والسرة. لم يُعرف التمثال إلا بسبب رسم تخطيطي سجله الأثري جورج بيتري في القرن التاسع عشر.</p></section>
+<section class="part"><h2>مواقع ذات صلة في أوركني</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Skarabrae5.jpg/250px-Skarabrae5.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Skara Brae in the sunshine - Melissa Highton, CC0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Skarabrae5.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Knap of Howar، في جزيرة Orkney التابعة لـ Papa Westray، هي مزرعة من العصر الحجري الحديث محفوظة جيدًا. يعود تاريخه إلى ما بين 3500 قبل الميلاد إلى 3100 قبل الميلاد، وهو مشابه في التصميم لمبنى سكارا براي، ولكن من فترة سابقة، ويُعتقد أنه أقدم مبنى قائم محفوظ في شمال أوروبا.</p></section>
+<section class="part"><p>تقع مستوطنة بارنهاوس بجوار بحيرة هاراي في البر الرئيسي لأوركني، وليست بعيدة عن ستاندنج ستونز أوف ستينيس. أجريت عمليات التنقيب بين عامي 1986 و1991، وكشفت مع مرور الوقت عن القواعد الأساسية لما لا يقل عن 15 منزلاً. تتشابه المنازل مع تلك الموجودة في المرحلة المبكرة من Skara Brae من حيث أنها تحتوي على مدافئ مركزية وأسرة مبنية على الجدران وخزائن حجرية ومصارف داخلية، ولكنها تختلف من حيث أن المنازل تبدو وكأنها قائمة بذاتها. يعود تاريخ الاستيطان إلى حوالي 3000 قبل الميلاد: 52</p></section>
+<section class="part"><p>يوجد موقع مشابه، وإن كان أصغر، في Rinyo في Rousay، Orkney. على نحو غير عادي، لم يتم العثور على مقابر من نوع مايشو في روساي، وعلى الرغم من وجود عدد كبير من حجرات حجرات أوركني-كرومارتي، فقد تم بناؤها من قبل أشخاص من أونيستان.</p></section>
+<section class="part"><p>يوجد أيضًا موقع قيد التنقيب حاليًا في Links of Noltland في Westray والذي يبدو أنه يشبه Skara Brae.</p></section>
+<section class="part"><h2>حالة التراث العالمي</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Skara_Brae_ground_plan_1950.jpg/250px-Skara_Brae_ground_plan_1950.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Site Plan - V. Gordon Childe, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Skara_Brae_ground_plan_1950.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تم إدراج "قلب أوركني من العصر الحجري الحديث" كموقع للتراث العالمي في ديسمبر 1999. بالإضافة إلى سكارا براي، يتضمن الموقع مايشو، وحلقة برودجار، وأحجار ستينيس الدائمة وغيرها من المواقع القريبة. تتم إدارته من قبل هيئة البيئة التاريخية في اسكتلندا، والتي يبدأ "بيان الأهمية" للموقع:</p></section>
+<section class="part"><p>تعلن الآثار الموجودة في قلب أوركني من العصر الحجري الحديث وسكارا براي عن انتصارات الروح الإنسانية في العصور المبكرة والأماكن المعزولة. لقد كانت معاصرة تقريبًا لمصاطب العصر القديم في مصر (الأسرتين الأولى والثانية)، ومعابد الطوب في السومرية، والمدن الأولى لثقافة هارابا في الهند، وقبل قرن أو قرنين من العصر الذهبي للصين. تعتبر هذه المواقع جيدة بشكل غير عادي بالنسبة لتاريخها المبكر، ومع وجود أدلة غنية بشكل ملحوظ، تقف هذه المواقع كرمز واضح لإنجازات الشعوب المبكرة بعيدًا عن المراكز التقليدية للحضارة.</p></section>
+<section class="part"><p>تم إغلاق بعض المناطق والمرافق بسبب جائحة كوفيد-19 العالمي خلال أجزاء من عام 2020 وحتى عام 2021.</p></section>
+<section class="part"><h2>المخاطر الناجمة عن تغير المناخ</h2></section>
+<section class="part"><p>في عام 2019، تم إجراء تقييم للمخاطر لتقييم مدى تعرض الموقع لتغير المناخ. يخلص التقرير الصادر عن هيئة البيئة التاريخية في اسكتلندا ومجلس جزر أوركني وآخرين إلى أن قلب موقع التراث العالمي في العصر الحجري الحديث في أوركني بأكمله، وعلى وجه الخصوص سكارا براي، "معرض بشدة" لتغير المناخ بسبب ارتفاع منسوب سطح البحر وزيادة هطول الأمطار وعوامل أخرى؛ كما أنه يسلط الضوء على خطر احتمال تدمير سكارا براي جزئيًا بسبب عاصفة شديدة بشكل غير عادي.</p></section>
+<section class="part"><h2>روابط خارجية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Mousa_Broch_20080821_02.jpg/120px-Mousa_Broch_20080821_02.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Otter, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Mousa_Broch_20080821_02.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="hierakonpolis">Hierakonpolis</a></div></div></div>
+
+<div class="rate" data-k="skara-brae" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=59.0487,-3.3417" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Skara_Brae" target="_blank" rel="noopener">Wikipedia &mdash; Skara Brae</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Bewahrerderwerte, CC BY-SA 4.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Skara_Brae" target="_blank" rel="noopener">ويكيبيديا &mdash; Skara Brae</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Bewahrerderwerte, CC BY-SA 4.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

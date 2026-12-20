@@ -1,0 +1,291 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Richard Riot" data-title-ar="Richard Riot"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Richard Riot &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/richard-riot"><meta property="og:url" content="https://strange-history.pages.dev/richard-riot"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Richard Riot"><meta property="og:description" content="The riot was named after Maurice Richard, the star ice hockey player for the Montreal Canadiens of the National Hockey League (NHL).">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Great fires" data-ar="الحرائق الكبرى">Great fires</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Great fires" data-ar="الحرائق الكبرى">Great fires</div><h1 data-en="Richard Riot" data-ar="Richard Riot">Richard Riot</h1>
+<p class="hook" data-en="The Richard Riot was a riot on March 17, 1955 (Saint Patrick&#x27;s Day), in Montreal, Quebec, Canada." data-ar="">The Richard Riot was a riot on March 17, 1955 (Saint Patrick&#x27;s Day), in Montreal, Quebec, Canada.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>12 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,762 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Richard Riot was a riot on March 17, 1955 (Saint Patrick&#x27;s Day), in Montreal, Quebec, Canada. The riot was named after Maurice Richard, the star ice hockey player for the Montreal Canadiens of the National Hockey League (NHL). Following a violent altercation on March 13 in which Richard hit a linesman, NHL president Clarence Campbell suspended him for the remainder of the 1954–55 NHL season, including the playoffs. Montreal fans protested that the suspension was too severe; the team&#x27;s largely Francophone fan base claimed the length of the suspension was motivated by Richard&#x27;s French Canadian ethnicity. Outside of Montreal, however, the suspension was seen as justified and, if anything, too short.</p></section>
+<section class="part"><p>On March 17, Campbell appeared at the Montreal Forum for the Canadiens&#x27; first game after Richard&#x27;s suspension. His presence provoked a riot at the Forum that spilled into the streets. The riot caused an estimated $100,000 in property damage, thirty-seven injuries, and 100 arrests. Tensions eased after Richard made a personal plea accepting his punishment and promising to return the following year to help the team win the Stanley Cup. The incident likely cost Richard the 1954–55 scoring title (a feat Richard never achieved in his NHL career) and played a role in the off-season departure of longtime Canadiens head coach Dick Irvin. The dichotomy between Anglo and Francophone fans has been interpreted as a precursor or starting point to the Quiet Revolution.</p></section>
+<section class="part"><h2>Background</h2></section>
+<section class="part"><p>Maurice Richard was the star player for the Montreal Canadiens, and it was common for opponents to provoke him during games. Teams reportedly sent players onto the ice to purposefully annoy him by yelling ethnic slurs, hooking, slashing, and holding him as much as possible. Throughout his career, Richard was fined and suspended several times for retaliatory assaults on players and officials, including a $250 fine for slapping a linesman in the face less than three months before the March 13, 1955 incident. Richard was considered the embodiment of French-Canadians and was a hero during a time when many perceived themselves as second-class citizens. He was revered when he fought the &quot;damn English&quot; during games. In his book, The Rocket: A Cultural History of Maurice Richard, Benoît Melançon compares Richard to Major League Baseball&#x27;s Jackie Robinson by stating that both players represented the possibility for their minority groups to succeed in North America.</p></section>
+<section class="part"><p>During the 1950s, Quebec&#x27;s industries and natural resources were controlled primarily by English Canadians or Americans. French-speaking Quebecers were the lowest-paid ethnic group in Quebec, which resulted in a sense that control rested with the Anglophone minority. Because of this and other factors, there had been growing discontent in the years before the riot. In early 1954, Richard&#x27;s teammate, Bernie Geoffrion, was suspended in a move seen as anti-Francophone. Following the suspension, Richard, who had a weekly column in the Samedi-Dimanche newspaper, called President Campbell a &quot;dictator&quot; in print. The League in turn forced Richard to retract his statement and discontinue his column. In his 1976 biography of Richard, Jean-Marie Pellerin wrote that his humiliation was shared by all Francophone Quebecers, who were sent running once more by the &quot;English boot&quot;. This was reflected in a Montreal newspaper&#x27;s editorial cartoon (pictured), which portrayed Richard as an unruly schoolboy made to write lines by Campbell, shown as the teacher; the cartoon had a deeper meaning as an example of the societal hierarchy that existed between English and French Canadians.</p></section>
+<section class="part"><h2>Incident</h2></section>
+<section class="part"><p>On March 13, 1955, an on-ice episode sparked one of the worst incidents of hockey-related violence in history. On that date in Boston, Richard was part of a violent confrontation in a game between the Canadiens and their rival Boston Bruins. The Bruins&#x27; Hal Laycoe, who had previously played defence for the Canadiens, high-sticked Richard in the head during a Montreal power play. Richard required five stitches to close a cut that resulted from the high-stick. Referee Frank Udvari signaled a delayed penalty, but allowed play to continue because the Canadiens had possession of the puck. When the play ended, Richard skated up to Laycoe, who had dropped his stick and gloves in anticipation of a fight, and struck him in the face and shoulders with his stick. The linesmen attempted to restrain Richard, who repeatedly broke away from them to continue his attack on Laycoe, eventually breaking a stick over his opponent&#x27;s body before linesman Cliff Thompson corralled him. Richard broke loose again and punched Thompson twice in the face, knocking him unconscious. Richard then left the ice with the Canadiens&#x27; trainer. According to Montreal Herald writer Vince Lunny, Richard&#x27;s face resembled a &quot;smashed tomato.&quot; Richard was given a match penalty and an automatic $100 fine, and Laycoe a five-minute major penalty plus a ten-minute misconduct for the high stick.</p></section>
+<section class="part"><p>Boston police attempted to arrest Richard in the dressing room after the game ended, but were turned back by Canadiens players who barred the door, preventing any arrest. Bruins management finally persuaded the officers to leave with a promise that the NHL would handle the issue. Richard was never arrested for the incident. He was instead sent to the hospital by team doctors after complaining of headaches and stomach pains.</p></section>
+<section class="part"><p>The Laycoe incident was Richard&#x27;s second altercation with an official that season, after having slapped a linesman in the face in Toronto the previous December, for which he was fined $250. Upon hearing the referee&#x27;s report, league president Clarence Campbell ordered all parties to appear at a March 16 hearing at his office in Montreal.</p></section>
+<section class="part"><h2>Hearing</h2></section>
+<section class="part"><p>The game&#x27;s on-ice officials, Richard, Laycoe, Montreal assistant general manager Ken Reardon, Boston general manager Lynn Patrick, Montreal coach Dick Irvin, and NHL referee-in-chief Carl Voss attended the March 16 hearing. In his defence, Richard contended that he was dazed and thought Thompson was one of Boston&#x27;s players. He did not deny punching or attacking Laycoe.</p></section>
+<section class="part"><p>After the hearing, Campbell issued a 1200-word statement to the press:</p></section>
+<section class="part"><p>I have no hesitation in coming to the conclusion that the attack on Laycoe was not only deliberate but persisted in the face of all authority and that the referee acted with proper judgment in awarding a match penalty. I am also satisfied that Richard did not strike linesman Thompson as a result of a mistake or accident as suggested … Assistance can also be obtained from an incident that occurred less than three months ago in which the pattern of conduct of Richard was almost identical, including his constant resort to the recovery of his stick to pursue his opponent, as well as flouting the authority of and striking officials. On the previous occasion he was fortunate that teammates and officials were more effective in preventing him from doing injury to anyone and the penalty was more lenient in consequence. At the time he was warned there must be no further incident. The time for probation or leniency is past. Whether this type of conduct is the product of temperamental instability or willful defiance of the authority in the games does not matter. It is a type of conduct which cannot be tolerated by any player—star or otherwise. Richard will be suspended from all games both league and playoff for the balance of the current season.</p></section>
+<section class="part"><p>The suspension was the longest that Campbell issued during his thirty-one year tenure as league president. As there was no union at the time, Richard had no recourse to appeal. In Quebec, the punishment was widely considered to be unjust and unduly severe. Within minutes of the judgment&#x27;s dispensation, the NHL head office (then in Montreal) was deluged with hundreds of calls from enraged fans, many of whom made death threats against Campbell.</p></section>
+<section class="part"><p>However, the general feeling around the league was that the punishment could have been more severe. Detroit Red Wings general manager Jack Adams said that Campbell &quot;could do no less&quot; and &quot;I thought he would be suspended until January 1 of next season.&quot; Red Wings forward Ted Lindsay, whom the league had disciplined earlier the same season for an incident in Toronto in which he attacked a Maple Leafs fan who had been threatening teammate Gordie Howe, expressed the stronger opinion that Richard was lucky not to get a life suspension: &quot;In baseball, football or almost anything else that much would be almost automatic. I say they should have suspended him for life.&quot; Bruins president Walter A. Brown agreed with Adams, saying &quot;That&#x27;s the least they could do&quot;; Bruins player Fleming Mackell said, &quot;If they had thrown the book at Richard in 1947 when he cut Bill Ezinicki and Vic Lynn, it might have stopped him and made him an even greater hockey player because of it.&quot; Interest was high in the hockey world; the Detroit Free Press reported its switchboard was swamped with calls.</p></section>
+<section class="part"><h2>Riot</h2></section>
+<section class="part"><p>Public outrage from Montreal poured in about what residents felt was excessive punishment. Many Québécois regarded the suspension as the English majority further attempting to subjugate the French minority and an attempt to humiliate French Canadians by &quot;excessively punishing their favorite player&quot;. Campbell, who received death threats, stated that he would not back down and announced his intention to attend the Canadiens&#x27; next home game against the Red Wings on March 17, despite advice that he not do so. Hundreds of demonstrators gathered in the Montreal Forum lobby two hours before the game. Attempts to &quot;crash the gate&quot; by these fans without tickets were denied by police. They then began to gather at Cabot Square across from the Forum. The crowd of demonstrators grew to 6,000. Some carried signs that denounced Campbell, and others had signs reading, among other things, &quot;Vive Richard&quot; (Long live Richard), &quot;No Richard, no Cup&quot;, and &quot;Our national sport destroyed&quot;. The crowd, originally described as &quot;jovial&quot;, turned &quot;surly&quot; after police intervened at the ticket gate. After the mood turned foul, some members of the crowd began smashing windows and throwing ice chunks at passing streetcars.</p></section>
+<section class="part"><p>The game against Detroit was a battle for first place, but the suspension unsettled the Canadiens. Goaltender Jacques Plante later recalled that the game seemed secondary, and players and officials were &quot;casting worried glances at the sullen crowd&quot;. Likewise, Dick Irvin said later, &quot;The people didn&#x27;t care if we got licked 100–1 that night.&quot;</p></section>
+<section class="part"><p>Midway through the first period, with Montreal already down 2–0, Campbell arrived with three secretaries from his office (one of whom he would later marry). The 15,000 spectators immediately started booing Campbell. Some fans began pelting him and his group with eggs, vegetables, and various debris for six straight minutes. At the end of the first period, Detroit had taken a 4–1 lead, and the barrage began again. Despite police and ushers&#x27; attempts to keep fans away from Campbell, one fan, pretending to be a friend of Campbell&#x27;s, managed to elude security. As he approached, the fan extended his hand as if to shake Campbell&#x27;s. When Campbell reached out to shake his hand, the fan slapped him. As Campbell reeled from the attack, the fan reached back and delivered a punch. Police dragged the attacker away while he attempted to kick the NHL president. Shortly after the fan attack, a tear gas bomb was set off inside the Forum, not far from Campbell&#x27;s seat. Montreal Fire Chief Armand Pare mandated that the game be suspended for &quot;the protection of the fans&quot;, and the Forum was evacuated. Following the evacuation, Campbell took refuge in the Forum clinic, where he met with Canadiens general manager Frank Selke. The two wrote a note to Adams declaring the Red Wings the winner of the game due to the Forum&#x27;s ordered closure.</p></section>
+<section class="part"><p>The departing crowd joined the demonstrators, and a riot ensued outside the Forum. Rioters were heard chanting &quot;À bas Campbell&quot; (Down with Campbell) and &quot;Vive Richard&quot; while they smashed windows, attacked bystanders, ignited newsstands, and overturned cars. More than fifty stores within a fifteen-block radius of the Forum were looted and vandalized. Twelve police officers and twenty-five civilians were injured. The riot continued well into the night, eventually ending at three A.M., and it left Montreal&#x27;s Saint Catherine Street in shambles. Police estimated between forty-one and 100 individuals were arrested. Damage was estimated to be $100,000 ($1,164,539 in 2025 dollars) to the neighborhood and the Forum itself. One jewelry store alone estimated its losses at $7,000 ($81,518 in 2025 dollars).</p></section>
+<section class="part"><p>Adams blamed Montreal officials after the game: &quot;If they hadn&#x27;t pampered Maurice Richard, built him up as a hero until he felt he was bigger than hockey itself, this wouldn&#x27;t have happened.&quot;</p></section>
+<section class="part"><p>The incident was national news in Canada. Reporters lined up to see both Campbell and Richard on March 18. Richard was reluctant to make a statement, fearing it could start another riot, but he eventually gave the following statement, both in French and English, over television to a national audience:</p></section>
+<section class="part"><p>Because I always try so hard to win and had my troubles in Boston, I was suspended. At playoff time it hurts not be in the game with the boys. However, I want to do what is good for the people of Montreal and the team. So that no further harm will be done, I would like to ask everyone to get behind the team and to help the boys win from the New York Rangers and Detroit. I will take my punishment and come back next year to help the club and the younger players to win the Cup.</p></section>
+<section class="part"><p>Campbell was unapologetic. He said that he considered it his duty as president to attend the game. Montreal mayor Jean Drapeau was livid at Campbell for attending, and he laid the blame for the riot on Campbell. A Montreal city councilor wanted Campbell arrested for inciting the riot. Years later, Canadiens player Jean Béliveau stated that, although he disagreed with Campbell&#x27;s decision to attend the game, as well as feeling Campbell might have been using his appearance to make a statement, he concluded that Campbell may have felt that if he did not attend he could appear to be hiding. He also noted that Campbell&#x27;s absence might not have made much of a difference.</p></section>
+<section class="part"><h2>Aftermath</h2></section>
+<section class="part"><p>The suspension came when Richard was leading the NHL in scoring and the Canadiens were battling Detroit for first place. Richard&#x27;s suspension also cost him the 1954–55 scoring title, the closest he ever came to winning it. When Richard&#x27;s teammate Bernie Geoffrion surpassed Richard in scoring by one point on the last day of the regular season, the Canadiens&#x27; fans booed him.</p></section>
+<section class="part"><p>The points from the forfeiture provided Detroit with the margin it needed to win first place overall and be guaranteed home-ice advantage throughout the Stanley Cup playoffs. That season, the Canadiens lost the 1955 Stanley Cup Final to Detroit in seven games, with the home team winning all seven games of a final for the first time. Montreal won the next five consecutive Stanley Cups, a record that still stands. Richard retired in 1960 after the Canadiens&#x27; fifth consecutive Stanley Cup.</p></section>
+<section class="part"><p>The episode was a prelude to the off-season departure of coach Dick Irvin. Selke felt Irvin had riled Richard, thereby contributing to his &quot;periodic eruptions&quot;. Selke offered Irvin a job for life with the Canadiens, as long as it was in a non-coaching capacity. Irvin refused Selke&#x27;s offer and moved on to coach the Chicago Black Hawks, where he had begun his coaching career in 1930–31. He was replaced by former Canadiens player Toe Blake. Irvin coached only one more season before succumbing to bone cancer.</p></section>
+<section class="part"><h2>Historical interpretation</h2></section>
+<section class="part"><p>The Richard Riot has taken on a significance greater than a mere sports riot in the decades since it happened. The sight of French Quebecers rioting over the perceived slight to a Quebec cultural icon like Richard led many commentators to say it was a significant factor in Quebec&#x27;s Quiet Revolution of the 1960s.body:not(.skin-timeless):not(.skin-minerva).id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) Furthermore, the cause of the riot has been suggested not to be as a result of the severity of the suspension; what mattered was that the NHL&#x27;s anglophone president had suspended a Québécois player. French Canadians saw themselves as inherently disadvantaged within Canada and North America as a whole. Richard was seen as a hero by French Canadians, and almost a sort of a &quot;revenge&quot; against the anglophone establishment. The riot was a clear sign of rising ethnic tensions in Quebec. In an article published four days after the riot, journalist André Laurendeau was the first to suggest the riot was a sign of growing nationalism in Quebec. Entitled &quot;On a tué mon frère Richard&quot; (My brother Richard has been killed), Laurendeau suggested the riot &quot;betrayed what lay behind the apparent indifference and long-held passiveness of French Canadians&quot;.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>كانت أعمال الشغب ريتشارد أعمال شغب وقعت في 17 مارس 1955 (عيد القديس باتريك)، في مونتريال، كيبيك، كندا. تم تسمية أعمال الشغب على اسم موريس ريتشارد، نجم هوكي الجليد لاعب فريق مونتريال كنديانز من دوري الهوكي الوطني (NHL). بعد مشاجرة عنيفة في 13 مارس حيث ضرب ريتشارد مساعد الحكم، قام رئيس NHL كلارنس كامبل بإيقافه عن العمل لما تبقى من موسم 1954–55 NHL، بما في ذلك التصفيات. واحتج مشجعو مونتريال على أن التعليق كان شديدا للغاية. ادعت قاعدة جماهير الفريق الناطقة بالفرنسية إلى حد كبير أن طول فترة التعليق كانت مدفوعة بعرق ريتشارد الكندي الفرنسي. ومع ذلك، خارج مونتريال، كان يُنظر إلى التعليق على أنه مبرر، وإذا كان هناك أي شيء، فهو قصير جدًا.</p></section>
+<section class="part"><p>في 17 مارس، ظهر كامبل في منتدى مونتريال في أول مباراة للكنديين بعد إيقاف ريتشارد. وأثار وجوده أعمال شغب في المنتدى امتدت إلى الشوارع. تسببت أعمال الشغب في أضرار في الممتلكات تقدر بنحو 100000 دولار وإصابة سبعة وثلاثين شخصًا واعتقال 100 شخص. خفت حدة التوترات بعد أن قدم ريتشارد نداءً شخصيًا بقبول عقوبته ووعد بالعودة في العام التالي لمساعدة الفريق على الفوز بكأس ستانلي. من المحتمل أن الحادث كلف ريتشارد لقب التهديف في موسم 1954–55 (وهو إنجاز لم يحققه ريتشارد مطلقًا في مسيرته في دوري الهوكي الوطني) ولعب دورًا في رحيل مدرب كنديانز منذ فترة طويلة ديك إيرفين خارج الموسم. تم تفسير الانقسام بين المشجعين الأنجلو والفرانكفونيين على أنه مقدمة أو نقطة انطلاق للثورة الهادئة.</p></section>
+<section class="part"><h2>الخلفية</h2></section>
+<section class="part"><p>كان موريس ريتشارد هو نجم فريق مونتريال كنديانز، وكان من الشائع أن يستفزه الخصوم أثناء المباريات. وبحسب ما ورد أرسلت الفرق اللاعبين إلى الجليد لإزعاجه عمداً من خلال الصراخ بالشتائم العرقية والربط والقطع والإمساك به قدر الإمكان. طوال حياته المهنية، تم تغريم ريتشارد وإيقافه عدة مرات بسبب الاعتداءات الانتقامية على اللاعبين والمسؤولين، بما في ذلك غرامة قدرها 250 دولارًا لصفعه مساعد الحكم على وجهه قبل أقل من ثلاثة أشهر من حادثة 13 مارس 1955. كان ريتشارد يعتبر تجسيدًا للكنديين الفرنسيين وكان بطلاً في وقت كان فيه الكثيرون يعتبرون أنفسهم مواطنين من الدرجة الثانية. لقد كان موقرًا عندما حارب "الإنجليز اللعينين" أثناء المباريات. في كتابه الصاروخ: تاريخ ثقافي لموريس ريتشارد، يقارن بينوا ميلانسون ريتشارد بجاكي روبنسون من دوري البيسبول الرئيسي بالقول إن كلا اللاعبين يمثلان إمكانية نجاح مجموعات الأقليات في أمريكا الشمالية.</p></section>
+<section class="part"><p>خلال الخمسينيات من القرن العشرين، كانت الصناعات والموارد الطبيعية في كيبيك تخضع في المقام الأول لسيطرة الكنديين الإنجليز أو الأمريكيين. كان سكان كيبيك الناطقون بالفرنسية هم المجموعة العرقية الأقل أجرا في كيبيك، مما أدى إلى شعور بأن السيطرة تقع على عاتق الأقلية الناطقة باللغة الإنجليزية. وبسبب هذا وعوامل أخرى، كان هناك استياء متزايد في السنوات التي سبقت أعمال الشغب. في أوائل عام 1954، تم إيقاف زميل ريتشارد في الفريق، بيرني جيفريون، في خطوة اعتبرت مناهضة للفرانكفونية. بعد التعليق، وصف ريتشارد، الذي كان يكتب عمودًا أسبوعيًا في صحيفة ساميدي ديمانش، الرئيس كامبل في المطبوعات بأنه "ديكتاتور". وأجبرت الرابطة بدورها ريتشارد على التراجع عن بيانه ووقف عموده. في سيرته الذاتية لريتشارد عام 1976، كتب جان ماري بيليرين أن جميع سكان كيبيك الناطقين بالفرنسية شاركوا في إذلاله، الذين تم إرسالهم للركض مرة أخرى بواسطة "الحذاء الإنجليزي". وقد انعكس هذا في الرسم الكاريكاتوري الافتتاحي لإحدى صحف مونتريال (في الصورة)، والذي صور ريتشارد على أنه تلميذ جامح أجبر على كتابة سطور بواسطة كامبل، الذي يظهر على أنه المعلم؛ كان للكارتون معنى أعمق كمثال على التسلسل الهرمي المجتمعي الموجود بين الكنديين الإنجليز والفرنسيين.</p></section>
+<section class="part"><h2>حادثة</h2></section>
+<section class="part"><p>في 13 مارس 1955، أثارت حادثة على الجليد واحدة من أسوأ حوادث العنف المرتبطة بالهوكي في التاريخ. في ذلك التاريخ في بوسطن، كان ريتشارد جزءًا من مواجهة عنيفة في مباراة بين الكنديين ومنافسهم بوسطن بروينز. قام فريق Bruins 'Hal Laycoe، الذي لعب سابقًا في الدفاع عن الكنديين، بضرب ريتشارد عاليًا في رأسه أثناء لعب القوة في مونتريال. احتاج ريتشارد إلى خمس غرز لإغلاق الجرح الناتج عن العصا العالية. أشار الحكم فرانك أودفاري إلى ركلة جزاء متأخرة، لكنه سمح بمواصلة اللعب لأن الكنديين استحوذوا على كرة الصولجان. عندما انتهت المسرحية، تزلج ريتشارد إلى Laycoe، الذي أسقط عصاه وقفازاته تحسبًا للقتال، وضربه في وجهه وكتفيه بعصاه. حاول رجال الحكم كبح جماح ريتشارد، الذي انفصل عنهم مرارًا وتكرارًا لمواصلة هجومه على Laycoe، وفي النهاية كسر عصا على جسد خصمه قبل أن يحاصره مساعد الحكم كليف طومسون. انفصل ريتشارد مرة أخرى ولكم طومسون مرتين في وجهه، مما أدى إلى فقدانه الوعي. ثم غادر ريتشارد الجليد مع مدرب الكنديين. بحسب مونتريال هيرالد الكاتب فينس لوني، وجه ريتشارد يشبه "الطماطم المهروسة". تم منح ريتشارد عقوبة المباراة وغرامة تلقائية قدرها 100 دولار، وعقوبة Laycoe لمدة خمس دقائق بالإضافة إلى سوء السلوك لمدة عشر دقائق للعصا العالية.</p></section>
+<section class="part"><p>حاولت شرطة بوسطن إلقاء القبض على ريتشارد في غرفة تبديل الملابس بعد انتهاء المباراة، لكن لاعبي الكنديين ردوا عليهم وأغلقوا الباب ومنعوا أي اعتقال. أخيرًا أقنعت إدارة Bruins الضباط بالمغادرة مع وعد بأن NHL سيتعامل مع المشكلة. ولم يتم القبض على ريتشارد قط بسبب الحادث. وبدلاً من ذلك، أرسله أطباء الفريق إلى المستشفى بعد أن اشتكى من الصداع وآلام في المعدة.</p></section>
+<section class="part"><p>كانت حادثة Laycoe هي المشاجرة الثانية لريتشارد مع أحد المسؤولين في ذلك الموسم، بعد أن صفع مساعد الحكم على وجهه في تورونتو في ديسمبر الماضي، وتم تغريمه 250 دولارًا بسببها. عند سماع تقرير الحكم، أمر رئيس الدوري كلارنس كامبل جميع الأطراف بالحضور في جلسة استماع يوم 16 مارس في مكتبه في مونتريال.</p></section>
+<section class="part"><h2>السمع</h2></section>
+<section class="part"><p>مسؤولو اللعبة على الجليد، ريتشارد ولايكو، ومساعد المدير العام لمونتريال كين ريردون، والمدير العام لبوسطن لين باتريك، ومدرب مونتريال ديك إيرفين، ورئيس حكم NHL كارل فوس حضروا جلسة الاستماع يوم 16 مارس. في دفاعه، أكد ريتشارد أنه كان في حالة ذهول ويعتقد أن طومسون كان أحد لاعبي بوسطن. ولم ينكر لكم Laycoe أو مهاجمته.</p></section>
+<section class="part"><p>بعد جلسة الاستماع، أصدر كامبل بيانًا مكونًا من 1200 كلمة للصحافة:</p></section>
+<section class="part"><p>ليس لدي أي تردد في التوصل إلى استنتاج مفاده أن الهجوم على لايكو لم يكن متعمدًا فحسب، بل استمر في مواجهة كل السلطات وأن الحكم تصرف بحكم مناسب في منح ركلة جزاء في المباراة. أنا مقتنع أيضًا بأن ريتشارد لم يضرب مساعد الحكم طومسون نتيجة خطأ أو حادث كما هو مقترح... ويمكن أيضًا الحصول على المساعدة من حادثة وقعت قبل أقل من ثلاثة أشهر كان فيها نمط سلوك ريتشارد متطابقًا تقريبًا، بما في ذلك لجوئه المستمر إلى استعادة عصاه لملاحقة خصمه، فضلاً عن الاستهزاء بسلطة المسؤولين وضربهم. في المرة السابقة كان محظوظًا لأن زملائه والمسؤولين كانوا أكثر فعالية في منعه من إلحاق الأذى بأي شخص وكانت العقوبة أكثر تساهلاً نتيجة لذلك. في الوقت الذي تم تحذيره فيه، يجب ألا يكون هناك أي حادث آخر. لقد انتهى وقت المراقبة أو التساهل. ولا يهم ما إذا كان هذا النوع من السلوك نتيجة لعدم الاستقرار المزاجي أو التحدي المتعمد للسلطة في الألعاب. إنه نوع من السلوك لا يمكن أن يتحمله أي لاعب سواء كان نجمًا أو غير ذلك. سيتم إيقاف ريتشارد عن جميع المباريات في الدوري والبلاي أوف حتى نهاية الموسم الحالي.</p></section>
+<section class="part"><p>كان التعليق هو الأطول الذي أصدره كامبل خلال فترة عمله التي استمرت 31 عامًا كرئيس للدوري. نظرًا لعدم وجود نقابة في ذلك الوقت، لم يكن لدى ريتشارد حق الاستئناف. وفي كيبيك، اعتبرت العقوبة على نطاق واسع غير عادلة وقاسية بشكل غير مبرر. في غضون دقائق من صدور الحكم، تلقى المكتب الرئيسي لـ NHL (ثم في مونتريال) مئات المكالمات من المشجعين الغاضبين، الذين وجه العديد منهم تهديدات بالقتل ضد كامبل.</p></section>
+<section class="part"><p>ومع ذلك، كان الشعور العام في الدوري هو أن العقوبة كان من الممكن أن تكون أشد. قال المدير العام لديترويت ريد وينغز جاك آدامز إن كامبل "لا يمكنه فعل أقل من ذلك" و"اعتقدت أنه سيتم إيقافه حتى الأول من يناير من الموسم المقبل". أعرب تيد ليندسي، مهاجم فريق ريد وينجز، الذي قام الدوري بتأديبه في وقت سابق من نفس الموسم بسبب حادثة وقعت في تورونتو حيث هاجم أحد مشجعي فريق مابل ليفز الذي كان يهدد زميله في الفريق جوردي هاو، عن رأي أقوى بأن ريتشارد كان محظوظًا لأنه لم يحصل على تعليق مدى الحياة: "في لعبة البيسبول أو كرة القدم أو أي شيء آخر تقريبًا، سيكون هذا الأمر تلقائيًا تقريبًا. أقول إنه كان ينبغي عليهم إيقافه مدى الحياة". واتفق رئيس بروينز والتر أ.براون مع آدامز قائلاً: "هذا أقل ما يمكنهم فعله". قال لاعب Bruins Fleming Mackell، "إذا ألقوا الكتاب على ريتشارد في عام 1947 عندما قطع بيل إيزينيكي وفيك لين، فربما أوقفه ذلك وجعله لاعب هوكي أعظم بسبب ذلك." كان الاهتمام كبيرًا بعالم الهوكي. ذكرت صحيفة ديترويت فري برس أن لوحة المفاتيح الخاصة بها كانت مليئة بالمكالمات.</p></section>
+<section class="part"><h2>مكافحة الشغب</h2></section>
+<section class="part"><p>تدفق الغضب العام في مونتريال بشأن ما شعر به السكان أنه عقاب مفرط. اعتبر العديد من سكان كيبيك أن التعليق هو محاولة الأغلبية الإنجليزية لإخضاع الأقلية الفرنسية ومحاولة إذلال الكنديين الفرنسيين من خلال "معاقبة لاعبهم المفضل بشكل مفرط". صرح كامبل، الذي تلقى تهديدات بالقتل، أنه لن يتراجع وأعلن عن نيته حضور المباراة القادمة للكنديين على أرضه ضد فريق Red Wings في 17 مارس، على الرغم من النصيحة بعدم القيام بذلك. وتجمع مئات المتظاهرين في ردهة منتدى مونتريال قبل ساعتين من المباراة. ورفضت الشرطة محاولات "تحطيم البوابة" من قبل هؤلاء المشجعين بدون تذاكر. ثم بدأوا بالتجمع في ساحة كابوت مقابل المنتدى. وزاد عدد المتظاهرين إلى 6000. وحمل البعض لافتات تدين كامبل، بينما حمل آخرون لافتات كتب عليها، من بين أمور أخرى، "يحيا ريتشارد"، و"لا ريتشارد، لا كأس"، و"رياضتنا الوطنية دمرت". وتحول الحشد، الذي وُصِف في الأصل بأنه "مرح"، إلى "عابس" بعد تدخل الشرطة عند بوابة التذاكر. وبعد أن ساءت الحالة المزاجية، بدأ بعض أفراد الحشد في تحطيم النوافذ وإلقاء قطع من الجليد على عربات الترام المارة.</p></section>
+<section class="part"><p>كانت المباراة ضد ديترويت بمثابة معركة على المركز الأول، لكن الإيقاف أزعج الكنديين. وأشار حارس المرمى جاك بلانت لاحقًا إلى أن المباراة بدت ثانوية، وكان اللاعبون والمسؤولون "يلقون نظرات قلقة على الجمهور المتجهم". وبالمثل، قال ديك إيرفين لاحقًا: "لم يهتم الناس إذا تم لعقنا 100-1 في تلك الليلة."</p></section>
+<section class="part"><p>في منتصف الفترة الأولى، مع انخفاض مونتريال بالفعل 2-0، وصل كامبل مع ثلاثة أمناء من مكتبه (سيتزوج أحدهم لاحقًا). بدأ 15000 متفرج على الفور في إطلاق صيحات الاستهجان على كامبل. بدأ بعض المعجبين برشقه ومجموعته بالبيض والخضروات ومختلف الحطام لمدة ست دقائق متتالية. في نهاية الفترة الأولى، تقدمت ديترويت بنتيجة 4-1، وبدأ القصف مرة أخرى. على الرغم من محاولات الشرطة والمرشدين إبعاد المشجعين عن كامبل، تمكن أحد المعجبين، الذي تظاهر بأنه صديق لكامبل، من الإفلات من الأمن. وعندما اقترب، مد المشجع يده كما لو كان يصافح كامبل. وعندما مد كامبل يده ليصافحه، صفعه المشجع. وبينما كان كامبل يترنح من الهجوم، عاد المشجع إلى الخلف وسدد لكمة. قامت الشرطة بسحب المهاجم بعيدًا أثناء محاولته ركل رئيس NHL. بعد وقت قصير من هجوم المعجبين، انفجرت قنبلة غاز مسيل للدموع داخل المنتدى، وليس بعيدًا عن مقعد كامبل. أمر رئيس إطفاء مونتريال أرماند باري بتعليق المباراة "لحماية الجماهير" وتم إخلاء المنتدى. بعد الإخلاء، لجأ كامبل إلى عيادة المنتدى، حيث التقى بالمدير العام لشركة كنديانز فرانك سيلك. كتب الاثنان مذكرة إلى آدامز يعلنان فيها فوز فريق Red Wings باللعبة بسبب الإغلاق الذي أمر به المنتدى.</p></section>
+<section class="part"><p>وانضم الحشد المغادر إلى المتظاهرين، ووقعت أعمال شغب خارج المنتدى. وسُمع مثيرو الشغب وهم يهتفون "À bas Campbell" (يسقط كامبل) و "Vive Richard" أثناء قيامهم بتحطيم النوافذ ومهاجمة المارة وإشعال أكشاك الصحف وقلب السيارات. تم نهب وتخريب أكثر من خمسين متجرًا داخل دائرة نصف قطرها خمسة عشر مبنى من المنتدى. وأصيب اثنا عشر ضابط شرطة وخمسة وعشرون مدنيا. استمرت أعمال الشغب حتى الليل، وانتهت في النهاية في الساعة الثالثة صباحًا، وتركت شارع سانت كاترين في مونتريال في حالة من الفوضى. وقدرت الشرطة أنه تم القبض على ما بين 41 و100 شخص. قدرت الأضرار بمبلغ 100000 دولار (1164539 دولارًا بدولارات 2025) للحي والمنتدى نفسه. وقدر أحد متاجر المجوهرات وحده خسائره بمبلغ 7000 دولار (81518 دولارًا في عام 2025).</p></section>
+<section class="part"><p>ألقى آدامز باللوم على مسؤولي مونتريال بعد المباراة: "لو لم يدللوا موريس ريتشارد، وجعلوه بطلاً حتى شعر أنه أكبر من الهوكي نفسه، لما حدث هذا".</p></section>
+<section class="part"><p>كان الحادث بمثابة خبر وطني في كندا. اصطف المراسلون لرؤية كامبل وريتشارد في 18 مارس. كان ريتشارد مترددًا في الإدلاء ببيان، خوفًا من أن يؤدي ذلك إلى بدء أعمال شغب أخرى، لكنه في النهاية أدلى بالبيان التالي، باللغتين الفرنسية والإنجليزية، عبر التلفزيون للجمهور الوطني:</p></section>
+<section class="part"><p>لأنني دائمًا ما أحاول جاهداً الفوز وواجهت مشاكلي في بوسطن، تم إيقافي. في وقت التصفيات، من المؤلم ألا تكون في المباراة مع الأولاد. ومع ذلك، أريد أن أفعل ما هو جيد لشعب مونتريال والفريق. وحتى لا يحدث المزيد من الضرر، أود أن أطلب من الجميع الوقوف خلف الفريق ومساعدة الأولاد على الفوز على نيويورك رينجرز وديترويت. سأتحمل عقوبتي وأعود العام المقبل لمساعدة النادي واللاعبين الشباب على الفوز بالكأس.</p></section>
+<section class="part"><p>وكان كامبل غير اعتذاري. وقال إنه يعتبر أن من واجبه كرئيس حضور المباراة. كان عمدة مونتريال جان درابو غاضبًا من كامبل لحضوره، وألقى باللوم في أعمال الشغب على كامبل. أراد عضو مجلس مدينة مونتريال القبض على كامبل بتهمة التحريض على أعمال الشغب. بعد سنوات، صرح لاعب كنديانز جان بيليفو أنه على الرغم من عدم موافقته على قرار كامبل بحضور المباراة، بالإضافة إلى شعوره بأن كامبل ربما كان يستخدم مظهره للإدلاء ببيان، فقد خلص إلى أن كامبل ربما شعر أنه إذا لم يحضر فقد يبدو أنه مختبئ. وأشار أيضًا إلى أن غياب كامبل ربما لم يحدث فرقًا كبيرًا.</p></section>
+<section class="part"><h2>العواقب</h2></section>
+<section class="part"><p>جاء التعليق عندما كان ريتشارد يقود NHL في التهديف وكان الكنديون يقاتلون ديترويت على المركز الأول. كما كلفه إيقاف ريتشارد لقب التهديف في موسم 1954–55، وهو أقرب لقب حققه على الإطلاق. عندما تجاوز زميل ريتشارد بيرني جيفريون ريتشارد في التسجيل بنقطة واحدة في اليوم الأخير من الموسم العادي، أطلق مشجعو الكنديون صيحات الاستهجان عليه.</p></section>
+<section class="part"><p>أعطت النقاط من المصادرة ديترويت الهامش الذي تحتاجه للفوز بالمركز الأول بشكل عام وتضمن ميزة الجليد على أرضها طوال تصفيات كأس ستانلي. في ذلك الموسم، خسر الكنديون نهائي كأس ستانلي عام 1955 أمام ديترويت في سبع مباريات، حيث فاز الفريق المضيف بجميع المباريات السبع للنهائي للمرة الأولى. فازت مونتريال بكأس ستانلي الخمس التالية على التوالي، وهو رقم قياسي لا يزال قائما. تقاعد ريتشارد في عام 1960 بعد كأس ستانلي للمرة الخامسة على التوالي للكنديين.</p></section>
+<section class="part"><p>كانت هذه الحلقة مقدمة لرحيل المدرب ديك إيرفين خارج الموسم. شعر سيلك أن إيرفين أثار حفيظة ريتشارد، مما ساهم في "ثوراته الدورية". عرض سيلك على إيرفين وظيفة مدى الحياة مع الكنديين، طالما أنها كانت في منصب غير تدريبي. رفض إيرفين عرض سيلك وانتقل لتدريب فريق شيكاغو بلاك هوكس، حيث بدأ مسيرته التدريبية في 1930–31. تم استبداله بلاعب كنديانز السابق تو بليك. درب إيرفين موسمًا واحدًا فقط قبل أن يستسلم لسرطان العظام.</p></section>
+<section class="part"><h2>التفسير التاريخي</h2></section>
+<section class="part"><p>لقد اكتسبت أعمال الشغب ريتشارد أهمية أكبر من مجرد أعمال شغب رياضية في العقود التي تلت حدوثها. أدى مشهد سكان كيبيك الفرنسيين وهم يقومون بأعمال شغب بسبب الاستخفاف الملحوظ بأيقونة ثقافية في كيبيك مثل ريتشارد بالعديد من المعلقين إلى القول بأن ذلك كان عاملاً مهمًا في ثورة كيبيك الهادئة في الستينيات. من شدة التعليق. ما يهم هو أن رئيس NHL الناطق باللغة الإنجليزية قد أوقف لاعبًا من كيبيك. رأى الكنديون الفرنسيون أنفسهم محرومين بطبيعتهم داخل كندا وأمريكا الشمالية ككل. كان الكنديون الفرنسيون ينظرون إلى ريتشارد على أنه بطل، وكان بمثابة نوع من "الانتقام" من المؤسسة الناطقة باللغة الإنجليزية. وكانت أعمال الشغب علامة واضحة على تصاعد التوترات العرقية في كيبيك. في مقال نشر بعد أربعة أيام من أعمال الشغب، كان الصحفي أندريه لوريندو أول من أشار إلى أن أعمال الشغب كانت علامة على تنامي النزعة القومية في كيبيك. بعنوان "On a tué mon frère Richard" (قُتل أخي ريتشارد)، اقترح لوريندو أن أعمال الشغب "خيانة ما يكمن وراء اللامبالاة الواضحة والسلبية التي طال أمدها للكنديين الفرنسيين".</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="ash-wednesday-bushfires">Ash Wednesday bushfires</a></div></div></div>
+
+<div class="rate" data-k="richard-riot" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Richard_Riot" target="_blank" rel="noopener">Wikipedia &mdash; Richard Riot</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Richard_Riot" target="_blank" rel="noopener">ويكيبيديا &mdash; Richard Riot</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

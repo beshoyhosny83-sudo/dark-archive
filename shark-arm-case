@@ -1,0 +1,289 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Shark Arm case" data-title-ar="Shark Arm case"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shark Arm case &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/shark-arm-case"><meta property="og:url" content="https://strange-history.pages.dev/shark-arm-case"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Shark Arm case"><meta property="og:description" content="Port Hacking and Gunnamatta Bay were searched by the Navy and the Air Force, but the rest of Smith&#x27;s body was never found.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Unsolved murders" data-ar="جرائم قتل غامضة">Unsolved murders</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Unsolved murders" data-ar="جرائم قتل غامضة">Unsolved murders</div><h1 data-en="Shark Arm case" data-ar="Shark Arm case">Shark Arm case</h1>
+<p class="hook" data-en="The Shark Arm case was a series of incidents that began in Sydney, Australia, on 25 April 1935 when a human arm was regurgitated by a captive 3.5-metre tiger shark, resulting subsequently in a murder investigation…" data-ar="">The Shark Arm case was a series of incidents that began in Sydney, Australia, on 25 April 1935 when a human arm was regurgitated by a captive 3.5-metre tiger shark, resulting subsequently in a murder investigation…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 3/5</span><span>6 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,325 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Shark Arm case was a series of incidents that began in Sydney, Australia, on 25 April 1935 when a human arm was regurgitated by a captive 3.5-metre tiger shark, resulting subsequently in a murder investigation and trial.</p></section>
+<section class="part"><h2>Discovery of the arm</h2></section>
+<section class="part"><p>During mid-April, a tiger shark was caught 3 km (1.9 mi) from Coogee Beach and transferred to the Coogee Aquarium Baths, where it was displayed publicly. Within a week, it became ill and vomited in front of a small crowd, leaving the left hand and forearm of a man bearing a distinctive tattoo floating in the pool. Before it was captured, the tiger shark had devoured a smaller shark. It was this smaller shark that had originally swallowed the human arm.</p></section>
+<section class="part"><h2>Investigation</h2></section>
+<section class="part"><p>After a description of the tattoo was published in the Sydney Truth, Edwin Smith came forward to identify the arm as belonging to his brother, James &quot;Jimmy&quot; Smith (born in England in 1890), a former boxer and suburban billiard saloon keeper who had been missing since 7 April 1935. Fingerprints confirmed the match. Smith was also a police informer. Examination revealed that the limb had been severed with a knife, which resulted in a murder investigation. Three days later, the aquarium owners killed the shark and gutted it, hampering the initial police investigation.</p></section>
+<section class="part"><p>Early inquiries correctly implicated a Sydney businessman named Reginald William Lloyd Holmes (1892–1935). Holmes was a fraudster and smuggler who also managed a successful family boat-building business at Lavender Bay. Holmes had employed Smith several times to work insurance scams, including one in 1934 in which an over-insured pleasure cruiser named Pathfinder was sunk near Terrigal. Soon afterwards, the pair began criminal activity with Patrick Francis Brady (1889–1965), an ex-serviceman and convicted forger. With specimen signatures from Holmes&#x27; friends and clients provided by the boat-builder, Brady would forge cheques for small amounts against their bank accounts that he and Smith then cashed. Police were later able to establish that Smith had been blackmailing Holmes.</p></section>
+<section class="part"><p>Smith was last seen drinking and playing cards with Patrick Francis Brady at the Cecil Hotel in the southern Sydney suburb of Cronulla on 7 April 1935 after telling his wife he was going fishing. Brady had rented a small cottage in Taloombi Street, Cronulla at the time Smith went missing. Police alleged that Smith was murdered at this cottage. Port Hacking and Gunnamatta Bay were searched by the Navy and the Air Force, but the rest of Smith&#x27;s body was never found. This caused problems for the prosecution when Brady was eventually brought to trial.</p></section>
+<section class="part"><p>Brady was arrested on 16 May and charged with the murder of Smith. A taxicab driver testified that he had taken Brady from Cronulla to Holmes&#x27; address at 3 Bay View Street, McMahons Point on the day Smith had gone missing, and that &quot;he was dishevelled, he had a hand in a pocket and wouldn&#x27;t take it out. it was clear that [he] was frightened.&quot;</p></section>
+<section class="part"><p>Initially, Holmes denied any association with Brady but four days later, on 20 May 1935, the businessman went into his boatshed and attempted suicide by shooting himself in the head with a.32 calibre pistol. However, the bullet instead flattened against the bone of his forehead and he was merely stunned. Revived after falling into the water, he crawled into his speedboat and led two police launches on a chase around Sydney Harbour for approximately four hours until he was finally caught and taken to hospital.</p></section>
+<section class="part"><h2>Second murder</h2></section>
+<section class="part"><p>In early June 1935, Holmes decided to cooperate with the police in investigating the murder of Smith. He told Detective Sergeant Frank Matthews that Brady had killed Smith, dismembered his body and stowed it into a trunk that he had then thrown into Gunnamatta Bay. He then claimed Brady had come to his home, showed him the severed arm and threatened Holmes with murder if he did not receive £500 immediately. Holmes also admitted that after Brady had left his home, he travelled to the Sydney coastal suburb of Maroubra and discarded Smith&#x27;s arm in the surf.</p></section>
+<section class="part"><p>On 11 June 1935, Holmes withdrew £500 from his account and late in the evening left home, telling his wife he had to meet someone. He was also very cautious as he left his home, accompanied by his wife to the door of his Nash sedan. Early the next morning, he was found dead in his car at Hickson Road, Dawes Point. He had been shot three times at close range. The crime scene was made to appear that Holmes had committed suicide, but forensic police had no doubt that he was murdered. Holmes had been due to give evidence at Smith&#x27;s inquest later that morning.</p></section>
+<section class="part"><p>Holmes was cremated at Northern Suburbs Crematorium on 13 June 1935. He left an estate valued at over £34,000 in 1935.</p></section>
+<section class="part"><h2>Coroner&#x27;s inquest</h2></section>
+<section class="part"><p>The Coroner&#x27;s inquest into Smith&#x27;s death began on 12 June 1935 at the City Coroner&#x27;s Court directed by Mr. Edward Thompson Oram, the same day Holmes was found dead in his car with gunshot wounds to his chest. Although Holmes was the inquest&#x27;s main witness, he was never offered police protection before his testimony could be heard. Forensic evidence was examined by forensic pathologist Sir Sydney Smith.</p></section>
+<section class="part"><p>The lawyer serving Brady, Clive Evatt KC (1900–1984), claimed to the coroner that there was not enough substance to begin the inquest. Evatt argued that an arm &quot;did not constitute a body&quot;, and that Smith, minus his arm, could still be alive. The case is still unsolved.</p></section>
+<section class="part"><p>The inquest&#x27;s most important witness, Holmes, was then dead; the case against Brady was insufficient due to lack of evidence. The Shark Arm Murders suggests that Smith was killed by Brady on the orders of gangster Edward Frederick (&quot;Eddie&quot;) Weyman, who was arrested while attempting to defraud a bank with a forged cheque in 1934 and later during a bank robbery, apparently due to information Smith had given to the police. Smith had been exposed as a police informant and therefore would have been targeted for assassination.</p></section>
+<section class="part"><p>The police charged Brady with the murder of Smith, although he was later acquitted. For the next 30 years, Brady maintained that he was in no way involved with the murder of Smith. He died at Concord Repatriation General Hospital in Sydney on 18 April 1965, aged 76.</p></section>
+<section class="part"><h2>Cultural references</h2></section>
+<section class="part"><p>The investigation into the murder of Smith and his severed arm became legendary in Australia&#x27;s legal history.</p></section>
+<section class="part"><p>It inspired the 1960 TV play The Grey Nurse Said Nothing.</p></section>
+<section class="part"><p>In his 1995 book The Shark Arm Murders, Professor Alex Castles claims that Holmes took out a contract on his own life to spare his family the public disgrace of conviction.</p></section>
+<section class="part"><p>A book, published in 2020, provides some new and plausible insight into the case. Written by Phillip Roope and Kevin Meagher, the book is titled Shark arm: a shark, a tattooed arm and two unsolved murders.</p></section>
+<section class="part"><p>In 2024, Richard Fidler interviewed Phillip Roope on the ABC&#x27;s Conversations program. The interview focuses on the new and impelling evidence, how the writers went about researching the case, and why. You can hear the interview on the ABC listen app.</p></section>
+<section class="part"><p>Bill Bryson also mentions this case in his book Down Under (known as In a Sunburned Country in the U.S.), but wrongly implies that the arm belonged to a swimmer who was eaten by the shark.</p></section>
+<section class="part"><p>The Shark Arm case was the basis of a 2003 episode of CSI: Miami. This case was also featured on Season 5, Episode 2 of the popular YouTube series BuzzFeed Unsolved.</p></section>
+<section class="part"><p>It was also the basis for season 4 episode 15 of the comedy crime series Psych (titled &quot;The Head, the Tail, the Whole Damn Episode&quot;).</p></section>
+<section class="part"><p>The 2025 TV series Sunny Nights. A tattooed arm is found in an exploded crocodile on Little Bay golf course Little Bay, New South Wales a few kilometres from Coogee, New South Wales where the shark was captured in 1935.</p></section>
+<section class="part"><p>The case was mentioned in the first episode of Autopsy (TV series).</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>قضية ذراع القرش هي سلسلة من الحوادث التي بدأت في سيدني، أستراليا، في 25 أبريل 1935 عندما تم تقيؤ ذراع بشرية من قبل سمكة قرش نمر أسير يبلغ طولها 3.5 متر، مما أدى لاحقًا إلى التحقيق في جريمة قتل ومحاكمة.</p></section>
+<section class="part"><h2>اكتشاف الذراع</h2></section>
+<section class="part"><p>خلال منتصف أبريل، تم القبض على سمكة قرش النمر على بعد 3 كيلومترات (1.9 ميل) من شاطئ كوجي وتم نقلها إلى حمامات كوجي أكواريوم، حيث تم عرضها علنًا. وفي غضون أسبوع، مرض وتقيأ أمام حشد صغير، تاركًا اليد اليسرى وساعد رجل يحمل وشمًا مميزًا يطفو في حوض السباحة. قبل أن يتم أسره، كان سمك القرش النمر قد التهم سمكة قرش أصغر. لقد كان هذا القرش الأصغر هو الذي ابتلع في الأصل ذراع الإنسان.</p></section>
+<section class="part"><h2>التحقيق</h2></section>
+<section class="part"><p>بعد نشر وصف للوشم في صحيفة سيدني تروث، تقدم إدوين سميث للتعرف على الذراع على أنها تخص شقيقه، جيمس "جيمي" سميث (المولود في إنجلترا عام 1890)، وهو ملاكم سابق وحارس بلياردو في الضواحي كان مفقودًا منذ 7 أبريل 1935. وأكدت بصمات الأصابع المباراة. كان سميث أيضًا مخبرًا للشرطة. وأظهر الفحص أن الطرف مقطوع بسكين، مما أدى إلى التحقيق في جريمة قتل. وبعد ثلاثة أيام، قتل أصحاب الحوض السمكة وأتلفوها، مما أعاق تحقيق الشرطة الأولي.</p></section>
+<section class="part"><p>أشارت التحقيقات المبكرة بشكل صحيح إلى تورط رجل أعمال من سيدني يُدعى ريجنالد ويليام لويد هولمز (1892-1935). كان هولمز محتالًا ومهربًا وأدار أيضًا شركة عائلية ناجحة لبناء القوارب في لافندر باي. كان هولمز قد وظف سميث عدة مرات للعمل في عمليات احتيال التأمين، بما في ذلك واحدة في عام 1934 حيث غرقت سفينة ترفيهية مؤمن عليها بشكل زائد تدعى باثفايندر بالقرب من تيريجال. بعد ذلك بوقت قصير، بدأ الزوجان نشاطًا إجراميًا مع باتريك فرانسيس برادي (1889–1965)، وهو جندي سابق ومزور مُدان. باستخدام نماذج التوقيعات من أصدقاء وعملاء هولمز المقدمة من صانع القوارب، كان برادي يقوم بتزوير شيكات بمبالغ صغيرة مقابل حساباتهم المصرفية التي قام هو وسميث بصرفها بعد ذلك. تمكنت الشرطة لاحقًا من إثبات أن سميث كان يبتز هولمز.</p></section>
+<section class="part"><p>شوهد سميث آخر مرة وهو يشرب ويلعب الورق مع باتريك فرانسيس برادي في فندق سيسيل في ضاحية كرونولا بجنوب سيدني في 7 أبريل 1935 بعد أن أخبر زوجته أنه سيذهب لصيد الأسماك. استأجر برادي كوخًا صغيرًا في شارع تالومبي، كرونولا في الوقت الذي اختفى فيه سميث. زعمت الشرطة أن سميث قُتل في هذا الكوخ. تم تفتيش Port Hacking وخليج Gunnamatta بواسطة البحرية والقوات الجوية، لكن لم يتم العثور على بقية جثة سميث مطلقًا. تسبب هذا في مشاكل للادعاء عندما تم تقديم برادي للمحاكمة في النهاية.</p></section>
+<section class="part"><p>تم القبض على برادي في 16 مايو ووجهت إليه تهمة قتل سميث. شهد سائق سيارة أجرة أنه أخذ برادي من كرونولا إلى عنوان هولمز في 3 Bay View Street، McMahons Point في اليوم الذي اختفى فيه سميث، وأنه "كان أشعثًا، وكانت يده في جيبه ولن يخرجها. كان من الواضح أنه كان خائفًا".</p></section>
+<section class="part"><p>في البداية، نفى هولمز أي ارتباط له ببرادي، ولكن بعد أربعة أيام، في 20 مايو 1935، ذهب رجل الأعمال إلى مخزن القوارب الخاص به وحاول الانتحار بإطلاق النار على رأسه بمسدس من عيار 32. ومع ذلك، بدلا من ذلك، استقرت الرصاصة على عظمة جبهته وأصيب بالذهول. تم انتعاشه بعد سقوطه في الماء، فزحف إلى زورقه السريع وقاد زورقين للشرطة في مطاردة حول ميناء سيدني لمدة أربع ساعات تقريبًا حتى تم القبض عليه أخيرًا ونقله إلى المستشفى.</p></section>
+<section class="part"><h2>القتل الثاني</h2></section>
+<section class="part"><p>في أوائل يونيو 1935، قرر هولمز التعاون مع الشرطة في التحقيق في مقتل سميث. أخبر المحقق الرقيب فرانك ماثيوز أن برادي قتل سميث، وقطع جسده ووضعه في صندوق ألقاه بعد ذلك في خليج جوناماتا. ثم ادعى أن برادي جاء إلى منزله وأظهر له الذراع المقطوعة وهدد هولمز بالقتل إذا لم يتلق 500 جنيه إسترليني على الفور. اعترف هولمز أيضًا أنه بعد أن غادر برادي منزله، سافر إلى ضاحية ماروبرا ​​الساحلية في سيدني وتخلص من ذراع سميث في الأمواج.</p></section>
+<section class="part"><p>في 11 يونيو 1935، سحب هولمز 500 جنيه إسترليني من حسابه وغادر المنزل في وقت متأخر من المساء وأخبر زوجته أنه يتعين عليه مقابلة شخص ما. كما كان حذرًا للغاية عندما غادر منزله برفقة زوجته إلى باب سيارته السيدان من طراز ناش. في وقت مبكر من صباح اليوم التالي، تم العثور عليه ميتا في سيارته في طريق هيكسون، دوز بوينت. وقد تم إطلاق النار عليه ثلاث مرات من مسافة قريبة. تم جعل مسرح الجريمة يبدو وكأن هولمز قد انتحر، لكن لم يكن لدى شرطة الطب الشرعي أي شك في أنه قُتل. وكان من المقرر أن يقدم هولمز شهادته في تحقيق سميث في وقت لاحق من ذلك الصباح.</p></section>
+<section class="part"><p>تم حرق جثة هولمز في محرقة الضواحي الشمالية في 13 يونيو 1935. وترك عقارًا تقدر قيمته بأكثر من 34000 جنيه إسترليني في عام 1935.</p></section>
+<section class="part"><h2>تحقيق الطبيب الشرعي</h2></section>
+<section class="part"><p>بدأ تحقيق الطبيب الشرعي في وفاة سميث في 12 يونيو 1935 في محكمة الطب الشرعي بالمدينة التي يديرها السيد إدوارد طومسون أورام، وهو نفس اليوم الذي تم فيه العثور على هولمز ميتًا في سيارته مصابًا بطلقات نارية في صدره. على الرغم من أن هولمز كان الشاهد الرئيسي في التحقيق، إلا أنه لم يُعرض عليه أبدًا حماية الشرطة قبل سماع شهادته. تم فحص أدلة الطب الشرعي من قبل أخصائي الطب الشرعي السير سيدني سميث.</p></section>
+<section class="part"><p>ادعى المحامي الذي يخدم برادي، كلايف إيفات كيه سي (1900-1984)، للقاضي الشرعي أنه لا توجد مادة كافية لبدء التحقيق. جادل إيفات بأن الذراع "لا تشكل جسدًا"، وأن سميث، بدون ذراعه، من الممكن أن يكون على قيد الحياة. القضية لا تزال دون حل.</p></section>
+<section class="part"><p>وكان أهم شاهد في التحقيق، هولمز، قد مات حينها؛ لم تكن القضية المرفوعة ضد برادي كافية بسبب نقص الأدلة. تشير جرائم قتل ذراع القرش إلى أن سميث قُتل على يد برادي بناءً على أوامر من رجل العصابات إدوارد فريدريك ("إدي") وايمان، الذي تم القبض عليه أثناء محاولته الاحتيال على أحد البنوك بشيك مزور في عام 1934 وبعد ذلك أثناء عملية سطو على بنك، على ما يبدو بسبب المعلومات التي قدمها سميث للشرطة. تم الكشف عن سميث باعتباره مخبرًا للشرطة وبالتالي كان من الممكن أن يكون هدفًا للاغتيال.</p></section>
+<section class="part"><p>اتهمت الشرطة برادي بقتل سميث، على الرغم من تبرئته لاحقًا. على مدار الثلاثين عامًا التالية، أكد برادي أنه لم يكن متورطًا بأي حال من الأحوال في مقتل سميث. توفي في مستشفى كونكورد ريباتريشن العام في سيدني في 18 أبريل 1965، عن عمر يناهز 76 عامًا.</p></section>
+<section class="part"><h2>المراجع الثقافية</h2></section>
+<section class="part"><p>أصبح التحقيق في مقتل سميث وذراعه المقطوعة أسطوريًا في التاريخ القانوني لأستراليا.</p></section>
+<section class="part"><p>لقد ألهمت المسرحية التليفزيونية عام 1960 The Gray Nurse لم تقل شيئًا.</p></section>
+<section class="part"><p>في كتابه عام 1995، جرائم قتل ذراع القرش، يدعي البروفيسور أليكس كاسلز أن هولمز أبرم عقدًا على حياته لتجنيب عائلته وصمة العار العامة للإدانة.</p></section>
+<section class="part"><p>يقدم كتاب نُشر في عام 2020 بعض الأفكار الجديدة والمعقولة حول هذه القضية. الكتاب من تأليف فيليب روب وكيفن ماجر، بعنوان ذراع القرش: سمكة قرش وذراع موشومة وجريمتي قتل لم يتم حلهما.</p></section>
+<section class="part"><p>في عام 2024، أجرى ريتشارد فيدلر مقابلة مع فيليب روب في برنامج المحادثات على قناة ABC. تركز المقابلة على الأدلة الجديدة والمقنعة، وكيف قام الكتّاب بالبحث في القضية، ولماذا. يمكنك الاستماع للمقابلة عبر تطبيق الاستماع ABC.</p></section>
+<section class="part"><p>يذكر بيل برايسون هذه الحالة أيضًا في كتابه Down Under (المعروف باسم In a Sunburned Country في الولايات المتحدة)، لكنه يشير خطأً إلى أن الذراع تعود لسباح أكلته سمكة القرش.</p></section>
+<section class="part"><p>كانت قضية Shark Arm أساسًا لحلقة عام 2003 من CSI: Miami. ظهرت هذه الحالة أيضًا في الموسم الخامس، الحلقة الثانية من سلسلة BuzzFeed Unsolved الشهيرة على YouTube.</p></section>
+<section class="part"><p>كان أيضًا أساس الموسم الرابع الحلقة 15 من مسلسل الجريمة الكوميدية Psych (بعنوان "الرأس والذيل والحلقة اللعينة بأكملها").</p></section>
+<section class="part"><p>مسلسل الليالي المشمسة 2025. تم العثور على ذراع موشومة في تمساح منفجر في ملعب ليتل باي للغولف في ليتل باي، نيو ساوث ويلز، على بعد بضعة كيلومترات من كوجي، نيو ساوث ويلز حيث تم القبض على القرش في عام 1935.</p></section>
+<section class="part"><p>تم ذكر القضية في الحلقة الأولى من مسلسل تشريح الجثة.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="murder-of-linda-pagano">Murder of Linda Pagano</a></div></div></div>
+
+<div class="rate" data-k="shark-arm-case" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Shark_Arm_case" target="_blank" rel="noopener">Wikipedia &mdash; Shark Arm case</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Shark_Arm_case" target="_blank" rel="noopener">ويكيبيديا &mdash; Shark Arm case</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

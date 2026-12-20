@@ -1,0 +1,289 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Porth" data-title-ar="الرسو"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Porth &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/porth"><meta property="og:url" content="https://strange-history.pages.dev/porth"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Porth"><meta property="og:description" content="51°36′50″N 3°24′34″W﻿ / ﻿51.6138°N 3.4095°W﻿ / 51.6138; -3.4095">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/d/de/Rheola_Bridge%2C_Porth.JPG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Mining disasters" data-ar="كوارث المناجم">Mining disasters</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Rheola_Bridge%2C_Porth.JPG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Mining disasters" data-ar="كوارث المناجم">Mining disasters</div><h1 data-en="Porth" data-ar="الرسو">Porth</h1>
+<p class="hook" data-en="51°36′50″N 3°24′34″W﻿ / ﻿51.6138°N 3.4095°W﻿ / 51.6138; -3.4095" data-ar="° 51°36 ° 50 ° ° ° ° 3 ° 24 ° 34 ° ° / 51.61.38 ° ° 3.4095 ° o / 51.6138; - 3.4095">51°36′50″N 3°24′34″W﻿ / ﻿51.6138°N 3.4095°W﻿ / 51.6138; -3.4095</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>9 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,050 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>51°36′50″N 3°24′34″W﻿ / ﻿51.6138°N 3.4095°W﻿ / 51.6138; -3.4095</p></section>
+<section class="part"><p>Porth (Welsh: Y Porth) is a town and community in the county borough of Rhondda Cynon Taf, within the historic county boundaries of Glamorgan, Wales. Lying in the Rhondda Valley, it is regarded as the gateway connecting the Rhondda Fawr and Rhondda Fach valleys due to both valleys meeting at Porth. The Welsh word &quot;porth&quot; means &quot;gate&quot;. Porth is a predominantly English-speaking community.</p></section>
+<section class="part"><p>Neighbouring villages include Trealaw, Trebanog, Trehafod and Ynyshir.</p></section>
+<section class="part"><h2>Early history</h2></section>
+<section class="part"><p>During prehistoric times the area now known as Porth was an uninhabited wooded area. Although there is evidence of settlements in the upper reaches of the valley, only cairns used as way-markers have been discovered on the higher points in the Porth area. During the medieval period the area came under the commote of Glynrhondda within the cantref of Penychen, though the area remained uninhabited. Although there were no permanent buildings of note at this time, it is known that the area would have experienced travelers with two bridges built over the River Rhondda at Porth, the Pont Rheola and Pont y Cymmer. Both bridges date to at least the 1530s when they were mentioned by antiquary John Leland. These bridges were wooden in construct and were later rebuilt in stone. The first buildings of note in the region were built to the south of Porth in the community known today as Cymmer, mainly a chapel, Capel y Cymmer (1743) and a mill on the south bank of the River Rhondda. By the 18th century there were a handful of farm houses, mainly in the northern slopes of Llwyncelyn. During this pre-industrial era, the locale was known as Cymmer, an old Welsh word that describes the point where two rivers converge. It was only during the industrial period that the mining operations of the Porth Estate and the subsequently named railway station that saw the name Porth adopted.</p></section>
+<section class="part"><h2>Industrial growth</h2></section>
+<section class="part"><p>In 1809, Walter Coffin sunk the first coal pit in the Rhondda, further up the valley in Dinas, but a lack of a transportation network greatly affected the profitability of coal mining as an industry in the region. Coffin tackled this problem by constructing a one-mile tramline which connected his mines in Dinas to a tramline built by Dr. Richard Griffiths at Denia (modern spelling Dynea) (Pontypridd), which linked to a private canal that joined onto the Glamorganshire Canal at Treforest. Coffin&#x27;s tramline followed the southern bank of the River Rhondda and ran through Porth. The existence of the tramline made the development of the Porth and Cymmer region far more attractive, and by the middle of the 19th century there was an impetus to expand coal mining in the area. In 1841 Richard Lewis joined Coffin in trying to exploit the region with his level built at Cymmer. This resulted in the construction of around fifty miners&#x27; cottages, several of which were located in Porth. In 1844 Lewis Edwards of Newport and George Gethin of Penygraig opened a small level at Nyth-bran on the eastern borders of Porth, the villages&#x27; first coal mine. This was followed in 1845 by the sinking of the Porth Colliery by David James of Merthyr, the success of which saw him build the Llwyncelyn Colliery in 1851, also in Porth. By 1850 the Taff Vale Railway had been extended to Cymmer replacing the tramline, allowing direct access between the lower Rhondda and the ports of Cardiff.</p></section>
+<section class="part"><p>In 1850 the Troedyrhiw Colliery (later to become the Aber-Rhondda Colliery), which was sunk on the northern borders of Porth and the neighbouring village of Ynyshir by Leonard Hadley of Caerleon five years earlier, came into the ownership of a new consortium known as the Troedyrhiw Coal Company. This company was formed by James Thomas, a former miner, Matthew Cop, a Cardiff docksman and John Lewis, a grocer from Aberdare. In 1852 the same company opened the Tynewydd Colliery at the junction of the Rhondda Fawr and Fach rivers, Porth&#x27;s fourth mine. The mine quickly struck the Rhondda No. 3 seam, and coking ovens were built at the surface, providing further employment.</p></section>
+<section class="part"><p>With the increase in population, transport links began to improve in the Rhondda. This was hampered by subsidence caused the mining underground, which resulted in the roads of Porth Square sinking by eight foot. In 1860 a two horsed omnibus service was introduced between Porth and Pontypridd, but was replaced by a system of horsedrawn tramcars in 1888. Although the tramline and subsequently the railway had passed through Porth for two decades, servicing the collieries, it was not until 1861 that the village had its first railway station; and a passenger service did not commence until January 1863.</p></section>
+<section class="part"><p>As the population continued to increase, businesses and infrastructure grew around the coal industry. The Rhondda Urban Council chose Porth as one of two sites to build gas works and the area around Porth Square and Hannah Street became the commercial centre of the village. One of the more notable businesses to open in Porth was the Thomas &amp; Evans grocers one of the first of a chain of shops owned by William Thomas and William Evans two entrepreneurs from Pembrokeshire. Evans became an important figure in the growth of Porth, and in the late 1890s he opened a jam factory and the Welsh Hills Mineral Water factory, later to become Corona carbonated drinks which would remain a major manufacturer within the village up until the 1980s.</p></section>
+<section class="part"><p>Coal mining in the Rhondda continued to expand throughout the early 20th century, although no further mines were sunk in Porth. The population continued to grow but conditions became hard after the Great Depression, and by the mid 1920s unemployment among mine workers rocketed. Matters worsened after the disastrous general strike of 1926 which saw many miners out of work for months. As mechanisation allowed other mining areas to become more profitable, the antiquated Rhondda mines sunk nearly 75 years earlier were unable to modernise and one-by-one began to close. Porth, like the rest of the Rhondda, was built solely around the coal industry, and with its collapse came mass unemployment, resulting in economic migration. There was a brief respite during the Second World War, when employment rose sharply. This was partially due for a need for Rhondda steam coal, but also due to large munition factories built in Bridgend, Hirwaun and Treforest to which the workers commuted. With the end of the war it was apparent that unemployment would return, but to ensure that the newly found factory skills gained during the previous six years were not lost the British Government passed the Distribution of Industry Act in 1945. This saw 25 new industry come to the Rhondda, six of them based in Porth. They ranged from Messrs. Jacob Beatus&#x27; box making company, a metal toy factory and a branch of Remploy aimed at disabled workers.</p></section>
+<section class="part"><h2>Tynewydd Colliery disaster</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Tynewydd_Colliery_disaster_at_Porth_1877_%2814779328443%29_%28cropped%29.jpg/250px-Tynewydd_Colliery_disaster_at_Porth_1877_%2814779328443%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Tynewydd Colliery disaster at Porth 1877 - Internet Archive Book Images, No restrictions &middot; <a href="https://commons.wikimedia.org/wiki/File:Tynewydd_Colliery_disaster_at_Porth_1877_%2814779328443%29_%28cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>On 11 April 1877 the Tynewydd Colliery 51°36′53″N 3°24′42″W﻿ / ﻿51.61472°N 3.41167°W﻿ / 51.61472; -3.41167 - was the scene of a mine disaster that led to a notable mine rescue operation following which four first-class and twenty-one second-class Albert Medals for Lifesaving were awarded. A build-up of water in old workings of the neighbouring Cymmer Colliery resulted in flooding of the Tynewydd mine. Only fourteen of approximately 100 miners employed at the mine were working underground at the time of the accident.</p></section>
+<section class="part"><p>Four of the trapped miners were rescued after eighteen hours but a fifth, William Morgan, was crushed to death by an escape of compressed air. Four other miners were drowned. The remaining five, Dafydd Jenkins, Moses Powell, George Jenkins, John Thomas and the boy David Hughes, were located behind a thirty-eight yards thick barrier of coal with a large quantity of water and compressed air and probably gas behind it. It took four days to cut through the barrier until on 19 April only a few yards remained. At this stage operations were halted because there was a danger of pent-up water behind the barrier bursting through. In spite of this danger four, or alternatively five, of the rescuers volunteered to continue, according to some reports Daniel Thomas, Isaac Pride, John William Howell and William Beith. There is some confusion over the number and names of the rescuers - Daniel Thomas, listed as one of those awarded the first-class medal, is referred to as owner of Brithweunydd Level, the Tynewydd colliery owner is reported to have been considered for but not awarded a first-class medal because of his impending trial on manslaughter charges of which he was acquitted, and Gwilym Thomas is seen in a photograph of &quot;three of the rescuers&quot; with Isaac Pride and Abraham &quot;Abby&quot; Dodd,. An escape of inflammable gas under pressure extinguished the rescue team&#x27;s Davy lamps but they continued working in darkness. At 3.00 p.m. on 20 April the breakthrough occurred.</p></section>
+<section class="part"><p>Because of the problems posed by the potential escape of air under pressure, the mine engineers erected stout air doors to contain any escaping air and gas and confine possible explosions. One was built within a yard of the face. Isaac Pride who volunteered to break through the barrier had to work within a very confined space. A blast of air was released as his pick broke through and threw him back against the air door, but he quickly set about enlarging the hole, assisted by &quot;Abby&quot; Dodd. They found the five trapped miners too weak to stand. Between them Pride and Dodd pulled the five to safety as the water level rose. It is claimed that &quot;Abby&quot; Dodd was not awarded an Albert Medal because of an interview he gave to a journalist criticising the colliery owners, at a time when there had been considerable conflict in the Welsh coal mines between miners and owners.</p></section>
+<section class="part"><p>The Albert Medals awarded at Tynewydd were the first awarded for gallantry on land. The medal had been introduced a decade earlier to honour heroic lifesaving efforts in rescues at sea. The Albert Medal First Class awarded to William Beith can be seen as part of the permanent exhibition in the Coins and Medals Gallery at the National Museum of Wales in Cathays Park, Cardiff. William Beith was a mechanical engineer at Harris&#x27;s Navigation Colliery, Quaker&#x27;s Yard, Merthyr Tydfil. In addition, the colliery doctor, Dr. Henry Naunton Davies, was awarded the first British Medical Association Gold Medal for his work during the disaster.</p></section>
+<section class="part"><h2>Present day</h2></section>
+<section class="part"><p>Today the main internal economy of Porth is retail and the centre of Porth is home to the shopping district based around Hannah Street. Most other businesses are located on nearby Pontypridd Road and Porth Street. Porth is home to around 6,000 people living in different areas of the town, namely Birchgrove, Britannia, Glynfach, Llwyncelyn, Mount Pleasant and Porth town centre.</p></section>
+<section class="part"><h2>Education</h2></section>
+<section class="part"><p>Secondary school age children are most likely to attend Porth County Community School an English medium school, or Ysgol Gyfun Cwm Rhondda which is a Welsh-medium school, situated in the Cymer area of Porth.</p></section>
+<section class="part"><h2>Transport</h2></section>
+<section class="part"><p>Porth railway station has services to Treherbert and Cardiff on the Rhondda Line. Transport for Wales is responsible for the railway service available in Porth.</p></section>
+<section class="part"><p>The construction of the Porth-Tylorstown bypass (Porth Relief Road) has caused traffic jams and detours. The bypass was opened on 28 December 2006 but landscaping work finished in April 2007.</p></section>
+<section class="part"><h2>Sport and leisure</h2></section>
+<section class="part"><p>The town is also the home of The Pop Factory, opened in 2000 with an opening ceremony attended by Tom Jones, Cerys Matthews and Kelly Jones. It is both a television studio and recording studio. The owners of the building also contribute to the local area, and organised the Tom Jones homecoming concert at Ynysangharad Park, Pontypridd, in May 2005. In 2026 its owners &quot;Valley Kids&quot; put The Pop Factory up for sale, with a group of artists, organisations and local residents hoping to buy it and bring it into community ownership.</p></section>
+<section class="part"><p>Porth is home to Welsh Rugby Union affiliated rugby club Porth Harlequins.</p></section>
+<section class="part"><p>Football Association of Wales affiliated A.F.C. Porth play their home matches at Dinas Park and their base is the Wyndham Constitutional Club.</p></section>
+<section class="part"><p>Porth is home to South Wales Automobile Club, (S.W.A.C.), SWAC are the organisers of the Welsh Rally. &#x27;The Welsh Rally&#x27;, as the event is often referred to, first ran in 1937 and has seen many top international rally drivers taking part over the years.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>° 51°36 ° 50 ° ° ° ° 3 ° 24 ° 34 ° ° / 51.61.38 ° ° 3.4095 ° o / 51.6138; - 3.4095</p></section>
+<section class="part"><p>بورت (Welsh: Y orh) هي بلدة وطائفة في مقاطعة روندا سينون تاف، ضمن حدود مقاطعة غلامورغان التاريخية، ويلز. ويُنظر إلى هذا الموقع، الذي يقع في وادي روندا، على أنه بوابة تربط واديي روهوندا فوار وروندا فاش بسبب اجتماع الوديان في بورت. كلمة &quot;الرائد&quot; تعني &quot;البوابة&quot;. وتتسم بورته بأنها من معظم المجتمعات الناطقة بالإنكليزية.</p></section>
+<section class="part"><p>وتشمل القرى المجاورة تريلاو، وتربانوغ، وتريهافورد، وينيشير.</p></section>
+<section class="part"><h2>تاريخ</h2></section>
+<section class="part"><p>خلال الفترة السابقة للتاريخ كانت المنطقة المعروفة الآن باسم پورت منطقة خشبية غير مأهولة. ورغم وجود أدلة على وجود مستوطنات في المناطق العليا من الوادي، لم تكتشف سوى الأروقة المستخدمة كعلامات طريق في النقاط العليا في منطقة بورت. وخلال الفترة الوسطى، كانت المنطقة تحت سيطرة غلينرهندا داخل كانتر بينيشن، رغم أن المنطقة ظلت غير مأهولة. ورغم عدم وجود مبان دائمة ملحوظة في الوقت الراهن، فمن المعروف أن المنطقة كانت ستشهد سفراء ذوي جسرين بنيا فوق نهر روندا في بورته، وبونت ريولا، وبونت إي سمر. ويصل كلا الجسرين على الأقل إلى 1530 عندما ذكرهما العتيق جون ليلاند. وكانت هذه الجسور خشبية البناء ثم أعيد بناؤها في حجارة. وقد بُنيت المباني الأولى التي لها دلالة في المنطقة جنوب بورت في المجتمع المعروف اليوم باسم سمر، وهي أساسا كنيسة، وكيبل وسيمر (1743) ومطحنة في الضفة الجنوبية لنهر روندا. وبحلول القرن الثامن عشر كانت هناك حفنة من المنازل الزراعية، أساسا في المنحدرات الشمالية من لولونسيلين. خلال هذه الحقبة ما قبل العصر الصناعي، كان يعرف المحل باسم سمر، وهي كلمة قديمة في ويلز تصف النقطة حيث يلتقي نهران. ولم تشهد عمليات التعدين في مزرعة بورته ومحطة السكك الحديدية التي سميت فيما بعد، إلا خلال الفترة الصناعية التي اعتمدت فيها هذه الشركة الاسم.</p></section>
+<section class="part"><h2>النمو</h2></section>
+<section class="part"><p>في عام 1809، غرق والتر كوكين أول حفرة فحم في Rhonda، حتى أعلى وادي في ديناس، ولكن الافتقار إلى شبكة النقل أثر كثيرا على ربحية تعدين الفحم كصناعة في المنطقة. وقد تصدى هذا الرافع لهذه المشكلة ببناء خط ترامل طوله ميل واحد يربط مناجمه في الديناس بخط ترامل بناه الدكتور د. ريتشارد غريفز في دينيا (تهجئة حديثة) (Pontybridd)، التي ترتبط بقناة خاصة انضمت إلى قناة غلامورغانشاير في تريفورت. وتراملين الكوفين تبع الضفة الجنوبية من نهر روندا وركض عبر بورت. وأدى وجود التراملين إلى جعل تنمية منطقة برته وسيمر أكثر جاذبية بكثير، وبحلول منتصف القرن التاسع عشر كان هناك زخم لتوسيع تعدين الفحم في المنطقة. في عام 1841 انضم ريتشارد لويس إلى الكوفين في محاولة لاستغلال المنطقة مع مستواه بنيت في سمر. وأدى ذلك إلى بناء حوالي خمسين كوخاً لعمال المناجم، كان العديد منها يقع في بورت. في عام 1844 افتتح لويس إدواردز من نيوبورت وجورج غيثن من بينيغريغ مستوى صغيرا في نيث - بران على الحدود الشرقية لبورت، أول منجم فحم في القرى. وأعقب ذلك في عام 1845 غرق كولييري بورته من قبل ديفيد جيمس من ميرثر، الذي نجح في بناء له لونسيلين كولييري في عام 1851، أيضا في بورت. وبحلول عام 1850، تم توسيع خط السكك الحديدية في تاف فال ليشمل سيمر ليحل محل خط الترام، مما سمح بالوصول المباشر بين روندا السفلى وموانئ كارديف.</p></section>
+<section class="part"><p>في عام 1850، أصبحت تروديرهيوي كولييري (التي أصبحت فيما بعد Aber-Rhonda Coliery)، التي غرقت على الحدود الشمالية لبورت وقرية ينيشير المجاورة لليونارد هادلي من Caerleon قبل خمس سنوات، أصبحت ملكية اتحاد جديد يعرف باسم شركة Troederhiw Coul. وقد تأسست هذه الشركة من قبل جيمس توماس، وهو من عمال المناجم السابقين، ماثيو كوب، وكارديف أحواض السفن وجون لويس، وهو غراب من أبردار. في عام 1852 فتحت نفس الشركة كولييري Tynewydd في ملتقى نهري روندا فوار وفاخ، اللغم الرابع لبورته. وسرعان ما ضرب اللغم الروندا رقم. تم بناء 3 أفران من الخياطة على السطح، مما وفر المزيد من فرص العمل.</p></section>
+<section class="part"><p>ومع تزايد عدد السكان، بدأت وصلات النقل تتحسن في الروندا. وقد أعاق ذلك بسبب ما تسبب فيه التعدين تحت الأرض، مما أدى إلى غرق طرق ساحة برتش بثمانية أقدام. وفي عام 1860، بدأ العمل بخدمة شاملة لحصانين بين بورت وبونتي بريرد، ولكن حل محلها نظام من العجلات المتحركة بالخيل في عام 1888. ورغم مرور خط الترام والسكك الحديدية بعد ذلك عبر بره لمدة عقدين، مما أدى إلى خدمة المكعبات، لم يكن هناك سوى عام 1861 الذي كانت فيه القرية أول محطة سكة حديد لها؛ ولم تبدأ خدمة الركاب إلا في كانون الثاني/يناير 1863.</p></section>
+<section class="part"><p>ومع استمرار تزايد السكان، نمت الأعمال التجارية والهياكل الأساسية حول صناعة الفحم. واختار مجلس روندا الحضري بورته كموقع من موقعين لبناء أشغال الغاز، وأصبحت المنطقة المحيطة بمربع بورته وشارع هانا المركز التجاري للقرية. ومن أبرز الأعمال التجارية التي كان يتعين افتتاحها في بورته هو شركة توماس وإيفانز (Thomas &amp; Evans grocers) وهي واحدة من أولى سلسلة من المتاجر التي يملكها ويليام توماس ووليام إيفانز وهما من منظمي أعمال من بيمبروكشاير. أصبح إيفانز شخصية مهمة في نمو بورت، وفي أواخر تسعينات القرن الماضي افتتح مصنعا للمربى ومصنعا للمياه المعدنية في وولش، ثم أصبح فيما بعد مشروبات كربونية كورونا والتي ستظل أحد الصانعين الرئيسيين داخل القرية حتى الثمانينات.</p></section>
+<section class="part"><p>واستمر تعدين الفحم في روندا في التوسع طوال أوائل القرن العشرين، رغم عدم إغراق أي ألغام أخرى في بورته. واستمر عدد السكان في النمو ولكن الظروف أصبحت صعبة بعد الكساد الكبير، وبحلول منتصف العشرينات من القرن العشرين، كانت البطالة بين عمال المناجم قد تعرضت للقصف الصاروخي. وقد تفاقمت الأمور بعد الإضراب العام الكارثي الذي وقع في عام 1926 والذي أدى إلى توقف العديد من عمال المناجم عن العمل لأشهر. وبالنظر إلى أن الميكنة سمحت لمناطق التعدين الأخرى بأن تصبح أكثر ربحية، فإن مناجم رهوندا القديمة التي غرقت قبل نحو 75 عاما لم تكن قادرة على التحديث وبدأ إغلاقها واحدا تلو الآخر. وروث، مثل بقية الروندا، بنيت فقط حول صناعة الفحم، ومع انهيارها جاءت البطالة الجماعية، مما أدى إلى الهجرة الاقتصادية. لقد كانت هناك فترة وجيزة من الراحــة خلال الحرب العالمية الثانية، عندما ارتفعت العمالة ارتفاعا حادا. ويعزى ذلك جزئياً إلى الحاجة إلى الفحم البخاري في رهوندا، ولكن أيضاً إلى مصانع الذخائر الكبيرة التي بنيت في بريدجلاند وهيرواون وترايفورت التي خفف العمال من قيمتها. ومع انتهاء الحرب، اتضح أن البطالة ستعود، ولكن لضمان عدم فقدان المهارات التي اكتسبتها مؤخراً خلال السنوات الست الماضية في مجال المصانع، أصدرت الحكومة البريطانية قانون توزيع الصناعة في عام 1945. وقد شهد هذا 25 صناعة جديدة تأتي إلى Rhonda، ستة منهم مقره في بورت. وهي تتراوح بين &quot; س. شركة صنع صناديق (جاكوب بيتوس) ، مصنع ألعاب معدنية وفرع من شركة (رينمب) موجهة للعمال المعاقين</p></section>
+<section class="part"><h2>كارثة مُطالع</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Tynewydd_Colliery_disaster_at_Porth_1877_%2814779328443%29_%28cropped%29.jpg/250px-Tynewydd_Colliery_disaster_at_Porth_1877_%2814779328443%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Tynewydd Colliery disaster at Porth 1877 - Internet Archive Book Images, No restrictions &middot; <a href="https://commons.wikimedia.org/wiki/File:Tynewydd_Colliery_disaster_at_Porth_1877_%2814779328443%29_%28cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في 11 نيسان/أبريل 1877، كان موقع Tynewydd Colleiery 51o36°36°53°LN 3o24 §42° § W / 51.61472oN 3.41167ow / 51.61472; - 3.4167- مسرحاً لكارثة لغم أدت إلى عملية ملحوظة لإنقاذ الألغام، تم بعدها منح أربع وواحدة وعشرين ميدالية ألبرت من الدرجة الثانية لإنقاذ الحياة. وأسفر تراكم المياه في أعمال قديمة في شركة تيمر كولييري المجاورة عن فيضان منجم تاينيود. وكان 14 فقط من عمال المناجم الذين كانوا يعملون في المنجم، والذين يبلغ عددهم نحو 100 عامل، يعملون تحت الأرض وقت وقوع الحادث.</p></section>
+<section class="part"><p>تم إنقاذ أربعة من عمال المناجم المحاصرين بعد 18 ساعة ولكن خمس، وليام مورغان، سحق حتى الموت من قبل هروب من الهواء المضغوط. وغرق أربعة عمال آخرين. أما الخمسة الباقون، وهم دافيديد جينكينز، وموسى باول، وجورج جينكينز، وجون توماس، والفتى ديفيد هيوز، فقد كانوا يقعون خلف حاجز سميك من الفحم طوله ثمانية وثلاثون ياردة، مع كمية كبيرة من الماء والهواء المضغوط وربما الغاز خلفه. واستغرق قطع الحاجز أربعة أيام حتى 19 نيسان/أبريل لم يبق سوى بضعة ياردات. وفي هذه المرحلة أوقفت العمليات بسبب خطر تسرب المياه من خلف الحاجز الذي يخترقها. ورغم هذا الخطر، تطوع أربعة، أو خمسة بدلا من ذلك، من أفراد الإنقاذ للاستمرار، وفقا لبعض التقارير، دانيال توماس، وإسحاق برايد، وجون ويليام هوويل، وويليام بيته. هناك بعض التشويش حول عدد وأسماء المنقذين - دانيال توماس، المدرج على أنه واحد من الذين منحوا ميدالية الدرجة الأولى، يشار إليه على أنه مالك مستوى بريث ويونيد، و مالك كوليريا تاينيود قيل إنه تم النظر في هروب من الغاز القابل للاشتعال تحت الضغط أطفأ مصابيح فريق الإنقاذ لكنها واصلت العمل في الظلام الساعة ٠٠/١٥ في 20 نيسان/أبريل حدث التقدم الكبير.</p></section>
+<section class="part"><p>وبسبب المشاكل التي يطرحها احتمال هروب الهواء تحت الضغط، أقام مهندسو المناجم أبوابا جوية متحركة لاحتواء أي هواء أو غاز يتسربان من الجو وتقييد التفجيرات المحتملة. واحد بني داخل ساحة من الوجه كان على الكبرياء الذين تطوعوا لاختراق الحاجز ان يعملوا داخل حيز ضيق جدا. تم إطلاق انفجار الهواء عندما انكسرت عملية اختياره وألقى به مرة أخرى أمام باب الهواء، لكنه بسرعة بدأ في توسيع الحفرة، بمساعدة من &quot;آبي&quot; دود. وجدوا الخمسة عمال المناجم المحاصرين ضعفاء جداً ليقفوا بينهما الكبرياء ودود سحب الخمسة إلى الأمان مع ارتفاع مستوى الماء. يُزعم أن &quot;آبي&quot; دود لم يمنح ميدالية ألبرت بسبب مقابلة أجراها مع صحفي ينتقد مالكي المنجم، في وقت كان فيه هناك صراع كبير في مناجم الفحم الويلزية بين عمال المناجم والمالكين.</p></section>
+<section class="part"><p>وكانت الميداليات التي منحت في تينويديد أول ميداليات ألبرت على الأرض. وقد تم تقديم الميدالية قبل عقد من الزمان لتكريم الجهود البطولية لإنقاذ الأرواح في عمليات الإنقاذ في البحر. ويمكن النظر إلى الدرجة الأولى من ميدالية ألبرت التي منحت لوليام بيته كجزء من المعرض الدائم في معرض العملات والميداليات في المتحف الوطني لويلز في كاتايس بارك، كارديف. ويليام بيت كان مهندس ميكانيكي في ملاحه هاريس في كولييري، كوكر يارد، ميرثر تايدفيل. وبالإضافة إلى ذلك، طبيب المبرد، الدكتور أ. حصل هنري نونتون ديفيز على أول ميدالية ذهبية من الرابطة الطبية البريطانية على عمله خلال الكارثة.</p></section>
+<section class="part"><h2>اليوم الحاضر</h2></section>
+<section class="part"><p>واليوم، فإن الاقتصاد الداخلي الرئيسي لبورت هو تجارة التجزئة ومركز بورت هو موطن منطقة التسوق التي تقع حول شارع هانا. وتوجد معظم الأعمال التجارية الأخرى في شارعي بونتيبريرد وروتر. ويسكن في بورته حوالي 000 6 شخص يعيشون في مناطق مختلفة من المدينة، وهي بيرتشغروف، وبريطانيا، وغلينفاتش، ولونسيلين، وماونت بليزانت، ومركز مدينة بورت.</p></section>
+<section class="part"><h2>التعليم</h2></section>
+<section class="part"><p>ومن المرجح أن يلتحق الأطفال في سن المدرسة الثانوية بمدرسة مقاطعة بورته المتوسطة اللغة الإنكليزية، أو مدرسة يزغول غيفون كودوم روندا، وهي مدرسة من النوع الويلزي، تقع في منطقة سيمر في بورته.</p></section>
+<section class="part"><h2>نقل</h2></section>
+<section class="part"><p>وتوجد في محطة بورته للسكك الحديدية خدمات لـ تريهربرت وكارديف على خط روندا. النقل في ويلز مسؤول عن خدمة السكك الحديدية المتاحة في بورت.</p></section>
+<section class="part"><p>وقد أدى بناء ممر بورت - تيلورز تاون (طريق الإغاثة في مرفأ) إلى حدوث ازدحام مروري واتجاهات. وقد افتُتح الالتفاف في 28 كانون الأول/ديسمبر 2006 ولكن أُنجزت أعمال تجميل الأراضي في نيسان/أبريل 2007.</p></section>
+<section class="part"><h2>واو - الرياضة وال</h2></section>
+<section class="part"><p>البلدة هي أيضاً منزل مصنع بوب، الذي افتتح في عام 2000 مع حفل افتتاح حضره توم جونز، وكريس ماثيوز وكيلي جونز. إنه في آن واحد استوديو تلفزيوني واستوديو تسجيلي. كما يساهم مالكو المبنى في المنطقة المحلية، ونظموا حفل العودة إلى الوطن في حديقة ينيسانغهاراد، بونتيبريد، في أيار/مايو 2005. في عام 2026، قام مالكو الشركة &quot;فالي كيدس&quot; بعرض مصنع البوب للبيع، مع مجموعة من الفنانين والمنظمات والسكان المحليين على أمل شراءه وجلبه إلى الملكية المجتمعية.</p></section>
+<section class="part"><p>بورت موطن لويلرغبي إتحاد الروجبي المنتسب نادي PRH Harlequins.</p></section>
+<section class="part"><p>رابطة ويلز لكرة القدم التابعة لرابطة ويلز لكرة القدم (بورت) يلعبون مبارياتهم المنزلية في (ديناس بارك) و قاعدتهم هي نادي (ويندهام) الدستوري</p></section>
+<section class="part"><p>بورت هي موطن نادي السيارات في ساوث ويلز، (S.W.A.C.)، و SWAC هي منظمي الرحله الويلزية. &quot;ملتقى ويلز&quot; كما يشار إليه كثيراً، أول مرة جرت في عام 1937 وشهدت العديد من كبار قادة السباقات الدولية الذين يشاركون على مر السنين.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="avondale-mine-disaster">Avondale Mine disaster</a></div></div></div>
+
+<div class="rate" data-k="porth" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=51.6138,-3.4095" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Porth" target="_blank" rel="noopener">Wikipedia &mdash; Porth</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: FruitMonkey, CC BY-SA 3.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Porth" target="_blank" rel="noopener">ويكيبيديا &mdash; Porth</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: FruitMonkey, CC BY-SA 3.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

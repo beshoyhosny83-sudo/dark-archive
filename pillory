@@ -1,0 +1,293 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Pillory" data-title-ar="Pillory"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pillory &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/pillory"><meta property="og:url" content="https://strange-history.pages.dev/pillory"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Pillory"><meta property="og:description" content="The pillory is related to the stocks.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/9/92/Daniel_Defoe_in_the_Pillory.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Torture" data-ar="التعذيب">Torture</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Daniel_Defoe_in_the_Pillory.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Torture" data-ar="التعذيب">Torture</div><h1 data-en="Pillory" data-ar="Pillory">Pillory</h1>
+<p class="hook" data-en="The pillory is a device made of a wooden or metal framework erected on a post, with holes for securing the head and hands, used during the medieval and renaissance periods for punishment by public humiliation and…" data-ar="">The pillory is a device made of a wooden or metal framework erected on a post, with holes for securing the head and hands, used during the medieval and renaissance periods for punishment by public humiliation and…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>6 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,470 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TitusOates-pilloried_300dpi.jpg/250px-TitusOates-pilloried_300dpi.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The 17th-century perjurer Titus Oates in a pillory - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:TitusOates-pilloried_300dpi.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>The pillory is a device made of a wooden or metal framework erected on a post, with holes for securing the head and hands, used during the medieval and renaissance periods for punishment by public humiliation and often further physical abuse. The pillory is related to the stocks.</p></section>
+<section class="part"><h2>Etymology</h2></section>
+<section class="part"><p>The word is documented in English since 1274 (attested in Anglo-Latin from c. 1189), and stems from Old French pellori (1168; modern French pilori, see below), itself from medieval Latin pilloria, of uncertain origin, perhaps a diminutive of Latin pila &#x27;pillar, stone barrier&#x27;.</p></section>
+<section class="part"><h2>Description</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Schandpfahl.png/250px-Schandpfahl.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Pillory from Dalarna Region, Sweden (Nordic Museum, Stockholm) - Rooke, CC0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Schandpfahl.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Dendermonde_Mespelarestraat_zonder_nummer_-_126705_-_onroerenderfgoed.jpg/250px-Dendermonde_Mespelarestraat_zonder_nummer_-_126705_-_onroerenderfgoed.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Stone pillory from the 18th century preserved in situ in Mespelare, Belgium. It is decorated with the coat of arms of the Goubau family, who at the time were the lords of the village. - Duchêne, Helena, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Dendermonde_Mespelarestraat_zonder_nummer_-_126705_-_onroerenderfgoed.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Rather like the lesser punishment called the stocks, the pillory consisted of hinged wooden boards forming holes through which the head or various limbs were inserted; then the boards were locked together to secure the captive. Pillories were set up to hold people in marketplaces, crossroads, and other public places. They were often placed on platforms to increase public visibility of the person; often a placard detailing the crime was placed nearby.</p></section>
+<section class="part"><p>In being forced to bend forward and stick their head and hands out in front of them, offenders in the pillory would have been extremely uncomfortable during their punishment. However, the main purpose in putting criminals in the pillory was to humiliate them publicly. On discovering that the pillory was occupied, people would excitedly gather in the marketplace to taunt, tease and laugh at the offender on display.</p></section>
+<section class="part"><p>Those who gathered to watch the punishment typically wanted (and were even encouraged) to make the offender&#x27;s experience as unpleasant as possible. In addition to being jeered and mocked, the criminal might be pelted with rotten food, mud, offal, dead animals, and animal excrement. Sometimes people were killed or maimed in the pillory because crowds could get too violent and pelt the offender with stones, bricks and other dangerous objects. However, when Daniel Defoe was sentenced to the pillory in 1703 for seditious libel, he was regarded as a hero by the crowd and was pelted with flowers.</p></section>
+<section class="part"><p>The criminal could also be sentenced to further punishments while in the pillory: humiliation by shaving off some or all hair or regular corporal punishment(s), notably flagellation or even permanent mutilation such as branding or having an ear cut off (cropping), as in the case of John Bastwick.</p></section>
+<section class="part"><p>In Protestant cultures (such as in the Scandinavian countries), the pillory would be the worldly part of a church punishment. The delinquent would therefore first serve the ecclesiastical part of his punishment on the pillory bench in the church itself, and then be handed to the worldly authorities to be bound to the Skampåle (literally: &quot;Shame Pole&quot;) for public humiliation.</p></section>
+<section class="part"><h2>Uses</h2></section>
+<section class="part"><p>Use of the pillory was restricted in England by the Pillory Abolition Act 1816 (56 Geo. 3. c. 138) to punishment for perjury or subornation. The pillory as penalty was abolished in England and Wales by the Pillory Abolition Act 1837 (7 Will. 4 &amp; 1 Vict. c. 23), after Lord John Russell had said &quot;I shall likewise propose to bring in a Bill to abolish the punishment of the pillory—a punishment which is never inflicted.&quot; However, the stocks remained in use, though extremely infrequently, until 1872. The last person to be pilloried in England was Peter James Bossy, who was convicted of &quot;wilful and corrupt perjury&quot; at the Old Bailey Oyer and Terminer in 1830. He was sentenced to seven years penal transportation to Van Diemen&#x27;s Land, six months in prison at Newgate and one hour in the pillory in the Old Bailey.</p></section>
+<section class="part"><p>In France, time in the &quot;pilori&quot; was usually limited to two hours. It was replaced in 1789 by &quot;exposition&quot;, and abolished in 1832. Two types of devices were used:</p></section>
+<section class="part"><p>Like other permanent apparatus for physical punishment, the pillory was often placed prominently and constructed more elaborately than necessary. It served as a symbol of the power of the judicial authorities, and its continual presence was seen as a deterrent, like permanent gallows for authorities endowed with high justice.</p></section>
+<section class="part"><p>The pillory was also in common use in other western countries and colonies, and similar devices were used in other, non-Western cultures. According to one source, the pillory was abolished as a form of punishment in the United States in 1839, but this cannot be entirely true because it was clearly in use in Delaware as recently as 1901. Governor Preston Lea finally signed a bill to abolish the pillory in Delaware in March 1905.</p></section>
+<section class="part"><p>Punishment by whipping-post remained on the books in Delaware until 1972, when it became the last state to abolish it. Delaware was the last state to sentence someone to whipping in 1963; however, the sentence was commuted. The last whipping in Delaware was in 1952.</p></section>
+<section class="part"><p>In Portugal today pillory has a different meaning. The Portuguese word is Pelourinho, which translates as &#x27;whipping post&#x27;. These monuments were of great importance to the Portuguese, in a tradition dating back to Roman times, when criminals were chained to them. They are stone columns with carved capitals, and they are usually located on the main square of the town, and/or in front of a major church or palace, or town hall. They symbolize local power and authority and were used for posting public notices. Pelourinhos are considered major local monuments, several clearly bearing the coat of arms of a king or queen.</p></section>
+<section class="part"><p>In Brazil (in its former capital, Salvador, the whole old quarter is known as Pelourinho) these structures were tall stone or wooden pillars in central squares and are remembered as sites to which enslaved people were chained and publicly tortured by whipping, as in Portuguese colonies in Africa (e.g. Cape Verde&#x27;s old capital, Cidade Velha). They were also used for posting notices.</p></section>
+<section class="part"><p>In Spain, the device was called picota or rollo. The insignia on the pillory column marked whose authority ruled the place. The picota was also used to expose the decapitated heads of criminals.</p></section>
+<section class="part"><h2>Similar humiliation devices</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Prisoners_whipped.jpg/250px-Prisoners_whipped.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Combined pillory and whipping post in New Castle County Jail, Delaware, 1907. The pillory sits in an elevated position to increase its visibility, while the whipping post is at ground level to provide more room for the whipper. - Unsure - from George Grantham Bain Collection., Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Prisoners_whipped.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>There was a variant (rather of the stocks type), called a barrel pillory, or Spanish mantle, used to punish drunks, which is reported in England and among its troops. It fitted over the entire body, with the head sticking out from a hole in the top. The criminal is put in either an enclosed barrel, forcing him to kneel in his own filth, or an open barrel, also known as &quot;barrel shirt&quot; or &quot;drunkards collar&quot; after the punishable crime, leaving him to roam about town or military camp and be ridiculed and scorned.</p></section>
+<section class="part"><p>Although a pillory, by its physical nature, could double as a whipping post to tie a criminal down for public flagellation (as used to be the case in many German sentences to staupenschlag), the two as such are separate punishments: the pillory is a sentence to public humiliation, whipping is essentially a painful corporal punishment. The combination of the pillory and the whipping post was one of the various punishments the Puritans of the Massachusetts Bay Colony applied to enforce religious and intellectual conformity on the whole community. Sometimes a single structure was built with separate locations for the two punishments, with a whipping post on the lower level and a pillory above (see image at right).</p></section>
+<section class="part"><p>When permanently present in sight of prisoners, whipping posts were thought to act as a deterrent against bad behaviour, especially when each prisoner had been subjected to a &quot;welcome beating&quot; on arrival, as in 18th-century Waldheim in Saxony (12, 18 or 24 whip lashes on the bare posterior tied to a pole in the castle courtyard, or by birch rod over the &quot;bock&quot;, a bench in the corner). Still a different penal use of such constructions is to tie the criminal down, possibly after a beating, to expose him for a long time to the elements, usually without food and drink, even to the point of starvation.</p></section>
+<section class="part"><p>Finger-pillories were at one time in common use as instruments of domestic punishment. Two stout pieces of oak, the top being hinged to the bottom or fixed piece, formed when closed a number of holes sufficiently deep to admit the finger to the second joint, holding the hand imprisoned. A finger-pillory is preserved in the parish church of Ashby-de-la-Zouch, Leicestershire.</p></section>
+<section class="part"><h2>Legacy</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Girls_in_stocks_at_Turku_Medieval_market_2015.jpg/250px-Girls_in_stocks_at_Turku_Medieval_market_2015.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A pillory at the Medieval Market in Turku, Finland - JIP, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Girls_in_stocks_at_Turku_Medieval_market_2015.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>While the pillory has left common use, the image remains preserved in the figurative use, which has become the dominant one, of the verb &quot;to pillory&quot; (attested in English since 1699), meaning &quot;to expose to public ridicule, scorn and abuse&quot;, or more generally to humiliate before witnesses.</p></section>
+<section class="part"><p>Corresponding expressions exist in other languages, e.g., clouer au pilori &quot;to nail to the pillory&quot; in French, mettere alla gogna in Italian, or poner en la picota in Spanish. In Dutch it is aan de schandpaal nagelen (nailing to the pole of shame) or aan de kaak stellen, placing even greater emphasis on the predominantly humiliating character as the Dutch word for pillory, schandpaal, literally meaning &quot;pole of shame&quot;.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TitusOates-pilloried_300dpi.jpg/250px-TitusOates-pilloried_300dpi.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The 17th-century perjurer Titus Oates in a pillory - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:TitusOates-pilloried_300dpi.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>المسكن عبارة عن جهاز مصنوع من إطار خشبي أو معدني مثبت على عمود، مع ثقوب لتثبيت الرأس واليدين، تم استخدامه خلال فترات العصور الوسطى وعصر النهضة للعقاب بالإذلال العلني وغالبًا ما يكون المزيد من الإيذاء الجسدي. الحبوب مرتبطة بالأسهم.</p></section>
+<section class="part"><h2>أصل الكلمة</h2></section>
+<section class="part"><p>الكلمة موثقة باللغة الإنجليزية منذ عام 1274 (موثقة باللغة الأنجلو لاتينية منذ عام 1189)، وتنبع من الفرنسية القديمة بيلوري (1168؛ الفرنسية الحديثة بيلوري، انظر أدناه)، وهي نفسها من بيلوريا اللاتينية في العصور الوسطى، من أصل غير مؤكد، وربما تصغير من اللاتينية بيلا "عمود، حاجز حجري".</p></section>
+<section class="part"><h2>الوصف</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Schandpfahl.png/250px-Schandpfahl.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Pillory from Dalarna Region, Sweden (Nordic Museum, Stockholm) - Rooke, CC0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Schandpfahl.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Dendermonde_Mespelarestraat_zonder_nummer_-_126705_-_onroerenderfgoed.jpg/250px-Dendermonde_Mespelarestraat_zonder_nummer_-_126705_-_onroerenderfgoed.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Stone pillory from the 18th century preserved in situ in Mespelare, Belgium. It is decorated with the coat of arms of the Goubau family, who at the time were the lords of the village. - Duchêne, Helena, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Dendermonde_Mespelarestraat_zonder_nummer_-_126705_-_onroerenderfgoed.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تشبه إلى حد ما العقوبة الأقل التي تسمى الأسهم، وتتكون من ألواح خشبية مفصلية تشكل ثقوبًا يتم من خلالها إدخال الرأس أو الأطراف المختلفة؛ ثم تم قفل الألواح معًا لتأمين الأسير. تم إنشاء الأعمدة لإبقاء الناس في الأسواق ومفترقات الطرق والأماكن العامة الأخرى. غالبًا ما يتم وضعها على منصات لزيادة الرؤية العامة للشخص؛ غالبًا ما يتم وضع لافتة توضح تفاصيل الجريمة في مكان قريب.</p></section>
+<section class="part"><p>من خلال إجبارهم على الانحناء للأمام ووضع رؤوسهم وأيديهم أمامهم، سيكون الجناة الموجودون في المسكن غير مرتاحين للغاية أثناء عقوبتهم. ومع ذلك، فإن الغرض الرئيسي من وضع المجرمين في المحظور هو إذلالهم علنًا. عند اكتشاف أن المنصة كانت مشغولة، كان الناس يتجمعون بحماس في السوق للتهكم على الجاني المعروض ومضايقته والضحك عليه.</p></section>
+<section class="part"><p>أولئك الذين تجمعوا لمشاهدة العقوبة أرادوا عادةً (وتم تشجيعهم) على جعل تجربة الجاني غير سارة قدر الإمكان. بالإضافة إلى الاستهزاء والسخرية، قد يتم رشق المجرم بالطعام الفاسد، والطين، ومخلفات الحيوانات، والحيوانات الميتة، وبراز الحيوانات. في بعض الأحيان يُقتل الناس أو يُشوهون في المنبر لأن الحشود يمكن أن تصبح عنيفة جدًا وترمي الجاني بالحجارة والطوب وغيرها من الأشياء الخطرة. ومع ذلك، عندما حُكم على دانييل ديفو بالسجن في عام 1703 بتهمة التشهير التحريضي، اعتبرته الجماهير بطلاً وتم رشقه بالزهور.</p></section>
+<section class="part"><p>يمكن أيضًا الحكم على المجرم بعقوبات إضافية أثناء وجوده في المسكن: الإذلال عن طريق حلق بعض أو كل الشعر أو العقوبات الجسدية المنتظمة، ولا سيما الجلد أو حتى التشويه الدائم مثل الوسم أو قطع الأذن (الاقتصاص)، كما في حالة جون باستويك.</p></section>
+<section class="part"><p>في الثقافات البروتستانتية (كما هو الحال في الدول الاسكندنافية)، ستكون حبوب منع الحمل هي الجزء الدنيوي من عقوبة الكنيسة. لذلك، سيخدم الجانح أولاً الجزء الكنسي من عقوبته على مقعد التشهير في الكنيسة نفسها، ثم يتم تسليمه إلى السلطات الدنيوية ليتم ربطه بـ Skampåle (حرفيًا: "عار القطب") للإذلال العلني.</p></section>
+<section class="part"><h2>الاستخدامات</h2></section>
+<section class="part"><p>تم تقييد استخدام حبوب منع الحمل في إنجلترا بموجب قانون إلغاء حبوب منع الحمل لعام 1816 (56 جيو. 3. ج. 138) للعقاب على الحنث باليمين أو الخضوع. تم إلغاء عقوبة المخدر في إنجلترا وويلز بموجب قانون إلغاء المخدر لعام 1837 (7 الوصايا 4 و 1 فيكتوريا ج. 23)، بعد أن قال اللورد جون راسل "سأقترح أيضًا تقديم مشروع قانون لإلغاء عقوبة المخدر - وهي العقوبة التي لا يتم فرضها أبدًا." ومع ذلك، ظلت المخزونات قيد الاستخدام، على الرغم من أنها نادرة للغاية، حتى عام 1872. وكان آخر شخص تعرض للسخرية في إنجلترا هو بيتر جيمس بوسي، الذي أدين "بالحنث المتعمد والفاسد" في Old Bailey Oyer and Terminer في عام 1830. وحُكم عليه بالسجن سبع سنوات نقلًا جزائيًا إلى أرض فان ديمين، وستة أشهر في السجن في نيوجيت وساعة واحدة في مخزن الحبوب في أولد بيلي.</p></section>
+<section class="part"><p>في فرنسا، كان الوقت في "بيلوري" يقتصر عادة على ساعتين. تم استبداله عام 1789 بـ "العرض"، وتم إلغاؤه عام 1832. تم استخدام نوعين من الأجهزة:</p></section>
+<section class="part"><p>مثل الأجهزة الدائمة الأخرى للعقاب الجسدي، غالبًا ما يتم وضع المنصة في مكان بارز ويتم بناؤها بشكل أكثر تفصيلاً من اللازم. لقد كان بمثابة رمز لقوة السلطات القضائية، وكان وجودها المستمر بمثابة رادع، مثل المشنقة الدائمة للسلطات التي تتمتع بعدالة عالية.</p></section>
+<section class="part"><p>كانت حبوب منع الحمل شائعة الاستخدام أيضًا في الدول والمستعمرات الغربية الأخرى، كما تم استخدام أجهزة مماثلة في ثقافات أخرى غير غربية. ووفقا لأحد المصادر، فقد ألغيت عقوبة حبوب منع الحمل كشكل من أشكال العقاب في الولايات المتحدة في عام 1839، ولكن هذا لا يمكن أن يكون صحيحا تماما لأنه كان من الواضح أنها كانت مستخدمة في ولاية ديلاوير حتى عام 1901. وأخيرا وقع الحاكم بريستون ليا على مشروع قانون لإلغاء حبوب منع الحمل في ولاية ديلاوير في مارس 1905.</p></section>
+<section class="part"><p>ظلت عقوبة الجلد موجودة في الكتب في ولاية ديلاوير حتى عام 1972، عندما أصبحت آخر ولاية تلغيها. كانت ولاية ديلاوير هي الولاية الأخيرة التي حكمت على شخص ما بالجلد في عام 1963؛ ومع ذلك، تم تخفيف الحكم. آخر جلد في ولاية ديلاوير كان في عام 1952.</p></section>
+<section class="part"><p>في البرتغال اليوم، حبوب منع الحمل لها معنى مختلف. الكلمة البرتغالية هي Pelourinho، والتي تُترجم على أنها "عمود الجلد". وكانت لهذه الآثار أهمية كبيرة عند البرتغاليين، في تقليد يعود إلى العصر الروماني، عندما كان المجرمين يُقيّدون بها. وهي عبارة عن أعمدة حجرية ذات تيجان منحوتة، وتقع عادة في الساحة الرئيسية للمدينة، و/أو أمام كنيسة أو قصر رئيسي، أو قاعة المدينة. إنها ترمز إلى القوة والسلطة المحلية وتستخدم لنشر الإشعارات العامة. تعتبر Pelourinhos من المعالم الأثرية المحلية الرئيسية، ومن الواضح أن العديد منها يحمل شعار النبالة لملك أو ملكة.</p></section>
+<section class="part"><p>في البرازيل (في عاصمتها السابقة سلفادور، يُعرف الحي القديم بأكمله باسم بيلورينو) كانت هذه الهياكل عبارة عن أعمدة حجرية أو خشبية طويلة في الساحات المركزية ويتم تذكرها كمواقع تم تقييد العبيد إليها وتعذيبهم علنًا بالجلد، كما هو الحال في المستعمرات البرتغالية في أفريقيا (على سبيل المثال، العاصمة القديمة للرأس الأخضر، سيداد فيلها). تم استخدامها أيضًا لنشر الإشعارات.</p></section>
+<section class="part"><p>في إسبانيا، كان الجهاز يسمى بيكوتا أو رولو. تشير الشارة الموجودة على العمود إلى من حكم المكان. كما تم استخدام البيكوتا لكشف رؤوس المجرمين المقطوعة الرأس.</p></section>
+<section class="part"><h2>أجهزة إذلال مماثلة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Prisoners_whipped.jpg/250px-Prisoners_whipped.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Combined pillory and whipping post in New Castle County Jail, Delaware, 1907. The pillory sits in an elevated position to increase its visibility, while the whipping post is at ground level to provide more room for the whipper. - Unsure - from George Grantham Bain Collection., Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Prisoners_whipped.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>كان هناك نوع مختلف (بدلاً من نوع المخزون)، يسمى البرميل، أو الوشاح الإسباني، يستخدم لمعاقبة السكارى، والذي تم الإبلاغ عنه في إنجلترا وبين قواتها. يتم تركيبه على الجسم بالكامل، مع خروج الرأس من فتحة في الأعلى. يتم وضع المجرم إما في برميل مغلق، مما يجبره على الركوع في قذارته، أو في برميل مفتوح، يُعرف أيضًا باسم "القميص البرميلي" أو "طوق السكير" بعد الجريمة التي يعاقب عليها القانون، مما يتركه يتجول في المدينة أو المعسكر العسكري ويتعرض للسخرية والازدراء.</p></section>
+<section class="part"><p>على الرغم من أن المشاية، بحكم طبيعتها المادية، يمكن أن تعمل كعمود جلد لربط المجرم بالجلد العلني (كما كان الحال في العديد من الأحكام الألمانية لعقوبة staupenschlag)، إلا أن العقوبتين في حد ذاتها عقوبتان منفصلتان: فالمشاجرة هي عقوبة للإذلال العلني، والجلد هو في الأساس عقوبة بدنية مؤلمة. كان الجمع بين عمود المنشور وعمود الجلد أحد العقوبات المختلفة التي طبقها المتشددون في مستعمرة خليج ماساتشوستس لفرض التوافق الديني والفكري على المجتمع بأكمله. في بعض الأحيان، تم بناء هيكل واحد بمواقع منفصلة للعقوبتين، مع عمود جلد في الطابق السفلي ومنصة أعلاه (انظر الصورة على اليمين).</p></section>
+<section class="part"><p>عندما كانت أعمدة الجلد موجودة بشكل دائم على مرأى من السجناء، كان يُعتقد أنها تعمل كرادع ضد السلوك السيئ، خاصة عندما تعرض كل سجين إلى "الضرب الترحيبي" عند وصوله، كما حدث في فالدهايم في ساكسونيا في القرن الثامن عشر (12 أو 18 أو 24 جلدة على المؤخرة العارية مربوطة بعمود في فناء القلعة، أو بواسطة قضيب من خشب البتولا فوق "القوس"، أو مقعد في الزاوية). لا يزال هناك استخدام جزائي مختلف لمثل هذه الإنشاءات وهو تقييد المجرم، ربما بعد الضرب، لتعريضه لفترة طويلة للعوامل الجوية، عادة بدون طعام وشراب، حتى إلى حد المجاعة.</p></section>
+<section class="part"><p>كانت وسادات الأصابع شائعة الاستخدام في وقت ما كأدوات للعقاب المنزلي. قطعتان قويتان من خشب البلوط، الجزء العلوي معلق بالجزء السفلي أو قطعة ثابتة، تتشكل عند إغلاق عدد من الثقوب العميقة بما يكفي للسماح بدخول الإصبع إلى المفصل الثاني، مما يؤدي إلى حبس اليد. تم الحفاظ على لوحة الإصبع في كنيسة أبرشية أشبي دي لا زوش، ليسيسترشاير.</p></section>
+<section class="part"><h2>تراث</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Girls_in_stocks_at_Turku_Medieval_market_2015.jpg/250px-Girls_in_stocks_at_Turku_Medieval_market_2015.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A pillory at the Medieval Market in Turku, Finland - JIP, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Girls_in_stocks_at_Turku_Medieval_market_2015.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>على الرغم من أن أداة التشهير قد تركت الاستخدام الشائع، إلا أن الصورة تظل محفوظة في الاستخدام المجازي، الذي أصبح الاستخدام المهيمن، للفعل "to polory" (الموثق باللغة الإنجليزية منذ عام 1699)، والذي يعني "التعرض للسخرية العامة والازدراء والإساءة"، أو بشكل أعم للإذلال أمام الشهود.</p></section>
+<section class="part"><p>توجد تعبيرات مقابلة في لغات أخرى، على سبيل المثال، clouer au pilori "للمسمار على حبوب منع الحمل" بالفرنسية، mettere alla gogna باللغة الإيطالية، أو poner en la picota باللغة الإسبانية. في الهولندية هي aan de schandpaal nagelen (تسمير على عمود العار) أو aan de kaak stellen، مع التركيز بشكل أكبر على الشخصية المهينة في الغالب مثل الكلمة الهولندية التي تعني حبوب، schandpaal، والتي تعني حرفيًا "قطب العار".</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="ducking-stool">Ducking stool</a></div></div></div>
+
+<div class="rate" data-k="pillory" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Pillory" target="_blank" rel="noopener">Wikipedia &mdash; Pillory</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Eyre Crowe, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Pillory" target="_blank" rel="noopener">ويكيبيديا &mdash; Pillory</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Eyre Crowe, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

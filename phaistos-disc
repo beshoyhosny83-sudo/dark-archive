@@ -1,0 +1,427 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Phaistos Disc" data-title-ar="Phaistos Disc"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phaistos Disc &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/phaistos-disc"><meta property="og:url" content="https://strange-history.pages.dev/phaistos-disc"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Phaistos Disc"><meta property="og:description" content="However, in most cases the precise nature of objects depicted is unknown.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/9/9d/Phaistos_Disc_%E2%80%94_Side_A.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Unexplained" data-ar="ظواهر غير مفسرة">Unexplained</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Phaistos_Disc_%E2%80%94_Side_A.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Unexplained" data-ar="ظواهر غير مفسرة">Unexplained</div><h1 data-en="Phaistos Disc" data-ar="Phaistos Disc">Phaistos Disc</h1>
+<p class="hook" data-en="The Phaistos Disc, or Phaistos Disk, is a disc of fired clay from the island of Crete, Greece, possibly from the middle or late Minoan Bronze Age (second millennium BC), bearing a text in an unknown script and…" data-ar="">The Phaistos Disc, or Phaistos Disk, is a disc of fired clay from the island of Crete, Greece, possibly from the middle or late Minoan Bronze Age (second millennium BC), bearing a text in an unknown script and…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 3/5</span><span>16 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,624 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Phaistos_01.jpg/330px-Phaistos_01.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Palace complex at Phaistos - Olaf Tausch, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Phaistos_01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>The Phaistos Disc, or Phaistos Disk, is a disc of fired clay from the island of Crete, Greece, possibly from the middle or late Minoan Bronze Age (second millennium BC), bearing a text in an unknown script and language. Its purpose and its original place of manufacture remain disputed. It is now on display at the archaeological museum of Heraklion. The name is sometimes spelled Phaestos or Festos.</p></section>
+<section class="part"><p>The disc was discovered in 1908 by the Italian archaeologist Luigi Pernier during the excavation of the Minoan palace of Phaistos. The disc is about 16 cm (6.3 in) in diameter and is covered on each side with a spiral text, consisting of a total of 242 occurrences of 45 distinct signs, which were created by pressing individual sign stamps onto the soft clay before firing. While its unique features initially led some scholars to suspect a forgery or hoax, the disc is now generally accepted by archaeologists as authentic.</p></section>
+<section class="part"><p>The disc has captured the imagination of amateur and professional palaeographers, and many attempts have been made to decipher the code behind the disc&#x27;s signs. While it is not clear that it is a script, most attempted decipherments assume that it is; most additionally assume a syllabary, others an alphabet or logography.</p></section>
+<section class="part"><h2>Discovery</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Table_Ph1.png/250px-Table_Ph1.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Linear A tablet PH-1 that was originally found by archaeologist Zakarias Iliakis next to the Phaistos Disc - Arthur Evans, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Table_Ph1.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The Phaistos Disc was discovered in the Minoan palace-site of Phaistos, near Hagia Triada, on the south coast of Crete; specifically, the disc was found in the basement of room 8 in building 101 of a group of buildings to the northeast of the main palace. This grouping of four rooms also served as a formal entry into the palace complex. Italian archaeologist Luigi Pernier recovered the intact &quot;dish&quot; on 3 July 1908 during his excavation of the first Minoan palace.</p></section>
+<section class="part"><p>The disc was found in the main cell of an underground &quot;temple depository&quot;. These basement cells, only accessible from above, were neatly covered with a layer of fine plaster. Their content was poor in precious artifacts, but rich in black earth and ashes, mixed with burnt bovine bones. In the northern part of the main cell, in the same black layer, a few centimetres south-east of the disc and about 50 cm (20 in) above the floor, Linear A tablet &#x27;PH-1&#x27; was also found.</p></section>
+<section class="part"><h2>Dating</h2></section>
+<section class="part"><p>Yves Duhoux (1977) dates the disc to between 1850 BC and 1600 BC (MM III in Minoan chronology) on the basis of Luigi Pernier&#x27;s report, which says that the disc was in a Middle Minoan undisturbed context. Jeppesen (1963) dates it to after 1400 (LM II–LM III in Minoan chronology). Doubting the viability of Pernier&#x27;s report, Louis Godart (1990) resigns himself to admitting that archaeologically, the disc may be dated to anywhere in Middle or Late Minoan times (MM I–LM III, a period spanning most of the second millennium BC). Jan Best suggests a date in the first half of the 14th century BC (LM IIIA) based on his dating of tablet PH-1.</p></section>
+<section class="part"><h2>Material</h2></section>
+<section class="part"><p>The disc is made of fine-grained clay. Some authors have stated that the clay does not appear to be of local origin, perhaps not even from Crete. It was intentionally and properly fired, unlike tablets and seals that were baked only accidentally.</p></section>
+<section class="part"><h2>Shape and dimensions</h2></section>
+<section class="part"><p>The disc is approximately cylindrical, about 16 cm (6.3 in) in diameter and almost 2 cm (0.8 in) thick, with rounded edges. More precisely, the outline is slightly egg-shaped, with the diameter varying from 15.8 to 16.5 cm (6.2 to 6.5 in) and the thickness from 1.6 to 2.1 cm (0.63 to 0.83 in). The disc is slightly concave on side A and convex on side B.</p></section>
+<section class="part"><h2>Typographic writing</h2></section>
+<section class="part"><p>The most remarkable feature of the Phaistos disc is that the embossed signs that comprise its inscription all result from pressing separate stamps – one for each symbol – into the soft clay before firing. Thus the disc can be seen as an early example of movable-type printing. Typesetter and linguist Herbert Brekle writes:</p></section>
+<section class="part"><p>If the disc is, as assumed, a textual representation, we are really dealing with a &quot;printed&quot; text, which fulfills all definitional criteria of the typographic principle. The spiral sequencing of the graphematical units, the fact that they are impressed in a clay disc (blind printing!) and not imprinted are merely possible technological variants of textual representation. The decisive factor is that the material &quot;types&quot; are proven to be repeatedly instantiated on the clay disc.</p></section>
+<section class="part"><p>A medieval example of a similar blind printing technique is the Prüfening dedicatory inscription of 1119 AD.</p></section>
+<section class="part"><p>Popular-science author Jared Diamond describes the disc as an example of a technological innovation that did not become widespread because it was made at the wrong time in history. Diamond contrasts the process with Gutenberg&#x27;s printing press.</p></section>
+<section class="part"><h2>Scribed lines</h2></section>
+<section class="part"><p>Besides the stamped symbols, there are a few markings made by scoring the moist clay with a sharp stylus. On each side there is a continuous spiral line that separates successive turns of the text. The strip between successive spires of this line is divided into sections by short radial lines, so that each section contains a few whole signs. The presumed start of the text, adjacent to the edge, is also marked by such a radial stroke, with the addition of five dots punched along it with the stylus. Finally, under some of the stamped signs, there are short oblique strokes.</p></section>
+<section class="part"><h2>Signs</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Diskos.von.Phaistos_Detail.1_11-Aug-2004_asb_PICT3372.JPG/250px-Diskos.von.Phaistos_Detail.1_11-Aug-2004_asb_PICT3372.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>User Asb on de.wikipedia, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Diskos.von.Phaistos_Detail.1_11-Aug-2004_asb_PICT3372.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Diskos.von.Phaistos_Detail.2_11-Aug-2004_asb_PICT3373.JPG/250px-Diskos.von.Phaistos_Detail.2_11-Aug-2004_asb_PICT3373.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>User Asb on de.wikipedia, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Diskos.von.Phaistos_Detail.2_11-Aug-2004_asb_PICT3373.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Diskos.von.Phaistos_Detail.3_11-Aug-2004_asb_PICT3374.JPG/250px-Diskos.von.Phaistos_Detail.3_11-Aug-2004_asb_PICT3374.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>User Asb on de.wikipedia, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Diskos.von.Phaistos_Detail.3_11-Aug-2004_asb_PICT3374.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Diskos.von.Phaistos_Detail.4_11-Aug-2004_asb_PICT3375.JPG/250px-Diskos.von.Phaistos_Detail.4_11-Aug-2004_asb_PICT3375.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>User Asb on de.wikipedia, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Diskos.von.Phaistos_Detail.4_11-Aug-2004_asb_PICT3375.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Sign list and counts</h2></section>
+<section class="part"><p>There are 45 distinct signs on the disc, occurring a total of 242 times—123 on side A and 119 on side B. In addition to these, a small diagonal line was incised with a stylus (not stamped) underneath some signs, a total of 18 times. The 45 symbols were numbered by Sir Arthur Evans from 01 to 45, and this numbering has been adopted by most researchers.</p></section>
+<section class="part"><p>The signs were added to the Unicode universal computer character (UCS) set in 2008, after a 2006 proposal by Michael Everson and John H. Jenkins. In the following table, the No. column is the Evans number of each sign; the Glyph column is a modern drawing of the symbol; and the Font column uses the UCS font available in the browser. The assigned Unicode names are PHAISTOS DISC SIGN followed by the names shown under Name in the table below, taken from a 1995 book by Louis Godart.</p></section>
+<section class="part"><p>One sign occurrence on side A is too damaged to identify. According to Godart, it may be sign 03 (TATTOOED HEAD) or 20 (DOLIUM); or less probably 08 (GAUNTLET) or 44 (SMALL AXE).: p.101 Theoretically, it could also be a 46th distinct sign.</p></section>
+<section class="part"><p>The sign images below are reversed left-to-right relative to their appearance on the disc, reflecting their presentation in most Western books and articles.</p></section>
+<section class="part"><p>Also, some signs occur in the disc in two or more orientations, rotated by 90 or 180 degrees. It is generally assumed that the rotation has no semantic or linguistic value, so the rotated copies are still the same symbol. Therefore, the &quot;normal&quot; orientation of those signs is not known, and might have been left to the scribe&#x27;s discretion.</p></section>
+<section class="part"><h2>Nature of depicted objects</h2></section>
+<section class="part"><p>Many of the signs are depictions of concrete objects with a recognizable general nature (such as humans, birds, plants, a boat), or parts thereof (heads, hides, flowers). However, in most cases the precise nature of objects depicted is unknown. The sign names assigned by scholars, in particular by Godart and the Unicode consortium, were rather arbitrary, often based on the slightest shape similarity.</p></section>
+<section class="part"><p>Symbol 21 (Godart&#x27;s &quot;COMB&quot;) was once conjectured to be a palace floorplan. However, this hypothesis was cast in doubt by the discovery of a vase with a nearly identical symbol incised on the bottom, believed to be a potter&#x27;s mark.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Marine_ritual_triton._Phaistos%2C_3600%E2%80%933000_BC%2C_AMH%2C_144493.jpg/250px-Marine_ritual_triton._Phaistos%2C_3600%E2%80%933000_BC%2C_AMH%2C_144493.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Ritual sea snail (triton) conch, decorated with red paint. Phaistos, 3600–3000 BC. - Zde, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Marine_ritual_triton._Phaistos%2C_3600%E2%80%933000_BC%2C_AMH%2C_144493.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Symbol 20 (&quot;DOLIUM&quot;) was assumed to be the conch of a large sea snail, such as Tonna dolium or some Eudolium or Charonia species. One such conch was found at Phaistos and is believed to have been used as a musical instrument for ritual uses.</p></section>
+<section class="part"><h2>Sign distribution</h2></section>
+<section class="part"><p>The distribution of symbols is highly non-random, and quite different between the two sides. Evans&#x27;s symbol 02 (PLUMED HEAD) is the most frequent one, occurring 19 times—14 of them on side A. The next most frequent signs are 07 (HELMET), with 18 occurrences, mostly on side B; 12 (SHIELD), with 17, mostly on side A; and 27 (HIDE), with 15, of which 10 on side A.</p></section>
+<section class="part"><p>Still, 26 of the 45 symbols occur on both sides, at least once on each. The most common signs that occur on only one side are 31 (EAGLE), on side A, and 22 (SLING), on side B; both with five occurrences each.</p></section>
+<section class="part"><p>The following table shows how many distinct signs (Sign count) have the same number of occurrences (Frequency). The third number in each column is the product of the two numbers above, that is, the total number of occurrences (Token count) of those signs:</p></section>
+<section class="part"><p>The nine hapaxes (symbols occurring just once) are 04 (A5), 05 (B3), 11 (A13), 15 (B8), 17 (A24), 30 (B27), 42 (B9), 43 (B4), 44 (A7). Of the eight twice-occurring symbols, four (03, 21, 28, 41) occur on side A only, three (09, 16, 20) on side B only, and only one (14) occurs on both sides.</p></section>
+<section class="part"><h2>Sign correlations</h2></section>
+<section class="part"><p>The distribution of symbol pairs too is highly non-uniform. For example, of the 17 occurrences of sign 12 (SHIELD), thirteen follow immediately sign 02 (PLUMED HEAD).</p></section>
+<section class="part"><h2>Text</h2></section>
+<section class="part"><p>The following is a single image of the text &quot;unrolled&quot;. While the order of the characters is left-to-right reversed, the signs themselves are in the original orientation.</p></section>
+<figure><img src="//upload.wikimedia.org/wikipedia/en/5/50/PhaistosDiskTranscribed.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail_unscaled" alt="" loading="lazy"><figcaption>Unrolled and left-to-right reversed image of the text. - PD &middot; <a href="https://commons.wikimedia.org/wiki/File:PhaistosDiskTranscribed.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Directionality</h2></section>
+<section class="part"><p>Evans, at one point, published an assertion that the disc had been written, and should be read, from the center out, because it would have been easiest to place the inscription first and then size the disc to fit the text. There is general agreement that he was wrong, and Evans himself later changed his mind: the inscription was made, and should be read, in the clockwise sense, from the outside in toward the center, as with the similar spiral inscription on the Lead Plaque of Magliano.: 649</p></section>
+<section class="part"><h2>&quot;Words&quot;</h2></section>
+<section class="part"><p>The signs are laid out on each side as a single spiral text, which is split by the inscribed radial strokes into groups. These groups are conventionally called &quot;words&quot;, even though their true linguistic or other nature is not known. Both ends of the text on each side are also assumed to be &quot;word&quot; boundaries. There are 61 such &quot;words&quot; on the Disc, with two to seven sign occurrences each: 31 on side A and 30 on side B. These &quot;words&quot; are conventionally numbered A1 to A31 and B1 to B30, reading from right to left (clockwise, edge-to-center).</p></section>
+<section class="part"><p>There may be one additional radial stroke near the center of side A, over-stamped by the sign 03 (TATTOOED HEAD), between sign 10 (ARROW) and the central sign 38 (ROSETTE). However, most scholars ignore that possible stroke and count the last three symbols as a single &quot;word&quot; 10-03-38 (which happens to occur also at about the same position on the next-to-last turn).</p></section>
+<section class="part"><p>On both sides, there is a radial line also right before the start (outermost end) of the text, with five dots punched along it using a sharp round stylus.</p></section>
+<section class="part"><h2>&quot;Paragraphs&quot;</h2></section>
+<section class="part"><p>The short oblique strokes that were drawn with a stylus (not stamped) below some signs are always attached to the last sign of a &quot;word&quot; (assuming outside-in reading direction). Their meaning is a matter of discussion. One hypothesis, supported by Evans, is that they further subdivide the text into &quot;paragraphs&quot;.</p></section>
+<section class="part"><h2>Transcriptions</h2></section>
+<section class="part"><p>The following transcriptions of the text all assume a right-to-left (clockwise, edge-to-center) reading direction on the disc, starting at the vertical (radial) line of five dots. In these transcription, however, the order of the characters has been flipped, so that they should be read left-to-right and top-to-bottom. The oblique stroke is assumed to indicate the last word of a &quot;paragraph&quot;. A horizontal line has been added after each &quot;paragraph&quot; for clarity.</p></section>
+<section class="part"><p>For consistency with most published sources, these transcriptions assume that there is an oblique stroke at the end of word A24, even though high-resolution images show it to be just a crack.</p></section>
+<section class="part"><p>The following is a rendering of the Phaistos Disc inscription in Unicode characters from the Phaistos code block (code points +101D0 to +101FC). The radial strokes are denoted by the ASCII character &quot;|&quot; (+7C), and the oblique subscripted stroke by the comma-like PHAISTOS DISK COMBINING OBLIQUE STROKE (+101FD) after the affected symbol. The radial stroke with five dots, that indicates the presumed start of text, is denoted by the ISO Latin 1 character &quot;¦&quot; (+A6). The boxed question mark &quot;⍰&quot; (+2370) denotes the illegible sign in word A8. The appearance of the signs will depend on the font used by the browser, but normally they should all be left-to-right flipped relative to their appearance on the disc.</p></section>
+<section class="part"><p>The following transcription uses modern drawings of the signs, which are left-to-right reversed with respect to their appearance on the disc. The labels A1-A31 and B1-B30 are the traditional word numbers.</p></section>
+<section class="part"><p>The following transcription uses the Evans numbers for the signs. The vertical bar characters &quot;¦&quot; and &quot;|&quot; represent the start-of-text and word-separating radial lines, respectively. The slash &quot;/&quot; denotes the oblique stroke under the preceding sign. The caret &quot;^&quot; indicates the transition from the first turn of the text (along the disc&#x27;s edge) to the inner turns, and &quot;?&quot; is the unreadable sign.</p></section>
+<section class="part"><h2>Corrections</h2></section>
+<section class="part"><p>The disc shows signs of corrections having been made, with some signs erased and over-printed by other signs.</p></section>
+<section class="part"><p>Godart describes these corrections as occurring in the following words: A1 (signs 02-12-13-01), A4 (29-29-34) together with A5 (02-12-04), A8 (12), A10 (02-41-19?-35), A12 (12), A16 (12-31-26?), A17 (second 27?), A29 (second 27?), B1 (12-22), B3 (37?), B4 (22-25 imprinted over the same), B10 (07?-24?-40?), B13 (beside 29?). Question marks indicate uncertainty about that particular sign being the result of a correction.: p.99–109</p></section>
+<section class="part"><p>The borders of word B28 were also widened to make room for sign 02.: p.107: p.34–35</p></section>
+<section class="part"><h2>Sign rotations</h2></section>
+<section class="part"><p>The two signs 27 (HIDE) in word A29 are rotated 180 degrees compared with all other occurrences of this sign: &quot;head down&quot; versus &quot;head up&quot;. This rotation might be motivated by lack of space in A29.: p.24</p></section>
+<section class="part"><p>Arie Cate observed that if signs rotations were random with uniform distribution, then the probability that they end up in only two (or three) signs is very small.</p></section>
+<section class="part"><h2>Signs in adjacent windings</h2></section>
+<section class="part"><p>There are several locations on side A where two occurrences of the same sign lie near each other in adjacent turns of the spiral, such as sign 02 (PLUMED HEAD) in word A1 and in word A14. Also the two 27 signs (HIDE) signs in word A29 are upside down, with the &quot;heads&quot; pointing to the HIDE sign of word A23, in the adjacent turn. Arie Cate claims that the probability of these alignments being coincidental is rather small.</p></section>
+<section class="part"><h2>Origin of the artifact</h2></section>
+<section class="part"><p>For the first few decades after its discovery most scholars argued strongly against the local origin of the artifact. Evans: p.24 wrote that:</p></section>
+<section class="part"><p>.when one comes to compare the figures in detail with those of the Minoan hieroglyphic signary, very great discrepancy is observable. Out of the forty-five separate signs on the Phaistos Disk, no more than ten more or less resemble Cretan hieroglyphic forms. The human figures in their outline and costume are non-Minoan. The representation of the ship also differs from all similar designs that occur either among the hieroglyphic or the linear documents of Crete.</p></section>
+<section class="part"><p>Gustave Glotz claimed that the clay was not from Crete.: p.381 Ipsen concluded that the disc was certainly from somewhere on the Aegean; however, because of its differences from Linear A or B, he, like Evans, supported a non-Cretan origin for the Disc. He observes, however, that since Linear A was a common Aegean script such an assumption will not resolve the problem of multiplicity.: p.15</p></section>
+<section class="part"><p>However, the consensus on this question changed in later decades, as a few other artifacts were found on Crete with significant resemblances to the disc. For instance, a vase found at Knossos (Vase 14 236) bears a stamped sign identical to the disc&#x27;s 25 SHIELD sign (a circle with seven dots). Also, under the bottom of a bowl found in 1965 at Phaistos (bowl F 4718 from the House South of the Ramp) there is a sign in relief, believed to be a potter&#x27;s mark, that is practically identical to sign 21 (COMB). A very similar sign is found as an impression on a sealing from a deposit of administrative documents discovered in 1955, beneath Room 25 of the Second Palace of Phaistos (sealing CMS II.5, n. 246). Female images with pendulous breasts have also been found at Malia and Phaistos.: p.125 The Arkalochori Axe also bears a short inscription that uses several signs similar to those of the disc.</p></section>
+<section class="part"><p>These and other finds have made Cretan origin more popular. This view was expressed by Michael Trauth in 1990, Yves Duhoux in 2000 and Andrew Robinson in 2008.</p></section>
+<section class="part"><h2>Hoax hypothesis</h2></section>
+<section class="part"><p>The uniqueness of the script, of the spiral arrangement, and of the method of writing (individual glyph stamps) have led some scholars to raise the possibility that the Phaistos disc is a 1908 forgery or hoax. It was pointed out that the date of manufacture has never been established by thermoluminescence dating. Andrew Robinson concurs that thermoluminescence dating would be highly desirable, but does not endorse the forgery arguments. Parallels with several Minoan objects discovered after the Phaistos disc all suggest the disc&#x27;s authenticity: for instance between the &quot;comb&quot; (sign 21) and symbols discovered on a sealing in 1955 and a bowl in 1965; between the spiral layout and that of a ring discovered in 1926 at Knossos; and with several signs known from fragments of Impressed Fine Ware from Phaistos.</p></section>
+<section class="part"><h2>Decipherment attempts</h2></section>
+<section class="part"><p>A great deal of speculation developed around the disc during the 20th century, particularly capturing the imagination of amateur archeologists. Many attempts have been made to decipher the code behind the disc&#x27;s signs, with a wide variety of theories having been suggested, including prayers, a narrative or an adventure story, a &quot;psalterion&quot;, a call to arms, a board game, and a geometric theorem; some of these theories are considered to be pseudoarchaeology, with little realistic chance of being accurate.</p></section>
+<section class="part"><p>Most linguistic interpretations assume a syllabary, based on the proportion of 45 symbols in a text of 241 tokens typical for that type of script; some assume a syllabary with interspersed logographic symbols, a property of every known syllabary of the Ancient Near East (Linear B as well as cuneiform and hieroglyphic writing). There are, however, also alphabetic and purely logographical interpretations.</p></section>
+<section class="part"><p>While enthusiasts still believe the mystery can be solved, scholarly attempts at decipherment are thought to be unlikely to succeed unless more examples of the signs turn up elsewhere, as it is generally thought that there is not enough context available for meaningful analysis. Any decipherment without external confirmation, such as successful comparison to other inscriptions, is unlikely to be accepted as conclusive.</p></section>
+<section class="part"><h2>Comparison with other scripts</h2></section>
+<section class="part"><p>While the Phaistos disc writing system is, on the whole, very different from other known scripts, several scholars have argued against it being an entirely independent invention. Gunther Ipsen argued that the creator must have been influenced by other scripts, and points out the Hieroglyphic Luwian script from Anatolia as an example of an original script inspired by other writing systems (its symbol values inspired by cuneiform, its shapes by Egyptian hieroglyphs).: p.11</p></section>
+<section class="part"><p>Several scholars have proposed that the Phaistos signs are older or alternate forms of Linear A glyphs, specifically. Others have pointed to similar resemblances with the Anatolian (Luwian) hieroglyphs, or with Egyptian hieroglyphs. More remote possibilities are the Phoenician abjad or the Byblos syllabary.</p></section>
+<section class="part"><p>Comparison of the disc&#x27;s signs with those of Linear A inscriptions go back to Evans in 1909. In 1959, Benjamin Schwartz asserted a genetic relationship between the Phaistos Disc script and the Cretan linear scripts.: p.108 Similar claims were made also by Werner Nahm in 1975, Torsten Timm in 2004, and others.</p></section>
+<section class="part"><p>Some of these proposals point to similarities between some glyphs, such as 12 (SHIELD), 43 (STRAINER), and 31 (EAGLE) to both Linear A and Linear B characters, and conjecture that they may have the same phonetic values—respectively &#x27;qe&#x27;, &#x27;ta&#x27;, and &#x27;ku&#x27;. Based on the Linear A character distribution patterns collected by Giulio Facchetti, Torsten Timm goes as far as identifying 20 of the 45 characters with Linear A/B signs.</p></section>
+<section class="part"><p>Parallels between the Phaistos disc script and Anatolian hieroglyphs were proposed, among others, by S. Davis in 1961 and Jan Best and Fred Woudhuizen in 1988. In 2004, Winfried Achterberg and others proposed an extensive mapping to Anatolian hieroglyphs, which led them to a full decipherment claim. The third revised and extended edition of the authors&#x27; monograph on the subject was published in 2021.</p></section>
+<section class="part"><h2>Summary table</h2></section>
+<section class="part"><p>The following table summarizes the proposed identifications of Phaistos signs with Linear A, the Arkalochori Axe glyphs, and Luwian hieroglyphs:</p></section>
+<section class="part"><h2>List of decipherment claims</h2></section>
+<section class="part"><p>Decipherment claims can be categorized into linguistic decipherments, identifying the language of the inscription, and non-linguistic decipherments. A purely logographical reading is not linguistic in the strict sense: while it may reveal the meaning of the inscription, it will not allow for the identification of the underlying language.</p></section>
+<section class="part"><h2>Linguistic</h2></section>
+<section class="part"><p>Unless said otherwise, the attempts below assumed the right-to-left (clockwise, edge-to-center) reading direction, starting with side A.</p></section>
+<section class="part"><h2>Unicode</h2></section>
+<section class="part"><p>A set of 46 symbols from the Phaistos Disc, comprising Evans&#x27;s 45 signs and one combining oblique stroke, have been encoded in Unicode since April 2008 (Unicode version 5.1). They are assigned to the range 101D0–101FF in Plane 1 (the Supplementary Multilingual Plane). These characters were encoded with strong left-to-right directionality, and so in code charts and text (such as elsewhere on this page) the glyphs are mirrored from the way they appear on the disc itself.</p></section>
+<section class="part"><h2>Modern use</h2></section>
+<section class="part"><p>Side A of the Phaistos Disc is used as the logo of FORTH, one of the largest research centers in Greece.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Phaistos_01.jpg/330px-Phaistos_01.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Palace complex at Phaistos - Olaf Tausch, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Phaistos_01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>قرص فايستوس، أو قرص فايستوس، هو قرص من الطين المحروق من جزيرة كريت، اليونان، ربما من منتصف أو أواخر العصر البرونزي المينوي (الألفية الثانية قبل الميلاد)، ويحمل نصًا بخط ولغة غير معروفين. ولا يزال الغرض منه ومكان تصنيعه الأصلي موضع خلاف. وهي معروضة الآن في متحف هيراكليون الأثري. يتم كتابة الاسم أحيانًا Phaestos أو Festos.</p></section>
+<section class="part"><p>تم اكتشاف القرص في عام 1908 من قبل عالم الآثار الإيطالي لويجي بيرنييه أثناء التنقيب في قصر فايستوس المينوسي. يبلغ قطر القرص حوالي 16 سم (6.3 بوصة) وهو مغطى من كل جانب بنص حلزوني يتكون من إجمالي 242 تكرارًا لـ 45 علامة مميزة، تم إنشاؤها عن طريق الضغط على طوابع الإشارة الفردية على الطين الناعم قبل إطلاق النار. في حين أن ميزاته الفريدة دفعت بعض العلماء في البداية إلى الاشتباه في أنه مزيف أو خدعة، إلا أن علماء الآثار يعتبرون الآن القرص أصليًا بشكل عام.</p></section>
+<section class="part"><p>استحوذ القرص على مخيلة مؤلفي الحفريات الهواة والمحترفين، وتم إجراء العديد من المحاولات لفك الشفرة الموجودة خلف علامات القرص. في حين أنه ليس من الواضح أنه نص، فإن معظم محاولات فك التشفير تفترض أنه كذلك؛ بالإضافة إلى ذلك، يفترض معظمهم مقطعًا لفظيًا، بينما يفترض البعض الآخر أبجدية أو شعارًا.</p></section>
+<section class="part"><h2>اكتشاف</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Table_Ph1.png/250px-Table_Ph1.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Linear A tablet PH-1 that was originally found by archaeologist Zakarias Iliakis next to the Phaistos Disc - Arthur Evans, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Table_Ph1.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تم اكتشاف قرص فايستوس في موقع قصر مينوان في فايستوس، بالقرب من آيا تريادا، على الساحل الجنوبي لجزيرة كريت؛ وعلى وجه التحديد، تم العثور على القرص في قبو الغرفة رقم 8 في المبنى رقم 101 من مجموعة المباني الواقعة شمال شرق القصر الرئيسي. كانت هذه المجموعة المكونة من أربع غرف أيضًا بمثابة مدخل رسمي إلى مجمع القصر. استعاد عالم الآثار الإيطالي لويجي بيرنييه "الطبق" السليم في 3 يوليو 1908 أثناء تنقيبه في أول قصر مينوي.</p></section>
+<section class="part"><p>تم العثور على القرص في الزنزانة الرئيسية لـ "مستودع المعبد" تحت الأرض. كانت خلايا الطابق السفلي هذه، التي لا يمكن الوصول إليها إلا من الأعلى، مغطاة بشكل أنيق بطبقة من الجص الناعم. كان محتواها فقيرًا في المصنوعات اليدوية الثمينة، لكنه غني بالتراب الأسود والرماد الممزوج بعظام الأبقار المحترقة. في الجزء الشمالي من الخلية الرئيسية، في نفس الطبقة السوداء، على بعد بضعة سنتيمترات جنوب شرق القرص وحوالي 50 سم (20 بوصة) فوق الأرض، تم العثور أيضًا على لوح Linear A 'PH-1'.</p></section>
+<section class="part"><h2>التعارف</h2></section>
+<section class="part"><p>يؤرخ إيف دوهوكس (1977) القرص إلى ما بين 1850 قبل الميلاد و1600 قبل الميلاد (MM III في التسلسل الزمني المينوي) على أساس تقرير لويجي بيرنييه، الذي يقول أن القرص كان في سياق مينوي وسطي غير مضطرب. Jeppesen (1963) يرجع تاريخه إلى ما بعد عام 1400 (LM II – LM III في التسلسل الزمني المينوي). شكك لويس جودارت (1990) في جدوى تقرير بيرنييه، واعترف بأنه من الناحية الأثرية، يمكن تأريخ القرص إلى أي مكان في العصور المينوية الوسطى أو المتأخرة (MM I – LM III، وهي فترة امتدت معظم الألفية الثانية قبل الميلاد). يقترح جان بيست تاريخًا في النصف الأول من القرن الرابع عشر قبل الميلاد (LM IIIA) بناءً على تأريخه للوح PH-1.</p></section>
+<section class="part"><h2>مادة</h2></section>
+<section class="part"><p>القرص مصنوع من الطين الناعم الحبيبات. ذكر بعض المؤلفين أن الطين لا يبدو أنه من أصل محلي، وربما ليس حتى من جزيرة كريت. لقد تم إطلاقه عمدًا وبشكل صحيح، على عكس الأقراص والأختام التي تم خبزها عن طريق الخطأ فقط.</p></section>
+<section class="part"><h2>الشكل والأبعاد</h2></section>
+<section class="part"><p>القرص أسطواني تقريبًا، ويبلغ قطره حوالي 16 سم (6.3 بوصة) وسمكه حوالي 2 سم (0.8 بوصة)، مع حواف مستديرة. بتعبير أدق، يكون المخطط على شكل بيضة قليلاً، ويتراوح قطره من 15.8 إلى 16.5 سم (6.2 إلى 6.5 بوصة) وسمكه من 1.6 إلى 2.1 سم (0.63 إلى 0.83 بوصة). القرص مقعر قليلاً في الجانب A، ومحدب في الجانب B.</p></section>
+<section class="part"><h2>الكتابة المطبعية</h2></section>
+<section class="part"><p>الميزة الأكثر بروزًا في قرص فايستوس هي أن العلامات المنقوشة التي تشكل نقشه جميعها ناتجة عن ضغط طوابع منفصلة - واحدة لكل رمز - في الطين الناعم قبل حرقها. وبالتالي يمكن اعتبار القرص مثالًا مبكرًا للطباعة المنقولة. كتب كاتب الحروف واللغوي هربرت بريكل:</p></section>
+<section class="part"><p>إذا كان القرص، كما هو مفترض، تمثيلًا نصيًا، فإننا نتعامل حقًا مع نص "مطبوع"، يلبي جميع المعايير التعريفية لمبدأ الطباعة. إن التسلسل الحلزوني للوحدات الرسومية، وحقيقة أنها مطبوعة في قرص طيني (طباعة عمياء!) وليست مطبوعة، هي مجرد متغيرات تكنولوجية محتملة للتمثيل النصي. العامل الحاسم هو أن "أنواع" المواد قد تم إثبات ظهورها بشكل متكرر على القرص الطيني.</p></section>
+<section class="part"><p>أحد الأمثلة في العصور الوسطى لتقنية الطباعة العمياء المماثلة هو نقش بروفينينج الإهداءي لعام 1119 م.</p></section>
+<section class="part"><p>يصف مؤلف العلوم الشعبية جاريد دايموند القرص بأنه مثال على الابتكار التكنولوجي الذي لم ينتشر على نطاق واسع لأنه تم صنعه في الوقت الخطأ من التاريخ. يقارن دايموند العملية مع مطبعة جوتنبرج.</p></section>
+<section class="part"><h2>خطوط مكتوبة</h2></section>
+<section class="part"><p>إلى جانب الرموز المختومة، هناك بعض العلامات التي تم إجراؤها عن طريق خدش الطين الرطب بقلم حاد. يوجد على كل جانب خط حلزوني متواصل يفصل بين المنعطفات المتعاقبة للنص. وينقسم الشريط الموجود بين الأبراج المتعاقبة لهذا الخط إلى أقسام بواسطة خطوط شعاعية قصيرة، بحيث يحتوي كل قسم على بضع علامات كاملة. يتم أيضًا تمييز البداية المفترضة للنص، المجاورة للحافة، بمثل هذه الضربة الشعاعية، مع إضافة خمس نقاط مثقوبة على طولها باستخدام القلم. وأخيرًا، تحت بعض العلامات المختومة، توجد خطوط مائلة قصيرة.</p></section>
+<section class="part"><h2>علامات</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Diskos.von.Phaistos_Detail.1_11-Aug-2004_asb_PICT3372.JPG/250px-Diskos.von.Phaistos_Detail.1_11-Aug-2004_asb_PICT3372.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>User Asb on de.wikipedia, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Diskos.von.Phaistos_Detail.1_11-Aug-2004_asb_PICT3372.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Diskos.von.Phaistos_Detail.2_11-Aug-2004_asb_PICT3373.JPG/250px-Diskos.von.Phaistos_Detail.2_11-Aug-2004_asb_PICT3373.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>User Asb on de.wikipedia, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Diskos.von.Phaistos_Detail.2_11-Aug-2004_asb_PICT3373.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Diskos.von.Phaistos_Detail.3_11-Aug-2004_asb_PICT3374.JPG/250px-Diskos.von.Phaistos_Detail.3_11-Aug-2004_asb_PICT3374.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>User Asb on de.wikipedia, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Diskos.von.Phaistos_Detail.3_11-Aug-2004_asb_PICT3374.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Diskos.von.Phaistos_Detail.4_11-Aug-2004_asb_PICT3375.JPG/250px-Diskos.von.Phaistos_Detail.4_11-Aug-2004_asb_PICT3375.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>User Asb on de.wikipedia, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Diskos.von.Phaistos_Detail.4_11-Aug-2004_asb_PICT3375.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>قائمة التوقيع والتهم</h2></section>
+<section class="part"><p>هناك 45 علامة مميزة على القرص، حدثت في المجموع 242 مرة - 123 على الجانب أ و119 على الجانب ب. بالإضافة إلى ذلك، تم حفر خط قطري صغير بقلم (غير مختوم) تحت بعض العلامات، بإجمالي 18 مرة. تم ترقيم الرموز الـ 45 بواسطة السير آرثر إيفانز من 01 إلى 45، وقد تم اعتماد هذا الترقيم من قبل معظم الباحثين.</p></section>
+<section class="part"><p>تمت إضافة العلامات إلى حرف الكمبيوتر العالمي Unicode (UCS) الذي تم تعيينه في عام 2008، بعد اقتراح قدمه مايكل إيفرسون وجون إتش جينكينز في عام 2006. في الجدول التالي، عمود "الرقم" هو رقم إيفانز لكل علامة؛ العمود Glyph هو رسم حديث للرمز؛ ويستخدم عمود الخط خط UCS المتوفر في المتصفح. أسماء Unicode المخصصة هي PHAISTOS DISC SIGN متبوعة بالأسماء الموضحة تحت الاسم في الجدول أدناه، المأخوذة من كتاب صدر عام 1995 للويس جودارت.</p></section>
+<section class="part"><p>حدث علامة واحدة على الجانب A تالف جدًا بحيث لا يمكن تحديده. وفقًا لغودار، قد تكون العلامة 03 (الرأس الموشوم) أو 20 (دوليوم)؛ أو على الأرجح 08 (GAUNTLET) أو 44 (SMALL AXE).: ص.101 من الناحية النظرية، يمكن أن تكون أيضًا العلامة المميزة رقم 46.</p></section>
+<section class="part"><p>صور اللافتة أدناه معكوسة من اليسار إلى اليمين بالنسبة لظهورها على القرص، مما يعكس عرضها في معظم الكتب والمقالات الغربية.</p></section>
+<section class="part"><p>كما أن بعض العلامات تحدث في القرص في اتجاهين أو أكثر، بحيث يتم تدويره بمقدار 90 أو 180 درجة. ومن المفترض بشكل عام أن التدوير ليس له قيمة دلالية أو لغوية، وبالتالي فإن النسخ المدورة لا تزال هي نفس الرمز. ولذلك، فإن الاتجاه "الطبيعي" لتلك العلامات غير معروف، وربما ترك لتقدير الناسخ.</p></section>
+<section class="part"><h2>طبيعة الأشياء المصورة</h2></section>
+<section class="part"><p>العديد من العلامات عبارة عن تصوير لأشياء ملموسة ذات طبيعة عامة يمكن التعرف عليها (مثل البشر والطيور والنباتات والقوارب) أو أجزاء منها (الرؤوس والجلود والزهور). ومع ذلك، في معظم الحالات، تكون الطبيعة الدقيقة للأشياء المصورة غير معروفة. كانت أسماء العلامات التي حددها العلماء، ولا سيما من قبل جودارت واتحاد يونيكود، عشوائية إلى حد ما، وغالبًا ما كانت تعتمد على أدنى تشابه في الشكل.</p></section>
+<section class="part"><p>تم تخمين الرمز 21 ("COMB" الخاص بـ Godart) على أنه مخطط لأرضية القصر. ومع ذلك، فقد تم التشكيك في هذه الفرضية من خلال اكتشاف مزهرية تحمل رمزًا مطابقًا تقريبًا محفورًا في الأسفل، ويُعتقد أنها علامة الخزاف.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Marine_ritual_triton._Phaistos%2C_3600%E2%80%933000_BC%2C_AMH%2C_144493.jpg/250px-Marine_ritual_triton._Phaistos%2C_3600%E2%80%933000_BC%2C_AMH%2C_144493.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Ritual sea snail (triton) conch, decorated with red paint. Phaistos, 3600–3000 BC. - Zde, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Marine_ritual_triton._Phaistos%2C_3600%E2%80%933000_BC%2C_AMH%2C_144493.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>من المفترض أن يكون الرمز 20 ("DOLIUM") عبارة عن محارة حلزون بحري كبير، مثل Tonna dolium أو بعض أنواع Eudolium أو Charonia. تم العثور على أحد هذه المحار في فايستوس ويعتقد أنه تم استخدامه كأداة موسيقية لاستخدامات الطقوس.</p></section>
+<section class="part"><h2>توزيع التوقيع</h2></section>
+<section class="part"><p>توزيع الرموز غير عشوائي إلى حد كبير، ومختلف تمامًا بين الجانبين. رمز إيفانز 02 (الرأس المنتفخ) هو الأكثر شيوعًا، ويتكرر 19 مرة - 14 منها على الجانب A. العلامات التالية الأكثر شيوعًا هي 07 (خوذة)، مع 18 تكرارًا، معظمها على الجانب B؛ 12 (SHIELD)، منها 17، معظمها في الجانب A؛ و27 (إخفاء)، منها 15، منها 10 على الجانب أ.</p></section>
+<section class="part"><p>ومع ذلك، فإن 26 رمزًا من أصل 45 تظهر على كلا الجانبين، مرة واحدة على الأقل على كل منهما. العلامات الأكثر شيوعًا التي تحدث على جانب واحد فقط هي 31 (EAGLE)، على الجانب A، و22 (SLING)، على الجانب B؛ كلاهما مع خمسة تكرارات لكل منهما.</p></section>
+<section class="part"><p>يوضح الجدول التالي عدد العلامات المميزة (عدد الإشارات) التي لها نفس عدد مرات التكرار (التكرار). الرقم الثالث في كل عمود هو حاصل ضرب الرقمين أعلاه، أي إجمالي عدد مرات ظهور تلك العلامات:</p></section>
+<section class="part"><p>الهاباكس التسعة (الرموز التي تظهر مرة واحدة فقط) هي 04 (A5)، 05 (B3)، 11 (A13)، 15 (B8)، 17 (A24)، 30 (B27)، 42 (B9)، 43 (B4)، 44 (A7). من بين الرموز الثمانية المتكررة، أربعة (03، 21، 28، 41) تظهر على الجانب A فقط، وثلاثة (09، 16، 20) على الجانب B فقط، وواحد فقط (14) يظهر على كلا الجانبين.</p></section>
+<section class="part"><h2>الارتباطات التوقيعية</h2></section>
+<section class="part"><p>توزيع أزواج الرموز أيضًا غير منتظم إلى حد كبير. على سبيل المثال، من بين 17 تكرارًا للعلامة 12 (الدرع)، هناك ثلاثة عشر تكرارًا تتبع مباشرة الإشارة 02 (الرأس المنتفخ).</p></section>
+<section class="part"><h2>نص</h2></section>
+<section class="part"><p>فيما يلي صورة واحدة للنص "غير المنسدل". بينما يتم عكس ترتيب الأحرف من اليسار إلى اليمين، فإن العلامات نفسها تكون في الاتجاه الأصلي.</p></section>
+<figure><img src="//upload.wikimedia.org/wikipedia/en/5/50/PhaistosDiskTranscribed.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail_unscaled" alt="" loading="lazy"><figcaption>Unrolled and left-to-right reversed image of the text. - PD &middot; <a href="https://commons.wikimedia.org/wiki/File:PhaistosDiskTranscribed.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>الاتجاهية</h2></section>
+<section class="part"><p>نشر إيفانز، في وقت ما، تأكيدًا بأن القرص قد تم كتابته، ويجب قراءته، من المركز إلى الخارج، لأنه كان من الأسهل وضع النقش أولاً ثم تغيير حجم القرص ليناسب النص. هناك اتفاق عام على أنه كان مخطئًا، وقد غير إيفانز نفسه رأيه لاحقًا: تم كتابة النقش، ويجب قراءته، في اتجاه عقارب الساعة، من الخارج إلى الداخل باتجاه المركز، كما هو الحال مع النقش الحلزوني المماثل على لوحة الرصاص لماجليانو.: 649</p></section>
+<section class="part"><h2>"كلمات"</h2></section>
+<section class="part"><p>تم وضع العلامات على كل جانب كنص حلزوني واحد، مقسم بواسطة الخطوط الشعاعية المنقوشة إلى مجموعات. يُطلق على هذه المجموعات تقليديًا اسم "الكلمات"، على الرغم من عدم معرفة طبيعتها اللغوية الحقيقية أو غيرها. يُفترض أيضًا أن طرفي النص على كل جانب يمثلان حدود "كلمة". يوجد 61 "كلمة" من هذا القبيل على القرص، مع تكرار كل منها مرتين إلى سبع علامات: 31 على الجانب A و30 على الجانب B. يتم ترقيم هذه "الكلمات" تقليديًا من A1 إلى A31 ومن B1 إلى B30، وتقرأ من اليمين إلى اليسار (في اتجاه عقارب الساعة، من الحافة إلى المركز).</p></section>
+<section class="part"><p>قد تكون هناك ضربة شعاعية إضافية بالقرب من مركز الجانب A، مختومة بالعلامة 03 (الرأس الموشوم)، بين العلامة 10 (السهم) والعلامة المركزية 38 (روزيت). ومع ذلك، يتجاهل معظم العلماء تلك السكتة الدماغية المحتملة ويحسبون الرموز الثلاثة الأخيرة على أنها "كلمة" واحدة 10-03-38 (والتي تحدث أيضًا في نفس الموضع تقريبًا في المنعطف التالي للأخير).</p></section>
+<section class="part"><p>يوجد على كلا الجانبين خط شعاعي أيضًا قبل بداية النص (النهاية الخارجية) مباشرةً، مع خمس نقاط مثقوبة على طوله باستخدام قلم مستدير حاد.</p></section>
+<section class="part"><h2>"الفقرات"</h2></section>
+<section class="part"><p>إن الخطوط المائلة القصيرة التي تم رسمها باستخدام قلم (غير مختوم) أسفل بعض العلامات يتم دائمًا ربطها بالعلامة الأخيرة لـ "الكلمة" (بافتراض اتجاه القراءة من الخارج إلى الداخل). معناها هو مسألة نقاش. إحدى الفرضيات، التي يدعمها إيفانز، هي أنهم يقسمون النص إلى "فقرات".</p></section>
+<section class="part"><h2>النسخ</h2></section>
+<section class="part"><p>تفترض جميع النسخ التالية للنص اتجاه القراءة من اليمين إلى اليسار (في اتجاه عقارب الساعة، ومن الحافة إلى الوسط) على القرص، بدءًا من الخط الرأسي (القطري) المكون من خمس نقاط. ومع ذلك، في هذه النسخ، تم قلب ترتيب الأحرف، بحيث يجب قراءتها من اليسار إلى اليمين ومن الأعلى إلى الأسفل. من المفترض أن تشير السكتة الدماغية المائلة إلى الكلمة الأخيرة في "الفقرة". تمت إضافة خط أفقي بعد كل "فقرة" للتوضيح.</p></section>
+<section class="part"><p>من أجل الاتساق مع معظم المصادر المنشورة، تفترض هذه النسخ وجود خط مائل في نهاية الكلمة A24، على الرغم من أن الصور عالية الدقة تظهر أنها مجرد صدع.</p></section>
+<section class="part"><p>ما يلي هو عرض لنقش قرص Phaistos بأحرف Unicode من كتلة كود Phaistos (نقاط الكود +101D0 إلى +101FC). تتم الإشارة إلى الحدود الشعاعية بحرف ASCII "|" (+7C)، والحدود المائلة بواسطة الفاصلة التي تشبه الفاصلة PHAISTOS DISK COMBINING OBLIQUE STROKE (+101FD) بعد الرمز المتأثر. يُشار إلى الحد الشعاعي ذو الخمس نقاط، الذي يشير إلى البداية المفترضة للنص، بحرف ISO Latin 1 "¦" (+A6). تشير علامة الاستفهام المعبأة "⍰" (+2370) إلى علامة غير مقروءة في الكلمة A8. سيعتمد مظهر العلامات على الخط الذي يستخدمه المتصفح، ولكن عادةً يجب أن يتم قلبها جميعًا من اليسار إلى اليمين بالنسبة لمظهرها على القرص.</p></section>
+<section class="part"><p>يستخدم النسخ التالي رسومات حديثة للعلامات، والتي تكون معكوسة من اليسار إلى اليمين فيما يتعلق بمظهرها على القرص. التسميات A1-A31 وB1-B30 هي أرقام الكلمات التقليدية.</p></section>
+<section class="part"><p>يستخدم النسخ التالي أرقام إيفانز للعلامات. أحرف الشريط العمودي "¦" و"|" تمثل بداية النص والخطوط الشعاعية التي تفصل بين الكلمات، على التوالي. تشير الشرطة المائلة "/" إلى الخط المائل أسفل العلامة السابقة. تشير علامة الإقحام "^" إلى الانتقال من المنعطف الأول للنص (على طول حافة القرص) إلى المنعطفات الداخلية، و"؟" هي علامة غير قابلة للقراءة.</p></section>
+<section class="part"><h2>التصحيحات</h2></section>
+<section class="part"><p>يُظهر القرص علامات التصحيح التي تم إجراؤها، مع مسح بعض العلامات وطباعتها فوق علامات أخرى.</p></section>
+<section class="part"><p>ويصف جودارت هذه التصحيحات بأنها تحدث في الكلمات التالية: A1 (العلامات 13-13-02-01)، A4 (34-29-29) مع A5 (04-12-02)، A8 (12)، A10 (19-41-02-35)، A12 (12)، A16 (26-31-12؟)، A17 (27 ثانية؟)، A29 (ثانية) 27؟)، B1 (12-22)، B3 (37؟)، B4 (22-25 مطبوع على نفسه)، B10 (07؟ -24؟ -40؟)، B13 (بجانب 29؟). تشير علامات الاستفهام إلى عدم اليقين بشأن كون تلك العلامة المعينة نتيجة للتصحيح.: ص 99-109</p></section>
+<section class="part"><p>تم أيضًا توسيع حدود الكلمة B28 لإفساح المجال للعلامة 02.: ص 107: ص 34-35</p></section>
+<section class="part"><h2>تناوب التوقيع</h2></section>
+<section class="part"><p>يتم تدوير العلامتين 27 (HIDE) في الكلمة A29 بمقدار 180 درجة مقارنة بجميع التكرارات الأخرى لهذه العلامة: "الرأس لأسفل" مقابل "الرأس لأعلى". قد يكون الدافع وراء هذا التناوب هو نقص المساحة في A29.: ص.24</p></section>
+<section class="part"><p>لاحظ آري كيت أنه إذا كانت تناوبات الإشارات عشوائية مع توزيع موحد، فإن احتمال أن ينتهي بها الأمر في علامتين (أو ثلاث) فقط يكون صغيرًا جدًا.</p></section>
+<section class="part"><h2>علامات في اللفات المجاورة</h2></section>
+<section class="part"><p>هناك عدة مواقع على الجانب A حيث يقع تكراران لنفس الإشارة بالقرب من بعضهما البعض في المنعطفات المتجاورة للدوامة، مثل الإشارة 02 (الرأس المنتفخ) في الكلمة A1 وفي الكلمة A14. كما أن علامتي 27 (HIDE) في الكلمة A29 مقلوبة رأسًا على عقب، حيث تشير "الرؤوس" إلى علامة HIDE للكلمة A23، في المنعطف المجاور. يدعي آري كيت أن احتمالية كون هذه التحالفات محض صدفة هي احتمالية ضئيلة نوعًا ما.</p></section>
+<section class="part"><h2>أصل القطعة الأثرية</h2></section>
+<section class="part"><p>خلال العقود القليلة الأولى بعد اكتشافها، جادل معظم العلماء بقوة ضد الأصل المحلي للقطعة الأثرية. إيفانز: ص 24 كتب ما يلي:</p></section>
+<section class="part"><p>.عندما يأتي المرء لمقارنة الأرقام بالتفصيل مع تلك الموجودة في الرمز الهيروغليفي المينوي، يمكن ملاحظة تناقض كبير جدًا. من بين خمسة وأربعين علامة منفصلة على قرص فايستوس، لا يوجد أكثر من عشر علامات تشبه الأشكال الهيروغليفية الكريتية. الشخصيات البشرية في شكلها وأزيائها ليست مينوانية. يختلف تمثيل السفينة أيضًا عن جميع التصميمات المشابهة التي تحدث سواء بين الوثائق الهيروغليفية أو الخطية لجزيرة كريت.</p></section>
+<section class="part"><p>ادعى جوستاف جلوتز أن الطين لم يكن من جزيرة كريت.: ص 381 استنتج إبسن أن القرص كان بالتأكيد من مكان ما على بحر إيجه؛ ومع ذلك، بسبب اختلافاته عن الخطي A أو B، فقد دعم، مثل إيفانز، الأصل غير الكريتي للقرص. ومع ذلك، فقد لاحظ أنه نظرًا لأن الخط الخطي A كان نصًا شائعًا في بحر إيجه، فإن مثل هذا الافتراض لن يحل مشكلة التعددية.: ص.15</p></section>
+<section class="part"><p>ومع ذلك، تغير الإجماع حول هذه المسألة في العقود اللاحقة، حيث تم العثور على عدد قليل من القطع الأثرية الأخرى في جزيرة كريت مع تشابه كبير مع القرص. على سبيل المثال، مزهرية تم العثور عليها في كنوسوس (مزهرية 14 236) تحمل علامة مختومة مطابقة لعلامة 25 SHIELD الموجودة على القرص (دائرة بها سبع نقاط). أيضًا، أسفل قاع وعاء تم العثور عليه عام 1965 في فايستوس (الوعاء F 4718 من المنزل جنوب المنحدر) توجد علامة بارزة، يُعتقد أنها علامة الخزاف، وهي مطابقة عمليًا للعلامة 21 (COMB). تم العثور على علامة مشابهة جدًا كطبعة على ختم من إيداع الوثائق الإدارية المكتشفة في عام 1955، أسفل الغرفة 25 من قصر فايستوس الثاني (ختم CMS II.5، رقم 246). تم أيضًا العثور على صور أنثوية ذات ثديين متدليين في Malia وPhaistos.: ص.125 يحمل فأس Arkalochori أيضًا نقشًا قصيرًا يستخدم عدة علامات مشابهة لتلك الموجودة على القرص.</p></section>
+<section class="part"><p>هذه الاكتشافات وغيرها جعلت الأصل الكريتي أكثر شهرة. وقد عبر عن هذا الرأي مايكل تروث في عام 1990، وإيف دوهوكس في عام 2000، وأندرو روبنسون في عام 2008.</p></section>
+<section class="part"><h2>فرضية خدعة</h2></section>
+<section class="part"><p>إن تفرد النص والترتيب الحلزوني وطريقة الكتابة (الطوابع الرمزية الفردية) دفع بعض العلماء إلى إثارة احتمال أن يكون قرص فايستوس مزيفًا أو خدعة عام 1908. تمت الإشارة إلى أنه لم يتم تحديد تاريخ الصنع من خلال التأريخ بالتألق الحراري. يوافق أندرو روبنسون على أن التأريخ بالتألق الحراري سيكون مرغوبًا للغاية، لكنه لا يؤيد حجج التزوير. تشير أوجه التشابه مع العديد من الأشياء المينوية التي تم اكتشافها بعد قرص فايستوس إلى صحة القرص: على سبيل المثال بين "المشط" (العلامة 21) والرموز المكتشفة على ختم في عام 1955 ووعاء في عام 1965؛ بين التصميم الحلزوني وشكل الحلقة المكتشفة عام 1926 في كنوسوس؛ ومع العديد من العلامات المعروفة من أجزاء من الخزف الفاخر المذهل من فايستوس.</p></section>
+<section class="part"><h2>محاولات فك التشفير</h2></section>
+<section class="part"><p>تطور قدر كبير من التكهنات حول القرص خلال القرن العشرين، ولا سيما استحوذ على خيال علماء الآثار الهواة. تم إجراء العديد من المحاولات لفك الشفرة الموجودة خلف علامات القرص، مع اقتراح مجموعة متنوعة من النظريات، بما في ذلك الصلوات، والسرد أو قصة المغامرة، و"المزامير"، ودعوة لحمل السلاح، ولعبة اللوحة، والنظرية الهندسية؛ تعتبر بعض هذه النظريات بمثابة علم آثار زائف، مع وجود فرصة واقعية ضئيلة لتكون دقيقة.</p></section>
+<section class="part"><p>تفترض معظم التفسيرات اللغوية وجود مقطع لفظي، استنادًا إلى نسبة 45 رمزًا في نص مكون من 241 رمزًا نموذجيًا لهذا النوع من النصوص؛ يفترض البعض وجود مقطع لفظي به رموز لوغوغرافية متناثرة، وهي خاصية لكل مقطع لفظي معروف في الشرق الأدنى القديم (الخط B وكذلك الكتابة المسمارية والهيروغليفية). ومع ذلك، هناك أيضًا تفسيرات أبجدية ولوجغرافية بحتة.</p></section>
+<section class="part"><p>في حين أن المتحمسين لا يزالون يعتقدون أن اللغز يمكن حله، يُعتقد أنه من غير المرجح أن تنجح المحاولات العلمية لفك التشفير ما لم تظهر المزيد من الأمثلة على العلامات في مكان آخر، حيث يُعتقد عمومًا أنه لا يوجد سياق كافٍ متاح لتحليل مفيد. من غير المرجح أن يتم قبول أي فك رموز دون تأكيد خارجي، مثل المقارنة الناجحة مع نقوش أخرى، على أنه قاطع.</p></section>
+<section class="part"><h2>المقارنة مع النصوص الأخرى</h2></section>
+<section class="part"><p>في حين أن نظام كتابة قرص فايستوس، بشكل عام، مختلف تمامًا عن النصوص المعروفة الأخرى، فقد جادل العديد من العلماء ضد كونه اختراعًا مستقلاً تمامًا. جادل غونتر إبسن بأن المبدع لا بد أن يكون قد تأثر بنصوص أخرى، ويشير إلى النص الهيروغليفي اللويان من الأناضول كمثال على نص أصلي مستوحى من أنظمة الكتابة الأخرى (قيمه الرمزية مستوحاة من الكتابة المسمارية، وأشكاله من الهيروغليفية المصرية).: ​​ص 11</p></section>
+<section class="part"><p>اقترح العديد من العلماء أن علامات فايستوس هي أشكال أقدم أو بديلة من الحروف الرسومية الخطية أ، على وجه التحديد. وأشار آخرون إلى تشابه مماثل مع الهيروغليفية الأناضولية (اللووية)، أو مع الهيروغليفية المصرية. والاحتمالات البعيدة هي الأبجد الفينيقية أو المقطعية الجبيلية.</p></section>
+<section class="part"><p>تعود مقارنة علامات القرص مع علامات النقوش الخطية A إلى إيفانز في عام 1909. في عام 1959، أكد بنجامين شوارتز على وجود علاقة وراثية بين نص قرص فايستوس والنصوص الكريتية الخطية.: ص 108 تم تقديم ادعاءات مماثلة أيضًا بواسطة فيرنر نام في عام 1975، وتورستن تيم في عام 2004، وآخرين.</p></section>
+<section class="part"><p>تشير بعض هذه المقترحات إلى أوجه التشابه بين بعض الحروف الرسومية، مثل 12 (SHIELD)، و43 (STRAINER)، و31 (EAGLE) لكل من الأحرف الخطية A وLinear B، وتفترض أنها قد تحتوي على نفس القيم الصوتية - على التوالي "qe" و"ta" و"ku". استنادًا إلى أنماط توزيع الأحرف الخطية A التي جمعها جوليو فاكيتي، ذهب Torsten Timm إلى حد تحديد 20 حرفًا من أصل 45 حرفًا بعلامات خطية A/B.</p></section>
+<section class="part"><p>تم اقتراح أوجه التشابه بين نص قرص فايستوس والهيروغليفية الأناضولية، من بين أمور أخرى، من قبل س. ديفيس في عام 1961 وجان بيست وفريد وودهويزن في عام 1988. في عام 2004، اقترح وينفريد أختربيرج وآخرون رسم خرائط واسعة النطاق للهيروغليفية الأناضولية، مما أدى بهم إلى المطالبة بفك الرموز بالكامل. نُشرت الطبعة الثالثة المنقحة والموسعة لدراسة المؤلفين حول هذا الموضوع في عام 2021.</p></section>
+<section class="part"><h2>جدول ملخص</h2></section>
+<section class="part"><p>يلخص الجدول التالي التعريفات المقترحة لعلامات فايستوس مع الخطي A، ورموز فأس أركالوتشوري، والهيروغليفية اللووية:</p></section>
+<section class="part"><h2>قائمة مطالبات فك التشفير</h2></section>
+<section class="part"><p>يمكن تصنيف مطالبات فك التشفير إلى عمليات فك رموز لغوية، وتحديد لغة النقش، وعمليات فك رموز غير لغوية. إن القراءة المنطقية البحتة ليست لغوية بالمعنى الدقيق للكلمة: فبينما قد تكشف عن معنى النقش، فإنها لن تسمح بتحديد اللغة الأساسية.</p></section>
+<section class="part"><h2>اللغوية</h2></section>
+<section class="part"><p>ما لم يُذكر خلاف ذلك، فقد افترضت المحاولات أدناه اتجاه القراءة من اليمين إلى اليسار (في اتجاه عقارب الساعة، ومن الحافة إلى الوسط)، بدءًا من الجانب A.</p></section>
+<section class="part"><h2>يونيكود</h2></section>
+<section class="part"><p>تم ترميز مجموعة مكونة من 46 رمزًا من قرص Phaistos، تضم 45 علامة إيفانز وعلامة واحدة تجمع بين السكتة المائلة، في Unicode منذ أبريل 2008 (إصدار Unicode 5.1). تم تخصيصها للمدى 101D0–101FF في المستوى 1 (المستوى التكميلي متعدد اللغات). تم ترميز هذه الأحرف باتجاه قوي من اليسار إلى اليمين، وبالتالي في مخططات التعليمات البرمجية والنصوص (مثل أي مكان آخر في هذه الصفحة) تنعكس الحروف الرسومية من الطريقة التي تظهر بها على القرص نفسه.</p></section>
+<section class="part"><h2>الاستخدام الحديث</h2></section>
+<section class="part"><p>يتم استخدام الجانب A من قرص Phaistos كشعار لـ FORTH، أحد أكبر مراكز الأبحاث في اليونان.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="antikythera-mechanism">Antikythera mechanism</a></div></div></div>
+
+<div class="rate" data-k="phaistos-disc" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Phaistos_Disc" target="_blank" rel="noopener">Wikipedia &mdash; Phaistos Disc</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Gleb Simonov, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Phaistos_Disc" target="_blank" rel="noopener">ويكيبيديا &mdash; Phaistos Disc</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Gleb Simonov, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

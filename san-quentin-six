@@ -1,0 +1,335 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="San Quentin Six" data-title-ar="سان سان سينك"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>San Quentin Six &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/san-quentin-six"><meta property="og:url" content="https://strange-history.pages.dev/san-quentin-six"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="San Quentin Six"><meta property="og:description" content="[We are] suffering from both wounds and internal injuries inflicted upon our persons by known and unknown agents of [Warden] Louis S.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Prison riots" data-ar="أعمال شغب السجون">Prison riots</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Prison riots" data-ar="أعمال شغب السجون">Prison riots</div><h1 data-en="San Quentin Six" data-ar="سان سان سينك">San Quentin Six</h1>
+<p class="hook" data-en="The San Quentin Six were six inmates—Fleeta Drumgo, David Johnson, Hugo Pinell, Johnny Spain, Willie Tate, and Luis Talamantez—at California&#x27;s San Quentin State Prison who were charged with criminal actions related…" data-ar="وكان آل سان كوينتين سته سجناء - فيلييتا درمغو، وديفيد جونسون، وهوغو باينل، وجوني إسبانيا، وويلي تايت، ولويس تالامانتيس - في سجن ولاية سان كوينت في كاليفورنيا، الذين اتهموا بارتكاب أفعال جنائية تتعلق بأحداث 21…">The San Quentin Six were six inmates—Fleeta Drumgo, David Johnson, Hugo Pinell, Johnny Spain, Willie Tate, and Luis Talamantez—at California&#x27;s San Quentin State Prison who were charged with criminal actions related…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>14 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,284 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The San Quentin Six were six inmates—Fleeta Drumgo, David Johnson, Hugo Pinell, Johnny Spain, Willie Tate, and Luis Talamantez—at California&#x27;s San Quentin State Prison who were charged with criminal actions related to an August 21, 1971, escape attempt and prison riot. The riot resulted in six deaths and at least two people seriously wounded. Among those killed was George Jackson, a co-founder of the Black Guerrilla Family and a famous author and radical prisoner.</p></section>
+<section class="part"><p>During the attempted escape, which sparked a prison riot on the cellblock, Jackson had possession of a.38 caliber pistol, allegedly smuggled into San Quentin by his attorney Stephen Bingham. Immediately after the incident, Bingham fled the country for 13 years. He returned in 1984 to stand trial, and in 1986 he was acquitted. Bingham&#x27;s defense team posited the theory that it was prison officials who arranged for Jackson to obtain a gun in the hope that he would be killed in the ensuing melee.</p></section>
+<section class="part"><p>Besides Jackson, those killed in the altercation were guards Paul E. Krasenes, 52, Frank DeLeon, 44, and Jere P. Graham, 39, and inmates John Lynn, 29, and Ronald L. Kane, 28. Two other officers suffered serious injuries.</p></section>
+<section class="part"><p>The trial of the San Quentin Six cost more than $2 million and lasted 16 months, which at the time was the longest trial in California history. Of the six defendants, one was convicted of murder, two were convicted of assault on correctional officers, and three were acquitted of all charges. Specifically, Johnny Spain was found guilty in the shooting deaths of guards Frank DeLeon and Jere Graham. Hugo Pinell was convicted of cutting the throats of guards Charles Breckenridge and Urbano Rubiaco, Jr., both of whom survived. David Johnson was convicted of assaulting Breckenridge. There were no convictions for the killings of Krasenes, Lynn, or Kane. Drumgo, Tate, and Talamantez were acquitted on all charges, which had included counts of murder, conspiracy, and assault.</p></section>
+<section class="part"><h2>Riot of August 21, 1971</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/San_Quentin_Site_Plan_-_San_Quentin_State_Prison%2C_Building_22%2C_Point_San_Quentin%2C_San_Quentin%2C_Marin_County%2C_CA_HABS_CA-2804-A_%28sheet_2_of_55%29.tif/lossy-page1-250px-San_Quentin_Site_Plan_-_San_Quentin_State_Prison%2C_Building_22%2C_Point_San_Quentin%2C_San_Quentin%2C_Marin_County%2C_CA_HABS_CA-2804-A_%28sheet_2_of_55%29.tif.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Map of San Quentin Prison - Related names: Bowen, Madeline, historian Matott, Lawrence, delineator, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:San_Quentin_Site_Plan_-_San_Quentin_State_Prison%2C_Building_22%2C_Point_San_Quentin%2C_San_Quentin%2C_Marin_County%2C_CA_HABS_CA-2804-A_%28sheet_2_of_55%29.tif" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The August 21, 1971 riot at San Quentin involved deadly fighting between two rival gangs, the Black Guerrilla Family and Mexican Mafia, and resulted in fatalities, injuries, and 26 captured prisoners in San Quentin&#x27;s &quot;Adjustment Center&quot; (the term used for the maximum-security wing reserved for the most difficult prisoners). The other details about what happened that day are still disputed. Inmate Johnny Spain recalled saying there was only one fact people could agree on: &quot;There was a gun introduced into the Adjustment Center on August 21.&quot;</p></section>
+<section class="part"><p>The main points of contention were: how the gun got into Jackson&#x27;s hands, the type of gun used, whether the riot was planned or not, and whether it was a diversion to facilitate an escape. Legal advisers and prison officials supplied various narratives as they struggled to explain what happened. According to the state&#x27;s initial account, attorney Stephen Bingham and a female assistant arrived at San Quentin for a meeting with George Jackson at around 2:00 pm. The assistant handed a briefcase to Bingham when she was not permitted to enter the visiting room.</p></section>
+<section class="part"><p>According to an Associated Press report, which was based on interviews with prison officials, a cursory search of Bingham&#x27;s briefcase was performed, and the inspecting guard failed to examine a tape recorder in the briefcase. This report said the briefcase was returned to Bingham after he walked through a metal detector. In a San Francisco Chronicle article sourced from prison officials, Bingham&#x27;s briefcase set off the metal detector. The Chronicle article said a corrections officer opened the briefcase and found a cassette tape recorder; he inspected its battery compartment to determine if it was functional. Prison officials later came to suspect that the working components of the recorder had been emptied to allow room to insert a handgun with its grip handle removed. Another account alleged that Jackson assembled the gun himself with smuggled parts. But most evidence suggests the gun was already intact when it was received in the prison.</p></section>
+<section class="part"><p>After multiple revisions, authorities identified the gun used as a 9 mm Astra M-600 pistol. However, analysts said the 9 mm found next to Jackson&#x27;s deceased body would have been too large to fit within Bingham&#x27;s tape recorder, or under Jackson&#x27;s cap. The Department of Corrections then said the weapon was a.38 caliber Llama Corto made by Spanish manufacturer Llama Firearms.</p></section>
+<section class="part"><p>Along with the gun, it was believed that escape-related notes may have been secretly passed between Jackson and his attorney. After the uprising, prison officials reputedly found notes in Jackson&#x27;s trouser pockets, one of which read, &quot;Take the bullets out of the bag. Hurry and give me the piece in the bag and keep the bullets.&quot; Jackson&#x27;s longtime friend and former Soledad State Prison cellmate James Carr said no such escape notes would be in Jackson&#x27;s pockets because he knew any escape plotting was tantamount to suicide, and that in fact he had been &quot;in fear of his life for the last couple of years. he felt the guards were going to kill him.&quot;</p></section>
+<section class="part"><p>Before his scheduled meeting with Bingham, Jackson was strip searched in the Adjustment Center, then escorted to the visiting room. He sat across from Bingham at a wooden table that lacked barriers between the two; they were intermittently observed by guards. Officials speculated that during this time, Bingham passed the gun to Jackson, who concealed it in his hair under a watch cap. The meeting lasted about 15 minutes. Around 2:35 pm, Jackson was escorted by Frank DeLeon back to the Adjustment Center, where another corrections officer performed a second search prior to returning Jackson to his cell. When that officer asked Jackson about what appeared to be a metal object in his hair, Jackson pulled the gun out, pointed it at the officers, and inserted a magazine. He purportedly shouted, &quot;This is it!&quot;, and ordered all of the officers to lie face down on the floor. He ordered one officer to get up and activate a switch that opened all 34 cells on the first floor.</p></section>
+<section class="part"><p>After Jackson had released the convicts, he repeatedly shouted, &quot;The Dragon has come!&quot; As calls for help went out, heavily armed California Highway Patrolmen and Marin County Sheriff&#x27;s deputies raced to San Quentin, and also proceeded to block access roads to the prison. Jackson reportedly told the other convicts, &quot;It&#x27;s me they want&quot;, and ran, with pistol in hand, next to Johnny Spain into the prison &quot;plaza&quot;. Jackson was immediately cut down from behind by rifle fire. The marksman shot him in the back, where the bullet allegedly ricocheted off his spine or pelvis and exited through his skull.</p></section>
+<section class="part"><p>According to the Chronicle, an inmate slashed the neck of officer Charles Breckenridge and dragged him to Jackson&#x27;s cell; Breckenridge survived. The bodies of officers Frank DeLeon and Paul Krasenes were thrown on top of him, as well as those of two white inmates (John Lynn and Ronald L. Kane). Sergeant Jere Graham was killed by inmates when he came to the Adjustment Center to pick up DeLeon for another assignment.</p></section>
+<section class="part"><p>After the riot had ended, 26 captured prisoners in the Adjustment Center (referred to as the &quot;AC 26&quot;) were forced to lie face down, strip naked, and were confined in handcuffs and shackles. In the riot&#x27;s aftermath, the AC 26 said they were repeatedly threatened and beaten by guards. When Fleeta Drumgo and John Clutchette (the two surviving Soledad Brothers) appeared in court three days later, they were walking stiffly and covered in welts. The AC 26 delivered a petition to the press stating, &quot;We, the undersigned, [are] each being held incommunicado. [We are] suffering from both wounds and internal injuries inflicted upon our persons by known and unknown agents of [Warden] Louis S. Nelson.&quot; Luis Talamantez claimed that Adjustment Center lieutenant Richard Nelson had told them, &quot;None of you will ever leave here alive.&quot;</p></section>
+<section class="part"><h2>Trial</h2></section>
+<section class="part"><p>After months of pretrial motions and jury selection, the prosecution, led by District Attorney Jerry Herman, began its opening statement on July 28, 1975. Security in the Marin County Civic Center courtroom was extremely stringent. Throughout the proceedings, all of the San Quentin Six defendants were shackled with chains and leg irons bolted to the courtroom floor, except for Willie Tate who had been paroled in January 1975 and was free on $50,000 bail.</p></section>
+<section class="part"><p>The prosecution argued that the riot was part of a conspiracy cooked up by radicals outside San Quentin who wanted Jackson freed. Defense Attorney Charles Garry said the state&#x27;s escape theory was &quot;garbage&quot;; he insisted the Adjustment Center riot was a spontaneous &quot;emotional upheaval&quot;, &quot;a cesspool that overflowed that day&quot;, and was not a ruse to engineer an escape.</p></section>
+<section class="part"><p>The defense proposed an alternate conspiracy theory, namely, prison and law enforcement officials had set up Jackson to be killed. The theory, as presented by surprise defense witness Louis Tackwood—a former agent provocateur for the Los Angeles Police Department (LAPD)—was that a 38‐caliber revolver was smuggled into Jackson&#x27;s possession to lure him into a trap. Unbeknownst to him, the gun was inoperable. The expectation was that he and prisoners sympathetic to him (like the San Quentin Six defendants) would attempt an escape, and that a team of sharpshooters would be ready to assassinate Jackson and the others. This scenario was allegedly devised by the Criminal Conspiracy Section of the LAPD. The prosecution countered that the only conspiracy was the work of Jackson&#x27;s radical associates who sought to help him violently break out of prison.</p></section>
+<section class="part"><p>On August 12, 1976, after a 16-month trial and 24 days of deliberation, the Marin County jury of five men and seven women rendered their verdicts for six of the 46 felony counts. It required 45 minutes for Superior Court Judge Henry J. Broderick to read the verdicts. David Johnson was convicted of one count of felony assault on a guard; Hugo Pinell was convicted of two counts of felony assault on a guard; and Johnny Spain was convicted of two counts of first-degree murder and conspiracy to commit murder. The trial ended as the longest in California history, during which 23,000 pages of testimony were collected. In 1989, Spain&#x27;s two murder convictions were reversed on appeal, as the decision to shackle him during the trial was held to have violated his rights and prejudiced the jury against him.</p></section>
+<section class="part"><p>Historian Eric Cummins notes how it was a sign of the times in the mid-1970s—in the wake of the Watergate scandal and FBI COINTELPRO revelations—that the defense attorneys were able to argue with some success that law enforcement agencies had implemented a plan to assassinate a black political prisoner (George Jackson) and, in the process, had brought false charges against six other inmates. While the argument was not fully vindicated by the jury&#x27;s verdicts, the trial of the San Quentin Six contributed to public distrust toward the state attorney general&#x27;s office, the LAPD, and corrections officials. In an oft-cited quotation, author James Baldwin said, &quot;No black person will ever believe that George Jackson died the way they tell us he did.&quot;</p></section>
+<section class="part"><h2>Fleeta Drumgo</h2></section>
+<section class="part"><p>Fleeta Drumgo (1945 – November 26, 1979) was born to Inez Williams in Shreveport, Louisiana.</p></section>
+<section class="part"><p>According to the Daily Review (Hayward, California), Drumgo moved to Los Angeles with his mother at the age of three. His childhood was difficult, and he had been in and out of juvenile detention homes since the age of 13. According to Fania Davis Jordan, sister of activist Angela Davis, Drumgo moved to Los Angeles at the age of 14 and got crosswise with the justice system. He was placed in the Preston School of Industry. After his release, he was arrested in a new incident, for attempted murder. He was convicted and sentenced to the Deuel Vocational Institution near Tracy, California.</p></section>
+<section class="part"><p>Drumgo was later charged with the December 1966 burglary of a television and radio store in the Los Angeles suburb of South Gate. According to court documents, Drumgo initially admitted his involvement in the break-in after officers found him at the address of the registration of the getaway car used by his accomplice. In early 1967, he was convicted of first degree burglary after waiving a jury trial. He was referred to the California Youth Authority, but they ruled that he was &quot;not capable of reformation under their discipline&quot;.</p></section>
+<section class="part"><p>In September 1967, the court, pursuant to California Penal Code, reduced Drumgo&#x27;s previous conviction to secondary burglary and sentenced him to six months to 15 years in state prison.</p></section>
+<section class="part"><p>Jackson, Drumgo, and Clutchette were among the Soledad Brothers indicted for the 1970 killing of a correctional officer at Soledad State Prison. The trio gained national notoriety about this case after Jackson published his memoir Soledad Brother (1970). They were acquitted at trial in 1972. Twice charged and acquitted for the murder of prison guards, Drumgo was released from prison in August 1976. He had served nine years for the burglary charge.</p></section>
+<section class="part"><p>According to Peter Collier and David Horowitz, Drumgo approached attorney Charles Garry two weeks after the May 1979 shooting of Fay Stender by alleged suspect Edward Brooks; he hoped to sell information he had regarding the attempted murder. Collier and Horowitz wrote: &quot;[Drumgo] was a member of the Black Guerrilla Family, that he had known of the BGF&#x27;s plans to shoot Fay two weeks before the event and that he was willing to sell information. He reappeared on several occasions, sometimes wearing a gun in his belt, and named a former prisonmate of Brooks as head of the BGF and the man who had ordered the shooting.&quot;</p></section>
+<section class="part"><p>Drumgo was fatally shot in Oakland on November 26, 1979; he was living with Clutchette at the time. According to Oakland police, Drumgo had been shot by more than one weapon. Witnesses reported two men leaving the scene, one with a shotgun and one with a handgun. His killers were never caught. At his funeral, Drumgo was eulogized by Angela Davis as a &quot;communist martyr&quot;.</p></section>
+<section class="part"><h2>David Johnson</h2></section>
+<section class="part"><p>David Johnson (born circa 1947) was serving a sentence for burglary of five years to life when the escape attempt occurred. During the resulting trial, guard Charles Breckenridge testified that Johnson had attempted to strangle him. On August 12, 1976, Johnson was convicted on one count of assault. He was released from prison in 1993.</p></section>
+<section class="part"><h2>Hugo Pinell</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Hugo_Pinell_2014.jpg/250px-Hugo_Pinell_2014.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Pinell in 2014 - California Department of Corrections and Rehabilitation, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Hugo_Pinell_2014.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Hugo Pinell was born March 10, 1945, in Nicaragua. His family immigrated to the US. He died in prison at age 70, after being stabbed on August 12, 2015, by two other inmates (members of the Aryan Brotherhood) at New Folsom Prison.</p></section>
+<section class="part"><p>In 1965, Pinell was convicted of rape in San Francisco, sentenced to life imprisonment, and assigned to San Quentin State Prison. In 1968, he was convicted of attacking a guard and transferred to Folsom State Prison.</p></section>
+<section class="part"><p>In June 1970, he was convicted of a similar assault and transferred to the Correctional Training Facility in Soledad, California. At Soledad, he was awaiting trial on charges of attacking another guard in December 1970. On March 3, 1971, Pinell fatally stabbed correctional officer Robert J. McCarthey at Soledad after luring him to his cell under the guise of needing a letter mailed. McCarthey died in Fort Ord Army Hospital two days later.</p></section>
+<section class="part"><p>By the time of the trial for the uprising at San Quentin, Pinell was serving a life sentence for rape, and for three other violent offenses committed while in prison. Pinell was reported by a San Quentin spokesman to have been subdued by guards on March 26, 1975, after he stabbed his defense attorney, Lynn Carman, during a conference at the prison. Carman denied having been stabbed or wounded, and declined additional comment on the matter. One witness to the incident reported that Carman was left bleeding from the mouth.</p></section>
+<section class="part"><p>During the trial, two San Quentin guards, Charles Breckenridge and Urbano Rubiaco, Jr., testified that Pinell had cut their throats. On August 12, 1976, Pinell was convicted of two counts of felony assault by a prisoner serving a sentence for life imprisonment. In 1985, he was serving his sentence in Folsom State Prison. In January 2009, Pinell lost his ninth bid for parole while at Pelican Bay State Prison in Crescent City, California. His prison term was extended by another 15 years.</p></section>
+<section class="part"><p>On August 12, 2015, Pinell, aged 70, was killed in a prison riot at New Folsom Prison. Because of his repeated assaults on officers, he had been kept in solitary confinement for almost 45 years. He was returned to the general population two weeks before he was killed.</p></section>
+<section class="part"><h2>Johnny Spain</h2></section>
+<section class="part"><p>Johnny Larry Spain was born July 30, 1949, in Jackson, Mississippi, to Ann Armstrong, a white woman, and Arthur Cummings, a black man, from their extra-marital affair. He was originally named Larry Michael Armstrong, using the surname of his mother&#x27;s husband, Fred Armstrong, a beer truck driver. While making a delivery to a nightclub in Utica, Mississippi, Fred Armstrong asked the black owner if she would adopt his six-year-old mixed-race boy. The woman said she could not, but contacted her husband&#x27;s cousin in California, who agreed to do so. At the age of six, Spain was adopted by Johnny and Helen Spain in Los Angeles, and was renamed Johnny Larry Spain.</p></section>
+<section class="part"><p>At the time of the escape attempt at San Quentin, Spain was serving a life sentence for robbery homicide. At 17, he had killed a robbery victim who resisted. Attorney Charles Garry opened his defense of Spain in the San Quentin Six trial with expert testimony from Philip Zimbardo, a Stanford University professor and psychologist.</p></section>
+<section class="part"><p>On August 12, 1976, Spain was convicted of two counts of first-degree murder and conspiracy to commit murder in the deaths of guards Frank DeLeon and Jere P. Graham. He was the only one of the Six convicted of murder. The conviction was overturned on appeal by federal judge Thelton Henderson, because Spain had been shackled with 25-pound chains throughout the proceedings, which could have biased the jury against him.</p></section>
+<section class="part"><p>After his conviction was overturned for murdering the two San Quentin guards, Spain continued to serve time at Vacaville for his prior robbery-homicide conviction. He was paroled in 1988 after serving a total of 21 years. He tried several jobs and finally found work in community relations in San Francisco. His daughter Sahara Sunday Spain, whom he had with photographer Elisabeth Sunday, became a poet who was profiled at age 9 in The New York Times.</p></section>
+<section class="part"><p>Professor and author Lori Andrews published a biography about him: Black Power, White Blood: The Life and Times of Johnny Spain (1996).</p></section>
+<section class="part"><h2>Luis Talamantez</h2></section>
+<section class="part"><p>Luis Talamantez was born circa 1943. In February 1966, he was convicted of armed robbery in Los Angeles.</p></section>
+<section class="part"><p>Talamantez was acquitted in 1971 of the murder charge related to San Quentin. He served 5 more years of his sentence for the 1966 armed robbery. After being released on parole on August 20, 1976, he was taken to a celebration party at the home of his primary defense attorney, Robert Carrow, in Marin County. In 1985, Talamantez was reported to be &quot;living in the South&quot;.</p></section>
+<section class="part"><h2>Willie Tate</h2></section>
+<section class="part"><p>Willie Tate was born circa 1944 or 1945 in Selma, Alabama, where he lived until he was six years old. His father was a sergeant in the United States Army. The family moved to El Paso, Texas. However, Tate could not attend school as there was no kindergarten or first grade for black children. The family moved to California and settled in Fresno when he was about eight years old.</p></section>
+<section class="part"><p>According to the San Francisco Bay Guardian, Tate was picked up as a runaway at the age of 14 and served 10 years in prison for &quot;minor offenses&quot;.</p></section>
+<section class="part"><p>On April 26, 1977, Tate was critically wounded after being shot by Earl Satcher, the leader of a group of ex-convicts called Tribal Thumb. In 1985, Tate was reported to be a &quot;fugitive on a Fresno drug warrant&quot;.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>وكان آل سان كوينتين سته سجناء - فيلييتا درمغو، وديفيد جونسون، وهوغو باينل، وجوني إسبانيا، وويلي تايت، ولويس تالامانتيس - في سجن ولاية سان كوينت في كاليفورنيا، الذين اتهموا بارتكاب أفعال جنائية تتعلق بأحداث 21 آب/أغسطس 1971، ومحاولة الهروب، وأعمال الشغب في السجن. وأسفر الشغب عن مقتل ستة أشخاص وجرح شخصين على الأقل بجروح خطيرة. كان من بين القتلى جورج جاكسون، وهو أحد مؤسسي عائلة بلاك غيريريا وكاتب مشهور وسجين متطرف.</p></section>
+<section class="part"><p>وأثناء محاولة الهروب، التي أشعلت شغباً في السجن في الزنزانة، كان لدى جاكسون مسدس عيار 38، يُزعم أن محاميه ستيفن بينغهام قد هرّبه إلى سان كوينتن. وبعد الحادث مباشرة، فر بنغهام من البلد لمدة 13 عاما. وعاد في عام 1984 للمثول أمام المحكمة، وفي عام 1986 بُرئ. فريق الدفاع عن بينغهام افترض النظرية أن مسؤولي السجن هم من رتبوا لجاكسون للحصول على سلاح على أمل أن يقتل في الملي التالية.</p></section>
+<section class="part"><p>بالاضافة الى ذلك ، كان الذين قتلوا في المشاجرة حراسا بولس إ. كراسينس، 52 عاماً، فرانك ديليون، 44 عاماً، وجير ب. غراهام، 39، والسجناء جون لين، 29، ورونالد ل. -كين 28 وأصيب ضابطان آخران بجروح خطيرة.</p></section>
+<section class="part"><p>وتكلفت محاكمة سان كوينتين سته أكثر من مليوني دولار واستمرت 16 شهرا، وكانت في ذلك الوقت أطول محاكمة في تاريخ كاليفورنيا. ومن بين المتهمين الستة، أدين واحد بالقتل، وأدين اثنان بالاعتداء على موظفي إصلاحية، وبرئ ثلاثة منهم من جميع التهم. وعلى وجه التحديد، أدين جوني إسبانيا في إطلاق النار قتل الحراس فرانك ديلون وجير غراهام. أدين هوغو باينل بقطع حنجرة الحراس تشارلز بريكنريدج وأوربانو روبياكو الابن، وكلاهما نجى. (ديفيد جونسون) أدين بالاعتداء على (بريكنريد) لم تكن هناك إدانات لقتل كراسينس أو لين أو كين وبرئت المحكمة من جميع التهم التي تشمل تهم القتل والتآمر والاعتداء.</p></section>
+<section class="part"><h2>ريوت آب/أغسطس 21، 1971</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/San_Quentin_Site_Plan_-_San_Quentin_State_Prison%2C_Building_22%2C_Point_San_Quentin%2C_San_Quentin%2C_Marin_County%2C_CA_HABS_CA-2804-A_%28sheet_2_of_55%29.tif/lossy-page1-250px-San_Quentin_Site_Plan_-_San_Quentin_State_Prison%2C_Building_22%2C_Point_San_Quentin%2C_San_Quentin%2C_Marin_County%2C_CA_HABS_CA-2804-A_%28sheet_2_of_55%29.tif.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Map of San Quentin Prison - Related names: Bowen, Madeline, historian Matott, Lawrence, delineator, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:San_Quentin_Site_Plan_-_San_Quentin_State_Prison%2C_Building_22%2C_Point_San_Quentin%2C_San_Quentin%2C_Marin_County%2C_CA_HABS_CA-2804-A_%28sheet_2_of_55%29.tif" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>اشتمل الشغب في 21 أغسطس 1971 في سان كوينتن على قتال قاتل بين عصابتين متنافستين، عائلة بلاك غيريريالا والمافيا المكسيكية، وأسفر عن قتلى وجرحى، و26 سجيناً أسيراً في &quot;مركز التصالح&quot; في سان كوينتن (المصطلح المستخدم لجناح الحراسة القصوى المخصص لأصعب السجناء). والتفاصيل الأخرى عن ما حدث في ذلك اليوم لا تزال موضع خلاف. ذكر السجين (جوني إسبانيا) أنّه لم يكن هناك سوى حقيقة واحدة يمكن للناس الاتفاق عليها: &quot;كان هناك سلاح تم إدخاله إلى مركز التكيف في 21 أغسطس&quot;.</p></section>
+<section class="part"><p>وكانت النقاط الرئيسية التي كانت موضع الخلاف هي: كيف وصل المسدس إلى أيدي جاكسون، ونوع السلاح المستخدم، وما إذا كان من المخطط له أن يُرتكب أعمال الشغب أم لا، وما إذا كان تحويلاً لتيسير الهروب. وقدم المستشارون القانونيون وموظفو السجون روايات مختلفة وهم يجاهدون لشرح ما حدث. وفقاً للرواية الأولية للولاية، وصل المحامي (ستيفن بينغهام) ومساعدة أنثى إلى (سان كوينتن) من أجل لقاء مع (جورج جاكسون) في حوالي الساعة الثانية مساءً. وسلم المساعد حقيبة إلى بينغهام عندما لم يسمح لها بدخول غرفة الزيارة.</p></section>
+<section class="part"><p>ووفقا لتقرير صادر عن وكالة أسوشيتد برس، استند إلى مقابلات أجريت مع مسؤولي السجن، أجري تفتيش سريع لحقيبته، ولم يقم حارس التفتيش بفحص شريط تسجيل في الحقيبة. وقال هذا التقرير إن الحقيبة أعيدت إلى بينغهام بعد أن مر من خلال كاشف معدني. في مقال لمجلة (سان فرانسيسكو) من مسؤولو السجن، أطلقت حقيبة (بينغهام) كاشف المعادن. وقال مقال الوقائع إن أحد موظفي الإصلاحيات فتح الحقيبة ووجد مسجل شريط شريط شريط كاسيت؛ وفتش غرفة بطارية المكتب لتحديد ما إذا كانت تعمل. وبعد ذلك، اشتبه مسؤولو السجن في أن العناصر العاملة في المسجل قد أُفرغت للسماح للغرفة بإدخال مسدس بقبضته أزيلت مقبضه. وادعى حساب آخر أن جاكسون جمع المسدس بنفسه مع أجزاء مهربة. لكن معظم الأدلة تشير إلى أن المسدس كان سليماً عندما تم إستلامه في السجن</p></section>
+<section class="part"><p>وبعد عدة تنقيحات، حددت السلطات المسدس المستخدم كمسدس عيار 9 ملم من طراز Astra M-600. لكن المحللين قالوا أن الـ 9 مم التي وجدت بجانب جثة جاكسون الميتة كانت كبيرة جداً لتلائم مسجل بينغهام أو تحت غطاء جاكسون ثم قالت إدارة الإصلاحيات أن السلاح عيار 38 لاما كورتو صنعه الصانع الإسباني لاما للأسلحة النارية.</p></section>
+<section class="part"><p>إلى جانب المسدس، كان يعتقد أن مذكرات الهروب قد تكون قد تم تمريرها سرا بين جاكسون ومحاميه. بعد الانتفاضة، وسمع عن مسؤولي السجن وعثروا على ملاحظات في جيوب بيت جاكسون، أحدها كان يقول، &quot;خذ الرصاص من الحقيبة. صديق جاكسون الطويل العهد ورفيق زنزانة ولاية سوليداد السابق في السجن قال جيمس كار أن لا ملاحظات هروب كهذه ستكون في جيوب جاكسون لأنه كان يعلم أن أي خطة هروب هي بمثابة انتحار، وأنه في الواقع كان &quot;يخاف من حياته على مدى العامين الماضيين. &quot;شعر أن الحراس سيقتلونه&quot;</p></section>
+<section class="part"><p>وقبل اجتماعه المقرر مع بينغهام، كان جاكسون يُفتش في مركز التكيف، ثم يُصطحب إلى غرفة الزيارة. وجلس مقابل بينغهام على طاولة خشبية تفتقر إلى الحواجز بين الاثنين؛ وكان الحراس يراقبونهما بين حين وآخر. وتوقع المسؤولون أنه خلال هذا الوقت، قام بينغهام بنقل السلاح إلى جاكسون، الذي أخفاه في شعره تحت قبعة حراسة. وقد استغرقت الجلسة حوالي 15 دقيقة. حوالي الساعة 2: 35 مساءً، اصطحب (جاكسون) من قبل (فرانك ديليون) إلى مركز التسوية حيث قام موظف إصلاحيات آخر بتفتيش ثانٍ قبل عودته إلى زنزانته. وعندما سأل ذلك الضابط جاكسون عما يبدو أنه جسم معدني في شعره، سحب جاكسون المسدس، وصوبه على الضباط، وأدخل مجلة. وادعى انه صرخ هكذا. وأمر جميع الضباط ان يستلقيوا على وجههم على الارض. وأمر ضابطاً واحداً بأن ينهض وينشط مفتاحاً فتح جميع الزنزانات ال34 في الطابق الأول.</p></section>
+<section class="part"><p>بعد أن أطلق (جاكسون) سراح المدانين، صرخ مراراً وتكراراً، &quot;لقد جاء التنين!&quot; بينما كانت النداءات للمساعدة تخرج، مدججة بالسلاح من دوريات الطرق السريعة في كاليفورنيا، قيل أن (جاكسون) أخبر المدانين الآخرين &quot;أنا من يريدون&quot; وركض بمسدس في يده بجانب (جوني إسبانيا) إلى السجن تم قطع (جاكسون) فوراً من الخلف بواسطة نيران بندقية وأطلق الرماة النار عليه في ظهره، حيث يُزعم أن الرصاصة انفضت عن عموده الفقري أو من أرجله، وخرجت من خلال جمجمته.</p></section>
+<section class="part"><p>وفقاً لوقائع الأحداث، قام سجين بجرح رقبة الضابط (تشارلز بريكنريدج) وجره إلى زنزانة (جاكسون)، ونجو (بريكنريدج). وقد ألقيت جثتا الضابطين فرانك ديليون وبول كراسينيس فوقه، وكذلك جثتا سجينين أبيضين (جون لين ورونالد ل. &quot;يُن&quot; وقتل النزلاء الرقيب جيير غراهام عندما جاء إلى مركز التكيف لاصطحاب ديلون للقيام بمهمة أخرى.</p></section>
+<section class="part"><p>وبعد انتهاء أعمال الشغب، أُجبر 26 سجيناً أُسروا في مركز التكيف (يُشار إليهم باسم &quot;AC 26&quot;) على الاستلقاء على الوجه، وتعري، وحبسوا في الأصفاد والأغلال. وفي أعقاب أعمال الشغب، قالت لجنة التكيف 26 إنهم تعرضوا مراراً للتهديد والضرب من جانب الحراس. وعندما ظهر ليستا درمغو وجون كلوتشيت (الأخوان سوليداد الباقيان على قيد الحياة) في المحكمة بعد ثلاثة أيام، كانا يسيران بثبات ويغطّيان بالألتان. وقد قدمت لجنة المُراقبة 26 التماساً إلى الصحافة جاء فيه: &quot;نحن الموقعين أدناه، كل واحد منهم محتجز في الحبس الانفرادي. نحن نعاني من جروح و إصابات داخلية على حد سواء تصيب أشخاصنا من قبل عملاء معروفين ومجهولين لـ [واردن] لويس س. لويس تلامانتيز ادعى أن مركز التكيف الملازم ريتشارد نيلسون قال لهم &quot;لا أحد منكم سيترك هنا حياً&quot;</p></section>
+<section class="part"><h2>الابتدائية</h2></section>
+<section class="part"><p>وبعد أشهر من الطلبات التمهيدية واختيار المحلفين، بدأ الادعاء، بقيادة جيري هيرمان المدعي العام، بيانه الافتتاحي في 28 تموز/يوليه 1975. الأمن في قاعة المحكمة في مقاطعة مارين كان صارماً للغاية وطوال الإجراءات، كان جميع المتهمين من سان كوينتين ستة مقيدين بسلاسل وبأرجلهم مكواة مثبتة إلى قاعة المحكمة، باستثناء ويلي تايت الذي أُطلق سراحه في كانون الثاني/يناير 1975 وكان طليقا بكفالة قدرها 000 50 دولار.</p></section>
+<section class="part"><p>الادعاء العام زعم أن الشغب كان جزءا من مؤامرة تآمرت من قبل المتطرفين خارج سان كوينتن الذي أراد إطلاق سراح جاكسون. قال محامي الدفاع (تشارلز غاري) أن نظرية هروب الولاية كانت &quot;قردة&quot;؛ أصر على أن شغب مركز التكيف كان &quot;اضطراب عاطفي&quot; عفوي، &quot;بولس الذي فاض في ذلك اليوم&quot;، ولم يكن حيلة لمهندسة هروب.</p></section>
+<section class="part"><p>اقترح الدفاع نظرية مؤامرة بديلة، وهي أن موظفي السجن وإنفاذ القانون قد وضعوا (جاكسون) ليقتل النظرية كما عرضها شاهد الدفاع المفاجئ لويس تاكوود وهو عميل سابق في الشرطة في لوس أنجلوس كان أن مسدس 38 من مسدسات العجل تم تهريبه إلى حيازة جاكسون لجذبه إلى فخ. ولم يكن يعرفه، كان المسدس غير قابل للتشغيل. وكان من المتوقع أن يحاول هو والسجناء المتعاطفون معه (مثل المتهمين في قضية سان كوينتن ستّة) الهرب، وأن يكون فريق من مطلقي النار على استعداد لاغتيال جاكسون والآخرين. ويُزعم أن هذا السيناريو قد صممه قسم المؤامرة الجنائية في شرطة لوس أنجلوس. واجاب الادعاء بأن المؤامرة الوحيدة كانت عمل شركاء جاكسون المتطرفين الذين يسعون لمساعدته على الهروب من السجن بعنف</p></section>
+<section class="part"><p>وفي 12 آب/أغسطس 1976، وبعد محاكمة دامت 16 شهراً و 24 يوماً من المداولات، أصدرت هيئة المحلفين في مقاطعة مارين، المؤلفة من خمسة رجال وسبع نساء، أحكامها بشأن ست من التهم ال46. تطلب الأمر 45 دقيقة لقاضي المحكمة العليا هنري ج. -يريد قراءة الأحكام أدين ديفيد جونسون بتهمة اعتداء على حارس؛ وأدين هوغو باينل بتهمتين من جرائم الاعتداء على حارس؛ وأدين جوني إسبانيا بتهمتي قتل من الدرجة الأولى والتآمر لارتكاب جريمة قتل. وانتهت المحاكمة بوصفها أطول فترة في تاريخ كاليفورنيا، تم خلالها جمع 000 23 صفحة من الشهادات. وفي عام 1989، أُلغي حكمي القتل الصادرين في إسبانيا في الاستئناف، حيث اعتُبر قرار تقييده أثناء المحاكمة انتهاكاً لحقوقه وتحيزاً لهيئة المحلفين ضده.</p></section>
+<section class="part"><p>ويشير إريك كمينس إلى أن الأمر كان علامة على الأوقات التي مرت في منتصف السبعينات - في أعقاب فضيحة ووترغيت وكشف مكتب التحقيقات الفيدرالي عن كونتلبرو - على أن محامي الدفاع تمكنوا من المجادلة مع بعض النجاح بأن وكالات إنفاذ القانون نفذت خطة لاغتيال سجين سياسي أسود (جورج جاكسون) ووجّهوا في هذه العملية اتهامات كاذبة ضد ستة سجناء آخرين. وفي حين أن الحجج لم تبرَّر بالكامل من خلال قرارات هيئة المحلفين، فإن محاكمة سان كوينتن ستوس ساهمت في إثارة عدم الثقة العامة في مكتب النائب العام للدولة، وشرطة لوس أنجلوس، ومسؤولي الإصلاحيات. في اقتباس من كثير من الاقتباسات، قال المؤلف جيمس بالدوين، &quot;لا شخص أسود سيصدق أبدا أن جورج جاكسون مات بالطريقة التي قال لنا أنه مات بها.&quot;</p></section>
+<section class="part"><h2>(أ)</h2></section>
+<section class="part"><p>من ولاية فلوريدا، في ولاية لويزيانا، ولدت في ولاية لويزيانا، من ولاية أفلتا درمغو (1945 - 26 نوفمبر 1979).</p></section>
+<section class="part"><p>وفقاً لمجلة دايلي ريفيور ( هايوارد ، كاليفورنيا ) ، انتقل درمغو الى لوس انجليس مع والدته في الثالثة من العمر. وكانت طفولته صعبة، وكان يدخل إلى مراكز احتجاز الأحداث ويخرج منها منذ سن الثالثة عشرة. وفقاً لـ(فانيا ديفيس جوردان) شقيقة الناشطة (أنجيلا ديفيس) انتقل (درامغو) إلى (لوس أنجلوس) في سن الـ14 وواجه نظام العدالة تم وضعه في مدرسة (بريستون) للصناعة وبعد إطلاق سراحه، ألقي القبض عليه في حادث جديد بتهمة الشروع في القتل. وأدين وحكم عليه في مؤسسة ديويل المهنية بالقرب من تريسي، كاليفورنيا.</p></section>
+<section class="part"><p>واتهم درمغو لاحقا بسرقة متجر تلفزيون وإذاعة في ضاحية البوابة الجنوبية في لوس أنجلوس في كانون الأول/ديسمبر 1966. ووفقاً لوثائق المحكمة، اعترف درمغو في البداية بتورطه في عملية الاقتحام بعد أن وجده الضباط في عنوان تسجيل سيارة الهروب التي استخدمها شريكه. وفي أوائل عام 1967، أدين بتهمة السطو من الدرجة الأولى بعد التنازل عن محاكمة هيئة محلفين. تم إحالته إلى سلطة الشباب في كاليفورنيا، لكنهم قرروا أنه &quot;غير قادر على الإصلاح تحت تأديبهم&quot;.</p></section>
+<section class="part"><p>وفي أيلول/سبتمبر 1967، خفضت المحكمة، عملا بقانون العقوبات في كاليفورنيا، إدانة درمغو السابقة إلى سطو ثانوي وحكمت عليه بالسجن لمدة تتراوح بين ستة أشهر و 15 سنة في سجن الولاية.</p></section>
+<section class="part"><p>كان جاكسون ودرامغو وكلوتشيت من بين الإخوة سوليداد المتهمين بقتل ضابط إصلاحية في سجن ولاية سوليداد في عام 1970. اكتسب الثلاثي سمعة وطنية مُشهورة حول هذه القضية بعد أن نشر (جاكسون) مذكراته (الأخ سوليداد) (1970). وقد بُرئوا في المحاكمة في عام 1972. وقد أطلق سراح رومغو مرتين من السجن في آب/أغسطس 1976 بتهمة قتل حراس السجن وبرئ من تهمة قتلهما. لقد قضى تسع سنوات بتهمة السطو</p></section>
+<section class="part"><p>ووفقاً لما ذكره بيتر كوليير وديفيد هورويتز، اتصل درمغو بالمحامي تشارلز غاري بعد أسبوعين من إطلاق النار على فاي ستندر في أيار/مايو 1979 على يد مشتبه به مزعوم إدوارد بروكس؛ وأعرب عن أمله في بيع معلومات لديه عن محاولة القتل. كتب كوليير وهورويتز: &quot;[Drumgo] كان عضواً في عائلة الغوريلا السوداء، وأنه كان على علم بخطط الحزب لتصوير فاي قبل أسبوعين من الحدث وأنه كان على استعداد لبيع المعلومات. عاد إلى الظهور عدة مرات، وكان يرتدي أحياناً مسدساً في حزامه، وسمّى سجيناً سابقاً في سجن بروكس كرئيس لحزب بي إف ورجل أمر بإطلاق النار.&quot;</p></section>
+<section class="part"><p>قتل درامغو في أوكلاند في 26 نوفمبر 1979؛ وكان يعيش مع كلوتشيت في ذلك الوقت. ووفقاً لشرطة أوكلاند، فإن درمغو قد أطلق عليه أكثر من سلاح واحد. وأفاد شهود عيان أن رجلين غادرا المكان، أحدهما يحمل بندقية والآخر يحمل مسدسا. لم يتم القبض على قاتله أبداً في جنازته، تم تألق (درامغو) من قبل (أنجيلا ديفيس) كـ &quot;مُستشهدة شيوعية&quot;.</p></section>
+<section class="part"><h2>ديفيد دايفيد</h2></section>
+<section class="part"><p>وكان ديفيد جونسون (المولود في عام 1947) يقضي عقوبة السجن بالسجن خمس سنوات سجناً لسرقته السجن مدى الحياة عندما حدثت محاولة الهروب. وخلال المحاكمة التي أسفرت عن ذلك، شهد الحارس تشارلز بريكنريدج بأن جونسون حاول خنقه. في 12 أغسطس 1976، أدين جونسون بتهمة اعتداء واحدة. وأفرج عنه من السجن في عام 1993.</p></section>
+<section class="part"><h2>هوو</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Hugo_Pinell_2014.jpg/250px-Hugo_Pinell_2014.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Pinell in 2014 - California Department of Corrections and Rehabilitation, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Hugo_Pinell_2014.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>هوغو باينل ولد في 10 مارس 1945 في نيكاراغوا. عائلته هاجرت إلى الولايات المتحدة وتوفي في السجن في سن 70 عاماً، بعد أن طعنه سجينان آخران (من أعضاء جماعة الإخوان الآريين) في سجن نيو فولسوم في 12 آب/أغسطس 2015.</p></section>
+<section class="part"><p>وفي عام 1965، أدين بابيل بتهمة الاغتصاب في سان فرانسيسكو، وحكم عليه بالسجن مدى الحياة، وأُلحق بسجن سان كوينت الحكومي. وفي عام 1968، أدين بالهجوم على حارس ونُقل إلى سجن فولسوم.</p></section>
+<section class="part"><p>وفي حزيران/يونيه 1970، أدين باعتداء مماثل ونُقل إلى مرفق التدريب الإصلاحي في سوليداد، كاليفورنيا. وكان في انتظار محاكمته في اثناء قيامه بمهاجمة حارس آخر في كانون الأول/ديسمبر 1970. في 3 مارس 1971، طعن بايل بطعنة قاتلة ضابط إصلاحية روبرت ج. (ماك) في (سوليداد) بعد أن قام بإغرائه إلى زنزانته تحت ستار الحاجة إلى رسالة بريدية ماتا في مستشفى (فورت أورد) بعد يومين</p></section>
+<section class="part"><p>بحلول وقت المحاكمة في انتفاضة سان كوينتن، كان باينيل يقضي عقوبة السجن مدى الحياة بتهمة الاغتصاب، وثلاث جرائم عنف أخرى ارتكبت أثناء السجن. أبلغ أحد الناطقين باسم سان كوينتن أن الحراس قد أخضعوا لـ (باينل) في 26 مارس 1975 بعد أن طعن محامي دفاعه (لين كارمان) أثناء مؤتمر في السجن. وأنكر كارمان طعنه أو إصابته بجروح، ورفض تعليقاً إضافياً على المسألة. وأفاد أحد شهود الحادث أن كارمان ترك ينزف من فمه.</p></section>
+<section class="part"><p>وخلال المحاكمة، شهد حارسان من حراس سان كوينتين، هما تشارلز بريكندرد وأوربانو روبياكو، الإبن، بأن باينيل قد قطع حنجرتهما. وفي 12 آب/أغسطس 1976، أدين بابيل بتهمتي اعتداء على سجين يقضي عقوبة السجن المؤبد. وفي عام 1985، كان يقضي مدة عقوبته في سجن فولسوم الحكومي. في يناير 2009، خسر باينل عرضه التاسع لإطلاق سراحه المشروط بينما كان في سجن بيليكان باي الحكومي في مدينة الهلال، كاليفورنيا. ومدد السجن لمدة 15 سنة أخرى.</p></section>
+<section class="part"><p>في 12 أغسطس 2015، قُتل باينل، البالغ من العمر 70 عاما، في شغب سجن في سجن نيو فولسوم. وبسبب اعتداءاته المتكررة على الضباط، ظل في الحبس الانفرادي لمدة 45 سنة تقريباً. وأعيد إلى السكان عامة قبل أسبوعين من مقتله.</p></section>
+<section class="part"><h2>يُغرر بإسبانيا</h2></section>
+<section class="part"><p>(جوني لاري إسبانيا) ولد في 30 يوليو 1949 في (جاكسون) في (ميسيسيبي) إلى (آن أرمسترونغ) امرأة بيضاء و (آرثر كامينغز) رجل أسود من علاقتهما خارج الزواج كان اسمه الأصلي لاري مايكل ارمسترونغ، باستخدام لقب زوج والدته، فريد ارمسترونغ، سائق شاحنة بيرة. عندما كان فريد آرمسترونغ يقوم بتسليمه إلى ملهى ليلي في أوتيكا، ميسيسيبي، سأل المالك الأسود إذا كانت ستتبنى ولده ذو الستة سنوات من الجنس المختلط. وقالت المرأة إنها لا تستطيع ذلك، ولكنها اتصلت بقريب زوجها في كاليفورنيا، الذي وافق على ذلك. في سن السادسة، تم تبني إسبانيا من قبل جوني وهيلين إسبانيا في لوس أنجلوس، وأعيدت تسميتها جوني لاري إسبانيا.</p></section>
+<section class="part"><p>في وقت محاولة الهروب في سان كوينتن، كانت إسبانيا تقضي عقوبة السجن المؤبد بتهمة السرقة. في السابعة عشر، قتل ضحية سرقة قاومت فتح المحامي تشارلز غاري دفاعه عن إسبانيا في محاكمة سان كوينتين ستة مع شهادة خبير من فيليب زيمباردو، أستاذ جامعة ستانفورد وعالم نفساني.</p></section>
+<section class="part"><p>وفي 12 آب/أغسطس 1976، أدينت إسبانيا بتهمتي قتل من الدرجة الأولى والتآمر لارتكاب جريمة قتل في وفاة الحارسين فرانك دليون وجير ب. غم غ غ غ غ. كان الوحيد من بين الستة المدانين بالقتل وقد أبطل القاضي الاتحادي تيلتون هندرسون الحكم بالإدانة لدى الاستئناف، لأن إسبانيا كانت مقيدة بسلاسل طولها 25 رطلا طوال الإجراءات، مما كان من شأنه أن يتحيز هيئة المحلفين ضده.</p></section>
+<section class="part"><p>وبعد إلغاء إدانته بتهمة قتل حارسي سان كوينتن، واصلت إسبانيا قضاء الوقت في فاكافيل لإدانته السابقة بالسرقة والقتل. وقد أفرج عنه بشروط في عام 1988 بعد أن قضى ما مجموعه 21 سنة. وقد حاول عدة وظائف وأخيراً وجد عملاً في العلاقات المجتمعية في سان فرانسيسكو. وصارت ابنته صحراء يوم الأحد إسبانيا، التي كان مع المصورة إليزابيث الأحد، شاعرة تم تصنيفها في سن التاسعة في صحيفة نيويورك تايمز.</p></section>
+<section class="part"><p>ونشرت الأستاذة والكاتبة لوري أندروز سيرة شخصية عنه: السلطة السوداء، والدم الأبيض: الحياة والتايمز لجوني إسبانيا (1996).</p></section>
+<section class="part"><h2>من طراز / من طراز</h2></section>
+<section class="part"><p>ولد لويس تالمانتيس في عام 1943. وفي شباط/فبراير 1966، أدين بتهمة السطو المسلح في لوس أنجلوس.</p></section>
+<section class="part"><p>وقد بُرئت تلامانتيز في عام 1971 من تهمة القتل المتصلة بسان كوينتن. وقضى خمس سنوات أخرى من عقوبته في حالة السطو المسلح في عام 1966. وبعد إطلاق سراحه بشروط مشروطة في 20 أغسطس 1976، اقتيد إلى حفلة احتفال في منزل محامي دفاعه الرئيسي، روبرت كارو، في مقاطعة مارين. وفي عام 1985، أفيد بأن تلامانتيز &quot;يعيش في الجنوب&quot;.</p></section>
+<section class="part"><h2>تأ</h2></section>
+<section class="part"><p>وُلد ويلي تايت في سيلما ، ألاباما ، سنة ١٩٤٤ او سنة ١٩٤٥ ، حيث عاش حتى بلغ السادسة من عمره. والده كان رقيباً في جيش الولايات المتحدة انتقلت العائلة إلى إل باسو، تكساس. بيد أن شركة تايت لم تستطع الالتحاق بالمدرسة لعدم وجود روضة أطفال أو صف أول للأطفال السود. انتقلت العائلة إلى كاليفورنيا واستقرت في فريسنو عندما كان يبلغ من العمر حوالي ثماني سنوات.</p></section>
+<section class="part"><p>وفقاً لـ (سان فرانسيسكو باي غارديان) تم القبض على (تايت) كهارب في سن الـ14 و قضى 10 سنوات في السجن بتهمة &quot;جرائم صغيرة&quot;.</p></section>
+<section class="part"><p>في 26 أبريل 1977، أصيب (تايت) بجروح خطيرة بعد أن أطلق عليه (إيرل ساتشر) النار، زعيم مجموعة من المدانين السابقين يدعى (تريبال ثومب). في 1985، قيل أن (تايت) كان &quot;مُفسداً لأمر عقاري بـ&quot;فريسنو</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="strangeways-prison-riot">Strangeways Prison riot</a></div></div></div>
+
+<div class="rate" data-k="san-quentin-six" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/San_Quentin_Six" target="_blank" rel="noopener">Wikipedia &mdash; San Quentin Six</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/San_Quentin_Six" target="_blank" rel="noopener">ويكيبيديا &mdash; San Quentin Six</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

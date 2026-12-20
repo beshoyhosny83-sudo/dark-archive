@@ -1,0 +1,289 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="SS Empire Barracuda" data-title-ar="SS Empire Barracuda"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SS Empire Barracuda &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/ss-empire-barracuda"><meta property="og:url" content="https://strange-history.pages.dev/ss-empire-barracuda"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="SS Empire Barracuda"><meta property="og:description" content="She was built in 1919 for the United States Shipping Board (USSB) as Sacandaga.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/2/22/Sacandaga_1919_Louis_Claes.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Great fires" data-ar="الحرائق الكبرى">Great fires</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/2/22/Sacandaga_1919_Louis_Claes.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Great fires" data-ar="الحرائق الكبرى">Great fires</div><h1 data-en="SS Empire Barracuda" data-ar="SS Empire Barracuda">SS Empire Barracuda</h1>
+<p class="hook" data-en="SS Empire Barracuda was a Design 1022 cargo steamship." data-ar="">SS Empire Barracuda was a Design 1022 cargo steamship.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>6 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,488 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>SS Empire Barracuda was a Design 1022 cargo steamship. She was built in 1919 for the United States Shipping Board (USSB) as Sacandaga. American Diamond Lines was operating her by 1926; and in 1931 bought her and renamed her Black Heron. In 1941 the United Kingdom Ministry of Shipping bought her, and renamed her Empire Barracuda. In 1942, a German U-boat sank her by torpedo, killing 13 of the people aboard her.</p></section>
+<section class="part"><h2>Sacandaga</h2></section>
+<section class="part"><p>The American International Shipbuilding Co of Hog Island, Philadelphia built the ship for the USSB as yard number 494. She was laid down on 20 March 1918; launched on 20 October 1918; and completed on 12 January 1919. Her registered length was 390.0 ft (118.9 m); her beam was 54.2 ft (16.5 m); and her depth was 27.6 ft (8.4 m). Her tonnages were 5,735 GRT; 3,445 NRT; and about 7,500 DWT. She had a single screw, driven by a General Electric steam turbine via double reduction gearing. She had three water-tube boilers, and their furnaces were fuelled with heavy fuel oil. Her turbine was rated at 600 NHP or 2,500 ihp, and gave her a speed of 12 knots (22 km/h). The USSB registered Sacandaga at Philadelphia. Her US official number was 217429, and her code letters were LPKQ.</p></section>
+<section class="part"><p>By 1926, Sacandaga was equipped with submarine signalling, and she was one of seven USSB ships that American Diamond Lines was using on its transatlantic cargo service to Antwerp in Belgium. The company was also running eight USSB ships on its transatlantic route to Rotterdam in the Netherlands. In March 1926, the United States Postmaster General awarded American Diamond Lines a contract to carry mail on both routes.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Black_Heron_1919_Louis_Claes.jpg/250px-Black_Heron_1919_Louis_Claes.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Black Heron in the 1930s, probably in the Scheldt - Louis Claes, CC0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Black_Heron_1919_Louis_Claes.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Black Heron</h2></section>
+<section class="part"><p>In 1931, American Diamond Lines bought six USSB ships, including Sacandaga, for its transatlantic cargo service. Her new owner registered her in New York. In 1932, the Federal Shipbuilding and Drydock Company refitted her in Kearny, New Jersey, and she was renamed Black Heron.</p></section>
+<section class="part"><p>By 1934, Black Heron was equipped with an echo sounding device. Also by 1934, her wireless telegraph call sign was KESC, and this had superseded her code letters. By 1935, she was equipped with wireless direction finding.</p></section>
+<section class="part"><p>In 1937 or &#x27;38, the company renamed itself Black Diamond Lines. By 1939, its ships operated from Weehawken, New Jersey. Black Heron operated between Baltimore, Boston, Newport News, New York, and Norfolk in the United States; and Antwerp, Amsterdam, and Rotterdam in the Low Countries.</p></section>
+<section class="part"><h2>Second World War</h2></section>
+<section class="part"><p>In November 1939, the US government imposed a &quot;Neutrality Zone&quot; around parts of Europe, which stopped Black Diamond Line from using US-registered ships for its transatlantic cargo services. By 14 December that year, it had chartered all but one of its fleet to other operators. The States Marine Corporation chartered Black Heron to trade between the Far East and ports in the Gulf of Mexico.</p></section>
+<section class="part"><p>In November 1940, Black Diamond applied to the United States Maritime Commission (USMC) for permission to sell eight of its ships to UK shipping interests. It was reported that Cunard-White Star Line sought to buy Black Heron and one of her sister ships, Black Tern. In fact, it may have been that the UK Ministry of Shipping sought to buy the ships, and place them under Cunard-White Star management. On 3 December, the USMC agreed to the sale of only four of the eight Black Diamond ships: Black Heron and Back Tern, which Cunard-White Star would manage; and Black Condor and Black Osprey, which Cairn Line of Newcastle upon Tyne would manage.</p></section>
+<section class="part"><h2>Fire in Brooklyn</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/American_Aircraft_in_Royal_Air_Force_Service_1939-1945-_Douglas_Db-7_Havoc._ATP10433C.jpg/250px-American_Aircraft_in_Royal_Air_Force_Service_1939-1945-_Douglas_Db-7_Havoc._ATP10433C.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An RAF Douglas A-20 Havoc - Royal Air Force official photographer, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:American_Aircraft_in_Royal_Air_Force_Service_1939-1945-_Douglas_Db-7_Havoc._ATP10433C.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Black Heron loaded a mixed cargo in New York: mattresses, blankets, used clothing, children&#x27;s sleeping garments, layettes, air raid shelter kits, medical supplies, and food for the American Red Cross; similar items from the British War Relief Society; but also materiel including aircraft parts, and three Douglas bombers as deck cargo. The Douglas bombers may have been A-20 Havocs; which France had ordered; but which the UK bought after France capitulated in June 1940, and renamed the &quot;Boston&quot;.</p></section>
+<section class="part"><p>On 10 January 1941, Black Heron was moored on the south side of Pier 8 at the foot of Pineapple Street, Brooklyn. She had completed loading, her cargo, apart from 300 tons of steel. A welder was welding steel shackles to her deck to secure one of the Douglas aircraft, which was on the hatch cover of her number 3 hold. At about 17:30 hrs, his welding torch burnt a small hole in the deck, and he smelt burning in the hole below. He raised the alarm, but a cargo fire developed in the hold. Black Heron&#x27;s Second Officer alerted a police officer on the pier, who called the New York City Fire Department.</p></section>
+<section class="part"><p>Two fireboats fought the fire; aided by the United States Coast Guard Cutter Hudson. The hatch to number 3 hold could not be opened; because of the bomber secured to it; so firefighters broke a hole in the deck. A Merritt-Chapman &amp; Scott vessel equipped with a derrick stood by, ready to lift the bombers off the ship if necessary. New York City Police Department emergency squads and detectives, and a squad of FBI investigators, also attended the fire and its aftermath. New York Mayor La Guardia came to observe the operation. The fire was put out after an hour, and the bombers were undamaged, but caused damage estimated at $150,000 to the aid supplies. A hearing the next day confirmed that the cause of the fire was entirely accidental, and there were no suspicious circumstances.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/HMS_Ascania_FL1101.jpg/250px-HMS_Ascania_FL1101.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>HMS Ascania was an escort of convoys HX 105 and HX 140 - Royal Navy official photographer, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:HMS_Ascania_FL1101.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The ship&#x27;s sailing was not delayed. She sailed to Halifax, Nova Scotia, where she joined Convoy HX 105. The convoy&#x27;s escorts included the armed merchant cruiser HMS Ascania, which was a converted Cunard liner. HX 105 left Halifax on 25 January 1941, and reached Liverpool safely on 9 February.</p></section>
+<section class="part"><h2>Empire Barracuda</h2></section>
+<section class="part"><p>By March 1941, Black Heron had been renamed Empire Barracuda. She was registered in London; Her UK official number was 168073; and her call sign was GNPP.</p></section>
+<section class="part"><p>On 12 March 1941, Empire Barracuda left Liverpool. She sailed with Convoy OB 297, which dispersed at sea on 17 March. She continued to Corpus Christi, Texas, where she loaded scrap iron. She returned via Halifax, where she joined Convoy HX 125B. This convoy had no escorts, but sustained no losses, and Empire Barracuda safely reached Loch Ewe on 22 May. She continued around the north coast of Scotland to the Firth of Forth, where she called at Grangemouth and Leith, and then on 12 June anchored in Methil Roads.</p></section>
+<section class="part"><p>On 18 June 1941, the ship left Loch Ewe. She reached New York on 3 July, and loaded steel. She returned via Halifax, where she joined Convoy HX 140. This convoy&#x27;s escorts also included HMS Ascania. HX 140 sustained no losses to enemy action, and Empire Barracuda reached Loch Ewe on 6 August. She continued via Methil Roads to Middlesbrough, where she arrived n 10 August.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/USS_Kearny_%28DD-432%29_circa_1940.jpg/250px-USS_Kearny_%28DD-432%29_circa_1940.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>USS Kearny was one of the US Navy escorts of Convoy HX 151 - U.S. Navy, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:USS_Kearny_%28DD-432%29_circa_1940.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>On 22 August 1941, the ship left Loch Ewe. She joined Convoy ON 9, which had left Liverpool on 20 August, and dispersed at sea on 25 August. She reached New York on 3 September 1941, where she loaded steel. She returned via Halifax, where she joined Convoy HX 151. On this return voyage she carried three passengers. The USA was still neutral at that time, but four United States Navy destroyers formed part of the convoy&#x27;s escort for one week of the voyage. Empire Barracuda reached the Firth of Clyde on 5 October. On 10 October she anchored at Tail of the Bank, and then called at Greenock.</p></section>
+<section class="part"><p>From 10 October, Empire Barracuda was in Glasgow, loading stores destined for Gibraltar. By that time, her defensive armament was one 4-inch or 4.7-inch naval gun, and eight machine guns. On 4 November she moved to Tail of the Bank, and then to an anchorage in the Firth of Clyde. On 7 November she joined Convoy OS 11, which had started from Liverpool, and was bound for Freetown, Sierra Leone. In due course, she and another cargo ship, Empire Panther, detached from OS 11 and safely reached Gibraltar. Empire Panther was another former USSB cargo ship.</p></section>
+<section class="part"><h2>Loss</h2></section>
+<section class="part"><p>In December 1941, Empire Barracuda and Empire Panther left Gibraltar, escorted by the corvette HMS Coltsfoot. Empire Barracuda&#x27;s cargo was 5,800 tons of naval and military stores, including munitions, and she was bound for Suez in Egypt via South Africa. Her Master was Captain Frederick Ridley. Her complement was 52 men, including five DEMS gunners.</p></section>
+<section class="part"><p>On 15 December, U-77 attacked the small convoy. She reported hitting a cargo ship with one torpedo at 04:10 hrs; a tanker at 04:30 hrs; and that both ships were sinking. Empire Barracuda sank at position 35°30′N 6°17′W﻿ / ﻿35.500°N 6.283°W﻿ / 35.500; -6.283, and ten members of her crew and three of her gunners were killed. HMS Coltsfoot rescued 39 survivors, and landed them at Gibraltar. Those killed aboard Empire Barracuda are commemorated in the Second World War section of Tower Hill Memorial, London.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>SS Empire Barracuda كانت سفينة شحن بخارية من طراز Design 1022. تم بناؤها في عام 1919 لصالح مجلس الشحن الأمريكي (USSB) باسم ساكانداجا. كانت شركة American Diamond Lines تديرها بحلول عام 1926؛ وفي عام 1931 اشتراها وأعاد تسميتها باسم البلشون الأسود. في عام 1941، اشترتها وزارة الشحن في المملكة المتحدة، وأعادت تسميتها باسم الإمبراطورية باراكودا. في عام 1942، أغرقتها غواصة ألمانية بطوربيد، مما أسفر عن مقتل 13 شخصًا كانوا على متنها.</p></section>
+<section class="part"><h2>ساكانداجا</h2></section>
+<section class="part"><p>قامت الشركة الأمريكية الدولية لبناء السفن في جزيرة هوج، فيلادلفيا ببناء السفينة لصالح USSB بالساحة رقم 494. تم وضعها في 20 مارس 1918؛ تم إطلاقه في 20 أكتوبر 1918؛ واكتملت في 12 يناير 1919. وكان طولها المسجل 390.0 قدمًا (118.9 مترًا)؛ كان طول شعاعها 54.2 قدمًا (16.5 مترًا) ؛ وكان عمقها 27.6 قدمًا (8.4 م). كانت حمولتها 5735 طنًا إجماليًا. 3,445 نرت؛ وحوالي 7500 طن ساكن. كان لديها برغي واحد، مدفوعًا بتوربين بخاري من شركة جنرال إلكتريك عبر تروس التخفيض المزدوج. كان لديها ثلاث غلايات بأنابيب المياه، وكانت أفرانها تعمل بزيت الوقود الثقيل. تم تصنيف توربينها عند 600 نيوتن حصان أو 2500 حصان، وأعطتها سرعة 12 عقدة (22 كم / ساعة). قام USSB بتسجيل Sacandaga في فيلادلفيا. كان رقمها الرسمي في الولايات المتحدة هو 217429، وكانت الحروف الرمزية الخاصة بها هي LPKQ.</p></section>
+<section class="part"><p>بحلول عام 1926، تم تجهيز ساكانداغا بإشارات الغواصات، وكانت واحدة من سبع سفن USSB كانت شركة American Diamond Lines تستخدمها في خدمة الشحن عبر المحيط الأطلسي إلى أنتويرب في بلجيكا. كانت الشركة تدير أيضًا ثماني سفن USSB على طريقها عبر المحيط الأطلسي إلى روتردام في هولندا. في مارس 1926، منح مدير عام مكتب البريد بالولايات المتحدة شركة American Diamond Lines عقدًا لنقل البريد على كلا الطريقين.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Black_Heron_1919_Louis_Claes.jpg/250px-Black_Heron_1919_Louis_Claes.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Black Heron in the 1930s, probably in the Scheldt - Louis Claes, CC0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Black_Heron_1919_Louis_Claes.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>مالك الحزين الأسود</h2></section>
+<section class="part"><p>في عام 1931، اشترت شركة American Diamond Lines ست سفن USSB، بما في ذلك Sacandaga، لخدمة الشحن عبر المحيط الأطلسي. سجلها مالكها الجديد في نيويورك. في عام 1932، قامت الشركة الفيدرالية لبناء السفن والحوض الجاف بإعادة تجهيزها في كيرني، نيو جيرسي، وتم تغيير اسمها إلى بلاك هيرون.</p></section>
+<section class="part"><p>بحلول عام 1934، تم تجهيز البلشون الأسود بجهاز سبر الصدى. وبحلول عام 1934 أيضًا، كانت علامة اتصال التلغراف اللاسلكي الخاصة بها هي KESC، وقد حل هذا محل رسائلها المشفرة. بحلول عام 1935، تم تجهيزها بجهاز تحديد الاتجاه اللاسلكي.</p></section>
+<section class="part"><p>في عام 1937 أو 1938، أعادت الشركة تسمية نفسها باسم Black Diamond Lines. بحلول عام 1939، كانت سفنها تعمل من ويهاوكين، نيو جيرسي. يعمل بلاك هيرون بين بالتيمور وبوسطن ونيوبورت نيوز ونيويورك ونورفولك في الولايات المتحدة؛ وأنتويرب وأمستردام وروتردام في البلدان المنخفضة.</p></section>
+<section class="part"><h2>الحرب العالمية الثانية</h2></section>
+<section class="part"><p>في نوفمبر 1939، فرضت حكومة الولايات المتحدة "منطقة حيادية" حول أجزاء من أوروبا، مما منع شركة بلاك دايموند لاين من استخدام السفن المسجلة في الولايات المتحدة لخدمات الشحن عبر المحيط الأطلسي. بحلول 14 ديسمبر من ذلك العام، كانت قد استأجرت جميع أسطولها باستثناء واحد لمشغلين آخرين. استأجرت شركة State Marine Corporation شركة Black Heron للتجارة بين الشرق الأقصى والموانئ في خليج المكسيك.</p></section>
+<section class="part"><p>في نوفمبر 1940، تقدمت شركة بلاك دايموند بطلب إلى اللجنة البحرية الأمريكية (USMC) للحصول على إذن لبيع ثماني من سفنها لمصالح الشحن في المملكة المتحدة. أفيد أن Cunard-White Star Line سعت لشراء Black Heron وإحدى السفن الشقيقة لها، Black Tern. في الواقع، ربما كانت وزارة الشحن البريطانية قد سعت إلى شراء السفن ووضعها تحت إدارة شركة Cunard-White Star. في 3 ديسمبر، وافقت مشاة البحرية الأمريكية على بيع أربع فقط من سفن Black Diamond الثماني: Black Heron وBack Tern، والتي سيديرها Cunard-White Star؛ و Black Condor و Black Osprey، والتي ستديرها شركة Cairn Line من نيوكاسل أبون تاين.</p></section>
+<section class="part"><h2>حريق في بروكلين</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/American_Aircraft_in_Royal_Air_Force_Service_1939-1945-_Douglas_Db-7_Havoc._ATP10433C.jpg/250px-American_Aircraft_in_Royal_Air_Force_Service_1939-1945-_Douglas_Db-7_Havoc._ATP10433C.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An RAF Douglas A-20 Havoc - Royal Air Force official photographer, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:American_Aircraft_in_Royal_Air_Force_Service_1939-1945-_Douglas_Db-7_Havoc._ATP10433C.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>قام بلاك هيرون بتحميل شحنة مختلطة في نيويورك: مراتب، وبطانيات، وملابس مستعملة، وملابس نوم للأطفال، وأغطية، ومستلزمات إيواء الغارات الجوية، وإمدادات طبية، وطعام للصليب الأحمر الأمريكي؛ عناصر مماثلة من جمعية إغاثة الحرب البريطانية؛ ولكن أيضًا العتاد بما في ذلك أجزاء الطائرات وثلاث قاذفات قنابل من طراز دوغلاس كبضائع على سطح السفينة. ربما كانت قاذفات دوغلاس من طراز A-20 Havocs؛ الذي أمرت به فرنسا؛ لكن التي اشترتها المملكة المتحدة بعد استسلام فرنسا في يونيو 1940، وأعادت تسميتها "بوسطن".</p></section>
+<section class="part"><p>في 10 يناير 1941، رست سفينة بلاك هيرون على الجانب الجنوبي من الرصيف 8 عند سفح شارع باينابل في بروكلين. وكانت قد انتهت من تحميل حمولتها باستثناء 300 طن من الفولاذ. كان عامل اللحام يلحم أغلالًا فولاذية على سطحها لتأمين إحدى طائرات دوغلاس، التي كانت على غطاء فتحة مقبضها رقم 3. في حوالي الساعة 17:30، أحرقت شعلة اللحام الخاصة به ثقبًا صغيرًا في سطح السفينة، وظهرت رائحة مشتعلة في الحفرة الموجودة بالأسفل. أطلق ناقوس الخطر، ولكن اندلع حريق في منطقة الانتظار. نبه الضابط الثاني في بلاك هيرون ضابط شرطة على الرصيف، الذي اتصل بإدارة الإطفاء في مدينة نيويورك.</p></section>
+<section class="part"><p>كافح زورقان ناريان الحريق. بمساعدة قاطع خفر السواحل الأمريكي هدسون. لا يمكن فتح الفتحة المؤدية إلى الرقم 3؛ بسبب تأمين المفجر لها؛ لذلك أحدث رجال الإطفاء ثقبًا في سطح السفينة. كانت هناك سفينة Merritt-Chapman &amp; Scott المجهزة بديريك على أهبة الاستعداد لرفع القاذفات من السفينة إذا لزم الأمر. كما حضرت فرق الطوارئ والمحققين التابعة لإدارة شرطة مدينة نيويورك، وفرقة من محققي مكتب التحقيقات الفيدرالي، الحريق وعواقبه. جاء عمدة نيويورك لا غوارديا لمراقبة العملية. وتم إخماد الحريق بعد ساعة، ولم يلحق أي ضرر بالمفجرين، لكنهم تسببوا في أضرار تقدر بنحو 150 ألف دولار لإمدادات الإغاثة. وأكدت جلسة استماع في اليوم التالي أن سبب الحريق كان عرضيًا تمامًا، ولم تكن هناك ظروف مشبوهة.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/HMS_Ascania_FL1101.jpg/250px-HMS_Ascania_FL1101.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>HMS Ascania was an escort of convoys HX 105 and HX 140 - Royal Navy official photographer, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:HMS_Ascania_FL1101.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>ولم يتأخر إبحار السفينة. أبحرت إلى هاليفاكس، نوفا سكوتيا، حيث انضمت إلى Convoy HX 105. وكان من بين مرافقي القافلة الطراد التجاري المسلح HMS Ascania، والتي كانت سفينة كونارد محولة. غادرت HX 105 هاليفاكس في 25 يناير 1941، ووصلت إلى ليفربول بأمان في 9 فبراير.</p></section>
+<section class="part"><h2>إمبراطورية باراكودا</h2></section>
+<section class="part"><p>بحلول مارس 1941، تم تغيير اسم البلشون الأسود إلى إمبراطورية باراكودا. تم تسجيلها في لندن. رقمها الرسمي في المملكة المتحدة كان 168073؛ وكانت علامة النداء الخاصة بها هي GNPP.</p></section>
+<section class="part"><p>في 12 مارس 1941، غادرت إمباير باراكودا ليفربول. أبحرت مع Convoy OB 297، والتي تفرقت في البحر في 17 مارس. واصلت طريقها إلى كوربوس كريستي، تكساس، حيث قامت بتحميل الحديد الخردة. عادت عبر هاليفاكس حيث انضمت إلى Convoy HX 125B. لم يكن لهذه القافلة أي مرافقين، لكنها لم تتكبد أي خسائر، ووصلت إمباير باراكودا بأمان إلى بحيرة لوخ إيوي في 22 مايو. واصلت التجول حول الساحل الشمالي لاسكتلندا حتى فيرث أوف فورث، حيث اتصلت في جرانجماوث وليث، ثم في 12 يونيو رست في ميثيل رودز.</p></section>
+<section class="part"><p>في 18 يونيو 1941، غادرت السفينة بحيرة لوخ إيوي. وصلت نيويورك في 3 يوليو وحملت الفولاذ. عادت عبر هاليفاكس، حيث انضمت إلى Convoy HX 140. ومن بين مرافقي هذه القافلة أيضًا HMS Ascania. لم تتكبد HX 140 أي خسائر في أعمال العدو، ووصلت Empire Barracuda إلى بحيرة Loch Ewe في 6 أغسطس. واصلت طريق Methil Roads إلى ميدلسبره، حيث وصلت في 10 أغسطس.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/USS_Kearny_%28DD-432%29_circa_1940.jpg/250px-USS_Kearny_%28DD-432%29_circa_1940.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>USS Kearny was one of the US Navy escorts of Convoy HX 151 - U.S. Navy, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:USS_Kearny_%28DD-432%29_circa_1940.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في 22 أغسطس 1941، غادرت السفينة بحيرة لوخ إيوي. انضمت إلى Convoy ON 9، التي غادرت ليفربول في 20 أغسطس، وتفرقت في البحر في 25 أغسطس. وصلت إلى نيويورك في 3 سبتمبر 1941 حيث قامت بتحميل الفولاذ. عادت عبر هاليفاكس، حيث انضمت إلى Convoy HX 151. وفي رحلة العودة هذه حملت ثلاثة ركاب. كانت الولايات المتحدة لا تزال محايدة في ذلك الوقت، لكن أربع مدمرات تابعة للبحرية الأمريكية شكلت جزءًا من مرافقة القافلة لمدة أسبوع واحد من الرحلة. وصلت إمبراطورية باراكودا إلى فيرث أوف كلايد في 5 أكتوبر. في 10 أكتوبر رست في ذيل البنك، ثم اتصلت في غرينوك.</p></section>
+<section class="part"><p>اعتبارًا من 10 أكتوبر، كانت إمباير باراكودا في غلاسكو، حيث تقوم بتحميل المخازن المتجهة إلى جبل طارق. بحلول ذلك الوقت، كان سلاحها الدفاعي عبارة عن مدفع بحري مقاس 4 بوصات أو 4.7 بوصة وثمانية رشاشات. في 4 نوفمبر انتقلت إلى ذيل البنك، ثم إلى مرسى في فيرث أوف كلايد. في 7 نوفمبر انضمت إلى Convoy OS 11، التي انطلقت من ليفربول، وكانت متجهة إلى فريتاون، سيراليون. في الوقت المناسب، انفصلت هي وسفينة شحن أخرى، Empire Panther، عن OS 11 ووصلتا بأمان إلى جبل طارق. كانت Empire Panther سفينة شحن أخرى تابعة لـ USSB.</p></section>
+<section class="part"><h2>خسارة</h2></section>
+<section class="part"><p>في ديسمبر 1941، غادرت إمباير باراكودا وإمباير بانثر جبل طارق، برفقة السفينة الحربية إتش إم إس كولتسفوت. كانت حمولة إمباير باراكودا تبلغ 5800 طن من المخازن البحرية والعسكرية، بما في ذلك الذخائر، وكانت متجهة إلى السويس في مصر عبر جنوب إفريقيا. كان سيدها الكابتن فريدريك ريدلي. كان مجموعها 52 رجلاً، من بينهم خمسة مدفعي من DEMS.</p></section>
+<section class="part"><p>في 15 ديسمبر، هاجمت طائرة U-77 القافلة الصغيرة. أبلغت عن إصابة سفينة شحن بطوربيد واحد في الساعة 04:10 صباحًا. ناقلة في الساعة 04:30 صباحًا؛ وأن كلتا السفينتين كانتا تغرقان. غرقت Empire Barracuda في الموقع 35°30′N 6°17′W﻿ / ﻿35.500°N 6.283°W﻿ / 35.500; -6.283 وقتل عشرة من أفراد طاقمها وثلاثة من مدفعيها. أنقذت سفينة HMS Coltsfoot 39 ناجيًا وهبطت بهم في جبل طارق. يتم إحياء ذكرى أولئك الذين قتلوا على متن السفينة Empire Barracuda في قسم الحرب العالمية الثانية في Tower Hill Memorial، لندن.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="west-pier">West Pier</a></div></div></div>
+
+<div class="rate" data-k="ss-empire-barracuda" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=35.5,-6.2833" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/SS_Empire_Barracuda" target="_blank" rel="noopener">Wikipedia &mdash; SS Empire Barracuda</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Louis Claes, CC0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/SS_Empire_Barracuda" target="_blank" rel="noopener">ويكيبيديا &mdash; SS Empire Barracuda</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Louis Claes, CC0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

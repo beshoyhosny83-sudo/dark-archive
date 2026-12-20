@@ -1,0 +1,375 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Pied Piper of Hamelin" data-title-ar="Pied Piper of Hamelin"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pied Piper of Hamelin &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/pied-piper-of-hamelin"><meta property="og:url" content="https://strange-history.pages.dev/pied-piper-of-hamelin"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Pied Piper of Hamelin"><meta property="og:description" content="It involves a singular, unknown man who charms dozens of children out of their homes and vanishes with them.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/f/fa/Pied_piper.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Folklore" data-ar="الفولكلور">Folklore</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Pied_piper.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Folklore" data-ar="الفولكلور">Folklore</div><h1 data-en="Pied Piper of Hamelin" data-ar="Pied Piper of Hamelin">Pied Piper of Hamelin</h1>
+<p class="hook" data-en="The Pied Piper of Hamelin (German: der Rattenfänger von Hameln), also known as the Pan Piper or the Rat-Catcher of Hamelin, is the title character of a legend from the town of Hamelin (Hameln), Lower Saxony,…" data-ar="">The Pied Piper of Hamelin (German: der Rattenfänger von Hameln), also known as the Pan Piper or the Rat-Catcher of Hamelin, is the title character of a legend from the town of Hamelin (Hameln), Lower Saxony,…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 4/5</span><span>15 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,456 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Hameln1.jpg/250px-Hameln1.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Postcard &quot;Gruss aus Hameln&quot; featuring the Pied Piper of Hamelin, 1902 - loki11, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Hameln1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>The Pied Piper of Hamelin (German: der Rattenfänger von Hameln), also known as the Pan Piper or the Rat-Catcher of Hamelin, is the title character of a legend from the town of Hamelin (Hameln), Lower Saxony, Germany. It involves a singular, unknown man who charms dozens of children out of their homes and vanishes with them.</p></section>
+<section class="part"><p>The legend dates back to the Middle Ages. The earliest references describe a piper, dressed in multicoloured (&quot;pied&quot;) clothing, who was a rat catcher hired by the town to lure rats away with his magic pipe. When the citizens refused to pay for this service as promised, he retaliated by using his instrument&#x27;s magical power on their children, leading them away as he had the rats. This version of the story spread as folklore and has appeared in the writings of Johann Wolfgang von Goethe, the Brothers Grimm, and Robert Browning, among others. The phrase &quot;pied piper&quot; has become a metaphor for a person who attracts a following through charisma or false promises.</p></section>
+<section class="part"><p>Various theories have arisen about the origin and symbolism of the Pied Piper. Some suggest he was a symbol of hope to the people of Hamelin, which had been subjected to plague; he drew the rats from Hamelin, saving the people from the epidemic.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Palace_Hotel_Pied_Piper_Mural.jpg/250px-Palace_Hotel_Pied_Piper_Mural.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>1909 Maxfield Parrish mural of the Pied Piper of Hamelin at the Palace Hotel, San Francisco - Centpacrr, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Palace_Hotel_Pied_Piper_Mural.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Plot</h2></section>
+<section class="part"><p>As the town Hamelin is suffering from a rat infestation, a piper dressed in multicoloured (&quot;pied&quot;) clothing appears, claiming to be a rat-catcher. He promises the burgermeister a solution to their problem with the rats. The burgermeister, in turn, promises to pay him 1,000 guilders for the removal of the rats. The piper accepts and plays his pipe to lure the rats into the Weser River, where all the rats drown.</p></section>
+<section class="part"><p>Despite the piper&#x27;s success, the burgermeister reneges on his promise and refuses to pay him the full sum (reputedly reduced to 50 guilders), even going so far as to blame the piper for bringing the rats himself in an extortion attempt. Enraged, the piper storms out of the town, vowing to return later to take revenge. On Saint John and Paul&#x27;s day, while the adults are in church, the piper returns, dressed in green like a hunter and playing his pipe. In doing so, he attracts the town&#x27;s children. 130 children follow him out of town and into a mountain cave, after which they are never seen again. Depending on the version, at most three children remained behind; one is lame and could not follow quickly enough, the second is deaf, so could not hear the music, and the last is blind, so unable to see where he was going. These three inform the townsfolk of what had happened when they came out from church.</p></section>
+<section class="part"><p>Other versions depict the Pied Piper leading the children to the top of Koppelberg Hill, where he takes them to a beautiful land, or a place called Koppenberg Mountain, or Transylvania. In yet other versions, he makes them walk into the Weser River as he did with the rats, and they all drown. Or the Piper returns the children after extorting payment, or the children are returned only after the villagers pay several times the original payment in gold.</p></section>
+<section class="part"><p>The Hamelin street named Bungelosenstrasse (&quot;street without drums&quot;) is supposedly the last place that the children were seen. Ever since, music or dancing has not been allowed on this street.</p></section>
+<section class="part"><h2>Background</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Rats_of_Hamelin.jpg/250px-Rats_of_Hamelin.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The rats of Hamelin: Illustration by Kate Greenaway for Robert Browning&#x27;s &quot;The Pied Piper of Hamelin&quot; - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Rats_of_Hamelin.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The earliest mention of the story seems to have been on a stained-glass window placed in the Church of Hamelin c. 1300. The window was described in several accounts between the 14th and 17th centuries. It was destroyed in 1660. Based on the surviving descriptions, a modern reconstruction of the window has been created by historian Hans Dobbertin. It features the colourful figure of the Pied Piper and several figures of children dressed in white.</p></section>
+<section class="part"><p>The window is generally considered to have been created in memory of a tragic historical event for the town. According to multiple secondary discussions of Hamelin’s town records, an entry dated 1384 stated: &quot;It is 100 years since our children left.&quot;</p></section>
+<section class="part"><p>Although research has been conducted for centuries, no explanation for the historical event is universally accepted as true. In any case, the rats were first added to the story in a version from c. 1559 and are absent from earlier accounts.</p></section>
+<section class="part"><h2>14th-century Decan Lude chorus book</h2></section>
+<section class="part"><p>Decan Lude of Hamelin was reported c. 1384 to have in his possession a chorus book containing a Latin verse giving an eyewitness account of the event.[further explanation needed]</p></section>
+<section class="part"><h2>15th-century Lüneburg manuscript</h2></section>
+<section class="part"><p>The Lüneburg manuscript (c. 1440–50) gives an early German account of the event. An article by James P. O&#x27;Donnell in The Saturday Evening Post (24 December 1955) tells how an elderly German researcher, Heinrich Spanuth, discovered the earliest version of the story in the Lüneburg city archives in 1936.</p></section>
+<section class="part"><p>On the back of the last page of a chronicle called The Golden Chain, written in Latin in 1370 by the monk Heinrich of Herford, a written version in a different handwriting has the following account:</p></section>
+<section class="part"><p>Here follows a marvellous wonder, which transpired in the town of Hamelin in the diocese of Minden, in this Year of Our Lord, 1284, on the Feast of Saints John and Paul. A certain young man thirty years of age, handsome and well-dressed, so that all who saw him admired him because of his appearance, crossed the bridges and entered the town by the West Gate. He then began to play all through the town a silver pipe of the most magnificent sort. All the children who heard his pipe, in the number of 130, followed him to the East Gate and out of the town to the so-called execution place or Calvary. There they proceeded to vanish, so that no trace of them could be found. The mothers of the children ran from town to town, but they found nothing. It is written: A voice was heard from on high, and a mother was bewailing her son. And as one counts the years according to the Year of Our Lord or according to the first, second or third year of an anniversary, so do the people in Hamelin reckon the years after the departure and disappearance of their children. This report I found in an old book. And the mother of the Dean Johann von Lüde saw the children depart.</p></section>
+<section class="part"><h2>Rattenfängerhaus</h2></section>
+<section class="part"><p>It is rendered in the following form in an inscription on a house known as Rattenfängerhaus (English: &quot;Rat Catcher&#x27;s House&quot; or Pied Piper&#x27;s House) in Hamelin:</p></section>
+<section class="part"><p>anno 1284 am dage johannis et pauli war der 26. juni dorch einen piper mit allerley farve bekledet gewesen cxxx kinder verledet binnen hameln geboren to calvarie bi den koppen verloren</p></section>
+<section class="part"><p>(In the year 1284 on the day of [Saints] John and Paul on 26 June 130 children born in Hamelin were lured by a piper clothed in many colours to Calvary near the Koppen, [and] lost)</p></section>
+<section class="part"><p>According to author Fanny Rostek-Lühmann, this is the oldest surviving account. Koppen (High German Kuppe, meaning a knoll or domed hill) seems to be a reference to one of several hills surrounding Hamelin. Which of them was intended by the manuscript&#x27;s author remains uncertain.</p></section>
+<section class="part"><h2>The Wedding House</h2></section>
+<section class="part"><p>A similar inscription can be found on the &quot;Wedding-house&quot; or Hochzeitshaus, a fine structure erected between 1610 and 1617 for marriage festivities, but diverted from its purpose since 1721. Behind rises the spire of the parish church of St. Nicholas, which in the words of an English book of folklore, may still &quot;enwall stones that witness how the parents prayed, while the Piper wrought sorrow for them without&quot;:</p></section>
+<section class="part"><p>Nach Christi Geburt 1284 Jahr Gingen bei den Koppen unter Verwahr Hundert und dreissig Kinder, in Hameln geboren von einem Pfeiffer verfürt und verloren</p></section>
+<section class="part"><p>In the year of Our Lord 1284 went into the Koppen under custody 130 children born in Hamelin by a piper seduced and lost</p></section>
+<section class="part"><h2>The Town Gate</h2></section>
+<section class="part"><p>A portion of the town gate dating from 1556 is currently exhibited at the Hamelin Museum. According to Hamelin Museum, this stone is the oldest surviving sculptural evidence for the legend. It bears the following inscription:</p></section>
+<section class="part"><p>Anno 1556 / Centu ter denos C[um] mag[us] ab urbe puellos / Duxerat ate anos 272. Condita porta fuit</p></section>
+<section class="part"><p>In the year 1556, 272 years after the magician stole 130 children from the city, this gate was founded.</p></section>
+<section class="part"><h2>Verses in the monastery at Hamelin</h2></section>
+<section class="part"><p>In the mid 14th century, a monk from Minden, Heinrich von Herford, puts together a collection of holy legends called the &quot;Catena Aurea&quot;. It speaks of a &quot;miracle&quot; that took place in 1284 in Hamelin. A youth appeared and played on a strange silver flute. Every child who heard the flute followed the stranger. They left Hamelin by the Eastern gate and disappeared at Kalvarien Hill. This is the oldest known account of this occurrence. Around this time, a verse of rhyme is found in &quot;zu Hameln im Kloster&quot;. It tells about the children&#x27;s disappearance. It is written in red ink on the title page of a missal. It bewails &quot;the 130 beloved Hamelner children&quot; who were &quot;eaten alive by Calvaria&quot;. The original verses are probably the oldest written source of this legend. It has been missing for hundreds of years.</p></section>
+<section class="part"><p>However, different versions of transcriptions of handwritten copies still exist. One was published by Heinrich Meibom in 1688. Another was included by Johann Daniel Gottlieb Herr under the title Passionale Sanctorum in Collectanea zur Geschichte der Stadt Hameln. His manuscript is dated 1761. Some Latin verses had a prose version underneath:</p></section>
+<section class="part"><p>Maria audi nos, tibi Filius nil negat. Post duo C. C. mille post octoginta quaterue —Annus hic est ille, quo languet sexus uterque— Orbantis pueros centumque triginta Joannis Et Pauli caros Hamelenses non sine damnis, Fatur, ut omnes eos vivos Calvaria sorpsit, Christi tuere reos, ne tam mala res quibus obsit. Anno millesimo ducentesimo octuagesimo quarto in die Johannis et Pauli perdiderunt Hamelenses centum et triginta pueros, qui intraverunt montem Calvariam.</p></section>
+<section class="part"><p>Mary, hear us, for your Son denies you nothing. 1284 is that year when members of both sexes languish (through weakness), the year of the day John and Paul, which the 130 dear children of Hamelin swept away and not without doom. It is said that Calvary swallowed them alive. Christ, protect the guilty so that no similar evil fate overtake them. In the year one thousand two hundred and eighty-four, on the day of John and Paul, the Hamelin lost a hundred and thirty children who entered Calvary mount.</p></section>
+<section class="part"><h2>16th- and 17th-century sources</h2></section>
+<section class="part"><p>Somewhere between 1559 and 1565, Count Froben Christoph von Zimmern included a version in his Zimmerische Chronik. This appears to be the earliest account which mentions the plague of rats. Von Zimmern dates the event only as &quot;several hundred years ago&quot; (vor etlichen hundert jarn [sic]), so that his version throws no light on the conflict of dates[clarification needed]. Another contemporary account is that of Johann Weyer in his De praestigiis daemonum (1563).</p></section>
+<section class="part"><h2>Theories</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Pied_Piper2.jpg/250px-Pied_Piper2.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Pied Piper leads the children out of Hamelin. Illustration by Kate Greenaway for Robert Browning&#x27;s &quot;The Pied Piper of Hamelin&quot; - Edmund Evans, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Pied_Piper2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Natural causes</h2></section>
+<section class="part"><p>A number of theories suggest that children died of some natural causes such as disease or starvation, and that the Piper was a symbolic figure of Death. Analogous themes which are associated with this theory include the Dance of Death, Totentanz or Danse Macabre, a common medieval trope. Some of the scenarios that have been suggested as fitting this theory include that the children drowned in the river Weser, were killed in a landslide or contracted some disease during an epidemic. Another modern interpretation reads the story as alluding to an event where Hamelin children were lured away by a pagan or heretic sect to forests near Coppenbrügge (the mysterious Koppen &quot;hills&quot; of the poem) for ritual dancing where they all perished during a sudden landslide or collapsing sinkhole.</p></section>
+<section class="part"><h2>Emigration</h2></section>
+<section class="part"><p>Speculation on the emigration theory is based on the idea that by the 13th century, overpopulation of the area resulted in the oldest son owning all the land and power (majorat), leaving the rest as serfs. It has also been suggested that one reason the of the children was never documented was that the children were sold to a recruiter from the Baltic region of Eastern Europe, a practice that was not uncommon at the time. In his book The Pied Piper: A Handbook, Wolfgang Mieder states that historical documents exist showing that people from the area including Hamelin did help settle parts of Transylvania. Emily Gerard reports in The Land Beyond the Forest an element of the folktale that &quot;popular tradition has averred the Germans who about that time made their appearance in Transylvania to be no other than the lost children of Hamelin, who, having performed their long journey by subterranean passages, reissued to the light of day through the opening of a cavern known as the Almescher Höhle, in the north-east of Transylvania.&quot; Transylvania had suffered under lengthy Mongol invasions of Central Europe, led by two grandsons of Genghis Khan and which date from around the time of the earliest appearance of the legend of the piper, the early 13th century.</p></section>
+<section class="part"><p>In the version of the legend posted on the official website for the town of Hamelin, another aspect of the emigration theory is presented:</p></section>
+<section class="part"><p>Among the various interpretations, reference to the colonization of East Europe starting from Low Germany is the most plausible one: The &quot;Children of Hameln&quot; would have been in those days citizens willing to emigrate being recruited by landowners to settle in Moravia, East Prussia, Pomerania or in the Teutonic Land. It is assumed that in past times all people of a town were referred to as &quot;children of the town&quot; or &quot;town children&quot; as is frequently done today. The &quot;Legend of the children&#x27;s Exodus&quot; was later connected to the &quot;Legend of expelling the rats&quot;. This most certainly refers to the rat plagues being a great threat in the medieval milling town and the more or less successful professional rat catchers.</p></section>
+<section class="part"><p>The theory is provided credence by the fact that family names common to Hamelin at the time &quot;show up with surprising frequency in the areas of Uckermark and Prignitz, near Berlin.&quot;</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Sachsenspiegel-Ostsiedlung.jpg/250px-Sachsenspiegel-Ostsiedlung.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Lokator, in hat - Eike von Repgow, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Sachsenspiegel-Ostsiedlung.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Historian Ursula Sautter, citing the work of linguist Jürgen Udolph, offers this hypothesis in support of the emigration theory:</p></section>
+<section class="part"><p>&quot;After the defeat of the Danes at the Battle of Bornhöved in 1227,&quot; explains Udolph, &quot;the region south of the Baltic Sea, which was then inhabited by Slavs, became available for colonization by the Germans.&quot; The bishops and dukes of Pomerania, Brandenburg, Uckermark and Prignitz sent out glib &quot;locators&quot;, medieval recruitment officers, offering rich rewards to those who were willing to move to the new lands. Thousands of young adults from Lower Saxony and Westphalia headed east. And as evidence, about a dozen Westphalian place names show up in this area. Indeed there are five villages called Hindenburg running in a straight line from Westphalia to Pomerania, as well as three eastern Spiegelbergs and a trail of etymology from Beverungen south of Hamelin to Beveringen northwest of Berlin to Beweringen in modern Poland.</p></section>
+<section class="part"><p>Udolph favours the hypothesis that the Hamelin youths wound up in what is now Poland. Genealogist Dick Eastman cited Udolph&#x27;s research on Hamelin surnames that have shown up in Polish phonebooks:</p></section>
+<section class="part"><p>Linguistics professor Jürgen Udolph says that 130 children did vanish on a June day in the year 1284 from the German village of Hamelin (Hameln in German). Udolph entered all the known family names in the village at that time and then started searching for matches elsewhere. He found that the same surnames occur with amazing frequency in the regions of Prignitz and Uckermark, both north of Berlin. He also found the same surnames in the former Pomeranian region, which is now a part of Poland.</p></section>
+<section class="part"><p>Udolph surmises that the children were actually unemployed youths who had been sucked into the German drive to colonize its new settlements in Eastern Europe. The Pied Piper may never have existed as such, but, says the professor, &quot;There were characters known as lokators who roamed northern Germany trying to recruit settlers for the East.&quot; Some of them were brightly dressed, and all were silver-tongued.</p></section>
+<section class="part"><p>Professor Udolph can show that the Hamelin exodus should be linked with the Battle of Bornhöved in 1227 which broke the Danish hold on Eastern Europe. That opened the way for German colonization, and by the latter part of the thirteenth century there were systematic attempts to bring able-bodied youths to Brandenburg and Pomerania. The settlement, according to the professor&#x27;s name search, ended up near Starogard in what is now northwestern Poland. A village near Hamelin, for example, is called Beverungen and has an almost exact counterpart called Beveringen, near Pritzwalk, north of Berlin and another called Beweringen, near Starogard.</p></section>
+<section class="part"><p>Local Polish telephone books list names that are not the typical Slavic names one would expect in that region. Instead, many of the names seem to be derived from German names that were common in the village of Hamelin in the thirteenth century. In fact, the names in today&#x27;s Polish telephone directories include Hamel, Hamler and Hamelnikow, all apparently derived from the name of the original village.</p></section>
+<section class="part"><h2>Other</h2></section>
+<section class="part"><p>Some theories have linked the disappearance of the children to mass psychogenic illness in the form of dancing mania. Dancing mania outbreaks occurred during the 13th century, including one in 1237 in which a large group of children travelled from Erfurt to Arnstadt (about 20 km (12 mi)), jumping and dancing all the way, in marked similarity to the legend of the Pied Piper of Hamelin, which originated at around the same time.</p></section>
+<section class="part"><p>Others have suggested that the children left Hamelin to be part of a pilgrimage, a military campaign, or even a new Children&#x27;s Crusade (which is said to have occurred in 1212) but never returned to their parents. These theories see the unnamed Piper as their leader or a recruiting agent. The townspeople made up this story (instead of recording the facts) to avoid the wrath of the church or the king.</p></section>
+<section class="part"><p>William Manchester&#x27;s A World Lit Only by Fire—without citing any evidence—dates the events specifically to June 20th, 1484, and further claims that the Pied Piper was a psychopathic paedophile who &quot;used them in unspeakable ways.&quot; Distinguished historian Jeremy duQuesnay Adams has noted Manchester&#x27;s work contained &quot;some of the most gratuitous errors of fact and eccentricities of judgment this reviewer has read (or heard) in quite some time.&quot;</p></section>
+<section class="part"><h2>Adaptations</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/21/The_Lame_Child.jpg/250px-The_Lame_Child.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Lame Child. A 19th-century illustration by Kate Greenaway for Robert Browning&#x27;s &quot;The Pied Piper of Hamelin&quot; - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:The_Lame_Child.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Literature</h2></section>
+<section class="part"><p>&quot;The Piper is coming nearer,&quot; he said, &quot;he is nearer than he was that evening I saw him before. His long, shadowy cloak is blowing around him. He pipes—he pipes—and we must follow—Jem and Carl and Jerry and I—round and round the world. Listen—listen—can&#x27;t you hear his wild music?&quot;</p></section>
+<section class="part"><h2>Allusions in linguistics</h2></section>
+<section class="part"><p>In linguistics, pied-piping is the common name for the ability of question words and relative pronouns to drag other words along with them when brought to the front, as part of the phenomenon called Wh-movement. For example, in &quot;For whom are the pictures?&quot;, the word &quot;for&quot; is pied-piped by &quot;whom&quot; away from its declarative position (&quot;The pictures are for me&quot;), and in &quot;The mayor, pictures of whom adorn his office walls&quot; both words &quot;pictures of&quot; are pied-piped in front of the relative pronoun, which normally starts the relative clause.</p></section>
+<section class="part"><p>Some researchers believe that the tale has inspired the common English phrase &quot;pay the piper&quot;, meaning to pay one&#x27;s debts (or, metaphorically, face the consequences of one&#x27;s decisions) rather than attempting to evade them. However, the phrase &quot;pay the piper&quot; may also be a contraction of the English proverb &quot;he who pays the piper calls the tune.&quot; This proverb, in contrast to the modern interpretation of paying a debt, suggests that the person who bears the financial responsibility for something also has the right to determine how it should be carried out.</p></section>
+<section class="part"><h2>Modernity</h2></section>
+<section class="part"><p>The present-day city of Hamelin continues to maintain information about the Pied Piper legend and possible origins of the story on its website. Interest in the city&#x27;s connection to the story remains so strong that, in 2009, Hamelin held a tourist festival to mark the 725th anniversary of the disappearance of the town&#x27;s earlier children. The Rat Catcher&#x27;s House is popular with visitors, although it bears no connection to the Rat-Catcher version of the legend. Indeed, the Rattenfängerhaus is instead associated with the story due to the earlier inscription upon its facade mentioning the legend. The house was built much later, in 1602 and 1603. It is now a Hamelin City-owned restaurant with a Pied Piper theme throughout. The city also maintains an online shop with rat-themed merchandise as well as offering an officially licensed Hamelin Edition of the popular board game Monopoly which depicts the legendary Piper on the cover.</p></section>
+<section class="part"><p>In addition to the recent milestone festival, each year the city marks 26 June as &quot;Rat Catcher&#x27;s Day&quot;. In the United States, a similar holiday for exterminators based on Rat Catcher&#x27;s Day is marked on 22 July, but has not caught on.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Hameln1.jpg/250px-Hameln1.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Postcard &quot;Gruss aus Hameln&quot; featuring the Pied Piper of Hamelin, 1902 - loki11, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Hameln1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>مزمار هاملين (بالألمانية: der Rattenfänger von Hameln)، المعروف أيضًا باسم Pan Piper أو صائد الفئران في هاملين، هو شخصية عنوان أسطورة من مدينة هاملين (هاملن)، ساكسونيا السفلى، ألمانيا. إنها تتضمن رجلاً فريدًا مجهولًا يجذب عشرات الأطفال ويخرجهم من منازلهم ويختفي معهم.</p></section>
+<section class="part"><p>تعود الأسطورة إلى العصور الوسطى. تصف المراجع الأولى مزمارًا، يرتدي ملابس متعددة الألوان، وكان صائدًا للفئران استأجرته المدينة لجذب الفئران بعيدًا باستخدام غليونه السحري. عندما رفض المواطنون دفع ثمن هذه الخدمة كما وعدوا، انتقم باستخدام القوة السحرية لأداته على أطفالهم، وقادهم بعيدًا كما فعل مع الفئران. انتشرت هذه النسخة من القصة باعتبارها فولكلورًا وظهرت في كتابات يوهان فولفغانغ فون غوته، والأخوة جريم، وروبرت براوننج، من بين آخرين. أصبحت عبارة "المزمار" كناية عن الشخص الذي يجذب أتباعه من خلال الكاريزما أو الوعود الكاذبة.</p></section>
+<section class="part"><p>نشأت نظريات مختلفة حول أصل ورمزية المزمار. يقترح البعض أنه كان رمزًا للأمل لشعب هاملين الذي تعرض للطاعون. قام بسحب الفئران من هاملين لينقذ الناس من الوباء.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Palace_Hotel_Pied_Piper_Mural.jpg/250px-Palace_Hotel_Pied_Piper_Mural.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>1909 Maxfield Parrish mural of the Pied Piper of Hamelin at the Palace Hotel, San Francisco - Centpacrr, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Palace_Hotel_Pied_Piper_Mural.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>مؤامرة</h2></section>
+<section class="part"><p>نظرًا لأن بلدة هاملين تعاني من غزو الفئران، يظهر مزمار يرتدي ملابس متعددة الألوان، مدعيًا أنه صائد الفئران. لقد وعد البرجرميستر بحل لمشكلتهم مع الفئران. يعد Burgermeister بدوره بدفع 1000 غيلدر له مقابل إزالة الفئران. يقبل المزمار غليونه ويعزف عليه لجذب الفئران إلى نهر فيسر، حيث تغرق جميع الفئران.</p></section>
+<section class="part"><p>على الرغم من نجاح المزمار، إلا أن البرجر نكث بوعده ورفض أن يدفع له المبلغ الكامل (الذي يُقال أنه تم تخفيضه إلى 50 غيلدر)، حتى أنه ذهب إلى حد إلقاء اللوم على المزمار لجلب الفئران بنفسه في محاولة ابتزاز. غاضبًا، اقتحم المزمار البلدة، وتعهد بالعودة لاحقًا للانتقام. في عيد القديس يوحنا وبولس، بينما كان الكبار في الكنيسة، يعود المزمار مرتديًا ملابس خضراء مثل الصياد ويعزف على غليونه. وبذلك يجذب أطفال المدينة. يتبعه 130 طفلًا خارج المدينة إلى كهف جبلي، وبعد ذلك لا يتم رؤيتهم مرة أخرى. اعتمادًا على الرواية، بقي ثلاثة أطفال على الأكثر؛ أحدهما أعرج ولا يستطيع المتابعة بالسرعة الكافية، والثاني أصم، لذا لم يتمكن من سماع الموسيقى، والأخير أعمى، لذا غير قادر على رؤية إلى أين يتجه. هؤلاء الثلاثة يخبرون سكان المدينة بما حدث عندما خرجوا من الكنيسة.</p></section>
+<section class="part"><p>تصور إصدارات أخرى Pied Piper وهو يقود الأطفال إلى قمة Koppelberg Hill، حيث يأخذهم إلى أرض جميلة، أو مكان يسمى Koppenberg Mountain، أو Transylvania. وفي إصدارات أخرى، جعلهم يسيرون في نهر فيسر كما فعل مع الفئران، فغرقوا جميعًا. أو يعيد المزمار الأطفال بعد ابتزاز المال، أو لا يتم إرجاع الأطفال إلا بعد أن يدفع القرويون عدة أضعاف المبلغ الأصلي بالذهب.</p></section>
+<section class="part"><p>من المفترض أن يكون شارع هاملين المسمى Bungelosenstrasse ("شارع بدون طبول") هو آخر مكان شوهد فيه الأطفال. ومنذ ذلك الحين، لم يُسمح بالموسيقى أو الرقص في هذا الشارع.</p></section>
+<section class="part"><h2>الخلفية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Rats_of_Hamelin.jpg/250px-Rats_of_Hamelin.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The rats of Hamelin: Illustration by Kate Greenaway for Robert Browning&#x27;s &quot;The Pied Piper of Hamelin&quot; - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Rats_of_Hamelin.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يبدو أن أول ذكر للقصة كان على نافذة زجاجية ملونة موضوعة في كنيسة هاملين ج. 1300. تم وصف النافذة في عدة روايات بين القرنين الرابع عشر والسابع عشر. تم تدميرها في عام 1660. واستنادا إلى الأوصاف الباقية، تم إنشاء إعادة بناء حديثة للنافذة من قبل المؤرخ هانز دوبرتين. ويتميز بالشكل الملون لـ Pied Piper والعديد من شخصيات الأطفال الذين يرتدون ملابس بيضاء.</p></section>
+<section class="part"><p>يُعتقد عمومًا أن النافذة قد تم إنشاؤها تخليدًا لذكرى حدث تاريخي مأساوي للمدينة. وفقًا للمناقشات الثانوية المتعددة لسجلات مدينة هاملين، ذكر إدخال يعود تاريخه إلى عام 1384: "لقد مر 100 عام منذ رحيل أطفالنا".</p></section>
+<section class="part"><p>على الرغم من إجراء الأبحاث لعدة قرون، إلا أنه لا يوجد تفسير مقبول عالميًا لهذا الحدث التاريخي باعتباره صحيحًا. على أية حال، تمت إضافة الفئران لأول مرة إلى القصة في نسخة من ج. 1559 وهي غائبة عن الحسابات السابقة.</p></section>
+<section class="part"><h2>كتاب جوقة ديكان لود من القرن الرابع عشر</h2></section>
+<section class="part"><p>تم الإبلاغ عن Decan Lude of Hamelin ج. 1384 أن يكون بحوزته كتاب كورس يحتوي على بيت شعر لاتيني يقدم رواية شاهد عيان للحدث. [بحاجة إلى مزيد من التوضيح]</p></section>
+<section class="part"><h2>مخطوطة لونيبورغ من القرن الخامس عشر</h2></section>
+<section class="part"><p>تقدم مخطوطة لونيبورغ (حوالي 1440-1450) وصفًا ألمانيًا مبكرًا للحدث. يروي مقال بقلم جيمس ب. أودونيل في صحيفة ساترداي إيفيننج بوست (24 ديسمبر 1955) كيف اكتشف الباحث الألماني المسن، هاينريش سبانوث، النسخة الأولى من القصة في أرشيفات مدينة لونيبورغ في عام 1936.</p></section>
+<section class="part"><p>في الجزء الخلفي من الصفحة الأخيرة من سجل الأحداث المسمى "السلسلة الذهبية"، الذي كتبه الراهب هاينريش هيرفورد باللغة اللاتينية عام 1370، هناك نسخة مكتوبة بخط يد مختلف تحتوي على الرواية التالية:</p></section>
+<section class="part"><p>فيما يلي أعجوبة رائعة حدثت في مدينة هاملين في أبرشية ميندن، في سنة الرب هذه، 1284، في عيد القديسين يوحنا وبولس. شاب في الثلاثين من عمره، وسيم وحسن الملبس، حتى أن كل من رآه أعجب به بسبب مظهره، عبر الجسور ودخل المدينة من الباب الغربي. ثم بدأ يعزف في جميع أنحاء المدينة بأنبوب فضي من أروع الأنواع. جميع الأطفال الذين سمعوا غليونه، وعددهم 130، تبعوه إلى البوابة الشرقية وخارج المدينة إلى ما يسمى بمكان الإعدام أو الجلجثة. وهناك شرعوا في الاختفاء، بحيث لم يتم العثور على أي أثر لهم. ركضت أمهات الأطفال من مدينة إلى أخرى، لكن لم يجدن شيئًا. مكتوب: صوت سمع من العلاء وأم تبكي على ابنها. وكما يحسب المرء السنوات حسب سنة ربنا أو حسب السنة الأولى أو الثانية أو الثالثة من الذكرى، كذلك يفعل أهل هاملين يحسبون السنوات التي تلي رحيل أبنائهم واختفاءهم. هذا التقرير وجدته في كتاب قديم. ورأت والدة العميد يوهان فون لود الأطفال وهم يغادرون.</p></section>
+<section class="part"><h2>راتنفانجيرهاوس</h2></section>
+<section class="part"><p>تم تقديمه بالشكل التالي في نقش على منزل يُعرف باسم Rattenfängerhaus (بالإنجليزية: "Rat Catcher's House" أو Pied Piper's House) في هاملين:</p></section>
+<section class="part"><p>Anno 1284 am dage johannis et pauli war der 26. juni dorch einen Piper mit allerley Farve bekledet gewesen cxxx kinder verledet binnen hameln geboren to calvarie bi den koppen verloren</p></section>
+<section class="part"><p>(في عام 1284، في يوم [القديسين] يوحنا وبولس في 26 يونيو، تم استدراج 130 طفلًا ولدوا في هاملين بواسطة مزمار يرتدي ملابس متعددة الألوان إلى الجلجثة بالقرب من كوبن، [و] ضاعوا)</p></section>
+<section class="part"><p>وفقًا للمؤلفة فاني روستيك لوهمان، فإن هذه هي أقدم رواية باقية. يبدو أن Koppen (الألمانية العليا Kuppe، والتي تعني الربوة أو التل المقبب) هي إشارة إلى أحد التلال العديدة المحيطة بهاملين. أي منها كان يقصده مؤلف المخطوطة لا يزال غير مؤكد.</p></section>
+<section class="part"><h2>بيت الزفاف</h2></section>
+<section class="part"><p>يمكن العثور على نقش مماثل على "بيت الزفاف" أو Hochzeitshaus، وهو هيكل جميل تم تشييده بين عامي 1610 و1617 لاحتفالات الزواج، ولكنه تم تحويله عن غرضه منذ عام 1721. وخلفه يرتفع برج كنيسة أبرشية القديس نيكولاس، والذي، على حد تعبير كتاب فولكلور إنجليزي، ربما لا يزال "يحيط بالحجارة التي تشهد كيف صلى الآباء، بينما كان المزمار يحزن عليهم". بدون":</p></section>
+<section class="part"><p>Nach Christi Geburt 1284 Jahr Gingen bei den Koppen unter Verwahr Hundert und dreissig Kinder، in Hameln geboren von einem Pfeiffer verfürt und verloren</p></section>
+<section class="part"><p>في عام الرب 1284 ذهب إلى كوبن تحت الحضانة 130 طفلاً ولدوا في هاملين بواسطة مزمار تم إغواؤهم وضياعهم</p></section>
+<section class="part"><h2>بوابة المدينة</h2></section>
+<section class="part"><p>يُعرض حاليًا جزء من بوابة المدينة التي يعود تاريخها إلى عام 1556 في متحف هاملين. وفقًا لمتحف هاملين، يعد هذا الحجر أقدم دليل نحتي على الأسطورة. ويحمل النقش التالي:</p></section>
+<section class="part"><p>Anno 1556 / Centu ter denos C[um] mag[us] ab urbe puellos / Duxerat ate anos 272. Condita porta fuit</p></section>
+<section class="part"><p>وفي عام 1556، أي بعد 272 سنة من سرقة الساحر 130 طفلاً من المدينة، تم إنشاء هذه البوابة.</p></section>
+<section class="part"><h2>آيات في دير هاملين</h2></section>
+<section class="part"><p>في منتصف القرن الرابع عشر، قام راهب من ميندن، هاينريش فون هيرفورد، بتجميع مجموعة من الأساطير المقدسة تسمى "كاتينا أوريا". يتحدث عن "معجزة" حدثت عام 1284 في هاملين. ظهر شاب وعزف على مزمار فضي غريب. كل طفل سمع الناي تبع الغريب. غادروا هاملين عند البوابة الشرقية واختفوا عند كالفارين هيل. هذا هو أقدم حساب معروف لهذا الحدث. في هذا الوقت تقريبًا، تم العثور على بيت من القافية في "zu Hameln im Kloster". يحكي عن اختفاء الأطفال. وهو مكتوب بالحبر الأحمر على صفحة عنوان كتاب القداس. إنه يندب "أطفال هاملنر الـ 130 المحبوبين" الذين "أكلتهم كالفاريا أحياء". من المحتمل أن تكون الآيات الأصلية هي أقدم مصدر مكتوب لهذه الأسطورة. لقد كانت مفقودة منذ مئات السنين.</p></section>
+<section class="part"><p>ومع ذلك، لا تزال هناك إصدارات مختلفة من نسخ النسخ المكتوبة بخط اليد. تم نشر أحدهما بواسطة هاينريش ميبوم في عام 1688. وأدرج يوهان دانيال جوتليب هير آخر تحت عنوان Passionale Sanctorum in Collectanea zur Geschichte der Stadt Hameln. يعود تاريخ مخطوطته إلى عام 1761. وكانت بعض الأبيات اللاتينية تحتوي على نسخة نثرية تحتها:</p></section>
+<section class="part"><p>Maria audi nos، tibi Filius nil negat. Post duo CC mille post octoginta quaterue —Annus hic est ille, quo quo languet sexus uterque — Orbantis pueros Centumque triginta Joannis Et Pauli caros Hamelenses Non sine Damnis، Fatur، ut omnes eos vivos Calvaria sorpsit، Christi tuere reos، ne tam mala res quibus obsit. Anno milliersimo ducentesimo octuagesimo quarto in the Johannis et Pauli perdiderrunt Hamelenses Centum and triginta pueros، who intraverunt montem Calvariam.</p></section>
+<section class="part"><p>يا مريم اسمعينا، فإن ابنك لا ينكر عليك شيئاً. 1284 هو ذلك العام الذي يضعف فيه أفراد من كلا الجنسين (بسبب الضعف)، وهو العام الذي شهد يوم يوحنا وبولس، الذي جرفه أبناء هاملين الأعزاء البالغ عددهم 130 شخصًا ولم يخلو من الهلاك. ويقال أن الجلجثة ابتلعتهم أحياء. أيها المسيح، احمي المذنبين حتى لا يصيبهم مصير شرير مماثل. وفي سنة ألف ومئتين وأربعة وثمانين، في يوم يوحنا وبولس، فقد هاملين مائة وثلاثين طفلاً دخلوا جبل الجلجثة.</p></section>
+<section class="part"><h2>مصادر القرن السادس عشر والسابع عشر</h2></section>
+<section class="part"><p>في مكان ما بين 1559 و1565، قام الكونت فروبن كريستوف فون زيمرن بتضمين نسخة في كتابه Zimmerische Chronik. يبدو أن هذا هو أقدم حساب يذكر طاعون الفئران. يؤرخ Von Zimmern الحدث على أنه "منذ عدة مئات من السنين" فقط (vor etlichen hundert jarn [كذا])، لذا فإن نسخته لا تلقي الضوء على تضارب التواريخ [بحاجة إلى توضيح]. رواية معاصرة أخرى هي رواية يوهان واير في كتابه De praestigiis daemonum (1563).</p></section>
+<section class="part"><h2>نظريات</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Pied_Piper2.jpg/250px-Pied_Piper2.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Pied Piper leads the children out of Hamelin. Illustration by Kate Greenaway for Robert Browning&#x27;s &quot;The Pied Piper of Hamelin&quot; - Edmund Evans, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Pied_Piper2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>أسباب طبيعية</h2></section>
+<section class="part"><p>تشير عدد من النظريات إلى أن الأطفال ماتوا لأسباب طبيعية مثل المرض أو الجوع، وأن الزمار كان شخصية رمزية للموت. تشمل الموضوعات المماثلة المرتبطة بهذه النظرية رقصة الموت أو توتينتانز أو دانس ماكابر، وهي مجاز شائع في العصور الوسطى. بعض السيناريوهات التي تم اقتراحها لتناسب هذه النظرية تشمل أن الأطفال غرقوا في نهر فيسر، أو قتلوا في انهيار أرضي أو أصيبوا ببعض الأمراض أثناء الوباء. يقرأ تفسير حديث آخر القصة على أنها إشارة إلى حدث حيث تم استدراج أطفال هاملين بعيدًا من قبل طائفة وثنية أو مهرطقية إلى الغابات القريبة من كوبنبرج (تلال كوبن الغامضة في القصيدة) للرقص الطقسي حيث لقوا حتفهم جميعًا أثناء انهيار أرضي مفاجئ أو انهيار بالوعة.</p></section>
+<section class="part"><h2>الهجرة</h2></section>
+<section class="part"><p>تعتمد التكهنات حول نظرية الهجرة على فكرة أنه بحلول القرن الثالث عشر، أدى الاكتظاظ السكاني في المنطقة إلى امتلاك الابن الأكبر كل الأرض والسلطة (ماجورات)، وترك الباقي كأقنان. كما تم اقتراح أن أحد أسباب عدم توثيق الأطفال مطلقًا هو بيع الأطفال إلى أحد المجندين من منطقة البلطيق في أوروبا الشرقية، وهي ممارسة لم تكن شائعة في ذلك الوقت. في كتابه The Pied Piper: A Handbook، يذكر فولفغانغ ميدر أن هناك وثائق تاريخية تظهر أن الناس من المنطقة بما في ذلك هاملين ساعدوا في تسوية أجزاء من ترانسيلفانيا. ذكرت إميلي جيرارد في "أرض ما وراء الغابة" وهو أحد عناصر الحكاية الشعبية أن "التقليد الشعبي أكد أن الألمان الذين ظهروا في ذلك الوقت في ترانسيلفانيا ليسوا سوى أطفال هاملن المفقودين، الذين، بعد أن قاموا برحلتهم الطويلة عبر الممرات الجوفية، أعيد إصدارهم إلى ضوء النهار من خلال افتتاح كهف يعرف باسم ألميشر هوهل، في شمال شرق ترانسيلفانيا". عانت ترانسيلفانيا من الغزوات المغولية الطويلة لأوروبا الوسطى، بقيادة اثنين من أحفاد جنكيز خان، والتي يعود تاريخها إلى وقت أول ظهور لأسطورة المزمار، أوائل القرن الثالث عشر.</p></section>
+<section class="part"><p>وفي نسخة الأسطورة المنشورة على الموقع الرسمي لمدينة هاملين، يتم عرض جانب آخر من نظرية الهجرة:</p></section>
+<section class="part"><p>من بين التفسيرات المختلفة، فإن الإشارة إلى استعمار أوروبا الشرقية بدءًا من ألمانيا المنخفضة هي التفسير الأكثر منطقية: كان "أطفال هاملن" في تلك الأيام عبارة عن مواطنين يرغبون في الهجرة يتم تجنيدهم من قبل ملاك الأراضي للاستقرار في مورافيا أو شرق بروسيا أو بوميرانيا أو في الأراضي التوتونية. من المفترض أنه في الماضي كان يُشار إلى جميع سكان المدينة باسم "أطفال المدينة" أو "أطفال المدينة" كما يحدث كثيرًا اليوم. تم ربط "أسطورة نزوح الأطفال" لاحقًا بـ "أسطورة طرد الفئران". يشير هذا بالتأكيد إلى أن وباء الفئران يمثل تهديدًا كبيرًا في مدينة الطحن في العصور الوسطى وصيادي الفئران المحترفين الأكثر نجاحًا أو أقل.</p></section>
+<section class="part"><p>تكتسب هذه النظرية مصداقية من خلال حقيقة أن أسماء العائلة الشائعة في هاملين في ذلك الوقت "ظهرت بشكل مفاجئ في مناطق أوكرمارك وبرينيتز بالقرب من برلين".</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Sachsenspiegel-Ostsiedlung.jpg/250px-Sachsenspiegel-Ostsiedlung.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Lokator, in hat - Eike von Repgow, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Sachsenspiegel-Ostsiedlung.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تقدم المؤرخة أورسولا سوتر، مستشهدة بعمل اللغوي يورغن أودولف، هذه الفرضية لدعم نظرية الهجرة:</p></section>
+<section class="part"><p>يوضح أودولف: "بعد هزيمة الدنماركيين في معركة بورنهوفد عام 1227، أصبحت المنطقة الواقعة جنوب بحر البلطيق، والتي كان يسكنها السلافيون آنذاك، متاحة للاستعمار الألماني". أرسل أساقفة ودوقات بوميرانيا وبراندنبورغ وأكرمارك وبرينيتز "محددي مواقع" عفويين، وضباط تجنيد في العصور الوسطى، وقدموا مكافآت غنية لأولئك الذين كانوا على استعداد للانتقال إلى الأراضي الجديدة. وتوجه آلاف الشباب من ولاية ساكسونيا السفلى وويستفاليا شرقا. وكدليل على ذلك، تظهر حوالي عشرة أسماء أماكن ويستفالية في هذه المنطقة. في الواقع هناك خمس قرى تسمى هيندنبورغ تمتد في خط مستقيم من ويستفاليا إلى بوميرانيا، بالإضافة إلى ثلاث شبيجلبيرج الشرقية ومسار من أصل الكلمة من بيفيرونجن جنوب هاملين إلى بيفيرينجن شمال غرب برلين إلى بيفيرينجن في بولندا الحديثة.</p></section>
+<section class="part"><p>يفضل أودولف الفرضية القائلة بأن شباب هاملين انتهى بهم الأمر في ما يعرف الآن ببولندا. استشهد عالم الأنساب ديك إيستمان ببحث أودولف حول ألقاب هاملين التي ظهرت في دفاتر الهاتف البولندية:</p></section>
+<section class="part"><p>يقول أستاذ اللغويات يورغن أودولف إن 130 طفلاً اختفوا في أحد أيام يونيو عام 1284 من قرية هاملين الألمانية (هاملن بالألمانية). أدخل أودولف جميع أسماء العائلات المعروفة في القرية في ذلك الوقت ثم بدأ بالبحث عن التطابقات في مكان آخر. ووجد أن نفس الألقاب تحدث بتكرار مذهل في منطقتي بريغنيتز وأكرمارك، وكلاهما شمال برلين. كما وجد نفس الألقاب في منطقة كلب صغير طويل الشعر السابقة، والتي أصبحت الآن جزءًا من بولندا.</p></section>
+<section class="part"><p>يعتقد أودولف أن الأطفال كانوا في الواقع شبابًا عاطلين عن العمل تم إغراءهم بالحملة الألمانية لاستعمار مستوطناتها الجديدة في أوروبا الشرقية. ربما لم يكن "المزمار" موجودًا على هذا النحو من قبل، لكن، كما يقول البروفيسور، "كانت هناك شخصيات تُعرف باسم "اللوكاتورز" الذين جابوا شمال ألمانيا محاولين تجنيد المستوطنين للشرق". وكان بعضهم يرتدي ملابس زاهية، وكان جميعهم ذوي لسان فضي.</p></section>
+<section class="part"><p>يستطيع البروفيسور أودولف أن يوضح أن نزوح هاملن يجب أن يكون مرتبطًا بمعركة بورنهوفد عام 1227 والتي كسرت سيطرة الدنمارك على أوروبا الشرقية. وقد فتح ذلك الطريق أمام الاستعمار الألماني، وبحلول الجزء الأخير من القرن الثالث عشر كانت هناك محاولات منهجية لجلب الشباب الأصحاء إلى براندنبورغ وبوميرانيا. وانتهى الأمر بالمستوطنة، بحسب بحث البروفيسور عن الاسم، بالقرب من ستاروغارد في ما يعرف الآن بشمال غرب بولندا. على سبيل المثال، هناك قرية بالقرب من هاملين تسمى بيفيرونجن ولها نظيرتها تقريبًا تسمى بيفيرينجن، بالقرب من بريتزووك، شمال برلين وأخرى تسمى بيفيرينجن، بالقرب من ستاروغارد.</p></section>
+<section class="part"><p>تسرد دفاتر الهاتف البولندية المحلية أسماء ليست هي الأسماء السلافية النموذجية التي يتوقعها المرء في تلك المنطقة. وبدلاً من ذلك، يبدو أن العديد من الأسماء مشتقة من الأسماء الألمانية التي كانت شائعة في قرية هاملين في القرن الثالث عشر. في الواقع، الأسماء الموجودة في أدلة الهاتف البولندية اليوم تشمل هامل، وهاملر، وهاميلنيكوف، وجميعها مشتقة على ما يبدو من اسم القرية الأصلية.</p></section>
+<section class="part"><h2>أخرى</h2></section>
+<section class="part"><p>ربطت بعض النظريات اختفاء الأطفال بمرض نفسي جماعي على شكل هوس الرقص. حدثت حالات تفشي هوس الرقص خلال القرن الثالث عشر، بما في ذلك واحدة في عام 1237 حيث سافرت مجموعة كبيرة من الأطفال من إرفورت إلى أرنشتات (حوالي 20 كم (12 ميل))، يقفزون ويرقصون على طول الطريق، في تشابه ملحوظ مع أسطورة مزمار هاملين، والتي نشأت في نفس الوقت تقريبًا.</p></section>
+<section class="part"><p>اقترح آخرون أن الأطفال غادروا هاملين ليكونوا جزءًا من رحلة حج أو حملة عسكرية أو حتى حملة صليبية جديدة للأطفال (والتي يقال إنها حدثت عام 1212) لكنهم لم يعودوا أبدًا إلى والديهم. ترى هذه النظريات أن بايبر الذي لم يذكر اسمه هو زعيمهم أو وكيل تجنيد لهم. اختلق أهل البلدة هذه القصة (بدلاً من تسجيل الحقائق) لتجنب غضب الكنيسة أو الملك.</p></section>
+<section class="part"><p>يؤرخ كتاب ويليام مانشيستر "عالم مضاء بالنار فقط" - دون ذكر أي دليل - الأحداث على وجه التحديد إلى 20 يونيو 1484، ويدعي أيضًا أن المزمار كان شاذًا جنسيًا للأطفال "استخدمهم بطرق لا توصف". لاحظ المؤرخ المتميز جيريمي دوكيسناي آدامز أن عمل مانشستر يحتوي على "بعض الأخطاء غير المبررة في الحقائق وغرابة الأطوار في الحكم التي قرأها (أو سمعها) هذا المراجع منذ بعض الوقت."</p></section>
+<section class="part"><h2>التكيفات</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/21/The_Lame_Child.jpg/250px-The_Lame_Child.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Lame Child. A 19th-century illustration by Kate Greenaway for Robert Browning&#x27;s &quot;The Pied Piper of Hamelin&quot; - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:The_Lame_Child.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>الأدب</h2></section>
+<section class="part"><p>قال: «المزمار يقترب أكثر، إنه أقرب مما كان عليه في ذلك المساء الذي رأيته فيه من قبل. عباءته الطويلة الغامضة تنفخ حوله. يعزف – يزمجر – وعلينا أن نتبعه – جيم وكارل وجيري وأنا – في جولة حول العالم. استمع – استمع – ألا يمكنك سماع موسيقاه الجامحة؟"</p></section>
+<section class="part"><h2>التلميحات في علم اللغة</h2></section>
+<section class="part"><p>في علم اللغة، الأنابيب المفردة هو الاسم الشائع لقدرة كلمات الاستفهام وضمائر الوصل على سحب كلمات أخرى معها عند إحضارها إلى المقدمة، كجزء من ظاهرة تسمى حركة Wh. على سبيل المثال، في "لمن الصور؟"، يتم وضع كلمة "من أجل" بواسطة "من" بعيدًا عن موضعها التصريحي ("الصور من أجلي")، وفي "العمدة، صوره التي تزين جدران مكتبه" يتم وضع كلتا الكلمتين "صور" أمام ضمير الوصل، والذي يبدأ عادةً جملة الوصل.</p></section>
+<section class="part"><p>يعتقد بعض الباحثين أن الحكاية ألهمت العبارة الإنجليزية الشائعة "دفع المزمار"، والتي تعني سداد ديون المرء (أو، مجازيًا، مواجهة عواقب قراراته) بدلاً من محاولة التهرب منها. ومع ذلك، فإن عبارة "الدفع للعازف" قد تكون أيضًا تقليصًا للمثل الإنجليزي "من يدفع للعازف ينادي اللحن". وهذا المثل، على النقيض من التفسير الحديث لدفع الدين، يشير إلى أن الشخص الذي يتحمل المسؤولية المالية عن شيء ما له الحق أيضًا في تحديد كيفية تنفيذه.</p></section>
+<section class="part"><h2>الحداثة</h2></section>
+<section class="part"><p>تواصل مدينة هاملين الحالية الاحتفاظ بمعلومات حول أسطورة بيد بايبر والأصول المحتملة للقصة على موقعها على الإنترنت. ويظل الاهتمام بارتباط المدينة بالقصة قويًا للغاية، لدرجة أنه في عام 2009، أقامت مدينة هاملين مهرجانًا سياحيًا بمناسبة الذكرى 725 لاختفاء أطفال المدينة السابقين. يحظى منزل صائد الفئران بشعبية كبيرة لدى الزوار، على الرغم من أنه لا علاقة له بنسخة صائد الفئران من الأسطورة. في الواقع، يرتبط Rattenfängerhaus بالقصة بسبب النقش السابق على واجهته الذي يذكر الأسطورة. تم بناء المنزل في وقت لاحق، في عامي 1602 و1603. وهو الآن مطعم مملوك لمدينة هاملين مع طابع Pied Piper في جميع الأنحاء. تحتفظ المدينة أيضًا بمتجر عبر الإنترنت يحتوي على سلع ذات طابع الفئران بالإضافة إلى تقديم إصدار Hamelin المرخص رسميًا من لعبة اللوحة الشهيرة Monopoly والتي تصور بايبر الأسطوري على الغلاف.</p></section>
+<section class="part"><p>بالإضافة إلى المهرجان التاريخي الأخير، تحتفل المدينة كل عام بيوم 26 يونيو باعتباره "يوم صائد الفئران". في الولايات المتحدة، يتم الاحتفال بعطلة مماثلة لمبيدي الحشرات استنادًا إلى يوم صائد الفئران في 22 يوليو، لكنها لم تنتشر.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="rudolph-the-red-nosed-reindeer">Rudolph the Red-Nosed Reindeer</a></div></div></div>
+
+<div class="rate" data-k="pied-piper-of-hamelin" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin" target="_blank" rel="noopener">Wikipedia &mdash; Pied Piper of Hamelin</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Creator:Augustin von Moersperg, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin" target="_blank" rel="noopener">ويكيبيديا &mdash; Pied Piper of Hamelin</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Creator:Augustin von Moersperg, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

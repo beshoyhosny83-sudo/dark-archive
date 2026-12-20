@@ -1,0 +1,335 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Sigiriya" data-title-ar="Sigiriya"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sigiriya &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/sigiriya"><meta property="og:url" content="https://strange-history.pages.dev/sigiriya"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Sigiriya"><meta property="og:description" content="It is a site of historical and archaeological significance that is dominated by a massive column of granite approximately 180 m (590 ft) high.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/e/e6/Sigiriya_%28141688197%29.jpeg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Lost cities" data-ar="المدن المفقودة">Lost cities</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Sigiriya_%28141688197%29.jpeg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Lost cities" data-ar="المدن المفقودة">Lost cities</div><h1 data-en="Sigiriya" data-ar="Sigiriya">Sigiriya</h1>
+<p class="hook" data-en="Sigiriya or Sinhagiri (Lion Rock Sinhala: සීගිරිය, Tamil: சிகிரியா/சிங்ககிரி, /ˈsiːɡɪrɪjə/) is an ancient rock fortress located in the northern Matale District near the town of Dambulla in the Central Province, Sri…" data-ar="">Sigiriya or Sinhagiri (Lion Rock Sinhala: සීගිරිය, Tamil: சிகிரியா/சிங்ககிரி, /ˈsiːɡɪrɪjə/) is an ancient rock fortress located in the northern Matale District near the town of Dambulla in the Central Province, Sri…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>11 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,439 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Sigiriya or Sinhagiri (Lion Rock Sinhala: සීගිරිය, Tamil: சிகிரியா/சிங்ககிரி, /ˈsiːɡɪrɪjə/) is an ancient rock fortress located in the northern Matale District near the town of Dambulla in the Central Province, Sri Lanka. It is a site of historical and archaeological significance that is dominated by a massive column of granite approximately 180 m (590 ft) high.</p></section>
+<section class="part"><p>According to the ancient Sri Lankan chronicle the Cūḷavaṃsa, this area was a large forest, then after storms and landslides it became a hill and was selected by King Kashyapa (CE 477–495) for his new capital. He built his palace on top of this rock and decorated its sides with colourful frescoes. On a small plateau about halfway up the side of this rock he built a gateway in the form of an enormous lion. The name of this place is derived from this structure; Sinhagiri, the Lion Rock.</p></section>
+<section class="part"><p>The capital and the royal palace were abandoned after the king&#x27;s death. It was used as a Buddhist monastery until the 14th century. Sigiriya today is a UNESCO listed World Heritage Site. It is one of the best preserved examples of ancient urban planning.</p></section>
+<section class="part"><h2>Geology</h2></section>
+<section class="part"><p>Sigiriya rock rises abruptly from the low-lying plains that extend from the central mountain range of Sri Lanka. It is an inselberg, a hardened granite outcrop deriving from a solidified magma plug of a former volcano.</p></section>
+<section class="part"><h2>History</h2></section>
+<section class="part"><p>It is likely that the area around Sigiriya was inhabited since prehistoric times. There is clear evidence from Brahmi inscriptions on the western side of Sigiriya that the many rock shelters and caves in the vicinity were occupied by Buddhist monks and ascetics from as early as the 1st or 2nd century BCE. The earliest evidence of human habitation at Sigiriya is the Aligala rock shelter to the east of Sigiriya rock, indicating that the area was occupied circa 3000 BCE during the Mesolithic Period.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Beauty_of_Sigiriya_by_Binuka.jpg/250px-Beauty_of_Sigiriya_by_Binuka.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Aerial view of Sigiriya Rock - Binuka poojan, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Beauty_of_Sigiriya_by_Binuka.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Buddhist monastic settlements were established during the 3rd century BCE in the western and northern slopes of the boulder-strewn hills surrounding the Sigiriya rock. Several rock shelters or caves were created during this period. These shelters were made under large boulders, with carved drip ledges around the cave mouths. Rock inscriptions are carved near the drip ledges on many of the shelters, recording the donation of the shelters to the Buddhist monastic order as residences. These were made in the period between the 3rd century BCE and the 1st century CE.</p></section>
+<section class="part"><p>The Cūḷavaṃsa describes that in 477 CE, Kashyapa I, the son of King Dhatusena by a non-royal consort, seized the throne in a coup assisted by Migara, the King&#x27;s nephew and army commander. He murdered his father by walling him up alive and then usurped the throne which rightfully belonged to his half-brother Moggallana who, fearing for his life, fled to South India, but vowed revenge.</p></section>
+<section class="part"><p>Expecting the inevitable return of Moggallana, Kashyapa moved the capital and his residence from the traditional capital of Anuradhapura to the more secure summit of Sigiriya. During King Kashyapa&#x27;s reign (477–495 CE), Sigiriya was developed into a complex city and fortress. Most of the elaborate constructions on the rock summit and around it, including defensive structures, palaces, and gardens, date from this period.</p></section>
+<section class="part"><p>When Moggallana finally arrived, he declared war, and defeated Kashyapa in 495 CE. During the battle Kashyapa&#x27;s armies abandoned him and he committed suicide by falling on his sword.</p></section>
+<section class="part"><p>The Cūḷavaṃsa and folklore inform us that the war elephant on which Kashyapa was mounted changed course to take a strategic advantage, but the army misinterpreted the movement as the king&#x27;s having opted to retreat, prompting the army to abandon him altogether. It is said that being too proud to surrender he took his dagger from his waistband, cut his throat, raised the dagger proudly, sheathed it, and fell dead. Moggallana returned the capital to Anuradhapura, converting Sigiriya into a Buddhist monastery complex, which survived until the 13th or 14th century. After this period, no records are found on Sigiriya until the 16th and 17th centuries, when it was used briefly as an outpost of the Kingdom of Kandy.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sigiriya_Luftbild_%2829781064900%29.jpg/500px-Sigiriya_Luftbild_%2829781064900%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Sigiriya Rock from above - dronepicr, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Sigiriya_Luftbild_%2829781064900%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Alternative stories have the primary builder of Sigiriya as King Dhatusena, with Kashyapa finishing the work in honour of his father. Still other stories describe Kashyapa as a playboy king, with Sigiriya his pleasure palace. Even Kashyapa&#x27;s eventual fate is uncertain. In some versions he is assassinated by poison administered by a concubine; in others he cuts his own throat when deserted in his final battle. Still further interpretations regard the site as the work of a Buddhist community, without a military function. This site may have been important in the competition between the Mahayana and Theravada Buddhist traditions in ancient Sri Lanka.</p></section>
+<section class="part"><h2>Archaeological remains and features</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sigiriya_lion_gate_04.JPG/250px-Sigiriya_lion_gate_04.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Lion Gate and Climbing Stretch - Cherubino, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Sigiriya_lion_gate_04.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In 1831 Major Jonathan Forbes of the 78th (Highlanders) Regiment of Foot of the British Army, while returning on horseback from a trip to Pollonnuruwa, encountered the &quot;brushwood-covered summit of the rock of Sigiri&quot;. Sigiriya came to the attention of antiquarians and, later, archaeologists. Archaeological work at Sigiriya began on a small scale in the 1890s. H.C.P. Bell was the first archaeologist to conduct extensive research on Sigiriya. The Cultural Triangle Project, launched by the Government of Sri Lanka, focused its attention on Sigiriya in 1982. Archaeological work began on the entire city for the first time under this project. There was a sculpted lion&#x27;s head above the legs and paws flanking the entrance, but the head collapsed years ago.[when?]</p></section>
+<section class="part"><p>Sigiriya consists of an ancient citadel built by King Kashyapa during the 5th century. The Sigiriya site contains the ruins of an upper palace located on the flat top of the rock, a mid-level terrace that includes the Lion Gate and the mirror wall with its frescoes, the lower palaces clings to the slopes below the rocks. The moats, walls and gardens of the palace extended for a few hundred metres from the base of the rock. The site was both a palace and a fortress. The upper palace on the top of the rock includes cisterns cut into the rock.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Lions_Paw%2C_Sigirya.jpg/250px-Lions_Paw%2C_Sigirya.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Close up of the Lion&#x27;s Paw - Venkasub, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Lions_Paw%2C_Sigirya.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Site plan</h2></section>
+<section class="part"><p>Sigiriya is considered to be one of the most important urban planning sites of the first millennium, and the site plan is considered very elaborate and imaginative. The plan combined concepts of symmetry and asymmetry to intentionally interlock the man-made geometrical and natural forms of the surroundings. On the west side of the rock lies a park for the royals, laid out on a symmetrical plan; the park contains water-retaining structures, including sophisticated surface/subsurface hydraulic systems, some of which are working today. The south contains a man-made reservoir; these were extensively used from the previous capital of the dry zone of Sri Lanka. Five gates were placed at entrances. The more elaborate western gate is thought to have been reserved for the royals.</p></section>
+<section class="part"><h2>Frescoes</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sigiriya%2C_Wolkenm%C3%A4dchen_3.jpg/250px-Sigiriya%2C_Wolkenm%C3%A4dchen_3.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Sigiriya Maidens or Apsaras (celestial nymphs). - Schnobby, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Sigiriya%2C_Wolkenm%C3%A4dchen_3.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Frescoes_at_Sigiriya_SriLanka_3.jpg/250px-Frescoes_at_Sigiriya_SriLanka_3.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Apsara on the left serves the tray with a Nil Mānel (Nymphaea nouchali), the national flower of Sri Lanka. - Prof Ranga Sai, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Frescoes_at_Sigiriya_SriLanka_3.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>John Still in 1907 wrote, &quot;The whole face of the hill appears to have been a gigantic picture gallery. the largest picture in the world perhaps&quot;. The paintings would have covered most of the western face of the rock, an area 140 m (460 ft) long and 40 m (130 ft) high. There are references in the graffiti to 500 ladies in these paintings. However, most have been lost forever. More frescoes, different from those on the rock face, can be seen elsewhere, for example on the ceiling of the location called the &quot;Cobra Hood Cave&quot;.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Frescoes_at_Sigiriya-at_cobra_cave%2C_Sri_lanka.jpg/250px-Frescoes_at_Sigiriya-at_cobra_cave%2C_Sri_lanka.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Frescos at Sigiriya found at Cobra hood cave - Prof Ranga Sai, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Frescoes_at_Sigiriya-at_cobra_cave%2C_Sri_lanka.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Although the frescoes are classified as in the Anuradhapura period, the painting style is considered unique; the line and style of application of the paintings differing from Anuradhapura paintings. The lines are painted in a form which enhances the sense of volume of the figures. The paint has been applied in sweeping strokes, using more pressure on one side, giving the effect of a deeper colour tone towards the edge. Other paintings of the Anuradhapura period contain similar approaches to painting, but do not have the sketchy lines of the Sigiriya style, having a distinct artists&#x27; boundary line. The true identity of the ladies in these paintings still has not been confirmed. There are various ideas about their identity. Some believe that they are the ladies of the kings while others think that they are women taking part in religious observances. These pictures have a close resemblance to paintings seen in the Ajanta Caves in India.</p></section>
+<section class="part"><h2>1967 vandalism incident</h2></section>
+<section class="part"><p>On 14 October 1967, paint was splashed on the frescoes in an act of vandalism. Luciano Maranzi, an expert trained at the International Centre for the Study of the Preservation and Restoration of Cultural Property in Rome, assisted the restoration, which took until 11 April 1968. It was considered the most challenging effort undertaken by the Chemical Preservation Division of the Department of Archaeology. There is continued concern that the original colours of the frescoes are fading, with a report presented in 2010 suggesting that the 22 frescoes have been fading since 1930.</p></section>
+<section class="part"><h2>Mirror wall</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/53/The_Mirror_Wall_%26_Spiral_Stairs_leading_to_the_Frescoes.jpg/250px-The_Mirror_Wall_%26_Spiral_Stairs_leading_to_the_Frescoes.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The mirror wall and spiral stairs leading to the frescoes - Parakrama, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:The_Mirror_Wall_%26_Spiral_Stairs_leading_to_the_Frescoes.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Originally this wall was so reflective that the king could see himself as he walked alongside it. Made of brick masonry and covered in highly polished white plaster, the wall is now partially covered with verses scribbled by visitors, some of them dating from as early as the 8th century. Most, however, date from the 9th and 10th century. People of all walks of life, from poets to provincial governors to housewives, wrote on the wall. This is the only evidence of poetry found in the Anuradhapura period.</p></section>
+<section class="part"><p>Like geese who have seen a lake, I listened to the message given by her.</p></section>
+<section class="part"><p>Like a bee who has seen full-blown lotuses, the bewildered heart of mine was consoled.</p></section>
+<section class="part"><p>This couplet uses a play on words as in the combination of hasun (message) with hasun (swans). The poet&#x27;s eagerness to hear from his lady love is compared to the bee&#x27;s fascination for lotus blooms, whose large petals provide it an easy landing pad to drink its nectar and frolic if it wishes.</p></section>
+<section class="part"><p>Out of the 1500 plus poems, most are addressed to the ladies on the frescoes. Men praised their beauty and women shared their envy. A contemporary female, clearly less enamoured with the frescoes, records different, if equally passionate emotions:</p></section>
+<section class="part"><p>&quot;A deer-eyed maiden of the mountain side arouses anger in my mind. In her hand she holds a string of pearls, and in her eyes she assumes rivalry with me.&quot;</p></section>
+<section class="part"><p>Further writing on the mirror wall now has been banned for the protection of the old writings. The Archaeological Commissioner of Ceylon, Senarath Paranavithana, deciphered 685 verses written in the 8th, 9th and 10th centuries CE on the mirror wall. One such poem from these long-past centuries,</p></section>
+<section class="part"><p>Roughly translated from ancient Sinhala, is: &quot;I am Budal [the writer&#x27;s name]. Came with hundreds of people to see Sigiriya. Since all the others wrote poems, I did not!&quot;</p></section>
+<section class="part"><h2>Gardens</h2></section>
+<section class="part"><p>The gardens of Sigiriya are among the oldest landscaped gardens in the world. The gardens are divided into three distinct but linked forms: water gardens, cave and boulder gardens, and terraced gardens.</p></section>
+<section class="part"><p>Senake Bandaranayake identifies &#x27;three traditions of landscape gardening&#x27; in Sigirya: the symmetrical or geometrically planned water gardens; the asymmetrical or organic cave and boulder gardens; and the stepped or terraced gardens at the base of the central rock. He suggests that the palace garden on the summit of the rock is an amalgamation or combination of these three garden traditions. He notes that the layout of the Sigirya represents combination of concepts of symmetry and asymmetry of a deliberate interlocking of geometrical plan and natural form. Sigirya geometric conception accommodates organic and asymmetrical elements such as the Sigirya rock itself, the terraced hill around the base of the rock, man-made features of the built landscape such as boulder gardens, serpentine streams, and cascades activated through hydraulic features show gardens borrowed scenery of the surrounding Kandalama mountains and Matale ranges. According to Ellepola, the water distribution through the water gardens was based on hydraulic systems which is caused by gravity action and created a gentle flow into the successively lower areas where the supply was required.</p></section>
+<section class="part"><h2>Water gardens</h2></section>
+<section class="part"><p>The water gardens are in the central section of the western precinct. Three principal gardens are found here. The first garden consists of a plot surrounded by water. It is connected to the main precinct using four causeways, with gateways placed at the head of each causeway.</p></section>
+<section class="part"><p>The second contains two long, deep pools set on either side of the path. Two shallow, serpentine streams lead to these pools. Fountains made of circular limestone plates are placed here. Underground water conduits supply water to these fountains which are still functional, especially during the rainy season. Two large islands are located on either side of the second water garden. Summer palaces are built on the flattened surfaces of these islands. Two more islands are located farther to the north and the south. These islands are built in a manner similar to the island in the first water garden.</p></section>
+<section class="part"><p>The third garden is situated on a higher level than the other two. It contains a large, octagonal pool with a raised podium on its northeast corner. The large brick and stone wall of the citadel is on the eastern edge of this garden.</p></section>
+<section class="part"><p>The water gardens are built symmetrically on an east–west axis. The outer moat connects them on the west and the large artificial lake to the south of the Sigiriya rock. All the pools are also interlinked using an underground conduit network fed by the lake, and connected to the moats. A miniature water garden is located to the west of the first water garden, consisting of several small pools and watercourses. This recently discovered smaller garden appears to have been built after the Kashyapan period, possibly between the 10th and 13th centuries.</p></section>
+<section class="part"><h2>Boulder gardens</h2></section>
+<section class="part"><p>The boulder gardens consist of several large boulders linked by winding pathways. The gardens extend from the northern slopes to the southern slopes of the hills at the foot of Sigiris rock. Most of these boulders had a building or pavilion upon them; there are cuttings that were used as footings for brick walls and beams. They used to be pushed off from the top to attack enemies when they approached.</p></section>
+<section class="part"><h2>Terraced gardens</h2></section>
+<section class="part"><p>The terraced gardens are formed from the natural hill at the base of the Sigiriya rock. A series of terraces rises from the pathways of the boulder garden to the staircases on the rock. These have been created by the construction of brick walls, and are located in a roughly concentric plan around the rock. The path through the terraced gardens is formed by a limestone staircase. From this staircase, there is a covered path on the side of the rock, leading to the uppermost terrace where the lion staircase is situated.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>سيجيريا أو السنهاجيري (صخرة الأسد بالسنهالية: සීගිරිය، التاميل: சிகிரியா/சிங்ககிரி، /ˈsiːɡɪrɪjə/) هو قلعة صخرية قديمة تقع في منطقة ماتالي الشمالية بالقرب من مدينة دامبولا في المقاطعة الوسطى بسريلانكا. إنه موقع ذو أهمية تاريخية وأثرية ويهيمن عليه عمود ضخم من الجرانيت يبلغ ارتفاعه حوالي 180 مترًا (590 قدمًا).</p></section>
+<section class="part"><p>وفقًا للتاريخ السريلانكي القديم Cūḷavaṃsa، كانت هذه المنطقة عبارة عن غابة كبيرة، ثم بعد العواصف والانهيارات الأرضية أصبحت تلة واختارها الملك كاشيابا (477-495 م) لعاصمته الجديدة. فبنى قصره فوق هذه الصخرة وزين جوانبه باللوحات الجدارية الملونة. وعلى هضبة صغيرة في منتصف الطريق تقريبًا أعلى جانب هذه الصخرة، بنى بوابة على شكل أسد ضخم. اسم هذا المكان مشتق من هذا الهيكل؛ السنهاجيري، صخرة الأسد.</p></section>
+<section class="part"><p>تم التخلي عن العاصمة والقصر الملكي بعد وفاة الملك. تم استخدامه كدير بوذي حتى القرن الرابع عشر. سيجيريا اليوم هي أحد مواقع التراث العالمي المدرجة في قائمة اليونسكو. إنها واحدة من أفضل الأمثلة المحفوظة للتخطيط الحضري القديم.</p></section>
+<section class="part"><h2>الجيولوجيا</h2></section>
+<section class="part"><p>ترتفع صخرة سيجيريا فجأة من السهول المنخفضة التي تمتد من سلسلة الجبال الوسطى في سريلانكا. وهو عبارة عن نتوء من الجرانيت المتصلب مشتق من سدادة الصهارة المتصلبة لبركان سابق.</p></section>
+<section class="part"><h2>التاريخ</h2></section>
+<section class="part"><p>ومن المحتمل أن المنطقة المحيطة بسيجيريا كانت مأهولة بالسكان منذ عصور ما قبل التاريخ. هناك دليل واضح من نقوش براهمي على الجانب الغربي من سيجيريا على أن العديد من الملاجئ الصخرية والكهوف في المنطقة المجاورة احتلها الرهبان البوذيون والزاهدون منذ القرن الأول أو الثاني قبل الميلاد. أقرب دليل على السكن البشري في سيجيريا هو ملجأ أليجالا الصخري شرق صخرة سيجيريا، مما يشير إلى أن المنطقة كانت مأهولة حوالي 3000 قبل الميلاد خلال العصر الحجري الوسيط.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Beauty_of_Sigiriya_by_Binuka.jpg/250px-Beauty_of_Sigiriya_by_Binuka.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Aerial view of Sigiriya Rock - Binuka poojan, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Beauty_of_Sigiriya_by_Binuka.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تأسست المستوطنات الرهبانية البوذية خلال القرن الثالث قبل الميلاد في المنحدرات الغربية والشمالية للتلال المليئة بالصخور المحيطة بصخرة سيجيريا. تم إنشاء العديد من الملاجئ الصخرية أو الكهوف خلال هذه الفترة. تم بناء هذه الملاجئ تحت صخور كبيرة، مع حواف منحوتة بالتنقيط حول أفواه الكهف. تم نحت نقوش صخرية بالقرب من الحواف المتساقطة في العديد من الملاجئ، مما يسجل التبرع بالملاجئ للنظام الرهباني البوذي كمساكن. تم صنعها في الفترة ما بين القرن الثالث قبل الميلاد والقرن الأول الميلادي.</p></section>
+<section class="part"><p>يصف Cūḷavaṃsa أنه في عام 477 م، استولى كاشيابا الأول، ابن الملك داتوسينا من زوجة غير ملكية، على العرش في انقلاب بمساعدة ميجارا، ابن شقيق الملك وقائد الجيش. لقد قتل والده بحبسه حيًا ثم اغتصب العرش الذي كان من حق أخيه غير الشقيق موجالانا الذي فر إلى جنوب الهند خوفًا على حياته، لكنه تعهد بالانتقام.</p></section>
+<section class="part"><p>توقعًا لعودة موغالانا الحتمية، نقل كاشيابا العاصمة ومقر إقامته من العاصمة التقليدية أنورادهابورا إلى قمة سيجيريا الأكثر أمانًا. في عهد الملك كاشيابا (477-495 م)، تطورت سيجيريا إلى مدينة وقلعة معقدة. تعود معظم الإنشاءات المتقنة على قمة الصخرة وما حولها، بما في ذلك الهياكل الدفاعية والقصور والحدائق، إلى هذه الفترة.</p></section>
+<section class="part"><p>عندما وصل موجالانا أخيرًا، أعلن الحرب وهزم كاشيابا عام 495 م. خلال المعركة تخلت عنه جيوش كاشيابا وانتحر بالسقوط على سيفه.</p></section>
+<section class="part"><p>يخبرنا Cūḷavaṃsa والفولكلور أن فيل الحرب الذي ركب عليه كاشيابا غير مساره ليحصل على ميزة استراتيجية، لكن الجيش أساء تفسير الحركة حيث اختار الملك التراجع، مما دفع الجيش إلى التخلي عنه تمامًا. ويقال إنه كان فخورًا جدًا بالاستسلام، فأخذ خنجره من حزام خصره، وقطع حنجرته، ورفع الخنجر بفخر، ثم غمده، وسقط ميتًا. أعاد موجالانا العاصمة إلى أنورادهابورا، وحول سيجيريا إلى مجمع دير بوذي، والذي ظل قائمًا حتى القرن الثالث عشر أو الرابع عشر. بعد هذه الفترة، لم يتم العثور على أي سجلات عن سيجيريا حتى القرنين السادس عشر والسابع عشر، عندما تم استخدامها لفترة وجيزة كموقع استيطاني لمملكة كاندي.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sigiriya_Luftbild_%2829781064900%29.jpg/500px-Sigiriya_Luftbild_%2829781064900%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Sigiriya Rock from above - dronepicr, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Sigiriya_Luftbild_%2829781064900%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>القصص البديلة تقول إن الباني الرئيسي لسيجيريا هو الملك داتوسينا، مع إنهاء كاشيابا العمل تكريمًا لوالده. لا تزال هناك قصص أخرى تصف كاشيابا بأنه ملك مستهتر، مع سيجيريا قصر المتعة الخاص به. حتى مصير كاشيابا النهائي غير مؤكد. وفي بعض الروايات يتم اغتياله بالسم من قبل إحدى المحظيات. وفي حالات أخرى يقطع حلقه عندما هجر في معركته الأخيرة. لا تزال هناك تفسيرات أخرى تعتبر الموقع من عمل مجتمع بوذي، دون وظيفة عسكرية. ربما كان هذا الموقع مهمًا في المنافسة بين تقاليد الماهايانا والثيرافادا البوذية في سريلانكا القديمة.</p></section>
+<section class="part"><h2>البقايا والمعالم الأثرية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sigiriya_lion_gate_04.JPG/250px-Sigiriya_lion_gate_04.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Lion Gate and Climbing Stretch - Cherubino, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Sigiriya_lion_gate_04.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في عام 1831، واجه الرائد جوناثان فوربس من فوج المشاة رقم 78 (المرتفعات) التابع للجيش البريطاني، أثناء عودته على ظهور الخيل من رحلة إلى بولونوروا، "قمة صخرة سيجيري المغطاة بأشجار كثيفة". لفتت سيجيريا انتباه الأثريين، ثم علماء الآثار لاحقًا. بدأ العمل الأثري في سيجيريا على نطاق صغير في تسعينيات القرن التاسع عشر. H.C.P. كان بيل أول عالم آثار يجري بحثًا مكثفًا عن سيجيريا. ركز مشروع المثلث الثقافي، الذي أطلقته حكومة سريلانكا، اهتمامه على سيجيريا في عام 1982. وبدأ العمل الأثري في المدينة بأكملها لأول مرة في إطار هذا المشروع. كان هناك رأس أسد منحوت فوق الساقين والأقدام يحيط بالمدخل، لكن الرأس انهار منذ سنوات. [متى؟]</p></section>
+<section class="part"><p>تتكون سيجيريا من قلعة قديمة بناها الملك كاشيابا خلال القرن الخامس. ويحتوي موقع سيجيريا على أنقاض قصر علوي يقع على قمة مسطحة من الصخرة، وشرفة متوسطة المستوى تضم بوابة الأسد والجدار المرآة بلوحاته الجدارية، أما القصور السفلية فتتمسك بالمنحدرات أسفل الصخور. وكانت خنادق القصر وأسواره وحدائقه تمتد لمئات الأمتار من قاعدة الصخرة. كان الموقع عبارة عن قصر وقلعة. ويضم القصر العلوي الموجود أعلى الصخر صهاريج محفورة في الصخر.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Lions_Paw%2C_Sigirya.jpg/250px-Lions_Paw%2C_Sigirya.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Close up of the Lion&#x27;s Paw - Venkasub, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Lions_Paw%2C_Sigirya.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>خطة الموقع</h2></section>
+<section class="part"><p>تعتبر سيجيريا واحدة من أهم مواقع التخطيط الحضري في الألفية الأولى، ويعتبر مخطط الموقع متقنًا ومبتكرًا للغاية. جمعت الخطة بين مفاهيم التماثل وعدم التماثل للتشابك المتعمد بين الأشكال الهندسية والطبيعية التي صنعها الإنسان في المناطق المحيطة. على الجانب الغربي من الصخرة توجد حديقة للعائلة المالكة، مصممة على مخطط متناسق؛ تحتوي الحديقة على هياكل للاحتفاظ بالمياه، بما في ذلك الأنظمة الهيدروليكية السطحية/تحت السطحية المتطورة، وبعضها يعمل اليوم. يحتوي الجنوب على خزان من صنع الإنسان. وقد تم استخدامها على نطاق واسع من العاصمة السابقة للمنطقة الجافة في سريلانكا. تم وضع خمس بوابات عند المداخل. ويُعتقد أن البوابة الغربية الأكثر تفصيلاً كانت مخصصة للعائلة المالكة.</p></section>
+<section class="part"><h2>اللوحات الجدارية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sigiriya%2C_Wolkenm%C3%A4dchen_3.jpg/250px-Sigiriya%2C_Wolkenm%C3%A4dchen_3.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Sigiriya Maidens or Apsaras (celestial nymphs). - Schnobby, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Sigiriya%2C_Wolkenm%C3%A4dchen_3.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Frescoes_at_Sigiriya_SriLanka_3.jpg/250px-Frescoes_at_Sigiriya_SriLanka_3.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Apsara on the left serves the tray with a Nil Mānel (Nymphaea nouchali), the national flower of Sri Lanka. - Prof Ranga Sai, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Frescoes_at_Sigiriya_SriLanka_3.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>كتب جون ستيل في عام 1907: "يبدو أن وجه التل بأكمله كان عبارة عن معرض صور ضخم. ربما أكبر صورة في العالم". كان من المفترض أن تغطي اللوحات معظم الوجه الغربي للصخرة، بمساحة يبلغ طولها 140 مترًا (460 قدمًا) وارتفاعها 40 مترًا (130 قدمًا). هناك إشارات في الكتابة على الجدران إلى 500 سيدة في هذه اللوحات. ومع ذلك، فقد ضاع معظمها إلى الأبد. يمكن رؤية المزيد من اللوحات الجدارية، المختلفة عن تلك الموجودة على الوجه الصخري، في مكان آخر، على سبيل المثال على سقف الموقع المسمى "كهف كوبرا هود".</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Frescoes_at_Sigiriya-at_cobra_cave%2C_Sri_lanka.jpg/250px-Frescoes_at_Sigiriya-at_cobra_cave%2C_Sri_lanka.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Frescos at Sigiriya found at Cobra hood cave - Prof Ranga Sai, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Frescoes_at_Sigiriya-at_cobra_cave%2C_Sri_lanka.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>على الرغم من أن اللوحات الجدارية مصنفة على أنها تعود إلى فترة أنورادهابورا، إلا أن أسلوب الرسم يعتبر فريدًا؛ يختلف خط وأسلوب تطبيق اللوحات عن لوحات أنورادهابورا. تم رسم الخطوط بشكل يعزز الإحساس بحجم الأشكال. تم تطبيق الطلاء بضربات واسعة، باستخدام المزيد من الضغط على جانب واحد، مما يعطي تأثير درجة لون أعمق نحو الحافة. تحتوي اللوحات الأخرى من فترة أنورادهابورا على أساليب مماثلة للرسم، ولكنها لا تحتوي على الخطوط التخطيطية لأسلوب سيجيريا، مع وجود خط حدودي مميز للفنانين. لم يتم تأكيد الهوية الحقيقية للسيدات في هذه اللوحات. هناك أفكار مختلفة حول هويتهم. يعتقد البعض أنهن سيدات الملوك بينما يعتقد البعض الآخر أنهن نساء يشاركن في الشعائر الدينية. تشبه هذه الصور إلى حد كبير اللوحات التي شوهدت في كهوف أجانتا في الهند.</p></section>
+<section class="part"><h2>حادثة التخريب عام 1967</h2></section>
+<section class="part"><p>في 14 أكتوبر 1967، تم رش الطلاء على اللوحات الجدارية في عمل من أعمال التخريب. ساعد لوتشيانو مارانزي، وهو خبير تدرب في المركز الدولي لدراسة الحفاظ على الممتلكات الثقافية وترميمها في روما، في عملية الترميم التي استغرقت حتى 11 أبريل 1968. واعتبرت هذه العملية أصعب الجهود التي قام بها قسم الحفظ الكيميائي التابع لقسم الآثار. هناك قلق مستمر من أن الألوان الأصلية للوحات الجدارية تتلاشى، حيث يشير تقرير تم تقديمه في عام 2010 إلى أن اللوحات الجدارية الـ 22 قد بدأت تتلاشى منذ عام 1930.</p></section>
+<section class="part"><h2>جدار المرآة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/53/The_Mirror_Wall_%26_Spiral_Stairs_leading_to_the_Frescoes.jpg/250px-The_Mirror_Wall_%26_Spiral_Stairs_leading_to_the_Frescoes.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The mirror wall and spiral stairs leading to the frescoes - Parakrama, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:The_Mirror_Wall_%26_Spiral_Stairs_leading_to_the_Frescoes.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>كان هذا الجدار في الأصل عاكسًا لدرجة أن الملك كان يستطيع رؤية نفسه وهو يسير بجانبه. الجدار مصنوع من الطوب ومغطى بجص أبيض مصقول للغاية، وهو الآن مغطى جزئيًا بآيات كتبها الزوار، بعضها يعود تاريخه إلى أوائل القرن الثامن. ومع ذلك، فإن معظمها يعود تاريخه إلى القرن التاسع والعاشر. الناس من جميع مناحي الحياة، من الشعراء إلى حكام المقاطعات إلى ربات البيوت، كتبوا على الحائط. هذا هو الدليل الوحيد على الشعر الموجود في فترة أنورادهابورا.</p></section>
+<section class="part"><p>مثل الإوز الذي رأى بحيرة، استمعت إلى الرسالة التي قدمتها.</p></section>
+<section class="part"><p>مثل نحلة رأت زهور اللوتس مكتملة النمو، تعزى قلبي الحائر.</p></section>
+<section class="part"><p>يستخدم هذا المقطع التلاعب بالكلمات كما في الجمع بين حسون (رسالة) وحسون (بجع). إن حرص الشاعر على سماع حب سيدته يُقارَن بافتتان النحلة بأزهار اللوتس التي توفر لها بتلاتها الكبيرة منصة هبوط سهلة لتشرب رحيقها وتمرح إذا رغبت في ذلك.</p></section>
+<section class="part"><p>من بين أكثر من 1500 قصيدة، معظمها موجهة إلى السيدات على اللوحات الجدارية. أشاد الرجال بجمالهم وشاركتهم النساء حسدهن. من الواضح أن أنثى معاصرة، أقل افتتانًا باللوحات الجدارية، تسجل مشاعر مختلفة، وإن كانت عاطفية بنفس القدر:</p></section>
+<section class="part"><p>"إن فتاة جبلية ذات عيون غزال تثير الغضب في ذهني. وتحمل في يدها عقدًا من اللؤلؤ، وفي عينيها تفترض التنافس معي."</p></section>
+<section class="part"><p>تم الآن حظر المزيد من الكتابة على جدار المرآة لحماية الكتابات القديمة. قام المفوض الأثري في سيلان، سيناراث بارانافيثانا، بفك رموز 685 بيتًا مكتوبًا في القرن الثامن والتاسع والعاشر الميلادي على جدار المرآة. إحدى هذه القصائد من هذه القرون الطويلة الماضية،</p></section>
+<section class="part"><p>ترجمة تقريبية من اللغة السنهالية القديمة هي: "أنا بودال [اسم الكاتب]. أتيت مع مئات الأشخاص لرؤية سيجيريا. وبما أن كل الآخرين كتبوا قصائد، فأنا لم أفعل!"</p></section>
+<section class="part"><h2>حدائق</h2></section>
+<section class="part"><p>تعد حدائق سيجيريا من أقدم الحدائق ذات المناظر الطبيعية في العالم. وتنقسم الحدائق إلى ثلاثة أشكال متميزة ولكنها مرتبطة: الحدائق المائية، وحدائق الكهوف والصخور، وحدائق المدرجات.</p></section>
+<section class="part"><p>يحدد سيناكي بانداراناياكي "ثلاثة تقاليد لبستنة المناظر الطبيعية" في سيجيريا: الحدائق المائية المتماثلة أو المخططة هندسيًا؛ الكهف غير المتماثل أو العضوي والحدائق الصخرية؛ والحدائق المتدرجة أو المدرجات عند قاعدة الصخرة المركزية. يقترح أن حديقة القصر الموجودة على قمة الصخرة هي عبارة عن اندماج أو مزيج من تقاليد الحدائق الثلاثة هذه. ويشير إلى أن تخطيط سيجيريا يمثل مزيجًا من مفاهيم التناظر وعدم التماثل للتشابك المتعمد للمخطط الهندسي والشكل الطبيعي. يستوعب التصميم الهندسي لسيجيريا عناصر عضوية وغير متناظرة مثل صخرة سيجيريا نفسها، والتل المدرجات حول قاعدة الصخرة، والميزات التي صنعها الإنسان للمناظر الطبيعية المبنية مثل حدائق الصخور، والجداول السربنتينية، والشلالات التي يتم تنشيطها من خلال الميزات الهيدروليكية التي تظهر الحدائق المستعارة من جبال كاندالاما وسلاسل ماتالي المحيطة. وفقًا لإليبولا، كان توزيع المياه عبر الحدائق المائية يعتمد على أنظمة هيدروليكية ناجمة عن الجاذبية وخلقت تدفقًا لطيفًا إلى المناطق المنخفضة على التوالي حيث كان الإمداد مطلوبًا.</p></section>
+<section class="part"><h2>حدائق مائية</h2></section>
+<section class="part"><p>تقع الحدائق المائية في القسم الأوسط من المنطقة الغربية. تم العثور هنا على ثلاث حدائق رئيسية. تتكون الحديقة الأولى من قطعة أرض محاطة بالمياه. ويرتبط بالمنطقة الرئيسية باستخدام أربعة جسور، مع وجود بوابات على رأس كل جسر.</p></section>
+<section class="part"><p>يحتوي الثاني على بركتين طويلتين وعميقتين على جانبي المسار. يؤدي تياران ضحلان متعرجان إلى هذه البرك. توجد هنا نوافير مصنوعة من ألواح الحجر الجيري الدائرية. وتقوم قنوات المياه الجوفية بتزويد هذه النوافير بالمياه والتي لا تزال تعمل، خاصة خلال موسم الأمطار. وتقع جزيرتان كبيرتان على جانبي الحديقة المائية الثانية. تم بناء القصور الصيفية على الأسطح المسطحة لهذه الجزر. وتقع جزيرتان أخريان في الشمال والجنوب. وقد تم بناء هذه الجزر بطريقة تشبه الجزيرة الموجودة في الحديقة المائية الأولى.</p></section>
+<section class="part"><p>وتقع الحديقة الثالثة على مستوى أعلى من الاثنين الآخرين. يحتوي على حوض سباحة كبير مثمن الشكل مع منصة مرتفعة في زاويته الشمالية الشرقية. يقع جدار القلعة الكبير من الطوب والحجر على الحافة الشرقية لهذه الحديقة.</p></section>
+<section class="part"><p>تم بناء الحدائق المائية بشكل متماثل على محور شرقي غربي. ويربطهم الخندق الخارجي من جهة الغرب والبحيرة الاصطناعية الكبيرة جنوب صخرة سيجيريا. وترتبط جميع المسابح أيضًا ببعضها البعض باستخدام شبكة قنوات تحت الأرض تغذيها البحيرة، ومتصلة بالخنادق. توجد حديقة مائية مصغرة إلى الغرب من الحديقة المائية الأولى، وتتكون من عدة برك صغيرة ومجاري مائية. يبدو أن هذه الحديقة الأصغر حجمًا التي تم اكتشافها مؤخرًا قد تم بناؤها بعد فترة كاشيابان، ربما بين القرنين العاشر والثالث عشر.</p></section>
+<section class="part"><h2>حدائق بولدر</h2></section>
+<section class="part"><p>تتكون حدائق الصخور من عدة صخور كبيرة مرتبطة بممرات متعرجة. وتمتد الحدائق من السفوح الشمالية إلى السفوح الجنوبية للتلال عند سفح صخرة سيجيريس. وكان على معظم هذه الصخور مبنى أو جناح؛ هناك قصاصات تم استخدامها كقاعدة للجدران والعوارض المبنية من الطوب. لقد اعتادوا أن يتم دفعهم من الأعلى لمهاجمة الأعداء عند اقترابهم.</p></section>
+<section class="part"><h2>حدائق مدرجات</h2></section>
+<section class="part"><p>تتشكل الحدائق المدرجات من التل الطبيعي عند قاعدة صخرة سيجيريا. وترتفع سلسلة من المدرجات من ممرات الحديقة الصخرية إلى السلالم الموجودة على الصخر. تم إنشاؤها عن طريق بناء جدران من الطوب، وتقع في مخطط متحد المركز تقريبًا حول الصخر. يتكون المسار عبر الحدائق المدرجات من خلال درج من الحجر الجيري. ومن هذا السلم يوجد طريق مغطى على جانب الصخرة يؤدي إلى الشرفة العلوية حيث يقع درج الأسد.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="anuradhapura">Anuradhapura</a></div></div></div>
+
+<div class="rate" data-k="sigiriya" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=7.9569,80.7597" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Sigiriya" target="_blank" rel="noopener">Wikipedia &mdash; Sigiriya</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wrobell, CC BY-SA 3.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Sigiriya" target="_blank" rel="noopener">ويكيبيديا &mdash; Sigiriya</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wrobell, CC BY-SA 3.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

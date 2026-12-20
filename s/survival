@@ -1,0 +1,252 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="The Dark Archive" data-title-ar="الأرشيف المظلم"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Survival &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/s/survival"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="The Dark Archive"><meta property="og:description" content="Strange history, detective cases and true crime, told at book length.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@300;400;600&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+.bar{display:flex;align-items:center;gap:14px;padding:14px 26px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.logo{font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.spacer{flex:1 1 0;min-width:0}
+.pill{font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;background:#15120f;cursor:pointer;font-family:inherit;color:inherit}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.head{max-width:1180px;margin:0 auto;padding:70px 26px 26px}
+.kicker{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc)}
+h1{font-family:Spectral,serif;font-size:clamp(40px,6vw,72px);margin:14px 0 10px;font-weight:600;letter-spacing:-.01em}
+.sub{color:var(--dim);font-family:Spectral,serif;font-size:18px;max-width:60ch;line-height:1.6}
+.grid{max-width:1180px;margin:0 auto;padding:20px 26px 80px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:3px;overflow:hidden;display:flex;flex-direction:column}
+.ph{aspect-ratio:16/10;overflow:hidden;background:#191512}
+.ph img{width:100%;height:100%;object-fit:cover;filter:saturate(.8);transition:transform .5s}
+.card:hover .ph img{transform:scale(1.04)}
+.ct{padding:18px 18px 22px}.cs{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+h3{font-family:Spectral,serif;font-size:22px;margin:8px 0 8px;font-weight:600;line-height:1.25}
+.ct p{color:var(--dim);font-size:13.5px;line-height:1.6;margin:0}
+.band{max-width:1180px;margin:0 auto 70px;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.band .t{font-family:Spectral,serif;font-size:20px}
+.band .s{color:var(--dim);font-size:13px}
+.btn{margin-left:auto;border:1px solid var(--acc);color:var(--acc);padding:10px 18px;border-radius:99px;font-size:13px}
+footer{border-top:1px solid var(--line);padding:34px 26px;text-align:center;font-size:12px;color:var(--dim)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] h1,html[dir="rtl"] h3,html[dir="rtl"] .sub,html[dir="rtl"] .band .t{font-family:Amiri,'Noto Naskh Arabic',serif}
+html[dir="rtl"] .head,html[dir="rtl"] .ct,html[dir="rtl"] .kicker{text-align:right}
+.qwrap{position:relative;flex:0 1 240px;min-width:0}#q{width:100%;min-width:0;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}#q:focus{border-color:var(--acc)}#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 auto;max-width:1180px;padding:0 26px}
+.bar{direction:ltr}.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px}.bar .bhmark:focus-visible{outline:2px solid var(--acc)}.bar .bhmark svg{display:block}
+.bar a.homelink{font-size:12px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px;padding:10px 12px;flex-wrap:nowrap}.qwrap{flex:1 1 0}.bar a.homelink{display:none}}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bar"><a class="homelink" href="/" style="color:var(--dim)" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="spacer"></span>
+<span class="qwrap"><input id="q" type="search" placeholder="Search stories" data-phen="Search stories" data-par="ابحث في القصص" autocomplete="off"></span>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<div class="head"><div class="kicker" data-en="Survival" data-ar="البقاء">Survival</div>
+<h1 data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</h1>
+<p class="sub" data-en="40 stories. Text from Wikipedia, photos credited. Arabic is being added: 5 of 40 stories have an Arabic version so far." data-ar="40 قصة. النص من ويكيبيديا، الصور من كومنز. العربية تُضاف تدريجيًا: 5 من 40 قصة لها نسخة عربية حتى الآن.">40 stories. Text from Wikipedia, photos credited. Arabic is being added: 5 of 40 stories have an Arabic version so far.</p></div>
+<div id="qcount"></div>
+<div class="grid"><a class="card" href="/lansa-flight-508" data-s="LANSA Flight 508 Survival البقاء رحلة As a result of a lightning bolt strike to the right-hand wing, the aircraft crashed down into the Amazon rainforest. "><div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/1/18/LANSA_Lockheed_L-188A_Electra.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="LANSA Flight 508" data-ar="رحلة">LANSA Flight 508</h3><p data-en="As a result of a lightning bolt strike to the right-hand wing, the aircraft crashed down into the Amazon rainforest." data-ar="As a result of a lightning bolt strike to the right-hand wing, the aircraft crashed down into the Amazon rainforest.">As a result of a lightning bolt strike to the right-hand wing, the aircraft crashed down into the Amazon rainforest.</p></div></a>
+<a class="card" href="/tongan-castaways" data-s="Tongan castaways Survival البقاء منبوذو التونغ The boys ran away from their boarding school on the island of Tongatapu, stealing a boat in their escape. "><div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/2/24/%27Ata_150211247_3204891b17_o.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Tongan castaways" data-ar="منبوذو التونغ">Tongan castaways</h3><p data-en="The boys ran away from their boarding school on the island of Tongatapu, stealing a boat in their escape." data-ar="The boys ran away from their boarding school on the island of Tongatapu, stealing a boat in their escape.">The boys ran away from their boarding school on the island of Tongatapu, stealing a boat in their escape.</p></div></a>
+<a class="card" href="/wager-mutiny" data-s="Wager Mutiny Survival البقاء العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر The four stranded marines were looked for but had disappeared. "><div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Wreck_of_the_Wager.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Wager Mutiny" data-ar="العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر العمر">Wager Mutiny</h3><p data-en="The four stranded marines were looked for but had disappeared." data-ar="The four stranded marines were looked for but had disappeared.">The four stranded marines were looked for but had disappeared.</p></div></a>
+<a class="card" href="/self-propelled-barge-t-36" data-s="Self-propelled barge T-36 Survival البقاء مركب طراز T-36 ذاتي الدفع The barge is known for drifting 49 days across the North Pacific Ocean in 1960 after being disabled, with all sailors on board surviving the "><div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/CVB-41930-NAVY_%28cropped%29.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Self-propelled barge T-36" data-ar="مركب طراز T-36 ذاتي الدفع">Self-propelled barge T-36</h3><p data-en="The barge is known for drifting 49 days across the North Pacific Ocean in 1960 after being disabled, with all sailors on board surviving the" data-ar="The barge is known for drifting 49 days across the North Pacific Ocean in 1960 after being disabled, with all sailors on board surviving the">The barge is known for drifting 49 days across the North Pacific Ocean in 1960 after being disabled, with all sailors on board surviving the</p></div></a>
+<a class="card" href="/the-sea-voyage" data-s="The Sea Voyage Survival البقاء البحر المحيط Sebastian and Nicusa had informed the French that they sometimes heard sounds of other people, but were never able to locate and reach these "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="The Sea Voyage" data-ar="البحر المحيط">The Sea Voyage</h3><p data-en="Sebastian and Nicusa had informed the French that they sometimes heard sounds of other people, but were never able to locate and reach these" data-ar="Sebastian and Nicusa had informed the French that they sometimes heard sounds of other people, but were never able to locate and reach these">Sebastian and Nicusa had informed the French that they sometimes heard sounds of other people, but were never able to locate and reach these</p></div></a>
+<a class="card" href="/oliver-queen-arrowverse" data-s="Oliver Queen (Arrowverse) Survival البقاء Oliver Queen (Arrowverse) Unknown to his friends and family, Oliver has returned to Starling City to carry out a plan of redemption for his father, who Oliver believe "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Oliver Queen (Arrowverse)" data-ar="Oliver Queen (Arrowverse)">Oliver Queen (Arrowverse)</h3><p data-en="Unknown to his friends and family, Oliver has returned to Starling City to carry out a plan of redemption for his father, who Oliver believe" data-ar="Unknown to his friends and family, Oliver has returned to Starling City to carry out a plan of redemption for his father, who Oliver believe">Unknown to his friends and family, Oliver has returned to Starling City to carry out a plan of redemption for his father, who Oliver believe</p></div></a>
+<a class="card" href="/pikmin" data-s="Pikmin Survival البقاء Pikmin Captain Olimar crash-lands on an unknown planet and befriends plant-animal creatures that he names Pikmin after their similarity to the bran "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Pikmin" data-ar="Pikmin">Pikmin</h3><p data-en="Captain Olimar crash-lands on an unknown planet and befriends plant-animal creatures that he names Pikmin after their similarity to the bran" data-ar="Captain Olimar crash-lands on an unknown planet and befriends plant-animal creatures that he names Pikmin after their similarity to the bran">Captain Olimar crash-lands on an unknown planet and befriends plant-animal creatures that he names Pikmin after their similarity to the bran</p></div></a>
+<a class="card" href="/the-coral-island" data-s="The Coral Island Survival البقاء The Coral Island M. "><div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/5/50/Coral_Island_1893.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="The Coral Island" data-ar="The Coral Island">The Coral Island</h3><p data-en="M." data-ar="M.">M.</p></div></a>
+<a class="card" href="/robinson-cruso" data-s="Robinson Crusoé Survival البقاء Robinson Crusoé It premiered in Paris on 23 November 1867. "><div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/1/14/H._Colin_-_Poster_for_the_premi%C3%A8re_of_Jacques_Offenbach%27s_Robinson_Cruso%C3%A9.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Robinson Crusoé" data-ar="Robinson Crusoé">Robinson Crusoé</h3><p data-en="It premiered in Paris on 23 November 1867." data-ar="It premiered in Paris on 23 November 1867.">It premiered in Paris on 23 November 1867.</p></div></a>
+<a class="card" href="/the-forest-video-game" data-s="The Forest (video game) Survival البقاء The Forest (video game) Alongside the core survival gameplay, the game features an optional, gradually unfolding mystery-adventure. "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="The Forest (video game)" data-ar="The Forest (video game)">The Forest (video game)</h3><p data-en="Alongside the core survival gameplay, the game features an optional, gradually unfolding mystery-adventure." data-ar="Alongside the core survival gameplay, the game features an optional, gradually unfolding mystery-adventure.">Alongside the core survival gameplay, the game features an optional, gradually unfolding mystery-adventure.</p></div></a>
+<a class="card" href="/ys-i" data-s="Ys I Survival البقاء Ys I Set in a land called Esteria, the story centers around the titular civilization called Ys, which had mysteriously vanished 700 years ago wit "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Ys I" data-ar="Ys I">Ys I</h3><p data-en="Set in a land called Esteria, the story centers around the titular civilization called Ys, which had mysteriously vanished 700 years ago wit" data-ar="Set in a land called Esteria, the story centers around the titular civilization called Ys, which had mysteriously vanished 700 years ago wit">Set in a land called Esteria, the story centers around the titular civilization called Ys, which had mysteriously vanished 700 years ago wit</p></div></a>
+<a class="card" href="/lucifer-morningstar-lucifer" data-s="Lucifer Morningstar (Lucifer) Survival البقاء Lucifer Morningstar (Lucifer) The character is portrayed by Welsh actor Tom Ellis and is an alternate version of Lucifer Morningstar, one of the supporting characters of  "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Lucifer Morningstar (Lucifer)" data-ar="Lucifer Morningstar (Lucifer)">Lucifer Morningstar (Lucifer)</h3><p data-en="The character is portrayed by Welsh actor Tom Ellis and is an alternate version of Lucifer Morningstar, one of the supporting characters of " data-ar="The character is portrayed by Welsh actor Tom Ellis and is an alternate version of Lucifer Morningstar, one of the supporting characters of ">The character is portrayed by Welsh actor Tom Ellis and is an alternate version of Lucifer Morningstar, one of the supporting characters of </p></div></a>
+<a class="card" href="/captain-olimar" data-s="Captain Olimar Survival البقاء Captain Olimar Dolphin, collides with a meteor and crash-lands onto the surface of an unknown planet. "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Captain Olimar" data-ar="Captain Olimar">Captain Olimar</h3><p data-en="Dolphin, collides with a meteor and crash-lands onto the surface of an unknown planet." data-ar="Dolphin, collides with a meteor and crash-lands onto the surface of an unknown planet.">Dolphin, collides with a meteor and crash-lands onto the surface of an unknown planet.</p></div></a>
+<a class="card" href="/cube-life-island-survival" data-s="Cube Life: Island Survival Survival البقاء Cube Life: Island Survival Originally released for the Wii U in June 2015, an HD remake was released on Steam in April 2018, on Android and iOS in August 2018, and for "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Cube Life: Island Survival" data-ar="Cube Life: Island Survival">Cube Life: Island Survival</h3><p data-en="Originally released for the Wii U in June 2015, an HD remake was released on Steam in April 2018, on Android and iOS in August 2018, and for" data-ar="Originally released for the Wii U in June 2015, an HD remake was released on Steam in April 2018, on Android and iOS in August 2018, and for">Originally released for the Wii U in June 2015, an HD remake was released on Steam in April 2018, on Android and iOS in August 2018, and for</p></div></a>
+<a class="card" href="/island-huxley-novel" data-s="Island (Huxley novel) Survival البقاء Island (Huxley novel) Although it has a plot, the plot largely serves to further conceptual explorations rather than setting up and resolving conventional narrati "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Island (Huxley novel)" data-ar="Island (Huxley novel)">Island (Huxley novel)</h3><p data-en="Although it has a plot, the plot largely serves to further conceptual explorations rather than setting up and resolving conventional narrati" data-ar="Although it has a plot, the plot largely serves to further conceptual explorations rather than setting up and resolving conventional narrati">Although it has a plot, the plot largely serves to further conceptual explorations rather than setting up and resolving conventional narrati</p></div></a>
+<a class="card" href="/the-sims-2-castaway" data-s="The Sims 2: Castaway Survival البقاء The Sims 2: Castaway It is also available on mobile phones; Nokia offered Castaway on the Ovi Store. "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="The Sims 2: Castaway" data-ar="The Sims 2: Castaway">The Sims 2: Castaway</h3><p data-en="It is also available on mobile phones; Nokia offered Castaway on the Ovi Store." data-ar="It is also available on mobile phones; Nokia offered Castaway on the Ovi Store.">It is also available on mobile phones; Nokia offered Castaway on the Ovi Store.</p></div></a>
+<a class="card" href="/sons-of-the-forest" data-s="Sons of the Forest Survival البقاء Sons of the Forest The team&#x27;s helicopters are then shot down by unknown assailants. "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Sons of the Forest" data-ar="Sons of the Forest">Sons of the Forest</h3><p data-en="The team&#x27;s helicopters are then shot down by unknown assailants." data-ar="The team&#x27;s helicopters are then shot down by unknown assailants.">The team&#x27;s helicopters are then shot down by unknown assailants.</p></div></a>
+<a class="card" href="/foe-coetzee-novel" data-s="Foe (Coetzee novel) Survival البقاء Foe (Coetzee novel) M. "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Foe (Coetzee novel)" data-ar="Foe (Coetzee novel)">Foe (Coetzee novel)</h3><p data-en="M." data-ar="M.">M.</p></div></a>
+<a class="card" href="/das-bus" data-s="Das Bus Survival البقاء Das Bus They accuse Milhouse of eating everything, while Milhouse instead tries to blame a mysterious island &quot;monster&quot;. "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Das Bus" data-ar="Das Bus">Das Bus</h3><p data-en="They accuse Milhouse of eating everything, while Milhouse instead tries to blame a mysterious island &quot;monster&quot;." data-ar="They accuse Milhouse of eating everything, while Milhouse instead tries to blame a mysterious island &quot;monster&quot;.">They accuse Milhouse of eating everything, while Milhouse instead tries to blame a mysterious island &quot;monster&quot;.</p></div></a>
+<a class="card" href="/nation-novel" data-s="Nation (novel) Survival البقاء Nation (novel) Mau discovers the anchors in the Nation&#x27;s lagoon alongside an additional, previously unknown stone, but Ataba attempts to destroy it, purpor "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Nation (novel)" data-ar="Nation (novel)">Nation (novel)</h3><p data-en="Mau discovers the anchors in the Nation&#x27;s lagoon alongside an additional, previously unknown stone, but Ataba attempts to destroy it, purpor" data-ar="Mau discovers the anchors in the Nation&#x27;s lagoon alongside an additional, previously unknown stone, but Ataba attempts to destroy it, purpor">Mau discovers the anchors in the Nation&#x27;s lagoon alongside an additional, previously unknown stone, but Ataba attempts to destroy it, purpor</p></div></a>
+<a class="card" href="/garth-comic-strip" data-s="Garth (comic strip) Survival البقاء Garth (comic strip) It followed the exploits of the title character, an immensely strong hero who battled various villains throughout the world and in different "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Garth (comic strip)" data-ar="Garth (comic strip)">Garth (comic strip)</h3><p data-en="It followed the exploits of the title character, an immensely strong hero who battled various villains throughout the world and in different" data-ar="It followed the exploits of the title character, an immensely strong hero who battled various villains throughout the world and in different">It followed the exploits of the title character, an immensely strong hero who battled various villains throughout the world and in different</p></div></a>
+<a class="card" href="/angel-island-novel" data-s="Angel Island (novel) Survival البقاء Angel Island (novel) Angel Island was reprinted in the February 1949 issue of Famous Fantastic Mysteries, and again in 1978 by Arno Press. "><div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Frontispiece_Angel_Island.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Angel Island (novel)" data-ar="Angel Island (novel)">Angel Island (novel)</h3><p data-en="Angel Island was reprinted in the February 1949 issue of Famous Fantastic Mysteries, and again in 1978 by Arno Press." data-ar="Angel Island was reprinted in the February 1949 issue of Famous Fantastic Mysteries, and again in 1978 by Arno Press.">Angel Island was reprinted in the February 1949 issue of Famous Fantastic Mysteries, and again in 1978 by Arno Press.</p></div></a>
+<a class="card" href="/septimus-heap-character" data-s="Septimus Heap (character) Survival البقاء Septimus Heap (character) When Marcia gives him a charm to be invisible in Magyk, he was the first to disappear without even uttering the charm. "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Septimus Heap (character)" data-ar="Septimus Heap (character)">Septimus Heap (character)</h3><p data-en="When Marcia gives him a charm to be invisible in Magyk, he was the first to disappear without even uttering the charm." data-ar="When Marcia gives him a charm to be invisible in Magyk, he was the first to disappear without even uttering the charm.">When Marcia gives him a charm to be invisible in Magyk, he was the first to disappear without even uttering the charm.</p></div></a>
+<a class="card" href="/the-island-queen-novel" data-s="The Island Queen (novel) Survival البقاء The Island Queen (novel) Ballantyne. "><div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Robert_Michael_Ballantyne.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="The Island Queen (novel)" data-ar="The Island Queen (novel)">The Island Queen (novel)</h3><p data-en="Ballantyne." data-ar="Ballantyne.">Ballantyne.</p></div></a>
+<a class="card" href="/syren-novel" data-s="Syren (novel) Survival البقاء Syren (novel) But on the other hand, there&#x27;s always the unknown. "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Syren (novel)" data-ar="Syren (novel)">Syren (novel)</h3><p data-en="But on the other hand, there&#x27;s always the unknown." data-ar="But on the other hand, there&#x27;s always the unknown.">But on the other hand, there&#x27;s always the unknown.</p></div></a>
+<a class="card" href="/lego-star-wars-castaways" data-s="Lego Star Wars: Castaways Survival البقاء Lego Star Wars: Castaways It was released on November 19, 2021, for iOS, macOS and tvOS through Apple Arcade. "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Lego Star Wars: Castaways" data-ar="Lego Star Wars: Castaways">Lego Star Wars: Castaways</h3><p data-en="It was released on November 19, 2021, for iOS, macOS and tvOS through Apple Arcade." data-ar="It was released on November 19, 2021, for iOS, macOS and tvOS through Apple Arcade.">It was released on November 19, 2021, for iOS, macOS and tvOS through Apple Arcade.</p></div></a>
+<a class="card" href="/tunnel-in-the-sky" data-s="Tunnel in the Sky Survival البقاء Tunnel in the Sky Heinlein, published in 1955 by Scribner&#x27;s as one of the Heinlein juveniles. "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Tunnel in the Sky" data-ar="Tunnel in the Sky">Tunnel in the Sky</h3><p data-en="Heinlein, published in 1955 by Scribner&#x27;s as one of the Heinlein juveniles." data-ar="Heinlein, published in 1955 by Scribner&#x27;s as one of the Heinlein juveniles.">Heinlein, published in 1955 by Scribner&#x27;s as one of the Heinlein juveniles.</p></div></a>
+<a class="card" href="/the-end-novel" data-s="The End (novel) Survival البقاء The End (novel) At this point, Ink has disappeared, and Kit is about to go into labor. "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="The End (novel)" data-ar="The End (novel)">The End (novel)</h3><p data-en="At this point, Ink has disappeared, and Kit is about to go into labor." data-ar="At this point, Ink has disappeared, and Kit is about to go into labor.">At this point, Ink has disappeared, and Kit is about to go into labor.</p></div></a>
+<a class="card" href="/castaways-of-the-flying-dutchman" data-s="Castaways of the Flying Dutchman Survival البقاء Castaways of the Flying Dutchman It is based on the legend of the cursed ship known as the Flying Dutchman. "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Castaways of the Flying Dutchman" data-ar="Castaways of the Flying Dutchman">Castaways of the Flying Dutchman</h3><p data-en="It is based on the legend of the cursed ship known as the Flying Dutchman." data-ar="It is based on the legend of the cursed ship known as the Flying Dutchman.">It is based on the legend of the cursed ship known as the Flying Dutchman.</p></div></a>
+<a class="card" href="/lemuel-gulliver" data-s="Lemuel Gulliver Survival البقاء Lemuel Gulliver Lemuel Gulliver (/ˈɡʌlɪvər/) is the fictional protagonist and narrator of Gulliver&#x27;s Travels, a novel written by Jonathan Swift, first publi "><div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/4/43/Gullivers_travels.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Lemuel Gulliver" data-ar="Lemuel Gulliver">Lemuel Gulliver</h3><p data-en="Lemuel Gulliver (/ˈɡʌlɪvər/) is the fictional protagonist and narrator of Gulliver&#x27;s Travels, a novel written by Jonathan Swift, first publi" data-ar="Lemuel Gulliver (/ˈɡʌlɪvər/) is the fictional protagonist and narrator of Gulliver&#x27;s Travels, a novel written by Jonathan Swift, first publi">Lemuel Gulliver (/ˈɡʌlɪvər/) is the fictional protagonist and narrator of Gulliver&#x27;s Travels, a novel written by Jonathan Swift, first publi</p></div></a>
+<a class="card" href="/elisa-bravo" data-s="Elisa Bravo Survival البقاء Elisa Bravo She was rumoured to have survived and been held captive by local Mapuches; her supposed plight caused a stir and was even the subject of two "><div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Monvoisin%2C_Raymond_-_Naufragio_del_Joven_Daniel_-f02_det.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Elisa Bravo" data-ar="Elisa Bravo">Elisa Bravo</h3><p data-en="She was rumoured to have survived and been held captive by local Mapuches; her supposed plight caused a stir and was even the subject of two" data-ar="She was rumoured to have survived and been held captive by local Mapuches; her supposed plight caused a stir and was even the subject of two">She was rumoured to have survived and been held captive by local Mapuches; her supposed plight caused a stir and was even the subject of two</p></div></a>
+<a class="card" href="/tom-ayrton" data-s="Tom Ayrton Survival البقاء Tom Ayrton Ayrton reappears in The Mysterious Island, after castaways living on Lincoln Island learn of an abandoned man&#x27;s presence on the neighboring  "><div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/%27The_Children_of_Captain_Grant%27_by_%C3%89douard_Riou_086.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Tom Ayrton" data-ar="Tom Ayrton">Tom Ayrton</h3><p data-en="Ayrton reappears in The Mysterious Island, after castaways living on Lincoln Island learn of an abandoned man&#x27;s presence on the neighboring " data-ar="Ayrton reappears in The Mysterious Island, after castaways living on Lincoln Island learn of an abandoned man&#x27;s presence on the neighboring ">Ayrton reappears in The Mysterious Island, after castaways living on Lincoln Island learn of an abandoned man&#x27;s presence on the neighboring </p></div></a>
+<a class="card" href="/tarzan-and-the-castaways" data-s="Tarzan and the Castaways Survival البقاء Tarzan and the Castaways In seven chapters, Tarzan applies his jungle lore to solving the mystery of the disappearance of some people after their airplane has crashe "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Tarzan and the Castaways" data-ar="Tarzan and the Castaways">Tarzan and the Castaways</h3><p data-en="In seven chapters, Tarzan applies his jungle lore to solving the mystery of the disappearance of some people after their airplane has crashe" data-ar="In seven chapters, Tarzan applies his jungle lore to solving the mystery of the disappearance of some people after their airplane has crashe">In seven chapters, Tarzan applies his jungle lore to solving the mystery of the disappearance of some people after their airplane has crashe</p></div></a>
+<a class="card" href="/wouter-loos" data-s="Wouter Loos Survival البقاء Wouter Loos Loos had a critical role in the subsequent Batavia Mutiny, becoming the leader of the mutiny after the original leader, Jeronimus Cornelisz  "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Wouter Loos" data-ar="Wouter Loos">Wouter Loos</h3><p data-en="Loos had a critical role in the subsequent Batavia Mutiny, becoming the leader of the mutiny after the original leader, Jeronimus Cornelisz " data-ar="Loos had a critical role in the subsequent Batavia Mutiny, becoming the leader of the mutiny after the original leader, Jeronimus Cornelisz ">Loos had a critical role in the subsequent Batavia Mutiny, becoming the leader of the mutiny after the original leader, Jeronimus Cornelisz </p></div></a>
+<a class="card" href="/pincher-martin" data-s="Pincher Martin Survival البقاء Pincher Martin It is Golding&#x27;s third novel, following The Inheritors and his debut Lord of the Flies. "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Pincher Martin" data-ar="Pincher Martin">Pincher Martin</h3><p data-en="It is Golding&#x27;s third novel, following The Inheritors and his debut Lord of the Flies." data-ar="It is Golding&#x27;s third novel, following The Inheritors and his debut Lord of the Flies.">It is Golding&#x27;s third novel, following The Inheritors and his debut Lord of the Flies.</p></div></a>
+<a class="card" href="/jes-s-vida-a" data-s="Jesús Vidaña Survival البقاء Jesús Vidaña He, together with Lucio Rendón and Salvador Ordóñez, left a Mexican fishing port in October 2005 and survived nine months adrift in a fishin "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Jesús Vidaña" data-ar="Jesús Vidaña">Jesús Vidaña</h3><p data-en="He, together with Lucio Rendón and Salvador Ordóñez, left a Mexican fishing port in October 2005 and survived nine months adrift in a fishin" data-ar="He, together with Lucio Rendón and Salvador Ordóñez, left a Mexican fishing port in October 2005 and survived nine months adrift in a fishin">He, together with Lucio Rendón and Salvador Ordóñez, left a Mexican fishing port in October 2005 and survived nine months adrift in a fishin</p></div></a>
+<a class="card" href="/masterman-ready-or-the-wreck-of-the-pacific" data-s="Masterman Ready, or the Wreck of the Pacific Survival البقاء Masterman Ready, or the Wreck of the Pacific The book follows the adventures of the Seagrave family who are shipwrecked at sea, and survive on a desert island with the assistance of vet "><div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Masterman_Ready_-_1886_book_cover.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Masterman Ready, or the Wreck of the Pacific" data-ar="Masterman Ready, or the Wreck of the Pacific">Masterman Ready, or the Wreck of the Pacific</h3><p data-en="The book follows the adventures of the Seagrave family who are shipwrecked at sea, and survive on a desert island with the assistance of vet" data-ar="The book follows the adventures of the Seagrave family who are shipwrecked at sea, and survive on a desert island with the assistance of vet">The book follows the adventures of the Seagrave family who are shipwrecked at sea, and survive on a desert island with the assistance of vet</p></div></a>
+<a class="card" href="/i-was-amelia-earhart" data-s="I Was Amelia Earhart Survival البقاء I Was Amelia Earhart It tells a fictional account of what happened to Amelia Earhart and her navigator, Fred Noonan, after they disappeared off the coast of New  "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="I Was Amelia Earhart" data-ar="I Was Amelia Earhart">I Was Amelia Earhart</h3><p data-en="It tells a fictional account of what happened to Amelia Earhart and her navigator, Fred Noonan, after they disappeared off the coast of New " data-ar="It tells a fictional account of what happened to Amelia Earhart and her navigator, Fred Noonan, after they disappeared off the coast of New ">It tells a fictional account of what happened to Amelia Earhart and her navigator, Fred Noonan, after they disappeared off the coast of New </p></div></a>
+<a class="card" href="/friday-or-the-other-island" data-s="Friday, or, The Other Island Survival البقاء Friday, or, The Other Island It retells Daniel Defoe&#x27;s Robinson Crusoe. "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Friday, or, The Other Island" data-ar="Friday, or, The Other Island">Friday, or, The Other Island</h3><p data-en="It retells Daniel Defoe&#x27;s Robinson Crusoe." data-ar="It retells Daniel Defoe&#x27;s Robinson Crusoe.">It retells Daniel Defoe&#x27;s Robinson Crusoe.</p></div></a>
+<a class="card" href="/baby-island" data-s="Baby Island Survival البقاء Baby Island Peterkin—a mysterious, gruff man who lives alone on the island and dislikes children. "><div class="ph"><img src="" alt="" loading="lazy"></div>
+<div class="ct"><div class="cs" data-en="Survival" data-ar="البقاء">Survival</div><h3 data-en="Baby Island" data-ar="Baby Island">Baby Island</h3><p data-en="Peterkin—a mysterious, gruff man who lives alone on the island and dislikes children." data-ar="Peterkin—a mysterious, gruff man who lives alone on the island and dislikes children.">Peterkin—a mysterious, gruff man who lives alone on the island and dislikes children.</p></div></a></div>
+<div class="band"><div><div class="t" data-en="Watch the stories on YouTube" data-ar="شاهد القصص على يوتيوب">Watch the stories on YouTube</div><div class="s" data-en="Long videos and teasers, in English and Arabic." data-ar="فيديوهات طويلة ومقاطع قصيرة، بالعربية والإنجليزية.">Long videos and teasers, in English and Arabic.</div></div>
+<a class="btn" href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+<footer>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+
+document.addEventListener('DOMContentLoaded',function(){
+  var s=document.getElementById('src-en'),a=document.getElementById('src-ar');
+  function sync(){var ar=document.documentElement.lang==='ar';if(s&&a){s.style.display=ar?'none':'';a.style.display=ar?'':'none'}}
+  var lb=document.getElementById('lang');if(lb)lb.addEventListener('click',function(){setTimeout(sync,0)});
+  sync();setTimeout(sync,0);
+});
+</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

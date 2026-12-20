@@ -1,0 +1,313 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Skull and Bones" data-title-ar="Skull and Bones"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skull and Bones &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/skull-and-bones"><meta property="og:url" content="https://strange-history.pages.dev/skull-and-bones"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Skull and Bones"><meta property="og:description" content="One legend is that the number represents &quot;founded in &#x27;32, 2nd corps&quot;, referring to a first Corps in an unknown German university.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/4/41/Bones_logo.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Occult" data-ar="السحر والتنجيم">Occult</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Bones_logo.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Occult" data-ar="السحر والتنجيم">Occult</div><h1 data-en="Skull and Bones" data-ar="Skull and Bones">Skull and Bones</h1>
+<p class="hook" data-en="Skull and Bones (also known as The Order, Order 322 or The Brotherhood of Death) is an American undergraduate senior society at Yale University in New Haven, Connecticut." data-ar="">Skull and Bones (also known as The Order, Order 322 or The Brotherhood of Death) is an American undergraduate senior society at Yale University in New Haven, Connecticut.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>8 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,832 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Skull and Bones (also known as The Order, Order 322 or The Brotherhood of Death) is an American undergraduate senior society at Yale University in New Haven, Connecticut. Established in 1832, it is the oldest senior-class society at the university and is considered one of the &quot;Big Three&quot; and &quot;Ancient Eight&quot; at Yale University. Skull and Bones has attracted public attention for its prominent alumni and the conspiracy theories surrounding the society.</p></section>
+<section class="part"><h2>19th century</h2></section>
+<section class="part"><p>Skull and Bones was founded in December 1832 after a dispute among Yale debating societies Linonia, Brothers in Unity, and the Calliopean Society over that season&#x27;s Phi Beta Kappa awards. William Huntington Russell and Alphonso Taft co-founded &quot;The Order of the Skull and Bones&quot;. The first senior members included Russell, Taft, and thirteen other members.</p></section>
+<section class="part"><p>The first extended description of Skull and Bones, published in 1871 by Lyman Bagg in his book Four Years at Yale, noted that &quot;the mystery now attending its existence forms the one great enigma which college gossip never tires of discussing.&quot;</p></section>
+<section class="part"><p>In a 1974 book, Brooks Mather Kelley attributed the interest in Yale senior societies to the fact that underclassmen members of then freshman, sophomore, and junior class societies returned to campus the following years and could share information about society rituals, while graduating seniors were, with their knowledge of such, at least a step removed from campus life.</p></section>
+<section class="part"><p>Since its founding, Skull and Bones annually selects fifteen junior class members to join the society. Skull and Bones selects new members among students every spring as part of Yale University&#x27;s &quot;Tap Day&quot;, and has done so since 1879. It taps those it views as campus leaders and other notable figures for its membership.</p></section>
+<section class="part"><h2>20th century</h2></section>
+<section class="part"><p>In the 1960s, secret societies adapted in response to criticism for elitism and discrimination. Skull and Bones admitted its first black member in 1965, and the president of Yale&#x27;s gay student organization in 1975.</p></section>
+<section class="part"><p>Yale became coeducational in 1969, prompting some other secret societies such as St. Anthony Hall to transition to co-ed membership, yet Skull and Bones remained fully male until 1992. The Bones class of 1971&#x27;s attempt to tap women for membership was opposed by Bones alumni, who dubbed them the &quot;bad club&quot; and quashed their attempt. &quot;The issue&quot;, as it came to be called by Bonesmen, was debated for decades.</p></section>
+<section class="part"><p>The class of 1991 tapped seven female members for membership in the next year&#x27;s class, causing conflict with the alumni association. The trust changed the locks on the Tomb and the Bonesmen instead met in the Manuscript Society building. A mail-in vote by members decided 368–320 to permit women in the society, but a group of alumni led by William F. Buckley obtained a temporary restraining order to block the move, arguing that a formal change in bylaws was needed. Other alumni, such as John Kerry and R. Inslee Clark, Jr., spoke out in favor of admitting women. The dispute was highlighted on an editorial page of The New York Times. A second alumni vote, in October 1991, agreed to accept the Class of 1992, and the lawsuit was dropped.</p></section>
+<section class="part"><h2>21st century</h2></section>
+<section class="part"><p>In recent years, Skull and Bones, like other elite Yale institutions, &quot;utterly transformed&quot;, according to The Atlantic. The society tapped its first entirely non-white class in 2020. Few descendants of alumni get in, and progressive activism is an asset. The class of 2021 admitted no conservatives.</p></section>
+<section class="part"><p>Skull and Bones is of the &quot;Big Three,&quot; which includes Scroll and Key and Wolf&#x27;s Head, and the &quot;Ancient Eight&quot; which includes Book and Snake, Elihu, Berzelius, Mace and Chain, and St. Elmo’s.</p></section>
+<section class="part"><h2>Symbols and traditions</h2></section>
+<section class="part"><p>The society&#x27;s badge is gold and consists of a skull that is supported by crossed bones, with the number 322 on the lower jaw. Its members worshipped Eulogia, a fictional goddess of eloquence. Nicknames for Skull and Bones are The Order, Order 322, and The Brotherhood of Death. The society is known informally as &quot;Bones&quot; and members are known as &quot;Bonesmen&quot;, &quot;Members of The Order&quot; or &quot;Initiated to The Order&quot;.</p></section>
+<section class="part"><p>The number &quot;322&quot; appears in Skull and Bones&#x27; insignia and is widely reported to be significant as the year of Greek orator Demosthenes&#x27; death. A letter between early society members in Yale&#x27;s archives suggests that 322 is a reference to the year 322 BC and that members measure dates from this year instead of using anno Domini. In 322 BC, the Lamian War ended with the death of Demosthenes, and Athenians were made to dissolve their government and establish a plutocratic system in its stead, whereby only those possessing 2,000 drachmas or more could remain citizens. Documents in the Tomb have purportedly been found dated to Anno-Demostheni.</p></section>
+<section class="part"><p>One legend is that the number represents &quot;founded in &#x27;32, 2nd corps&quot;, referring to a first Corps in an unknown German university. Another possible reference of 322 is the Freemasonic Lodge of Virtue and Silence no. 322, in Suffolk, England, signaling a fraternal but unspoken sponsorship between the two &quot;secret society&quot; organizations, regarding which silence is considered virtuous. Lodge 322 was founded in 1811, 21 years before the creation of the Skull and Bones association in 1832.</p></section>
+<section class="part"><h2>Crooking</h2></section>
+<section class="part"><p>Skull and Bones has a reputation for stealing keepsakes from other Yale societies or campus buildings; society members reportedly call the practice &quot;crooking&quot; and strive to outdo each other&#x27;s &quot;crooks&quot;. The society has been accused of possessing the stolen skulls of Martin Van Buren, Geronimo, and Pancho Villa. In January 2010, Christie&#x27;s canceled a planned auction for a human skull with links to Skull and Bones.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Skull_and_Bones_Kingsley.jpg/250px-Skull_and_Bones_Kingsley.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The tomb before the addition of a second wing - Unknown authorUnknown author, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Skull_and_Bones_Kingsley.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Yale_Skull_and_Bones_facade_from_angle.JPG/250px-Yale_Skull_and_Bones_facade_from_angle.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A 2009 view of the tomb from across High Street - BoolaBoola2, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Yale_Skull_and_Bones_facade_from_angle.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Tomb</h2></section>
+<section class="part"><p>The Skull and Bones Hall, located at 64 High St. in New Haven, Connecticut, is otherwise known as the &quot;Tomb&quot;. The building was built in three phases: the first wing was built in 1856, the second wing in 1903, and Davis-designed Neo-Gothic towers were added to the rear garden in 1912. The front and side facades are of Portland brownstone in an Egypto-Doric style. The architect was possibly Alexander Jackson Davis or Henry Austin. Architectural historian Patrick Pinnell includes an in-depth discussion of the dispute over the identity of the original architect in his 1999 Yale campus history. Pinnell speculates that the re-use of the Davis towers in 1911 suggests Davis&#x27;s role in the original building and, conversely, Austin was responsible for the architecturally similar brownstone Egyptian Revival Grove Street Cemetery gates, built in 1845. Pinnell also discusses the Tomb&#x27;s aesthetic place in relation to its neighbors, including the Yale University Art Gallery.</p></section>
+<section class="part"><p>The 1912 tower additions created a small enclosed courtyard in the rear of the building, designed by member Evarts Tracy and Edgerton Swartwout of Tracy and Swartwout, New York. In the late 1990s, New Hampshire landscape architects Saucier and Flynn designed the wrought iron fence that surrounds a portion of the complex.</p></section>
+<section class="part"><h2>Deer Island</h2></section>
+<section class="part"><p>Skull and Bones members spend a week in the late summer getting to know one another at Deer Island. The society owns and manages Deer Island, an island retreat on the St. Lawrence River (44°21′33″N 75°54′34″W﻿ / ﻿44.359063°N 75.909345°W﻿ / 44.359063; -75.909345﻿ (Location of New Skull &amp; Bones Society Lodge on Deer Island)). Alexandra Robbins, author of a book on Yale secret societies, wrote:</p></section>
+<section class="part"><p>The forty-acre retreat is intended to allow Bonesmen to &quot;get together and rekindle old friendships.&quot; A century ago the island sported tennis courts and its softball fields were surrounded by rhubarb plants and gooseberry bushes. Catboats waited on the lake. Stewards catered elegant meals.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/William_Huntington_Russell_Yale_class_of_1833.jpg/250px-William_Huntington_Russell_Yale_class_of_1833.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>William Huntington Russell, namesake of the Russell Trust Association - Moulthrop, Phoenix Building, 298 Chapel Street, New Haven, Connecticut, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:William_Huntington_Russell_Yale_class_of_1833.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Russell Trust Association</h2></section>
+<section class="part"><p>The Russell Trust Association is the business name of Skull and Bones Society. It was incorporated in 1856 by William Huntington Russell as president and Daniel Coit Gilman as treasurer. The association is a 501c(3) and holds the society&#x27;s assets, including its endowment and property, and oversees property upkeep.</p></section>
+<section class="part"><p>According to its 2016 filing with the IRS, the Russell Trust Association, filing as RTA Incorporated, has assets of $3,906,458, including Deer Island and the Skull and Bones Hall. As of 2024, the organization had an endowment of $17 million.</p></section>
+<section class="part"><h2>Notable members</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Skull_and_Bones_Class_of_1920.jpg/250px-Skull_and_Bones_Class_of_1920.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Yearbook listing of Skull and Bones members for 1920, including Briton Hadden and Henry Luce, who co-founded Time magazine in 1923 - Yale Banner (reprinting list from Skull and Bones), Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Skull_and_Bones_Class_of_1920.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Skull and Bones&#x27; membership developed a reputation in association with the &quot;power elite&quot;. Regarding the qualifications for membership, Lanny Davis wrote in the 1968 Yale yearbook:</p></section>
+<section class="part"><p>If the society had a good year, this is what the &quot;ideal&quot; group will consist of: a football captain; a Chairman of the Yale Daily News; a conspicuous radical; a Whiffenpoof; a swimming captain; a notorious drunk with a 94 average; a film-maker; a political columnist; a religious group leader; a Chairman of the Lit; a foreigner; a ladies&#x27; man with two motorcycles; an ex-serviceman; a negro, if there are enough to go around; a guy nobody else in the group had heard of, ever.</p></section>
+<section class="part"><p>Like other Yale senior societies, Skull and Bones&#x27;s membership was almost exclusively limited to white Protestant men for much of its history. While Yale had exclusionary policies directed at particular ethnic and religious groups, the senior societies were even more exclusionary. While some Roman Catholics were able to join such groups, Jews were more often not. Some of these excluded groups eventually entered Skull and Bones using sports, through the society&#x27;s practice of tapping standout athletes. Star football players tapped for Skull and Bones included the first Jewish player (Al Hessberg, class of 1938) and African-American player (Levi Jackson, class of 1950), although Jackson declined the tap, instead electing to join Berzelius.</p></section>
+<section class="part"><p>Judith Ann Schiff, chief research archivist at the Yale University Library, has written: &quot;The names of its members weren&#x27;t kept secret‍—‌--that was an innovation of the 1970s--but its meetings and practices were.&quot; While resourceful researchers could assemble member data from these sources, in 1985, Charlotte Thomson Iserbyt provided author Antony C. Sutton with rosters and records that had belonged to her father, a member of the organization. Sutton held this membership information privately for over fifteen years, as he feared that the photocopied pages could somehow identify the member who leaked it. The information was reformatted as an appendix in the book Fleshing out Skull and Bones, a compilation published in 2003.</p></section>
+<section class="part"><p>Prominent alumni include three former U.S. presidents: William Howard Taft (a founder&#x27;s son), George H. W. Bush, and George W. Bush. In the 2004 presidential election, both the Democratic and Republican nominees were members of Skull and Bones. When asked what it meant that both he and George W. Bush were Bonesmen, former presidential candidate John Kerry said, &quot;Not much, because it&#x27;s a secret.&quot;</p></section>
+<section class="part"><p>Members are assigned nicknames. Examples include &quot;Long Devil&quot;, the tallest member, &quot;Boaz&quot;, a varsity football captain, and &quot;Sherrife&quot;, the prince of the future. Many of the chosen names are drawn from literature (e.g., &quot;Hamlet&quot;, &quot;Uncle Remus&quot;) religion, and myth. The banker Lewis Lapham passed on his nickname, &quot;Sancho Panza&quot;, to the political adviser Tex McCrary. Averell Harriman was &quot;Thor&quot;, Henry Luce was &quot;Baal&quot;, McGeorge Bundy was &quot;Odin&quot;, and George H. W. Bush was &quot;Magog&quot;.</p></section>
+<section class="part"><h2>Conspiracy theories</h2></section>
+<section class="part"><p>Skull and Bones is featured in books and movies which claim the society plays a role in a global conspiracy for world control. There have been rumors that Skull and Bones is a branch of the Illuminati or that Skull and Bones controls the CIA.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>الجمجمة والعظام (المعروفة أيضًا باسم The Order، Order 322 أو The Brotherhood of Death) هي جمعية أمريكية لكبار السن في جامعة ييل في نيو هيفن، كونيتيكت. تأسست عام 1832، وهي أقدم مجتمع للطبقة العليا في الجامعة وتعتبر واحدة من "الثلاثة الكبار" و"الثمانية القديمة" في جامعة ييل. لقد جذبت Skull and Bones انتباه الجمهور لخريجيها البارزين ونظريات المؤامرة المحيطة بالمجتمع.</p></section>
+<section class="part"><h2>القرن التاسع عشر</h2></section>
+<section class="part"><p>تأسست منظمة Skull and Bones في ديسمبر عام 1832 بعد خلاف بين جمعيات المناظرة بجامعة ييل مثل Linonia وBrothers in Unity وجمعية Calliopean حول جوائز Phi Beta Kappa لذلك الموسم. شارك ويليام هنتنغتون راسل وألفونسو تافت في تأسيس "نظام الجمجمة والعظام". كان من بين الأعضاء الكبار الأوائل راسل وتافت وثلاثة عشر عضوًا آخر.</p></section>
+<section class="part"><p>أول وصف موسع للجمجمة والعظام، نشره ليمان باج عام 1871 في كتابه أربع سنوات في جامعة ييل، أشار إلى أن "الغموض الذي يكتنف وجودها الآن يشكل اللغز العظيم الوحيد الذي لا تتعب القيل والقال في الكلية من مناقشته".</p></section>
+<section class="part"><p>في كتاب صدر عام 1974، عزا بروكس ماثر كيلي الاهتمام بالجمعيات العليا في جامعة ييل إلى حقيقة أن أعضاء الطبقة الدنيا من طلاب السنة الأولى والثانية والطبقة المبتدئة عادوا إلى الحرم الجامعي في السنوات التالية ويمكنهم مشاركة المعلومات حول طقوس المجتمع، في حين أن كبار السن المتخرجين، بمعرفتهم بذلك، كانوا على الأقل على بعد خطوة من الحياة في الحرم الجامعي.</p></section>
+<section class="part"><p>منذ تأسيسها، تختار منظمة Skull and Bones سنويًا خمسة عشر عضوًا من الصف المبتدئ للانضمام إلى الجمعية. تقوم منظمة Skull and Bones باختيار أعضاء جدد من بين الطلاب كل ربيع كجزء من "Tap Day" بجامعة ييل، وقد قامت بذلك منذ عام 1879. وهي تختار من تعتبرهم قادة الحرم الجامعي وغيرهم من الشخصيات البارزة لعضويتها.</p></section>
+<section class="part"><h2>القرن العشرين</h2></section>
+<section class="part"><p>في ستينيات القرن العشرين، تكيفت الجمعيات السرية مع انتقادات النخبوية والتمييز. اعترفت منظمة Skull and Bones بأول عضو أسود في عام 1965، ورئيس منظمة الطلاب المثليين في جامعة ييل في عام 1975.</p></section>
+<section class="part"><p>أصبحت جامعة ييل جامعة مختلطة في عام 1969، مما دفع بعض الجمعيات السرية الأخرى مثل سانت أنتوني هول إلى الانتقال إلى العضوية المختلطة، ومع ذلك ظلت جمعية الجمجمة والعظام ذكورًا بالكامل حتى عام 1992. وقد عارض خريجو جامعة بونز محاولة فصل بونز في عام 1971 لاستقطاب النساء للعضوية، وأطلقوا عليهم اسم "النادي السيئ" وأبطلوا محاولتهم. "القضية"، كما أطلق عليها بونسمن، ظلت محل نقاش لعقود من الزمن.</p></section>
+<section class="part"><p>قام دفعة عام 1991 باختيار سبع عضوات لعضوية دفعة العام التالي، مما تسبب في صراع مع رابطة الخريجين. قامت الأمانة بتغيير أقفال القبر واجتمع رجال العظام بدلاً من ذلك في مبنى جمعية المخطوطات. قرر الأعضاء عبر البريد بأغلبية 368 صوتًا مقابل 320 السماح للنساء بالتواجد في المجتمع، لكن مجموعة من الخريجين بقيادة ويليام إف باكلي حصلوا على أمر تقييدي مؤقت لمنع هذه الخطوة، بحجة أن هناك حاجة إلى تغيير رسمي في اللوائح الداخلية. خريجون آخرون، مثل جون كيري و ر. إنسلي كلارك الابن، تحدثوا لصالح قبول النساء. تم تسليط الضوء على النزاع في صفحة افتتاحية لصحيفة نيويورك تايمز. وافق تصويت الخريجين الثاني، في أكتوبر 1991، على قبول دفعة 1992، وتم إسقاط الدعوى.</p></section>
+<section class="part"><h2>القرن الحادي والعشرين</h2></section>
+<section class="part"><p>في السنوات الأخيرة، "تحولت كلية الجمجمة والعظام تمامًا"، مثل مؤسسات النخبة الأخرى في جامعة ييل، وفقًا لما ذكرته مجلة The Atlantic. استغل المجتمع أول صف دراسي لغير البيض بالكامل في عام 2020. ولم ينضم إليه سوى عدد قليل من أحفاد الخريجين، ويعتبر النشاط التقدمي أحد الأصول. دفعة 2021 لم تقبل أي محافظين.</p></section>
+<section class="part"><p>الجمجمة والعظام هي من "الثلاثة الكبار"، والتي تشمل التمرير والمفتاح ورأس الذئب، و"الثمانية القديمة" التي تشمل الكتاب والثعبان، وإليهو، وبيرزيليوس، والصولجان والسلسلة، وسانت إلمو.</p></section>
+<section class="part"><h2>الرموز والتقاليد</h2></section>
+<section class="part"><p>وشارة الجمعية ذهبية وتتكون من جمجمة مدعمة بعظام متقاطعة، ويوجد على الفك السفلي الرقم 322. كان أعضاؤها يعبدون يولوجيا، وهي إلهة البلاغة الخيالية. الألقاب للجمجمة والعظام هي النظام، الأمر 322، وأخوية الموت. يُعرف المجتمع بشكل غير رسمي باسم "العظام" ويُعرف أعضاؤه باسم "رجال العظام" أو "أعضاء النظام" أو "المبادرون إلى النظام".</p></section>
+<section class="part"><p>يظهر الرقم "322" في شارة الجمجمة والعظام ويُقال على نطاق واسع أنه مهم باعتباره عام وفاة الخطيب اليوناني ديموسثينيس. تشير رسالة بين أعضاء المجتمع الأوائل في أرشيفات جامعة ييل إلى أن 322 هي إشارة إلى عام 322 قبل الميلاد وأن الأعضاء يقيسون التواريخ من هذا العام بدلاً من استخدام سنة دوميني. في عام 322 قبل الميلاد، انتهت حرب لاميان بوفاة ديموسثينيس، وأُجبر الأثينيون على حل حكومتهم وإقامة نظام بلوتوقراطي بدلاً منها، حيث يمكن فقط لأولئك الذين يمتلكون 2000 دراخما أو أكثر أن يظلوا مواطنين. يُزعم أنه تم العثور على وثائق في المقبرة تعود إلى Anno-Demostheni.</p></section>
+<section class="part"><p>إحدى الأساطير هي أن الرقم يمثل "الفيلق الثاني الذي تأسس عام 32"، في إشارة إلى الفيلق الأول في جامعة ألمانية غير معروفة. مرجع آخر محتمل للرقم 322 هو محفل الفضيلة والصمت رقم 322. 322، في سوفولك، إنجلترا، مما يشير إلى رعاية أخوية ولكن غير معلنة بين منظمتي "الجمعية السرية"، والتي يعتبر الصمت بشأنها عملاً فاضلاً. تأسس لودج 322 في عام 1811، أي قبل 21 عامًا من إنشاء جمعية الجمجمة والعظام في عام 1832.</p></section>
+<section class="part"><h2>ملتوية</h2></section>
+<section class="part"><p>تشتهر Skull and Bones بسرقة التذكارات من مجتمعات جامعة ييل الأخرى أو مباني الحرم الجامعي. وبحسب ما ورد يطلق أعضاء المجتمع على هذه الممارسة اسم "الاحتيال" ويسعون جاهدين للتغلب على "المحتالين" لبعضهم البعض. تم اتهام الجمعية بحيازة الجماجم المسروقة لمارتن فان بورين وجيرونيمو وبانشو فيلا. في يناير 2010، ألغت كريستيز مزادًا مخططًا له لجمجمة بشرية لها روابط لجمجمة وعظام.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Skull_and_Bones_Kingsley.jpg/250px-Skull_and_Bones_Kingsley.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The tomb before the addition of a second wing - Unknown authorUnknown author, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Skull_and_Bones_Kingsley.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Yale_Skull_and_Bones_facade_from_angle.JPG/250px-Yale_Skull_and_Bones_facade_from_angle.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A 2009 view of the tomb from across High Street - BoolaBoola2, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Yale_Skull_and_Bones_facade_from_angle.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>قبر</h2></section>
+<section class="part"><p>تُعرف قاعة الجمجمة والعظام، الواقعة في 64 هاي ستريت في نيو هيفن بولاية كونيتيكت، باسم "المقبرة". تم بناء المبنى على ثلاث مراحل: تم بناء الجناح الأول في عام 1856، والجناح الثاني في عام 1903، وأضيفت الأبراج القوطية الجديدة المصممة من قبل ديفيس إلى الحديقة الخلفية في عام 1912. الواجهات الأمامية والجانبية من الحجر البني البورتلاندي على الطراز المصري الدوري. ربما كان المهندس المعماري ألكسندر جاكسون ديفيس أو هنري أوستن. يتضمن المؤرخ المعماري باتريك بينيل مناقشة متعمقة للنزاع حول هوية المهندس المعماري الأصلي في تاريخ الحرم الجامعي بجامعة ييل عام 1999. يتوقع بينيل أن إعادة استخدام أبراج ديفيس في عام 1911 يشير إلى دور ديفيس في المبنى الأصلي، وعلى العكس من ذلك، كان أوستن مسؤولاً عن بوابات مقبرة شارع جروف ستريت المشابهة معمارياً من الحجر البني، والتي بنيت في عام 1845. يناقش بينيل أيضًا المكان الجمالي للمقبرة فيما يتعلق بجيرانها، بما في ذلك معرض الفنون بجامعة ييل.</p></section>
+<section class="part"><p>أدت إضافات البرج عام 1912 إلى إنشاء ساحة فناء صغيرة مغلقة في الجزء الخلفي من المبنى، صممها العضوان إيفارتس تريسي وإدجيرتون سوارتووت من تريسي وسوارتووت، نيويورك. في أواخر التسعينيات، صمم مهندسو المناظر الطبيعية في نيو هامبشاير سوسير وفلين سياجًا من الحديد المطاوع الذي يحيط بجزء من المجمع.</p></section>
+<section class="part"><h2>جزيرة الغزلان</h2></section>
+<section class="part"><p>يقضي أعضاء Skull and Bones أسبوعًا في أواخر الصيف للتعرف على بعضهم البعض في Deer Island. تمتلك الجمعية وتدير جزيرة دير، وهي منتجع جزيرة على نهر سانت لورانس (44°21′33″N 75°54′34″W﻿ / ﻿44.359063°N 75.909345°W﻿ / 44.359063; -75.909345﻿ (موقع New Skull &amp; Bones Society Lodge في جزيرة دير)). كتبت ألكسندرا روبنز، مؤلفة كتاب عن الجمعيات السرية في جامعة ييل:</p></section>
+<section class="part"><p>يهدف المنتجع الذي تبلغ مساحته أربعين فدانًا إلى السماح لـ Bonesmen "بالالتقاء وإحياء الصداقات القديمة". قبل قرن من الزمان، كانت ملاعب التنس الرياضية في الجزيرة، وكانت ملاعب الكرة اللينة بها محاطة بنباتات الراوند وشجيرات عنب الثعلب. انتظرت الزوارق على البحيرة. قدم المضيفون وجبات أنيقة.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/William_Huntington_Russell_Yale_class_of_1833.jpg/250px-William_Huntington_Russell_Yale_class_of_1833.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>William Huntington Russell, namesake of the Russell Trust Association - Moulthrop, Phoenix Building, 298 Chapel Street, New Haven, Connecticut, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:William_Huntington_Russell_Yale_class_of_1833.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>جمعية راسل ترست</h2></section>
+<section class="part"><p>جمعية راسل تراست هي الاسم التجاري لجمعية الجمجمة والعظام. تم تأسيسها في عام 1856 على يد ويليام هنتنغتون راسل كرئيس ودانييل كويت جيلمان كأمين صندوق. الجمعية هي 501 ج (3) وتمتلك أصول الجمعية، بما في ذلك الأوقاف والممتلكات، وتشرف على صيانة الممتلكات.</p></section>
+<section class="part"><p>وفقًا لإيداعها لعام 2016 لدى مصلحة الضرائب الأمريكية، فإن جمعية Russell Trust Association، المسجلة باسم RTA Incorporated، لديها أصول بقيمة 3,906,458 دولارًا أمريكيًا، بما في ذلك Deer Island وقاعة Skull and Bones Hall. اعتبارًا من عام 2024، كان لدى المنظمة وقف قدره 17 مليون دولار.</p></section>
+<section class="part"><h2>أعضاء بارزون</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Skull_and_Bones_Class_of_1920.jpg/250px-Skull_and_Bones_Class_of_1920.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Yearbook listing of Skull and Bones members for 1920, including Briton Hadden and Henry Luce, who co-founded Time magazine in 1923 - Yale Banner (reprinting list from Skull and Bones), Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Skull_and_Bones_Class_of_1920.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>اكتسبت عضوية Skull and Bones سمعة طيبة بالتعاون مع "نخبة السلطة". فيما يتعلق بمؤهلات العضوية، كتب لاني ديفيس في الكتاب السنوي لجامعة ييل لعام 1968:</p></section>
+<section class="part"><p>إذا كان للمجتمع سنة جيدة، فهذه هي المجموعة "المثالية" التي ستتكون من: كابتن كرة قدم؛ رئيس مجلس إدارة ييل ديلي نيوز؛ جذري واضح. Whiffenpoof؛ كابتن السباحة؛ سكير سيء السمعة بمعدل 94 ؛ صانع أفلام؛ كاتب عمود سياسي. زعيم مجموعة دينية؛ رئيس اللجنة المضاءة؛ أجنبي؛ رجل سيدات يحمل دراجتين ناريتين؛ جندي سابق؛ زنجي، إذا كان هناك ما يكفي للتجول؛ رجل لم يسمع عنه أحد في المجموعة على الإطلاق.</p></section>
+<section class="part"><p>مثل الجمعيات العليا الأخرى في جامعة ييل، كانت عضوية جمعية الجمجمة والعظام مقتصرة بشكل حصري تقريبًا على الرجال البروتستانت البيض خلال معظم تاريخها. في حين أن جامعة ييل كانت لديها سياسات إقصائية موجهة إلى مجموعات عرقية ودينية معينة، فإن المجتمعات العليا كانت أكثر إقصائية. وبينما كان بعض الروم الكاثوليك قادرين على الانضمام إلى مثل هذه الجماعات، لم يكن اليهود قادرين على ذلك في أغلب الأحيان. دخلت بعض هذه المجموعات المستبعدة في نهاية المطاف إلى منظمة جمجمة وعظام باستخدام الرياضة، من خلال ممارسة المجتمع المتمثلة في استغلال الرياضيين البارزين. كان من بين نجوم كرة القدم الذين تم اختيارهم لـ Skull and Bones أول لاعب يهودي (آل هيسبيرج، دفعة 1938) ولاعب أمريكي من أصل أفريقي (ليفي جاكسون، دفعة 1950)، على الرغم من أن جاكسون رفض النقر، وبدلاً من ذلك اختار الانضمام إلى بيرسيليوس.</p></section>
+<section class="part"><p>كتبت جوديث آن شيف، كبيرة أمناء أرشيف الأبحاث في مكتبة جامعة ييل: "لم تكن أسماء أعضائها سرية‍—‌-- كان ذلك ابتكارًا في السبعينيات - لكن اجتماعاتها وممارساتها كانت كذلك." وبينما تمكن الباحثون ذوو الحيلة من جمع بيانات الأعضاء من هذه المصادر، في عام 1985، زودت شارلوت طومسون إيزربيت المؤلف أنتوني سي. ساتون بقوائم وسجلات كانت مملوكة لوالدها، وهو عضو في المنظمة. احتفظ ساتون بمعلومات العضوية هذه بشكل خاص لأكثر من خمسة عشر عامًا، لأنه كان يخشى أن تتمكن الصفحات المصورة بطريقة أو بأخرى من التعرف على العضو الذي سربها. تمت إعادة تنسيق المعلومات كملحق في كتاب Fleshing out Skull and Bones، وهو تجميع تم نشره في عام 2003.</p></section>
+<section class="part"><p>من بين الخريجين البارزين ثلاثة رؤساء أمريكيين سابقين: ويليام هوارد تافت (ابن المؤسس)، وجورج بوش الأب، وجورج دبليو بوش. في الانتخابات الرئاسية عام 2004، كان كل من المرشحين الديمقراطيين والجمهوريين أعضاء في منظمة الجمجمة والعظام. وعندما سُئل عما يعنيه أن يكون هو وجورج دبليو بوش من رجال العظام، قال المرشح الرئاسي السابق جون كيري: "ليس كثيرًا، لأنه سر".</p></section>
+<section class="part"><p>يتم تعيين ألقاب للأعضاء. ومن الأمثلة على ذلك "الشيطان الطويل"، أطول عضو، و"بوعز"، قائد كرة القدم في الجامعة، و"شريف"، أمير المستقبل. العديد من الأسماء المختارة مستمدة من الأدب (على سبيل المثال، "هاملت"، "العم ريموس") والدين والأسطورة. قام المصرفي لويس لافام بتمرير لقبه "سانشو بانزا" إلى المستشار السياسي تكس ماكراري. أفريل هاريمان كان "ثور"، وهنري لوس كان "بعل"، وماكجورج بوندي كان "أودين"، وجورج بوش الأب كان "مأجوج".</p></section>
+<section class="part"><h2>نظريات المؤامرة</h2></section>
+<section class="part"><p>ظهرت لعبة Skull and Bones في الكتب والأفلام التي تدعي أن المجتمع يلعب دورًا في مؤامرة عالمية للسيطرة على العالم. كانت هناك شائعات بأن الجمجمة والعظام هي فرع من المتنورين أو أن الجمجمة والعظام تسيطر على وكالة المخابرات المركزية.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="knights-templar">Knights Templar</a></div></div></div>
+
+<div class="rate" data-k="skull-and-bones" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Skull_and_Bones" target="_blank" rel="noopener">Wikipedia &mdash; Skull and Bones</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Unknown authorUnknown author, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Skull_and_Bones" target="_blank" rel="noopener">ويكيبيديا &mdash; Skull and Bones</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Unknown authorUnknown author, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

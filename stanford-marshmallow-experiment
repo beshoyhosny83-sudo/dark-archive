@@ -1,0 +1,291 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Stanford marshmallow experiment" data-title-ar="تجربة مارشميلو ستانفورد"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stanford marshmallow experiment &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/stanford-marshmallow-experiment"><meta property="og:url" content="https://strange-history.pages.dev/stanford-marshmallow-experiment"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Stanford marshmallow experiment"><meta property="og:description" content="The studies involved offering child participants a smaller, immediate reward, or a larger (or more preferred) reward if they waited for a period of time.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/0/0c/Marshmallows.JPG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Strange experiments" data-ar="تجارب غريبة">Strange experiments</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Marshmallows.JPG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Strange experiments" data-ar="تجارب غريبة">Strange experiments</div><h1 data-en="Stanford marshmallow experiment" data-ar="تجربة مارشميلو ستانفورد">Stanford marshmallow experiment</h1>
+<p class="hook" data-en="The Stanford marshmallow experiment is a series of studies on delayed gratification led by psychologist Walter Mischel and collaborators at Stanford University starting in the late 1960s." data-ar="تجربة ستانفورد لغدشوملو هي سلسلة من الدراسات عن التشبع المتأخر بقيادة عالم النفس والتر ميشل والمتعاونين في جامعة ستانفورد ابتداء من أواخر الستينات.">The Stanford marshmallow experiment is a series of studies on delayed gratification led by psychologist Walter Mischel and collaborators at Stanford University starting in the late 1960s.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>12 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,763 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Stanford marshmallow experiment is a series of studies on delayed gratification led by psychologist Walter Mischel and collaborators at Stanford University starting in the late 1960s. The studies involved offering child participants a smaller, immediate reward, or a larger (or more preferred) reward if they waited for a period of time. Marshmallows were first introduced as a reward in the 1972 study by Mischel, Ebbe B. Ebbesen, and Antonette Raskoff Zeiss. Prior to that, Mischel and Ebbesen had run a 1970 delay-of-gratification study using animal cookies and pretzel sticks. Although alternative treats continued to be offered, the popular name focusing on marshmallows quickly stuck.</p></section>
+<section class="part"><p>In follow-up studies, the researchers found that children who were able to wait longer for the preferred rewards tended to have better life outcomes, as measured by SAT scores, educational attainment, body mass index (BMI), and other life measures.</p></section>
+<section class="part"><p>A replication attempt with a sample from a more diverse population that was over 10 times larger than the original study showed only half the effect of the original study. The replication suggested that economic background, rather than willpower, explained the other half. The predictive power of the marshmallow test was challenged in a 2020 study. Work done in 2018 and 2024 found that the marshmallow test &quot;does not reliably predict adult functioning&quot;.</p></section>
+<section class="part"><h2>Original Stanford experiment</h2></section>
+<section class="part"><p>The first experiment in delayed gratification was conducted by Walter Mischel and Ebbe B. Ebbesen at Stanford University in 1970. The purpose of the study was to understand when the control of delayed gratification, the ability to wait to obtain something that one wants, develops in children. Most of the research conducted during that time was done with delayed rewards in areas such as time perspective and the delay of rewards, resistance to temptation, and psychological disturbances. Not many studies had been conducted in the area of human social behavior. The authors hypothesized that an increased salience of a reward would in turn increase the amount of time children would be able to delay gratification (or wait). Since the rewards were presented in front of them, children were reminded of why they were waiting. The attention on the reward (that was right in front of them) was supposed to make them wait longer (for the larger reward).</p></section>
+<section class="part"><p>The children were led into a room, empty of distractions, where a treat of their choice (either two animal cookies or five pretzel sticks) were placed on a table. The researchers let the children know they could eat the treat, but if they waited 15 minutes without giving in to the temptation, they would be rewarded with a second treat. Mischel and Ebbesen observed, &quot;(some children) covered their eyes with their hands, rested their heads on their arms, and found other similar techniques for averting their eyes from the reward objects. Many seemed to try to reduce the frustration of delay of reward by generating their own diversions: they talked to themselves, sang, invented games with their hands and feet, and even tried to fall asleep while waiting – as one successfully did.&quot;</p></section>
+<section class="part"><h2>Participants</h2></section>
+<section class="part"><p>32 children were enrolled as participants in this experiment, including 16 boys and 16 girls. The participants attended the Bing Nursery School of Stanford University. The children ranged in age from three years and six months, to five years and eight months. The median age was four years and six months. Three subjects were disqualified from the experiment because they were unable to understand the instructions and choices given by the experimenters.</p></section>
+<section class="part"><h2>Detailed procedure</h2></section>
+<section class="part"><p>The procedures were conducted by two experimenters. There was an opaque cake tin presented on a table in the experimental room. Under the cake tin, there were five pretzels and two animal cookies. There were two chairs in front of the table; on one chair was an empty cardboard box. Near the chair with the empty cardboard box, there were four battery operated toys on the floor. The experimenter pointed out the four toys before the child could play with the toys. The experimenter asked the child to sit in the chair and then demonstrated each toy briefly, and in a friendly manner said they would play with the toys later on. Then the experimenter placed each toy in the cardboard box and out of sight of the child. The experimenter explained to the child that he needed to leave the room, and if the child ate the pretzel, the experimenter would return to the room. These instructions were repeated until the child seemed to understand them completely. The experimenter left the room and waited for the child to eat the pretzel – they repeated this procedure four times. The experimenter returned to the experimental room and opened the cake tin to reveal two sets of rewards (in the form of edibles): five pretzels and two animal crackers. The experimenter asked the child which of the two they preferred. Once the child chose, the experimenter explained that the child could either continue to wait for the more preferred reward until the experimenter returned, or the child could stop waiting by bringing back the experimenter. If the child stopped waiting then the child would receive the less preferred reward and forgo the more preferred one. Depending on the condition and the child&#x27;s choice of preferred reward, the experimenter picked up the cake tin and along with it either nothing, one of the rewards, or both. The experimenter returned either as soon as the child signaled him to do so or after 15 minutes.</p></section>
+<section class="part"><h2>Results</h2></section>
+<section class="part"><p>The results indicated the exact opposite of what was originally predicted. Instead of the rewards serving as a cue to attend to possible delayed rewards, the rewards themselves served to increase the children&#x27;s frustration and ultimately decreased the delay of gratification. The results seemed to indicate that not thinking about a reward enhances the ability to delay gratification, rather than focusing attention on the future reward.</p></section>
+<section class="part"><h2>Purpose</h2></section>
+<section class="part"><p>The following study, conducted by Mischel, Ebbesen, and Zeiss (1972), is generally recognized as the Stanford marshmallow experiment due to its use of marshmallows as a preferred reward item. Building on information obtained in previous research regarding self-control, Mischel et al hypothesized that any activity that distracts a participant from the reward they are anticipating will increase the time of delay gratification. It was expected that overt activities, internal cognitions, and fantasies would help in this self-distraction. Through such distraction it was also hypothesized that the subject would be able to take the frustrative nature of the situation and convert it into one psychologically less aversive. To test their expectations, the researchers contrived three settings under which to test participants; an overt activity, a covert activity, or no activity at all. They predicted that under the overt and covert activities that delay of gratification should increase, while under the no activity setting it would decrease. To assess the children&#x27;s ability to understand the instructions they were given, the experiment asked them three comprehension questions; &quot;Can you tell me, which do you get to eat if you wait for me to come back by myself?&quot;, &quot;But if you want to, how can you make me come back?&quot;, and &quot;If you ring the bell and bring me back, then which do you get?&quot; Three distinct experiments were conducted under multiple differing conditions.</p></section>
+<section class="part"><h2>Experiment 1</h2></section>
+<section class="part"><p>The participants consisted of 50 children (25 boys and 25 girls) from the Bing Nursery School at Stanford University. They ranged in age from 3 years 6 months to 5 years 6 months. The median age was 4 years 6 months. Six subjects were eliminated because they failed to comprehend the instructions given by the experimenters. Whitney Tilson, later a hedge fund manager, philanthropist, author, and Democratic political activist, was a participant in the study.</p></section>
+<section class="part"><p>The procedures were conducted by one male and one female experimenter. During the test conditions the male experimenter conducted his session with 3 male and 2 female participants, while the female experimenter conducted her session with 3 female and 2 male participants. The small room where the tests were conducted contained a table equipped with a barrier between the experimenter and the child. On the table, behind the small barrier, was a slinky toy along with an opaque cake tin that held a small marshmallow and pretzel stick. Next to the table equipped with the barrier there was another table that contained a box of battery- and hand-operated toys, which were visible to the child. Against one wall of the small room there was a chair, another table, and a desk bell. In experiment 1, the children were tested under the conditions of (1) waiting for delayed reward with an external distractor (toy), (2) waiting for delayed reward with an internal distractor (ideation), (3) waiting for a delayed reward (no distractor), (4) external distractor (toy) without delay-of-reward waiting contingency, and (5) internal distractor (ideation) without delay of reward contingency.</p></section>
+<section class="part"><h2>Experiment 2</h2></section>
+<section class="part"><p>The participants consisted of 32 children from the Bing Nursery School of Stanford University. They ranged in age from 3 years 9 months to 5 years 3 months. The mean age was 4 years and 9 months. Six of the subjects were eliminated from the study because they failed to comprehend the instructions or because they ate one of the reward objects while waiting for the experimenter.</p></section>
+<section class="part"><p>Experiment 2 focused on how the substantive content of cognitions can affect subsequent delay behavior. The conditions in Experiment 2 were the same as in Experiment 1, with the exception that after the three comprehension questions were asked of the children the experimenter suggested ideas to think about while they were waiting. These suggestions are referred to as &quot;think food rewards&quot; instructions in the study. They were intended to induce in the subject various types of ideation during the delay-of-gratification period.</p></section>
+<section class="part"><h2>Experiment 3</h2></section>
+<section class="part"><p>The participants consisted of 16 children (11 boys and 5 girls). They ranged in age from 3 years 5 months to 5 years 6 months. The mean age was 4 years 6 months.</p></section>
+<section class="part"><p>In experiment 3 all of the conditions and procedures were the same as in experiment 1 and experiment 2, except that the reward items were not visible to the children while they waited. In the previous experiments both of the reward objects were directly available to the children while they waited in the delay period. To achieve this change in condition the children were told that the food items needed to be kept fresh. The marshmallow and pretzel stick were then placed under the opaque cake tin and put under the table out of sight of the child. In this experiment the same &quot;think food rewards&quot; were given to the children as in experiment 2.</p></section>
+<section class="part"><h2>Overall results</h2></section>
+<section class="part"><p>The three separate experiments demonstrate a number of significant findings. The effective delay of gratification depends heavily on the cognitive avoidance or suppression of the reward objects while waiting for them to be delivered. Additionally, when the children thought about the absent rewards, it was just as difficult to delay gratification as when the reward items were directly in front of them. Conversely, when the children in the experiment waited for the reward and it was not visibly present, they were able to wait longer and attain the preferred reward. The Stanford marshmallow experiment is important because it demonstrated that effective delay is not achieved by merely thinking about something other than what we want, but rather, it depends on suppressive and avoidance mechanisms that reduce frustration. The frustration of waiting for a desired reward is demonstrated by the authors when describing the behavior of the children. &quot;They made up quiet songs. hid their head in their arms, pounded the floor with their feet, fiddled playfully and teasingly with the signal bell, verbalized the contingency. prayed to the ceiling, and so on. In one dramatically effective self-distraction technique, after obviously experiencing much agitation, a little girl rested her head, sat limply, relaxed herself, and proceeded to fall sound asleep.&quot;</p></section>
+<section class="part"><h2>Follow-up studies</h2></section>
+<section class="part"><p>In follow-up studies, Mischel found unexpected correlations between the results of the marshmallow experiment and the success of the children many years later. In 1988, the first follow-up study showed that &quot;preschool children who delayed gratification longer in the self-imposed delay paradigm, were described more than 10 years later by their parents as adolescents who were significantly more competent.&quot; In 1990, a second follow-up study showed that the ability to delay gratification also correlated with higher SAT scores. A 2006 paper to which Mischel contributed reports a similar experiment, this time relating ability to delay in order to receive a cookie (at age 4) and reaction time on a go/no go task.</p></section>
+<section class="part"><p>A 2011 brain imaging study of a sample from the original Stanford participants when they reached mid-life showed key differences between those with high delay times and those with low delay times in two areas: the prefrontal cortex (more active in high delayers) and the ventral striatum, (more active in low delayers) when they were trying to control their responses to alluring temptations. A 2012 study at the University of Rochester (with a smaller N= 28) altered the experiment by dividing children into two groups: one group was given a broken promise before the marshmallow test was conducted (the unreliable tester group), and the second group had a fulfilled promise before their marshmallow test (the reliable tester group). The reliable tester group waited up to four times longer (12 min) than the unreliable tester group for the second marshmallow to appear. The authors argue that this calls into question the original interpretation of self-control as the critical factor in children&#x27;s performance, since self-control should predict ability to wait, not strategic waiting when it makes sense. Prior to the marshmallow experiment at Stanford, Walter Mischel had shown that the child&#x27;s belief that the promised delayed rewards would actually be delivered is an important determinant of the choice to delay, but his later experiments did not take this factor into account or control for individual variation in beliefs about reliability when reporting correlations with life successes.</p></section>
+<section class="part"><p>In the studies Mischel and his colleagues conducted at Stanford University, in order to establish trust that the experimenter would return, at the beginning of the &quot;marshmallow test&quot; children first engaged in a game in which they summoned the experimenter back by ringing a bell; the actual waiting portion of the experiment did not start until after the children clearly understood that the experimenter would keep the promise. Participants of the original studies at the Bing School at Stanford University appeared to have no doubt that they would receive a reward after waiting and chose to wait for the more desirable reward. However, Mischel&#x27;s earlier studies showed there are many other situations in which children cannot be certain that they would receive the delayed outcome. In such situations, waiting for delayed rewards may not be an adaptive response. Watts, Duncan, and Quan&#x27;s 2018 conceptual replication yielded mostly statistically insignificant correlations with behavioral problems but a significant correlation with achievement tests at age 15. These effects were lower than in the original experiment and reduced further when controlling for early cognitive ability and behavior, family background, and home environment.</p></section>
+<section class="part"><p>A 2020 study at University of California showed that &quot;reputation management&quot; plays a significant role in the experiment—children would wait for nearly twice as long when told that their teacher would know how long they waited for. In findings presented in the journal Proceedings of the Royal Society B in 2021, Marine Biological Laboratory, researchers described cuttlefish (Sepia officinalis) that were able to pass an adapted version of the marshmallow test. Cephalopods engage in &quot;future-oriented foraging&quot; and the nine-month-old cuttlefish in the experiments were able to tolerate delays of 50 to 130 seconds, comparable to the performances of chimpanzees and crows. Individuals that had better self-control also demonstrated greater cognition in learning tests. A 2022 paper published in Psychological Science found that cultural differences can affect the marshmallow test. The study assessed Japanese and American children, with each child given a marshmallow or a wrapped gift with a delay before they could obtain a second. Results showed the Japanese group waited longer for another marshmallow, while the American group excelled on wrapped gifts. The authors argued this was due to how cultures contrast. In Japan, people gift more often around the year without a wait versus in the United States where people hold back opening presents on specific occasions like in birthdays. Additionally, parents of the Japanese participants reported having their children wait longer for meals compared to their American counterparts. A 2024 study extended the approach of Watts et al and found that &quot;Marshmallow Test performance does not reliably predict adult outcomes.&quot;</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>تجربة ستانفورد لغدشوملو هي سلسلة من الدراسات عن التشبع المتأخر بقيادة عالم النفس والتر ميشل والمتعاونين في جامعة ستانفورد ابتداء من أواخر الستينات. شملت الدراسات منح الطفل المشارك مكافأة اصغر، فورية، او مكافأة اكبر ( او افضل ) اذا انتظروا فترة من الوقت. وقد أُدخلت هذه الملاّح للمرة الاولى كمكافأة في دراسة مارسِل، ايبي ب، سنة ١٩٧٢. (إيبسن) و (أنتريت راسكوف زيس) وقبل ذلك، كان ميشل وايبسن قد أجرىا دراسة عن تأخير عملية التأجيل في عام 1970 باستخدام الكعك الحيواني والعصي. ورغم استمرار تقديم العلاجات البديلة، يُلصق الاسم الشعبي الذي يركز على حلويات الخطمي بسرعة.</p></section>
+<section class="part"><p>وفي دراسات المتابعة، وجد الباحثون أن الأطفال الذين يستطيعون الانتظار لفترة أطول للحصول على المكافآت المفضلة يميلون إلى تحقيق نتائج حياة أفضل، مقيسة بالدرجات في الدراسات الثانوية، والتحصيل التعليمي، والرقم القياسي لكتلة الجسم، وغير ذلك من مقاييس الحياة.</p></section>
+<section class="part"><p>ولم تظهر محاولة تكرار عينة من مجموعة سكانية أكثر تنوعاً تزيد عن 10 أضعاف من الدراسة الأصلية سوى نصف أثر الدراسة الأصلية. وأشار تكرار ذلك إلى أن الخلفية الاقتصادية، لا الإرادة، هي التي تفسر النصف الآخر. وقد تم الطعن في القوة التنبؤية لاختبار الخطمي في دراسة أجريت عام 2020. العمل الذي تم في 2018 و 2024 وجد أن اختبار الخطمي &quot;لا يتنبأ بشكل موثوق به تشغيل البالغين&quot;.</p></section>
+<section class="part"><h2>تجربة الأصل الأصلي</h2></section>
+<section class="part"><p>وقد أجرى أول تجربة في مجال الترسيب المتأخر والتر ميشل وإبيبي ب. جامعة ستانفورد في عام 1970. وكان الغرض من الدراسة هو فهم متى تتطور السيطرة على الترغيب المتأخر، والقدرة على الانتظار للحصول على شيء يريده المرء، في حالة الأطفال. ومعظم البحوث التي أجريت خلال ذلك الوقت أجريت مع تأخر المكافآت في مجالات مثل منظور الوقت وتأخير المكافآت، ومقاومة الاغراء، والاضطرابات النفسية. ولم تجر دراسات كثيرة في مجال السلوك الاجتماعي البشري. وافترض أصحاب البلاغ أن زيادة أهمية مكافأة ما من شأنها أن تزيد بدورها من الوقت الذي يمكن فيه للأطفال تأخير الرضوخ (أو الانتظار). وبما أن المكافآت كانت تقدم أمامهم، فقد ذكّر الأطفال بالسبب الذي يجعلهم ينتظرون. وكان من المفترض أن يجعل الاهتمام بالمكافأة (التي كانت أمامهم مباشرة) منه ينتظرهم أكثر (من أجل المكافأة الأكبر).</p></section>
+<section class="part"><p>وقد اقتيد الأطفال إلى غرفة خالية من الهاءات، حيث وضعت على طاولة معاملة اختيارهم (أو اثنين من البسكويت الحيواني أو خمسة من المعجنات). واخبر الباحثون الاولاد ان بإمكانهم تناول الوجبة، ولكن اذا انتظروا ١٥ دقيقة دون ان يستسلموا للتجربة، سيكافأون بوجبة ثانية. ولاحظ ميشل وإبسن أن &quot; (بعض الأطفال) غطوا أعينهم بأيديهم، ورأو رؤوسهم على ذراعيهم، ووجدوا تقنيات أخرى مماثلة لتجنب عيونهم من الأشياء التي تكافئهم. بدا العديد من الناس في محاولة للحد من الإحباط من تأخير المكافأة عن طريق توليد تحويلاتهم الخاصة: فقد تحدثوا إلى أنفسهم، وغنوا، واخترعوا ألعاباً بأيديهم وأرجلهم، بل وحاولوا حتى أن يغفو وهم ينتظرون ـ كما نجح المرء في ذلك.</p></section>
+<section class="part"><h2>المشاركون في المُنْ المشاركين</h2></section>
+<section class="part"><p>وقد التحق 32 طفلاً بهذه التجربة، من بينهم 16 صبياً و16 فتاة. وحضر المشاركون مدرسة بينغ للممرضات بجامعة ستانفورد. ويتراوح عمر الأطفال بين ثلاث سنوات وستة أشهر وخمس سنوات وثمانية أشهر. وكان متوسط العمر هو أربع سنوات وستة أشهر. وقد استُبعد ثلاثة أشخاص من التجربة لأنهم لم يتمكنوا من فهم التعليمات والخيارات التي قدمها المجربون.</p></section>
+<section class="part"><h2>المرفق</h2></section>
+<section class="part"><p>وقد أجرى الإجراءات اثنان من القائمين بالتجربة. كان هناك علبة كعكة غامضة على طاولة في غرفة التجارب تحت علبة الكعكة، كان هناك خمسة بسكويتات و بسكويتين حيوانيين وكان هناك كرسيان أمام الطاولة؛ وكان على أحد الكراسي صندوق كرتوني فارغ. قرب الكرسي مع صندوق الكرتون الفارغ، كانت هناك أربع ألعاب بطاريات تعمل على الأرض. أشار المُختبر إلى الألعاب الأربعة قبل أن يلعب الطفل بالألعاب طلب المُختبر من الطفل الجلوس على الكرسي ثم عرض كل لعبة لفترة وجيزة، و بطريقة ودية قال أنهم سيلعبون بالألعاب لاحقاً. ثم وضع المختبر كل لعبة في صندوق الورق الورقي وبعيدا عن رؤية الطفل. وأوضح المُجرِّب للطفل انه يحتاج الى مغادرة الغرفة، وإذا اكل الطفل الكعكة، يعود المحاوِر الى الغرفة. وقد تكررت هذه التعليمات حتى بدا أن الطفل يفهمها تماما. وتركت التجربة الغرفة وانتظرت أن يأكل الطفل المعجنات - وكررت هذه العملية أربع مرات. عاد المُختبر إلى غرفة التجارب وفتح علب الكعكة للكشف عن مجموعتين من المكافآت (في شكل مواد غذائية) هما: خمسة معجنات واثنين من المُعجِّنات الحيوانية. المُختبر سأل الطفل أيّ من الاثنين يفضلون وعندما يختار الطفل، أوضح المُجري أن الطفل إما أن يستمر في الانتظار للحصول على المكافأة المفضلة أكثر إلى أن يعود المُجري، أو أن يتوقف الطفل عن الانتظار باستعادة المُجري. وإذا توقف الطفل عن الانتظار، يحصل الطفل على مكافأة أقل تفضيلا ويتخلى عن أفضل مكافأة. اعتماداً على الحالة واختيار الطفل للمكافأة المفضلة، التقط المُختبر علبة الكعكة و معه إما لا شيء، أو إحدى المكافآت، أو كلاهما. عاد المُختبر إما بمجرد أن أشار له الطفل للقيام بذلك أو بعد 15 دقيقة.</p></section>
+<section class="part"><h2>(أجداد</h2></section>
+<section class="part"><p>وتشير النتائج إلى عكس ما كان متوقعا في الأصل. وبدلا من أن تكون المكافآت بمثابة إشارة إلى الاهتمام بالمكافآت المتأخرة المحتملة، فإن المكافآت نفسها تساعد في زيادة إحباط الأطفال وفي نهاية المطاف تقلل من تأخير الرضا. ويبدو أن النتائج تشير إلى أن عدم التفكير في مكافأة يعزز القدرة على تأخير المكافأة، بدلا من تركيز الاهتمام على المكافأة المستقبلية.</p></section>
+<section class="part"><h2>الفترة</h2></section>
+<section class="part"><p>الدراسة التالية، التي أجراها ميشل، وإبيسين، وزيس (1972)، معترف بها عموماً كتجربة من المارشميلو ستانفورد بسبب استخدامها للحلوى كبند مكافأة مفضل. واستنادا إلى المعلومات التي تم الحصول عليها في بحوث سابقة بشأن ضبط النفس، افترض ميسل وآخرون أن أي نشاط يصرف انتباه المشاركين عن المكافأة التي يتوقعونها سيزيد من وقت المكافأة المتأخرة. وكان من المتوقع أن تساعد الأنشطة العلنية، والتعهدات الداخلية، والتخيلات في هذا التشتت الذاتي. ومن خلال هذا التضليل، كان من المفترض أيضاً أن يكون الشخص قادراً على أخذ الطابع التكهني للحالة وتحويلها إلى حالة نفسية أقل ارتداداً. ولاختبار توقعاتهم، قام الباحثون باستخلاص ثلاثة أطر لاختبار المشاركين فيها؛ نشاط علني، نشاط سري، أو نشاط سري، أو نشاط منعدم على الإطلاق. وتوقعوا أنه في إطار الأنشطة العلنية والسرية التي ينبغي أن يزداد تأخير الامتصاص، بينما لن ينخفض في ظل أي نشاط يحدده. لتقييم قدرة الأطفال على فهم التعليمات التي أعطوها، طرحت عليهم التجربة ثلاثة أسئلة في مجال الفهم: &quot;هل يمكنك أن تخبرني، أيهما ستأكل إذا انتظرت أن أعود بنفسي؟&quot;، &quot;ولكن إذا أردت، كيف يمكنك أن تجعلني أعود؟&quot;، و&quot;إذا قرعت الجرس وارجعتني، فماذا ستحصل؟&quot;</p></section>
+<section class="part"><h2>تجربة تجربة 1</h2></section>
+<section class="part"><p>وكان المشاركون من 50 طفلا (25 صبيا و 25 فتاة) من مدرسة بينغ للممرضة في جامعة ستانفورد. ويتراوح عمرهم بين 3 سنوات و 6 أشهر و 5 سنوات و 6 أشهر. وكان العمر الوسيط 4 سنوات و 6 أشهر. تم القضاء على ستة مواضيع لأنهم لم يفهموا التعليمات التي أصدرها المختبرون. وفي وقت لاحق، شارك في الدراسة ويتني تيلسون، وهو مدير صندوق ادخاري، محسن خيري، مؤلف، وناشط سياسي ديمقراطي.</p></section>
+<section class="part"><p>وقد أجرى هذه الإجراءات رجل واحد وامرأة واحدة من المُجريين. وأثناء ظروف الاختبار، عقد المُختبر الذكر جلسته بحضور 3 من الذكور و 2 من الإناث، بينما عقدت المُجرية دورتها بحضور 3 من الإناث و 2 من الذكور. وكانت الغرفة الصغيرة التي أجريت فيها الاختبارات تحتوي على طاولة مجهزة بحاجز بين المُجري والطفل. على الطاولة خلف الحاجز الصغير كانت لعبة مائلة مع علبة كعكة غامضة تحمل حلوى صغيرة وعصا معجنات وبجانب الطاولة المجهزة بالحاجز، كان هناك جدول آخر يحتوي على صندوق من الألعاب التي تستخدم البطارية واليد، والتي كانت مرئية للطفل. كان هناك كرسي ومائدة اخرى و جرس مكتب مقابل جدار واحد من الغرفة الصغيرة. وفي التجربة الأولى، اختبر الأطفال في ظروف (1) انتظار مكافأة متأخرة مع مشتت خارجي (لعبة)، (2) انتظار مكافأة متأخرة مع مشتت داخلي (محرك)، (3) انتظار مكافأة متأخرة (لا مشتت)، (4) مشتت خارجي (لعبة) دون تأخير في دفع مكافأة في حالة الطوارئ، (5) مشتت داخلي (محرك) دون تأخير في حالة الطوارئ.</p></section>
+<section class="part"><h2>تجربة تجربة 2</h2></section>
+<section class="part"><p>وكان المشاركون من 32 طفلاً من مدرسة بينغ للممرضة في جامعة ستانفورد. ويتراوح عمرهن بين 3 سنوات و 9 أشهر و 5 سنوات و 3 أشهر. وكان متوسط العمر 4 سنوات و9 أشهر. تم حذف ستة من المواضيع من الدراسة لأنهم فشلوا في فهم التعليمات أو لأنهم أكلوا أحد الأشياء المكافأة أثناء انتظار المحاوِر.</p></section>
+<section class="part"><p>ركزت التجربة 2 على كيفية تأثير المحتوى الموضوعي للثقافات على سلوك التأخير اللاحق. كانت الظروف في التجربة 2 هي نفسها كما في التجربة 1، باستثناء أنه بعد الأسئلة الثلاثة التي طرحت من الأطفال طرح المجرب أفكار للتفكير أثناء انتظارهم. ويشار إلى هذه الاقتراحات في الدراسة بعبارة &quot;التعويضات الفكرية عن الغذاء&quot; في الدراسة. وكان القصد منها أن تُدخل في الموضوع أنواعا مختلفة من الأفكار أثناء فترة تأخر التصديق.</p></section>
+<section class="part"><h2>تجربة تجربة 3</h2></section>
+<section class="part"><p>وكان عدد المشاركين 16 طفلا (11 صبيا و 5 بنات). ويتراوح عمرهن بين 3 سنوات و5 أشهر و5 سنوات و6 أشهر. وكان متوسط العمر 4 سنوات و 6 أشهر.</p></section>
+<section class="part"><p>وفي التجربة 3، كانت جميع الظروف والإجراءات هي نفسها في التجربة 1 والتجربة 2، باستثناء أن بنود المكافأة لم تكن مرئية للأطفال أثناء انتظارهم. وفي التجارب السابقة، كان كلا الغرضين من المكافأة متاحان للأطفال مباشرة أثناء انتظارهم فترة التأخير. ولتحقيق هذا التغيير في الحالة، قيل للأطفال إن المواد الغذائية تحتاج إلى أن تظل طازجة. ثم وُضعت هذه الحلوى وعصا المعجنات تحت علبة الكعكة غير الشفافة ووُضعت تحت الطاولة بعيدا عن نظر الطفل. في هذه التجربة، أعطيت نفس &quot;مكافآت التفكير في الغذاء&quot; للأطفال كما في التجربة 2.</p></section>
+<section class="part"><h2>النتائج</h2></section>
+<section class="part"><p>وتبين التجارب الثلاث المنفصلة عددا من النتائج الهامة. ويتوقف التأخير الفعلي في عملية الترغيب اعتمادا كبيرا على تجنب أو قمع أهداف المكافأة معرفيا بينما ينتظر تسليمها. وبالإضافة إلى ذلك، عندما يفكر الأطفال في المكافآت الغائبة، كان من الصعب تأخير الرضى مثلما كان الحال عندما كانت بنود المكافأة أمامهم مباشرة. وعلى العكس من ذلك، عندما انتظر الأطفال في التجربة المكافأة ولم يكن من الواضح أنها موجودة، تمكنوا من الانتظار لفترة أطول والحصول على المكافأة المفضلة. إن تجربة ستانفورد الخطمي مهمة لأنها أثبتت أن التأخير الفعال لا يتحقق بمجرد التفكير في شيء آخر غير ما نريد، بل يعتمد على آليات قمعية وتجنّب تقلل من الإحباط. ويبرهن صاحبا البلاغ على إحباطهما انتظار مكافأة مرغوبة عند وصفهما لسلوك الأطفال. &quot;صنعوا أغاني هادئة. وخبأوا رؤوسهم في أذرعهم، واصطدموا بالأرض بأقدامهم، ولعبوا في الكمان، واغضابهم مع جرس الإشارة، ونطقوا بالطوارئ. صلّى إلى السقف، وهكذا دواليك. في تقنية فعالة جداً لإثارة الذات بعد أن عانت من الكثير من الإثارة، قامت فتاة صغيرة براحة رأسها، جلست بشكل غير منتظم،</p></section>
+<section class="part"><h2>دراسات المتابعة</h2></section>
+<section class="part"><p>وفي دراسات المتابعة، وجدت منظمة &quot; ميشيل &quot; وجود ارتباط غير متوقع بين نتائج تجربة الخطمي ونجاح الأطفال بعد سنوات عديدة. وفي عام 1988، أظهرت دراسة المتابعة الأولى أن &quot;أطفال ما قبل المدرسة الذين يتأخرون في الرضوخ لفترة أطول في نموذج التأخير الذاتي، وصفهم آباؤهم بعد أكثر من 10 سنوات بأنهم مراهقون أكثر كفاءة بكثير&quot;. وفي عام 1990، أظهرت دراسة متابعة ثانية أن القدرة على تأخير التجانس ترتبط أيضاً مع درجات أعلى من درجات SAT. وقد أفادت ورقة عام 2006 التي ساهمت فيها شركة ميشل عن تجربة مماثلة، تتعلق هذه المرة بالقدرة على التأخير من أجل الحصول على الكعكة (في سن الرابعة) ووقت الرد على مهمة الذهاب/الذهاب.</p></section>
+<section class="part"><p>أظهرت دراسة تصويرية للأدمغة أجريت عام 2011 لعينة من المشاركين الأصليين في ستانفورد عندما بلغوا منتصف العمر اختلافات رئيسية بين أولئك الذين لديهم أوقات تأخير عالية وأولئك الذين لديهم أوقات تأخير منخفضة في منطقتين: القشرة الجبهية الواجهية (أكثر نشاطاً في المؤخرات العالية) والستريات البطينية (أكثر نشاطاً في المؤخرات المنخفضة) عندما كانوا يحاولون التحكم في استجاباتهم للإغراءات المغرية. وقد غيرت دراسة أجريت في جامعة روتشستر عام 2012 (بحد أصغر N= 28) التجربة بتقسيم الأطفال إلى مجموعتين: فقد تم قطع وعد على مجموعة واحدة قبل إجراء اختبار الخطمي (مجموعة الاختبار غير الموثوق)، وحققت المجموعة الثانية وعداً قبل اختبار الخطمي (مجموعة الاختبار الموثوق). وانتظرت مجموعة الاختبار الموثوق بها ما يصل إلى أربعة أضعاف (12 دقيقة) من مجموعة الاختبار غير الموثوقة للخطمي الثاني. ويجادل أصحاب البلاغ بأن هذا الأمر يثير الشك في التفسير الأصلي لضبط النفس بوصفه العامل الحاسم في أداء الأطفال، حيث إن ضبط النفس ينبغي أن يتنبأ بالقدرة على الانتظار، وليس على الانتظار الاستراتيجي عندما يكون ذلك منطقياً. قبل تجربة الخطمي في ستانفورد، أظهر والتر ميشل أن اعتقاد الطفل بأن المكافآت المتأخرة الموعودة سيتم تسليمها بالفعل هو عامل حاسم هام في اختيار التأخير، ولكن تجاربه اللاحقة لم تأخذ هذا العامل في الاعتبار أو السيطرة على التباين الفردي في المعتقدات حول الموثوقية عند الإبلاغ عن الارتباطات مع نجاحات الحياة.</p></section>
+<section class="part"><p>في الدراسات التي أجراها (ميشيل) وزملاؤه في جامعة ستانفورد، من أجل ترسيخ الثقة بأن المجرب سيعود، في بداية &quot;اختبار المارشميلو&quot; بدأ الأطفال في لعبة حيث قاموا باستدعاء المختبر مرة أخرى بواسطة قرع جرس؛ ولم يبدأ الجزء الفعلي من التجربة الانتظار إلا بعد أن أدرك الأطفال بوضوح أن المختبر سيفي بالوعد. ويبدو أن المشاركين في الدراسات الأصلية في مدرسة بينغ في جامعة ستانفورد لا يشكون في أنهم سيحصلون على مكافأة بعد الانتظار ويختارون الانتظار للحصول على المكافأة المرغوبة. غير أن الدراسات السابقة التي أجرتها السيدة ميشيل أظهرت أن هناك حالات أخرى كثيرة لا يمكن فيها للأطفال أن يتأكدوا من أنهم سيحصلون على النتيجة المتأخرة. وفي مثل هذه الحالات، قد لا يكون الانتظار لمكافأة متأخرة استجابة تكيُّفية. واتس ودنكن و كوان 2018 تكرار نظري أسفر في الغالب إحصائيا عن ارتباطات غير ذات أهمية مع مشاكل سلوكية ولكن ارتباط كبير مع اختبارات الإنجاز في سن 15 سنة. وكانت هذه التأثيرات أقل مما كانت عليه في التجربة الأصلية، ثم انخفضت أكثر عندما كانت السيطرة على القدرة والسلوك الإدراكيين المبكرين، والخلفية الأسرية، والبيئة المنزلية.</p></section>
+<section class="part"><p>أظهرت دراسة أجريت عام 2020 في جامعة كاليفورنيا أن &quot;إدارة السمعة&quot; تلعب دوراً هاماً في التجربة - الأطفال ينتظرون ما يقرب من ضعف الوقت عندما يقولون أن معلمهم سيعرف كم من الوقت ينتظرون. وفي النتائج التي وردت في مجلة وقائع الجمعية الملكية B في عام 2021، المختبر البيولوجي البحري، وصف الباحثون سمك السلاط (Sepia Officinalis) الذي تمكن من اجتياز نسخة معدلة من اختبار الخطمي. وتدخل السيفالوبود في &quot;البحث المستقبلي المنحى&quot; وكان سمك السلور الذي كان عمره تسعة أشهر في التجارب قادراً على تحمل التأخيرات التي تتراوح بين 50 و 130 ثانية، مقارنة بأداء الشمبانزي والغراب. كما أن الأفراد الذين لديهم سيطرة أفضل على النفس أظهروا أيضاً مزيداً من الإدراك في اختبارات التعلم. وجدت ورقة 2022 نشرت في علم النفس أن الاختلافات الثقافية يمكن أن تؤثر على اختبار الخطمي. وقد قيّمت الدراسة الأطفال اليابانيين والأمريكيين، مع إعطاء كل طفل حلوى الخطمي أو هدية ملفوفة مع تأخير قبل أن يتمكن من الحصول على الثانية. أظهرت النتائج أن المجموعة اليابانية انتظرت أكثر من ذلك لحلوى أخرى بينما كانت المجموعة الأمريكية تتفوق على الهدايا الملفوفة وجادل أصحاب البلاغ بأن ذلك يرجع إلى اختلاف الثقافات. في اليابان، الناس يقدمون الهدايا أكثر في أغلب الأحيان حول العام بدون انتظار مقابل في الولايات المتحدة حيث يحجم الناس عن فتح الهدايا في مناسبات معينة مثل أعياد الميلاد. وبالإضافة إلى ذلك، أفاد آباء المشاركين اليابانيين بأن أطفالهم ينتظرون وجبات الطعام أكثر من نظرائهم الأمريكيين. دراسة 2024 وسعت من نهج Watts وآخرون ووجدت أن &quot;أداء اختبار Marshmshmalow لا يتنبأ بنتائج البالغين بشكل موثوق.&quot;</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="doctors-trial">Doctors&#x27; Trial</a></div></div></div>
+
+<div class="rate" data-k="stanford-marshmallow-experiment" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment" target="_blank" rel="noopener">Wikipedia &mdash; Stanford marshmallow experiment</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Smith609, CC BY-SA 3.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment" target="_blank" rel="noopener">ويكيبيديا &mdash; Stanford marshmallow experiment</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Smith609, CC BY-SA 3.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

@@ -1,0 +1,277 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Shelley v. Kraemer" data-title-ar="Shelley v. Kraemer"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shelley v. Kraemer &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/shelley-v-kraemer"><meta property="og:url" content="https://strange-history.pages.dev/shelley-v-kraemer"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Shelley v. Kraemer"><meta property="og:description" content="Kraemer, 334 U.S.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Famous trials" data-ar="محاكمات شهيرة">Famous trials</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Famous trials" data-ar="محاكمات شهيرة">Famous trials</div><h1 data-en="Shelley v. Kraemer" data-ar="Shelley v. Kraemer">Shelley v. Kraemer</h1>
+<p class="hook" data-en="Shelley v." data-ar="">Shelley v.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>6 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,413 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Shelley v. Kraemer, 334 U.S. 1 (1948), is a landmark United States Supreme Court case that held that racially restrictive housing covenants (deed restrictions) cannot legally be enforced.</p></section>
+<section class="part"><p>The case arose after an African-American family purchased a house in St. Louis that was subject to a restrictive covenant preventing &quot;people of the Negro or Mongolian Race&quot; from occupying the property. The purchase was challenged in court by a neighboring resident and was blocked by the Supreme Court of Missouri before going to the U.S. Supreme Court on appeal.</p></section>
+<section class="part"><p>In an opinion joined in by all participating justices, U.S. Supreme Court Chief Justice Fred Vinson held that the Fourteenth Amendment&#x27;s Equal Protection Clause prohibits racially restrictive housing covenants from being enforced. Vinson held that while private parties may abide by the terms of a racially restrictive covenant, judicial enforcement of the covenant by a court qualified as a state action and was thus prohibited by the Equal Protection Clause.</p></section>
+<section class="part"><h2>Facts</h2></section>
+<section class="part"><p>In 1945, an African-American family by the name of Shelley purchased a house in St. Louis, Missouri. At the time of purchase, they were unaware that a restrictive covenant had been in place on the property since 1911. The restrictive covenant prevented &quot;people of the Negro or Mongolian Race&quot; from occupying the property. Louis Kraemer, who lived ten blocks away, sued to prevent the Shelleys from gaining possession of the property. The Supreme Court of Missouri held that the covenant was enforceable against the purchasers because the covenant was a purely private agreement between its original parties. As such, it &quot;ran with the land&quot; and was enforceable against subsequent owners. Moreover, since it ran in favor of an estate rather than merely a person, it could be enforced against a third party. A similar scenario occurred in the companion case McGhee v. Sipes from Detroit, Michigan, where the McGhees purchased property that was subject to a similar restrictive covenant. In that case, the Supreme Court of Michigan also held the covenants enforceable.</p></section>
+<section class="part"><p>The Supreme Court consolidated Shelley v. Kraemer and McGhee v. Sipes cases for oral arguments and considered two questions:</p></section>
+<section class="part"><h2>Legal representation</h2></section>
+<section class="part"><p>George L. Vaughn was a black attorney who represented J. D. Shelley at the Supreme Court of the United States. The attorneys who argued the case for the McGhees were Thurgood Marshall and Loren Miller. The United States Solicitor General, Philip Perlman, who argued in this case that the restrictive covenants were unconstitutional, had previously in 1925 as the city solicitor of Baltimore acted to support the city government&#x27;s segregation efforts.</p></section>
+<section class="part"><h2>Solicitor General&#x27;s brief</h2></section>
+<section class="part"><p>The U.S. Office of the Solicitor General filed, for the first time in a civil rights case, an amicus curiae (&quot;friend of the court&quot;) brief in support of the Shelleys. The Solicitor General&#x27;s brief filed on behalf of the United States government was written by four Jewish lawyers: Philip Elman, Oscar H. Davis, Hilbert P. Zarky, and Stanley M. Silverberg. However, the Solicitor General&#x27;s office chose to omit their names from the brief. Deputy Solicitor General Arnold Raum, who was also Jewish, stated that it was &quot;bad enough that [Solicitor General Philip] Perlman&#x27;s name has to be there, to have one Jew&#x27;s name on it, but you have also put four more Jewish names on. That makes it look as if a bunch of Jewish lawyers in the Department of Justice put this out.&quot;</p></section>
+<section class="part"><h2>Decision</h2></section>
+<section class="part"><p>On May 3, 1948, the Supreme Court issued a unanimous 6–0 decision in favor of the Shelleys. Justices Robert H. Jackson, Stanley F. Reed, and Wiley Blount Rutledge recused themselves from the case; legal scholar Ruthann Robson has posited that this may have been because they each owned property that was subject to restrictive covenants. The Supreme Court held &quot;that the [racially] restrictive agreements, standing alone, cannot be regarded as violative of any rights guaranteed to petitioners by the Fourteenth Amendment.&quot; Private parties might abide by the terms of such a restrictive covenant, but they might not seek judicial enforcement of such a covenant, as that would be a state action. Because such state action would be discriminatory, the enforcement of a racially based restrictive covenant in a state court would therefore violate the Equal Protection Clause of the Fourteenth Amendment to the United States Constitution.</p></section>
+<section class="part"><p>The court rejected the argument that since state courts would enforce a restrictive covenant against white people, judicial enforcement of restrictive covenants would not violate the Equal Protection Clause. The court noted that the Fourteenth Amendment guarantees individual rights, and that equal protection of the law is not achieved by the imposition of inequalities:</p></section>
+<section class="part"><p>We have no doubt that there has been state action in these cases in the full and complete sense of the phrase. The undisputed facts disclose that petitioners were willing purchasers of properties upon which they desired to establish homes. The owners of the properties were willing sellers, and contracts of sale were accordingly consummated. It is clear that, but for the active intervention of the state courts, supported by the full panoply of state power, petitioners would have been free to occupy the properties in question without restraint. These are not cases, as has been suggested, in which the States have merely abstained from action, leaving private individuals free to impose such discriminations as they see fit. Rather, these are cases in which the States have made available to such individuals the full coercive power of government to deny to petitioners, on the grounds of race or color, the enjoyment of property rights in premises which petitioners are willing and financially able to acquire and which the grantors are willing to sell. The difference between judicial enforcement and nonenforcement of the restrictive covenants is the difference to petitioners between being denied rights of property available to other members of the community and being accorded full enjoyment of those rights on an equal footing.</p></section>
+<section class="part"><h2>Application in the District of Columbia</h2></section>
+<section class="part"><p>Hurd v. Hodge and Urciolo v. Hodge, from the District of Columbia, like McGhee v. Sipes, from the State of Michigan, was also a companion case, but had to be decided on different reasons. The Equal Protection Clause does not explicitly apply to a U.S. territory or a federal district not in a U.S. state, but the Court found that both the Civil Rights Act of 1866 and treating persons in the District of Columbia like those in the states forbade restrictive covenants.</p></section>
+<section class="part"><h2>Reaction</h2></section>
+<section class="part"><p>Similar to the response to the later Brown v. Board of Education decision, there were wide levels of resistance to Shelley. In this case, the resistance came from federal agencies. Federal Housing Administration (FHA) commissioner Franklin D. Richards announced two weeks later that the decision would &quot;in no way affect the programs of this agency&quot;, adding that it was not &quot;the policy of the Government to require private individuals to give up their right to dispose of their property as they [see] fit, as a condition of receiving the benefits of the National Housing Act.&quot;</p></section>
+<section class="part"><p>Notably, the decision only banned state enforcement of said contracts, and did not prevent such contracts from existing. Racially restrictive covenants continued to be added to deeds through the 1950s. The Mayers v. Ridley decision in 1972 ruled that the covenants themselves violated the Fair Housing Act and that county clerks should be prohibited from accepting deeds with such clauses.</p></section>
+<section class="part"><h2>Later legislation</h2></section>
+<section class="part"><p>One year later, on December 2, 1949, Solicitor General Philip Perlman announced that the &quot;FHA could no longer insure mortgages with restrictive covenants&quot;. In 1962, Executive Order 11063 was signed by President John F. Kennedy, prohibiting using federal funds to support racial discrimination in housing. This caused the FHA to &quot;cease financing subdivision developments whose builders openly refused to sell to black buyers.&quot; In 1968, Congress enacted the Fair Housing Act, which voided racially discriminatory covenants in housing and made them illegal.</p></section>
+<section class="part"><h2>In popular culture</h2></section>
+<section class="part"><p>In 2010, Jeffrey S. Copeland published Olivia&#x27;s Story: The Conspiracy of Heroes Behind Shelley v. Kraemer, a literary nonfiction account of events leading up to the Shelley v. Kraemer case. In 2017, a documentary film was made titled The Story of Shelley v. Kraemer. The script for the film was written by Copeland, and it was produced by Joe Marchesani and Laney Kraus-Taddeo of the Audio/Video Production Services division of Educational Technology and Media Services at the University of Northern Iowa (Cedar Falls, Iowa). The film has been a featured part of the exhibit titled &quot;#1 in Civil Rights: The African American Freedom Struggle in St. Louis&quot;, at the Missouri History Museum in St. Louis. The film was also nominated for the Sundance Film Festival.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>شيلي ضد كريمر، 334 الولايات المتحدة 1 (1948)، هي قضية بارزة في المحكمة العليا في الولايات المتحدة قضت بأن مواثيق الإسكان المقيدة عنصريًا (قيود الفعل) لا يمكن إنفاذها قانونيًا.</p></section>
+<section class="part"><p>نشأت القضية بعد أن اشترت عائلة أمريكية من أصل أفريقي منزلاً في سانت لويس كان خاضعًا لعهد مقيد يمنع "الأشخاص من العرق الزنجي أو المنغولي" من احتلال العقار. تم الطعن في عملية الشراء أمام المحكمة من قبل أحد السكان المجاورين وتم حظرها من قبل المحكمة العليا في ولاية ميسوري قبل الذهاب إلى المحكمة العليا الأمريكية للاستئناف.</p></section>
+<section class="part"><p>في رأي انضم إليه جميع القضاة المشاركين، رأى رئيس المحكمة العليا الأمريكية فريد فينسون أن بند الحماية المتساوية في التعديل الرابع عشر يحظر إنفاذ مواثيق الإسكان المقيدة عنصريًا. رأى فينسون أنه في حين أن الأطراف الخاصة قد تلتزم بشروط العهد المقيد عنصريًا، فإن التنفيذ القضائي للعهد من قبل محكمة مؤهل كإجراء حكومي وبالتالي فهو محظور بموجب بند الحماية المتساوية.</p></section>
+<section class="part"><h2>حقائق</h2></section>
+<section class="part"><p>في عام 1945، اشترت عائلة أمريكية من أصل أفريقي تدعى شيلي منزلاً في سانت لويس بولاية ميسوري. في وقت الشراء، لم يكونوا على علم بوجود عهد مقيد على العقار منذ عام 1911. منع العهد المقيد "الأشخاص من العرق الزنجي أو المنغولي" من احتلال العقار. رفع لويس كريمر، الذي كان يعيش على بعد عشر بنايات، دعوى قضائية لمنع عائلة شيلي من الاستيلاء على العقار. ورأت المحكمة العليا في ولاية ميسوري أن العهد كان قابلاً للتنفيذ ضد المشترين لأن العهد كان اتفاقًا خاصًا بحتًا بين أطرافه الأصليين. على هذا النحو، فإنه "يسري مع الأرض" وكان قابلاً للتنفيذ ضد المالكين اللاحقين. علاوة على ذلك، نظرًا لأنه كان لصالح تركة وليس لصالح شخص فقط، فيمكن تنفيذه ضد طرف ثالث. حدث سيناريو مماثل في القضية المصاحبة ماكغي ضد سايبس من ديترويت، ميشيغان، حيث اشترت عائلة ماكغيز عقارًا كان خاضعًا لعهد تقييدي مماثل. وفي هذه القضية، اعتبرت المحكمة العليا في ميشيغان أيضًا أن العهدين قابلان للتنفيذ.</p></section>
+<section class="part"><p>قامت المحكمة العليا بتوحيد قضيتي شيلي ضد كريمر وماكغي ضد سايبس للمرافعات الشفوية ونظرت في سؤالين:</p></section>
+<section class="part"><h2>التمثيل القانوني</h2></section>
+<section class="part"><p>كان جورج إل فون محاميًا أسود يمثل جي دي شيلي في المحكمة العليا للولايات المتحدة. المحامون الذين دافعوا عن قضية ماكغيز هم ثورغود مارشال ولورين ميلر. المحامي العام للولايات المتحدة، فيليب بيرلمان، الذي جادل في هذه الحالة بأن المواثيق التقييدية كانت غير دستورية، سبق له في عام 1925 أن عمل محامي مدينة بالتيمور لدعم جهود الفصل العنصري التي تبذلها حكومة المدينة.</p></section>
+<section class="part"><h2>مختصر النائب العام</h2></section>
+<section class="part"><p>قدم مكتب المدعي العام الأمريكي، لأول مرة في قضية حقوق مدنية، مذكرة صديق المحكمة ("صديق المحكمة") لدعم عائلة شيلي. تمت كتابة مذكرة المحامي العام نيابة عن حكومة الولايات المتحدة من قبل أربعة محامين يهود: فيليب إلمان، أوسكار إتش ديفيس، هيلبرت بي. زاركي، وستانلي إم سيلفربيرغ. ومع ذلك، اختار مكتب المدعي العام حذف أسمائهم من المذكرة. صرح نائب المدعي العام أرنولد راوم، والذي كان يهوديًا أيضًا، أنه "كان أمرًا سيئًا بما فيه الكفاية أن يكون اسم [المحامي العام فيليب] بيرلمان موجودًا، وأن يكون عليه اسم يهودي واحد، ولكنك وضعت أيضًا أربعة أسماء يهودية أخرى. وهذا يجعل الأمر يبدو كما لو أن مجموعة من المحامين اليهود في وزارة العدل وضعوا هذا الأمر."</p></section>
+<section class="part"><h2>قرار</h2></section>
+<section class="part"><p>في 3 مايو 1948، أصدرت المحكمة العليا قرارًا بالإجماع بأغلبية 6 أصوات مقابل 0 لصالح عائلة شيلي. تنحى القضاة روبرت إتش جاكسون، وستانلي إف ريد، وويلي بلونت روتليدج عن القضية؛ افترض الباحث القانوني روثان روبسون أن هذا ربما كان بسبب امتلاك كل منهما لممتلكات كانت تخضع لعهود مقيدة. ورأت المحكمة العليا أن "الاتفاقيات التقييدية [العنصرية]، وحدها، لا يمكن اعتبارها انتهاكًا لأي حقوق يضمنها التعديل الرابع عشر لمقدمي الالتماسات". وقد تلتزم الأطراف الخاصة بشروط مثل هذا العهد المقيد، لكنها لا يجوز لها أن تسعى إلى التنفيذ القضائي لمثل هذا العهد، لأن ذلك سيكون إجراءً من إجراءات الدولة. ولأن مثل هذا الإجراء الحكومي سيكون تمييزيًا، فإن إنفاذ ميثاق تقييدي على أساس عنصري في محكمة الولاية من شأنه بالتالي أن ينتهك بند الحماية المتساوية في التعديل الرابع عشر لدستور الولايات المتحدة.</p></section>
+<section class="part"><p>رفضت المحكمة الحجة القائلة بأنه بما أن محاكم الولاية ستفرض ميثاقًا تقييديًا ضد الأشخاص البيض، فإن التنفيذ القضائي للمواثيق التقييدية لن ينتهك بند الحماية المتساوية. لاحظت المحكمة أن التعديل الرابع عشر يضمن الحقوق الفردية، وأن الحماية المتساوية للقانون لا تتحقق من خلال فرض عدم المساواة:</p></section>
+<section class="part"><p>ليس لدينا أدنى شك في أنه كان هناك تحرك من جانب الدولة في هذه الحالات بالمعنى الكامل والكامل للكلمة. وتكشف الحقائق غير المتنازع عليها أن الملتمسين كانوا على استعداد لشراء العقارات التي يرغبون في إنشاء منازل عليها. وكان أصحاب العقارات بائعين راغبين في ذلك، وتمت عقود البيع بناء على ذلك. ومن الواضح أنه لولا التدخل النشط من جانب محاكم الولاية، بدعم من كامل سلطة الدولة، لكان لمقدمي الالتماس الحرية في احتلال الممتلكات المعنية دون قيود. وهذه ليست حالات، كما قيل، امتنعت فيها الدول عن اتخاذ أي إجراء، تاركة للأفراد حرية فرض مثل هذا التمييز على النحو الذي يرونه مناسبًا. بل هي حالات أتاحت فيها الولايات لهؤلاء الأفراد السلطة القسرية الكاملة للحكومة لحرمان مقدمي الالتماس، على أساس العرق أو اللون، من التمتع بحقوق الملكية في المباني التي يرغب مقدمو الالتماس في الحصول عليها ويستطيعون ماليًا الحصول عليها والتي يرغب المانحون في بيعها. الفرق بين التنفيذ القضائي وعدم إنفاذ المواثيق المقيدة هو الفرق بالنسبة لمقدمي الالتماسات بين حرمانهم من حقوق الملكية المتاحة لأعضاء آخرين في المجتمع ومنحهم التمتع الكامل بهذه الحقوق على قدم المساواة.</p></section>
+<section class="part"><h2>التطبيق في مقاطعة كولومبيا</h2></section>
+<section class="part"><p>هيرد ضد هودج وأورسيولو ضد هودج، من مقاطعة كولومبيا، مثل ماكغي ضد سايبس، من ولاية ميشيغان، كانت أيضًا قضية مصاحبة، ولكن كان لا بد من البت فيها لأسباب مختلفة. لا ينطبق شرط الحماية المتساوية صراحةً على إقليم أمريكي أو منطقة فيدرالية ليست في ولاية أمريكية، لكن المحكمة وجدت أن قانون الحقوق المدنية لعام 1866 ومعاملة الأشخاص في مقاطعة كولومبيا مثل أولئك الموجودين في الولايات يحظران المواثيق التقييدية.</p></section>
+<section class="part"><h2>رد فعل</h2></section>
+<section class="part"><p>على غرار الرد على قرار براون ضد مجلس التعليم اللاحق، كانت هناك مستويات واسعة من المقاومة لشيلي. وفي هذه الحالة، جاءت المقاومة من الوكالات الفيدرالية. أعلن مفوض إدارة الإسكان الفيدرالية (FHA) فرانكلين د. ريتشاردز بعد أسبوعين أن القرار "لن يؤثر بأي حال من الأحوال على برامج هذه الوكالة"، مضيفًا أنه ليس "من سياسة الحكومة مطالبة الأفراد بالتخلي عن حقهم في التصرف في ممتلكاتهم كما يرونها مناسبة، كشرط للحصول على فوائد قانون الإسكان الوطني".</p></section>
+<section class="part"><p>والجدير بالذكر أن القرار منع فقط إنفاذ الدولة للعقود المذكورة، ولم يمنع وجود هذه العقود. استمرت إضافة المواثيق المقيدة عنصريًا إلى الأفعال خلال الخمسينيات من القرن الماضي. حكم قرار مايرز ضد ريدلي في عام 1972 بأن المواثيق نفسها تنتهك قانون الإسكان العادل وأنه يجب منع موظفي المقاطعة من قبول سندات تحتوي على مثل هذه البنود.</p></section>
+<section class="part"><h2>التشريعات اللاحقة</h2></section>
+<section class="part"><p>بعد عام واحد، في 2 ديسمبر 1949، أعلن المحامي العام فيليب بيرلمان أن "إدارة الإسكان الفدرالية لم تعد قادرة على تأمين الرهن العقاري مع المواثيق المقيدة". في عام 1962، وقع الرئيس جون كينيدي الأمر التنفيذي رقم 11063، الذي يحظر استخدام الأموال الفيدرالية لدعم التمييز العنصري في الإسكان. أدى هذا إلى قيام إدارة الإسكان الفدرالية "بالتوقف عن تمويل مشاريع تطوير التقسيمات الفرعية التي رفض بناؤها علنًا بيعها للمشترين السود". في عام 1968، أصدر الكونجرس قانون الإسكان العادل، الذي أبطل مواثيق التمييز العنصري في الإسكان وجعلها غير قانونية.</p></section>
+<section class="part"><h2>في الثقافة الشعبية</h2></section>
+<section class="part"><p>في عام 2010، نشر جيفري س. كوبلاند قصة أوليفيا: مؤامرة الأبطال وراء شيلي ضد كريمر، وهو سرد أدبي غير روائي للأحداث التي أدت إلى قضية شيلي ضد كريمر. وفي عام 2017، تم إنتاج فيلم وثائقي بعنوان قصة شيلي ضد كريمر. تمت كتابة سيناريو الفيلم بواسطة كوبلاند، وتم إنتاجه بواسطة جو مارشيساني ولاني كراوس تاديو من قسم خدمات إنتاج الصوت/الفيديو في قسم تكنولوجيا التعليم والخدمات الإعلامية في جامعة أيوا الشمالية (سيدار فولز، آيوا). كان الفيلم جزءًا مميزًا من المعرض الذي يحمل عنوان "#1 في الحقوق المدنية: كفاح الأمريكيين من أجل الحرية في سانت لويس"، في متحف التاريخ في ميسوري في سانت لويس. تم ترشيح الفيلم أيضًا لمهرجان صندانس السينمائي.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="schenck-v-united-states">Schenck v. United States</a></div></div></div>
+
+<div class="rate" data-k="shelley-v-kraemer" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Shelley_v._Kraemer" target="_blank" rel="noopener">Wikipedia &mdash; Shelley v. Kraemer</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Shelley_v._Kraemer" target="_blank" rel="noopener">ويكيبيديا &mdash; Shelley v. Kraemer</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

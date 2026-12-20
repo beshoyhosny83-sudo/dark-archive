@@ -1,0 +1,319 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Philosopher&#x27;s stone" data-title-ar="Philosopher&#x27;s stone"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Philosopher&#x27;s stone &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/philosopher-s-stone"><meta property="og:url" content="https://strange-history.pages.dev/philosopher-s-stone"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Philosopher&#x27;s stone"><meta property="og:description" content="Examples include Harry Potter and the Philosopher&#x27;s Stone, As Above, So Below, Fullmetal Alchemist, The Flash and The Mystery of Mamo.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/9/9c/Joseph_Wright_of_Derby_The_Alchemist.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Occult" data-ar="السحر والتنجيم">Occult</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Joseph_Wright_of_Derby_The_Alchemist.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Occult" data-ar="السحر والتنجيم">Occult</div><h1 data-en="Philosopher&#x27;s stone" data-ar="Philosopher&#x27;s stone">Philosopher&#x27;s stone</h1>
+<p class="hook" data-en="The philosopher&#x27;s stone is a mythic alchemical substance capable of turning base metals such as lead and mercury into gold or silver; it was also known as &quot;the tincture&quot; and &quot;the powder&quot; as well as &quot;red lion&quot; for…" data-ar="">The philosopher&#x27;s stone is a mythic alchemical substance capable of turning base metals such as lead and mercury into gold or silver; it was also known as &quot;the tincture&quot; and &quot;the powder&quot; as well as &quot;red lion&quot; for…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>9 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,168 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The philosopher&#x27;s stone is a mythic alchemical substance capable of turning base metals such as lead and mercury into gold or silver; it was also known as &quot;the tincture&quot; and &quot;the powder&quot; as well as &quot;red lion&quot; for gold and &quot;white lion&quot; for silver. Alchemists additionally believed that it could be used to make an elixir of life which made possible rejuvenation and immortality.</p></section>
+<section class="part"><p>For many centuries, it was the most sought-after goal in alchemy. The philosopher&#x27;s stone was the central symbol of the mystical terminology of alchemy, symbolizing perfection at its finest, divine illumination, and heavenly bliss. Efforts to discover the philosopher&#x27;s stone were known as the Magnum Opus (&quot;Great Work&quot;).</p></section>
+<section class="part"><h2>Antiquity</h2></section>
+<section class="part"><p>The earliest known written mention of the philosopher&#x27;s stone is in the Cheirokmeta by Zosimos of Panopolis (c. 300 AD).: 66 Alchemical writers assign a longer history. Elias Ashmole and the anonymous author of Gloria Mundi (1620) claim that its history goes back to Adam, who acquired the knowledge of the stone directly from God. This knowledge was said to have been passed down through biblical patriarchs, giving them their longevity.: 19</p></section>
+<section class="part"><p>The theoretical roots outlining the stone&#x27;s creation can be traced to Greek philosophy. Alchemists later used the classical elements, the concept of anima mundi, and creation stories presented in texts like Plato&#x27;s Timaeus as analogies for their process.: 29 According to Plato, the four elements are derived from a common source or prima materia (first matter), associated with chaos. Prima materia is also the name alchemists assign to the starting ingredient for the creation of the philosopher&#x27;s stone. The importance of this philosophical first matter persisted throughout the history of alchemy. In the seventeenth century, Thomas Vaughan writes, &quot;the first matter of the stone is the very same with the first matter of all things.&quot;: 211</p></section>
+<section class="part"><h2>Middle Ages</h2></section>
+<section class="part"><p>In the Byzantine Empire and the Arab empires, early medieval alchemists built upon the work of Zosimos. Byzantine and Islamic alchemists were fascinated by the concept of metal transmutation and attempted to carry out the process. The eighth-century Muslim alchemist Jabir ibn Hayyan—Jabir was often romanised as Geber—analysed each classical element in terms of the four basic qualities. Fire was both hot and dry, earth cold and dry, water cold and moist, and air hot and moist. He theorized that every metal was a combination of these four principles, two of them interior and two exterior. From this premise, it was reasoned that the transmutation of one metal into another could be effected by the rearrangement of its basic qualities. This change would be mediated by a substance, which came to be called xerion in Greek and al-iksir in Arabic (from which the word elixir is derived). It was often considered to exist as a dry red powder—also known as al-kibrit al-ahmar (&#x27;red sulfur&#x27;)—made from a legendary stone: the philosopher&#x27;s stone. The elixir powder came to be regarded as a crucial component of transmutation by later Arab alchemists.</p></section>
+<section class="part"><p>In the 11th century, there was a debate among Islamic chemists on whether the transmutation of substances was possible. A leading opponent was the Persian polymath Avicenna (a.k.a. Ibn Sina), who discredited the theory of the transmutation of substances, stating, &quot;Those of the chemical craft know well that no change can be effected in the different species of substances, though they can produce the appearance of such change.&quot;: 196–197</p></section>
+<section class="part"><p>According to legend, the 13th-century scientist and philosopher Albertus Magnus is said to have discovered the philosopher&#x27;s stone. Magnus did not confirm he discovered the stone in his writings, but he did record that he witnessed the creation of gold by &quot;transmutation&quot;.: 28–30</p></section>
+<section class="part"><h2>Renaissance to early modern period</h2></section>
+<section class="part"><p>The 16th-century Swiss alchemist Paracelsus (Philippus Aureolus Theophrastus Bombastus von Hohenheim) believed in the existence of alkahest, which he thought to be an undiscovered element from which all other elements (earth, fire, water, air) were simply derivative forms. Paracelsus believed that this element was, in fact, the philosopher&#x27;s stone.</p></section>
+<section class="part"><p>The English philosopher Sir Thomas Browne in his spiritual testament Religio Medici (1643) identified the religious aspect of the quest for the philosopher&#x27;s Stone when declaring:</p></section>
+<section class="part"><p>The smattering I have of the Philosophers stone, (which is something more than the perfect exaltation of gold) hath taught me a great deale of Divinity.</p></section>
+<section class="part"><p>A mystical text published in the 17th century, the Mutus Liber, appears to be a symbolic instruction manual for concocting a philosopher&#x27;s stone. Called the &quot;wordless book&quot;, it was a collection of 15 illustrations.</p></section>
+<section class="part"><h2>In Buddhism and Hinduism</h2></section>
+<section class="part"><p>The equivalent of the philosopher&#x27;s stone in Buddhism and Hinduism is the Cintamani (also spelled Chintamani.): 277 [better source needed ] It is also referred to as Parasamani (Sanskrit: पारसमणि), Paras (Hindi: पारस), and Paris (Marathi: परिस) in Sanskrit, Hindi, and Marathi, respectively.</p></section>
+<section class="part"><p>In Mahayana Buddhism, Chintamani is held by the bodhisattvas Avalokiteshvara and Ksitigarbha. It is also seen carried upon the back of the Lung ta (wind horse) depicted on Tibetan prayer flags. By reciting the dharani of Chintamani, Buddhist tradition maintains that one attains wisdom, is able to understand the truth of the Buddhas,[vague] and turns one&#x27;s afflictions into bodhi (enlightenment in Buddhism). It is said[weasel words] to allow one to see the Amitabha Buddha and his retinue upon one&#x27;s deathbed. In Tibetan Buddhist tradition, the Chintamani is sometimes depicted as a luminous pearl and is in the possession of several different forms of the Buddha.: 170</p></section>
+<section class="part"><p>In Hinduism, the philosopher&#x27;s stone is connected to the gods Vishnu and Ganesha. It is often depicted as a jewel in the possession of the Nāga king or a jewel adorning the forehead of the Makara. The Yoga Vasistha, originally written in the tenth century AD, contains a story about the philosopher&#x27;s stone.: 346–353</p></section>
+<section class="part"><p>A great Hindu sage[specify] wrote about the spiritual accomplishment of gnosis using the metaphor of the philosopher&#x27;s stone. Sant Dnyaneshwar (1275–1296) wrote a commentary with 17 references to the philosopher&#x27;s stone that explicitly transmuted base metal into gold. The seventh-century Siddhar Tirumular, in his classic Tirumandhiram, explains humankind&#x27;s path to immortality and divinity. In verse 2709, he declares that the name of God, Shiva, is an alchemical vehicle that turns the body into immortal gold.</p></section>
+<section class="part"><p>Another depiction of the philosopher&#x27;s stone is the Shyāmantaka Mani (श्यामन्तक मणि). According to Hindu mythology, the Shyāmantaka Mani is a ruby, capable of preventing all natural calamities such as droughts, floods, etc. around its owner, as well as producing eight bhāras (≈1700 pounds or 700 kilograms) of gold, every day.</p></section>
+<section class="part"><h2>Properties</h2></section>
+<section class="part"><p>The most commonly mentioned properties are the ability to transmute base metals into gold or silver, the ability to heal all forms of illness and prolong the life of any person who consumes a small part of the philosopher&#x27;s stone diluted in wine. Other mentioned properties include: creation of perpetually burning lamps, transmutation of common crystals into precious stones and diamonds, reviving of dead plants, creation of flexible or malleable glass, and the creation of a clone or homunculus.</p></section>
+<section class="part"><h2>Names</h2></section>
+<section class="part"><p>Numerous synonyms were used to make oblique reference to the stone, such as &quot;white stone&quot; (calculus albus, identified with the calculus candidus of Revelation 2:17, which was taken as a symbol of the glory of heaven), vitriol (as expressed in the backronym Visita Interiora Terrae Rectificando Invenies Occultum Lapidem), also lapis noster, lapis occultus, in water at the box, and numerous oblique, mystical or mythological references such as Adam, Aer, Animal, Alkahest, Antidotus, Antimonium, Aqua benedicta, Aqua volans per aeram, Arcanum, Atramentum, Autumnus, Basilicus, Brutorum cor, Bufo, Capillus, Capistrum auri, Carbones, Cerberus, Chaos, Cinis cineris, Crocus, Dominus philosophorum, Divine quintessence, Draco elixir, Filius ignis, Fimus, Folium, Frater, Granum, Granum frumenti, Haematites, Hepar, Herba, Herbalis, Kimia, Lac, Melancholia, Ovum philosophorum, Panacea salutifera, Pandora, Phoenix, Philosophic mercury, Pyrites, Radices arboris solares, Regina, Rex regum, Sal metallorum, Salvator terrenus, Talcum, Thesaurus, Ventus hermetis. Many of the medieval allegories of Christ were adopted for the lapis, and the Christ and the Stone were indeed taken as identical in a mystical sense. The name of &quot;Stone&quot; or lapis itself is informed by early Christian allegory, such as Priscillian (4th century), who stated,</p></section>
+<section class="part"><p>Unicornis est Deus, nobis petra Christus, nobis lapis angularis Jesus, nobis hominum homo Christus (One-horned is God, Christ the rock to us, Jesus the cornerstone to us, Christ the man of men to us.)</p></section>
+<section class="part"><p>In some texts, it is simply called &quot;stone&quot;, or our stone, or in the case of Thomas Norton&#x27;s Ordinal, &quot;oure delycious stone&quot;. The stone was frequently praised and referred to in such terms.</p></section>
+<section class="part"><p>The Latin expression lapis philosophorum, as well as the Arabic ḥajar al-falāsifa from which the Latin derives, both employ the plural form of the word for philosopher. Thus, a literal translation would be philosophers&#x27; stone, rather than philosopher&#x27;s stone.</p></section>
+<section class="part"><h2>Appearance</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/The_First_Key_of_Basil_Valentine._Wellcome_M0012394.jpg/250px-The_First_Key_of_Basil_Valentine._Wellcome_M0012394.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>This is an illustration of the &quot;First Key of Basil Valentine&quot;, an emblem associated with the &quot;Great Work&quot; in obtaining the Philosopher&#x27;s stone (see also, The Twelve Keys of Basil Valentine). - https://wellcomeimages.org/indexplus/obf_images/4d/e5/c4e027675780e114, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:The_First_Key_of_Basil_Valentine._Wellcome_M0012394.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Descriptions of the philosopher&#x27;s stone are numerous and various. According to alchemical texts, the stone of the philosophers came in two varieties, prepared by an almost identical method: white (for the purpose of making silver), and red (for the purpose of making gold), the white stone being a less matured version of the red stone. Some ancient and medieval alchemical texts leave clues to the physical appearance of the stone of the philosophers, specifically the red stone. It is often said to be orange (saffron-coloured) or red when ground into a powder. Or in a solid form, an intermediate between red and purple, transparent and glass-like. The weight is spoken of as being heavier than gold, and it is soluble in any liquid, and incombustible in fire.</p></section>
+<section class="part"><p>Alchemical authors sometimes suggest that the stone&#x27;s descriptors are metaphorical. The appearance is expressed geometrically in Atalanta Fugiens Emblem XXI:</p></section>
+<section class="part"><p>Make of a man and woman a circle; then a quadrangle; out of this a triangle; make again a circle, and you will have the Stone of the Wise. Thus is made the stone, which thou canst not discover, unless you, through diligence, learn to understand this geometrical teaching.</p></section>
+<section class="part"><p>He further describes in greater detail the metaphysical nature of the meaning of the emblem as a divine union of feminine and masculine principles:</p></section>
+<section class="part"><p>In like manner the Philosophers would have the quadrangle reduced into a triangle, that is, into body, Spirit, and Soul, which three do appear in three previous colors before redness, for example, the body or earth in the blackness of Saturn, the Spirit in a lunar whiteness, as water, the Soul or air in a solar citrinity: then will the triangle be perfect, but this likewise must be changed into a circle, that is, into an invariable redness: By which operation the woman is converted into the man, and made one with him, and the senary the first number of the perfect completed by one, two, having returned again to an [sic] unit, in which is eternal rest and peace.</p></section>
+<section class="part"><p>Rupescissa uses the imagery of the Christian passion, saying that it ascends &quot;from the sepulcher of the Most Excellent King, shining and glorious, resuscitated from the dead and wearing a red diadem.&quot;.</p></section>
+<section class="part"><h2>Interpretations</h2></section>
+<section class="part"><p>The various names and attributes assigned to the philosopher&#x27;s stone have led to long-standing speculation on its composition and source. Exoteric candidates have been found in metals, plants, rocks, chemical compounds, and bodily products such as hair, urine, and eggs. Justus von Liebig states that &#x27;it was indispensable that every substance accessible. should be observed and examined&#x27;. Alchemists once thought a key component in the creation of the stone was a mythical element named carmot.</p></section>
+<section class="part"><p>Esoteric hermetic alchemists may reject work on exoteric substances, instead directing their search for the philosopher&#x27;s stone inward. Though esoteric and exoteric approaches are sometimes mixed, it is clear that some authors &quot;are not concerned with material substances but are employing the language of exoteric alchemy for the sole purpose of expressing theological, philosophical, or mystical beliefs and aspirations&quot;. New interpretations continue to be developed around spagyric, chemical, and esoteric schools of thought.</p></section>
+<section class="part"><p>The transmutation mediated by the stone has also been interpreted as a psychological process. Idries Shah devotes a chapter of his book, The Sufis, to provide a detailed analysis of the symbolic significance of alchemical work with the philosopher&#x27;s stone. His analysis is based in part on a linguistic interpretation through Arabic equivalents of one of the terms for the stone (Azoth) as well as for sulfur, salt, and mercury.</p></section>
+<section class="part"><h2>Creation</h2></section>
+<section class="part"><p>The philosopher&#x27;s stone is created by the alchemical method known as The Magnum Opus or The Great Work. Often expressed as a series of color changes or chemical processes, the instructions for creating the philosopher&#x27;s stone are varied. When expressed in colours, the work may pass through phases of nigredo (black), albedo (white), citrinitas (yellow), and rubedo (red). When expressed as a series of chemical processes it often includes seven or twelve stages concluding in multiplication and projection.</p></section>
+<section class="part"><h2>Art and entertainment</h2></section>
+<section class="part"><p>The philosopher&#x27;s stone has been an inspiration, plot feature, or subject of innumerable artistic works: animations, comics, films, musical compositions, novels, and video games. Examples include Harry Potter and the Philosopher&#x27;s Stone, As Above, So Below, Fullmetal Alchemist, The Flash and The Mystery of Mamo.</p></section>
+<section class="part"><p>The philosopher&#x27;s stone is an important motif in Gothic fiction, and originated in William Godwin&#x27;s 1799 novel St. Leon.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>حجر الفلاسفة هو مادة كيميائية أسطورية قادرة على تحويل المعادن الأساسية مثل الرصاص والزئبق إلى ذهب أو فضة؛ وكان يُعرف أيضًا باسم "الصبغة" و"المسحوق" وكذلك "الأسد الأحمر" للذهب و"الأسد الأبيض" للفضة. بالإضافة إلى ذلك، يعتقد الكيميائيون أنه يمكن استخدامه لصنع إكسير الحياة الذي يجعل من الممكن تجديد الشباب والخلود.</p></section>
+<section class="part"><p>لعدة قرون، كان الهدف الأكثر رواجا في الكيمياء. كان حجر الفيلسوف هو الرمز المركزي للمصطلحات الباطنية للخيمياء، إذ يرمز إلى الكمال في أبهى صوره، والإضاءة الإلهية، والنعيم السماوي. عُرفت الجهود المبذولة لاكتشاف حجر الفلاسفة باسم Magnum Opus ("العمل العظيم").</p></section>
+<section class="part"><h2>العصور القديمة</h2></section>
+<section class="part"><p>أول ذكر مكتوب معروف لحجر الفلاسفة موجود في تشيروكميتا بقلم زوسيموس البانوبوليس (حوالي 300 م): 66 كاتبًا كيميائيًا حددوا تاريخًا أطول. ويزعم إلياس أشمولي والمؤلف المجهول لكتاب غلوريا موندي (1620) أن تاريخه يعود إلى آدم الذي اكتسب معرفة الحجر مباشرة من الله. ويقال إن هذه المعرفة قد تم نقلها من خلال بطاركة الكتاب المقدس، مما يمنحهم طول العمر.: 19</p></section>
+<section class="part"><p>يمكن إرجاع الجذور النظرية التي تحدد إنشاء الحجر إلى الفلسفة اليونانية. استخدم الكيميائيون لاحقًا العناصر الكلاسيكية، ومفهوم أنيما موندي، وقصص الخلق المقدمة في نصوص مثل طيماوس لأفلاطون كمقارنات لعمليتهم. وفقًا لأفلاطون، فإن العناصر الأربعة مشتقة من مصدر مشترك أو مادة أولية (المادة الأولى)، مرتبطة بالفوضى. المادة الأولية هو أيضًا الاسم الذي يطلقه الخيميائيون على العنصر الأساسي لإنشاء حجر الفلاسفة. استمرت أهمية هذه المسألة الفلسفية الأولى طوال تاريخ الكيمياء. في القرن السابع عشر، كتب توماس فوغان، "المادة الأولى من الحجر هي نفسها المادة الأولى في كل الأشياء.": 211</p></section>
+<section class="part"><h2>العصور الوسطى</h2></section>
+<section class="part"><p>في الإمبراطورية البيزنطية والإمبراطوريات العربية، اعتمد الكيميائيون الأوائل في العصور الوسطى على أعمال زوسيموس. كان الكيميائيون البيزنطيون والإسلاميون مفتونين بمفهوم تحويل المعادن وحاولوا تنفيذ هذه العملية. قام الكيميائي المسلم جابر بن حيان في القرن الثامن - وكان جابر يُكتب بالحروف اللاتينية في كثير من الأحيان باسم جابر - بتحليل كل عنصر كلاسيكي من حيث الصفات الأساسية الأربع. كانت النار حارة وجافة، والأرض باردة وجافة، والماء بارد ورطب، والهواء حار ورطب. وافترض أن كل معدن عبارة عن مزيج من هذه المبادئ الأربعة، اثنان منها داخليان واثنان خارجيان. ومن هذه الفرضية، كان من المنطقي أن تحويل معدن إلى آخر يمكن أن يتم من خلال إعادة ترتيب صفاته الأساسية. سيتم هذا التغيير بواسطة مادة أصبحت تسمى Xerion في اليونانية والإكسير في العربية (ومنها كلمة الإكسير مشتقة). غالبًا ما كان يُنظر إليه على أنه مسحوق أحمر جاف - يُعرف أيضًا باسم "الكبريت الأحمر" - مصنوع من حجر أسطوري: حجر الفلاسفة. أصبح مسحوق الإكسير يعتبر عنصرًا حاسمًا في عملية التحويل من قبل الكيميائيين العرب اللاحقين.</p></section>
+<section class="part"><p>في القرن الحادي عشر، كان هناك جدل بين الكيميائيين الإسلاميين حول ما إذا كان تحويل المواد ممكنًا. كان المعارض الرئيسي هو العالم الفارسي الموسوعي ابن سينا (المعروف أيضًا باسم ابن سينا)، الذي دحض نظرية تحويل المواد، قائلاً: "إن العاملين في الصناعة الكيميائية يعرفون جيدًا أنه لا يمكن إحداث أي تغيير في الأنواع المختلفة من المواد، على الرغم من أنهم يمكن أن ينتجوا مظهر مثل هذا التغيير.": 196-197</p></section>
+<section class="part"><p>وفقًا للأسطورة، يقال إن العالم والفيلسوف ألبرتوس ماغنوس من القرن الثالث عشر هو الذي اكتشف حجر الفيلسوف. لم يؤكد ماغنوس اكتشافه للحجر في كتاباته، لكنه سجل أنه شهد خلق الذهب عن طريق "التحويل".: 28-30</p></section>
+<section class="part"><h2>عصر النهضة إلى أوائل العصر الحديث</h2></section>
+<section class="part"><p>آمن الخيميائي السويسري باراسيلسوس (فيليبوس أوريولوس ثيوفراستوس بومباستوس فون هوهنهايم) في القرن السادس عشر بوجود الكاهست، والذي كان يعتقد أنه عنصر غير مكتشف، حيث كانت جميع العناصر الأخرى (الأرض، النار، الماء، الهواء) مجرد أشكال مشتقة. يعتقد باراسيلسوس أن هذا العنصر كان في الواقع حجر الفلاسفة.</p></section>
+<section class="part"><p>حدد الفيلسوف الإنجليزي السير توماس براون في وصيته الروحية Religio Medici (1643) الجانب الديني للبحث عن حجر الفيلسوف عندما أعلن:</p></section>
+<section class="part"><p>لقد علمتني تناثر حجر الفلاسفة (الذي هو أكثر من تمجيد الذهب الكامل) قدرًا كبيرًا من الألوهية.</p></section>
+<section class="part"><p>يبدو أن النص الغامض الذي نُشر في القرن السابع عشر، Mutus Liber، هو دليل تعليمات رمزي لتصنيع حجر الفلاسفة. كان يُطلق عليه اسم "الكتاب الخالي من الكلمات"، وكان عبارة عن مجموعة من 15 رسمًا توضيحيًا.</p></section>
+<section class="part"><h2>في البوذية والهندوسية</h2></section>
+<section class="part"><p>ما يعادل حجر الفلاسفة في البوذية والهندوسية هو سينتاماني (مكتوب أيضًا شينتاماني.): 277 [بحاجة لمصدر أفضل] ويشار إليه أيضًا باسم باراساماني (السنسكريتية: पारसमणि)، باراس (الهندية: पारस)، وباريس (الماراثية: परिस) في اللغة السنسكريتية والهندية والمراثية على التوالي.</p></section>
+<section class="part"><p>في بوذية ماهايانا، يتم الاحتفاظ بالشينتاماني من قبل البوديساتفاس أفالوكيتيشفارا وكسيتيغاربها. ويُرى أيضًا محمولاً على ظهر لونج تا (حصان الرياح) الموضح على أعلام الصلاة التبتية. من خلال تلاوة داراني تشينتاماني، يؤكد التقليد البوذي أن المرء يصل إلى الحكمة، ويكون قادرًا على فهم حقيقة بوذا، [غامضة] ويحول آلام المرء إلى بودي (التنوير في البوذية). يقال [كلمات ابن عرس] للسماح للمرء برؤية أميتابها بوذا وحاشيته على فراش الموت. في التقليد البوذي التبتي، يتم تصوير الشينتاماني أحيانًا على أنها لؤلؤة مضيئة وهي في حوزة عدة أشكال مختلفة من بوذا.: 170</p></section>
+<section class="part"><p>في الهندوسية، يرتبط حجر الفيلسوف بالآلهة فيشنو وغانيشا. غالبًا ما يتم تصويرها على أنها جوهرة في حوزة ملك النجا أو جوهرة تزين جبين ماكارا. تحتوي "يوجا فاسيستا"، المكتوبة أصلاً في القرن العاشر الميلادي، على قصة عن حجر الفلاسفة.: 346-353</p></section>
+<section class="part"><p>كتب حكيم هندوسي عظيم [حدد] عن الإنجاز الروحي للغنوص باستخدام استعارة حجر الفيلسوف. كتب سانت دنيانيشوار (1275–1296) تعليقًا يحتوي على 17 إشارة إلى حجر الفيلسوف الذي حوّل المعدن الأساسي إلى ذهب بشكل واضح. يشرح سيدهار تيرومولار، الذي يعود تاريخه إلى القرن السابع، في كتابه الكلاسيكي تيرومانديرام، طريق البشرية إلى الخلود والألوهية. في الآية 2709 يعلن أن اسم الله شيفا هو وسيلة كيميائية تحول الجسم إلى ذهب خالد.</p></section>
+<section class="part"><p>تصوير آخر لحجر الفيلسوف هو Shyāmantaka Mani (श्यामन्तक मणि). وفقًا للأساطير الهندوسية، فإن Shyāmantaka Mani عبارة عن ياقوتة قادرة على منع جميع الكوارث الطبيعية مثل الجفاف والفيضانات وما إلى ذلك حول مالكها، فضلاً عن إنتاج ثمانية بهارات (≈1700 رطل أو 700 كجم) من الذهب يوميًا.</p></section>
+<section class="part"><h2>خصائص</h2></section>
+<section class="part"><p>الخصائص الأكثر شيوعًا هي القدرة على تحويل المعادن الأساسية إلى ذهب أو فضة، والقدرة على شفاء جميع أشكال المرض وإطالة عمر أي شخص يستهلك جزءًا صغيرًا من حجر الفيلسوف المخفف في النبيذ. تشمل الخصائص الأخرى المذكورة: إنشاء مصابيح مشتعلة بشكل دائم، وتحويل البلورات الشائعة إلى أحجار كريمة وألماس، وإحياء النباتات الميتة، وإنشاء زجاج مرن أو قابل للطرق، وإنشاء نسخة أو قزم.</p></section>
+<section class="part"><h2>الأسماء</h2></section>
+<section class="part"><p>تم استخدام العديد من المرادفات للإشارة بشكل غير مباشر إلى الحجر، مثل "الحجر الأبيض" (حساب التفاضل والتكامل الأبيض، الذي تم تحديده مع حساب التفاضل والتكامل المبيض في رؤيا 2: 17، والذي تم اعتباره رمزًا لمجد السماء)، والزاج (كما تم التعبير عنه في الاسم الخلفي Visita Interiora Terrae Rectificando Invenies Occultum Lapidem)، وأيضًا اللازورد، واللازورد الخفي، في الماء في الصندوق، و العديد من المراجع المائلة أو الصوفية أو الأسطورية مثل Adam وAer وAnimal وAlkahest وAntidotus وAntmonium وAqua benedicta وAqua volans per aeram وArcanum وAtramentum وOutumus وBasilicus وBrutorum cor وBufo وCapillus وCapistrum auri وCarbones وCerberus وChaos وCinis cineris وCcrocus وDominus philosophorum وDivider. جوهر، دراكو إكسير، فيليوس إيجنيس، فيموس، فوليوم، فراتر، جرانوم، جرانوم فرومينتي، الهيماتيت، هيبار، هربا، أعشاب، كيميا، لاك، ميلانخوليا، أوفوم فيلوسوفوروم، باناسيا سالوتيفيرا، باندورا، فينيكس، الزئبق الفلسفي، بيريت، راديس أربوريس سولاريس، ريجينا، ريكس regum، Sal metallorum، Salvator terrenus، Talcum، Thesaurus، Ventus Hermetis. تم اعتماد العديد من استعارات المسيح في العصور الوسطى من أجل اللازورد، وتم بالفعل اعتبار المسيح والحجر متطابقين بالمعنى الصوفي. اسم "الحجر" أو اللازورد نفسه مستوحى من الرموز المسيحية المبكرة، مثل بريسيليان (القرن الرابع)، الذي ذكر،</p></section>
+<section class="part"><p>Unicornis est Deus, nobis petra Christus, nobis lapis angularis Jesus, nobis hominum Homo Christus (ذو القرن الواحد هو الله، المسيح الصخرة بالنسبة لنا، يسوع حجر الزاوية بالنسبة لنا، المسيح رجل البشر بالنسبة لنا).</p></section>
+<section class="part"><p>في بعض النصوص، يطلق عليه ببساطة "الحجر"، أو حجرنا، أو في حالة كتاب توماس نورتون الترتيبي، "حجرنا اللذيذ". كثيرًا ما تم الإشادة بالحجر والإشارة إليه بمثل هذه المصطلحات.</p></section>
+<section class="part"><p>يستخدم التعبير اللاتيني lapis philosophorum، وكذلك الكلمة العربية حجر الفلاسفة التي اشتقت منها اللاتينية، صيغة الجمع للكلمة التي تشير إلى الفيلسوف. وبالتالي، فإن الترجمة الحرفية ستكون حجر الفلاسفة، وليس حجر الفلاسفة.</p></section>
+<section class="part"><h2>المظهر</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/The_First_Key_of_Basil_Valentine._Wellcome_M0012394.jpg/250px-The_First_Key_of_Basil_Valentine._Wellcome_M0012394.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>This is an illustration of the &quot;First Key of Basil Valentine&quot;, an emblem associated with the &quot;Great Work&quot; in obtaining the Philosopher&#x27;s stone (see also, The Twelve Keys of Basil Valentine). - https://wellcomeimages.org/indexplus/obf_images/4d/e5/c4e027675780e114, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:The_First_Key_of_Basil_Valentine._Wellcome_M0012394.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>أوصاف حجر الفلاسفة عديدة ومتنوعة. وفقًا للنصوص الكيميائية، جاء حجر الفلاسفة في نوعين، تم إعدادهما بطريقة متطابقة تقريبًا: الأبيض (لغرض صنع الفضة)، والأحمر (لغرض صنع الذهب)، والحجر الأبيض هو نسخة أقل نضجًا من الحجر الأحمر. تترك بعض النصوص الخيميائية القديمة والعصور الوسطى أدلة على المظهر الجسدي لحجر الفلاسفة، وتحديدًا الحجر الأحمر. غالبًا ما يقال إنه برتقالي (لون الزعفران) أو أحمر عند طحنه إلى مسحوق. أو في صورة صلبة وسطية بين الأحمر والبنفسجي، شفافة وشبيهة بالزجاج. ويقال إن الوزن أثقل من الذهب، وهو قابل للذوبان في أي سائل، وغير قابل للاحتراق بالنار.</p></section>
+<section class="part"><p>يقترح مؤلفو الكيمياء أحيانًا أن أوصاف الحجر مجازية. يتم التعبير عن المظهر هندسيًا في Atalanta Fugiens Emblem XXI:</p></section>
+<section class="part"><p>اصنع من الرجل والمرأة دائرة؛ ثم رباعي؛ من هذا مثلث. اصنع دائرة مرة أخرى، وستحصل على حجر الحكيم. هكذا يتكون الحجر، الذي لا يمكنك اكتشافه، إلا إذا تعلمت، من خلال الاجتهاد، فهم هذا التعليم الهندسي.</p></section>
+<section class="part"><p>ويصف أيضًا بمزيد من التفصيل الطبيعة الميتافيزيقية لمعنى الشارة باعتبارها اتحادًا إلهيًا بين المبادئ الأنثوية والمذكرية:</p></section>
+<section class="part"><p>وبالمثل، فإن الفلاسفة قد جعلوا الرباعي مثلثًا، أي إلى جسد وروح ونفس، والتي تظهر ثلاثة منها بثلاثة ألوان سابقة قبل الاحمرار، مثل الجسم أو الأرض في سواد زحل، والروح في بياض قمري مثل الماء، والنفس أو الهواء في سترينية شمسية: عندئذ يكون المثلث كاملاً، ولكن يجب أيضًا أن يتحول إلى دائرة، أي إلى احمرار ثابت: وبهذه العملية تتحول المرأة في الرجل، وجعل واحدًا معه، والسناري العدد الأول من الكمال المكتمل بواحد، اثنان، والعودة مرة أخرى إلى وحدة [كذا]، حيث الراحة الأبدية والسلام.</p></section>
+<section class="part"><p>يستخدم روبيسيسا تصوير العاطفة المسيحية، قائلاً إنها تصعد "من قبر الملك العظيم، مشرقة ومجيدة، منبعثة من بين الأموات، ومرتدية إكليلًا أحمر".</p></section>
+<section class="part"><h2>التفسيرات</h2></section>
+<section class="part"><p>أدت الأسماء والصفات المختلفة المخصصة لحجر الفلاسفة إلى تكهنات طويلة الأمد حول تكوينه ومصدره. تم العثور على مرشحات خارجية في المعادن والنباتات والصخور والمركبات الكيميائية ومنتجات الجسم مثل الشعر والبول والبيض. يقول جوستوس فون ليبج أنه "كان لا غنى عن إتاحة الوصول إلى كل مادة". ينبغي مراعاتها وفحصها". اعتقد الكيميائيون ذات مرة أن العنصر الرئيسي في تكوين الحجر كان عنصرًا أسطوريًا يسمى القرموط.</p></section>
+<section class="part"><p>قد يرفض الكيميائيون المحكمون الباطنيون العمل على مواد ظاهرية، وبدلاً من ذلك يوجهون بحثهم عن حجر الفلاسفة إلى الداخل. على الرغم من أن النهج الباطني والظاهري يختلطان في بعض الأحيان، فمن الواضح أن بعض المؤلفين "لا يهتمون بالمواد المادية ولكنهم يستخدمون لغة الكيمياء الظاهرة لغرض وحيد هو التعبير عن المعتقدات والتطلعات اللاهوتية أو الفلسفية أو الصوفية". يستمر تطوير تفسيرات جديدة حول المدارس الفكرية السباجيرية والكيميائية والباطنية.</p></section>
+<section class="part"><p>كما تم تفسير التحول الذي يتوسطه الحجر على أنه عملية نفسية. يخصص إدريس شاه فصلا من كتابه "الصوفيون" لتقديم تحليل مفصل للأهمية الرمزية للعمل الكيميائي مع حجر الفلاسفة. ويستند تحليله جزئيًا إلى تفسير لغوي من خلال المعادلات العربية لأحد المصطلحات الخاصة بالحجر (آزوت) وكذلك الكبريت والملح والزئبق.</p></section>
+<section class="part"><h2>الخلق</h2></section>
+<section class="part"><p>يتم إنشاء حجر الفيلسوف بالطريقة الكيميائية المعروفة باسم The Magnum Opus أو العمل العظيم. غالبًا ما يتم التعبير عنها كسلسلة من تغيرات اللون أو العمليات الكيميائية، وتتنوع التعليمات الخاصة بإنشاء حجر الفلاسفة. عند التعبير عن الألوان، قد يمر العمل بمراحل نيجريدو (أسود)، بياض (أبيض)، سترينيتاس (أصفر)، وروبيدو (أحمر). عندما يتم التعبير عنها كسلسلة من العمليات الكيميائية، فإنها غالبًا ما تتضمن سبع أو اثنتي عشرة مرحلة تنتهي بالضرب والإسقاط.</p></section>
+<section class="part"><h2>الفن والترفيه</h2></section>
+<section class="part"><p>لقد كان حجر الفلاسفة مصدر إلهام أو قصة أو موضوع لعدد لا يحصى من الأعمال الفنية: الرسوم المتحركة، والقصص المصورة، والأفلام، والمؤلفات الموسيقية، والروايات، وألعاب الفيديو. تشمل الأمثلة هاري بوتر وحجر الفيلسوف، كما في الأعلى، وفي الأسفل، والكيميائي المعدني الكامل، والفلاش، وسر مامو.</p></section>
+<section class="part"><p>يعد حجر الفيلسوف فكرة مهمة في الخيال القوطي، وقد نشأ في رواية ويليام جودوين عام 1799 بعنوان سانت ليون.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="nicolas-flamel">Nicolas Flamel</a></div></div></div>
+
+<div class="rate" data-k="philosopher-s-stone" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Philosopher&#x27;s_stone" target="_blank" rel="noopener">Wikipedia &mdash; Philosopher&#x27;s stone</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Joseph Wright of Derby, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Philosopher&#x27;s_stone" target="_blank" rel="noopener">ويكيبيديا &mdash; Philosopher&#x27;s stone</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Joseph Wright of Derby, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

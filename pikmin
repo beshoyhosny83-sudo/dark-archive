@@ -1,0 +1,327 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Pikmin" data-title-ar="Pikmin"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pikmin &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/pikmin"><meta property="og:url" content="https://strange-history.pages.dev/pikmin"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Pikmin"><meta property="og:description" content="Captain Olimar crash-lands on an unknown planet and befriends plant-animal creatures that he names Pikmin after their similarity to the brand of carrots called &quot;Pikpik carrots&quot;.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Survival" data-ar="البقاء">Survival</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Survival" data-ar="البقاء">Survival</div><h1 data-en="Pikmin" data-ar="Pikmin">Pikmin</h1>
+<p class="hook" data-en="Pikmin is a real-time strategy and puzzle video game series created by Shigeru Miyamoto, and developed and published by Nintendo." data-ar="">Pikmin is a real-time strategy and puzzle video game series created by Shigeru Miyamoto, and developed and published by Nintendo.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 3/5</span><span>13 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,059 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Pikmin is a real-time strategy and puzzle video game series created by Shigeru Miyamoto, and developed and published by Nintendo. The games focus on directing a legion of plant-like creatures called Pikmin to collect objects, fight enemies, and navigate diverse environments. The game is set on a miniature scale, turning small obstacles such as puddles, rocks, and bug-like fauna into serious hazards for the player character and the Pikmin.</p></section>
+<section class="part"><p>The Pikmin series features four main entries and two spin-offs. The first two, Pikmin (2001) and Pikmin 2 (2004), were made and released for the GameCube and later ported to the Wii as New Play Control! titles in 2008 and 2009. Pikmin 2 was re-released in the Nintendo Selects series in 2012. Both titles were remastered for the Nintendo Switch in 2023 as Pikmin 1+2. A third installment, Pikmin 3, was released for the Wii U in 2013. An enhanced port of Pikmin 3 for the Nintendo Switch, Pikmin 3 Deluxe, was released in 2020. The series&#x27; first handheld game, Hey! Pikmin, was released for the Nintendo 3DS in 2017. Pikmin 4 was released for the Nintendo Switch in 2023. Pikmin Bloom, the series&#x27; mobile spin-off, was released for iOS and Android in 2021. Pikmin Finder, an augmented reality browser-based mobile game, was released in 2023.</p></section>
+<section class="part"><h2>Gameplay</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/en/thumb/f/fb/Pikmin_gameplay.jpg/250px-Pikmin_gameplay.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Olimar, surrounded by Pikmin, stands by Pellet Posies (right) that can be brought to the Pikmin Onion to grow more Pikmin. - The screenshot can or could be obtained from Nintendo., Fair use &middot; <a href="https://commons.wikimedia.org/wiki/File:Pikmin_gameplay.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The series has elements of real-time strategy gameplay with an explorable overworld and a directly controllable character in a third-person semi-isometric view. The Pikmin games focus on exploring an Earth-like planet named PNF-404, and controlling a crowd of the titular Pikmin. Pikmin are intelligent, loyal, multicolored, plant-animal hybrids that follow the orders of their leader. There have been multiple leaders throughout the series, with the first and most notable being Captain Olimar, a tiny alien from the planet Hocotate introduced in the original Pikmin. Pikmin 2 features Olimar&#x27;s co-worker Louie and their boss The President who are also playable leaders. Pikmin 3 features leaders from a new alien species. They are Alph, Brittany and Charlie, who come from the planet Koppai and are similar to the Hocotatians, but possess some different features, notably rounded ears instead of pointed ones. Pikmin 4 features a customizable character who is part of an interplanetary rescue team and assisted by Oatchi, a space dog creature with unique abilities.</p></section>
+<section class="part"><p>Pikmin are sent to perform several tasks, with the primary one being the retrieval of items relative to the mission of each game. The player must direct the Pikmin to overcome obstacles and PNF-404&#x27;s fauna. Individual Pikmin are small and weak against most predators, and some are best suited for certain tasks. It is the responsibility of the player to direct the Pikmin appropriately to ensure successful retrievals of items, avoid danger, and quickly overcome any obstacles and predators. Gameplay is divided into individual days, each of which consists of approximately 13 minutes, in which the player is encouraged to accomplish as much as possible before sunset. At sunset, monsters come out and will eat any Pikmin either left without a leader or far enough away from their mothership, or &quot;Onion&quot;.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/en/thumb/1/17/Pikmin_species.jpg/500px-Pikmin_species.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The varying Pikmin types (left to right): Blue Pikmin, Yellow Pikmin, Red Pikmin, Winged Pikmin, Rock Pikmin, White Pikmin, Purple Pikmin, Ice Pikmin, and Glow Pikmin - The screenshot can or could be obtained from Nintendo., Fair use &middot; <a href="https://commons.wikimedia.org/wiki/File:Pikmin_species.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Pikmin appear in a variety of colors, which signify the Pikmin&#x27;s abilities and resistance to environmental hazards. The first Pikmin game featured three colors: Red, Yellow and Blue. Red Pikmin are immune to fire, Blue Pikmin can safely move through the water thanks to their gills, and Yellow Pikmin can be thrown higher than other Pikmin, and can carry bomb rocks. Their abilities have shifted throughout the franchise, and the sequels have introduced new Pikmin types: White, Purple, Rock, Winged, Ice, and Glow Pikmin. More Pikmin of the appropriate type can be created by feeding their Onion defeated enemies or pellets. The Onions travel alongside the leader&#x27;s ship as it flies to different locations on the planet PNF-404.</p></section>
+<section class="part"><h2>Plot</h2></section>
+<section class="part"><p>Captain Olimar crash-lands on an unknown planet and befriends plant-animal creatures that he names Pikmin after their similarity to the brand of carrots called &quot;Pikpik carrots&quot;. He has to gather the missing pieces of his broken spaceship to escape before his air supply completely runs out, and he succumbs to the planet&#x27;s oxygen-rich atmosphere, which is poisonous to his species. Pikmin features three endings, depending on the number of spaceship parts reclaimed. Reclaiming all thirty parts by the final day results in the best ending: Olimar waves goodbye to the Pikmin, who proceed to defend themselves on their own at nighttime, while Onions of various colors observe his departure as he looks back on the unknown planet before returning home. Reclaiming at least the twenty-five required parts by the final day results in the normal ending: Olimar quickly departs, while one of each type of Pikmin runs toward his ship to watch him depart. Lastly, failing to reclaim the twenty-five required parts by the final day results in the worst ending: Olimar crash-lands back onto the planet, succumbs to oxygen poisoning, and is taken by several Pikmin to be placed into an Onion, which converts him into a Pikmin-Hocotatian hybrid.</p></section>
+<section class="part"><p>Pikmin 2 takes place immediately following the events of Pikmin. When Olimar returns to his home planet Hocotate, he discovers that his employer, Hocotate Freight, has gone into severe debt. When the company&#x27;s president discovers that the souvenir that Olimar has brought back with him is significantly valuable, he orders Olimar and Louie, another employee, to journey back to the Pikmin planet and gather treasure to pay off the debt. After gathering enough to do so and go home, Olimar accidentally leaves Louie behind. He returns with the company president to search for Louie and any remaining treasure. They find an unresponsive Louie being guarded by a creature called the Titan Dweevil, defeat it to save Louie, and take him home.</p></section>
+<section class="part"><p>Hocotate Freight goes into debt a second time, and Louie and Olimar go yet again to gather more treasure. Unknown to them, Alph, Brittany, and Charlie—the player characters of Pikmin 3—travel to the Pikmin planet in search of fruit to alleviate a famine on their home world, Koppai. A mysterious malfunction causes their ship, the S. S. Drake, to crash, and in the ensuing chaos, the trio lose the cosmic drive key they need to go home. The Koppaites learn through data files scattered throughout the land that their Hocotatian author has mistaken it for a treasure and taken it. After mistaking Louie for the files&#x27; author and saving him twice, the trio find and rescue Olimar from a strange being called the Plasm Wraith. Olimar returns the cosmic drive key, and everyone departs.</p></section>
+<section class="part"><p>The events of Pikmin 4 are inconsistent with those of the first three games: Olimar finds a space dog in addition to the Pikmin after he crashes and sends a distress signal with his voyage logs attached. The rescue team that responds to the signal also crashes on the planet, and a rookie rescue officer goes to rescue both the original team and Olimar.</p></section>
+<section class="part"><h2>2001–2003: Pikmin</h2></section>
+<section class="part"><p>Pikmin is the first game in the series, released on October 26, 2001. The game was ported to the Wii in 2009 as a New Play Control! title, which was made available on the Wii U&#x27;s Virtual Console service in North America in 2016. An HD remaster of the game was released for Nintendo Switch in 2023.</p></section>
+<section class="part"><h2>2004–2012: Pikmin 2</h2></section>
+<section class="part"><p>Pikmin 2, released in 2004, has the player collect human artifacts (such as bottle caps, gadgets, and food items) that are referred to as treasure on Hocotate. The player controls both Olimar and his coworker Louie, alternating between the two characters to divide and accomplish more tasks during a single day. Unlike the first game, Pikmin 2 has no deadline, so the player can spend as many days as desired to collect all the treasure.</p></section>
+<section class="part"><p>Like its predecessor, Pikmin 2 was ported to the Wii in 2009 (or 2012 in North America) as a New Play Control! title was made available on the Wii U&#x27;s Virtual Console service in Europe in 2016. An HD remaster of the game was released for Nintendo Switch in 2023.</p></section>
+<section class="part"><h2>2013–2022: Pikmin 3 and spin-offs</h2></section>
+<section class="part"><p>On June 5, 2012, at Nintendo&#x27;s E3 press conference, Pikmin 3 was announced and featured a trailer that revealed the inclusion of the new Rock Pikmin. Six days later, a second trailer was released that revealed the new Winged Pikmin and other aspects of the game. Originally intended to be released within the Wii U&#x27;s launch window, Pikmin 3 was delayed and instead released in mid-2013.</p></section>
+<section class="part"><p>On August 5, 2020, Nintendo announced Pikmin 3 Deluxe, an enhanced port of Pikmin 3 for the Nintendo Switch, for release on October 30, 2020, via Twitter.</p></section>
+<section class="part"><p>A Nintendo 3DS entry in the series was announced in a Nintendo Direct in September 2016 as a side-scrolling action game due for release in 2017. In another Nintendo Direct in April 2017, the game&#x27;s title was announced as Hey! Pikmin and its release date was announced to be July 28, 2017. The game was developed by Arzest.</p></section>
+<section class="part"><p>On March 22, 2021, Niantic, known primarily for the mobile game Pokémon Go, announced a Pikmin game for mobile devices. Little was known at the time of announcement, except that it will feature similar gameplay to Pokémon Go, using augmented reality technology. A playable prototype was released for select users in Singapore the same day the game was announced. On October 26, 2021, the game was revealed to be titled Pikmin Bloom and launched immediately in Australia and Singapore.</p></section>
+<section class="part"><h2>2023–present: Pikmin 4 and spin-offs</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Shigeru_Miyamoto_20150610_%28cropped_4%29.jpg/250px-Shigeru_Miyamoto_20150610_%28cropped_4%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Pikmin creator Shigeru Miyamoto in 2015 - Minister&#x27;s Secretariat Personnel Division, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Shigeru_Miyamoto_20150610_%28cropped_4%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In September 2015, Shigeru Miyamoto said that Pikmin 4 was in development, and &quot;very close to completion&quot;. On July 7, 2016, Miyamoto said in an E3 interview with Game Rant that Pikmin 4 was still in development, though at a lower priority. On June 19, 2017, Miyamoto reassured Eurogamer that the game was still &quot;progressing&quot;. In the years to follow, the game was widely considered vaporware until it was officially unveiled on September 13, 2022.</p></section>
+<section class="part"><p>Pikmin 4 was developed using Unreal Engine, its first use in an internally developed Nintendo EPD game, although the game was co-developed with Eighting. Lead staff include veteran Pikmin developer Yuji Kando, who was one of the two directors of Pikmin 3 and returned as chief director and programming director; Yutaka Hiramuki as game design and lead writer, responsible for the level design and story similarly to his responsibilities on Pikmin 3; Takashi Tezuka, who returned as the mainline series producer, a role he has held since Pikmin 2, and Shigeru Miyamoto, who returned as the general producer, the same position he had in Pikmin 3.</p></section>
+<section class="part"><p>Throughout the series, two styles of gameplay had emerged: a shorter, more focused challenge that encourages resource management and multitasking with an ultimate time limit, seen in Pikmin (2001) and Pikmin 3, and a longer experience featuring the collection of treasures within dangerous underground caves that focus more on the aspect of resource management without time limits in Pikmin 2. In Pikmin 4, the team aimed to appease fans of both gameplay types by trying to mix both styles into one, as well as make a highly approachable and accessible game, considering the series&#x27; relative lack of success in reaching general audiences. Additionally, the team wanted to incorporate new and exciting elements as selling points, such as Oatchi. This resulted in an extended development period, with many discussions among staff.</p></section>
+<section class="part"><p>Pikmin 4 was announced by Miyamoto in a Nintendo Direct on September 13, 2022. The teaser trailer gives a brief glimpse of the game&#x27;s environment, without any gameplay or story details. In the February 8, 2023, Nintendo Direct, Pikmin 4 was revealed to launch on July 21, 2023. A demo was released on June 28, 2023. Pikmin 4 was released on July 21, 2023, for the Nintendo Switch. It received positive reviews from critics, who praised the game&#x27;s level design, visuals, score, large amount of content, and accessibility to newcomers, while criticizing the limited multiplayer options and low difficulty. The game was commercially successful, selling over three million units worldwide, making it the best-selling game in the series.</p></section>
+<section class="part"><p>The first two games in the series were remastered for the Nintendo Switch in September 2023 as Pikmin 1+2. Pikmin Finder was released in 2023 and is an augmented reality browser-based mobile game. Developed and published by Nintendo using Niantic&#x27;s 8th Wall development platform, the game involves using the player&#x27;s mobile camera to display Pikmin and command them to carry treasure back to the player. The game was distributed in early September to coincide with Nintendo Live. On December 31, 2024, Nintendo announced on the game&#x27;s webpage that Finder&#x27;s services had been discontinued.</p></section>
+<section class="part"><h2>Reception</h2></section>
+<section class="part"><p>The Pikmin series has received generally positive reviews. The series has been praised for its strategic gameplay based on time and resource management, as well as its graphics; Philip Kollar of Polygon described Pikmin 3 as &quot;one of those rare pieces of evidence that a modern Nintendo can still produce something wholly unique.&quot;</p></section>
+<section class="part"><p>In a positive review for Pikmin 4, IGN&#x27;s Jada Griffin wrote that the co-op feature was &quot;more of an assist mode. rather than an actual co-op mode,&quot; in contrast to the series&#x27; second and third iterations.</p></section>
+<section class="part"><h2>Legacy</h2></section>
+<section class="part"><p>Olimar was introduced as a playable character in the Super Smash Bros. series beginning with 2008&#x27;s Super Smash Bros. Brawl, and has appeared in every subsequent entry. He commands the Pikmin in battle and, like in the Pikmin series, he is almost entirely dependent on them. Olimar can pluck new Pikmin from the ground at any time unless he has the maximum number of Pikmin allowed; he can command up to six in Brawl, and three in subsequent games. The Pikmin, as in the Pikmin series, are fragile and can be trounced, but new ones can be plucked from the stage immediately after. Olimar&#x27;s Final Smash, a signature one-use technique, shows him getting into his Hocotate Spaceship and flying off into the sky, while Red Bulborbs attack the other players on the ground. The ship then plummets to the ground and causes an explosion, dealing damage and knockback to opposing players as Olimar is ejected from it. Super Smash Bros. Brawl also features a playable stage called Distant Planet, based on the general setting of the Pikmin&#x27;s home planet featured in the first three Pikmin games. The same stage returned in Super Smash Bros. for Nintendo 3DS, while Super Smash Bros. for Wii U added a stage based on Pikmin 3; both stages returned in Super Smash Bros. Ultimate. Alph from Pikmin 3 appears as an alternate costume for Olimar beginning with 3DS and Wii U.</p></section>
+<section class="part"><p>Pikmin appear in the Nintendo 3DS built-in application AR Games. Pikmin make a cameo during the process of transferring downloadable content from a Nintendo DSi to a 3DS, (or transferring from a 3DS to another 3DS or 2DS) with various types of Pikmin carrying the data over. A similar animation occurs when transferring saved data and other information from a Wii to an SD card using the Wii U transfer application, and a second animation, picking up where the first one leaves off, appears when completing the transfer from the SD card to a Wii U.</p></section>
+<section class="part"><p>Nintendo Land includes the series in a team attraction titled Pikmin Adventure, where players&#x27; Mii&#x27;s fight robotic versions of familiar Pikmin foes. Pikmin Adventure utilizes the Wii U GamePad and Wii Remote; the former controls Olimar, whereas the latter allows other players to play as Pikmin. On the Game Boy Advance, the card-based Nintendo e-Reader peripheral included Pikmin minigames exclusive to Japan following the release of Pikmin 2, titled Pikmin 2-E. In the various minigames, players control either Olimar or the Pikmin to complete various puzzles.</p></section>
+<section class="part"><p>Pikmin franchise amiibo figures can be used to unlock a Pikmin Mii costume in Mario Kart 8 Deluxe, and Pikmin character costumes in Super Mario Maker.</p></section>
+<section class="part"><p>Several red, yellow, and blue Pikmin can be found across the land on ledges of Super Nintendo World at Universal Studios Japan, with some carrying objects like coins from the Mario franchise and a berry. In 2025, Miyamoto confirmed that Pikmin can appear across any Nintendo franchise seamlessly, and they have since appeared in the DLC for Super Mario Bros. Wonder and The Super Mario Galaxy Movie.</p></section>
+<section class="part"><p>Pikmin gummy candy was released exclusively in Japan in September 2021. This candy included grape-flavored blues, apple-flavored reds, orange-flavored yellows, and lemon-flavored white Pikmin.</p></section>
+<section class="part"><p>A manga-style comic strip based on the Pikmin series, written by Kino Takahashi, was first published on June 21, 2023.</p></section>
+<section class="part"><p>In a Nintendo Direct on November 1, 2026, Miyamoto announced that Nintendo would refer to November 1 as &quot;Pikmin Day&quot;, explaining that three Pikmin (specifically the original three types, Red, Yellow, and Blue) lined up next to each other resemble three ones, as seen when the date is presented as &quot;11.1&quot;.</p></section>
+<section class="part"><h2>Pikmin Short Movies</h2></section>
+<section class="part"><p>On November 5, 2014, three short, animated Pikmin movies were released on the Wii U and Nintendo 3DS eShop, after being shown at the Tokyo International Film Festival. The films, &quot;The Night Juicer&quot;, &quot;Treasure in a Bottle&quot;, and &quot;Occupational Hazards&quot;, each feature groups of Pikmin and often Captain Olimar as well. To commemorate the films, puzzles related to them were made available in the Puzzle Swap game mode of StreetPass Mii Plaza. They were later uploaded to YouTube to promote Pikmin 3 Deluxe.</p></section>
+<section class="part"><h2>Close to You</h2></section>
+<section class="part"><p>On October 7, 2025, an animated short film featuring a baby chasing a moving pacifier, with Pikmin motifs, was released, leading to speculation that it was related to the Pikmin series. Others incorrectly guessed that it was an origin story to the Mario character Rosalina for The Super Mario Galaxy Movie, pointing out the baby&#x27;s similar appearance. The next day, Nintendo released a second version of the short film on the Nintendo Today! app that revealed that the pacifier was being moved by previously invisible Pikmin. Whereas the first short featured a piano piece, the second short featured a more complete instrumentation. On October 22, 2025, both versions were released together on YouTube. The shorts were the first to be produced by Nintendo in-house, by its animation studio Nintendo Pictures.</p></section>
+<section class="part"><h2>Hello! Pikmin</h2></section>
+<section class="part"><p>In the Pikmin Day Direct on November 1, 2026, Nintendo announced a new series of animated Pikmin short movies produced by Nintendo Pictures and Miyamoto titled Hello! Pikmin. The first of these, titled &quot;Frog&quot;, was shown in the Direct, the second, &quot;Dream&quot;, was released on Nintendo Today! and YouTube the following day, and the third, &quot;Bowling&quot;, was released on YouTube. Additional short films are scheduled to release once a month.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>بيكمين هي سلسلة ألعاب فيديو ألغاز وإستراتيجية في الوقت الفعلي أنشأها شيجيرو مياموتو، وتم تطويرها ونشرها بواسطة نينتندو. تركز الألعاب على توجيه مجموعة كبيرة من المخلوقات الشبيهة بالنباتات تسمى Pikmin لجمع الأشياء ومحاربة الأعداء والتنقل في بيئات متنوعة. تم تعيين اللعبة على نطاق مصغر، مما يحول العوائق الصغيرة مثل البرك والصخور والحيوانات الشبيهة بالحشرات إلى مخاطر جسيمة على شخصية اللاعب وPikmin.</p></section>
+<section class="part"><p>تتميز سلسلة Pikmin بأربعة إدخالات رئيسية واثنتين من العناصر العرضية. تم إنتاج أول لعبتين، Pikmin (2001) وPikmin 2 (2004)، وإصدارهما لـ GameCube وتم نقلهما لاحقًا إلى Wii كعنصر تحكم جديد في اللعب! تم إعادة إصدار Pikmin 2 في سلسلة Nintendo Selects في عام 2012. تمت إعادة صياغة كلا العنوانين لجهاز Nintendo Switch في عام 2023 باسم Pikmin 1+2. تم إصدار الدفعة الثالثة، Pikmin 3، لجهاز Wii U في عام 2013. وتم إصدار منفذ محسّن لـ Pikmin 3 لجهاز Nintendo Switch، Pikmin 3 Deluxe، في عام 2020. أول لعبة محمولة في السلسلة، Hey! تم إصدار Pikmin لـ Nintendo 3DS في عام 2017. تم إصدار Pikmin 4 لـ Nintendo Switch في عام 2023. تم إصدار Pikmin Bloom، العرض العرضي للسلسلة على الأجهزة المحمولة، لنظامي iOS وAndroid في عام 2021. تم إصدار Pikmin Finder، وهي لعبة محمولة تعتمد على متصفح الواقع المعزز، في عام 2023.</p></section>
+<section class="part"><h2>طريقة اللعب</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/en/thumb/f/fb/Pikmin_gameplay.jpg/250px-Pikmin_gameplay.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Olimar, surrounded by Pikmin, stands by Pellet Posies (right) that can be brought to the Pikmin Onion to grow more Pikmin. - The screenshot can or could be obtained from Nintendo., Fair use &middot; <a href="https://commons.wikimedia.org/wiki/File:Pikmin_gameplay.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تحتوي السلسلة على عناصر من أسلوب اللعب الاستراتيجي في الوقت الفعلي مع عالم خارجي قابل للاستكشاف وشخصية يمكن التحكم فيها مباشرة في منظور شبه متساوي القياس من منظور الشخص الثالث. تركز ألعاب Pikmin على استكشاف كوكب شبيه بالأرض يُدعى PNF-404، والتحكم في حشد من Pikmin الفخري. Pikmin هي هجينة ذكية ومخلصة ومتعددة الألوان من النبات والحيوان تتبع أوامر زعيمها. كان هناك العديد من القادة طوال السلسلة، أولهم وأبرزهم هو الكابتن أوليمار، وهو كائن فضائي صغير من كوكب هوكوتات تم تقديمه في بيكمين الأصلية. تتميز لعبة Pikmin 2 بزميل Olimar Louie ورئيسهم الرئيس وهم أيضًا قادة يمكن اللعب بهم. تتميز لعبة Pikmin 3 بقادة من كائنات فضائية جديدة. وهم ألف وبريتاني وتشارلي، الذين ينحدرون من كوكب كوباي ويشبهون الهوكوتاتيين، لكنهم يمتلكون بعض السمات المختلفة، وأبرزها الآذان المستديرة بدلاً من الآذان المدببة. تتميز Pikmin 4 بشخصية قابلة للتخصيص وهي جزء من فريق إنقاذ بين الكواكب ويساعدها Oatchi، وهو مخلوق كلب فضائي يتمتع بقدرات فريدة.</p></section>
+<section class="part"><p>يتم إرسال Pikmin لأداء عدة مهام، أولها هو استرجاع العناصر المتعلقة بمهمة كل لعبة. يجب على اللاعب توجيه Pikmin للتغلب على العقبات وحيوانات PNF-404. إن أفراد البيكمين صغيرة وضعيفة في مواجهة معظم الحيوانات المفترسة، وبعضها مناسب بشكل أفضل لمهام معينة. تقع على عاتق اللاعب مسؤولية توجيه Pikmin بشكل مناسب لضمان استرجاع العناصر بنجاح وتجنب الخطر والتغلب بسرعة على أي عقبات أو حيوانات مفترسة. تنقسم طريقة اللعب إلى أيام فردية، يتكون كل منها من 13 دقيقة تقريبًا، حيث يتم تشجيع اللاعب على إنجاز أكبر قدر ممكن قبل غروب الشمس. عند غروب الشمس، تخرج الوحوش وتأكل أي بيكمين إما ترك بدون قائد أو بعيدًا بما يكفي عن سفينتهم الأم، أو "البصل".</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/en/thumb/1/17/Pikmin_species.jpg/500px-Pikmin_species.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The varying Pikmin types (left to right): Blue Pikmin, Yellow Pikmin, Red Pikmin, Winged Pikmin, Rock Pikmin, White Pikmin, Purple Pikmin, Ice Pikmin, and Glow Pikmin - The screenshot can or could be obtained from Nintendo., Fair use &middot; <a href="https://commons.wikimedia.org/wiki/File:Pikmin_species.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تظهر بيكمين في مجموعة متنوعة من الألوان، مما يدل على قدرات بيكمين ومقاومته للمخاطر البيئية. ظهرت لعبة Pikmin الأولى بثلاثة ألوان: الأحمر والأصفر والأزرق. Red Pikmin محصن ضد النار، ويمكن لـ Blue Pikmin التحرك بأمان عبر الماء بفضل خياشيمه، ويمكن رمي Yellow Pikmin أعلى من Pikmin الآخرين، ويمكنه حمل صخور القنابل. لقد تغيرت قدراتهم في جميع أنحاء الامتياز، وقدمت التتابعات أنواعًا جديدة من Pikmin: White وPurple وRock وWinged وIce وGlow Pikmin. يمكن إنشاء المزيد من Pikmin من النوع المناسب عن طريق إطعام الأعداء أو الكريات المهزومة بالبصل. يسافر البصل جنبًا إلى جنب مع سفينة القائد وهي تطير إلى مواقع مختلفة على الكوكب PNF-404.</p></section>
+<section class="part"><h2>حبكة</h2></section>
+<section class="part"><p>يهبط الكابتن أوليمار على كوكب مجهول ويصادق مخلوقات نباتية وحيوانية يسميها بيكمين بعد تشابهها مع نوع الجزر الذي يسمى "جزر بيكبيك". عليه أن يجمع القطع المفقودة من سفينته الفضائية المكسورة للهروب قبل أن ينفد الهواء تمامًا، ويستسلم للجو الغني بالأكسجين للكوكب، وهو سام لجنسه. بيكمين يتميز بثلاث نهايات، اعتمادًا على عدد أجزاء سفينة الفضاء المستصلحة. تؤدي استعادة جميع الأجزاء الثلاثين بحلول اليوم الأخير إلى أفضل نهاية: أوليمار يلوح وداعًا لبيكمين، الذين يشرعون في الدفاع عن أنفسهم بمفردهم في الليل، بينما يراقب البصل ذو الألوان المختلفة رحيله وهو ينظر إلى الكوكب المجهول قبل العودة إلى المنزل. تؤدي استعادة الأجزاء الخمسة والعشرين المطلوبة على الأقل بحلول اليوم الأخير إلى النهاية الطبيعية: يغادر أوليمار بسرعة، بينما يركض واحد من كل نوع من بيكمين نحو سفينته لمشاهدته وهو يغادر. أخيرًا، يؤدي الفشل في استعادة الأجزاء الخمسة والعشرين المطلوبة بحلول اليوم الأخير إلى أسوأ نهاية: يهبط أوليمار عائداً إلى الكوكب، ويستسلم لتسمم الأكسجين، ويأخذه العديد من بيكمين ليوضع في بصلة، مما يحوله إلى هجين بيكمين وهوكوتاتيان.</p></section>
+<section class="part"><p>تدور أحداث Pikmin 2 مباشرة بعد أحداث Pikmin. عندما يعود أوليمار إلى كوكبه الأصلي هوكوتات، يكتشف أن صاحب العمل، هوكوتات فريت، قد دخل في ديون شديدة. عندما اكتشف رئيس الشركة أن الهدية التذكارية التي أحضرها أوليمار معه ذات قيمة كبيرة، أمر أوليمار ولوي، وهو موظف آخر، بالعودة إلى كوكب بيكمين وجمع الكنز لسداد الديون. بعد جمع ما يكفي للقيام بذلك والعودة إلى المنزل، يترك أوليمار لوي خلفه عن طريق الخطأ. يعود مع رئيس الشركة للبحث عن Louie وأي كنز متبقي. وجدوا Louie غير مستجيب يحرسه مخلوق يُدعى Titan Dweevil، وهزموه لإنقاذ Louie، وأخذه إلى المنزل.</p></section>
+<section class="part"><p>يقع Hocotate Freight في الديون للمرة الثانية، ويذهب Louie وOlimar مرة أخرى لجمع المزيد من الكنوز. يسافر ألف وبريتاني وتشارلي - شخصيات اللاعب في Pikmin 3 - دون علمهم، إلى كوكب Pikmin بحثًا عن الفاكهة للتخفيف من حدة المجاعة في عالمهم الأصلي، Koppai. يتسبب عطل غامض في تحطم سفينتهم، S. S. Drake، وفي الفوضى التي تلت ذلك، يفقد الثلاثي مفتاح المحرك الكوني الذي يحتاجونه للعودة إلى المنزل. يتعلم الكوباتيون من خلال ملفات البيانات المنتشرة في جميع أنحاء الأرض أن مؤلفهم الهوكوتاتي أخطأ في اعتبارها كنزًا وأخذها. بعد الخلط بين Louie ومؤلف الملفات وإنقاذه مرتين، يجد الثلاثي Olimar وينقذونه من كائن غريب يُدعى Plasm Wraith. يعيد Olimar مفتاح القيادة الكونية ويغادر الجميع.</p></section>
+<section class="part"><p>أحداث Pikmin 4 غير متوافقة مع أحداث الألعاب الثلاث الأولى: عثر Olimar على كلب فضائي بالإضافة إلى Pikmin بعد تحطمه وأرسل إشارة استغاثة مرفقة بسجلات رحلته. فريق الإنقاذ الذي يستجيب للإشارة يتعطل أيضًا على الكوكب، ويذهب ضابط إنقاذ مبتدئ لإنقاذ كل من الفريق الأصلي وأوليمار.</p></section>
+<section class="part"><h2>2001-2003: بيكمين</h2></section>
+<section class="part"><p>Pikmin هي أول لعبة في السلسلة، تم إصدارها في 26 أكتوبر 2001. تم نقل اللعبة إلى Wii في عام 2009 كعنصر تحكم جديد في اللعب! العنوان، والذي تم توفيره على خدمة Wii U's Virtual Console في أمريكا الشمالية في عام 2016. تم إصدار نسخة معدلة عالية الدقة من اللعبة لـ Nintendo Switch في عام 2023.</p></section>
+<section class="part"><h2>2004-2012: بيكمين 2</h2></section>
+<section class="part"><p>بيكمين 2، تم إصداره في عام 2004، حيث يقوم اللاعب بجمع القطع الأثرية البشرية (مثل أغطية الزجاجات والأدوات والمواد الغذائية) التي يشار إليها باسم الكنز في Hocotate. يتحكم اللاعب في كل من Olimar وزميله في العمل Louie، حيث يتناوب بين الشخصيتين لتقسيم وإنجاز المزيد من المهام خلال يوم واحد. على عكس اللعبة الأولى، لا يوجد موعد نهائي للعبة Pikmin 2، لذلك يمكن للاعب قضاء أي عدد يرغب فيه من الأيام لجمع كل الكنوز.</p></section>
+<section class="part"><p>مثل سابقتها، تم نقل Pikmin 2 إلى Wii في عام 2009 (أو 2012 في أمريكا الشمالية) كعنصر تحكم جديد في اللعب! تم توفير العنوان على خدمة Virtual Console الخاصة بـ Wii U في أوروبا في عام 2016. وتم إصدار نسخة معدلة عالية الدقة من اللعبة لـ Nintendo Switch في عام 2023.</p></section>
+<section class="part"><h2>2013-2022: بيكمين 3 والعروض العرضية</h2></section>
+<section class="part"><p>في 5 يونيو 2012، في المؤتمر الصحفي لـ Nintendo E3، تم الإعلان عن Pikmin 3 وتضمنت مقطعًا دعائيًا يكشف عن تضمين Rock Pikmin الجديد. بعد ستة أيام، تم إصدار مقطع دعائي ثانٍ يكشف عن Winged Pikmin الجديد وجوانب أخرى من اللعبة. كان من المقرر في الأصل إطلاق لعبة Pikmin 3 ضمن نافذة إطلاق جهاز Wii U، إلا أنه تم تأجيلها وإصدارها بدلاً من ذلك في منتصف عام 2013.</p></section>
+<section class="part"><p>في 5 أغسطس 2020، أعلنت نينتندو عن Pikmin 3 Deluxe، وهو منفذ محسّن لـ Pikmin 3 لـ Nintendo Switch، لإصداره في 30 أكتوبر 2020 عبر Twitter.</p></section>
+<section class="part"><p>تم الإعلان عن إدخال Nintendo 3DS في السلسلة في Nintendo Direct في سبتمبر 2016 كلعبة حركة ذات تمرير جانبي من المقرر إصدارها في عام 2017. وفي Nintendo Direct آخر في أبريل 2017، تم الإعلان عن عنوان اللعبة باسم Hey! تم الإعلان عن Pikmin وتاريخ إصدارها في 28 يوليو 2017. تم تطوير اللعبة بواسطة Arzest.</p></section>
+<section class="part"><p>في 22 مارس 2021، أعلنت شركة Niantic، المعروفة في المقام الأول بلعبة الهاتف المحمول Pokémon Go، عن لعبة Pikmin للأجهزة المحمولة. لم يكن معروفًا سوى القليل في وقت الإعلان، باستثناء أنها ستحتوي على طريقة لعب مشابهة للعبة Pokémon Go، باستخدام تقنية الواقع المعزز. تم إصدار نموذج أولي قابل للتشغيل لمستخدمين محددين في سنغافورة في نفس يوم الإعلان عن اللعبة. في 26 أكتوبر 2021، تم الكشف عن عنوان اللعبة Pikmin Bloom وتم إطلاقها على الفور في أستراليا وسنغافورة.</p></section>
+<section class="part"><h2>2023 إلى الوقت الحاضر: بيكمين 4 والعروض الجانبية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Shigeru_Miyamoto_20150610_%28cropped_4%29.jpg/250px-Shigeru_Miyamoto_20150610_%28cropped_4%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Pikmin creator Shigeru Miyamoto in 2015 - Minister&#x27;s Secretariat Personnel Division, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Shigeru_Miyamoto_20150610_%28cropped_4%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في سبتمبر 2015، قال شيجيرو مياموتو إن بيكمين 4 كانت قيد التطوير، و"قريبة جدًا من الاكتمال". في 7 يوليو 2016، قال مياموتو في مقابلة مع Game Rant في E3 أن Pikmin 4 لا تزال قيد التطوير، على الرغم من أنها ذات أولوية أقل. في 19 يونيو 2017، أكد مياموتو لموقع Eurogamer أن اللعبة لا تزال "تتقدم". في السنوات التالية، اعتُبرت اللعبة على نطاق واسع بمثابة لعبة بخارية حتى تم الكشف عنها رسميًا في 13 سبتمبر 2022.</p></section>
+<section class="part"><p>تم تطوير Pikmin 4 باستخدام Unreal Engine، وهو أول استخدام له في لعبة Nintendo EPD المطورة داخليًا، على الرغم من أن اللعبة تم تطويرها بالاشتراك مع Eighting. يشمل فريق العمل الرئيسي مطور Pikmin المخضرم Yuji Kando، الذي كان أحد مديري Pikmin 3 وعاد كمدير رئيسي ومدير برمجة؛ Yutaka Hiramuki بصفته مصمم اللعبة والكاتب الرئيسي، مسؤول عن تصميم المستوى والقصة بشكل مشابه لمسؤولياته في Pikmin 3؛ تاكاشي تيزوكا، الذي عاد كمنتج المسلسل الرئيسي، وهو الدور الذي شغله منذ بيكمين 2، وشيجيرو مياموتو، الذي عاد كمنتج عام، وهو نفس المنصب الذي كان يشغله في بيكمين 3.</p></section>
+<section class="part"><p>طوال السلسلة، ظهر نمطان من اللعب: تحدٍ أقصر وأكثر تركيزًا يشجع إدارة الموارد وتعدد المهام مع حد زمني نهائي، كما رأينا في بيكمين (2001) وبيكمين 3، وتجربة أطول تضم مجموعة الكنوز داخل كهوف خطيرة تحت الأرض والتي تركز أكثر على جانب إدارة الموارد دون حدود زمنية في بيكمين 2. في بيكمين 4، يهدف الفريق إلى إرضاء المشجعين من كلا النوعين من اللعب من خلال محاولة مزج كلا الأسلوبين في أسلوب واحد، بالإضافة إلى إنشاء لعبة ودودة للغاية ويمكن الوصول إليها، مع الأخذ في الاعتبار عدم نجاح السلسلة النسبي في الوصول إلى الجماهير العامة. بالإضافة إلى ذلك، أراد الفريق دمج عناصر جديدة ومثيرة كنقاط بيع، مثل Oatchi. وأدى ذلك إلى فترة تطوير ممتدة، مع العديد من المناقشات بين الموظفين.</p></section>
+<section class="part"><p>تم الإعلان عن Pikmin 4 بواسطة Miyamoto في Nintendo Direct في 13 سبتمبر 2022. يقدم المقطع الدعائي لمحة مختصرة عن بيئة اللعبة، دون أي تفاصيل عن طريقة اللعب أو القصة. في 8 فبراير 2023، تم الكشف عن إطلاق Pikmin 4 في Nintendo Direct في 21 يوليو 2023. وتم إصدار عرض توضيحي في 28 يونيو 2023. وتم إصدار Pikmin 4 في 21 يوليو 2023 لجهاز Nintendo Switch. لقد تلقت تعليقات إيجابية من النقاد، الذين أشادوا بتصميم مستوى اللعبة، والمرئيات، والنتيجة، وكمية كبيرة من المحتوى، وإمكانية الوصول إلى القادمين الجدد، بينما انتقدوا خيارات تعدد اللاعبين المحدودة والصعوبة المنخفضة. حققت اللعبة نجاحًا تجاريًا، حيث بيعت أكثر من ثلاثة ملايين وحدة حول العالم، مما يجعلها اللعبة الأكثر مبيعًا في السلسلة.</p></section>
+<section class="part"><p>تمت إعادة صياغة أول لعبتين في السلسلة لجهاز Nintendo Switch في سبتمبر 2023 باسم Pikmin 1+2. تم إصدار Pikmin Finder في عام 2023 وهي لعبة محمولة تعتمد على متصفح الواقع المعزز. تم تطوير اللعبة ونشرها بواسطة Nintendo باستخدام منصة تطوير Niantic's 8th Wall، وتتضمن اللعبة استخدام الكاميرا المحمولة للاعب لعرض Pikmin وأمرهم بحمل الكنز إلى اللاعب. تم توزيع اللعبة في أوائل سبتمبر بالتزامن مع Nintendo Live. في 31 ديسمبر 2024، أعلنت نينتندو على صفحة الويب الخاصة باللعبة عن توقف خدمات Finder.</p></section>
+<section class="part"><h2>الاستقبال</h2></section>
+<section class="part"><p>تلقت سلسلة Pikmin مراجعات إيجابية بشكل عام. تمت الإشادة بالسلسلة بسبب طريقة لعبها الإستراتيجية التي تعتمد على إدارة الوقت والموارد بالإضافة إلى رسوماتها. وصف فيليب كولار من Polygon Pikmin 3 بأنه "أحد تلك الأدلة النادرة على أن Nintendo الحديثة لا يزال بإمكانها إنتاج شيء فريد تمامًا."</p></section>
+<section class="part"><p>في مراجعة إيجابية لـ Pikmin 4، كتب Jada Griffin من IGN أن ميزة التعاون كانت "أكثر من وضع مساعدة. بدلاً من وضع تعاوني فعلي،" على عكس التكرارات الثانية والثالثة للسلسلة.</p></section>
+<section class="part"><h2>تراث</h2></section>
+<section class="part"><p>تم تقديم Olimar كشخصية قابلة للعب في سلسلة Super Smash Bros. بدءًا من لعبة Super Smash Bros. Brawl لعام 2008، وقد ظهر في كل إدخال لاحق. إنه يقود Pikmin في المعركة، وكما هو الحال في سلسلة Pikmin، فهو يعتمد عليهم بشكل كامل تقريبًا. يستطيع Olimar انتزاع Pikmin الجديد من الأرض في أي وقت ما لم يكن لديه الحد الأقصى لعدد Pikmin المسموح به؛ يمكنه قيادة ما يصل إلى ستة في Brawl وثلاثة في الألعاب اللاحقة. إن Pikmin، كما هو الحال في سلسلة Pikmin، هشة ويمكن هزيمتها، ولكن يمكن انتزاع شخصيات جديدة من المسرح بعد ذلك مباشرة. يُظهر Olimar's Final Smash، وهو أسلوب مميز يستخدم مرة واحدة، وهو يدخل سفينة الفضاء Hocotate ويطير في السماء، بينما يهاجم Red Bulborbs اللاعبين الآخرين على الأرض. ثم تهبط السفينة على الأرض وتسبب انفجارًا، مما يسبب الضرر والضربة القاضية للاعبين المنافسين عندما يتم إخراج أوليمار منها. تتميز لعبة Super Smash Bros. Brawl أيضًا بمرحلة قابلة للعب تسمى Distant Planet، استنادًا إلى الإعداد العام لكوكب Pikmin الأصلي الذي ظهر في أول ثلاث ألعاب Pikmin. عادت نفس المرحلة في Super Smash Bros. لـ Nintendo 3DS، بينما أضافت Super Smash Bros. لـ Wii U مرحلة تعتمد على Pikmin 3؛ عادت كلتا المرحلتين في لعبة Super Smash Bros. Ultimate. يظهر Alph من Pikmin 3 كزي بديل لـ Olimar بدءًا من 3DS وWii U.</p></section>
+<section class="part"><p>يظهر Pikmin في تطبيق AR Games المدمج في Nintendo 3DS. يقوم Pikmin بعمل حجاب أثناء عملية نقل المحتوى القابل للتنزيل من Nintendo DSi إلى 3DS، (أو النقل من 3DS إلى 3DS أو 2DS آخر) مع أنواع مختلفة من Pikmin التي تحمل البيانات. تحدث رسوم متحركة مماثلة عند نقل البيانات المحفوظة والمعلومات الأخرى من جهاز Wii إلى بطاقة SD باستخدام تطبيق نقل Wii U، وتظهر رسم متحرك ثانٍ، يلتقط من حيث توقفت الصورة الأولى، عند إكمال النقل من بطاقة SD إلى Wii U.</p></section>
+<section class="part"><p>تتضمن Nintendo Land السلسلة في لعبة جذب جماعي بعنوان Pikmin Adventure، حيث تقاتل Mii الخاصة باللاعبين الإصدارات الآلية من أعداء Pikmin المألوفين. تستخدم Pikmin Adventure جهاز Wii U GamePad وWii Remote؛ يتحكم الأول في Olimar، بينما يسمح الأخير للاعبين الآخرين باللعب بشخصية Pikmin. في Game Boy Advance، تضمن جهاز Nintendo e-Reader الطرفي القائم على البطاقة ألعاب Pikmin الصغيرة حصريًا لليابان بعد إصدار Pikmin 2 بعنوان Pikmin 2-E. في الألعاب الصغيرة المختلفة، يتحكم اللاعبون إما في Olimar أو Pikmin لإكمال الألغاز المختلفة.</p></section>
+<section class="part"><p>يمكن استخدام شخصيات أميبو من امتياز بيكمين لفتح زي بيكمين مي في ماريو كارت 8 ديلوكس، وأزياء شخصية بيكمين في سوبر ماريو ميكر.</p></section>
+<section class="part"><p>يمكن العثور على العديد من Pikmin باللون الأحمر والأصفر والأزرق عبر الأرض على حواف Super Nintendo World في Universal Studios Japan، وبعضها يحمل أشياء مثل العملات المعدنية من امتياز Mario والتوت. في عام 2025، أكد مياموتو أن Pikmin يمكن أن يظهر عبر أي امتياز لشركة Nintendo بسلاسة، ومنذ ذلك الحين ظهروا في المحتوى القابل للتنزيل لـ Super Mario Bros. Wonder وThe Super Mario Galaxy Movie.</p></section>
+<section class="part"><p>تم إصدار حلوى بيكمين الصمغية حصريًا في اليابان في سبتمبر 2021. وتضمنت هذه الحلوى البلوز بنكهة العنب والأحمر بنكهة التفاح والأصفر بنكهة البرتقال وبيكمين الأبيض بنكهة الليمون.</p></section>
+<section class="part"><p>قصة مصورة بأسلوب المانجا مستوحاة من سلسلة بيكمين، كتبها كينو تاكاهاشي، وتم نشرها لأول مرة في 21 يونيو 2023.</p></section>
+<section class="part"><p>في نينتندو دايركت في 1 نوفمبر 2026، أعلن مياموتو أن نينتندو ستشير إلى 1 نوفمبر باسم "يوم بيكمين"، موضحًا أن ثلاثة بيكمين (على وجه التحديد الأنواع الثلاثة الأصلية، الأحمر والأصفر والأزرق) تصطف بجانب بعضها البعض تشبه ثلاثة منها، كما يظهر عندما يتم تقديم التاريخ كـ "11.1".</p></section>
+<section class="part"><h2>أفلام بيكمين القصيرة</h2></section>
+<section class="part"><p>في 5 نوفمبر 2014، تم إصدار ثلاثة أفلام رسوم متحركة قصيرة من Pikmin على Wii U وNintendo 3DS eShop، بعد عرضها في مهرجان طوكيو السينمائي الدولي. أفلام "The Night Juicer" و"Treasure in a Bottle" و"المخاطر المهنية"، تضم كل منها مجموعات من Pikmin وغالبًا ما يكون الكابتن Olimar أيضًا. لإحياء ذكرى الأفلام، تم توفير الألغاز المتعلقة بها في وضع لعبة Puzzle Swap في StreetPass Mii Plaza. تم تحميلها لاحقًا على YouTube للترويج لـ Pikmin 3 Deluxe.</p></section>
+<section class="part"><h2>قريب منك</h2></section>
+<section class="part"><p>في 7 أكتوبر 2025، تم إصدار فيلم رسوم متحركة قصير يظهر طفلًا يطارد مصاصة متحركة، بزخارف بيكمين، مما أدى إلى تكهنات بأنه مرتبط بسلسلة بيكمين. خمن آخرون بشكل غير صحيح أنها كانت قصة أصل لشخصية ماريو روزالينا في فيلم سوبر ماريو جالاكسي، مشيرين إلى المظهر المماثل للطفل. في اليوم التالي، أصدرت Nintendo نسخة ثانية من الفيلم القصير على Nintendo Today! التطبيق الذي كشف أن اللهاية تم تحريكها بواسطة Pikmin غير المرئي سابقًا. في حين أن الفيلم القصير الأول يضم مقطوعة بيانو، فإن الفيلم القصير الثاني يتميز بآلات أكثر اكتمالا. في 22 أكتوبر 2025، تم إصدار كلا الإصدارين معًا على موقع يوتيوب. كانت هذه الأفلام القصيرة هي الأولى التي أنتجتها شركة نينتندو داخليًا، من خلال استوديو الرسوم المتحركة الخاص بها نينتندو بيكتشرز.</p></section>
+<section class="part"><h2>مرحبًا! بيكمين</h2></section>
+<section class="part"><p>في Pikmin Day Direct في 1 نوفمبر 2026، أعلنت نينتندو عن سلسلة جديدة من أفلام الرسوم المتحركة القصيرة Pikmin من إنتاج Nintendo Pictures ومياموتو بعنوان Hello! بيكمين. تم عرض الأول بعنوان "الضفدع" في البث المباشر، والثاني بعنوان "الحلم" وتم إصداره على Nintendo Today! ويوتيوب في اليوم التالي، وتم إطلاق الفيلم الثالث "بولينج" على موقع يوتيوب. ومن المقرر إصدار أفلام قصيرة إضافية مرة واحدة في الشهر.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="the-coral-island">The Coral Island</a></div></div></div>
+
+<div class="rate" data-k="pikmin" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Pikmin" target="_blank" rel="noopener">Wikipedia &mdash; Pikmin</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Pikmin" target="_blank" rel="noopener">ويكيبيديا &mdash; Pikmin</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

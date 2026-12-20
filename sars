@@ -1,0 +1,347 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="SARS" data-title-ar="SARS"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SARS &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/sars"><meta property="og:url" content="https://strange-history.pages.dev/sars"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="SARS"><meta property="og:description" content="The first known cases occurred in November 2002, and the syndrome caused the 2002–2004 SARS outbreak.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/c/cf/SARS_virion.gif?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Plagues" data-ar="الأوبئة">Plagues</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/SARS_virion.gif?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Plagues" data-ar="الأوبئة">Plagues</div><h1 data-en="SARS" data-ar="SARS">SARS</h1>
+<p class="hook" data-en="Severe acute respiratory syndrome (SARS) is a viral respiratory disease of zoonotic origin caused by the virus SARS-CoV-1, the first identified strain of the SARS-related coronavirus." data-ar="">Severe acute respiratory syndrome (SARS) is a viral respiratory disease of zoonotic origin caused by the virus SARS-CoV-1, the first identified strain of the SARS-related coronavirus.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>12 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,785 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Severe acute respiratory syndrome (SARS) is a viral respiratory disease of zoonotic origin caused by the virus SARS-CoV-1, the first identified strain of the SARS-related coronavirus. The first known cases occurred in November 2002, and the syndrome caused the 2002–2004 SARS outbreak. In the 2010s, Chinese scientists traced the virus through the intermediary of Asian palm civets to cave-dwelling horseshoe bats in Xiyang Yi Ethnic Township, Yunnan.</p></section>
+<section class="part"><p>SARS was a relatively rare disease; at the end of the epidemic in June 2003, the incidence was 8,422 cases with a case fatality rate (CFR) of 11%. No cases of SARS-CoV-1 have been reported worldwide since 2004.</p></section>
+<section class="part"><p>In December 2019, a second strain of SARS-CoV was identified: SARS-CoV-2. This strain causes coronavirus disease 2019 (COVID-19), the disease behind the COVID-19 pandemic.</p></section>
+<section class="part"><h2>Signs and symptoms</h2></section>
+<section class="part"><p>SARS produces flu-like symptoms which may include fever, muscle pain, lethargy, cough, sore throat, and other nonspecific symptoms. SARS often leads to shortness of breath and pneumonia, which may be direct viral pneumonia or secondary bacterial pneumonia.</p></section>
+<section class="part"><p>The average incubation period for SARS is four to six days, although it is rarely as short as one day or as long as 14 days.</p></section>
+<section class="part"><h2>Transmission</h2></section>
+<section class="part"><p>The primary route of transmission for SARS-CoV is contact of the mucous membranes with respiratory droplets or fomites. As with all respiratory pathogens once presumed to transmit via respiratory droplets, it is highly likely to be carried by the aerosols generated during routine breathing, talking, and even singing. While diarrhea is common in people with SARS, the fecal–oral route is another mode of transmission. The basic reproduction number of SARS-CoV, R0, ranges from 2 to 4 depending on different analyses.</p></section>
+<section class="part"><h2>Diagnosis</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/SARS_xray.jpg/250px-SARS_xray.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A chest X-ray showing increased opacity in both lungs, indicative of pneumonia, in a patient with SARS - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:SARS_xray.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The appearance of SARS-CoV in chest X-rays is not always uniform but generally appears as an abnormality with patchy infiltrates.</p></section>
+<section class="part"><h2>Prevention</h2></section>
+<section class="part"><p>In 2017 immunologist Anthony Fauci said the CDC had developed a vaccine for SARS-COV-1 and placed it in the Strategic National Stockpile. The vaccine was not deployed because public health measures defeated the outbreak. A vaccine developed by a team led by Peter Hotez sits in a freezer at the University of Texas.</p></section>
+<section class="part"><p>To prevent the spread of SARS in a hospital setting, detection and strict clinical isolation is combined with droplet and contact contamination prevention measures through the use of personal protective equipment. Tracing and quarantine of people who contact infected individuals is effective in preventing the spread in the community.</p></section>
+<section class="part"><p>Public health measures ended the 2002 SARS outbreak. No cases have been reported since 2004. Precautions recommended should an outbreak reoccur include:</p></section>
+<section class="part"><p>A 2017 meta-analysis found that for medical professionals wearing N-95 masks could reduce the chances of getting sick up to 80% compared to no mask. A screening process was also put in place at airports to monitor air travel to and from affected countries.</p></section>
+<section class="part"><p>SARS-CoV is most infectious in severely ill patients, which usually occurs during the second week of illness. This delayed infectious period meant that quarantine was highly effective; people who were isolated before day five of their illness rarely transmitted the disease to others.</p></section>
+<section class="part"><p>As of 2017, the CDC was still working to make federal and local rapid-response guidelines and recommendations in the event of a reappearance of the virus.</p></section>
+<section class="part"><h2>Treatment</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Acte_de_courage_et_de_d%C3%A9vouement.jpg/250px-Acte_de_courage_et_de_d%C3%A9vouement.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Award to the staff of the Hôpital Français de Hanoï for their dedication during the SARS crisis - Amenoc, CC0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Acte_de_courage_et_de_d%C3%A9vouement.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>There is no treatment shown to be effective against SARS; some attempted treatments may have been harmful. As SARS is a viral disease, antibiotics do not have direct effect but may be used against bacterial secondary infection. Treatment of SARS is mainly supportive with antipyretics, supplemental oxygen and mechanical ventilation as needed. While ribavirin is commonly used to treat SARS, there seems to have little to no effect on SARS-CoV, and no impact on patient&#x27;s outcomes. There is currently no proven antiviral therapy. Tested substances include ribavirin, lopinavir, ritonavir, type I interferon, but have thus far shown no conclusive contribution to the disease&#x27;s course. Administration of corticosteroids, is recommended by the British Thoracic Society/British Infection Society/Health Protection Agency in patients with severe disease and O2 saturation of &lt;90%.</p></section>
+<section class="part"><p>People with SARS-CoV must be isolated, preferably in negative-pressure rooms, with complete barrier nursing precautions taken for any necessary contact with these patients, to limit the chances of medical personnel becoming infected. In certain cases, natural ventilation by opening doors and windows is documented to help decreasing indoor concentration of virus particles.</p></section>
+<section class="part"><p>Some of the more serious damage caused by SARS may be due to the body&#x27;s own immune response. Understanding this effect maybe critical to developing effective treatments.</p></section>
+<section class="part"><h2>Vaccine</h2></section>
+<section class="part"><p>Vaccines can help the immune system to create enough antibodies and decrease a risk of side effects like arm pain, fever, and headache. According to research papers published in 2005 and 2006, the identification and development of novel vaccines and medicines to treat SARS was a priority for governments and public health agencies around the world. In early 2004, an early clinical trial on volunteers was planned. A major researcher&#x27;s 2016 request, however, demonstrated that no field-ready SARS vaccine had been completed because likely market-driven priorities had ended funding.</p></section>
+<section class="part"><h2>Prognosis</h2></section>
+<section class="part"><p>Several consequent reports from China on some recovered SARS patients showed severe long-time sequelae. The most typical diseases include, among other things, pulmonary fibrosis, osteoporosis, and femoral necrosis, which have led in some cases to the complete loss of working ability or even self-care ability of people who have recovered from SARS. As a result of quarantine procedures, some of the post-SARS patients have been diagnosed with post-traumatic stress disorder (PTSD) and major depressive disorder.</p></section>
+<section class="part"><h2>Epidemiology</h2></section>
+<section class="part"><p>The epidemic origin of SARS was first reported in Foshan, China, on November 16, 2002. On February 28, 2003, Dr. Carlo Urbani, the WHO physician, formally identified SARS in patient zero in Vietnam French Hospital of Hanoi in Vietnam, died from the virus in Bangkok. His contributions on the epistemological traces of the virus have been highly regarded by the WHO.</p></section>
+<section class="part"><p>No new cases of SARS have been reported since 2004. At the end of the epidemic in June 2003, the reported incidence was 8,422 cases with a case fatality rate (CFR) of 11%. The case fatality rate (CFR) ranges from 0% to 50% depending on the age group of the patient. Patients under 24 were least likely to die (less than 1%); those 65 and older were most likely to die (over 55%).</p></section>
+<section class="part"><p>As with MERS and COVID-19, SARS resulted in significantly more deaths of males than females.</p></section>
+<section class="part"><h2>Outbreak in South China</h2></section>
+<section class="part"><p>The SARS epidemic began in the Guangdong province of China in November 2002. The earliest case developed symptoms on 16 November 2002. Despite taking some action to control it, Chinese government officials did not inform the World Health Organization of the outbreak until February 2003. This lack of openness caused delays in efforts to control the epidemic, resulting in criticism of the People&#x27;s Republic of China from the international community. China officially apologized for early slowness in dealing with the SARS epidemic. In 2003, when the virus broke out in China, a 72 year old with SARS infected multiple people on board an Air China Boeing 737, causing 5 deaths. The viral outbreak was subsequently genetically traced to a colony of cave-dwelling horseshoe bats in Xiyang Yi Ethnic Township, Yunnan.</p></section>
+<section class="part"><p>The outbreak first came to the attention of the international medical community on 27 November 2002, when Canada&#x27;s Global Public Health Intelligence Network (GPHIN), an electronic warning system that is part of the World Health Organization&#x27;s Global Outbreak Alert and Response Network (GOARN), picked up reports of a &quot;flu outbreak&quot; in China through Internet media monitoring and analysis and sent them to the WHO. While GPHIN&#x27;s capability had recently been upgraded to enable Arabic, Chinese, English, French, Russian, and Spanish translation, the system was limited to English or French in presenting this information. Thus, while the first reports of an unusual outbreak were in Chinese, an English report was not generated until 21 January 2003. The first super-spreader was admitted to the Sun Yat-sen Memorial Hospital in Guangzhou on 31 January, which soon spread the disease to nearby hospitals.</p></section>
+<section class="part"><p>In early April 2003, after a prominent physician, Jiang Yanyong, pushed to report the danger to China, there appeared to be a change in official policy when SARS began to receive a much greater prominence in the official media. Some have directly attributed this to the death of an American teacher, James Earl Salisbury, in Hong Kong. It was around this same time that Jiang Yanyong made accusations regarding the undercounting of cases in Beijing military hospitals. After intense pressure, Chinese officials allowed international officials to investigate the situation there. This revealed problems plaguing the aging mainland Chinese healthcare system, including increasing decentralization, red tape, and inadequate communication.</p></section>
+<section class="part"><p>Many healthcare workers in the affected nations risked their lives and died by treating patients, and trying to contain the infection before ways to prevent infection were known.</p></section>
+<section class="part"><h2>Spread to other regions</h2></section>
+<section class="part"><p>The epidemic reached the public spotlight in February 2003, when an American businessman traveling from China, Johnny Chen, became affected by pneumonia-like symptoms while on a flight to Singapore. The plane stopped in Hanoi, Vietnam, where the patient died in Hanoi French Hospital. Several of the medical staff who treated him soon developed the same disease despite basic hospital procedures. Italian doctor Carlo Urbani identified the threat and communicated it to WHO and the Vietnamese government; he later died from the disease.</p></section>
+<section class="part"><p>The severity of the symptoms and the infection among hospital staff alarmed global health authorities, who were fearful of another emergent pneumonia epidemic. On 12 March 2003, the WHO issued a global alert, followed by a health alert by the United States Centers for Disease Control and Prevention (CDC). Local transmission of SARS took place in Toronto, Ottawa, San Francisco, Ulaanbaatar, Manila, Singapore, Taiwan, Hanoi and Hong Kong whereas within China it spread to Guangdong, Jilin, Hebei, Hubei, Shaanxi, Jiangsu, Shanxi, Tianjin, and Inner Mongolia.</p></section>
+<section class="part"><p>The disease spread in Hong Kong from Liu Jianlun, a Guangdong doctor who was treating patients at Sun Yat-Sen Memorial Hospital. He arrived in February and stayed on the ninth floor of the Metropole Hotel in Kowloon, infecting 16 of the hotel visitors. Those visitors traveled to Canada, Singapore, Taiwan, and Vietnam, spreading SARS to those locations.</p></section>
+<section class="part"><p>Another larger cluster of cases in Hong Kong centred on the Amoy Gardens housing estate. Its spread is suspected to have been facilitated by defects in its bathroom drainage system that allowed sewer gases including virus particles to vent into the room. Bathroom fans exhausted the gases and wind carried the contagion to adjacent downwind complexes. Concerned citizens in Hong Kong worried that information was not reaching people quickly enough and created a website called sosick.org, which eventually forced the Hong Kong government to provide information related to SARS in a timely manner. The first cohort of affected people were discharged from hospital on 29 March 2003.</p></section>
+<section class="part"><p>The first case of SARS in Toronto was identified on 23 February 2003. Beginning with an elderly woman, Kwan Sui-Chu, who had returned from a trip to Hong Kong and died on 5 March, the virus eventually infected 257 individuals in the province of Ontario. The trajectory of this outbreak is typically divided into two phases, the first centring around her son Tse Chi Kwai, who infected other patients at the Scarborough Grace Hospital and died on 13 March. The second major wave of cases was clustered around accidental exposure among patients, visitors, and staff within the North York General Hospital. The WHO officially removed Toronto from its list of infected areas by the end of June 2003.</p></section>
+<section class="part"><p>The official response by the Ontario provincial government and Canadian federal government has been widely criticized in the years following the outbreak. Brian Schwartz, vice-chair of Ontario&#x27;s SARS Scientific Advisory Committee, described public health officials&#x27; preparedness and emergency response at the time of the outbreak as &quot;very, very basic and minimal at best&quot;. Critics of the response often cite poorly outlined and enforced protocol for protecting healthcare workers and identifying infected patients as a major contributing factor to the continued spread of the virus. The atmosphere of fear and uncertainty surrounding the outbreak resulted in staffing issues in area hospitals when healthcare workers elected to resign rather than risk exposure to SARS.</p></section>
+<section class="part"><h2>Identification of virus</h2></section>
+<section class="part"><p>In late February 2003, Italian doctor Carlo Urbani was called into The French Hospital of Hanoi to look at Johnny Chen, an American businessman who had fallen ill with what doctors thought was a bad case of influenza. Urbani realized that Chen&#x27;s ailment was probably a new and highly contagious disease. He immediately notified the WHO. He also persuaded the Vietnamese Health Ministry to begin isolating patients and screening travelers, thus slowing the early pace of the epidemic. He subsequently contracted the disease himself, and died in March 2003.</p></section>
+<section class="part"><p>Malik Peiris and his colleagues became the first to isolate the virus that causes SARS, a novel coronavirus now known as SARS-CoV-1. By June 2003, Peiris, together with his long-time collaborators Leo Poon and Guan Yi, has developed a rapid diagnostic test for SARS-CoV-1 using real-time polymerase chain reaction. The CDC and Canada&#x27;s National Microbiology Laboratory identified the SARS genome in April 2003. Scientists at Erasmus University in Rotterdam, the Netherlands demonstrated that the SARS coronavirus fulfilled Koch&#x27;s postulates thereby suggesting it as the causative agent. In the experiments, macaques infected with the virus developed the same symptoms as human SARS patients.</p></section>
+<section class="part"><p>In late May 2003, a study was conducted using samples of wild animals sold as food in the local market in Guangdong, China. The study found that &quot;SARS-like&quot; coronaviruses could be isolated from masked palm civets (Paguma sp.). Genomic sequencing determined that these animal viruses were very similar to human SARS viruses, however they were phylogenetically distinct, and so the study concluded that it was unclear whether they were the natural reservoir in the wild. Still, more than 10,000 masked palm civets were killed in Guangdong Province since they were a &quot;potential infectious source.&quot; The virus was also later found in raccoon dogs (Nyctereuteus sp.), ferret badgers (Melogale spp.), and domestic cats.</p></section>
+<section class="part"><p>In 2005, two studies identified a number of SARS-like coronaviruses in Chinese bats. Phylogenetic analysis of these viruses indicated a high probability that SARS coronavirus originated in bats and spread to humans either directly or through animals held in Chinese markets. The bats did not show any visible signs of disease, but are the likely natural reservoirs of SARS-like coronaviruses. In late 2006, scientists from the Chinese Centre for Disease Control and Prevention of Hong Kong University and the Guangzhou Centre for Disease Control and Prevention established a genetic link between the SARS coronavirus appearing in civets and in the second, 2004 human outbreak, bearing out claims that the disease had jumped across species.</p></section>
+<section class="part"><p>It took 14 years to find the original bat population likely responsible for the SARS pandemic. In December 2017, &quot;after years of searching across China, where the disease first emerged, researchers reported. that they had found a remote cave in Xiyang Yi Ethnic Township, Yunnan province, which is home to horseshoe bats that carry a strain of a particular virus known as a coronavirus. This strain has all the genetic building blocks of the type that triggered the global outbreak of SARS in 2002.&quot; The research was performed by Shi Zhengli, Cui Jie, and co-workers at the Wuhan Institute of Virology, China, and published in PLOS Pathogens. The authors are quoted as stating that &quot;another deadly outbreak of SARS could emerge at any time. The cave where they discovered their strain is only a kilometre from the nearest village.&quot; The virus was ephemeral and seasonal in bats. In 2019, a similar virus to SARS caused a cluster of infections in Wuhan, eventually leading to the COVID-19 pandemic.</p></section>
+<section class="part"><p>A small number of cats and dogs tested positive for the virus during the outbreak. However, these animals did not transmit the virus to other animals of the same species or to humans.</p></section>
+<section class="part"><h2>Containment</h2></section>
+<section class="part"><p>The World Health Organization declared severe acute respiratory syndrome contained on 5 July 2003. The containment was achieved through successful public health measures. In the following months, four SARS cases were reported in China between December 2003 and January 2004.</p></section>
+<section class="part"><p>While SARS-CoV-1 probably persists as a potential zoonotic threat in its original animal reservoir, human-to-human transmission of this virus may be considered eradicated because no human case has been documented since four minor, brief, subsequent outbreaks in 2004.</p></section>
+<section class="part"><h2>Laboratory accidents</h2></section>
+<section class="part"><p>After containment, there were four laboratory accidents that resulted in infections.</p></section>
+<section class="part"><p>Study of live SARS specimens requires a biosafety level 3 (BSL-3) facility; some studies of inactivated SARS specimens can be done at biosafety level 2 facilities.</p></section>
+<section class="part"><h2>Society and culture</h2></section>
+<section class="part"><p>Fear of contracting the virus from consuming infected wild animals resulted in public bans and reduced business for meat markets in southern China and Hong Kong. The WHO declared the end of the pandemic on 24 March 2004.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>المتلازمة التنفسية الحادة الوخيمة (سارس) هي مرض تنفسي فيروسي ذو أصل حيواني يسببه فيروس سارس-كوف-1، وهو أول سلالة تم تحديدها من فيروس كورونا المرتبط بالسارس. حدثت أولى الحالات المعروفة في نوفمبر 2002، وتسببت المتلازمة في تفشي مرض السارس في الفترة 2002-2004. في العقد الأول من القرن الحادي والعشرين، تتبع العلماء الصينيون الفيروس من خلال قطط زباد النخيل الآسيوي إلى خفافيش حدوة الحصان التي تعيش في الكهوف في بلدة شيانغ يي العرقية في مقاطعة يونان.</p></section>
+<section class="part"><p>كان السارس مرضًا نادرًا نسبيًا؛ وفي نهاية الوباء في يونيو/حزيران 2003، بلغ معدل الإصابة 8422 حالة، وبلغ معدل إماتة الحالات 11%. لم يتم الإبلاغ عن أي حالات إصابة بفيروس SARS-CoV-1 في جميع أنحاء العالم منذ عام 2004.</p></section>
+<section class="part"><p>في ديسمبر 2019، تم التعرف على سلالة ثانية من فيروس SARS-CoV: SARS-CoV-2. تسبب هذه السلالة مرض فيروس كورونا 2019 (كوفيد-19)، وهو المرض الذي يقف وراء جائحة كوفيد-19.</p></section>
+<section class="part"><h2>العلامات والأعراض</h2></section>
+<section class="part"><p>ينتج السارس أعراضًا تشبه أعراض الأنفلونزا والتي قد تشمل الحمى وآلام العضلات والخمول والسعال والتهاب الحلق وأعراض أخرى غير محددة. غالبًا ما يؤدي السارس إلى ضيق التنفس والالتهاب الرئوي، والذي قد يكون التهابًا رئويًا فيروسيًا مباشرًا أو التهابًا رئويًا بكتيريًا ثانويًا.</p></section>
+<section class="part"><p>متوسط فترة حضانة مرض السارس هي من أربعة إلى ستة أيام، على الرغم من أنها نادراً ما تكون قصيرة مثل يوم واحد أو طويلة حتى 14 يومًا.</p></section>
+<section class="part"><h2>انتقال</h2></section>
+<section class="part"><p>الطريق الرئيسي لانتقال فيروس SARS-CoV هو ملامسة الأغشية المخاطية للقطرات التنفسية أو أدوات العدوى. كما هو الحال مع جميع مسببات الأمراض التنفسية التي كان من المفترض أنها تنتقل عبر قطرات الجهاز التنفسي، فمن المحتمل جدًا أن يتم حملها بواسطة الهباء الجوي الناتج أثناء التنفس الروتيني والحديث وحتى الغناء. في حين أن الإسهال شائع لدى الأشخاص المصابين بالسارس، فإن الطريق البرازي الفموي هو وسيلة أخرى للانتقال. ويتراوح رقم التكاثر الأساسي لفيروس SARS-CoV، R0، من 2 إلى 4 حسب التحليلات المختلفة.</p></section>
+<section class="part"><h2>التشخيص</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/SARS_xray.jpg/250px-SARS_xray.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A chest X-ray showing increased opacity in both lungs, indicative of pneumonia, in a patient with SARS - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:SARS_xray.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>لا يكون ظهور فيروس SARS-CoV في الأشعة السينية للصدر منتظمًا دائمًا، ولكنه يظهر بشكل عام كشذوذ مع ارتشاح غير مكتمل.</p></section>
+<section class="part"><h2>الوقاية</h2></section>
+<section class="part"><p>في عام 2017، قال عالم المناعة أنتوني فوسي إن مركز السيطرة على الأمراض قد طور لقاحًا لـ SARS-COV-1 ووضعه في المخزون الوطني الاستراتيجي. ولم يتم نشر اللقاح لأن تدابير الصحة العامة تمكنت من التغلب على تفشي المرض. يوجد لقاح طوره فريق بقيادة بيتر هوتيز في الثلاجة بجامعة تكساس.</p></section>
+<section class="part"><p>لمنع انتشار السارس في المستشفى، يتم الجمع بين الكشف والعزل السريري الصارم مع تدابير الوقاية من التلوث بالقطيرات والاتصال من خلال استخدام معدات الحماية الشخصية. يعد تتبع الأشخاص الذين يتصلون بالأفراد المصابين وحجرهم صحيًا فعالاً في منع انتشار المرض في المجتمع.</p></section>
+<section class="part"><p>أنهت تدابير الصحة العامة تفشي مرض السارس عام 2002. لم يتم الإبلاغ عن أي حالات منذ عام 2004. وتشمل الاحتياطات الموصى بها في حالة تكرار تفشي المرض ما يلي:</p></section>
+<section class="part"><p>وجد التحليل التلوي لعام 2017 أن ارتداء أقنعة N-95 للمهنيين الطبيين يمكن أن يقلل من فرص الإصابة بالمرض بنسبة تصل إلى 80٪ مقارنة بعدم وجود قناع. كما تم تنفيذ عملية فحص في المطارات لمراقبة السفر الجوي من وإلى البلدان المتضررة.</p></section>
+<section class="part"><p>يعد فيروس SARS-CoV أكثر عدوى لدى المرضى المصابين بأمراض خطيرة، والذي يحدث عادةً خلال الأسبوع الثاني من المرض. تعني هذه الفترة المعدية المتأخرة أن الحجر الصحي كان فعالاً للغاية؛ نادرًا ما ينقل الأشخاص الذين تم عزلهم قبل اليوم الخامس من مرضهم المرض إلى الآخرين.</p></section>
+<section class="part"><p>اعتبارًا من عام 2017، كان مركز السيطرة على الأمراض لا يزال يعمل على وضع إرشادات وتوصيات اتحادية ومحلية للاستجابة السريعة في حالة عودة ظهور الفيروس.</p></section>
+<section class="part"><h2>علاج</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Acte_de_courage_et_de_d%C3%A9vouement.jpg/250px-Acte_de_courage_et_de_d%C3%A9vouement.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Award to the staff of the Hôpital Français de Hanoï for their dedication during the SARS crisis - Amenoc, CC0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Acte_de_courage_et_de_d%C3%A9vouement.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>لا يوجد علاج فعال ضد السارس. قد تكون بعض محاولات العلاج ضارة. وبما أن السارس مرض فيروسي، فإن المضادات الحيوية ليس لها تأثير مباشر ولكن يمكن استخدامها ضد العدوى البكتيرية الثانوية. يكون علاج السارس داعمًا بشكل أساسي باستخدام خافضات الحرارة والأكسجين الإضافي والتهوية الميكانيكية حسب الحاجة. في حين أن الريبافيرين يستخدم بشكل شائع لعلاج السارس، يبدو أن تأثيره ضئيل أو معدوم على فيروس السارس، وليس له أي تأثير على نتائج المريض. لا يوجد حاليا أي علاج مضاد للفيروسات مثبتة. وتشمل المواد التي تم اختبارها ريبافيرين، ولوبينافير، وريتونافير، والإنترفيرون من النوع الأول، لكنها لم تظهر حتى الآن أي مساهمة حاسمة في مسار المرض. يوصى باستخدام الكورتيكوستيرويدات من قبل جمعية أمراض الصدر البريطانية / جمعية العدوى البريطانية / وكالة حماية الصحة في المرضى الذين يعانون من مرض شديد وتشبع الأكسجين بنسبة أقل من 90٪.</p></section>
+<section class="part"><p>يجب عزل الأشخاص المصابين بفيروس كورونا، ويفضل أن يكون ذلك في غرف الضغط السلبي، مع اتخاذ احتياطات التمريض الكاملة لأي اتصال ضروري مع هؤلاء المرضى، للحد من فرص إصابة العاملين في المجال الطبي بالعدوى. في بعض الحالات، يتم توثيق التهوية الطبيعية عن طريق فتح الأبواب والنوافذ للمساعدة في تقليل تركيز جزيئات الفيروس في الأماكن المغلقة.</p></section>
+<section class="part"><p>قد تكون بعض الأضرار الأكثر خطورة الناجمة عن السارس ناجمة عن الاستجابة المناعية للجسم. قد يكون فهم هذا التأثير أمرًا بالغ الأهمية لتطوير علاجات فعالة.</p></section>
+<section class="part"><h2>لقاح</h2></section>
+<section class="part"><p>يمكن للقاحات أن تساعد الجهاز المناعي على إنتاج ما يكفي من الأجسام المضادة وتقليل خطر الآثار الجانبية مثل آلام الذراع والحمى والصداع. وفقا للأوراق البحثية المنشورة في عامي 2005 و2006، كان تحديد وتطوير اللقاحات والأدوية الجديدة لعلاج السارس أولوية بالنسبة للحكومات ووكالات الصحة العامة في جميع أنحاء العالم. وفي أوائل عام 2004، تم التخطيط لإجراء تجربة سريرية مبكرة على المتطوعين. ومع ذلك، أظهر طلب أحد الباحثين الرئيسيين في عام 2016 أنه لم يتم الانتهاء من لقاح السارس الجاهز ميدانيًا لأن الأولويات المحتملة التي يحركها السوق قد أنهت التمويل.</p></section>
+<section class="part"><h2>التشخيص</h2></section>
+<section class="part"><p>أظهرت العديد من التقارير اللاحقة الواردة من الصين عن بعض مرضى السارس المتعافين عقابيل شديدة طويلة الأمد. وتشمل الأمراض الأكثر شيوعًا، من بين أمور أخرى، التليف الرئوي، وهشاشة العظام، ونخر الفخذ، والتي أدت في بعض الحالات إلى الفقدان الكامل للقدرة على العمل أو حتى القدرة على الرعاية الذاتية للأشخاص الذين تعافوا من السارس. نتيجة لإجراءات الحجر الصحي، تم تشخيص إصابة بعض مرضى ما بعد السارس باضطراب ما بعد الصدمة (PTSD) واضطراب الاكتئاب الشديد.</p></section>
+<section class="part"><h2>علم الأوبئة</h2></section>
+<section class="part"><p>تم الإبلاغ عن الأصل الوبائي للسارس لأول مرة في فوشان، الصين، في 16 نوفمبر 2002. في 28 فبراير 2003، حدد الدكتور كارلو أورباني، طبيب منظمة الصحة العالمية، رسميًا السارس لدى المريض رقم صفر في فيتنام، في مستشفى هانوي الفرنسي في فيتنام، وتوفي بسبب الفيروس في بانكوك. وقد حظيت مساهماته في الآثار المعرفية للفيروس بتقدير كبير من قبل منظمة الصحة العالمية.</p></section>
+<section class="part"><p>لم يتم الإبلاغ عن أي حالات جديدة للسارس منذ عام 2004. وفي نهاية الوباء في يونيو 2003، بلغ عدد حالات الإصابة المبلغ عنها 8422 حالة مع معدل إماتة للحالات يبلغ 11٪. يتراوح معدل إماتة الحالات (CFR) من 0% إلى 50% حسب الفئة العمرية للمريض. كان المرضى الذين تقل أعمارهم عن 24 عامًا هم الأقل عرضة للوفاة (أقل من 1٪)؛ وكان أولئك الذين يبلغون من العمر 65 عامًا أو أكثر أكثر عرضة للوفاة (أكثر من 55٪).</p></section>
+<section class="part"><p>كما هو الحال مع متلازمة الشرق الأوسط التنفسية وكوفيد-19، أدى السارس إلى وفيات بين الذكور أكثر بكثير من الإناث.</p></section>
+<section class="part"><h2>تفشي المرض في جنوب الصين</h2></section>
+<section class="part"><p>بدأ وباء السارس في مقاطعة قوانغدونغ الصينية في نوفمبر 2002. وظهرت الأعراض على أول حالة في 16 نوفمبر 2002. وعلى الرغم من اتخاذ بعض الإجراءات للسيطرة عليه، لم يبلغ مسؤولو الحكومة الصينية منظمة الصحة العالمية عن تفشي المرض حتى فبراير 2003. وقد تسبب هذا الافتقار إلى الانفتاح في تأخير جهود السيطرة على الوباء، مما أدى إلى انتقادات لجمهورية الصين الشعبية من المجتمع الدولي. اعتذرت الصين رسميا عن البطء المبكر في التعامل مع وباء السارس. في عام 2003، عندما اندلع الفيروس في الصين، أصاب السارس، البالغ من العمر 72 عامًا، عدة أشخاص على متن طائرة بوينج 737 تابعة لشركة طيران الصين، مما تسبب في وفاة 5 أشخاص. تم تتبع تفشي الفيروس وراثيًا في وقت لاحق إلى مستعمرة من خفافيش حدوة الحصان التي تعيش في الكهوف في بلدة شيانغ يي العرقية، في مقاطعة يونان.</p></section>
+<section class="part"><p>لفت انتباه المجتمع الطبي الدولي لأول مرة إلى تفشي المرض في 27 نوفمبر 2002، عندما التقطت شبكة استخبارات الصحة العامة العالمية الكندية (GPHIN)، وهي نظام إنذار إلكتروني يمثل جزءًا من الشبكة العالمية للإنذار بحدوث الفاشيات والاستجابة لها (GOARN) التابعة لمنظمة الصحة العالمية، تقارير عن "تفشي الأنفلونزا" في الصين من خلال مراقبة وتحليل وسائل الإعلام عبر الإنترنت وأرسلتها إلى منظمة الصحة العالمية. في حين تمت ترقية قدرة GPHIN مؤخرًا لتمكين الترجمة العربية والصينية والإنجليزية والفرنسية والروسية والإسبانية، فقد اقتصر النظام على الإنجليزية أو الفرنسية في تقديم هذه المعلومات. وهكذا، في حين أن التقارير الأولى عن تفشي المرض غير المعتاد كانت باللغة الصينية، لم يتم إصدار تقرير باللغة الإنجليزية حتى 21 يناير/كانون الثاني 2003. وقد تم إدخال أول ناقل فائق للمرض إلى مستشفى صن يات صن التذكاري في قوانغتشو في 31 يناير/كانون الثاني، والذي سرعان ما نشر المرض إلى المستشفيات القريبة.</p></section>
+<section class="part"><p>في أوائل أبريل 2003، بعد أن دفع الطبيب البارز، جيانج يانيونج، للإبلاغ عن الخطر على الصين، بدا أن هناك تغييرًا في السياسة الرسمية عندما بدأ السارس يحظى بأهمية أكبر بكثير في وسائل الإعلام الرسمية. وقد أرجع البعض ذلك بشكل مباشر إلى وفاة المعلم الأمريكي جيمس إيرل سالزبوري في هونغ كونغ. في نفس الوقت تقريبًا، وجهت جيانغ يانيونغ اتهامات بشأن التقليل من عدد الحالات في المستشفيات العسكرية في بكين. وبعد ضغوط شديدة، سمح المسؤولون الصينيون لمسؤولين دوليين بالتحقيق في الوضع هناك. وكشف هذا عن المشاكل التي يعاني منها نظام الرعاية الصحية القديم في البر الرئيسي الصيني، بما في ذلك زيادة اللامركزية، والبيروقراطية، وعدم كفاية الاتصالات.</p></section>
+<section class="part"><p>لقد خاطر العديد من العاملين في مجال الرعاية الصحية في الدول المتضررة بحياتهم وماتوا أثناء علاج المرضى ومحاولة احتواء العدوى قبل معرفة طرق الوقاية من العدوى.</p></section>
+<section class="part"><h2>انتشرت إلى مناطق أخرى</h2></section>
+<section class="part"><p>وصل الوباء إلى دائرة الضوء العامة في فبراير 2003، عندما أصيب رجل الأعمال الأمريكي جوني تشن، الذي كان مسافرا من الصين، بأعراض تشبه الالتهاب الرئوي أثناء رحلة جوية إلى سنغافورة. وتوقفت الطائرة في هانوي بفيتنام حيث توفي المريض في مستشفى هانوي الفرنسي. وسرعان ما أصيب العديد من أفراد الطاقم الطبي الذين عالجوه بالمرض نفسه على الرغم من إجراءات المستشفى الأساسية. حدد الطبيب الإيطالي كارلو أورباني التهديد وأبلغه منظمة الصحة العالمية والحكومة الفيتنامية. توفي في وقت لاحق من المرض.</p></section>
+<section class="part"><p>وأثارت شدة الأعراض والعدوى بين العاملين في المستشفى قلق السلطات الصحية العالمية، التي كانت تخشى ظهور وباء آخر للالتهاب الرئوي. في 12 مارس 2003، أصدرت منظمة الصحة العالمية إنذارًا عالميًا، أعقبه إنذار صحي من قبل المراكز الأمريكية لمكافحة الأمراض والوقاية منها (CDC). حدث انتقال محلي للسارس في تورونتو وأوتاوا وسان فرانسيسكو وأولان باتور ومانيلا وسنغافورة وتايوان وهانوي وهونغ كونغ بينما انتشر داخل الصين إلى قوانغدونغ وجيلين وخبي وهوبي وشنشي وجيانغسو وشانشي وتيانجين ومنغوليا الداخلية.</p></section>
+<section class="part"><p>انتشر المرض في هونغ كونغ من ليو جيانلون، طبيب قوانغدونغ الذي كان يعالج المرضى في مستشفى صن يات سين التذكاري. وصل في فبراير وأقام في الطابق التاسع من فندق ميتروبول في كولون، مما أدى إلى إصابة 16 من زوار الفندق. سافر هؤلاء الزوار إلى كندا وسنغافورة وتايوان وفيتنام، ونشروا مرض السارس في تلك المواقع.</p></section>
+<section class="part"><p>تركزت مجموعة أخرى أكبر من الحالات في هونغ كونغ على منطقة أموي جاردنز السكنية. ويُشتبه في أن انتشاره قد تم تسهيله من خلال عيوب في نظام صرف الحمام الخاص به، مما سمح لغازات المجاري بما في ذلك جزيئات الفيروس بالتنفيس إلى الغرفة. استنفدت مراوح الحمام الغازات وحملت الرياح العدوى إلى المجمعات المجاورة في اتجاه الريح. شعر المواطنون المعنيون في هونغ كونغ بالقلق من عدم وصول المعلومات إلى الناس بالسرعة الكافية وأنشأوا موقعًا إلكترونيًا يسمى sosick.org، مما أجبر حكومة هونغ كونغ في النهاية على تقديم المعلومات المتعلقة بالسارس في الوقت المناسب. وخرجت المجموعة الأولى من المصابين من المستشفى في 29 آذار/مارس 2003.</p></section>
+<section class="part"><p>تم التعرف على أول حالة لمرض السارس في تورونتو في 23 فبراير 2003. بدءًا من امرأة مسنة، كوان سوي تشو، التي عادت من رحلة إلى هونغ كونغ وتوفيت في 5 مارس، أصاب الفيروس في النهاية 257 شخصًا في مقاطعة أونتاريو. ينقسم مسار هذا التفشي عادةً إلى مرحلتين، تتمحور الأولى حول ابنها تسي تشي كواي، الذي أصاب مرضى آخرين في مستشفى سكاربورو غريس وتوفي في 13 مارس/آذار. تركزت الموجة الرئيسية الثانية من الحالات حول التعرض العرضي بين المرضى والزوار والموظفين داخل مستشفى نورث يورك العام. قامت منظمة الصحة العالمية بإزالة تورونتو رسميًا من قائمتها للمناطق المصابة بحلول نهاية يونيو 2003.</p></section>
+<section class="part"><p>تعرض الرد الرسمي من قبل حكومة مقاطعة أونتاريو والحكومة الفيدرالية الكندية لانتقادات واسعة النطاق في السنوات التي أعقبت تفشي المرض. ووصف بريان شوارتز، نائب رئيس اللجنة الاستشارية العلمية لمرض السارس في أونتاريو، استعداد مسؤولي الصحة العامة والاستجابة لحالات الطوارئ في وقت تفشي المرض بأنها "أساسية للغاية وفي الحد الأدنى في أحسن الأحوال". غالبًا ما يشير منتقدو الاستجابة إلى بروتوكول تم تحديده وتنفيذه بشكل سيئ لحماية العاملين في مجال الرعاية الصحية وتحديد المرضى المصابين كعامل رئيسي مساهم في استمرار انتشار الفيروس. أدى جو الخوف وعدم اليقين المحيط بتفشي المرض إلى مشاكل في التوظيف في مستشفيات المنطقة عندما اختار العاملون في مجال الرعاية الصحية الاستقالة بدلاً من التعرض لخطر السارس.</p></section>
+<section class="part"><h2>التعرف على الفيروس</h2></section>
+<section class="part"><p>في أواخر فبراير 2003، تم استدعاء الطبيب الإيطالي كارلو أورباني إلى المستشفى الفرنسي في هانوي لفحص جوني تشين، وهو رجل أعمال أمريكي أصيب بما اعتقد الأطباء أنه حالة سيئة من الأنفلونزا. أدرك أورباني أن مرض تشين ربما كان مرضًا جديدًا شديد العدوى. وأخطر منظمة الصحة العالمية على الفور. كما أقنع وزارة الصحة الفيتنامية بالبدء في عزل المرضى وفحص المسافرين، وبالتالي إبطاء الوتيرة المبكرة للوباء. وبعد ذلك أصيب بالمرض بنفسه وتوفي في مارس 2003.</p></section>
+<section class="part"><p>أصبح مالك بيريس وزملاؤه أول من عزل الفيروس المسبب لمرض السارس، وهو فيروس تاجي جديد يعرف الآن باسم SARS-CoV-1. بحلول يونيو 2003، قام بيريس، بالتعاون مع معاونيه منذ فترة طويلة، ليو بون وغوان يي، بتطوير اختبار تشخيصي سريع لـ SARS-CoV-1 باستخدام تفاعل البوليميراز المتسلسل في الوقت الفعلي. حدد مركز السيطرة على الأمراض ومختبر علم الأحياء الدقيقة الوطني الكندي جينوم السارس في أبريل 2003. وأثبت العلماء في جامعة إيراسموس في روتردام بهولندا أن فيروس السارس التاجي قد حقق افتراضات كوخ مما يشير إلى أنه العامل المسبب. وفي التجارب، ظهرت على قرود المكاك المصابة بالفيروس نفس الأعراض التي ظهرت على مرضى السارس البشري.</p></section>
+<section class="part"><p>في أواخر مايو 2003، أجريت دراسة باستخدام عينات من الحيوانات البرية التي تباع كغذاء في السوق المحلية في قوانغدونغ، الصين. ووجدت الدراسة أنه يمكن عزل فيروسات كورونا "الشبيهة بالسارس" من قطط زباد النخيل المقنعة (Paguma sp.). حدد التسلسل الجينومي أن هذه الفيروسات الحيوانية كانت مشابهة جدًا لفيروسات السارس البشرية، إلا أنها كانت متميزة من الناحية التطورية، ولذلك خلصت الدراسة إلى أنه من غير الواضح ما إذا كانت هي المستودع الطبيعي في البرية. ومع ذلك، قُتل أكثر من 10 آلاف من قطط زباد النخيل المقنعة في مقاطعة قوانغدونغ لأنها كانت "مصدرًا معديًا محتملاً". تم العثور على الفيروس أيضًا لاحقًا في كلاب الراكون (Nyctereuteus sp.)، الغرير النمس (Melogale spp.)، والقطط المنزلية.</p></section>
+<section class="part"><p>في عام 2005، حددت دراستان عددًا من الفيروسات التاجية الشبيهة بالسارس في الخفافيش الصينية. أشار التحليل الوراثي لهذه الفيروسات إلى احتمال كبير أن يكون فيروس السارس التاجي قد نشأ في الخفافيش وانتشر إلى البشر إما مباشرة أو من خلال الحيوانات الموجودة في الأسواق الصينية. ولم تظهر على الخفافيش أي علامات واضحة للمرض، لكنها المستودعات الطبيعية المحتملة لفيروسات كورونا الشبيهة بالسارس. في أواخر عام 2006، أنشأ علماء من المركز الصيني لمكافحة الأمراض والوقاية منها بجامعة هونغ كونغ ومركز قوانغتشو لمكافحة الأمراض والوقاية منها صلة وراثية بين فيروس السارس التاجي الذي ظهر في قطط الزباد وفي التفشي البشري الثاني عام 2004، مما يؤكد ادعاءات بأن المرض انتقل عبر الأنواع.</p></section>
+<section class="part"><p>استغرق الأمر 14 عامًا للعثور على مجموعة الخفافيش الأصلية المسؤولة على الأرجح عن جائحة السارس. في ديسمبر 2017، "بعد سنوات من البحث في جميع أنحاء الصين، حيث ظهر المرض لأول مرة، أفاد الباحثون أنهم عثروا على كهف بعيد في بلدة شيانغ يي العرقية، بمقاطعة يونان، والتي تعد موطنًا لخفافيش حدوة الحصان التي تحمل سلالة من فيروس معين يُعرف باسم فيروس كورونا. تحتوي هذه السلالة على جميع وحدات البناء الجينية من النوع الذي تسبب في تفشي مرض السارس عالميًا في عام 2002". تم إجراء البحث من قبل شي زينجلي، وتسوي جي، وزملائهما في معهد ووهان لعلم الفيروسات، الصين، ونشر في مجلة PLOS Pathogens. ونُقل عن المؤلفين قولهم إن "تفشيًا مميتًا آخر لمرض السارس يمكن أن يظهر في أي وقت. ويقع الكهف الذي اكتشفوا فيه سلالتهم على بعد كيلومتر واحد فقط من أقرب قرية". كان الفيروس سريع الزوال وموسمي في الخفافيش. في عام 2019، تسبب فيروس مشابه لفيروس السارس في مجموعة من الإصابات في ووهان، مما أدى في النهاية إلى جائحة كوفيد-19.</p></section>
+<section class="part"><p>وقد ثبتت إصابة عدد صغير من القطط والكلاب بالفيروس أثناء تفشي المرض. إلا أن هذه الحيوانات لم تنقل الفيروس إلى حيوانات أخرى من نفس النوع أو إلى الإنسان.</p></section>
+<section class="part"><h2>الاحتواء</h2></section>
+<section class="part"><p>أعلنت منظمة الصحة العالمية عن احتواء المتلازمة التنفسية الحادة الوخيمة في 5 يوليو 2003. وتم احتواء المرض من خلال تدابير الصحة العامة الناجحة. وفي الأشهر التالية، تم الإبلاغ عن أربع حالات سارس في الصين بين ديسمبر 2003 ويناير 2004.</p></section>
+<section class="part"><p>في حين أن فيروس سارس-كوف-1 ربما لا يزال يمثل تهديدًا حيوانيًا محتملًا في مستودعه الحيواني الأصلي، يمكن اعتبار انتقال هذا الفيروس من إنسان إلى إنسان قد تم القضاء عليه لأنه لم يتم توثيق أي حالة بشرية منذ أربع حالات تفشي طفيفة وقصيرة في عام 2004.</p></section>
+<section class="part"><h2>حوادث المختبرات</h2></section>
+<section class="part"><p>وبعد الاحتواء وقعت أربع حوادث معملية أدت إلى إصابات.</p></section>
+<section class="part"><p>تتطلب دراسة عينات السارس الحية منشأة من المستوى 3 للسلامة البيولوجية (BSL-3)؛ يمكن إجراء بعض الدراسات على عينات السارس المعطلة في مرافق السلامة الحيوية من المستوى 2.</p></section>
+<section class="part"><h2>المجتمع والثقافة</h2></section>
+<section class="part"><p>أدى الخوف من الإصابة بالفيروس من استهلاك الحيوانات البرية المصابة إلى فرض حظر عام وتقليل الأعمال التجارية لأسواق اللحوم في جنوب الصين وهونج كونج. وأعلنت منظمة الصحة العالمية نهاية الوباء في 24 مارس 2004.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="swine-influenza">Swine influenza</a></div></div></div>
+
+<div class="rate" data-k="sars" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/SARS" target="_blank" rel="noopener">Wikipedia &mdash; SARS</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Photo Credit: Content Providers(s): CDC/C.S. Goldsmith, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/SARS" target="_blank" rel="noopener">ويكيبيديا &mdash; SARS</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Photo Credit: Content Providers(s): CDC/C.S. Goldsmith, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

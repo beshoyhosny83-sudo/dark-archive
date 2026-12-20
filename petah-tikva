@@ -1,0 +1,377 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Petah Tikva" data-title-ar="بتاح تكفا"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Petah Tikva &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/petah-tikva"><meta property="og:url" content="https://strange-history.pages.dev/petah-tikva"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Petah Tikva"><meta property="og:description" content="The stamp was designed by an unknown artist featuring a plow, green fields and a blossoming orange tree.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/5/56/Jabotinsky_Skyline_Petah_Tikva_01.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Conspiracy theories" data-ar="نظريات المؤامرة">Conspiracy theories</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Jabotinsky_Skyline_Petah_Tikva_01.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Conspiracy theories" data-ar="نظريات المؤامرة">Conspiracy theories</div><h1 data-en="Petah Tikva" data-ar="بتاح تكفا">Petah Tikva</h1>
+<p class="hook" data-en="Petah Tikva (Hebrew: פתח תקווה, pronounced [ˈpetaχ ˈtikva] ⓘ), also spelt Petah Tiqwa, is a city in the Central District of Israel, 10.6 km (6.6 mi) east of Tel Aviv." data-ar="بيتا تيكفا (بالإسبانية: إيطالية: إيطالية تيكيفا i) هي مدينة تقع في إسرائيل في Teqwa.">Petah Tikva (Hebrew: פתח תקווה, pronounced [ˈpetaχ ˈtikva] ⓘ), also spelt Petah Tiqwa, is a city in the Central District of Israel, 10.6 km (6.6 mi) east of Tel Aviv.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>12 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,830 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Petah Tikva (Hebrew: פתח תקווה, pronounced [ˈpetaχ ˈtikva] ⓘ), also spelt Petah Tiqwa, is a city in the Central District of Israel, 10.6 km (6.6 mi) east of Tel Aviv. It was founded in 1878, mainly by Haredi Jews of the Old Yishuv, and became a permanent settlement in 1883 with the financial help of Edmond Rothschild.</p></section>
+<section class="part"><p>In 2024, the city had a population of 270,403, thus being the fourth-largest city in Israel. Its population density is approximately 6,277 inhabitants per square kilometre (16,260/sq mi). Its jurisdiction covers 35,868 dunams (~35.9 km2 or 15 sq mi). Petah Tikva is part of the Gush Dan metropolitan area.</p></section>
+<section class="part"><h2>Etymology</h2></section>
+<section class="part"><p>Petah Tikva takes its name (lit. &#x27;Door of hope&#x27;) from the biblical allusion in Hosea 2:15: &quot;. and make the valley of Achor a door of hope.&quot; The Achor Valley, near Jericho, was the original proposed location for the town.</p></section>
+<section class="part"><h2>History</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Moshava_Petach_Tikva._1911_%28id.13975687%29.jpg/250px-Moshava_Petach_Tikva._1911_%28id.13975687%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Petah Tikva in 1911 - Unknown authorUnknown author, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Moshava_Petach_Tikva._1911_%28id.13975687%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Tel Mulabbis, an archaeological mound in modern Petah Tikva, is an important archaeological site from the Yarkon River basin, with habitation remains from the Roman, Byzantine, Early Islamic, Crusader, Mamluk and Late Ottoman periods. The place was inhabited sporadically, and was the site of an Egyptian Arab village of the same name, inhabited by the Abu Hamed al-Masri clan.</p></section>
+<section class="part"><p>Petah Tikva was founded in 1878 by immigrants from Europe, among them Yehoshua Stampfer, Moshe Shmuel Raab, Yoel Moshe Salomon, Zerach Barnett, and David Meir Gutmann, as well as Lithuanian Rabbi Aryeh Leib Frumkin who built the first house. It was the first modern Jewish agricultural settlement in Ottoman Southern Syria (hence its nickname as &#x27;Mother of the Moshavot&#x27;).</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/VIEW_OF_PETAH_TIKVA._%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94.D29-101.jpg/250px-VIEW_OF_PETAH_TIKVA._%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94.D29-101.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Petah Tikva in 1936 - Zoltan Kluger, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:VIEW_OF_PETAH_TIKVA._%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94.D29-101.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_%D7%94%D7%92%D7%93%D7%95%D7%9C_%D7%91%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94_%D7%91%D7%97%D7%95%D7%A3_%D7%99%D7%94%D7%95%D7%93%D7%94-JNF003051.jpeg/250px-%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_%D7%94%D7%92%D7%93%D7%95%D7%9C_%D7%91%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94_%D7%91%D7%97%D7%95%D7%A3_%D7%99%D7%94%D7%95%D7%93%D7%94-JNF003051.jpeg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Petah Tikva in 1936 - יוסף שוייג, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_%D7%94%D7%92%D7%93%D7%95%D7%9C_%D7%91%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94_%D7%91%D7%97%D7%95%D7%A3_%D7%99%D7%94%D7%95%D7%93%D7%94-JNF003051.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Originally intending to establish a new settlement in the Achor Valley, near Jericho, the settlers purchased land in that area. However, Ottoman Sultan Abdul Hamid II cancelled the purchase and forbade them from settling there, but they retained the name Petah Tikva as a symbol of their aspirations.</p></section>
+<section class="part"><p>In 1878, the founders of Petah Tikva learned of the availability of land northeast of Jaffa near the village of Mulabes (or Umlabes). The land was owned by two Christian businessmen from Jaffa, Antoine Bishara Tayan and Selim Qassar, and was worked by some thirty tenant farmers. Tayan&#x27;s property was the larger, some 8,500 dunams, but much of it was in the malarial swamp of the Yarkon Valley. Qassar&#x27;s property, approximately 3,500 dunams, lay a few kilometers to the south of the Yarkon, away from the swampland. It was Qassar&#x27;s that was purchased on 30 July 1878. Tayan&#x27;s holdings were purchased when a second group of settlers, known as the Yarkonim, arrived in Petah Tikva the following year. Abdul Hamid II allowed the purchase because of the poor quality of the land.</p></section>
+<section class="part"><p>In a microhistorical anecdote of Petah Tikva, Yehuda Raab, one of the Hungarian settlers, recalls in his memoirs meeting a Baghdadi Jew, Daud abu Yusuf, who despite appearing as a Bedouin, announced &quot;ana Israʾili,&quot; (lit. &#x27;I am Jewish&#x27;), and recited the shema by way of proof. Yusuf, along with a Moroccan Jew from Jaffa, Yaʿqub bin Maymun Zirmati, was hired as a guard for colony; it was customary for European Jewish colonies to hire local Arab guards or in some cases Yemenite Jews. Both were Ottoman imperial subjects and were important cultural and linguistic go-betweens, for example in the horse and camel trade, from the world of the Ashkenazi Jewish immigrants and that of the Eastern or Maghrebi Jews, today called Mizrahi Jews.</p></section>
+<section class="part"><p>A malaria epidemic broke out in 1880, forcing the abandonment of the settlements on both holdings by 1881 or 1882. Those who remained in the area moved south to Yehud. After Petah Tikva was reoccupied by Chovovei Tzion immigrants in 1883, some of the original families returned. With funding for swamp drainage provided by Baron Edmond de Rothschild, the colony became more stable.</p></section>
+<section class="part"><p>In March 1886, Arab peasants from Yahudiya attacked the Jewish colony, injuring 5, with one dying later, possibly due to aggravation of her preexisting condition. This was called the first violent clash in the Yishuv by Moshe Smilansky.</p></section>
+<section class="part"><p>Upon learning that the Austrian post office in Jaffa wanted to open a branch in Petah Tikva, Yitzchak Goldenhirsch, an early resident, offered his assistance on condition that the Austrian consulate issued a Hebrew stamp and a special postmark for Petah Tikva. The stamp was designed by an unknown artist featuring a plow, green fields and a blossoming orange tree. The price was 14 paras (a Turkish coin) and displayed the name &#x27;Petah Tikva&#x27; in Hebrew letters.</p></section>
+<section class="part"><p>David Ben Gurion lived in Petah Tikva for a few months on his arrival in Mutasarrifate of Jerusalem in 1906. It had a population of around 1000, half of them farmers. He found occasional work in the orange groves. But, he soon caught malaria and his doctor recommended he return to Europe. The following year, after moving to Jaffa, he set up a Jewish workers organisation in Petah Tikva.</p></section>
+<section class="part"><p>During the Sinai and Palestine campaign of World War I, Petah Tikva became as a refuge for Jewish residents expelled from Tel Aviv and Jaffa by the Ottoman authorities, and suffered due to its location between the Ottoman and British front liness. During the 1915 Ottoman Syria locust infestation 6,065 of its 7,665 dunams citrus plantations (80%) were destroyed.</p></section>
+<section class="part"><h2>British Mandate</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94_-_%D7%9B%D7%A8%D7%99%D7%AA%D7%AA_%D7%91%D7%A8%D7%99%D7%AA_%D7%A9%D7%9C%D7%95%D7%9D_%D7%91%D7%99%D7%9F_%D7%94%D7%A2%D7%A8%D7%91%D7%99%D7%9D_%D7%95%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%9D.-JNF043653.jpeg/250px-%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94_-_%D7%9B%D7%A8%D7%99%D7%AA%D7%AA_%D7%91%D7%A8%D7%99%D7%AA_%D7%A9%D7%9C%D7%95%D7%9D_%D7%91%D7%99%D7%9F_%D7%94%D7%A2%D7%A8%D7%91%D7%99%D7%9D_%D7%95%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%9D.-JNF043653.jpeg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Petah Tikva peace treaty, 1927 - יוסף שוייג, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94_-_%D7%9B%D7%A8%D7%99%D7%AA%D7%AA_%D7%91%D7%A8%D7%99%D7%AA_%D7%A9%D7%9C%D7%95%D7%9D_%D7%91%D7%99%D7%9F_%D7%94%D7%A2%D7%A8%D7%91%D7%99%D7%9D_%D7%95%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%9D.-JNF043653.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Zoltan_Kluger._Petach_Tikvah.jpg/250px-Zoltan_Kluger._Petach_Tikvah.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Aerial view of Petah Tikva, late 1930s - Zoltan Kluger, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Zoltan_Kluger._Petach_Tikvah.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In the early 1920s, industry began to develop in the Petah Tikva region. In 1921, Petah Tikva was granted local council status by the British authorities. In May 1921, Petah Tikva was the target of an Arab attack, which left four of its Jewish inhabitants dead–an extension of the 1921 Jaffa riots. In 1927, Petah Tikva concluded a local peace treaty with the Arabs living nearby; subsequently, Petah Tikva was untouched by the 1929 Palestine riots.</p></section>
+<section class="part"><p>According to the 1922 census conducted by the British Mandate authorities, Petah Tikva had a total population of 3,032: 3,008 Jews, 22 Muslims and 2 Orthodox Christians.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/%D7%97%D7%91%D7%A8%D7%99_%D7%9E%D7%95%D7%A2%D7%A6%D7%AA_%D7%94%D7%9E%D7%95%D7%A9%D7%91%D7%94_%D7%A4%D7%AA%D7%97_-_%D7%AA%D7%A7%D7%95%D7%94_%D7%91%D7%97%D7%95%D7%A3_%D7%99%D7%94%D7%95%D7%93%D7%94-JNF003050.jpeg/250px-%D7%97%D7%91%D7%A8%D7%99_%D7%9E%D7%95%D7%A2%D7%A6%D7%AA_%D7%94%D7%9E%D7%95%D7%A9%D7%91%D7%94_%D7%A4%D7%AA%D7%97_-_%D7%AA%D7%A7%D7%95%D7%94_%D7%91%D7%97%D7%95%D7%A3_%D7%99%D7%94%D7%95%D7%93%D7%94-JNF003050.jpeg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Petah Tikva Council in 1928 - בן-נועם, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:%D7%97%D7%91%D7%A8%D7%99_%D7%9E%D7%95%D7%A2%D7%A6%D7%AA_%D7%94%D7%9E%D7%95%D7%A9%D7%91%D7%94_%D7%A4%D7%AA%D7%97_-_%D7%AA%D7%A7%D7%95%D7%94_%D7%91%D7%97%D7%95%D7%A3_%D7%99%D7%94%D7%95%D7%93%D7%94-JNF003050.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>By the time the 1931 census was taken, the population had increased to 6,880 inhabitants in 1,688 houses. In 1937, it was recognized as a city. Its first mayor, Shlomo Stampfer, was the son of one of its founders, Yehoshua Stampfer.</p></section>
+<section class="part"><p>Petah Tikva, a center of citrus farming, was considered by both the British government and the Jaffa Electric Company as a potentially important consumer of electricity for irrigation. The Auja Concession, which was granted to the Jaffa Electric Company on 1921, specifically referred to the relatively large Jewish settlement of Petah-Tikva. But, it was only in late 1929 that the company submitted an irrigation scheme for Petah-Tikva, and it was yet to be approved by the government in 1930.</p></section>
+<section class="part"><p>In 1931, Ben Gurion wrote that Petah Tikva had 5000 inhabitants and employed 3000 Arab labourers.</p></section>
+<section class="part"><p>In the 1930s, the pioneering founders of Kvutzat Yavne from the Religious Zionist movement immigrated to the British Mandate, settling near Petah Tikva on land purchased by a Jewish-owned German company. Refining the agricultural skills they learned in Germany, these pioneers began in 1941 to build their kibbutz in its intended location in the south of Israel, operating from Petah Tikva as a base.</p></section>
+<section class="part"><h2>State of Israel</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Em_HaMoshavot_Neighborhood.jpg/250px-Em_HaMoshavot_Neighborhood.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Neve Gan neighborhood - Nizzan Cohen, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Em_HaMoshavot_Neighborhood.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>After the 1948 Arab–Israeli War, Petah Tikva annexed all of the lands of the newly depopulated Palestinian Arab village of Fajja. The city has suffered a series of terror attacks as a result of the ongoing regional conflict, including the bombing of a vegetable market in 1977, and two deadly attacks during the Second Intifada: On 27 May 2002, a suicide bomber blew himself up at a small cafe outside a shopping mall, leaving two dead, including a baby; on 25 December 2003, a suicide bomber blew himself up at a bus stop near the Geha bridge, killing four.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Artificial_pond_in_the_park_of_Petah_Tikva_-_08.jpg/250px-Artificial_pond_in_the_park_of_Petah_Tikva_-_08.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Residential high-rises in Petah Tikva - Юкатан, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Artificial_pond_in_the_park_of_Petah_Tikva_-_08.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>After the independence of Israel on 14 May 1948, several adjoining villages–Amishav and Ein Ganim to the east (named after the biblical village (Joshua 15:34)), Kiryat Matalon to the west, towards Bnei Brak, Kfar Ganim and Mahaneh Yehuda to the south and Kfar Avraham on the north–were merged into the municipal boundaries of Petah Tikva, boosting its population to 22,000.</p></section>
+<section class="part"><p>As of 2026, with a population of over 240,000 inhabitants, Petah Tikva is the second most populous city in the Gush Dan metropolitan area. Petah Tikva is divided into 33 neighborhoods for municipal purposes.</p></section>
+<section class="part"><p>On 16 June 2025, an Iranian missile hit a 20-story building, killing four people, including Holocaust survivor Ivette Shmilovitz.</p></section>
+<section class="part"><h2>Religion</h2></section>
+<section class="part"><p>Some 70,000 Orthodox Jews live in Petah Tikva. The community of Petah Tikva is served by 300 synagogues, including the 120-year-old Great Synagogue, eight mikvaot (ritual baths) and two major Haredi yeshivot, Lomzhe Yeshiva and Or-Yisrael (founded by the Chazon Ish, Rabbi Avraham Yeshayahu Karelitz). Additionally, Rav Michael Laitman, PhD in Philosophy and Kabbalah (see Bnei Baruch), daily leads 200-300 students and hundreds of thousands virtually (some estimates of up to 2 million) in the method of Kabbalah learned from his teacher Rav Baruch Ashlag, known as the Rabash (stylized in all caps).</p></section>
+<section class="part"><h2>Health</h2></section>
+<section class="part"><p>Six hospitals are located in the city. The Rabin Medical Center complex includes the Beilinson Medical Center, the Davidoff Oncologic Center, the Geha Psychiatric Hospital, the Schneider Pediatric Hospital and Tel Aviv University&#x27;s Faculty of Medical Research. Other medical facilities in Petah Tikva are HaSharon Hospital, the Beit Rivka Geriatric Center, the Kupat Holim Medical Research Center and a private hospital, Ramat Marpeh, affiliated with Assuta Hospital.</p></section>
+<section class="part"><p>The Schneider Pediatric Center is one of the largest and most modern children&#x27;s hospitals in the Middle East. In addition, there are many family health clinics in Petah Tikva as well as Kupat Holim clinics operated by Israel&#x27;s health maintenance organizations. The city is also served by Mayanei Hayeshua Medical Center, a Haredi hospital in nearby Bnei Brak.</p></section>
+<section class="part"><h2>Education</h2></section>
+<section class="part"><p>Petah Tikva is home to 300 educational institutions from kindergarten through high school, catering to the secular, religious and Haredi populations. There are over 43,000 students enrolled in these schools, which are staffed by some 2,400 teachers. Petah Tikva has seventeen public libraries, the main one located in the city hall building.</p></section>
+<section class="part"><p>The Ahad HaAm High School (named after Asher Zvi Hirsch Ginsberg) is located in Petah Tikva. The high school won the National Education Award for 2010 from the Israeli Ministry of Education in recognition of its excellence in education and outstanding matriculation rate – 95.32%. The high school campus also houses the Open University&#x27;s Petah Tikva College.</p></section>
+<section class="part"><h2>Government</h2></section>
+<section class="part"><p>Petah Tikva&#x27;s history of government goes back to 1880, when the pioneers elected a council of seven members to run the new colony. From 1880 to 1921, members of the council were David Meir Guttman, Yehoshua Stampfer, Ze&#x27;ev Wolf Branda, Abraham Ze&#x27;ev Lipkis, Yitzhak Goldenhirsch, Chaim Cohen-Rice, Moshe Gissin, Shlomo Zalman Gissin and Akiva Librecht. This governing body was declared a local council in 1921, and Petah Tikva became a city in 1937. Kadima, the political party founded by former Israeli prime minister Ariel Sharon, had its headquarters in Petah Tikva.</p></section>
+<section class="part"><h2>Voting Patterns</h2></section>
+<section class="part"><p>In the 2022 election, 56 percent of voters in Petah Tikva voted for the parties of the right-wing coalition led by Benjamin Netanyahu, while 41 percent voted for the parties of the center-left coalition led by Yair Lapid and 0.1 percent voted for the Arab parties.</p></section>
+<section class="part"><p>In the 2026 election, 49 percent of voters in Petah Tikva voted for the parties of the right-wing coalition led by Benjamin Netanyahu, while 44 percent voted for the parties of the center-left coalition led by Gadi Eisenkot and 0.2 percent voted for the Arab parties. An additional 3.9 percent voted for the Reservists, and 2.5 percent voted for Amcha Yisrael. Voter turnout increased 12 percent from the 2022 election.</p></section>
+<section class="part"><h2>Economy</h2></section>
+<section class="part"><p>Petah Tikva is the second-largest industrial sector in Israel after the northern city of Haifa. The industry is divided into three zones—Kiryat Aryeh (named after Arie Shenkar, founder and first president of the Manufacturers Association of Israel and a pioneer in the Israeli textile industry), Kiryat Matalon (named after Moshe Yitzhak Matalon), and Segula, and includes textiles, metalwork, carpentry, plastics, processed foods, tires and other rubber products, and soap.</p></section>
+<section class="part"><p>Numerous high-tech companies and start-ups have moved into the industrial zones of Petah Tikva, which now house the Israeli headquarters for the Oracle Corporation, IBM, Intel, Alcatel-Lucent, ECI Telecom, Gilat Satellite Networks, Gilat Telecom, Migdal, IDI and GSK plc company. The largest data center in Israel, operated by the TripleC company, is also located in Petah Tikva. Furthermore, the Teva Pharmaceuticals company, the world&#x27;s largest generic drug manufacturer, is headquartered in Petah Tikva. One of Israel&#x27;s leading food processing corporations, Osem opened in Petah Tikva in 1976 and has since been joined by the company&#x27;s administrative offices, distribution center and sauce factory. Strauss Group is also based in Petach Tikva.</p></section>
+<section class="part"><p>Over time, the extensive citrus groves that once ringed Petah Tikva have disappeared as real-estate developers acquired the land for construction projects. Many new neighborhoods are going up in and around Petah Tikva. A quarry for building stone is located east of Petah Tikva. As well as general hi-tech firms, Petah Tikva has developed a position as a base for many communications firms. As such, the headquarters of the Bezeq company is located in the Kiryat Matalon industrial zone as are those of the 012 Smile Telecom. The headquarters of Tadiran Telecom are in the Ramat Siv industrial zone. Arutz Sheva, the right wing Religious Zionist Israeli media network, operates an internet radio studio in Petah Tikva, where Arutz Sheva internet TV is located as well as the printing press for its B&#x27;Sheva newspaper. The Israeli secret service, Shin Bet, has an interrogation facility in Petah Tikva.</p></section>
+<section class="part"><h2>Culture</h2></section>
+<section class="part"><p>Petah Tikva&#x27;s Independence Park includes a zoo at its northeastern edge, the Museum of Man and Nature, a memorial to the victims of the 1921 Jaffa riots, an archaeological display, Yad Labanim soldiers&#x27; memorial, a local history museum, a Holocaust museum and the Petah Tikva Museum of Art.</p></section>
+<section class="part"><h2>Sports</h2></section>
+<section class="part"><p>The main stadium in Petah Tikva is the 11,500-seat HaMoshava Stadium. Petah Tikva has two football teams – Hapoel Petah Tikva and Maccabi Petah Tikva. The local baseball team, the Petach Tikva Pioneers, played in the inaugural 2007 season of the Israel Baseball League. The league folded the following year. In 2014, Hapoel Petah Tikva&#x27;s women&#x27;s football team recruited five Israeli Arab women to play on the team. One of them is now a team captain.</p></section>
+<section class="part"><h2>Archaeology</h2></section>
+<section class="part"><p>In November–December 2006 and May 2007, a salvage excavation was conducted at Tel Mulabbis, east of Moshe Sneh Street in Petah Tikva on behalf of the Israel Antiquities Authority. Four main strata (I–IV) were identified, dating to the Byzantine period (fourth–seventh centuries CE; Stratum IV), Early Islamic period (eighth–tenth centuries CE; Stratum III), Crusader period (twelfth–thirteenth centuries CE; Stratum II) and Ottoman period (Stratum I).</p></section>
+<section class="part"><h2>Bus</h2></section>
+<section class="part"><p>Petah Tikva is served by a large number of buses. A large number of intercity Egged buses stop there, and the city has a network of local buses operated by the Kavim company. The Dan Bus Company operates lines to Ramat Gan, Bnei Brak and Tel Aviv. Petah Tikva&#x27;s largest bus terminal is the Petah Tikva central bus station (Tahana Merkazit), while other major stations are located near Rabin Medical Center and Beit Rivka.</p></section>
+<section class="part"><h2>Mainline rail</h2></section>
+<section class="part"><p>Israel Railways maintains two suburban railroad stations in Segula and Kiryat Aryeh, in the northern part of the city. A central train station near the main bus station is envisioned as part of Israel Railways&#x27;s long-term expansion plan.</p></section>
+<section class="part"><h2>Road transport</h2></section>
+<section class="part"><p>There are eight taxi fleets based in Petah Tikva, and the city is bordered by three of the major vehicle arteries in Israel: Geha Highway (Highway 4) on the west, the Trans-Samaria Highway (Highway 5) on the north, and the Trans-Israel Highway (Highway 6) on the east.</p></section>
+<section class="part"><h2>Santiago Calatrava bridge</h2></section>
+<section class="part"><p>Santiago Calatrava&#x27;s bridge, a 50 metres (160 ft) long span Y-shaped cable-stayed pedestrian three-way bridge connecting Rabin Hospital to a shopping mall, a residential development and a public park. The structure is supported from a 29-metre (95 ft) high inclined steel pylon, which is situated where the three spans intersect. Light in construction, the bridge is built principally of steel with a glass-paved deck.</p></section>
+<section class="part"><h2>Light rail</h2></section>
+<section class="part"><p>The Red Line of the Greater Tel Aviv rapid transit/light rail system connects Petah Tikva to Bnei Brak, Ramat Gan, Tel Aviv and Bat Yam. The Red Line of the Tel Aviv Light Rail system is split into 2 branches upon entrance to Petah Tikva. One branch travels to an underground terminal at the Kiryat Aryeh railway station, while the other continues east to the Petach Tikva Central Bus Station. The Light Rail&#x27;s train depot is also located at Kiryat Aryeh. It was opened to service on 18 August 2023.</p></section>
+<section class="part"><h2>In popular culture</h2></section>
+<section class="part"><p>Petah Tikva is referenced in the Tony Award–winning 2016 musical The Band&#x27;s Visit as the main plot derives from a mix-up between the city and the fictional town of &quot;Bet Hatikva&quot; in the Negev desert of southern Israel.</p></section>
+<section class="part"><p>Petah Tikva is known for being a part of a satirical conspiracy theory which claims that it does not exist, much like the German Bielefeld conspiracy. &quot;Free Petah Tikvah&quot; became a meme during 2023.</p></section>
+<section class="part"><h2>External links</h2></section>
+<section class="part"><p>32°05′20″N 34°53′11″E﻿ / ﻿32.08889°N 34.88639°E﻿ / 32.08889; 34.88639</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>بيتا تيكفا (بالإسبانية: إيطالية: إيطالية تيكيفا i) هي مدينة تقع في إسرائيل في Teqwa. تأسست في عام 1878، أساسا من قبل اليهود الحردي من Yishov القديمة، وأصبحت مستوطنة دائمة في عام 1883 بمساعدة مالية من إدموند روثشيلد.</p></section>
+<section class="part"><p>في عام 2024، كان عدد سكان المدينة 270,403، وبذلك أصبحت رابع أكبر مدينة في إسرائيل. وتبلغ الكثافة السكانية في البلد نحو 277 6 نسمة لكل كيلومتر مربع. وتشمل ولايتها 868 35 دونماً (يبلغ طولها 35.9 كيلومتراً مربعاً أو 15 متراً مربعاً). بيتا تيكفا هي جزء من منطقة غوش دان.</p></section>
+<section class="part"><h2>الميثا</h2></section>
+<section class="part"><p>ويحمل بيتا تيكفا اسمه (اللسان). &quot;باب الأمل&quot; من الكتاب المقدس في هوشع 2:15: &quot;. وجعل وادي عكور باب أمل. وادي اشور قرب اريحا كان الموقع الأصلي المقترح للمدينة.</p></section>
+<section class="part"><h2>تاريخ التاريخ</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Moshava_Petach_Tikva._1911_%28id.13975687%29.jpg/250px-Moshava_Petach_Tikva._1911_%28id.13975687%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Petah Tikva in 1911 - Unknown authorUnknown author, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Moshava_Petach_Tikva._1911_%28id.13975687%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تل مولابيس، وهي إحدى الأبنية الأثرية في بيتا تيكفا الحديثة، هي موقع أثري هام من حوض نهر ياركون، مع بقايا سكن من الرومان، البيزنطيين، أوائل الإسلام، الصليب الأحمر، ماملوك، ولاحقة العهد العثماني. وكان المكان مأهولاً بصورة متقطعة، وكان مكان قرية عربية مصرية من نفس الاسم، تسكنها عشيرة أبو حامد المصري.</p></section>
+<section class="part"><p>أسس بيتا تيكفا في عام 1878 من قبل المهاجرين من أوروبا، من بينهم يهوشوا ستامفر، موشي شموئيل رعآب، يويل موشي سالومون، زراش بارنيت، وديفيد مير غوتمان، فضلا عن الحاخام الليتواني أريه ليب فرومكين الذي بنى البيت الأول. كانت أول مستوطنة زراعية يهودية حديثة في جنوب سوريا العثمانية (وكانت لقبها &quot;أم الموشافوت&quot;.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/VIEW_OF_PETAH_TIKVA._%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94.D29-101.jpg/250px-VIEW_OF_PETAH_TIKVA._%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94.D29-101.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Petah Tikva in 1936 - Zoltan Kluger, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:VIEW_OF_PETAH_TIKVA._%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94.D29-101.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_%D7%94%D7%92%D7%93%D7%95%D7%9C_%D7%91%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94_%D7%91%D7%97%D7%95%D7%A3_%D7%99%D7%94%D7%95%D7%93%D7%94-JNF003051.jpeg/250px-%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_%D7%94%D7%92%D7%93%D7%95%D7%9C_%D7%91%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94_%D7%91%D7%97%D7%95%D7%A3_%D7%99%D7%94%D7%95%D7%93%D7%94-JNF003051.jpeg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Petah Tikva in 1936 - יוסף שוייג, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_%D7%94%D7%92%D7%93%D7%95%D7%9C_%D7%91%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94_%D7%91%D7%97%D7%95%D7%A3_%D7%99%D7%94%D7%95%D7%93%D7%94-JNF003051.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وقد قام المستوطنون، في البداية، الذين كانوا يعتزمون إنشاء مستوطنة جديدة في وادي أشور، بالقرب من أريحا، بشراء أرض في تلك المنطقة. بيد أن سلطان العثمان عبد الحميد الثاني ألغى الشراء ومنعهم من الاستقرار هناك، لكنهم احتفظوا باسم بيتا تيكفا كرمز لتطلعاتهم.</p></section>
+<section class="part"><p>في عام 1878، علم مؤسسي بيتا تيكفا بتوفر الأراضي شمال شرق الجافا بالقرب من قرية مولابس (أو الأملاب). وكان يملك الأرض رجلان مسيحيان من الجافا، وأنطوان بيسارا تيان، وسليم قاسر، ويعمل فيها نحو ثلاثين مزارعاً مستأجراً. ملكية تايان كانت أكبر، بعض 500 8 دونم، ولكن الكثير منها كان في مستنقع الملاريا في وادي ياركون. ممتلكات القاصرة، حوالي 500 3 دونم، تقع بضعة كيلومترات جنوب ياركون، بعيدا عن المستنقع. كان لـ(كاسار) الذي تم شراؤه في 30 يوليو 1878. وتم شراء ممتلكات تايان عندما وصلت مجموعة ثانية من المستوطنين، تعرف باسم ياركونيم، إلى بيتا تكفا في العام التالي. وسمح عبد الحميد الثاني بالشراء بسبب رداءة نوعية الأرض.</p></section>
+<section class="part"><p>وفي رواية تاريخية دقيقة من بيتا تيكفا، يذكر يهودا راب، أحد المستوطنين الهنغاريين، في مذكراته التي التقى فيها بإله من البوغداد، هو داود أبو يوسف، الذي أعلن، رغم كونه بدويا، &quot;انا اكراكيلي&quot;، (اللباس الثاني). &quot;أنا يهودي&quot;، وتلا على الشفرة على سبيل الإثبات. تم التعاقد مع يوسف، مع يهودي مغربي من الجافا، يارقكوب بن مايمون زرماتي، كحارس للمستعمرة؛ وكان من المعتاد أن توظف المستعمرات اليهودية الأوروبية حراسا عربيين محليين أو في بعض الحالات يهودا يمنيين. كان كلاهما من رعايا الإمبراطورية العثمانية وكانا بينين مهمين ثقافياً ولغوياً، على سبيل المثال في تجارة الخيول والجمال، من عالم المهاجرين اليهود الأشكنازيين وعالم اليهود الشرقيين أو المغاربيين، الذين يُطلق عليهم اليوم اسم اليهود الميزرحيين.</p></section>
+<section class="part"><p>وقد تفشى وباء الملاريا في عام 1880، مما أجبر على التخلي عن المستوطنات على كل من الحيازات بحلول عام 1881 أو 1882. أما الذين بقوا في المنطقة فقد انتقلوا جنوبا إلى يهود. وبعد إعادة احتلال بيتا تيكفا من قبل المهاجرين شوفوفي تسيون في عام 1883، عاد بعض الأسر الأصلية. وبتمويل لتصريف المستنقعات الذي قدمه البارون إدموند دي روثشايلد، أصبحت المستعمرة أكثر استقرارا.</p></section>
+<section class="part"><p>وفي آذار/مارس 1886، هاجم فلاحون عرب من ياهودية المستعمرة اليهودية، مما أدى إلى إصابة 5 أشخاص بجروح، ووفاة أحدهم بعد ذلك، وربما كان ذلك بسبب تفاقم حالتها السابقة. هذا كان يسمى أول صدام عنيف في ييشوف من قبل موشي سميلانسكي.</p></section>
+<section class="part"><p>وعندما علم ييتزشاك غولدنهيرش، وهو مقيم في وقت مبكر، أن مكتب البريد النمساوي في الجافا يريد فتح فرع في بيتا تيكفا، عرض عليه مساعدته بشرط أن تصدر القنصلية النمساوية طابعا عبريا وعلامة بريد خاصة لبيتاه تيكفا. وقد صمم هذا الختم فنان مجهول الهوية، يضم محراثا وحقلا خضراء وشجرة برتقالية مزهرة. وكان السعر 14 فقرة (عملة تركية) وعرض اسم &quot;بيتاه تيكفا&quot; في حروف عبرية.</p></section>
+<section class="part"><p>عاش داود بن غوريون في بيتا تيكفا لبضعة أشهر عند وصوله إلى مُطرَف القدس عام 1906. كان عدد سكانها حوالي 1000 نسمة، نصفهم مزارعون. وجد عملاً من حين لآخر في بستان البرتقال لكنه سرعان ما اصيب بالملاريا وأوصى طبيبه بالعودة الى اوروبا. وفي السنة التالية، بعد انتقاله الى جافا، أنشأ منظمة عمالية يهودية في بيتا تيكڤا.</p></section>
+<section class="part"><p>خلال حملة سيناء وفلسطين للحرب العالمية الأولى، أصبحت بيتا تيكفا ملجأً للسكان اليهود الذين طردتهم السلطات العثمانية من تل أبيب و الجافا، و عانوا بسبب موقعها بين خطوط الجبهة العثمانية والبريطانية. وخلال عام 1915 تم تدمير الجراد السوري العثماني الذي كان قد أصيب بحادثة ذبح 665 6 من مزارعها الحمضية البالغ عددها 665 7 دونم (80 في المائة).</p></section>
+<section class="part"><h2>لـ الم</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94_-_%D7%9B%D7%A8%D7%99%D7%AA%D7%AA_%D7%91%D7%A8%D7%99%D7%AA_%D7%A9%D7%9C%D7%95%D7%9D_%D7%91%D7%99%D7%9F_%D7%94%D7%A2%D7%A8%D7%91%D7%99%D7%9D_%D7%95%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%9D.-JNF043653.jpeg/250px-%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94_-_%D7%9B%D7%A8%D7%99%D7%AA%D7%AA_%D7%91%D7%A8%D7%99%D7%AA_%D7%A9%D7%9C%D7%95%D7%9D_%D7%91%D7%99%D7%9F_%D7%94%D7%A2%D7%A8%D7%91%D7%99%D7%9D_%D7%95%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%9D.-JNF043653.jpeg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Petah Tikva peace treaty, 1927 - יוסף שוייג, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94_-_%D7%9B%D7%A8%D7%99%D7%AA%D7%AA_%D7%91%D7%A8%D7%99%D7%AA_%D7%A9%D7%9C%D7%95%D7%9D_%D7%91%D7%99%D7%9F_%D7%94%D7%A2%D7%A8%D7%91%D7%99%D7%9D_%D7%95%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%9D.-JNF043653.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Zoltan_Kluger._Petach_Tikvah.jpg/250px-Zoltan_Kluger._Petach_Tikvah.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Aerial view of Petah Tikva, late 1930s - Zoltan Kluger, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Zoltan_Kluger._Petach_Tikvah.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في أوائل العشرينات، بدأت الصناعة في التطور في منطقة بيتا تيكفا. وفي عام 1921، منحت السلطات البريطانية بيتا تيكفا مركز المجلس المحلي. في مايو 1921، كانت بيتا تيكفا هدفا لهجوم عربي، الذي ترك أربعة من سكانها اليهود ميتين - تمديدا لأعمال الشغب 1921 الجافا. في عام 1927، أبرمت بيتا تكفا معاهدة سلام محلية مع العرب الذين يعيشون بالقرب منه؛ وبعد ذلك، لم تلم &quot; بيتا تكفا &quot; بأعمال الشغب الفلسطينية لعام 1929.</p></section>
+<section class="part"><p>ووفقاً للتعداد السكاني الذي أجرته سلطات الانتداب البريطانية في عام 1922، بلغ مجموع عدد السكان في بيتا تيكفا 032 3 نسمة: 008 3 يهود و22 مسلماً و2 مسيحيين أرثوذكس.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/%D7%97%D7%91%D7%A8%D7%99_%D7%9E%D7%95%D7%A2%D7%A6%D7%AA_%D7%94%D7%9E%D7%95%D7%A9%D7%91%D7%94_%D7%A4%D7%AA%D7%97_-_%D7%AA%D7%A7%D7%95%D7%94_%D7%91%D7%97%D7%95%D7%A3_%D7%99%D7%94%D7%95%D7%93%D7%94-JNF003050.jpeg/250px-%D7%97%D7%91%D7%A8%D7%99_%D7%9E%D7%95%D7%A2%D7%A6%D7%AA_%D7%94%D7%9E%D7%95%D7%A9%D7%91%D7%94_%D7%A4%D7%AA%D7%97_-_%D7%AA%D7%A7%D7%95%D7%94_%D7%91%D7%97%D7%95%D7%A3_%D7%99%D7%94%D7%95%D7%93%D7%94-JNF003050.jpeg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Petah Tikva Council in 1928 - בן-נועם, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:%D7%97%D7%91%D7%A8%D7%99_%D7%9E%D7%95%D7%A2%D7%A6%D7%AA_%D7%94%D7%9E%D7%95%D7%A9%D7%91%D7%94_%D7%A4%D7%AA%D7%97_-_%D7%AA%D7%A7%D7%95%D7%94_%D7%91%D7%97%D7%95%D7%A3_%D7%99%D7%94%D7%95%D7%93%D7%94-JNF003050.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وبحلول وقت إجراء تعداد السكان عام 1931، كان عدد السكان قد ارتفع إلى 880 6 نسمة في 688 1 منزلاً. في عام 1937، تم الاعتراف بها كمدينة. وكان أول عمدة لها، شلومو ستامبفر، ابن أحد مؤسسيها، يهوشوا ستامبفر.</p></section>
+<section class="part"><p>تعتبر الحكومة البريطانية وشركة جافا للكهرباء، وهي مركز لزراعة الحمضيات، أن شركة بيتا تيكفا، وهي مركز لزراعة الحمضيات، هي من المستهلكين المحتملين المهمين للكهرباء لأغراض الري. وكان الامتياز الأوجـي، الذي منح لشركة جافا للكهرباء في عام 1921، يشير على وجه التحديد إلى مستوطنة بيتا - تيكفا اليهودية الكبيرة نسبيا. ولكن في أواخر عام 1929 فقط، قدمت الشركة مخطط ري لبيتا - تيكفا، ولم توافق عليه الحكومة بعد في عام 1930.</p></section>
+<section class="part"><p>في عام 1931، كتب بن غوريون أن بيتة تيكفا كان لديها 5000 نسمة وعمالة 3000 من العمال العرب.</p></section>
+<section class="part"><p>في الثلاثينات، قام المؤسسون الرواد لكفوتسات يافن من الحركة الصهيونية الدينية هاجرت إلى الانتداب البريطاني، بالاستقرار بالقرب من بيتا تيكفا على أرض اشترتها شركة ألمانية مملوكة لليهود. فبتمحيص المهارات الزراعية التي تعلموها في المانيا، بدأ هؤلاء الفاتحون سنة ١٩٤١ ببناء كيبوتزهم في موقعه المقصود في جنوب اسرائيل، الذي يعمل من بيتا تكفا كقاعدة.</p></section>
+<section class="part"><h2>دولة إسرائيل</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Em_HaMoshavot_Neighborhood.jpg/250px-Em_HaMoshavot_Neighborhood.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Neve Gan neighborhood - Nizzan Cohen, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Em_HaMoshavot_Neighborhood.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>بعد حرب 1948 العربية الإسرائيلية، ضمت بيتا تكفا جميع أراضي قرية فججا الفلسطينية العربية التي لم تُسكن حديثا. لقد عانت المدينة من سلسلة من الهجمات الإرهابية نتيجة للصراع الإقليمي المستمر، بما في ذلك تفجير سوق للخضروات في عام 1977، وهجومين قاتلين أثناء الانتفاضة الثانية: ففي 27 أيار/مايو 2002، فجر انتحاري نفسه في مقهى صغير خارج مركز تجاري، مما أسفر عن مقتل اثنين، أحدهما طفل رضيع؛ وفي 25 كانون الأول/ديسمبر 2003، فجر انتحاري نفسه في محطة حافلة بالقرب من جسر غيها، فقتل أربعة أشخاص.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Artificial_pond_in_the_park_of_Petah_Tikva_-_08.jpg/250px-Artificial_pond_in_the_park_of_Petah_Tikva_-_08.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Residential high-rises in Petah Tikva - Юкатан, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Artificial_pond_in_the_park_of_Petah_Tikva_-_08.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>بعد استقلال إسرائيل في 14 أيار/مايو 1948، العديد من القرى المجاورة - أميشوف وعين غانيم إلى الشرق (تسمى بعد القرية الإنجيلية (يوشوا 15:34))، كريات ماتالون من الغرب، باتجاه بني براك، كفر غانيم، وماهونه يهودا من الجنوب، وكافر أبراهام من الشمال إلى الشمال - اندمج في الحدود البلدية لبيتا تكفا، مما رفع عدد سكانها إلى 22,000 نسمة.</p></section>
+<section class="part"><p>في عام 2026، حيث يزيد عدد السكان على 240،000 نسمة، بيتا تيكفا هي ثاني أكبر مدينة سكانية في منطقة غوش دان. وتنقسم بيتا تيكفا إلى 33 حيّاً لأغراض بلدية.</p></section>
+<section class="part"><p>وفي 16 حزيران/يونيه 2025، أصابت قذيفة إيرانية مبنى من 20 طابقا، مما أسفر عن مقتل أربعة أشخاص، بمن فيهم الناجيون من المحرقة إيفيت شميلوفيتس.</p></section>
+<section class="part"><h2>دال الدين</h2></section>
+<section class="part"><p>يعيش نحو ٠٠٠,٧٠ يهودي أرثوذكس في بيتا تكفا. ويخدم مجتمع بيتا تيكفا 300 معابد، بما في ذلك المعابد الكبرى البالغ من العمر 120 عاما، وثمانية مكافوات (حمامات من الدرجة الأولى) واثنان من المباريات الرئيسية هاريدي يشيفوت، ولومزي يشيفا وأو - ييسارائيل (بأسس من تشازون إش، الحاخام أفراهام يهايو كاريليتز). وبالإضافة إلى ذلك، فإن راف مايكل لايتمان، دكتوراه في الفلسفة وكابلاه (انظر بني باروتش)، يقود يومياً 200-300 طالب ومئات الآلاف تقريباً (بعض التقديرات تصل إلى مليوني طالب) بالطريقة التي تعلمها قبالة من معلمه راف باروخ أشلاغ، المعروف باسم رباش (مصنف في جميع القبعات).</p></section>
+<section class="part"><h2>صح صح</h2></section>
+<section class="part"><p>وتوجد ستة مستشفيات في المدينة. ويشمل مجمع المركز الطبي في رابين مركز بيلنسون الطبي، ومركز ديفيدوف للأورام، ومستشفى غيها النفسي، ومستشفى شنايدر لطب الأطفال، وكلية البحوث الطبية في جامعة تل أبيب. والمرافق الطبية الأخرى في بيتا تيكفا هي مستشفى هاشارون، ومركز بيت ريفكا لطب الشيخوخة، ومركز كوبات هوليم للبحوث الطبية، ومستشفى خاص هو رامات مربه، وهو تابع لمستشفى أسوتا.</p></section>
+<section class="part"><p>مركز شنايدر لطب الأطفال هو واحد من أكبر وأحدث مستشفيات الأطفال في الشرق الأوسط. وبالإضافة إلى ذلك، هناك العديد من عيادات صحة الأسرة في بيتا تيكفا وكذلك عيادات كوبات هوليم التي تديرها منظمات الصيانة الصحية الإسرائيلية. كما يخدم المدينة مركز ماياني هيزهوا الطبي، وهو مستشفى هاريدي في منطقة بنيي بك القريبة.</p></section>
+<section class="part"><h2>التعليم</h2></section>
+<section class="part"><p>وتأوي بيتا تيكفا 300 مؤسسة تعليمية من رياض الأطفال حتى المدرسة الثانوية، وهي تقدم خدماتها للسكان العلمانيين والدينيين والحرديين. وهناك أكثر من 000 43 طالب مسجلين في هذه المدارس، ويعمل فيها نحو 400 2 مدرس. يوجد في بيتا تيكفا سبع عشرة مكتبة عامة، وتقع المكتبات الرئيسية في مبنى البلدية.</p></section>
+<section class="part"><p>تقع مدرسة آهاد هاد آم الثانوية (التي سميت باسم آشر زفي هيرش غينسبرغ) في بيتا تيكفا. فازت المدرسة الثانوية بجائزة التعليم الوطني لعام 2010 من وزارة التعليم الإسرائيلية اعترافاً بتفوقها في التعليم ومعدل القبول المتميز - 95.32 في المائة. ويوجد في حرم المدرسة الثانوية أيضاً كلية بيتا تيكفا التابعة للجامعة المفتوحة.</p></section>
+<section class="part"><h2>الحكومة الحكومة الحكومة</h2></section>
+<section class="part"><p>تاريخ الحكومة في بيتا تيكفا يعود إلى 1880، عندما انتخب الرواد مجلسا من سبعة أعضاء لإدارة المستعمرة الجديدة. ومن 1880 إلى 1921، كان أعضاء المجلس هم ديفيد ميير غوتمان، ويهوشوا ستامبفر، وزئيف وولف براندا، وأبراهام زييف ليبكيس، وإسحق غولدنهيرش، وشايم كوهين - ريس، وموشي غيسين، وشلومو زالمان غيسين، وأكيفا ليبرخت. وقد أُعلن مجلس هذه الإدارة في عام 1921، وأصبحت بيتا تيكفا مدينة في عام 1937. وكان مقر الحزب السياسي كاديما، الذي أسسه رئيس الوزراء الإسرائيلي السابق أرييل شارون، في بيتا تكفا.</p></section>
+<section class="part"><h2>م</h2></section>
+<section class="part"><p>في انتخابات 2022، 56 في المائة من الناخبين في بيتا تيكفا صوتوا لحزب التحالف اليميني بقيادة بنيامين نتنياهو، بينما صوت 41 في المائة لحزبي الائتلاف من الوسط يسار بقيادة يار لابيد وصوت 0.1 في المائة للأحزاب العربية.</p></section>
+<section class="part"><p>في انتخابات 2026، صوت 49 في المائة من الناخبين في بيتا تيكفا لحزب التحالف اليميني بقيادة بنيامين نتنياهو، في حين صوت 44 في المائة لحزب تحالف يسار الوسط بقيادة غادي إيسينكوت وصوتت 0.2 في المائة للأحزاب العربية. صوتت نسبة 3.9% إضافية للإحتياطيين و 2.5% لـ أمشا ييسرائيل زيادة مشاركة الناخبين 12% من الانتخابات 2022</p></section>
+<section class="part"><h2>اقتصاد</h2></section>
+<section class="part"><p>بيتا تيكفا هي ثاني أكبر قطاع صناعي في إسرائيل بعد مدينة حيفا الشمالية. وتنقسم الصناعة إلى ثلاث مناطق هي كريات أريه (التي سميت باسم أري شينكار، مؤسس وأول رئيس لرابطة صانعي إسرائيل ورائد في صناعة النسيج الإسرائيلية)، وكريات ماتالون (التي سميت باسم موشي اسحق ماتالون)، وسيغولا، وتشمل المنسوجات، والأعمال المعدنية، والنجارة، واللدائن، والأغذية المجهزة، والعجلات وغيرها من منتجات المطاط، والصابون.</p></section>
+<section class="part"><p>وقد انتقلت العديد من الشركات ذات التكنولوجيا العالية والشركات الناشئة إلى المناطق الصناعية في بيتا تيكفا، التي تضم الآن المقر الإسرائيلي لشركة أوراكل، وشركة IBM، وشركة إنتل، وشركة الكاتيل - لوسنت، وشركة إي سي تيليسكوم، وشبكة جيلات الساتلية، وشركة جيلات تيليكوم، وشركة ميغدال، والشركة الدولية للبيانات المكانية، وشركة GSK Plc. ويوجد أكبر مركز للبيانات في إسرائيل، تديره شركة &quot; تريبيك &quot;، في بيتا تيكفا أيضاً. وعلاوة على ذلك، يقع مقر شركة تيفا للأدوية، وهي أكبر شركة لصنع الأدوية الجنيسة في العالم، في بيتا تيكفا. وقد افتتح أوسيم إحدى الشركات الإسرائيلية الرائدة في مجال تجهيز الأغذية في بيتا تكفا عام 1976، وانضمت إليه منذ ذلك الحين المكاتب الإدارية للشركة ومركز التوزيع ومصنع الصلصة. وتقع مجموعة ستراوس أيضا في بيتاش تيكفا.</p></section>
+<section class="part"><p>ومع مرور الوقت، فإن بساتين الحوت الواسعة التي كانت تُحلق في وقت ما ببيتا تيكفا اختفت لأن مقاولي العقارات حصلوا على الأرض لمشاريع البناء. العديد من الأحياء الجديدة ستصعد داخل وحول بيتا تيكفا. يقع محجر لحجر البناء شرق بيتا تكفا. وقد طورت مؤسسة بيتا تيكفا، فضلا عن شركات التكنولوجيا المتقدمة العامة، مركزا كقاعدة لكثير من شركات الاتصالات. وهكذا، يقع مقر شركة بيزيق في منطقة كريات ماتالون الصناعية وكذلك مقر شركة &quot; ابتسامة تيليكوم &quot; 012. ويوجد مقر شركة تاديران تيليكوم في منطقة رامات سيف الصناعية. وتتولى شبكة وسائط الإعلام الإسرائيلية اليمينية أروتس شيفا، وهي الجناح اليميني الديني الصهيوني، تشغيل استوديو إذاعي على الإنترنت في بيتا تيكفا، حيث يقع موقع تلفزيون أروتس شيفا على الإنترنت، فضلا عن المطبعة لصحيفة B&#x27;Sheva. ولدى جهاز المخابرات الإسرائيلي، شين بيت، مرفق للاستجواب في بيتا تيكفا.</p></section>
+<section class="part"><h2>الثقافة</h2></section>
+<section class="part"><p>وتشمل حديقة استقلال بيتا تيكفا حديقة حيوان في حافة شمال شرقها، ومتحف الإنسان والطبيعة، ونصبا تذكاريا لضحايا أعمال الشغب التي وقعت في عام 1921 في الجافا، وعرضا أثريا، ونصبا تذكاريا لجنود ياد لابانيم، ومتحفا للتاريخ المحلي، ومتحفا للمحرقة ومتحفا للفنون في بيتا تيفا.</p></section>
+<section class="part"><h2>رياضي</h2></section>
+<section class="part"><p>والملعب الرئيسي في بيتا تيكفا هو ملعب هاموشافا البالغ عدده 500 11 مقعد. بيتا تيكفا لديها فريقان لكرة القدم - Haboel Petah Tikva و Macaby Petah Tikva. لعب فريق البيسبول المحلي، بيتاش تيكفا بايونيرز، في الموسم الافتتاحي 2007 من دوري البيسبول الإسرائيلي. الدوريّة طُويت في السّنة التّالية. في عام 2014، قام فريق كرة القدم النسائي في هبويل بيتا تيكفا بتجنيد خمس نساء عربيات إسرائيليات للعب في الفريق. واحد منهم الآن قائد فريق</p></section>
+<section class="part"><h2>الدراســـة</h2></section>
+<section class="part"><p>وفي تشرين الثاني/نوفمبر - كانون الأول/ديسمبر 2006 وأيار/مايو 2007، أجريت عملية حفر إنقاذ في تل مولابيس، شرق شارع موشي سنيه في بيتا تكفا باسم السلطة الإسرائيلية للآثار. تم تحديد أربع طبقات رئيسية (أولاً - رابعاً) تعود إلى الفترة البيزنطية (الرابعة - السابعة من القرنين التاسع والعشرين؛ ستراتوم الرابع)، والفترة الإسلامية المبكرة (الثامنة - العاشرة من القرن العاشر من القرن التاسع؛ ستراتوم الثالث)، وفترة الصليب (الثاني عشر - الثالث عشر من القرن السابع؛ وستراتوم الثاني) والفترة العثمانية (ستراتوم الأول).</p></section>
+<section class="part"><h2>طراز</h2></section>
+<section class="part"><p>ويخدم عدد كبير من الحافلات بيتا تيكفا. وهناك عدد كبير من حافلات البيض المشتركة بين المدن التي تتوقف هناك، ولدى المدينة شبكة من الحافلات المحلية التي تديرها شركة كافيم. وتعمل شركة الحافلة الدانمركية على خطوط تصل إلى رامات غان وبني براك وتل أبيب. وأكبر محطة لحافلات بيتا تيكفا هي محطة الحافلات المركزية بيتا تيكفا (Tahana Merkazet)، بينما توجد محطات رئيسية أخرى بالقرب من المركز الطبي وبيت ريفكا.</p></section>
+<section class="part"><h2>خط العرض</h2></section>
+<section class="part"><p>وتقيم السكك الحديدية الإسرائيلية محطتين للسكك الحديدية في الضواحي في سيغولا وكريات أريه، في الجزء الشمالي من المدينة. ومن المتوخى إنشاء محطة قطار مركزية بالقرب من محطة الحافلات الرئيسية كجزء من خطة التوسع الطويلة الأجل التي وضعتها إسرائيل في مجال السكك الحديدية.</p></section>
+<section class="part"><h2>نقل</h2></section>
+<section class="part"><p>وهناك ثمانية أساطيل سيارات أجرة تتخذ من بيتا تيكفا مقرا لها، وتحد المدينة ثلاثة من أهم مفارز المركبات في إسرائيل: طريق جيها السريع (الهاوية 4) في الغرب، وطريق سماريا السريع (الهاوية 5) في الشمال، وطريق ترانس إسرائيل السريع (الهاواي 6) في الشرق.</p></section>
+<section class="part"><h2>جسر سنتياغو</h2></section>
+<section class="part"><p>جسر سانتياغو كالاترافا، وهو جسر طوله 50 مترا (160 قدما) طويل المدى على شكل سلكي، يربط بين مستشفى رابين ومركز تجاري وتطوير سكني ومنتزه عام. ويُدعم الهيكل من ثعبان فولاذي عالي الميل طوله 29 مترا (95 قدما) يقع حيث تتقاطع الأطوال الثلاثة. وفي ضوء البناء، يبنى الجسر أساسا من الفولاذ مع سطح زجاجي.</p></section>
+<section class="part"><h2>سك</h2></section>
+<section class="part"><p>يربط الخط الأحمر لشبكة السكك الحديدية السريعة للنقل العابر/الخفيفة في تل أبيب بيتا تيكفا ببنيي براك ورامات غان وتل أبيب وبات يام. ويقسم الخط الأحمر لنظام السكك الحديدية الخفيف في تل أبيب إلى فرعين عند مدخل بيتا تيكفا. ويسافر أحد الفرعين إلى محطة تحت الأرض في محطة كريات أريه للسكك الحديدية، بينما يواصل الفرع الآخر شرقا إلى محطة بيتاش تيكفا المركزية. ويوجد أيضا مستودع القطارات في كريات أريه. وقد افتتح هذا المركز في 18 آب/أغسطس 2023.</p></section>
+<section class="part"><h2>في الثقافة الشعبية</h2></section>
+<section class="part"><p>يُشار إلى بيتا تيكفا في مسرحية توني الجائزة - الفائزة 2016 الموسيقية زيارة الفرقة باعتبارها المؤامرة الرئيسية التي تستمد من الخلط بين المدينة والبلدة الخيالية &quot;بيت هاتيكفا&quot; في صحراء النقب في جنوب إسرائيل.</p></section>
+<section class="part"><p>من المعروف أن بيتا تيكفا جزء من نظرية مؤامرة مستترة تدعي أنها غير موجودة، مثل مؤامرة بيلفيلد الألمانية. &quot;مرحى تيكفاه&quot; أصبحت مُخيّمة خلال عام 2023.</p></section>
+<section class="part"><h2>عوامل</h2></section>
+<section class="part"><p>o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="lavender-scare">Lavender Scare</a></div></div></div>
+
+<div class="rate" data-k="petah-tikva" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=32.0889,34.8864" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Petah_Tikva" target="_blank" rel="noopener">Wikipedia &mdash; Petah Tikva</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Ynhockey, CC BY-SA 4.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Petah_Tikva" target="_blank" rel="noopener">ويكيبيديا &mdash; Petah Tikva</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Ynhockey, CC BY-SA 4.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

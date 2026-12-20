@@ -1,0 +1,341 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Osiris" data-title-ar="Osiris"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Osiris &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/osiris"><meta property="og:url" content="https://strange-history.pages.dev/osiris"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Osiris"><meta property="og:description" content="He was classically depicted with a pharaoh&#x27;s beard, partially mummy-wrapped at the legs, wearing a distinctive atef crown and holding a symbolic crook and flail.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/8/8b/Standing_Osiris.svg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Egypt" data-ar="مصر">Egypt</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Standing_Osiris.svg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Egypt" data-ar="مصر">Egypt</div><h1 data-en="Osiris" data-ar="Osiris">Osiris</h1>
+<p class="hook" data-en="Osiris (/oʊˈsaɪrɪs/, from Egyptian wsjr) was the god of fertility, agriculture, the afterlife, the dead, resurrection, life, and vegetation in ancient Egyptian religion." data-ar="">Osiris (/oʊˈsaɪrɪs/, from Egyptian wsjr) was the god of fertility, agriculture, the afterlife, the dead, resurrection, life, and vegetation in ancient Egyptian religion.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>13 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,874 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Osiris (/oʊˈsaɪrɪs/, from Egyptian wsjr) was the god of fertility, agriculture, the afterlife, the dead, resurrection, life, and vegetation in ancient Egyptian religion. He was classically depicted with a pharaoh&#x27;s beard, partially mummy-wrapped at the legs, wearing a distinctive atef crown and holding a symbolic crook and flail. He was one of the first to be associated with the mummy wrap. When his brother Set cut him to pieces after killing him, Osiris&#x27;s sister-wife, Isis, with her sister Nephthys, searched Egypt to find each part of him. She collected all but one – Osiris&#x27;s genitalia. She then wrapped his body up, enabling him to return to life. Osiris was widely worshipped until the decline of ancient Egyptian religion.</p></section>
+<section class="part"><p>Osiris was at times considered the eldest son of the earth god Geb and the sky goddess Nut, as well as brother and husband of Isis, and brother of Set, Nephthys, and Horus the Elder, with Horus the Younger being considered his posthumously begotten son. Through syncretism with Iah, he was also a god of the Moon.</p></section>
+<section class="part"><p>Osiris was the lord of the dead and the underworld, the &quot;Lord of Silence&quot; and Khenti-Amentiu, meaning &quot;Foremost of the Westerners&quot;. In the Old Kingdom (2686–2181 BC) the pharaoh was considered a son of the sun god Ra who, after his death, ascended to join Ra in the sky. After the spread of the Osiris cult, however, the kings of Egypt were associated with Osiris in death – as Osiris rose from the dead, they would unite with him and inherit eternal life through imitative magic. Through the hope of new life after death, Osiris began to be associated with the cycles in nature, in particular the sprouting of vegetation and annual flooding of the Nile River, as well as the heliacal rising of Orion and Sirius at the start of the new year. He became the sovereign that granted all life, &quot;He Who is Permanently Benign and Youthful&quot;.</p></section>
+<section class="part"><p>The first evidence of the worship of Osiris is from the middle of the Fifth Dynasty of Egypt (25th century BCE), though it is likely he was worshipped much earlier; the Khenti-Amentiu epithet dates to at least the First Dynasty, and was used as a pharaonic title. Most information available on the Osiris myth is derived from allusions in the Pyramid Texts at the end of the Fifth Dynasty, later New Kingdom source documents such as the Shabaka Stone and &quot;The Contendings of Horus and Seth&quot;, and much later, in the narratives of Greek authors including Plutarch and Diodorus Siculus.</p></section>
+<section class="part"><h2>Etymology of the name</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Osiris_-_God.png/330px-Osiris_-_God.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Osiris was sometimes depicted with black skin, symbolizing the underworld deities and fertility of the Nile floodplain. - Eternal Space, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Osiris_-_God.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Head_of_the_God_Osiris%2C_ca._595-525_B.C.E..jpg/250px-Head_of_the_God_Osiris%2C_ca._595-525_B.C.E..jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Head of the God Osiris, c. 595–525 BC. Brooklyn Museum - Late Period, second half of XXVI Dynasty, No restrictions &middot; <a href="https://commons.wikimedia.org/wiki/File:Head_of_the_God_Osiris%2C_ca._595-525_B.C.E..jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Osiris is a Latin transliteration of the Ancient Greek Ὄσιρις IPA: [ó.siː.ris], which in turn is the Greek adaptation of the original name in the Egyptian language. In Egyptian hieroglyphs the name appears as wsjr, which some Egyptologists instead choose to transliterate as ꜣsjr or jsjrj. Since hieroglyphic writing lacks vowels, Egyptologists have vocalized the name in various ways, such as Asar, Ausar, Ausir, Wesir, Usir, or Usire.</p></section>
+<section class="part"><p>Several proposals have been made for the etymology and meaning of the original name; as Egyptologist Mark J. Smith notes, none are fully convincing. Most take wsjr as the accepted transliteration, following Adolf Erman:</p></section>
+<section class="part"><p>However, recently alternative transliterations have been proposed:</p></section>
+<section class="part"><h2>Appearance</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Tumba_de_Tutankam%C3%B3n%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_75.jpg/500px-Tumba_de_Tutankam%C3%B3n%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_75.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Scenes from the north wall of the burial chamber of Tutankhamun. On the left side, Tutankhamun, followed by his ka (an aspect of his soul), embraces Osiris. - Diego Delso, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Tumba_de_Tutankam%C3%B3n%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_75.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Osiris is represented in his most developed form of iconography wearing the Atef crown, which is similar to the White crown of Upper Egypt, but with the addition of two curling ostrich feathers at each side. He also carries the crook and flail. The crook is thought to represent Osiris as a shepherd god. The symbolism of the flail is more uncertain with shepherd&#x27;s whip, fly-whisk, or association with the god Andjety of the ninth nome of Lower Egypt proposed.</p></section>
+<section class="part"><p>He was commonly depicted as a pharaoh with a complexion of either green (the color of rebirth) or black (alluding to the fertility of the Nile floodplain) in mummiform (wearing the trappings of mummification from chest downward).</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/La_Tombe_de_Horemheb_cropped.jpg/250px-La_Tombe_de_Horemheb_cropped.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The gods Osiris, Anubis, and Horus. Wall painting in the tomb of Horemheb (KV57). - derivative work: A. Parrot (talk) La_tombe_de_Horemheb_(KV.57)_(Vallée, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:La_Tombe_de_Horemheb_cropped.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Early mythology</h2></section>
+<section class="part"><p>The Pyramid Texts describe early conceptions of an afterlife in terms of eternal travelling with the sun god amongst the stars. Amongst these mortuary texts, at the beginning of the Fourth Dynasty, is found: &quot;An offering the king gives and Anubis&quot;. By the end of the Fifth Dynasty, the formula in all tombs becomes &quot;An offering the king gives and Osiris&quot;.</p></section>
+<section class="part"><h2>Father of Horus</h2></section>
+<section class="part"><p>Osiris is the mythological father of the god Horus, whose conception is described in the Osiris myth (a central myth in ancient Egyptian belief). The myth describes Osiris as having been killed by his brother Set, who wanted Osiris&#x27;s throne. His wife, Isis, finds the body of Osiris and hides it in the reeds where it is found and dismembered by Set. Isis retrieves and joins the fragmented pieces of Osiris, then briefly revives him by use of magic. This spell gives her time to become pregnant by Osiris. Isis later gives birth to Horus. Since Horus was born after Osiris&#x27;s resurrection, Horus became thought of as a representation of new beginnings and the vanquisher of the usurper Set.</p></section>
+<section class="part"><p>Ptah-Seker (who resulted from the identification of the creator god Ptah with Seker) thus gradually became identified with Osiris, the two becoming Ptah-Seker-Osiris. As the sun was thought to spend the night in the underworld, and was subsequently &quot;reborn&quot; every morning, Ptah-Seker-Osiris was identified as king of the underworld, god of the afterlife, life, death, and regeneration. Osiris also has the aspect and form of Seker-Osiris.</p></section>
+<section class="part"><h2>Ram god</h2></section>
+<section class="part"><p>Osiris&#x27;s soul, or rather his ba, was occasionally worshipped in its own right, almost as if it were a distinct god, especially in the Delta city of Mendes. This aspect of Osiris was referred to as Banebdjedet, which is grammatically feminine (also spelt &quot;Banebded&quot; or &quot;Banebdjed&quot;), literally &quot;the ba of the lord of the djed, which roughly means &#x27;the soul of the lord of the pillar&#x27;. The djed, a type of pillar, was usually understood as the backbone of Osiris.</p></section>
+<section class="part"><p>The Nile supplying water, and Osiris (strongly connected to the vegetable regeneration) who died only to be resurrected, represented continuity and stability. As Banebdjed, Osiris was given epithets such as Lord of the Sky and Life of the (sun god) Ra.</p></section>
+<section class="part"><p>Since the ba was associated with power, and also happened to be a word for ram in Egyptian, Banebdjed was depicted as a ram, or as Ram-headed. A living, sacred ram was kept at Mendes and worshipped as the incarnation of the god, and upon death, the rams were mummified and buried in a ram-specific necropolis. Banebdjed was consequently said to be Horus&#x27;s father, as Banebdjed was an aspect of Osiris.</p></section>
+<section class="part"><p>Regarding the association of Osiris with the ram, the god&#x27;s traditional crook and flail are the instruments of the shepherd, which has suggested to some scholars also an origin for Osiris in herding tribes of the upper Nile.</p></section>
+<section class="part"><h2>Mythology</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Jewel_Osiris_family-E_6204-IMG_0641-gradient.jpg/250px-Jewel_Osiris_family-E_6204-IMG_0641-gradient.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The family of Osiris. Osiris on a lapis lazuli pillar in the middle, flanked by Horus on the left and Isis on the right (Twenty-second Dynasty, Louvre, Paris) - Rama, CC BY-SA 3.0 fr &middot; <a href="https://commons.wikimedia.org/wiki/File:Jewel_Osiris_family-E_6204-IMG_0641-gradient.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Plutarch recounts one version of the Osiris myth in which Set (Osiris&#x27;s brother), along with Aso, the Queen of Aethiopia, conspired with 72 accomplices to plot the assassination of Osiris. Set fooled Osiris into getting into a box, which Set then shut, sealed with lead, and threw into the Nile. Osiris&#x27;s wife, Isis, searched for his remains until she finally found him embedded in a tamarisk tree trunk, which was holding up the roof of a palace in Byblos on the Phoenician coast. She managed to remove the coffin and retrieve her husband&#x27;s body.</p></section>
+<section class="part"><p>In one version of the myth, Isis used a spell to briefly revive Osiris so he could impregnate her. After embalming and burying Osiris, Isis conceived and gave birth to their son, Horus. Thereafter Osiris lived on as the god of the underworld. Because of his death and resurrection, Osiris was associated with the flooding and retreating of the Nile and thus with the yearly growth and death of crops along the Nile valley.</p></section>
+<section class="part"><p>Diodorus Siculus gives another version of the myth in which Osiris was described as an ancient king who taught the Egyptians to abandon cannibalism, before gathering an army and travelling the world, to teach humanity how to cultivate the vine and sow wheat and barley, figuring that this great deed would earn him immortal honours. On his trip, Osiris was accompanied by his sons Anubis and Makedon, he also took Pan along with him. While he was in Aethiopia, satyrs came to him, Osiris was fond of music, so he took with him the nine muses. In Ethiopia he taught the Ethiopians how to practice agriculture on one of his campaigns. He then travelled the world with his sister Isis, the satyrs, and the Muses before finally returning to Egypt. Osiris was then murdered by his evil brother Typhon, who was identified with Set. Typhon divided the body into twenty-six pieces, which he distributed amongst his fellow conspirators in order to implicate them in the murder. Isis and Hercules (Horus) avenged the death of Osiris and slew Typhon. Isis recovered all the parts of Osiris&#x27;s body, except the phallus, and secretly buried them. She made replicas of them and distributed them to several locations, which then became centres of Osiris worship.</p></section>
+<section class="part"><h2>Worship</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Osirisinbudge.png/250px-Osirisinbudge.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Names of Osiris span six pages in Budge&#x27;s 1920 hieroglyphic dictionary - Temerarius, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Osirisinbudge.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Tomb_TT3_of_Pashedu_%28Kairoinfo4u%29.jpg/250px-Tomb_TT3_of_Pashedu_%28Kairoinfo4u%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A personified Eye of Horus offers incense to the enthroned god Osiris in a painting from the tomb of Pashedu, thirteenth century BC - kairoinfo4u, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Tomb_TT3_of_Pashedu_%28Kairoinfo4u%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Annual ceremonies were performed in honor of Osiris in various places across Egypt. Evidences of which were discovered during underwater archaeological excavations of Franck Goddio and his team in the sunken city of Thonis-Heracleion. These ceremonies were fertility rites which symbolised the resurrection of Osiris. Recent scholars emphasize &quot;the androgynous character of [Osiris&#x27;s] fertility&quot; clear from surviving material. For instance, Osiris&#x27;s fertility has to come both from being castrated/cut-into-pieces and the reassembly by female Isis, whose embrace of her reassembled Osiris produces the perfect king, Horus. Further, as attested by tomb-inscriptions, both women and men could syncretize (identify) with Osiris at their death, another set of evidence that underlines Osiris&#x27;s androgynous nature.</p></section>
+<section class="part"><h2>Death and institution as god of the dead</h2></section>
+<section class="part"><p>Plutarch and others have noted that the sacrifices to Osiris were &quot;gloomy, solemn, and mournful.&quot; (Isis and Osiris, 69) and that the great mystery festival, celebrated in two phases, began at Abydos commemorating the death of the god, on the same day that grain was planted in the ground (Isis and Osiris, 13). The annual festival involved the construction of &quot;Osiris Beds&quot; formed in shape of Osiris, filled with soil and sown with seed. The germinating seed symbolized Osiris rising from the dead. An almost pristine example was found in the tomb of Tutankhamun. The imiut emblem- an image of a stuffed, headless skin of an animal tied to a pole mounting a pot, was a symbol associated both with Osiris as god of the underworld and with Anubis, god of mummification, was sometimes included among a deceased person&#x27;s funerary equipment.</p></section>
+<section class="part"><p>The first phase of the festival was a public drama depicting the murder and dismemberment of Osiris, the search for his body by Isis, his triumphal return as the resurrected god, and the battle in which Horus defeated Set.</p></section>
+<section class="part"><p>According to Julius Firmicus Maternus of the fourth century, this play was re-enacted each year by worshippers who &quot;beat their breasts and gashed their shoulders. When they pretend that the mutilated remains of the god have been found and rejoined.they turn from mourning to rejoicing.&quot; (De Errore Profanarum Religionum).</p></section>
+<section class="part"><p>The passion of Osiris was reflected in his name &#x27;Wenennefer&quot; (&quot;the one who continues to be perfect&quot;), which also alludes to his post mortem power.</p></section>
+<section class="part"><h2>Ikhernofret Stela</h2></section>
+<section class="part"><p>Much of the extant information about the rites of Osiris can be found on the Ikhernofret Stela at Abydos erected in the Twelfth Dynasty by Ikhernofret, possibly a priest of Osiris or other official (the titles of Ikhernofret are described in his stela from Abydos) during the reign of Senwosret III (Pharaoh Sesostris, about 1875 BC). The ritual reenactment of Osiris&#x27;s funeral rites were held in the last month of the inundation (the annual Nile flood), coinciding with Spring, and held at Abydos which was the traditional place where the body of Osiris drifted ashore after having been drowned in the Nile.</p></section>
+<section class="part"><p>The part of the myth recounting the chopping up of the body into 14 pieces by Set is not recounted in this particular stela. Although it is attested to be a part of the rituals by a version of the Papyrus Jumilhac, in which it took Isis 12 days to reassemble the pieces, coinciding with the festival of ploughing. Some elements of the ceremony were held in the temple, while others involved public participation in a form of theatre. The Stela of Ikhernofret recounts the programme of events of the public elements over the five days of the Festival:</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Terre_cuite_pleureuse_Louvre_E27247.jpg/250px-Terre_cuite_pleureuse_Louvre_E27247.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A rare sample of Egyptian terra cotta sculpture which may depict Isis mourning Osiris. The sculpture, dated to the Eighteenth Dynasty, portrays a woman raising her right arm over her head, a typical gesture of mourning. Musée du Louvre, Paris. - Jebulon, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Terre_cuite_pleureuse_Louvre_E27247.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Wheat and clay rituals</h2></section>
+<section class="part"><p>Contrasting with the public &quot;theatrical&quot; ceremonies sourced from the Middle Kingdom Ikhernofret Stele, more esoteric ceremonies were performed inside the temples by priests. Plutarch mentions that (for much later period) two days after the beginning of the festival &quot;the priests bring forth a sacred chest containing a small golden coffer, into which they pour some potable water.and a great shout arises from the company for joy that Osiris is found (or resurrected). Then they knead some fertile soil with the water. and fashion therefrom a crescent-shaped figure, which they cloth and adorn, this indicating that they regard these gods as the substance of Earth and Water.&quot; (Isis and Osiris, 39). Yet his accounts were still obscure, for he also wrote, &quot;I pass over the cutting of the wood&quot; – opting not to describe it, since he considered it as a most sacred ritual (Ibid. 21).</p></section>
+<section class="part"><p>In the Osirian temple at Denderah, an inscription (translated by Budge, Chapter XV, Osiris and the Egyptian Resurrection) describes in detail the making of wheat paste models of each dismembered piece of Osiris to be sent out to the town where each piece is discovered by Isis. At the temple of Mendes, figures of Osiris were made from wheat and paste placed in a trough on the day of the murder, then water was added for several days, until finally the mixture was kneaded into a mold of Osiris and taken to the temple to be buried (the sacred grain for these cakes were grown only in the temple fields). Molds were made from the wood of a red tree in the forms of the sixteen dismembered parts of Osiris, the cakes of &quot;divine&quot; bread were made from each mold, placed in a silver chest and set near the head of the god with the inward parts of Osiris as described in the Book of the Dead (XVII).</p></section>
+<section class="part"><h2>Judgement</h2></section>
+<section class="part"><p>The idea of divine justice being exercised after death for wrongdoing during life is first encountered during the Old Kingdom in a Sixth Dynasty tomb containing fragments of what would be described later as the Negative Confessions performed in front of the 42 Assessors of Maat.</p></section>
+<section class="part"><p>At death a person faced judgment by a tribunal of forty-two divine judges. If they led a life in conformance with the precepts of the goddess Maat, who represented truth and right living, the person was welcomed into the kingdom of Osiris. If found guilty, the person was thrown to the soul-eating demon Ammit and did not share in eternal life. The person who is taken by the devourer is subject first to terrifying punishment and then annihilated. These depictions of punishment may have influenced medieval perceptions of the inferno in hell via early Christian and Coptic texts. Purification for those who are considered justified may be found in the descriptions of &quot;Flame Island&quot;, where they experience the triumph over evil and rebirth. For the damned, complete destruction into a state of non-being awaits, but there is no suggestion of eternal torture.</p></section>
+<section class="part"><p>During the reign of Seti I, Osiris was also invoked in royal decrees to pursue the living when wrongdoing was observed but kept secret and not reported.</p></section>
+<section class="part"><h2>Hellenization</h2></section>
+<section class="part"><p>The early Ptolemaic kings promoted a new god, Serapis, who combined traits of Osiris with those of various Greek gods and was portrayed in a Hellenistic form. Serapis was often treated as the consort of Isis and became the patron deity of the Ptolemies&#x27; capital, Alexandria. Serapis&#x27;s origins are not known. Some ancient authors claim the cult of Serapis was established at Alexandria by Alexander III of Macedonia himself, but most who discuss the subject of Serapis&#x27;s origins give a story similar to that by Plutarch. Writing about 400 years after the fact, Plutarch claimed that Ptolemy I established the cult after dreaming of a colossal statue at Sinope in Anatolia. His councillors identified the statue as the Greek god Pluto and said that the Egyptian name for Pluto was Serapis.</p></section>
+<section class="part"><p>The name Serapis may have been a Hellenization of &quot;Osiris-Apis&quot;. Osiris-Apis was a patron deity of the Memphite Necropolis and the father of the Apis bull who was worshipped there, and texts from Ptolemaic times treat &quot;Serapis&quot; as the Greek translation of &quot;Osiris-Apis&quot;. But little of the early evidence for Serapis&#x27;s cult comes from Memphis, and much of it comes from the Mediterranean world with no reference to an Egyptian origin for Serapis, so Mark Smith expresses doubt that Serapis originated as a Greek form of Osiris-Apis&#x27;s name and leaves open the possibility that Serapis originated outside Egypt.</p></section>
+<section class="part"><h2>Destruction of cult</h2></section>
+<section class="part"><p>The cult of Isis and Osiris continued at Philae until at least the 450s CE, long after the imperial decrees of the late 4th century that ordered the closing of temples to &quot;pagan&quot; gods. Philae was the last major ancient Egyptian temple to be closed.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>أوزوريس (/oʊˈsaɪrɪs/، من المصريين wsjr) كان إله الخصوبة والزراعة والحياة الآخرة والموتى والقيامة والحياة والغطاء النباتي في الديانة المصرية القديمة. تم تصويره بشكل كلاسيكي بلحية فرعون، ومومياء ملفوفة جزئيًا عند الساقين، ويرتدي تاج عاطف مميزًا ويحمل عصا ومضربًا رمزيًا. لقد كان من أوائل الذين ارتبطوا بلف المومياء. عندما قطعه شقيقه ست إلى أشلاء بعد قتله، قامت إيزيس، زوجة شقيق أوزوريس، مع أختها نفتيس، بالبحث في مصر للعثور على كل جزء منه. لقد جمعت كل شيء باستثناء واحد - الأعضاء التناسلية لأوزوريس. ثم قامت بلف جسده، مما مكنه من العودة إلى الحياة. كان أوزوريس يُعبد على نطاق واسع حتى تراجع الديانة المصرية القديمة.</p></section>
+<section class="part"><p>كان أوزوريس يعتبر في بعض الأحيان الابن الأكبر لإله الأرض جب وإلهة السماء نوت، وكذلك شقيق وزوج إيزيس، وشقيق ست ونفتيس وحورس الأكبر، ويعتبر حورس الأصغر ابنه بعد وفاته. من خلال التوفيق بين المعتقدات مع ياه، كان أيضًا إله القمر.</p></section>
+<section class="part"><p>كان أوزوريس سيد الموتى والعالم السفلي، و"سيد الصمت" و"خينتي-أمنتيو" الذي يعني "مقدمة الغربيين". وفي عصر الدولة القديمة (2686-2181 قبل الميلاد) كان الفرعون يعتبر ابنًا لإله الشمس رع الذي صعد بعد وفاته لينضم إلى رع في السماء. ولكن بعد انتشار عبادة أوزوريس، ارتبط ملوك مصر بأوزوريس في الموت - فعندما قام أوزوريس من بين الأموات، سيتحدون معه ويرثون الحياة الأبدية من خلال السحر المقلد. من خلال الأمل في حياة جديدة بعد الموت، بدأ أوزوريس يرتبط بالدورات في الطبيعة، ولا سيما نمو الغطاء النباتي والفيضانات السنوية لنهر النيل، وكذلك الشروق الشمسي لأوريون وسيريوس في بداية العام الجديد. لقد أصبح الملك الذي منح الحياة كلها، "هو اللطيف والشباب الدائم".</p></section>
+<section class="part"><p>يعود أول دليل على عبادة أوزوريس إلى منتصف الأسرة الخامسة في مصر (القرن الخامس والعشرين قبل الميلاد)، على الرغم من أنه من المحتمل أنه كان يُعبد قبل ذلك بكثير؛ يرجع تاريخ لقب خينتي-أمنتيو إلى الأسرة الأولى على الأقل، وكان يستخدم كلقب فرعوني. معظم المعلومات المتاحة عن أسطورة أوزوريس مستمدة من التلميحات الموجودة في نصوص الهرم في نهاية الأسرة الخامسة، ووثائق مصادر الدولة الحديثة اللاحقة مثل حجر الشبكة و"الصراعات بين حورس وست"، وبعد ذلك بكثير، في روايات المؤلفين اليونانيين بما في ذلك بلوتارخ وديودورس الصقلي.</p></section>
+<section class="part"><h2>أصل الاسم</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Osiris_-_God.png/330px-Osiris_-_God.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Osiris was sometimes depicted with black skin, symbolizing the underworld deities and fertility of the Nile floodplain. - Eternal Space, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Osiris_-_God.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Head_of_the_God_Osiris%2C_ca._595-525_B.C.E..jpg/250px-Head_of_the_God_Osiris%2C_ca._595-525_B.C.E..jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Head of the God Osiris, c. 595–525 BC. Brooklyn Museum - Late Period, second half of XXVI Dynasty, No restrictions &middot; <a href="https://commons.wikimedia.org/wiki/File:Head_of_the_God_Osiris%2C_ca._595-525_B.C.E..jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>أوزوريس هو ترجمة لاتينية حرفيًا للكلمة اليونانية القديمة Ὄσιρις IPA: [ó.siː.ris]، والتي بدورها هي التعديل اليوناني للاسم الأصلي في اللغة المصرية. في الهيروغليفية المصرية يظهر الاسم كـ wsjr، والذي اختار بعض علماء المصريات بدلاً من ذلك ترجمته صوتيًا كـ ꜣsjr أو jsjrj. نظرًا لأن الكتابة الهيروغليفية تفتقر إلى حروف العلة، فقد قام علماء المصريات بنطق الاسم بطرق مختلفة، مثل أسار أو أوسار أو أوسير أو وصير أو أوسير أو أوسير.</p></section>
+<section class="part"><p>تم تقديم العديد من المقترحات حول أصل ومعنى الاسم الأصلي؛ وكما لاحظ عالم المصريات مارك ج. سميث، لا يوجد أي منها مقنع تمامًا. معظمهم يأخذون wsjr على أنه الترجمة الصوتية المقبولة، متبعين أدولف إيرمان:</p></section>
+<section class="part"><p>ومع ذلك، فقد تم اقتراح ترجمات بديلة مؤخرًا:</p></section>
+<section class="part"><h2>المظهر</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Tumba_de_Tutankam%C3%B3n%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_75.jpg/500px-Tumba_de_Tutankam%C3%B3n%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_75.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Scenes from the north wall of the burial chamber of Tutankhamun. On the left side, Tutankhamun, followed by his ka (an aspect of his soul), embraces Osiris. - Diego Delso, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Tumba_de_Tutankam%C3%B3n%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_75.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يتم تمثيل أوزوريس في شكله الأكثر تطورًا من الأيقونية وهو يرتدي تاج آتف، الذي يشبه التاج الأبيض لمصر العليا، ولكن مع إضافة ريشتي نعام ملتفتين على كل جانب. كما أنه يحمل المحتال والمذبة. ويعتقد أن المحتال يمثل أوزوريس كإله الراعي. رمزية المضربة غير مؤكدة أكثر مع سوط الراعي، أو المخفقة، أو الارتباط بالإله أندجيتي في المقاطعة التاسعة لمصر السفلى المقترحة.</p></section>
+<section class="part"><p>تم تصويره عادة على أنه فرعون ذو بشرة إما خضراء (لون الولادة الجديدة) أو أسود (في إشارة إلى خصوبة سهول فيضان النيل) في شكل مومياء (يرتدي زخارف التحنيط من الصدر إلى الأسفل).</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/La_Tombe_de_Horemheb_cropped.jpg/250px-La_Tombe_de_Horemheb_cropped.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The gods Osiris, Anubis, and Horus. Wall painting in the tomb of Horemheb (KV57). - derivative work: A. Parrot (talk) La_tombe_de_Horemheb_(KV.57)_(Vallée, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:La_Tombe_de_Horemheb_cropped.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>الأساطير المبكرة</h2></section>
+<section class="part"><p>تصف نصوص الأهرام المفاهيم المبكرة للحياة الآخرة من حيث السفر الأبدي مع إله الشمس بين النجوم. ومن بين هذه النصوص الجنائزية، في بداية الأسرة الرابعة، نجد: "قربان يقدمه الملك وأنوبيس". ومع نهاية الأسرة الخامسة، تصبح الصيغة في جميع المقابر "قربانًا يقدمه الملك وأوزوريس".</p></section>
+<section class="part"><h2>والد حورس</h2></section>
+<section class="part"><p>أوزوريس هو الأب الأسطوري للإله حورس، الذي تم وصف تصوره في أسطورة أوزوريس (أسطورة مركزية في المعتقد المصري القديم). تصف الأسطورة أوزوريس بأنه قُتل على يد أخيه ست، الذي كان يريد عرش أوزوريس. تجد زوجته إيزيس جثة أوزوريس وتخفيها في القصب حيث عثر عليها ست وتقطيعها. تسترد إيزيس قطع أوزوريس المجزأة وتجمعها، ثم تحييه لفترة وجيزة باستخدام السحر. تمنحها هذه التعويذة وقتًا للحمل بأوزوريس. وفي وقت لاحق أنجبت إيزيس حورس. منذ أن ولد حورس بعد قيامة أوزوريس، أصبح يُنظر إلى حورس على أنه ممثل للبدايات الجديدة والمنتصر على ست المغتصب.</p></section>
+<section class="part"><p>وهكذا أصبح بتاح-سكر (الذي نتج عن تطابق الإله الخالق بتاح مع سكر) يتماهى تدريجيًا مع أوزوريس، وأصبح الاثنان بتاح-سكر-أوزوريس. وبما أنه كان يُعتقد أن الشمس تقضي الليل في العالم السفلي، ثم "تولد من جديد" كل صباح، فقد تم تحديد بتاح-سكر-أوزوريس على أنه ملك العالم السفلي، وإله الحياة الآخرة، والحياة، والموت، والتجدد. يمتلك أوزوريس أيضًا مظهر وشكل سيكر-أوزوريس.</p></section>
+<section class="part"><h2>رام الله</h2></section>
+<section class="part"><p>كانت روح أوزوريس، أو بالأحرى با، تُعبد في بعض الأحيان في حد ذاتها، كما لو كانت إلهًا متميزًا، خاصة في مدينة منديس بالدلتا. تمت الإشارة إلى هذا الجانب من أوزوريس باسم بانيجدت، وهي مؤنثة نحويًا (مكتوبة أيضًا "بانيبدد" أو "بانيجدت")، وتعني حرفيًا "با سيد الجد، والتي تعني تقريبًا "روح سيد العمود". الجد، وهو نوع من الأعمدة، كان يُفهم عادةً على أنه العمود الفقري لأوزوريس.</p></section>
+<section class="part"><p>النيل الذي يزود المياه، وأوزوريس (المرتبط بقوة بالتجدد النباتي) الذي مات فقط ليتم إحيائه، يمثلان الاستمرارية والاستقرار. بصفته بانيجد، أُعطي أوزوريس ألقابًا مثل سيد السماء وحياة (إله الشمس) رع.</p></section>
+<section class="part"><p>وبما أن "با" كانت مرتبطة بالسلطة، وتصادف أنها كلمة تعني "كبش" في اللغة المصرية، فقد تم تصوير "بانيجد" على أنه كبش، أو على شكل كبش ذي رأس. تم الاحتفاظ بكبش حي مقدس في منديس وتم عبادته باعتباره تجسيدًا للإله، وعند الموت، تم تحنيط الكباش ودفنها في مقبرة خاصة بالكباش. وبالتالي قيل أن بانيجد هو والد حورس، حيث كان بانيجد أحد جوانب أوزوريس.</p></section>
+<section class="part"><p>وفيما يتعلق بارتباط أوزوريس بالكبش، فإن أداة الراعي التقليدية والمضرب هي أدوات الراعي، مما اقترح لبعض العلماء أيضًا أصل أوزوريس في قبائل الرعي في أعالي النيل.</p></section>
+<section class="part"><h2>الأساطير</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Jewel_Osiris_family-E_6204-IMG_0641-gradient.jpg/250px-Jewel_Osiris_family-E_6204-IMG_0641-gradient.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The family of Osiris. Osiris on a lapis lazuli pillar in the middle, flanked by Horus on the left and Isis on the right (Twenty-second Dynasty, Louvre, Paris) - Rama, CC BY-SA 3.0 fr &middot; <a href="https://commons.wikimedia.org/wiki/File:Jewel_Osiris_family-E_6204-IMG_0641-gradient.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يروي بلوتارخ إحدى نسخ أسطورة أوزوريس حيث تآمر ست (شقيق أوزوريس)، مع آسو، ملكة إثيوبيا، مع 72 شريكًا للتخطيط لاغتيال أوزوريس. خدع أوزوريس في الدخول في صندوق، ثم أغلقه وختمه بالرصاص، وألقاه في النيل. بحثت إيزيس، زوجة أوزوريس، عن رفاته حتى وجدته أخيرًا مغروسًا في جذع شجرة الطرفاء، الذي كان يرفع سقف قصر في جبيل على الساحل الفينيقي. وتمكنت من إخراج التابوت واستعادة جثة زوجها.</p></section>
+<section class="part"><p>في إحدى نسخ الأسطورة، استخدمت إيزيس تعويذة لإحياء أوزوريس لفترة وجيزة حتى يتمكن من حملها. وبعد تحنيط أوزوريس ودفنه، حملت إيزيس وأنجبت ابنهما حورس. بعد ذلك عاش أوزوريس كإله للعالم السفلي. وبسبب موته وقيامته، ارتبط أوزوريس بفيضان النيل وتراجعه، وبالتالي بالنمو السنوي وموت المحاصيل على طول وادي النيل.</p></section>
+<section class="part"><p>يقدم ديودوروس سيكلوس نسخة أخرى من الأسطورة التي يوصف فيها أوزوريس بأنه ملك قديم علم المصريين التخلي عن أكل لحوم البشر، قبل أن يجمع جيشًا ويسافر حول العالم، لتعليم البشرية كيفية زراعة الكروم وزراعة القمح والشعير، معتقدًا أن هذا العمل العظيم سيكسبه شرفًا خالدًا. في رحلته، رافق أوزوريس أبناؤه أنوبيس وماكيدون، كما اصطحب بان معه. أثناء وجوده في إثيوبيا، جاء إليه الساتير، وكان أوزوريس مولعًا بالموسيقى، فأخذ معه ربات الإلهام التسعة. وفي إثيوبيا قام بتعليم الإثيوبيين كيفية ممارسة الزراعة في إحدى حملاته. ثم سافر حول العالم مع أخته إيزيس والإلهات وآلهة الإلهام قبل أن يعود أخيرًا إلى مصر. قُتل أوزوريس بعد ذلك على يد أخيه الشرير تايفون، الذي تم التعرف عليه مع ست. قام تايفون بتقسيم الجثة إلى ستة وعشرين قطعة، وقام بتوزيعها على زملائه المتآمرين من أجل توريطهم في جريمة القتل. انتقمت إيزيس وهرقل (حورس) لمقتل أوزوريس وقتلوا تايفون. استعادت إيزيس جميع أجزاء جسد أوزوريس، باستثناء القضيب، ودفنتها سرًا. وقد صنعت نسخًا طبق الأصل منها ووزعتها على عدة مواقع، والتي أصبحت بعد ذلك مراكز لعبادة أوزوريس.</p></section>
+<section class="part"><h2>العبادة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Osirisinbudge.png/250px-Osirisinbudge.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Names of Osiris span six pages in Budge&#x27;s 1920 hieroglyphic dictionary - Temerarius, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Osirisinbudge.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Tomb_TT3_of_Pashedu_%28Kairoinfo4u%29.jpg/250px-Tomb_TT3_of_Pashedu_%28Kairoinfo4u%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A personified Eye of Horus offers incense to the enthroned god Osiris in a painting from the tomb of Pashedu, thirteenth century BC - kairoinfo4u, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Tomb_TT3_of_Pashedu_%28Kairoinfo4u%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>أقيمت احتفالات سنوية على شرف أوزوريس في أماكن مختلفة في جميع أنحاء مصر. تم اكتشاف أدلة على ذلك خلال الحفريات الأثرية تحت الماء التي أجراها فرانك جوديو وفريقه في مدينة ثونيس-هرقليون الغارقة. وكانت هذه الاحتفالات من طقوس الخصوبة التي ترمز إلى قيامة أوزوريس. يؤكد الباحثون المعاصرون على "الطبيعة الخنثوية لخصوبة [أوزوريس]" بوضوح من المواد الباقية. على سبيل المثال، يجب أن تأتي خصوبة أوزوريس من عملية الإخصاء/التقطيع إلى قطع وإعادة تجميع الأنثى إيزيس، التي يؤدي احتضانها لأوزوريس المُعاد تجميعه إلى إنتاج الملك المثالي، حورس. علاوة على ذلك، كما تشهد نقوش المقابر، يمكن لكل من النساء والرجال أن يتزامنوا (يتعرفوا) مع أوزوريس عند وفاتهم، وهي مجموعة أخرى من الأدلة التي تؤكد طبيعة أوزوريس المخنثية.</p></section>
+<section class="part"><h2>الموت والمؤسسة كإله الموتى</h2></section>
+<section class="part"><p>وقد لاحظ بلوتارخ وآخرون أن التضحيات المقدمة لأوزوريس كانت "قاتمة، مهيبة، وحزينة". (إيزيس وأوزوريس، ٦٩) وأن مهرجان الغموض الكبير، الذي يُحتفل به على مرحلتين، بدأ في أبيدوس إحياءً لذكرى وفاة الإله، في نفس اليوم الذي زُرعت فيه الحبوب في الأرض (إيزيس وأوزوريس، ١٣). يتضمن المهرجان السنوي بناء "أسرة أوزوريس" على شكل أوزوريس، مملوءة بالتربة وزُرعت بالبذور. ترمز البذرة النابتة إلى قيامة أوزوريس من بين الأموات. تم العثور على مثال أصلي تقريبًا في مقبرة توت عنخ آمون. كان شعار الإيميوت - وهو صورة لجلد محشو مقطوع الرأس لحيوان مربوط بعمود مثبت على وعاء، رمزًا مرتبطًا بكل من أوزوريس باعتباره إله العالم السفلي وأنوبيس، إله التحنيط، وكان يتم تضمينه أحيانًا بين المعدات الجنائزية للشخص المتوفى.</p></section>
+<section class="part"><p>كانت المرحلة الأولى من المهرجان عبارة عن دراما عامة تصور مقتل أوزوريس وتقطيعه، وبحث إيزيس عن جسده، وعودته المنتصرة كإله مُقام، والمعركة التي هزم فيها حورس ست.</p></section>
+<section class="part"><p>وفقًا لجوليوس فيرميكوس ماتيرنوس من القرن الرابع، تم إعادة تمثيل هذه المسرحية كل عام من قبل المتعبدين الذين "ضربوا صدورهم وجرحوا أكتافهم. وعندما تظاهروا بأنه تم العثور على بقايا الإله المشوهة وتم ضمها مرة أخرى، فإنهم يتحولون من الحداد إلى الابتهاج". (De Errore Profanarum Religionum).</p></section>
+<section class="part"><p>انعكست شغف أوزوريس في اسمه "ويننيفر" ("الشخص الذي يستمر في الكمال")، والذي يشير أيضًا إلى قوته بعد وفاته.</p></section>
+<section class="part"><h2>لوحة اخرنفرت</h2></section>
+<section class="part"><p>يمكن العثور على الكثير من المعلومات الموجودة حول طقوس أوزوريس في لوحة آخر نفرت في أبيدوس، التي أقامها إخر نفرت في الأسرة الثانية عشرة، ومن المحتمل أن يكون كاهنًا لأوزوريس أو مسؤولًا آخر (تم وصف ألقاب آخر نفرت في لوحته من أبيدوس) في عهد سنوسرت الثالث (الفرعون سيزوستريس، حوالي عام 1875 قبل الميلاد). أقيمت طقوس إعادة تمثيل طقوس جنازة أوزوريس في الشهر الأخير من الفيضان (فيضان النيل السنوي)، بالتزامن مع الربيع، وأقيمت في أبيدوس، وهو المكان التقليدي الذي انجرف فيه جسد أوزوريس إلى الشاطئ بعد غرقه في نهر النيل.</p></section>
+<section class="part"><p>لم يتم سرد جزء الأسطورة الذي يروي تقطيع الجسد إلى 14 قطعة على يد ست في هذه اللوحة بالذات. على الرغم من أنه تم إثبات أنه جزء من الطقوس من خلال نسخة من بردية جميلهاك، حيث استغرقت إيزيس 12 يومًا لإعادة تجميع القطع، بالتزامن مع عيد الحرث. أقيمت بعض عناصر الحفل في المعبد، بينما تضمن البعض الآخر مشاركة عامة في شكل من أشكال المسرح. تسرد لوحة آخرنوفرت برنامج أحداث العناصر العامة على مدار أيام المهرجان الخمسة:</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Terre_cuite_pleureuse_Louvre_E27247.jpg/250px-Terre_cuite_pleureuse_Louvre_E27247.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A rare sample of Egyptian terra cotta sculpture which may depict Isis mourning Osiris. The sculpture, dated to the Eighteenth Dynasty, portrays a woman raising her right arm over her head, a typical gesture of mourning. Musée du Louvre, Paris. - Jebulon, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Terre_cuite_pleureuse_Louvre_E27247.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>طقوس القمح والطين</h2></section>
+<section class="part"><p>على النقيض من الاحتفالات "المسرحية" العامة التي يعود مصدرها إلى شاهدة الدولة الوسطى، كان الكهنة يقومون بالمزيد من الاحتفالات الباطنية داخل المعابد. يذكر بلوتارخ أنه (لفترة لاحقة بكثير) بعد يومين من بداية المهرجان "يحضر الكهنة صندوقًا مقدسًا يحتوي على صندوق ذهبي صغير، ويصبون فيه بعض الماء الصالح للشرب. وترتفع صيحة عظيمة من المجموعة ابتهاجًا بالعثور على أوزوريس (أو إحيائه). ثم يعجنون بعض التربة الخصبة بالماء. ويصنعون منه تمثالًا على شكل هلال، يلبسونه ويزينونه، مما يشير إلى أنهم يعتبرون هذه الآلهة جوهر الأرض و الماء." (إيزيس وأوزوريس، 39). ومع ذلك، ظلت رواياته غامضة، لأنه كتب أيضًا: "أتجاوز قطع الخشب" - واختار عدم وصفها، لأنه اعتبرها من الطقوس الأكثر قدسية (المرجع نفسه، 21).</p></section>
+<section class="part"><p>في المعبد الأوزيري في دندرة، يصف نقش (ترجمه بادج، الفصل الخامس عشر، أوزوريس والقيامة المصرية) بالتفصيل صنع نماذج من عجينة القمح لكل قطعة مقطعة من أوزوريس لإرسالها إلى المدينة حيث تكتشف إيزيس كل قطعة. في معبد منديس، تم صنع تماثيل أوزوريس من القمح والمعجون ووضعها في حوض يوم القتل، ثم أضيف الماء لعدة أيام، حتى تم عجن الخليط أخيرًا في قالب أوزوريس ونقله إلى المعبد ليتم دفنه (كانت الحبوب المقدسة لهذه الكعك تزرع فقط في حقول المعبد). تم صنع قوالب من خشب شجرة حمراء على أشكال الأجزاء الستة عشر المقطعة لأوزوريس، وتم صنع كعك الخبز "الإلهي" من كل قالب، ووضعها في صندوق من الفضة ووضعها بالقرب من رأس الإله مع الأجزاء الداخلية لأوزوريس كما هو موضح في كتاب الموتى (السابع عشر).</p></section>
+<section class="part"><h2>الحكم</h2></section>
+<section class="part"><p>تم العثور على فكرة ممارسة العدالة الإلهية بعد الموت بسبب ارتكاب مخالفات أثناء الحياة لأول مرة خلال عصر الدولة القديمة في مقبرة من الأسرة السادسة تحتوي على أجزاء مما سيتم وصفه لاحقًا باسم الاعترافات السلبية التي تم إجراؤها أمام 42 من مقيمي ماعت.</p></section>
+<section class="part"><p>عند الموت يواجه الشخص الحكم من قبل محكمة مكونة من اثنين وأربعين قاضيًا إلهيًا. إذا عاشوا حياة متوافقة مع تعاليم الإلهة ماعت، التي تمثل الحقيقة والحياة الصحيحة، فسيتم الترحيب بالشخص في مملكة أوزوريس. إذا ثبتت إدانته، يُلقى الشخص إلى الشيطان آكل الروح أميت ولم يشارك في الحياة الأبدية. الشخص الذي يأخذه المفترس يتعرض أولاً لعقوبة مرعبة ثم يُباد. ربما أثرت صور العقاب هذه على تصورات العصور الوسطى للجحيم في الجحيم من خلال النصوص المسيحية والقبطية المبكرة. يمكن العثور على التطهير لأولئك الذين يعتبرون مبررين في أوصاف "جزيرة اللهب"، حيث يختبرون الانتصار على الشر والولادة الجديدة. بالنسبة للملعون، ينتظر الدمار الكامل إلى حالة من عدم الوجود، ولكن لا يوجد ما يشير إلى التعذيب الأبدي.</p></section>
+<section class="part"><p>وفي عهد سيتي الأول، تم استدعاء أوزوريس أيضًا في المراسيم الملكية لملاحقة الأحياء عند ملاحظة المخالفات ولكن ظلت سرية ولم يتم الإبلاغ عنها.</p></section>
+<section class="part"><h2>الهيلينية</h2></section>
+<section class="part"><p>روج ملوك البطالمة الأوائل لإله جديد، سيرابيس، الذي جمع سمات أوزوريس مع سمات الآلهة اليونانية المختلفة وتم تصويره في شكل هلينستي. غالبًا ما كانت سيرابيس تُعامل على أنها زوجة إيزيس، وأصبحت الإلهة الراعية لعاصمة البطالمة، الإسكندرية. أصول سيرابيس غير معروفة. يزعم بعض المؤلفين القدماء أن عبادة سيرابيس قد تأسست في الإسكندرية على يد الإسكندر الثالث المقدوني نفسه، لكن معظم الذين يناقشون موضوع أصول سيرابيس يقدمون قصة مشابهة لتلك التي كتبها بلوتارخ. بعد حوالي 400 عام من وقوع الحادثة، ادعى بلوتارخ أن بطليموس الأول أسس العبادة بعد أن حلم بتمثال ضخم في سينوب في الأناضول. وحدد مستشاروه التمثال على أنه الإله اليوناني بلوتو وقالوا إن الاسم المصري لبلوتو هو سيرابيس.</p></section>
+<section class="part"><p>ربما كان اسم سيرابيس عبارة عن هلنسة لـ "أوزوريس أبيس". كان أوزوريس أبيس هو الإله الراعي لمقبرة منف وأب الثور أبيس الذي كان يُعبد هناك، وتتعامل النصوص من العصر البطلمي مع "سيرابيس" على أنها ترجمة يونانية لكلمة "أوزوريس-أبيس". لكن القليل من الأدلة المبكرة على عبادة سيرابيس يأتي من ممفيس، ويأتي الكثير منها من عالم البحر الأبيض المتوسط ​​دون الإشارة إلى الأصل المصري لسيرابيس، لذلك أعرب مارك سميث عن شكه في أن سيرابيس نشأ كشكل يوناني لاسم أوزوريس أبيس ويترك الباب مفتوحًا أمام احتمال أن سيرابيس نشأ خارج مصر.</p></section>
+<section class="part"><h2>تدمير العبادة</h2></section>
+<section class="part"><p>استمرت عبادة إيزيس وأوزوريس في فيلة حتى خمسينيات القرن الرابع الميلادي على الأقل، بعد فترة طويلة من المراسيم الإمبراطورية التي صدرت في أواخر القرن الرابع والتي أمرت بإغلاق المعابد أمام الآلهة "الوثنية". كان فيلة آخر معبد مصري قديم كبير تم إغلاقه.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="isis">Isis</a></div></div></div>
+
+<div class="rate" data-k="osiris" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Osiris" target="_blank" rel="noopener">Wikipedia &mdash; Osiris</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Jeff Dahl, CC BY-SA 4.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Osiris" target="_blank" rel="noopener">ويكيبيديا &mdash; Osiris</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Jeff Dahl, CC BY-SA 4.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

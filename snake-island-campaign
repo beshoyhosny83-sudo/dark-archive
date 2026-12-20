@@ -1,0 +1,339 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Snake Island campaign" data-title-ar="Snake Island campaign"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snake Island campaign &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/snake-island-campaign"><meta property="og:url" content="https://strange-history.pages.dev/snake-island-campaign"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Snake Island campaign"><meta property="og:description" content="On 24 February 2022, the first day of the 2022 Russian invasion of Ukraine, the Russian Navy attacked Snake Island and captured it along with its garrison, beginning a 126-day military occupation.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/9/92/Snake_Island%2C_2022-07-07_%2803%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Strange wars" data-ar="حروب غريبة">Strange wars</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Snake_Island%2C_2022-07-07_%2803%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Strange wars" data-ar="حروب غريبة">Strange wars</div><h1 data-en="Snake Island campaign" data-ar="Snake Island campaign">Snake Island campaign</h1>
+<p class="hook" data-en="The Snake Island campaign was a Russian military attack on and occupation of Snake Island, a small, strategically located Ukrainian island in the Black Sea." data-ar="">The Snake Island campaign was a Russian military attack on and occupation of Snake Island, a small, strategically located Ukrainian island in the Black Sea.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>14 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,202 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Snake Island campaign was a Russian military attack on and occupation of Snake Island, a small, strategically located Ukrainian island in the Black Sea. On 24 February 2022, the first day of the 2022 Russian invasion of Ukraine, the Russian Navy attacked Snake Island and captured it along with its garrison, beginning a 126-day military occupation.</p></section>
+<section class="part"><p>The attack was widely publicized after a recording of a radio conversation went viral. On the clip, the Russian cruiser Moskva hails the island&#x27;s garrison over the radio demanding their surrender; a Ukrainian soldier responds, &quot;Russian warship, go fuck yourself&quot; (Russian: &#x27;Русский военный корабль, иди на хуй&#x27;, romanized: Russky voyenny korabl, idi na khuy). There were initial inaccurate reports of the garrison&#x27;s deaths.</p></section>
+<section class="part"><p>Russian forces also captured a civilian search-and-rescue ship that sought to evacuate the soldiers. The ship, its crew, and at least one soldier were later freed in prisoner exchanges.</p></section>
+<section class="part"><p>After the island was captured, Ukraine began to attack Russian forces on and around the island. It fired anti-ship missiles at Russian vessels and launched air, artillery, and missile strikes at Russian positions on the island. On 30 June 2022, Russian forces withdrew from the island, in what they described as a &quot;goodwill gesture&quot;.</p></section>
+<section class="part"><p>Russia later bombed the island; its claims of casualties on the Ukrainian military were disputed by Ukraine.</p></section>
+<section class="part"><h2>Background</h2></section>
+<section class="part"><p>Snake Island is a rocky island with an area of less than 1 square kilometre (0.4 sq mi) that is situated off the southwestern coast of Ukraine, located 45 kilometres (28 mi) from the coast of Romania and at the southern boundary of Ukrainian territorial waters in the Black Sea. This position makes it strategically important, allowing whoever controls it to blockade Odesa and dominate large parts of the Black Sea, including the area around Constanta. The island also has economic importance, as within the exclusive economic zone that it projects are significant reserves of hydrocarbons. The only settlement on the island is Bile, a small village built in 2007.</p></section>
+<section class="part"><p>In August 2021, as Russian forces built up around Ukraine, Ukrainian president Volodymyr Zelenskyy held a press event on the island, during which he said: &quot;This island, like the rest of our territory, is Ukrainian land, and we will defend it with all our might.&quot;</p></section>
+<section class="part"><h2>Capture by Russia</h2></section>
+<section class="part"><p>On 24 February 2022, the first day of the Russian invasion of Ukraine,body:not(.skin-timeless):not(.skin-minerva).id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) Ukrainian State Border Guards announced about 18:00 local time that Snake Island had come under attack by the Russian cruiser Moskva and patrol ship Vasily Bykov who were attempting to seize it as part of the battle for control of the Black Sea.</p></section>
+<section class="part"><p>When the Russian warship identified itself and ordered the Ukrainian soldiers stationed on the island to surrender, a border guard later identified as Roman Hrybov replied, &quot;Russian warship, go fuck yourself.&quot; (Russian: &#x27;Русский военный корабль, иди на хуй&#x27;, romanized: Russky voyenny korabl, idi na khuy). An audio clip of the exchange was first shared by Ukrainian government official Anton Herashchenko, then widely publicized by Ukrainska Pravda, and later verified as authentic by Ukrainian government sources.</p></section>
+<section class="part"><p>One Ukrainian border guard live-streamed the moment that the Russian warship opened fire. Later in the evening, the State Border Guard Service said that communication with the island had been lost. At 22:00 (01:00 Moscow Time, UTC+2), service officials announced that Russian forces had captured the island following a naval and air bombardment that destroyed all infrastructure on the island. After the bombardment, a detachment of Russian soldiers landed and took control of Snake Island.</p></section>
+<section class="part"><p>The Russian government reported that on 25 February 2022, a squadron of 16 boats of the Ukrainian Navy attacked Russian vessels off Snake Island, also claiming that it sank six of the Ukrainian boats. The Russian government further accused the United States of providing intelligence support to the Ukrainian squadron during the action. The United States denied any involvement.</p></section>
+<section class="part"><p>On 26 February 2022, Ukrainian authorities announced that the civilian search and rescue ship Sapfir had been captured by the Russian Navy off Snake Island.</p></section>
+<section class="part"><h2>Status of Ukrainian soldiers and civilian sailors</h2></section>
+<section class="part"><p>Ukrainian government sources initially stated that 13 border guards of the Izmail Border Detachment, representing the entirety of the Ukrainian military presence on the island, were killed after refusing to surrender. Zelenskyy announced that the border guards would be posthumously awarded the title of Hero of Ukraine.</p></section>
+<section class="part"><p>Russian defence media presented an alternative version of events, claiming that 82 Ukrainian soldiers had been taken prisoner after surrendering voluntarily, and had been taken to Sevastopol. Russian Defense Ministry spokesman Igor Konashenkov claimed that the prisoners had been signing pledges promising not to continue military action against Russia, and would be released soon.</p></section>
+<section class="part"><p>The State Border Guard Service of Ukraine later announced that the guards might instead have been captured, based on the Russian reports that they were being held as prisoners of war. On 26 February 2022 it issued a statement saying that they believed &quot;that all Ukrainian defenders of Snake Island may be alive&quot;. On 28 February 2022, the Ukrainian Navy posted on its Facebook page that all the border guards of the island were alive and detained by the Russian Navy.</p></section>
+<section class="part"><h2>Release</h2></section>
+<section class="part"><p>On 24 March 2022, Sapfir and 19 Ukrainian civilian sailors were released by Russia in a prisoner exchange. 10 prisoners of war were released in the same exchange, and Ukraine stated that Deputy Prime Minister Vereshchuk was working towards the release of Snake Island prisoners particularly.</p></section>
+<section class="part"><p>On 30 March 2022, it was reported that the soldier who made the remark toward the ship was released in a prisoner exchange, and subsequently awarded a Ukrainian medal.</p></section>
+<section class="part"><p>One year later, in May 2023, German television ZDF reported that 36 Ukrainian men continued to be Russian prisoners of war. According to Ukrainian sources, an unspecified number of these soldiers were also released in two major prisoner exchanges with Russia in January 2024.</p></section>
+<section class="part"><h2>Ukrainian counteroffensive and recapture</h2></section>
+<section class="part"><p>On 14 April, Ukraine claimed their anti-ship missiles fired from Odesa had struck and sunk the Moskva, a Russian guided missile cruiser that served as the flagship of the Black Sea Fleet. This forced Russia to withdraw its ships beyond the range of the missiles, leaving the island exposed as it increased the difficulty of resupplying the occupying forces by sea. From 26 to 30 April OC South claimed strikes on the Russian forces on the island left a control post hit and two anti-aircraft missile complex Strela-10 destroyed as well as 42 Russian soldiers killed.</p></section>
+<section class="part"><p>On 1 May, Ukrainian Air Force Command South claimed to have launched an attack on Snake Island that destroyed Russian equipment stationed there, and the next day at dawn two Russian Raptor patrol and landing boats were sunk by a Baykar Bayraktar TB2 drone. Video footage was released showing the boats being struck by guided bombs followed by explosions and fires on them.</p></section>
+<section class="part"><p>On 7 May, Ukraine officials reported and displayed footage of a Russian Serna-class landing craft located in the Black Sea being destroyed near Snake Island by a Ukrainian Baykar Bayraktar TB2 drone. Ukrainian Baykar Bayraktar TB2 drones were used to destroy two Tor surface-to-air missile launchers, one of which was in the process of being unloaded from the Serna-class landing craft, possibly clearing the way for a pair of Ukrainian Su-27s conducting a high-speed, low level bombing run that day. Satellite photos seem to back up the footage, but Russia claimed it was repaired and will soon return to service.</p></section>
+<section class="part"><p>Later, footage of a Ukrainian drone strike on a hovering Russian Mi-8 on Snake Island was released, and independently verified by Reuters. This marked the first known aerial kill by a drone. An additional two or three Raptor-class patrol boats were also destroyed by a TB2 drone. The Ukrainians claimed to have killed 46 Russian service members during the attacks. Meanwhile, on the same day the Russian Ministry of Defense claimed Russian forces repelled Ukrainian attempts to retake Snake Island. During the 7 May actions, Ukrainian forces losses according to Ukrainian media reached 10 killed and the assault craft Stanislav.</p></section>
+<section class="part"><p>On 9 May, Ukrainian presidential adviser Oleksiy Arestovych said that Russian army holding the island is an advantage for Ukraine, as they can repeatedly assault Russian targets on the island. The UK Ministry of Defense reported that according to their analysis, Russia was trying to reinforce an exposed garrison on the island, whereupon Ukraine had successfully launched drone attacks against resupply vessels and air defenses. The status of the island is critical to both Ukraine and Russia as a military asset.</p></section>
+<section class="part"><p>On 12 May, Ukraine claimed it had attacked Russian logistics ship Vsevolod Bobrov near Snake Island while it was attempting to deliver an air defense system, causing it to catch on fire and be towed back to Sevastopol. Russia did not provide a comment on the event, and there were no reports of casualties. On the same day, Maxar Technologies captured a satellite image of a Russian Serna-class landing craft taking evasive maneuvers from a Ukrainian missile.</p></section>
+<section class="part"><p>On 16 May, the Russian Defense Ministry claimed that a Ukrainian Su-24 was shot down near the island. On 1 June, Ukraine claimed that Russian forces had installed multiple rocket launchers on the island.</p></section>
+<section class="part"><p>On 17 June, Ukraine sunk the Russian tug Spasatel Vasily Bekh with two Harpoon missiles, preventing it from delivering vital supplies such as weapons and personnel and forcing Russia to rethink their position on the island. The Russians claimed that out of 33 crew members, 10 were missing and the other 23 were injured. Three days later Ukrainian forces struck gas platforms near the island that it said Russian forces had been using by installing radio jamming equipment. Strikes continued the next day, with Ukraine claiming the destruction of military vehicles as well as anti-aircraft and radar systems, likely a Pantsir-S1, claims that Russia denied. Russian officials countered that the Russian forces have intercepted all of the incoming rounds, destroyed 13 drones, and repelled an amphibious assault; this has been met with doubt by the online publication The Drive.</p></section>
+<section class="part"><p>On 26 June, a Ukrainian Air Force Su-24MR piloted by Coronel Mikhail Matyushenko and navigator Major Yuri Krasilnikov was shot down during a mission on Snake Island. Both crewmembers died. Another Su-24 was lost during a raid but both crewmembers managed to eject and survived.</p></section>
+<section class="part"><p>On 27 June, Ukrainian officials released footage of Ukrainian forces conducting 10 precision strikes on the island. A second Pantsir-S1 was reportedly destroyed in the attack. The Russian MoD denied that their system was destroyed and instead claimed that their Pantsir system destroyed 12 rockets and a Ukrainian Su-25. Ukraine&#x27;s southern command stated that there was an ongoing operation to recapture the island.</p></section>
+<section class="part"><p>These regular attacks against the island and its resupply ships made the Russian position untenable. According to Ukrainian officials, the Russian Air Force attacked Ukrainian rocket and artillery positions in the Odesa Oblast with Su-35 fighters in order to reduce the intensity of the Ukrainian attacks on Snake Island. Three Kh-31D missiles were reportedly fired, but Ukrainians claimed no casualties or damages were reported. On 29 June, Ukrainian forces claimed to have destroyed one of four helicopters, possibly a Ka-52, that were approaching the island during a search and rescue operation.</p></section>
+<section class="part"><p>On 30 June, Russian forces retreated in what has been described as a major Ukrainian victory and a propaganda coup. Russia claimed that their troops had completed their assigned tasks and that the move was a &quot;goodwill gesture&quot; to demonstrate that Russia was not preventing the establishment of a shipping corridor to allow the export of grain from Odesa, while Ukraine claimed that they forced the Russians to withdraw in two speedboats through artillery and missile attacks; photos show the island enveloped in smoke.</p></section>
+<section class="part"><h2>Subsequent Russian shelling</h2></section>
+<section class="part"><p>On 1 July at around 18:00, two Russian Su-30s bombed the island in two air strikes with phosphorus bombs, according to the Commander-in-Chief of the Armed Forces of Ukraine. Ukrainian officials believe these airstrikes were an attempted scorched earth tactic to destroy weapons and equipment that were left behind.</p></section>
+<section class="part"><p>On 4 July, the Ukrainian Operational Command South reported that the island was fully recaptured; a Ukrainian flag was raised over it.</p></section>
+<section class="part"><p>On 7 July, Russian Defence Ministry announced its aircraft carried out another missile strike against Snake Island, killing a number of Ukrainian troops there. According to Ukrainian sources, no casualties were reported; however, a pier was &quot;seriously damaged&quot; as a result of two missiles that struck the island.</p></section>
+<section class="part"><p>Overnight on 11 February 2023, two Russian Su-24 bombers carried out four air strikes against the Snake Island with use of air-dropped bombs.</p></section>
+<section class="part"><h2>Analysis</h2></section>
+<section class="part"><p>Despite being a small and almost unremarkable island, Snake Island has been described as strategically valuable, besides the symbolic value for Ukrainian resistance which the island attained due to the famous exchange between the Ukrainian garrisons and the Moskva at the onset of the invasion. Control over the island would allow Russia to establish long-range air defense, cruise missiles, and electronic warfare assets to cover the north-western part of the Black Sea and southern Ukraine, as well as help the Russian navy reinforce its naval blockade and control the flow of civilian vessels. This is particularly true for the city of Odesa, as most of Ukraine&#x27;s agriculture export comes out of the port of Odesa. Additionally, Russia&#x27;s control over the island would allow the country to reinforce its presence with Transnistria, a Russian controlled breakaway region of Moldova. Furthermore, a Russian controlled Snake Island represents a major security threat to NATO as the island is only 28 miles (45 km) away from Romania. British naval analyst Jonathan Bentham and Romanian historian Dorin Dobrincu believe that if Russia deploys missile systems, such as the S-400, NATO&#x27;s southern flank would be in serious danger. Russian military-political analyst Alexander Mikhailov stated that with Snake Island Russia can control and blockade naval traffic between the north-western Black Sea and the Danube Delta. For Romania, a Russian blockade of Romania&#x27;s ports would pose a major economic risk. Romania&#x27;s Euro-Atlantic Resilience Centre believes Russia&#x27;s intention in capturing Snake Island is to annex it in order to control as many shipping routes as possible that lead to the Bosphorus Strait in Turkey.</p></section>
+<section class="part"><p>The loss of the cruiser Moskva is said to have deteriorated the Russian naval threat, particularly its air defense, in the Black Sea. It is believed that with the loss of such a large vessel and the air defense void left behind for the Russian Black Sea fleet, the Ukrainian forces became emboldened to carry out these attacks on the Russian-occupied Snake Island. Coupled with the stalling and reversal of the Russian advances from the Battle of Mykolaiv, the Russian forces on Snake Island became increasingly isolated and vulnerable. Russian forces made efforts to improve their air defenses on Snake Island following the loss of the Moskva and repeated Ukrainian airstrikes. These included deploying several Pantsir and Tor missile systems. However, the isolated location of Snake Island still left resupply ships vulnerable to attacks, something the Ukrainian forces exploited and US Department of Defense credits for forcing the Russian forces to abandon Snake Island. Ukraine&#x27;s success in forcing the Russians to withdraw from the island has been attributed in part to the supply of Western weapons, including the use of Harpoon anti-ship missiles, while pro-Russian reporters have attributed some of Ukraine&#x27;s success to the use of the French CAESAR self-propelled howitzer.</p></section>
+<section class="part"><p>Ukraine&#x27;s usage of the TB2 drones to attack Snake Island has highlighted the increased importance of drone warfare and the reputation of TB2&#x27;s service record. The initial success using the TB2s stunned some observers. However, the scenario that unfolded at Snake Island offered the perfect environment for such a system. The drone enjoyed a lack of redundant medium to long range air defense systems since all the Air Defense systems deployed on the island were short range defense systems (SHORADS), while the Russian forces were also unable to establish Combat Air Patrols (CAP) by fighter jets over the island. As such, after the sinking of the Moskva missile cruiser and the withdraw of the Black Sea Fleet, the island was effectively cut out of the Russian air defense envelope. To further decrease the effectiveness of the local scattered SHORAD Systems, the island is small and offers no place to cover, not even trees: not able to hide, not able to run, lacking in range, fighter top cover, situational awareness, scattered SHORAD systems on a small rocky island turned to be simple targets for any aerial asset out-ranging them. Overall, the successful use of the TB2 drone on Snake Island was triggered by a series of tactical mistakes by the Russian forces. Secondary elements in the initial success included the TB2 being a modular design allowing it to be assembled and disassembled quickly in areas where larger aircraft or UAVs can&#x27;t operate. This would make it easier for the drones to avoid destruction when Russian forces strike Ukrainian air bases.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Snake_Island%2C_2022-07-07_%2801%29.jpg/250px-Snake_Island%2C_2022-07-07_%2801%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Debris on the island on 7 July 2022 - State Border Guard Service of Ukraine, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Snake_Island%2C_2022-07-07_%2801%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Following the Russian force&#x27;s retreat from the island, the US Department of Defense and the Institute for the Study of War (ISW) stated that Ukraine will be able to better defend Odesa and nearby coastal regions. Oleksiy Danilov, secretary of National Security and Defense Council of Ukraine, emphasized the importance of Russia&#x27;s retreat by claiming that Russian signals intelligence were present on the island and could monitor the Odesa Oblast, the Bessarabia region, and Transnistria.</p></section>
+<section class="part"><p>Throughout the campaign, both sides have often put forth claims of attacks and damage inflicted on their opponents. The Drive, a sister publication to The War Zone, and the ISW have expressed doubt on the Russian claims of repeatedly repelling Ukrainian attacks, noting that such claims are never supported with hard evidence. Conversely, Ukrainian claims are usually supported with satellite imagery or combat footage of the operation.</p></section>
+<section class="part"><p>In terms of casualties, on 14 May, Ukrainian intelligence have claimed that out of 40 Russian officers deployed to Snake Island, only eight have returned alive back to Sevastopol. Ukrainian intelligence and a Wagner mercenary have also claimed that Russian Special Operations Forces were killed on the island. Forbes estimated that Russia lost $915 million worth of equipment occupying Snake Island, around three-quarters of which belonged to the cruiser Moskva.</p></section>
+<section class="part"><h2>Legacy</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Stamp_of_Ukraine_s1985.jpg/250px-Stamp_of_Ukraine_s1985.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Ukrainian postage stamp featuring a Ukrainian soldier in battle dress flipping off the Moskva - Borys Hroh, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Stamp_of_Ukraine_s1985.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The Ukrainian border guards&#x27; final communication before the attack, &quot;Russian warship, go fuck yourself!&quot;, went viral and became a rallying cry for Ukrainians and their supporters around the world. The Week compared the phrase to &quot;Remember the Alamo&quot; from the 19th-century Texas Revolution.</p></section>
+<section class="part"><p>In March 2022, the Ukrainian government announced that a postage stamp honoring the soldiers on Snake Island would be released. In a public vote, Ukrainian artist Boris Groh&#x27;s design of a Ukrainian soldier standing on a beach and giving the finger to a passing Russian warship received the most votes and was selected.</p></section>
+<section class="part"><p>On 13 April 2022, the warship Moskva that was used in the attack and that the Ukrainians had told to &quot;go fuck yourself&quot; exploded and burned, according to Ukraine as a result of being hit by two R-360 Neptune anti-ship missiles fired from offshore in or near Odesa. On 14 April, the Russians attempted to tow the damaged ship in the direction of Sevastopol but she ultimately sank before she reached port.</p></section>
+<section class="part"><p>In 2023 a street in Darnytskyi District in Kyiv was named &quot;Heroes of Snake Island&quot;.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>حملة جزيرة الأفعى هي هجوم عسكري روسي على جزيرة الأفعى واحتلالها، وهي جزيرة أوكرانية صغيرة ذات موقع استراتيجي في البحر الأسود. في 24 فبراير 2022، اليوم الأول من الغزو الروسي لأوكرانيا، هاجمت البحرية الروسية جزيرة الأفعى واستولت عليها مع حاميتها، لتبدأ احتلالًا عسكريًا استمر 126 يومًا.</p></section>
+<section class="part"><p>تم نشر الهجوم على نطاق واسع بعد انتشار تسجيل لمحادثة إذاعية. وفي المقطع تظهر الطراد الروسي موسكفا وهو يشيد بحامية الجزيرة عبر الراديو ويطالبهم بالاستسلام. يرد جندي أوكراني قائلاً: "سفينة حربية روسية، اذهب وضاجع نفسك" (الروسية: 'Русский военный корабль، иди на хуй'، بالحروف اللاتينية: Russky voyenny korabl، idi na khuy). وكانت هناك تقارير أولية غير دقيقة عن مقتل الحامية.</p></section>
+<section class="part"><p>كما استولت القوات الروسية على سفينة مدنية للبحث والإنقاذ كانت تسعى لإجلاء الجنود. تم إطلاق سراح السفينة وطاقمها وجندي واحد على الأقل في وقت لاحق خلال تبادل للأسرى.</p></section>
+<section class="part"><p>بعد الاستيلاء على الجزيرة، بدأت أوكرانيا بمهاجمة القوات الروسية في الجزيرة وما حولها. وأطلقت صواريخ مضادة للسفن على السفن الروسية وشنت ضربات جوية ومدفعية وصاروخية على المواقع الروسية في الجزيرة. وفي 30 يونيو 2022، انسحبت القوات الروسية من الجزيرة، فيما وصفته بـ "بادرة حسن النية".</p></section>
+<section class="part"><p>قصفت روسيا الجزيرة فيما بعد. وقد شككت أوكرانيا في ادعاءاتها بوقوع خسائر في صفوف الجيش الأوكراني.</p></section>
+<section class="part"><h2>الخلفية</h2></section>
+<section class="part"><p>جزيرة الثعبان هي جزيرة صخرية تبلغ مساحتها أقل من 1 كيلومتر مربع (0.4 ميل مربع) وتقع قبالة الساحل الجنوبي الغربي لأوكرانيا، وتقع على بعد 45 كيلومترًا (28 ميلًا) من ساحل رومانيا وعلى الحدود الجنوبية للمياه الإقليمية الأوكرانية في البحر الأسود. وهذا الموقع يجعلها ذات أهمية استراتيجية، حيث يسمح لمن يسيطر عليها بحصار أوديسا والسيطرة على أجزاء كبيرة من البحر الأسود، بما في ذلك المنطقة المحيطة بكونستانتا. تتمتع الجزيرة أيضًا بأهمية اقتصادية، حيث يوجد داخل المنطقة الاقتصادية الخالصة التي تتوقعها احتياطيات كبيرة من الهيدروكربونات. المستوطنة الوحيدة في الجزيرة هي بيل، وهي قرية صغيرة بنيت في عام 2007.</p></section>
+<section class="part"><p>في أغسطس 2021، بينما كانت القوات الروسية تتجمع حول أوكرانيا، عقد الرئيس الأوكراني فولوديمير زيلينسكي حدثًا صحفيًا في الجزيرة، قال خلاله: "هذه الجزيرة، مثل بقية أراضينا، هي أرض أوكرانية، وسندافع عنها بكل قوتنا".</p></section>
+<section class="part"><h2>الاستيلاء عليها من قبل روسيا</h2></section>
+<section class="part"><p>في 24 فبراير 2022، اليوم الأول للغزو الروسي لأوكرانيا،body:not(.skin-timeless):not(.skin-minerva).id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) أعلن حرس الحدود الأوكراني الحكومي في حوالي الساعة 18:00 بالتوقيت المحلي أن جزيرة الأفعى تعرضت لهجوم من قبل الطراد الروسي موسكفا وسفينة الدورية فاسيلي بيكوف اللذين كانا يحاولان الاستيلاء عليها. كجزء من معركة السيطرة على البحر الأسود.</p></section>
+<section class="part"><p>وعندما عرفت السفينة الحربية الروسية عن نفسها وأمرت الجنود الأوكرانيين المتمركزين في الجزيرة بالاستسلام، رد أحد حرس الحدود الذي عرف فيما بعد باسم رومان هريبوف: "سفينة حربية روسية، اذهبي وضاجعي نفسك". (الروسية: 'Русский военный корабль, иди на хуй'، بالحروف اللاتينية: Russky voyenny korabl, idi na khuy). تمت مشاركة مقطع صوتي للتبادل لأول مرة من قبل مسؤول الحكومة الأوكرانية أنطون هيراششينكو، ثم تم نشره على نطاق واسع بواسطة أوكراينسكا برافدا، وتم التحقق من صحته لاحقًا من قبل مصادر الحكومة الأوكرانية.</p></section>
+<section class="part"><p>قام أحد حرس الحدود الأوكرانيين ببث مباشر للحظة التي فتحت فيها السفينة الحربية الروسية النار. وفي وقت لاحق من المساء، قالت خدمة حرس الحدود الحكومية إن الاتصال بالجزيرة انقطع. في الساعة 22:00 (01:00 بتوقيت موسكو، UTC+2)، أعلن مسؤولو الخدمة أن القوات الروسية استولت على الجزيرة بعد قصف بحري وجوي دمر جميع البنية التحتية في الجزيرة. وبعد القصف نزلت مفرزة من الجنود الروس وسيطرت على جزيرة الأفعى.</p></section>
+<section class="part"><p>أفادت الحكومة الروسية أنه في 25 فبراير 2022، هاجم سرب من 16 قاربًا تابعًا للبحرية الأوكرانية السفن الروسية قبالة جزيرة الأفعى، وادعت أيضًا أنها أغرقت ستة من القوارب الأوكرانية. كما اتهمت الحكومة الروسية الولايات المتحدة بتقديم الدعم الاستخباراتي للسرب الأوكراني خلال العملية. ونفت الولايات المتحدة أي تورط لها.</p></section>
+<section class="part"><p>في 26 فبراير 2022، أعلنت السلطات الأوكرانية أن البحرية الروسية استولت على سفينة البحث والإنقاذ المدنية سابفير قبالة جزيرة سنيك.</p></section>
+<section class="part"><h2>وضع الجنود والبحارة المدنيين الأوكرانيين</h2></section>
+<section class="part"><p>ذكرت مصادر الحكومة الأوكرانية في البداية أن 13 من حرس الحدود من مفرزة إسماعيل الحدودية، الذين يمثلون كامل الوجود العسكري الأوكراني في الجزيرة، قتلوا بعد رفضهم الاستسلام. أعلن زيلينسكي أن حرس الحدود سيحصلون بعد وفاته على لقب بطل أوكرانيا.</p></section>
+<section class="part"><p>قدمت وسائل الإعلام الدفاعية الروسية رواية بديلة للأحداث، زاعمة أن 82 جنديًا أوكرانياً قد تم أسرهم بعد استسلامهم طوعًا، وتم نقلهم إلى سيفاستوبول. وزعم المتحدث باسم وزارة الدفاع الروسية، إيجور كوناشينكوف، أن السجناء كانوا يوقعون تعهدات بعدم مواصلة العمل العسكري ضد روسيا، وسيتم إطلاق سراحهم قريبًا.</p></section>
+<section class="part"><p>أعلنت دائرة حرس الحدود الحكومية في أوكرانيا لاحقًا أنه ربما تم القبض على الحراس بدلاً من ذلك، بناءً على التقارير الروسية التي تفيد باحتجازهم كأسرى حرب. في 26 فبراير 2022، أصدرت بيانًا قالت فيه إنها تعتقد أن "جميع المدافعين الأوكرانيين عن جزيرة الأفعى قد يكونون على قيد الحياة". في 28 فبراير 2022، نشرت البحرية الأوكرانية على صفحتها على فيسبوك أن جميع حرس الحدود في الجزيرة ما زالوا على قيد الحياة ومحتجزين من قبل البحرية الروسية.</p></section>
+<section class="part"><h2>الافراج</h2></section>
+<section class="part"><p>في 24 مارس 2022، أطلقت روسيا سراح سابفير و19 بحارًا مدنيًا أوكرانياً في عملية تبادل للأسرى. تم إطلاق سراح 10 أسرى حرب في نفس عملية التبادل، وذكرت أوكرانيا أن نائب رئيس الوزراء فيريششوك كان يعمل على إطلاق سراح سجناء جزيرة الأفعى بشكل خاص.</p></section>
+<section class="part"><p>في 30 مارس 2022، أفيد أنه تم إطلاق سراح الجندي الذي أدلى بهذه الملاحظة تجاه السفينة في عملية تبادل للأسرى، وحصل بعد ذلك على ميدالية أوكرانية.</p></section>
+<section class="part"><p>وبعد عام واحد، في مايو 2023، أفاد التلفزيون الألماني ZDF أن 36 رجلاً أوكرانياً ما زالوا أسرى حرب روس. ووفقًا لمصادر أوكرانية، تم أيضًا إطلاق سراح عدد غير محدد من هؤلاء الجنود في عمليتين رئيسيتين لتبادل الأسرى مع روسيا في يناير 2024.</p></section>
+<section class="part"><h2>الهجوم المضاد الأوكراني والاستعادة</h2></section>
+<section class="part"><p>في 14 أبريل، زعمت أوكرانيا أن صواريخها المضادة للسفن التي أطلقت من أوديسا أصابت وأغرقت سفينة موسكفا، وهي طراد صواريخ روسي موجه كان بمثابة السفينة الرئيسية لأسطول البحر الأسود. وأجبر ذلك روسيا على سحب سفنها إلى ما هو أبعد من مدى الصواريخ، مما ترك الجزيرة مكشوفة، مما زاد من صعوبة إعادة إمداد قوات الاحتلال عن طريق البحر. في الفترة من 26 إلى 30 أبريل، زعمت شركة OC South أن الضربات على القوات الروسية في الجزيرة أدت إلى إصابة مركز مراقبة وتدمير مجمعين صاروخيين مضادين للطائرات من طراز Strela-10 بالإضافة إلى مقتل 42 جنديًا روسيًا.</p></section>
+<section class="part"><p>في 1 مايو، زعمت قيادة القوات الجوية الأوكرانية الجنوبية أنها شنت هجومًا على جزيرة الأفعى مما أدى إلى تدمير المعدات الروسية المتمركزة هناك، وفي فجر اليوم التالي، غرقت طائرة بدون طيار من طراز بايكار بايراكتار تي بي 2، زورقي دورية رابتور وزوارق إنزال روسية. وتم نشر لقطات فيديو تظهر تعرض القوارب للقنابل الموجهة، أعقبها انفجارات وحرائق عليها.</p></section>
+<section class="part"><p>في 7 مايو، أبلغ المسؤولون الأوكرانيون وعرضوا لقطات لمركبة إنزال روسية من طراز سيرنا تقع في البحر الأسود يتم تدميرها بالقرب من جزيرة الأفعى بواسطة طائرة بدون طيار أوكرانية من طراز بايكار بيرقدار TB2. تم استخدام طائرات بدون طيار أوكرانية من طراز Baykar Bayraktar TB2 لتدمير قاذفتين لصواريخ أرض-جو من طراز Tor، كانت إحداهما في طور تفريغ حمولتها من مركبة الإنزال من طراز Serna، مما قد يمهد الطريق لزوج من طائرات Su-27 الأوكرانية التي تقوم بتنفيذ قصف عالي السرعة ومنخفض المستوى في ذلك اليوم. ويبدو أن صور الأقمار الصناعية تدعم اللقطات، لكن روسيا ادعت أنه تم إصلاحها وستعود إلى الخدمة قريبًا.</p></section>
+<section class="part"><p>وفي وقت لاحق، تم نشر لقطات لضربة جوية أوكرانية بطائرة بدون طيار على طائرة روسية من طراز Mi-8 تحلق في جزيرة الأفعى، وتم التحقق من صحتها بشكل مستقل بواسطة رويترز. كان هذا أول قتل جوي معروف بطائرة بدون طيار. كما تم تدمير اثنين أو ثلاثة زوارق دورية إضافية من فئة رابتور بواسطة طائرة بدون طيار من طراز TB2. وزعم الأوكرانيون أنهم قتلوا 46 من أفراد الخدمة الروسية خلال الهجمات. وفي الوقت نفسه، في نفس اليوم، زعمت وزارة الدفاع الروسية أن القوات الروسية صدت المحاولات الأوكرانية لاستعادة جزيرة الأفعى. خلال عمليات 7 مايو، بلغت خسائر القوات الأوكرانية وفقًا لوسائل الإعلام الأوكرانية 10 قتلى والزورق الهجومي ستانيسلاف.</p></section>
+<section class="part"><p>في 9 مايو، قال مستشار الرئيس الأوكراني أوليكسي أريستوفيتش إن سيطرة الجيش الروسي على الجزيرة تعد ميزة لأوكرانيا، حيث يمكنه مهاجمة الأهداف الروسية بشكل متكرر في الجزيرة. وذكرت وزارة الدفاع البريطانية أنه وفقًا لتحليلها، كانت روسيا تحاول تعزيز حامية مكشوفة في الجزيرة، وعندها نجحت أوكرانيا في شن هجمات بطائرات بدون طيار ضد سفن إعادة الإمداد والدفاعات الجوية. يعد وضع الجزيرة أمرًا بالغ الأهمية لكل من أوكرانيا وروسيا باعتبارها رصيدًا عسكريًا.</p></section>
+<section class="part"><p>في 12 مايو، زعمت أوكرانيا أنها هاجمت سفينة الخدمات اللوجستية الروسية فسيفولود بوبروف بالقرب من جزيرة الأفعى أثناء محاولتها تسليم نظام دفاع جوي، مما تسبب في اشتعال النيران فيها وسحبها إلى سيفاستوبول. ولم تدل روسيا بتعليق على الحادث، كما لم ترد أنباء عن سقوط ضحايا. وفي اليوم نفسه، التقطت شركة Maxar Technologies صورة عبر الأقمار الصناعية لمركبة إنزال روسية من طراز Serna وهي تقوم بمناورات مراوغة من صاروخ أوكراني.</p></section>
+<section class="part"><p>في 16 مايو، زعمت وزارة الدفاع الروسية أنه تم إسقاط طائرة أوكرانية من طراز Su-24 بالقرب من الجزيرة. في 1 يونيو، زعمت أوكرانيا أن القوات الروسية قامت بتركيب قاذفات صواريخ متعددة على الجزيرة.</p></section>
+<section class="part"><p>في 17 يونيو/حزيران، أغرقت أوكرانيا القاطرة الروسية سباساتيل فاسيلي بيك بصاروخين من طراز هاربون، مما منعها من إيصال الإمدادات الحيوية مثل الأسلحة والأفراد، وأجبر روسيا على إعادة التفكير في موقفها على الجزيرة. وزعم الروس أنه من بين 33 من أفراد الطاقم، فقد 10 وأصيب 23 آخرون. وبعد ثلاثة أيام، قصفت القوات الأوكرانية منصات الغاز بالقرب من الجزيرة، والتي قالت إن القوات الروسية كانت تستخدمها من خلال تركيب معدات تشويش على الراديو. استمرت الضربات في اليوم التالي، حيث ادعت أوكرانيا تدمير مركبات عسكرية بالإضافة إلى أنظمة مضادة للطائرات وأنظمة رادار، على الأرجح من طراز بانتسير-S1، وهو ما نفته روسيا. ورد المسؤولون الروس بأن القوات الروسية اعترضت جميع القذائف القادمة، ودمرت 13 طائرة بدون طيار، وصدت هجومًا برمائيًا؛ وقد قوبل هذا بالشك من خلال المنشور عبر الإنترنت The Drive.</p></section>
+<section class="part"><p>في 26 يونيو، تم إسقاط طائرة تابعة للقوات الجوية الأوكرانية من طراز Su-24MR يقودها كورونيل ميخائيل ماتيوشينكو والملاح الرائد يوري كراسيلنيكوف خلال مهمة في جزيرة الأفعى. توفي كلا من أفراد الطاقم. فُقدت طائرة أخرى من طراز Su-24 أثناء الغارة لكن تمكن أفراد الطاقم من القفز ونجوا.</p></section>
+<section class="part"><p>في 27 يونيو، نشر المسؤولون الأوكرانيون لقطات للقوات الأوكرانية وهي تنفذ 10 ضربات دقيقة على الجزيرة. وبحسب ما ورد تم تدمير طائرة Pantir-S1 ثانية في الهجوم. أنكرت وزارة الدفاع الروسية أن نظامها قد تم تدميره، وبدلاً من ذلك زعمت أن نظام بانتسير الخاص بها دمر 12 صاروخًا وطائرة أوكرانية من طراز Su-25. وذكرت القيادة الجنوبية لأوكرانيا أن هناك عملية مستمرة لاستعادة الجزيرة.</p></section>
+<section class="part"><p>هذه الهجمات المنتظمة ضد الجزيرة وسفن إعادة الإمداد الخاصة بها جعلت الموقف الروسي غير مقبول. وفقًا للمسؤولين الأوكرانيين، هاجمت القوات الجوية الروسية مواقع الصواريخ والمدفعية الأوكرانية في منطقة أوديسا بمقاتلات سو-35 من أجل تقليل شدة الهجمات الأوكرانية على جزيرة الأفعى. وبحسب ما ورد تم إطلاق ثلاثة صواريخ من طراز Kh-31D، لكن الأوكرانيين زعموا أنه لم يتم الإبلاغ عن وقوع إصابات أو أضرار. في 29 يونيو، ادعت القوات الأوكرانية أنها دمرت واحدة من أربع طائرات هليكوبتر، ربما من طراز كا-52، كانت تقترب من الجزيرة أثناء عملية بحث وإنقاذ.</p></section>
+<section class="part"><p>في 30 يونيو، تراجعت القوات الروسية فيما وصف بأنه انتصار أوكراني كبير وانقلاب دعائي. زعمت روسيا أن قواتها قد أكملت المهام الموكلة إليها وأن هذه الخطوة كانت "بادرة حسن نية" لإثبات أن روسيا لم تمنع إنشاء ممر شحن للسماح بتصدير الحبوب من أوديسا، بينما زعمت أوكرانيا أنها أجبرت الروس على الانسحاب في زورقين سريعين من خلال الهجمات المدفعية والصاروخية؛ وتظهر الصور الجزيرة محاطة بالدخان.</p></section>
+<section class="part"><h2>القصف الروسي بعد ذلك</h2></section>
+<section class="part"><p>في 1 يوليو، في حوالي الساعة 18:00، قصفت طائرتان روسيتان من طراز Su-30 الجزيرة في غارتين جويتين بالقنابل الفوسفورية، وفقًا للقائد العام للقوات المسلحة الأوكرانية. ويعتقد المسؤولون الأوكرانيون أن هذه الضربات الجوية كانت محاولة لتكتيك الأرض المحروقة لتدمير الأسلحة والمعدات التي تركتها وراءها.</p></section>
+<section class="part"><p>في 4 يوليو، أفادت قيادة العمليات الأوكرانية الجنوبية أنه تم استعادة الجزيرة بالكامل؛ تم رفع العلم الأوكراني فوقه.</p></section>
+<section class="part"><p>في 7 يوليو، أعلنت وزارة الدفاع الروسية أن طائراتها نفذت ضربة صاروخية أخرى على جزيرة الأفعى، مما أسفر عن مقتل عدد من القوات الأوكرانية هناك. وبحسب المصادر الأوكرانية، لم يتم الإبلاغ عن وقوع إصابات. إلا أن أحد الرصيف "تعرض لأضرار جسيمة" نتيجة سقوط صاروخين على الجزيرة.</p></section>
+<section class="part"><p>بين عشية وضحاها في 11 فبراير 2023، نفذت قاذفتان روسيتان من طراز Su-24 أربع غارات جوية على جزيرة الأفعى باستخدام القنابل الملقاة جوًا.</p></section>
+<section class="part"><h2>التحليل</h2></section>
+<section class="part"><p>على الرغم من كونها جزيرة صغيرة وغير ملحوظة تقريبًا، فقد وُصفت جزيرة الثعبان بأنها ذات قيمة استراتيجية، إلى جانب القيمة الرمزية للمقاومة الأوكرانية التي اكتسبتها الجزيرة بسبب التبادل الشهير بين الحاميات الأوكرانية وموسكفا في بداية الغزو. إن السيطرة على الجزيرة من شأنها أن تسمح لروسيا بإنشاء دفاع جوي بعيد المدى، وصواريخ كروز، وأصول الحرب الإلكترونية لتغطية الجزء الشمالي الغربي من البحر الأسود وجنوب أوكرانيا، فضلا عن مساعدة البحرية الروسية على تعزيز حصارها البحري والسيطرة على تدفق السفن المدنية. وينطبق هذا بشكل خاص على مدينة أوديسا، حيث أن معظم الصادرات الزراعية الأوكرانية تأتي من ميناء أوديسا. بالإضافة إلى ذلك، فإن سيطرة روسيا على الجزيرة ستسمح لها بتعزيز وجودها في ترانسنيستريا، وهي منطقة انفصالية تسيطر عليها روسيا في مولدوفا. علاوة على ذلك، تمثل جزيرة الثعبان التي تسيطر عليها روسيا تهديدًا أمنيًا كبيرًا لحلف شمال الأطلسي، حيث تقع الجزيرة على بعد 28 ميلاً (45 كم) فقط من رومانيا. ويعتقد المحلل البحري البريطاني جوناثان بينثام والمؤرخ الروماني دورين دوبرينكو أنه إذا نشرت روسيا أنظمة صاروخية، مثل إس-400، فإن الجناح الجنوبي لحلف شمال الأطلسي سيكون في خطر شديد. صرح المحلل العسكري السياسي الروسي ألكسندر ميخائيلوف أنه من خلال جزيرة الثعبان، يمكن لروسيا السيطرة على حركة المرور البحرية وحصارها بين شمال غرب البحر الأسود ودلتا الدانوب. بالنسبة لرومانيا، فإن الحصار الروسي على موانئ رومانيا من شأنه أن يشكل خطرا اقتصاديا كبيرا. ويعتقد مركز المرونة الأوروبية الأطلسية في رومانيا أن نية روسيا في الاستيلاء على جزيرة الأفعى هي ضمها من أجل السيطرة على أكبر عدد ممكن من طرق الشحن التي تؤدي إلى مضيق البوسفور في تركيا.</p></section>
+<section class="part"><p>ويقال إن فقدان الطراد "موسكفا" أدى إلى تدهور التهديد البحري الروسي، وخاصة دفاعه الجوي، في البحر الأسود. ويعتقد أنه مع خسارة مثل هذه السفينة الكبيرة وفراغ الدفاع الجوي الذي خلفه أسطول البحر الأسود الروسي، أصبحت القوات الأوكرانية أكثر جرأة لتنفيذ هذه الهجمات على جزيرة الأفعى التي تحتلها روسيا. إلى جانب توقف وعكس التقدم الروسي في معركة ميكولايف، أصبحت القوات الروسية في جزيرة الأفعى معزولة وضعيفة بشكل متزايد. بذلت القوات الروسية جهودًا لتحسين دفاعاتها الجوية في جزيرة الأفعى بعد خسارة موسكفا والغارات الجوية الأوكرانية المتكررة. وشمل ذلك نشر العديد من أنظمة صواريخ بانتسير وتور. ومع ذلك، فإن الموقع المعزول لجزيرة الثعبان لا يزال يترك سفن إعادة الإمداد عرضة للهجمات، وهو أمر استغلته القوات الأوكرانية وتنسب إليه وزارة الدفاع الأمريكية الفضل في إجبار القوات الروسية على التخلي عن جزيرة الثعبان. ويُعزى نجاح أوكرانيا في إجبار الروس على الانسحاب من الجزيرة جزئياً إلى إمدادها بالأسلحة الغربية، بما في ذلك استخدام صواريخ هاربون المضادة للسفن، في حين عزا المراسلون المؤيدون لروسيا بعض نجاح أوكرانيا إلى استخدام مدفع هاوتزر الفرنسي ذاتية الدفع من طراز قيصر.</p></section>
+<section class="part"><p>وقد سلط استخدام أوكرانيا لطائرات بدون طيار TB2 لمهاجمة جزيرة الأفعى الضوء على الأهمية المتزايدة لحرب الطائرات بدون طيار وسمعة سجل خدمة TB2. أذهل النجاح الأولي باستخدام TB2s بعض المراقبين. ومع ذلك، فإن السيناريو الذي حدث في جزيرة الثعبان قدم البيئة المثالية لمثل هذا النظام. تمتعت الطائرة بدون طيار بعدم وجود أنظمة دفاع جوي متوسطة إلى طويلة المدى زائدة عن الحاجة لأن جميع أنظمة الدفاع الجوي المنتشرة في الجزيرة كانت أنظمة دفاع قصيرة المدى (SHORADS)، بينما لم تتمكن القوات الروسية أيضًا من إنشاء دوريات جوية قتالية (CAP) بواسطة طائرات مقاتلة فوق الجزيرة. وعلى هذا النحو، بعد غرق الطراد الصاروخي "موسكفا" وانسحاب أسطول البحر الأسود، تم عزل الجزيرة فعليًا عن غلاف الدفاع الجوي الروسي. لمزيد من تقليل فعالية أنظمة SHORAD المحلية المتناثرة، الجزيرة صغيرة ولا توفر مكانًا للتغطية، ولا حتى الأشجار: غير قادرة على الاختباء، غير قادرة على الركض، تفتقر إلى النطاق، الغطاء العلوي للمقاتلة، الوعي الظرفي، تحولت أنظمة SHORAD المتناثرة على جزيرة صخرية صغيرة إلى أهداف بسيطة لأي أصول جوية تتجاوز نطاقها. بشكل عام، كان الاستخدام الناجح للطائرة بدون طيار TB2 في جزيرة الأفعى نتيجة لسلسلة من الأخطاء التكتيكية من قبل القوات الروسية. تضمنت العناصر الثانوية في النجاح الأولي أن يكون TB2 عبارة عن تصميم معياري يسمح بتجميعه وتفكيكه بسرعة في المناطق التي لا تستطيع الطائرات الكبيرة أو الطائرات بدون طيار العمل فيها. وهذا من شأنه أن يسهل على الطائرات بدون طيار تجنب الدمار عندما تضرب القوات الروسية القواعد الجوية الأوكرانية.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Snake_Island%2C_2022-07-07_%2801%29.jpg/250px-Snake_Island%2C_2022-07-07_%2801%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Debris on the island on 7 July 2022 - State Border Guard Service of Ukraine, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Snake_Island%2C_2022-07-07_%2801%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وبعد انسحاب القوات الروسية من الجزيرة، ذكرت وزارة الدفاع الأمريكية ومعهد دراسة الحرب (ISW) أن أوكرانيا ستكون قادرة على الدفاع بشكل أفضل عن أوديسا والمناطق الساحلية القريبة. أكد أوليكسي دانيلوف، سكرتير مجلس الأمن القومي والدفاع في أوكرانيا، على أهمية انسحاب روسيا من خلال الادعاء بأن إشارات الاستخبارات الروسية كانت موجودة في الجزيرة ويمكنها مراقبة أوديسا أوبلاست ومنطقة بيسارابيا وترانسنيستريا.</p></section>
+<section class="part"><p>طوال الحملة الانتخابية، كثيرًا ما طرح الجانبان ادعاءات بشأن الهجمات والأضرار التي لحقت بخصومهم. أعربت The Drive، وهي منشور شقيق لـ The War Zone، وISW عن شكوكهما في المزاعم الروسية بصد الهجمات الأوكرانية بشكل متكرر، مشيرتين إلى أن مثل هذه الادعاءات لا يتم دعمها أبدًا بأدلة دامغة. على العكس من ذلك، عادةً ما يتم دعم المزاعم الأوكرانية بصور الأقمار الصناعية أو لقطات قتالية للعملية.</p></section>
+<section class="part"><p>فيما يتعلق بالضحايا، في 14 مايو، زعمت المخابرات الأوكرانية أنه من بين 40 ضابطًا روسيًا منتشرين في جزيرة الأفعى، عاد ثمانية فقط أحياء إلى سيفاستوبول. كما زعمت المخابرات الأوكرانية ومرتزقة فاغنر أن قوات العمليات الخاصة الروسية قُتلت في الجزيرة. قدرت مجلة فوربس أن روسيا خسرت ما قيمته 915 مليون دولار من المعدات التي احتلت جزيرة الأفعى، حوالي ثلاثة أرباعها مملوكة للطراد موسكفا.</p></section>
+<section class="part"><h2>تراث</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Stamp_of_Ukraine_s1985.jpg/250px-Stamp_of_Ukraine_s1985.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Ukrainian postage stamp featuring a Ukrainian soldier in battle dress flipping off the Moskva - Borys Hroh, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Stamp_of_Ukraine_s1985.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>إنتشرت الرسالة الأخيرة لحرس الحدود الأوكرانيين قبل الهجوم، "سفينة حربية روسية، اذهب وضاجع نفسك!"، وأصبحت صرخة حاشدة للأوكرانيين ومؤيديهم في جميع أنحاء العالم. الأسبوع قارن العبارة بـ "تذكر ألامو" من ثورة تكساس في القرن التاسع عشر.</p></section>
+<section class="part"><p>في مارس 2022، أعلنت الحكومة الأوكرانية أنه سيتم إصدار طابع بريدي يكرم الجنود في جزيرة الأفعى. في تصويت عام، حصل تصميم الفنان الأوكراني بوريس غروه لجندي أوكراني يقف على الشاطئ ويوجه إصبعه إلى سفينة حربية روسية عابرة على أكبر عدد من الأصوات وتم اختياره.</p></section>
+<section class="part"><p>في 13 أبريل 2022، انفجرت واحترقت السفينة الحربية موسكفا التي تم استخدامها في الهجوم والتي قال لها الأوكرانيون "اذهب ومارس الجنس مع نفسك"، وفقًا لأوكرانيا نتيجة إصابتها بصاروخين مضادين للسفن من طراز آر-360 نبتون تم إطلاقهما من البحر في أوديسا أو بالقرب منها. في 14 أبريل، حاول الروس سحب السفينة المتضررة في اتجاه سيفاستوبول لكنها غرقت في النهاية قبل وصولها إلى الميناء.</p></section>
+<section class="part"><p>في عام 2023، تم تسمية أحد الشوارع في منطقة دارنيتسكي في كييف باسم "أبطال جزيرة الأفعى".</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="battle-of-berlin">Battle of Berlin</a></div></div></div>
+
+<div class="rate" data-k="snake-island-campaign" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=45.255,30.2042" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Snake_Island_campaign" target="_blank" rel="noopener">Wikipedia &mdash; Snake Island campaign</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: State Border Guard Service of Ukraine, CC BY 4.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Snake_Island_campaign" target="_blank" rel="noopener">ويكيبيديا &mdash; Snake Island campaign</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: State Border Guard Service of Ukraine, CC BY 4.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>
