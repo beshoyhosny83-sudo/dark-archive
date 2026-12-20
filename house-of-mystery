@@ -1,0 +1,279 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="House of Mystery" data-title-ar="مجلس النواب"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>House of Mystery &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/house-of-mystery"><meta property="og:url" content="https://strange-history.pages.dev/house-of-mystery"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="House of Mystery"><meta property="og:description" content="The House of Mystery began as a horror anthology, featuring tales of the supernatural as well as supernatural-themed mystery stories.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Haunted places" data-ar="الأماكن المسكونة">Haunted places</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Haunted places" data-ar="الأماكن المسكونة">Haunted places</div><h1 data-en="House of Mystery" data-ar="مجلس النواب">House of Mystery</h1>
+<p class="hook" data-en="The House of Mystery is a horror, fantasy, and mystery comics anthology published by DC Comics." data-ar="بيت الغموض هو رعب و خيال و لغز قصص مصورة مصورة نشرتها العاصمة كوميكس.">The House of Mystery is a horror, fantasy, and mystery comics anthology published by DC Comics.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 5/5</span><span>6 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,396 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The House of Mystery is a horror, fantasy, and mystery comics anthology published by DC Comics. It had a companion series, The House of Secrets.</p></section>
+<section class="part"><h2>Genesis</h2></section>
+<section class="part"><p>The House of Mystery began as a horror anthology, featuring tales of the supernatural as well as supernatural-themed mystery stories. Issue #1 was cover dated December 1950-January 1951. With the growing backlash against American horror comics in the mid-1950s, as well as the advent of the Comics Code Authority and its restrictions on horror-themed storylines (banning stories dealing with such supernatural fare as vampires and werewolves), the series was quietly revamped into dealing with science fiction-type monsters and other mystery/suspense-type tales that were permitted by the Comics Code.</p></section>
+<section class="part"><h2>Superheroes</h2></section>
+<section class="part"><p>In the mid-1960s, the series was revamped to include superhero stories. From The House of Mystery #143 (June 1964) to 155 (December 1966), &quot;J&#x27;onn J&#x27;onzz, the Manhunter from Mars&quot; headlined the book, as his back-up feature from Detective Comics was moved to The House of Mystery. This was followed with the introduction of &quot;Dial H for Hero&quot; in issue #156 (January 1966), which took over as headliner until issue #173 (March–April 1968). The Martian Manhunter was again relegated to back-up status during this time.</p></section>
+<section class="part"><h2>Return of horror</h2></section>
+<section class="part"><p>With issue #174, EC Comics veteran Joe Orlando was hired by DC to take over as editor of The House of Mystery. As the Comics Code Authority was now being challenged by both DC and Marvel over content restrictions, the series returned to its overt horror themes. The first issue under Orlando would be a reprint issue of old horror/suspense stories, as the new direction would truly begin with #175 (July–August 1968). The issue would introduce a new figure to the series, Cain, the &quot;able care taker&quot; of the House of Mystery who would introduce nearly all the stories before the series&#x27;s cancellation. Cain would also host the spin-off humor series Plop! and later become a recurring character in Blue Devil and The Sandman.</p></section>
+<section class="part"><p>Artist Bernie Wrightson&#x27;s first professional comic work was the story &quot;The Man Who Murdered Himself&quot; which appeared in issue #179 (March–April 1969).</p></section>
+<section class="part"><p>Under Orlando&#x27;s stewardship, the series won a good deal of recognition in the comics industry, including the &quot;Shazam Award for Best Individual Short Story (Dramatic)&quot; in 1972 for &quot;The Demon Within&quot; in issue #201 by John Albano and Jim Aparo, and the &quot;Shazam Award for Best Humor Story&quot; in 1972 for &quot;The Poster Plague&quot; by Steve Skeates and Sergio Aragonés. Limited Collectors&#x27; Edition #C-23 (Winter 1973) featured reprints of House of Mystery stories. House of Mystery #224 (April–May 1974) to 229 (Feb.–March 1975) were in the 100 Page Super Spectacular format.</p></section>
+<section class="part"><p>The series was in the Dollar Comics format for issues #251 (March–April 1977) to 259 (July–August 1978). House of Mystery featured stories by writers T. Casey Brennan (issues #260, 267, 268 and 274) and Scott Edelman (issues #257, 258, 260, 264, 266, 270, 272, 273). Orlando&#x27;s tenure as editor ended with issue #257 (March–April 1978). Karen Berger became editor of the series with issue #292 (May 1981), her first for DC Comics. Under Berger, the series experimented with long-form storylines in the popular I…Vampire serial created by writer J. M. DeMatteis. &quot;I. Vampire&quot; revolved around the heroic vampire, Andrew Bennett, who sought to defeat his nemesis and former lover Mary Seward, the Queen of Blood. This serial began in issue #290 (March 1981) and would last until issue #319 (August 1983), two issues before the title ended with issue #321 (October 1983).</p></section>
+<section class="part"><p>Since 2006, DC Comics has reprinted stories from the original run: three black and white Showcase Presents volumes have been published, reprinting the series from #174 - 194, #195 - 211 and #212 - 226, respectively. A one-shot reprint in color, Welcome Back to the House of Mystery, featured 10 of the most highly regarded stories as selected by Alisa Kwitney in a Cain wraparound by Neil Gaiman and Sergio Aragonés under the Vertigo Comics imprint. The first issue from 1951 was reissued as a Millennium Edition bearing the Vertigo imprint.</p></section>
+<section class="part"><h2>Elvira&#x27;s House of Mystery</h2></section>
+<section class="part"><p>In 1986–1987, DC comics published a new series, Elvira&#x27;s House of Mystery. It lasted 11 issues, plus a special Christmas issue. The series was a quasi-follow-up of the original series, with famed horror movie hostess Elvira, Mistress of the Dark tasked by the House with finding Cain, though she spent much of her time making fun of him and introducing horror stories similar to the original series. One issue of this series, issue #3, was released without Comics Code Approval and contained significant implied nudity. Editorial comments in later issues stated that the experiment in releasing an unapproved issue was not considered successful.</p></section>
+<section class="part"><h2>2008 series</h2></section>
+<section class="part"><p>DC&#x27;s Vertigo imprint began a new ongoing series in May 2008, written by Lilah Sturges and Bill Willingham. It features at least one different story each issue, told by people trapped in a &quot;purgatory-like house&quot;. The series ended in October 2011 with issue #42. Two annuals were also published.</p></section>
+<section class="part"><h2>The house</h2></section>
+<section class="part"><p>The House of Mystery is north of Louisville, Kentucky, where it was built and abandoned by Colonel Braitwaithe before the American Civil War, and in the Dreaming. Little is known about the House of Mystery in general. Its exterior and interior change periodically, meaning that one never enters the same room twice. The House of Mystery lies in the same graveyard as the House of Secrets, its companion. Cain lives in the House of Mystery, whereas Abel resides in the House of Secrets.</p></section>
+<section class="part"><p>Cain is not the only person to have lived within the House; in addition to boarders, including Mister Mxyzptlk, Elvira, Mistress of the Dark took shelter within the house. Her brief stay in the House of Mystery is notable for two reasons: first, the House of Mystery is established as being the same house throughout its publication history. Three distinct personalities of the house are shown: the original horror House of Mystery, a dark humor &quot;House of Weirdness&quot;-style which harkened back to Cain&#x27;s stint in Plop!, and the current version of the House of Mystery in Kentucky. The second reason is the timing of Elvira&#x27;s stay. She took up residence during the Crisis on Infinite Earths. Elvira, tasked by the House of Mystery to find Cain, took over his role of host for a brief period, while Cain was relegated to being the butt of her jokes during occasional cameos.</p></section>
+<section class="part"><p>The House of Mystery possesses sentience, along with mystic powers. It has possessed someone before and merged with the House of Secrets briefly. It was destroyed in The House of Mystery #321 before being restored during Crisis on Infinite Earths.</p></section>
+<section class="part"><p>Batman entered the house in The Brave and the Bold #93, tripped on a floorboard, and would have been shot had his pursuer&#x27;s gun not jammed. He never actually met Cain, who instead narrates a story about him occurring in Scotland, which climaxes in a castle he describes as &quot;a house of mystery&quot; rather than &quot;the House of Mystery&quot;. Superman teamed with Cain against Mxyzptlk, who was attempting to take over the House, in DC Comics Presents #53.</p></section>
+<section class="part"><p>The House of Mystery appears mainly in various Vertigo titles, especially those tied into Neil Gaiman&#x27;s Sandman; it has appeared briefly in Resurrection Man. Something called the House of Mystery appeared in 52 #18, where it seems to have been used for some time as a base for a team of detectives called the Croatoan Society, which counts both Detective Chimp and Ralph Dibny among its members. It is unclear if the Croatoan&#x27;s House of Mystery is meant to be the same as the original House of Mystery, a post-Infinite Crisis version of the original House of Mystery, or simply a different location with the same name. Cain&#x27;s name appeared on this house&#x27;s mailbox, implying a connection to the original House.</p></section>
+<section class="part"><p>In The New 52&#x27;s rebooted DC continuity (launched in 2011), the House reappeared in the pages of Justice League Dark, being used as a base for the team. The House is shown to currently belong to John Constantine, who claims to have won the key to the House in a poker game against Doctor Occult and Father Time. Constantine takes his time to adjust to the House of Mystery due to the changing rooms and feels that the House has to play tricks on those who enter it.</p></section>
+<section class="part"><h2>Novels</h2></section>
+<section class="part"><p>Two novels were written by Jack Oleck and illustrated by Bernie Wrightson, both published by Warner Books:</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>بيت الغموض هو رعب و خيال و لغز قصص مصورة مصورة نشرتها العاصمة كوميكس. كان لديها سلسلة مرافقة، بيت الأسرار.</p></section>
+<section class="part"><h2>تكوين</h2></section>
+<section class="part"><p>بدأ بيت الغموض كعلم رعب، يعرض قصصاً عن الخارق، بالإضافة إلى قصص غامضة ذات موضوع خارق. القضية رقم 1 كانت مغطية بتاريخ ديسمبر 1950- كانون الثاني 1951. ومع تزايد رد الفعل على الهزلي الأمريكي في منتصف الخمسينات، وكذلك ظهور هيئة مدونة الرسوم الهزلية والقيود المفروضة عليها على القصص التي تحمل موضوع الرعب (قصص محرّمة تتعامل مع رحلات خارقة مثل مصاصي الدماء والمذؤوبين)، أعيد تنظيم السلسلة بهدوء للتعامل مع وحوش الخيال العلمي وغيرها من القصص الغامضة/الراقية التي سمحت بها مدونة الرسوم الهزلية.</p></section>
+<section class="part"><h2>رابعاً -</h2></section>
+<section class="part"><p>في منتصف الستينات، تم تعديل السلسلة لتشمل قصص الأبطال الخارقين. من بيت السحر رقم 143 (حزيران/يونيه 1964) إلى 155 (كانون الأول/ديسمبر 1966)، &quot;J&#x27;onn J&#x27;onzzz، مانهنتر من المريخ&quot; عنوان الكتاب، كما نقل ميزة دعم من المحقق كوميكس إلى بيت الغامض. وأعقب ذلك إدخال &quot;Dial H للهيرو&quot; في العدد رقم 156 (كانون الثاني/يناير 1966)، الذي تولى منصب الرئيس حتى العدد رقم 173 (آذار/مارس - نيسان/أبريل 1968). وقد أُنزلت من جديد إلى حالة الدعم خلال هذا الوقت.</p></section>
+<section class="part"><h2>عودة الرعب</h2></section>
+<section class="part"><p>مع العدد رقم 174، الكوميديّون الكوميديّون المُحاربون (جو أورلاندو) تمّ توظيفهم من قبل العاصمة لتولي منصب محرّر دار المُفَكّر. وبما أن هيئة مدونة الرسوم الهزلية تواجه الآن تحدي العاصمة والمارفل على حد سواء بشأن القيود المفروضة على المحتوى، عادت السلسلة إلى مواضيعها الرعبية العلنية. والمسألة الأولى في إطار أورلاندو هي إعادة طباعة مسألة قصص الرعب/القصص المُعلّقة القديمة، حيث أن الاتجاه الجديد سيبدأ حقاً برقم 175 (تموز/يوليه - آب/أغسطس 1968). القضية ستُدخل رقم جديد في السلسلة، (كاين)، &quot;مُعتنى العناية الواجبة&quot; في مجلس السحر الذي سيقدم تقريباً كل القصص قبل إلغاء السلسلة. ( ٢ كورنثوس ٤: ١ ) كما ان ( كين ) سيستضيف سلسلة الفكاهة التي تُدعى عرضيا! و لاحقاً أصبح شخصية متكررة في &quot;بلو ديفل&quot; و &quot;الساندمان&quot;.</p></section>
+<section class="part"><p>أول عمل مصور فني لـ (بيرني رايتسون) كان قصة &quot;الرجل الذي قتل نفسه&quot; والتي ظهرت في العدد رقم 179 (آذار/مارس - أبريل 1969).</p></section>
+<section class="part"><p>تحت إشراف أورلاندو، حصلت السلسلة على قدر كبير من الاعتراف في صناعة الرسوم الهزلية، بما في ذلك &quot;جائزة شازام لأفضل قصة قصيرة فردية (الدراما)&quot; في 1972 لـ &quot;الشيطان الداخلي&quot; في العدد رقم 201 من قبل جون ألبانو وجيم أبارو، و&quot;جائزة شازام لأفضل قصة الحنان&quot; في 1972 لـ &quot;البضائع بوستر&quot; من قبل ستيف سكييتس وسيرجيو أراغونيس. وقد تضمنت الطبعة المحدودة من مجلة جامعي الكتب (LImed Clearers) العدد رقم C-23 (Winter 1973) إعادة طبع قصص مجلس الغامضين. دار السحر رقم 224 (نيسان/أبريل - أيار/مايو 1974) إلى 229 (في فبراير - مارس 1975) كانت في شكل 100 صفحة الفائقة.</p></section>
+<section class="part"><p>كانت السلسلة في شكل الرسوم الكوميدية للدول للأعداد من رقم 251 (آذار/مارس - نيسان/أبريل 1977) إلى 259 (تموز/يوليه - آب/أغسطس 1978). كتب الكتاب ت. (الأعداد: 270 و267 و268 و274)، وسكوت إدلمان (الأعداد: 257 و258 و260 و264 و266 و272 و273). انتهت فترة عمل أورلاندو كمحرر مع العدد 257 (آذار/مارس - نيسان/أبريل 1978). أصبحت كارين بيرغر محررة في السلسلة مع العدد رقم 292 (أيار/مايو 1981)، أول من حصل على الكوميديا في العاصمة. تحت برجر، تمت تجربة السلسلة مع قصص طويلة في سلسلة شعبية. م. م. دي ماتاس. &quot;ل. مصاص دماء يدور حول مصاص الدماء البطل، (أندرو بينيت) الذي سعى لهزيمة عدوه وحبيبته السابقة (ماري سيوارد) ملكة الدم بدأ هذا المسلسل في العدد رقم 290 (آذار/مارس 1981) واستمر حتى العدد رقم 319 (آب/أغسطس 1983)، وهما مسألتان معروضتان على العنوان انتهى العدد رقم 321 (تشرين الأول/أكتوبر 1983).</p></section>
+<section class="part"><p>ومنذ عام 2006، أعادت شركة العاصمة كوميكس طبع قصص من النسخة الأصلية: فقد نشرت ثلاثة مجلدات سوداء وبيضاء لعرض العروض، وأعادت طبع السلسلة من الأعداد 174-194 و195-211 و212-226 على التوالي. إعادة طباعة من طلقة واحدة في اللون، مرحبا بكم مرة أخرى في بيت الغموض، ظهرت 10 من أكثر القصص شهرة كما اختارتها أليسا Kwitney في Atcain traworn من قبل نيل غايمان و سيرجيو Aragones تحت طبعة الرسومات المصورة. وقد أعيد إصدار العدد الأول من عام 1951 كطبعة ألفية تحمل طبعة الدوار.</p></section>
+<section class="part"><h2>بيت الفيرا من الميستري</h2></section>
+<section class="part"><p>في الفترة 1986-1991، نشرت شركة العاصمة القصص المصورة سلسلة جديدة، هي بيت الغموض في إلفيرا. لقد استغرق 11 قضية بالإضافة إلى قضية خاصة لعيد الميلاد كانت السلسلة شبه متابعة للسلسلة الأصلية، مع مضيفة أفلام الرعب الشهيرة إلفيرا، سيدة الظلام التي كلفها البيت بإيجاد كين، على الرغم من أنها قضت الكثير من وقتها تسخر منه وتقدم قصص الرعب مماثلة للسلسلة الأصلية. وقد أُصدرت إحدى هذه السلسلة، وهي العدد رقم 3، دون الموافقة على مدونة الرسوم الهزلية، وتضمنت قدراً كبيراً من التعري الضمني. وذكرت تعليقات تحريرية في مسائل لاحقة أن تجربة إصدار مسألة غير موافق عليها لم تعتبر ناجحة.</p></section>
+<section class="part"><h2>أولاً - مقدمة</h2></section>
+<section class="part"><p>بدأ طبعة العاصمة في دياريتو سلسلة جديدة جارية في مايو 2008، كتبها Llavah Sturgs وبيل Willingham. إنها تعرض قصة واحدة مختلفة على الأقل كل قضية، ترويها الناس المحاصرين في &quot;منزل شبيه بالتنقيح&quot;. انتهت السلسلة في أكتوبر 2011 مع العدد رقم 42. كما تم نشر تقريرين سنويين.</p></section>
+<section class="part"><h2>المنزل</h2></section>
+<section class="part"><p>بيت المُفَصَّل هو شمال لويسفيل، كنتاكي، حيث تم بناؤه و هجره من قبل العقيد برايتوايت قبل الحرب الأهلية الأمريكية، وفي الحلم. معروف قليلاً عن بيت السحر بشكل عام و خارجها و الداخل يتغير دورياً بمعنى أن هذا الشخص لا يدخل الغرفة نفسها مرتين بيت المُفَكّر يقع في نفس المقبرة مثل بيت الأسرار، رفيقه. يعيش قايين في بيت الغموض، بينما يقيم آبيل في بيت الأسرار.</p></section>
+<section class="part"><p>ليس قايين الشخص الوحيد الذي عاش في البيت ، بالاضافة الى المبيت ، بما في ذلك السيد مكسيزپتلك ، احتجّت إلڤيرا ، سيدة الظلام ، داخل البيت. وبقاءها لفترة قصيرة في مجلس الغموض ملحوظ لسببين: أولا، إن مجلس الأساطير قد أنشئ بوصفه البيت نفسه طوال تاريخ نشره. تظهر ثلاث شخصيات متميزة من المنزل: الرعب الأصلي بيت الغموض، و الدعابة المظلمة &quot;منزل غريب&quot; أسلوب الذي عاد إلى كين في بلوب! والنسخة الحالية من بيت الغموض في كنتاكي. السبب الثاني هو توقيت إقامة إلفيرا لقد سكنت خلال الأزمة على الأرض الغير منتهية وَكَانَتْ مَعَهُمْ مِنْ مَسْؤُولِيَّةِ ٱلْمَسِيحِيِّينَ ٱلْمُسْتَقْبَلِينَ ، وَأَنْتَهَأَتْ مَعَهُمْ لِيَهْوَهَ بِٱلْمَسِيحِيِّينَ.</p></section>
+<section class="part"><p>بيت الغموض يمتلك وراثة مع قوى صوفية لقد إمتلكت شخصاً من قبل واندمجت مع دار الأسرار لفترة وجيزة تم تدميرها في بيت الغموض رقم 321 قبل أن يتم إعادتها خلال الأزمة على الأرض اللانهائية.</p></section>
+<section class="part"><p>دخل (باتمان) المنزل في (ذا براف) و (بولد رقم 93) تعثر على أرضية وكان من الممكن أن يُطلق عليه النار لو لم يُعلق سلاح مُطارده لم يقابل (كاين) في الواقع، الذي بدلاً من ذلك يروي قصة عنه تحدث في اسكتلندا، والتي تُوجِد ذروة في قلعة يصفها بأنه &quot;بيت الغموض&quot; بدلاً من &quot;بيت الغموض&quot;. فريق سوبرمان مع كين ضد مكسيزبتلك، الذي كان يحاول الاستيلاء على المنزل، في كوميدس كوميدس كوميديات رقم 53.</p></section>
+<section class="part"><p>يظهر بيت الغموض بشكل رئيسي في عناوين مختلفة للدوار، خاصة تلك المرتبطة في رمل نيل غايمان؛ ظهر لفترة وجيزة في رجل القيامة. شيء ما يدعى بيت الغموض ظهر في 52 #18، حيث يبدو أنه استخدم لبعض الوقت كقاعدة لفريق من المحققين يسمى المجتمع الكروتواني، من غير الواضح ما إذا كان بيت كروتون من الغموض يقصد به أن يكون مثل بيت الغموض الأصلي، نسخة أزمة ما بعد اللانهائية من بيت الغموض الأصلي، أو ببساطة موقع مختلف مع نفس الاسم. اسم (كاين) ظهر على صندوق بريد هذا المنزل، مما يدل على وجود صلة ببيت (كوين) الأصلي.</p></section>
+<section class="part"><p>في نيو 52 إعادة تشغيل دي سي استمرارية (أُطلق في 2011)، ظهر البيت مرة أخرى في صفحات عصبة العدالة الظلام، البيت من الواضح أنه ينتمي حالياً إلى جون قسطنطين، الذي يدعي أنه فاز بمفتاح البيت في لعبة بوكر ضد الدكتور أوكلوريا و وقت الأب. يأخذ قسطنطين وقته للتكيف مع بيت الغموض بسبب تغيير الغرف ويشعر أن على البيت أن يلعب الحيل على من يدخلونه.</p></section>
+<section class="part"><h2>المناو</h2></section>
+<section class="part"><p>كتب جاك أوليك روايتين وصورها بيرني رايتسون، وكلاهما نشر بواسطة وارنر بوكز:</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="the-ghost-club">The Ghost Club</a></div></div></div>
+
+<div class="rate" data-k="house-of-mystery" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/House_of_Mystery" target="_blank" rel="noopener">Wikipedia &mdash; House of Mystery</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/House_of_Mystery" target="_blank" rel="noopener">ويكيبيديا &mdash; House of Mystery</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

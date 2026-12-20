@@ -1,0 +1,335 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Duende" data-title-ar="Duende"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Duende &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/duende"><meta property="og:url" content="https://strange-history.pages.dev/duende"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Duende"><meta property="og:description" content="However, if the man is unfaithful, she will disappear forever with all her treasures, and the man shall remain destitute for the rest of his life.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/a/a6/Goya_-_Caprichos_%2849%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Folklore" data-ar="الفولكلور">Folklore</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Goya_-_Caprichos_%2849%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Folklore" data-ar="الفولكلور">Folklore</div><h1 data-en="Duende" data-ar="Duende">Duende</h1>
+<p class="hook" data-en="The Duende is a humanoid figure of folklore, with variations from Iberian, Ibero American, and Latin American cultures, comparable to dwarves, gnomes, or leprechauns." data-ar="">The Duende is a humanoid figure of folklore, with variations from Iberian, Ibero American, and Latin American cultures, comparable to dwarves, gnomes, or leprechauns.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 3/5</span><span>8 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,913 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Duende_model.jpg/250px-Duende_model.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Model of a duende - René Mayorga, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Duende_model.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>The Duende is a humanoid figure of folklore, with variations from Iberian, Ibero American, and Latin American cultures, comparable to dwarves, gnomes, or leprechauns.</p></section>
+<section class="part"><h2>Etymology</h2></section>
+<section class="part"><p>In Castilian, duende originated as a contraction of the phrase dueñ(o) de casa, effectively &quot;master of the house&quot;, or alternatively, derived from some similar mythical being of the Visigoth or Swabian culture given its comparable looks with the &quot;Tomte&quot; of the Swedish language conceptualized as a mischievous spirit inhabiting a dwelling.</p></section>
+<section class="part"><h2>Spain</h2></section>
+<section class="part"><p>Spanish folklore is rich in tales and legends about various types of duendes: Anjanas, Busgosos, Diaños, Enanos, Elfos, Hadas, Nomos, Nuberus, Tentirujus, Trasgos/Trasgus, Trastolillus, Trentis, Tronantes, Ventolines and others. In some regions of Spain, duendes may have other names like Trasnos in Galicia, Follets in Catalonia, Iratxoak in the Basque Country and Navarra, Trasgus in Asturias, Menutos or Mendos in Valle de Hecho and in other parts of Alto Aragón, Mengues (South of Spain).</p></section>
+<section class="part"><h2>Anjanas</h2></section>
+<section class="part"><p>Anjanas in Cantabria, Xanas in Asturias, and Janas in Castille and Leon are duendes similar to the nymphs of Ancient Greece. They are described as extremely beautiful beings with long flowing hair that they comb daily for long hours. Anjanas clothe themselves with dresses made up of stars or stardust and wear fabulous pearls. They are known to wear floral crowns and walk with floral staffs. Depending on the region, anjanas may be usually small in size—not much larger than a flower—but may change their size to be as large as mortal humans or even taller. In other regions, anjanas are as tall as humans.</p></section>
+<section class="part"><p>Anjanas are said to live in fountains, springs, rivers, ponds, lakes and caves and come out only at night when humans are sleeping. Their homes are said to hold bountiful treasures that they protect and may use to help those that truly need them. Anjanas are never malignant but always benign. They help humans and creatures running away from nasty ogre-like beings called ojancanus. They bless the waters, the trees, the farms and herds.</p></section>
+<section class="part"><p>It is said that a man that finds an anjana brushing her hair can marry her and take possession of all her bountiful treasures. However, if the man is unfaithful, she will disappear forever with all her treasures, and the man shall remain destitute for the rest of his life.</p></section>
+<section class="part"><p>In Galicia and Portugal, a similar mythological being to the Anjanas or Xanas is called a Moura.</p></section>
+<section class="part"><h2>Apabardexu</h2></section>
+<section class="part"><p>In the Lakes of Somiedo, locals say there lives a kind of mountain duende. In Asturleonese, apabardexu may translate to duende of the mountain or of the lake.</p></section>
+<section class="part"><h2>Busgosos</h2></section>
+<section class="part"><p>Busgosos, also known as musgosos, are tall bearded duendes dressed in moss and leaves. They play sad songs on their flutes to help guide shepherds through forests. They are compassionate and hardworking. They will repair the barns and homes of humans that have collapsed due to the weather.</p></section>
+<section class="part"><h2>Diaños</h2></section>
+<section class="part"><p>Diaños are mischievous duendes that adopt the figure of horses, cows, rams or any other domestic animal, even a human baby. They are active during the night, scaring those who walk at odd hours, and disorient peasants searching for their lost cattle. They annoy millers who mill in the moonlight and mock waiters who return late from parties. Among their most common antics is turning into a white donkey and offering themselves as a mount to passerby; once mounted, they grow and grow incessantly. Similarly, they become a horse and after a hellish gallop return the rider to the same place from which it started. As cold and wet goats, they mock a benefactor that brings them home to dry and warm up close to a fire. As a black dog, they chase a person on foot. As toads, they run faster than horses. They love to turn into babies that play naked in the snow. They may also be the cause of endless noises, mysterious lights and other disturbing phenomena that frighten those who walk at night.</p></section>
+<section class="part"><h2>Enanos</h2></section>
+<section class="part"><p>Enanos (dwarfs in English) are diminutive beings that toil night and day in the forests, guard the immense riches that the subterranean world hides, and, mockingly, tempt the greed of peasants by offering him gold combs, bags full of silver, which later become piles of withered fern leaves and white pebbles. Some enanos, like the Duende de los Extravios, help good people find their lost possessions.</p></section>
+<section class="part"><h2>Elf</h2></section>
+<section class="part"><p>Elfos (elves in English) are probably not pre-Roman mythological beings of the Iberian Peninsula but instead were brought in by Germanic tribes (Vandals, Suevi and Visigoths) that settled into Spain during Roman period and after the fall of Rome. The oldest mention of Elfos are in the famous Cantar de Mio Cid, a medieval tale of a Castilian knight named Rodrigo Diaz de Vivar, known best as El Cid. Elfos have very similar characteristics of Anjanas and were most likely readily taken up by locals as such.</p></section>
+<section class="part"><h2>Hadas</h2></section>
+<section class="part"><p>Hadas (fades in Catalan, fadas in Galician-Portuguese) are the Hispanicized Roman fatas (feminine plural of fatum). The fatum in Roman times were personifications of destiny. Hadas used interchangeably with the Anjanas or used as a general word to describe all sorts of mythological beings, not only duendes but also ogres, sirenas (mermaids) and others, similar to how English speakers use the word fairy.</p></section>
+<section class="part"><h2>Nuberos</h2></section>
+<section class="part"><p>Nuberos may be good or malignant duendes in the form of clouds said to have the ability to make it rain, hail, and snow. The bells of villages and towns can conjure nuberos with the sad song of the tente-nu.</p></section>
+<section class="part"><h2>Tentirujus</h2></section>
+<section class="part"><p>Tentirujus are small malignant duendes that dress in red and turn obedient and good children (particularly girls) into bad and disobedient ones. They do so using the secret powers of the mandrake, a magical plant with roots in the form of humans.</p></section>
+<section class="part"><h2>Trasgos</h2></section>
+<section class="part"><p>Trasgos are among the infamous duendes known for their mischievousness. They tend to enter people&#x27;s homes through chimneys and live within hidden spaces. Trasgos move things around or steal things from the homes they inhabit. They also climb up trees and throw pebbles, seeds, and branches at people. They are known to also turn good boys into mischievous ones. In other instances, boys who are improperly raised may even become trasgos themselves.</p></section>
+<section class="part"><h2>Trastolillos</h2></section>
+<section class="part"><p>Trastolillos are small duendes that live in the dwellings of man. They make wheat flour in troughs bloom back into wheat forcing farmers to remill them into flour. They love to drink milk and will drink all the stores of milk. They also open windows during windy storms and cause stews to overcook and burn. They will apologize for the damage they have done but cannot help themselves and will do it again.</p></section>
+<section class="part"><h2>Trentis</h2></section>
+<section class="part"><p>Trentis are small duende being either made up of or clothed in leaves, moss, roots and twigs. They are said to live in thick hedges and love playing pranks on people. They are known to pull down the skirts of women and pinch them in their buttocks.</p></section>
+<section class="part"><h2>Tronantes</h2></section>
+<section class="part"><p>Tronantes translates to &quot;thunderers.&quot; These duendes have the ability to make thunder and lightning.</p></section>
+<section class="part"><h2>Ventolines</h2></section>
+<section class="part"><p>Ventolines are benevolent fairy-like creatures. They are described as having large green wings living near the sea, where they help the elderly, fishermen row their boats.</p></section>
+<section class="part"><h2>Castilian duendes</h2></section>
+<section class="part"><p>It is possible to distinguish between the Spanish and the Castilian duendes. Castilian duendes usually take the form of Martinicos, diaños, trasgos, gnomes, enchanted women, fairies, and elves. The Martinicians, bogged down with the bestiones of the Middle Ages and engraved in some of Goya&#x27;s Caprichos, are big-headed dwarfs (represented as big heads in popular festivals) with big hands and are usually disguised with a Franciscan habit. They make noises in cupboards, move and lose objects, and play cruel jokes. The gnomes inhabit the cavities of the earth.</p></section>
+<section class="part"><p>The first mention of an elf in Spanish literature is made in the Cantar de Mio Cid, when it speaks of the &quot;Elfa pipes&quot;, that is, Elfa&#x27;s cave. The first to deal extensively with goblins was the demonologist Fray Antonio de Fuentelapeña in The Elucidated Entity: Unique New Discourse That Shows That There Are Invisible Irrational Animals In Nature (1676). It was said that all the goblins disappeared with the bull of the Holy Crusade. Later, in the eighteenth century, the pre-enlightened Benedictine Father Benito Jerónimo Feijoo engaged in an all-out fight against these superstitions in his Universal Critical Theater.</p></section>
+<section class="part"><p>On the other hand, in the flamenco cultural context, the inexplicable and mysterious character that this art and its interpreters acquire on certain occasions is called duende, a mysterious power that everyone feels and no philosopher explains.</p></section>
+<section class="part"><h2>Portugal</h2></section>
+<section class="part"><p>Duende also appear in Portuguese folklore, described as beings of small stature wearing big hats, whistling a mystical song, often walking in the forest. Variously rendered in English as &quot;goblins&quot;, &quot;pixies&quot;, &quot;brownies&quot;, &quot;elves&quot;, or &quot;leprechauns&quot;, the duende use their talents to lure young children to the forest, who lose their way home.</p></section>
+<section class="part"><h2>Belize</h2></section>
+<section class="part"><p>In some Latin American cultures, duendes are believed to lure children into the forest. In the folklore of the Central American country of Belize, particularly amongst the country&#x27;s African/Island Carib-descended Creole and Garifuna populations, duendes are thought of as forest spirits called &quot;Tata Duende&quot; who lack thumbs. The Yucatec Maya of Belize and Southeast Mexico have duendes such as Alux and Nukux Tat which are seen as guardian spirits of the forest.</p></section>
+<section class="part"><h2>Mexico</h2></section>
+<section class="part"><p>In the Hispanic folklore of Mexico and the American Southwest, duendes are known as gnome-like creatures who live inside the walls of homes, especially in the bedroom walls of young children. They attempt to clip the toenails of unkempt children, often leading to the mistaken removal of entire toes. Belief in duendes still exists among the Mixtecs and Zapotecs of Oaxaca and it is said that they are most commonly found in the mossy cloud forests of the state&#x27;s mountain ranges.</p></section>
+<section class="part"><h2>Peru</h2></section>
+<section class="part"><p>In the Andean region of Peru, early colonial accounts recorded local beliefs in forest spirits that Spanish chroniclers equated with duendes or succubi. These beings, called waraqlla, were believed to inhabit sacred alder trees regarded as wak&#x27;a. According to Father Antonio de la Calancha, there was a sacred alder grove inhabited by waraqlla close to Tauca, where the spirits were said to manifest through voices and were venerated with great fervor. The people of Tauca were described as deeply devoted to these beings, whom missionaries interpreted as sensual female entities, and priestesses were consecrated to the service of the forest wak&#x27;a. The name waraqlla, from Quechua, derives from waraq (&quot;dawn&quot;) and the suffix -lla (denoting immediacy), meaning &quot;early dawn&quot; and interpreted as &quot;spirit of the early light.&quot;</p></section>
+<section class="part"><h2>Philippines and Mariana Islands</h2></section>
+<section class="part"><p>Filipino people have folklore telling of the duwende, which often dwell in rocks and caves, old trees, unvisited and dark parts of houses, or in anthills and termite mounds. Those that live in the last two are termed nunò sa punsó (Tagalog for &quot;old man of the mound&quot;). They are either categorized as good or evil depending on their color (white or black, respectively), and are often said to play with children (who are more capable than adults of seeing them). Offending a nunò sa punsó is taboo; people who step on them are believed to be cursed by the angered duwende within.</p></section>
+<section class="part"><p>The Chamorro people of the Marianas Islands tell tales of the taotaomo&#x27;na, duendes and other spirits. A duende, according to the Chamorro-English Dictionary by Donald Topping, Pedro Ogo and Bernadita Dungca, is a goblin, elf, ghost, or spook in the form of a dwarf, a mischievous spirit which hides or takes small children. Some believe the Duende to be helpful or shy creatures, while others believe them to be mischievous and eat misbehaving children.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Duende_model.jpg/250px-Duende_model.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Model of a duende - René Mayorga, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Duende_model.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>الدويندي هو شخصية فولكلورية شبيهة بالبشر، مع وجود اختلافات في الثقافات الأيبيرية والأيبيرية الأمريكية وأمريكا اللاتينية، ويمكن مقارنتها بالأقزام أو التماثيل أو الجُناة.</p></section>
+<section class="part"><h2>أصل الكلمة</h2></section>
+<section class="part"><p>في القشتالية، نشأت كلمة Duende كاختصار لعبارة Dueñ(o) de casa، والتي تعني فعليًا "سيد المنزل"، أو بدلاً من ذلك، مشتقة من بعض الكائنات الأسطورية المماثلة لثقافة القوط الغربيين أو ثقافة Swabian نظرًا لمظهرها المشابه لكلمة "Tomte" في اللغة السويدية والتي يُنظر إليها على أنها روح مؤذية تسكن مسكنًا.</p></section>
+<section class="part"><h2>اسبانيا</h2></section>
+<section class="part"><p>الفولكلور الإسباني غني بالحكايات والأساطير حول أنواع مختلفة من الدويندي: أنجاناس، بوسجوسوس، ديانيوس، إينانوس، إلفوس، هاداس، نوموس، نوبيروس، تنتيروجوس، تراسغوس/تراسغوس، تراستوليلوس، ترينتيس، ترونانتس، فينتولينس وغيرها. في بعض مناطق إسبانيا، قد يكون لدوينديس أسماء أخرى مثل تراسنوس في غاليسيا، وفوليتس في كاتالونيا، وإيراتكسواك في بلاد الباسك ونافارا، وتراسغوس في أستورياس، ومينوتو أو ميندوس في فالي دي هيتشو وفي أجزاء أخرى من ألتو أراغون، ومينجيس (جنوب إسبانيا).</p></section>
+<section class="part"><h2>أنجاناس</h2></section>
+<section class="part"><p>Anjanas في كانتابريا، وXanas في أستورياس، وJanas في قشتالة وليون هي دويندس مشابهة لحوريات اليونان القديمة. يتم وصفهم بأنهم كائنات جميلة للغاية ذات شعر طويل متدفق يقومون بتمشيطه يوميًا لساعات طويلة. يرتدي أنجاناس فساتين مصنوعة من النجوم أو غبار النجوم ويرتدون لآلئ رائعة. ومن المعروف أنهم يرتدون تيجان الأزهار ويمشون مع طواقم الأزهار. اعتمادًا على المنطقة، قد تكون أنجانا عادةً صغيرة الحجم - ليست أكبر بكثير من الزهرة - ولكن قد يتغير حجمها لتصبح كبيرة مثل البشر أو حتى أطول. في مناطق أخرى، أنجانا يكون طولها مثل البشر.</p></section>
+<section class="part"><p>يقال إن الأنجانا تعيش في النوافير والينابيع والأنهار والبرك والبحيرات والكهوف ولا تخرج إلا في الليل عندما يكون البشر نائمين. يقال إن منازلهم تحتوي على كنوز وافرة يحمونها ويمكن استخدامها لمساعدة من يحتاجون إليها حقًا. أنجانا ليست خبيثة أبدًا ولكنها حميدة دائمًا. إنها تساعد البشر والمخلوقات على الهروب من كائنات شريرة تشبه الغول تسمى أوجانكانوس. يباركون المياه والأشجار والمزارع والماشية.</p></section>
+<section class="part"><p>يقال أن الرجل الذي يجد أنجانا تمشط شعرها يمكنه أن يتزوجها ويستحوذ على كل كنوزها الوفيرة. أما إذا كان الرجل غير مخلص، فسوف تختفي إلى الأبد مع كل كنوزها، ويبقى الرجل معدما لبقية حياته.</p></section>
+<section class="part"><p>في غاليسيا والبرتغال، يُطلق على كائن أسطوري مشابه للأنجانا أو زاناس اسم مورا.</p></section>
+<section class="part"><h2>أبابارديكسو</h2></section>
+<section class="part"><p>في بحيرات سومييدو، يقول السكان المحليون إنه يعيش هناك نوع من الدويندي الجبلي. في اللغة الأسترليونية، يمكن ترجمة apabardexu إلى دويندي الجبل أو البحيرة.</p></section>
+<section class="part"><h2>بوسجوسوس</h2></section>
+<section class="part"><p>Busgosos، المعروف أيضًا باسم musgosos، عبارة عن ثنائيات ملتحية طويلة ترتدي الطحالب وأوراق الشجر. يعزفون أغاني حزينة على مزاميرهم للمساعدة في توجيه الرعاة عبر الغابات. إنهم متعاطفون ويعملون بجد. سيقومون بإصلاح حظائر ومنازل البشر التي انهارت بسبب الطقس.</p></section>
+<section class="part"><h2>ديانيوس</h2></section>
+<section class="part"><p>Diaños عبارة عن ثنائيات مؤذية تتبنى شكل الخيول أو الأبقار أو الكباش أو أي حيوان منزلي آخر، حتى طفل بشري. إنهم ينشطون أثناء الليل، مما يخيف أولئك الذين يسيرون في ساعات غريبة، ويربكون الفلاحين الذين يبحثون عن ماشيتهم المفقودة. إنهم يزعجون المطاحن الذين يقومون بالطحن في ضوء القمر ويسخرون من النوادل الذين يعودون متأخرين من الحفلات. ومن بين تصرفاتهم الغريبة الأكثر شيوعًا التحول إلى حمار أبيض وتقديم أنفسهم كجبل للمارة. بمجرد تركيبها، فإنها تنمو وتنمو باستمرار. وبالمثل، يصبحون حصانًا وبعد عدو جهنمي يعيد الفارس إلى نفس المكان الذي بدأ منه. مثل الماعز الباردة والرطبة، فإنهم يسخرون من المتبرع الذي يعيدهم إلى المنزل للتجفيف والتدفئة بالقرب من النار. ككلب أسود، يطاردون شخصًا سيرًا على الأقدام. مثل الضفادع، فإنها تجري بشكل أسرع من الخيول. إنهم يحبون أن يتحولوا إلى أطفال يلعبون عراة في الثلج. وقد تكون أيضًا سببًا للضوضاء التي لا نهاية لها والأضواء الغامضة وغيرها من الظواهر المزعجة التي تخيف من يسير ليلاً.</p></section>
+<section class="part"><h2>اينانوس</h2></section>
+<section class="part"><p>Enanos (الأقزام باللغة الإنجليزية) هم كائنات صغيرة يكدحون ليلًا ونهارًا في الغابات، ويحرسون الثروات الهائلة التي يخفيها العالم الجوفي، ويغري جشع الفلاحين بشكل ساخر من خلال تقديم أمشاط ذهبية وأكياس مليئة بالفضة، والتي تصبح فيما بعد أكوامًا من أوراق السرخس الذابلة والحصى البيضاء. بعض enanos، مثل Duende de los Extravios، تساعد الأشخاص الطيبين في العثور على ممتلكاتهم المفقودة.</p></section>
+<section class="part"><h2>قزم</h2></section>
+<section class="part"><p>ربما لا تكون Elfos (الجان باللغة الإنجليزية) كائنات أسطورية ما قبل الرومان في شبه الجزيرة الأيبيرية، ولكن بدلاً من ذلك تم جلبها من قبل القبائل الجرمانية (الوندال والسويفي والقوط الغربيين) التي استقرت في إسبانيا خلال الفترة الرومانية وبعد سقوط روما. أقدم ذكر لإلفوس موجود في Cantar de Mio Cid الشهير، وهي حكاية من القرون الوسطى لفارس قشتالي يُدعى Rodrigo Diaz de Vivar، المعروف باسم El Cid. تتمتع Elfos بخصائص مشابهة جدًا لـ Anjanas ومن المرجح أن يتم تناولها بسهولة من قبل السكان المحليين على هذا النحو.</p></section>
+<section class="part"><h2>هداس</h2></section>
+<section class="part"><p>Hadas (يتلاشى في الكاتالونية، fadas في الجاليكية-البرتغالية) هي فاتاس رومانية من أصل اسباني (جمع مؤنث من Fatum). كان الفاطم في العصر الروماني تجسيدًا للمصير. تستخدم Hadas بالتبادل مع Anjanas أو تستخدم ككلمة عامة لوصف جميع أنواع الكائنات الأسطورية، ليس فقط duendes ولكن أيضًا الغيلان، وحوريات البحر (حوريات البحر) وغيرها، على غرار الطريقة التي يستخدم بها المتحدثون باللغة الإنجليزية كلمة fairy.</p></section>
+<section class="part"><h2>نوبيروس</h2></section>
+<section class="part"><p>قد يكون النوبيروس ثنائيات جيدة أو خبيثة على شكل سحب يُقال إن لديها القدرة على جعل المطر والبرد والثلوج. يمكن لأجراس القرى والبلدات أن تستحضر نوبيروس بأغنية خيمة نو الحزينة.</p></section>
+<section class="part"><h2>تنتيروجوس</h2></section>
+<section class="part"><p>Tentirujus عبارة عن دوينات خبيثة صغيرة ترتدي اللون الأحمر وتحول الأطفال المطيعين والصالحين (خاصة الفتيات) إلى أطفال سيئين وعصيان. يفعلون ذلك باستخدام القوى السرية لنبات الماندريك، وهو نبات سحري له جذور على شكل بشر.</p></section>
+<section class="part"><h2>تراسغوس</h2></section>
+<section class="part"><p>Trasgos هم من بين الدوينديين سيئي السمعة والمعروفين بإيذائهم. إنهم يميلون إلى دخول منازل الناس من خلال المداخن والعيش في أماكن مخفية. يقوم Trasgos بنقل الأشياء أو سرقة الأشياء من المنازل التي يسكنونها. كما أنهم يتسلقون الأشجار ويرمون الحصى والبذور والفروع على الناس. ومن المعروف أيضًا أنهم يحولون الأولاد الطيبين إلى أولاد مؤذيين. وفي حالات أخرى، قد يصبح الأولاد الذين نشأوا بشكل غير لائق هم أنفسهم تروسغوس.</p></section>
+<section class="part"><h2>تراستوليلوس</h2></section>
+<section class="part"><p>التراستوليلوس هي حيوانات صغيرة تعيش في مساكن الإنسان. إنهم يصنعون دقيق القمح في أحواض يزدهر مرة أخرى في القمح مما يجبر المزارعين على إعادة طحنه إلى دقيق. إنهم يحبون شرب الحليب وسوف يشربون كل مخزون الحليب. كما أنها تفتح النوافذ أثناء العواصف العاصفة وتتسبب في الإفراط في طهي اليخنة وحرقها. سوف يعتذرون عن الضرر الذي أحدثوه ولكنهم لا يستطيعون مساعدة أنفسهم وسيفعلون ذلك مرة أخرى.</p></section>
+<section class="part"><h2>ترينتيس</h2></section>
+<section class="part"><p>Trentis عبارة عن دويندي صغير يتكون من أوراق الشجر والطحالب والجذور والأغصان أو يلبسها. ويقال إنهم يعيشون في سياج كثيف ويحبون لعب المقالب على الناس. ومن المعروف أنهم يسحبون تنانير النساء إلى الأسفل ويضغطونها على الأرداف.</p></section>
+<section class="part"><h2>ترونانتيس</h2></section>
+<section class="part"><p>يُترجم ترونانتيس إلى "الرعد". هؤلاء الثنائيون لديهم القدرة على إحداث الرعد والبرق.</p></section>
+<section class="part"><h2>فينتولين</h2></section>
+<section class="part"><p>Ventolines هي مخلوقات خيرة تشبه الجنيات. ويوصفون بأنهم يمتلكون أجنحة خضراء كبيرة ويعيشون بالقرب من البحر، حيث يساعدون كبار السن، والصيادين في التجديف بقواربهم.</p></section>
+<section class="part"><h2>دوينديس القشتالية</h2></section>
+<section class="part"><p>من الممكن التمييز بين الدوينديس الإسبانية والقشتالية. عادة ما تأخذ الدويندي القشتالية شكل مارتينيكوس، وديانوس، وتراسغوس، والتماثيل، والنساء المسحورات، والجنيات، والجان. المارتينيون، المتورطون في مستنقع العصور الوسطى والمحفورين في بعض نزوات غويا، هم أقزام ذوو رؤوس كبيرة (يتم تمثيلهم كرؤوس كبيرة في المهرجانات الشعبية) بأيدي كبيرة وعادةً ما يكونون متنكرين بالعادات الفرنسيسكانية. إنهم يصدرون أصواتًا في الخزائن، ويحركون الأشياء ويفقدونها، ويلعبون النكات القاسية. التماثيل تسكن تجاويف الأرض.</p></section>
+<section class="part"><p>تم ذكر القزم لأول مرة في الأدب الإسباني في Cantar de Mio Cid، عندما تحدث عن "أنابيب Elfa"، أي كهف Elfa. كان أول من تعامل على نطاق واسع مع العفاريت هو عالم الشياطين فراي أنطونيو دي فوينتيلابينا في كتابه الكيان الموضح: خطاب جديد فريد يوضح أن هناك حيوانات غير عقلانية غير مرئية في الطبيعة (1676). وقيل أن كل العفاريت اختفوا مع ثور الحملة الصليبية المقدسة. وفي وقت لاحق، في القرن الثامن عشر، انخرط الأب البنديكتي المتنور بينيتو جيرونيمو فيجو في معركة شاملة ضد هذه الخرافات في مسرحه النقدي العالمي.</p></section>
+<section class="part"><p>من ناحية أخرى، في السياق الثقافي الفلامنكو، فإن الشخصية الغامضة وغير القابلة للتفسير التي يكتسبها هذا الفن ومترجموه في مناسبات معينة تسمى دويندي، وهي قوة غامضة يشعر بها الجميع ولا يشرحها أي فيلسوف.</p></section>
+<section class="part"><h2>البرتغال</h2></section>
+<section class="part"><p>تظهر Duende أيضًا في الفولكلور البرتغالي، حيث توصف بأنها كائنات صغيرة القامة ترتدي قبعات كبيرة، وتصفير أغنية صوفية، وغالبًا ما تمشي في الغابة. يتم تقديمها بشكل مختلف باللغة الإنجليزية على أنها "العفاريت" أو "الجنيات" أو "الكعكات" أو "الجان" أو "الجان"، ويستخدم الثنائي مواهبهم لجذب الأطفال الصغار إلى الغابة، الذين يضلون طريقهم إلى المنزل.</p></section>
+<section class="part"><h2>بليز</h2></section>
+<section class="part"><p>في بعض ثقافات أمريكا اللاتينية، يُعتقد أن الدويندي يجذب الأطفال إلى الغابة. في الفولكلور في دولة بليز بأمريكا الوسطى، وخاصة بين سكان البلاد من أصول أفريقية/جزر الكاريبي من الكريول والغاريفونا، يُعتقد أن الدوينديين هم أرواح الغابة التي تسمى "تاتا دويندي" والتي تفتقر إلى الإبهام. لدى يوكاتيك مايا في بليز وجنوب شرق المكسيك ثنائيات مثل Alux وNukux Tat والتي يُنظر إليها على أنها أرواح حارسة للغابة.</p></section>
+<section class="part"><h2>المكسيك</h2></section>
+<section class="part"><p>في الفولكلور الإسباني للمكسيك والجنوب الغربي الأمريكي، تُعرف الدويندز بأنها مخلوقات تشبه الجنوم تعيش داخل جدران المنازل، وخاصة في جدران غرف نوم الأطفال الصغار. يحاولون قص أظافر الأطفال غير المهذبين، مما يؤدي في كثير من الأحيان إلى إزالة أصابع القدم بأكملها عن طريق الخطأ. لا يزال الإيمان بالدويندي موجودًا بين الميكستيك والزابوتيك في أواكساكا ويقال إنهم موجودون بشكل شائع في الغابات السحابية المطحونة في سلاسل جبال الولاية.</p></section>
+<section class="part"><h2>بيرو</h2></section>
+<section class="part"><p>في منطقة الأنديز في بيرو، سجلت الروايات الاستعمارية المبكرة معتقدات محلية في أرواح الغابات التي ساوى المؤرخون الإسبان بينها وبين دوينديس أو سوكوبي. ويعتقد أن هذه الكائنات، التي تسمى ورقلة، تسكن أشجار جار الماء المقدسة التي تعتبر الواكعة. وفقًا للأب أنطونيو دي لا كالانشا، كان هناك بستان مقدس يسكنه الورقلا بالقرب من تاوكا، حيث قيل إن الأرواح تظهر من خلال الأصوات ويتم تبجيلها بحماسة كبيرة. تم وصف شعب تاوكا بأنهم مخلصون للغاية لهذه الكائنات، التي فسرها المبشرون على أنها كيانات أنثوية حسية، وتم تكريس الكاهنات لخدمة الغابة. اسم ورقلة، من لغة الكيشوا، مشتق من ورق ("الفجر") واللاحقة -lla (تشير إلى السرعة)، وتعني "الفجر المبكر" ويتم تفسيرها على أنها "روح النور المبكر".</p></section>
+<section class="part"><h2>الفلبين وجزر ماريانا</h2></section>
+<section class="part"><p>الشعب الفلبيني لديه رواية فولكلورية عن الدويندي، الذي غالبًا ما يسكن في الصخور والكهوف، والأشجار القديمة، والأجزاء المظلمة وغير المزارة من المنازل، أو في عش النمل وتلال النمل الأبيض. أولئك الذين يعيشون في الأخيرين يُطلق عليهم اسم nunò sa punsó (التاغالوغية تعني "الرجل العجوز في التل"). يتم تصنيفهم إما على أنهم جيدين أو أشرار اعتمادًا على لونهم (أبيض أو أسود، على التوالي)، وغالبًا ما يقال إنهم يلعبون مع الأطفال (الذين هم أكثر قدرة من البالغين على رؤيتهم). الإساءة إلى الراهبة هي من المحرمات. يُعتقد أن الأشخاص الذين يدوسون عليهم قد تعرضوا لللعنة من قبل الغاضبين في الداخل.</p></section>
+<section class="part"><p>يروي شعب الشامورو في جزر ماريانا حكايات عن تاوتاومونا ودوينديس وأرواح أخرى. دويندي، وفقًا لقاموس الشامورو الإنجليزي لدونالد توبينج وبيدرو أوجو وبرناديتا دونكا، هو عفريت أو قزم أو شبح أو شبح على شكل قزم، وهي روح شريرة تخفي أو تأخذ الأطفال الصغار. يعتقد البعض أن الدويندي مخلوقات مفيدة أو خجولة، بينما يعتقد البعض الآخر أنها مؤذية وتأكل الأطفال الذين يسيئون التصرف.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="popobawa">Popobawa</a></div></div></div>
+
+<div class="rate" data-k="duende" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Duende" target="_blank" rel="noopener">Wikipedia &mdash; Duende</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Francisco Goya, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Duende" target="_blank" rel="noopener">ويكيبيديا &mdash; Duende</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Francisco Goya, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

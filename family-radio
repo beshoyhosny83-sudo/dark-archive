@@ -1,0 +1,303 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Family Radio" data-title-ar=":: مذيعة لـ الأسرة"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family Radio &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/family-radio"><meta property="og:url" content="https://strange-history.pages.dev/family-radio"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Family Radio"><meta property="og:description" content="Family Radio is a non-profit Christian radio network based in Franklin, Tennessee, United States.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Cults" data-ar="الطوائف الدينية">Cults</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Cults" data-ar="الطوائف الدينية">Cults</div><h1 data-en="Family Radio" data-ar=":: مذيعة لـ الأسرة">Family Radio</h1>
+<p class="hook" data-en="Family Radio is a non-profit Christian radio network based in Franklin, Tennessee, United States." data-ar="إذاعة الأسرة هي شبكة إذاعية مسيحية لا تستهدف الربح مقرها فرانكلين، تينيسي، الولايات المتحدة.">Family Radio is a non-profit Christian radio network based in Franklin, Tennessee, United States.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>9 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,985 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Family Radio is a non-profit Christian radio network based in Franklin, Tennessee, United States.</p></section>
+<section class="part"><p>Established in 1959, Family Radio airs Calvinist teaching and Christian music. The network is most widely known for its false 2011 end times predictions. At one time the 19th largest broadcaster in the United States, with 216 radio stations, the number of stations in the network has dropped drastically following its false 2011 end times predictions.</p></section>
+<section class="part"><h2>Programming</h2></section>
+<section class="part"><p>One of Family Radio&#x27;s oldest broadcasts was a telephone-talk program called Open Forum in which Harold Camping, the network&#x27;s co-founder, president and general manager, responded to callers&#x27; questions and comments, as they relate to the Bible, and used the platform to promote his various end-time predictions. The program was finally cancelled not long after Camping&#x27;s third failed &quot;rapture-less&quot; prediction and a stroke which he suffered in June 2011. Outside programming broadcast over the Family Radio network was limited as Camping considered the organized church apostate, and therefore devoid of God&#x27;s Spirit and under Satan&#x27;s control.</p></section>
+<section class="part"><h2>History</h2></section>
+<section class="part"><p>Originally founded by Richard H. Palmquist, with the assistance of Harold Camping and Lloyd Lindquist as fellow members of the initial Board of Directors, Family Radio began obtaining FM broadcasting licenses on commercial frequencies in 1959, and by 2006, was ranked 19th among top broadcast companies in number of radio stations owned. Its first radio station, KEAR in San Francisco, California, then at 97.3 MHz, came on the air on Wednesday, February 4, 1959.</p></section>
+<section class="part"><p>In 1992, Family Radio began teaching that the Great Tribulation began in May 1988, and that the rapture would occur on September 6, 1994, later adjusting the predicted date to between September 15 and 27, 1994, and telling listeners not to make any long-term plans. The network&#x27;s promotion of these predictions caused some nations in Asia to prevent Family Radio from commencing operations in their countries.</p></section>
+<section class="part"><p>Beginning in the late 1990s, Family Radio began gradually dropping outside ministries because of doctrinal changes in the network. As board members left the organization, they were not being replaced. Harold Camping&#x27;s controversial teachings, as they were changing, became the focus of the entire network. Up until the late 1980s, Family Radio endorsed local church attendance but once Camping stated that the church age was over and that Satan had taken over the churches, he went on to say that people could no longer be saved within churches and that Christians should not be members or attend church services of any type. His actions led to mounting criticism from former supporters and led some Family Radio staff members to resign, as well as prompting some outside ministries to leave the network. The loss of these programs from the Family Radio schedule gave Camping more airtime to express his teachings. Around this time, former Family Radio employees, pastors, cult specialists, and others, began to publicly describe Family Radio as a cult.</p></section>
+<section class="part"><h2>Finances</h2></section>
+<section class="part"><p>By 1994, Family Radio owned 40 radio stations nationwide. Although listenership declined following its 1994 rapture prediction, the organization subsequently experienced a period of growth. By the start of its second major campaign, the network consisted of 216 AM and FM stations and two television channels.</p></section>
+<section class="part"><p>Family Radio reported a peak in financial assets of $135 million in 2007. During the second campaign, the organization&#x27;s spending increased, resulting in a decline in net assets despite a steady rise in listener contributions. Total contributions exceeded $15 million in 2008. In 2009, the organization maintained an annual budget of $36.7 million, with $117 million in assets and $18.4 million in contributions. IRS records from that year indicate the network employed 348 people.</p></section>
+<section class="part"><p>By 2010, assets decreased to $110 million while contributions rose to $18.7 million and staff levels remained stable at 346 employees. In 2011, contributions fell to $17.2 million and assets dropped to $87.6 million, accompanied by a reduction of 26 employees. By the conclusion of 2011, assets had further dropped to $29.2 million following a 70% drop in donations; the following year, the organization secured a $30 million loan.</p></section>
+<section class="part"><h2>2011 end times prediction</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Judgment_Day_21_May_2011_%28English%29.jpg/250px-Judgment_Day_21_May_2011_%28English%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A Family Radio billboard predicting the end of the world on May 21, 2011. - User:O&#x27;Dea, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Judgment_Day_21_May_2011_%28English%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2011-rapture-car_%28cropped%29.jpg/250px-2011-rapture-car_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A vehicle advertising the network&#x27;s 2011 end-times predictions and its station in San Francisco - Eli the Bearded, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:2011-rapture-car_%28cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Doomsdayer_in_New_York.jpg/250px-Doomsdayer_in_New_York.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A demonstrator at Radio City Music Hall holding a Family Radio placard promoting its end times predictions - OptimumPx, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Doomsdayer_in_New_York.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Leading up to May 2011, Family Radio spent around $100 million to advertise the now-discredited 2011 end times prediction. In the lead up to the predicted day of the rapture, many followers of Family Radio&#x27;s teachings spent their life savings to donate to Family Radio or personally advertise the predicted rapture date. Others quit their jobs, sold their homes, and went into debt, relying on Camping&#x27;s predictions. Several suicides were attributed to the station&#x27;s apocalyptic teachings, and a woman in California tried to kill her two daughters and herself, believing that she was sparing them the tribulation that would occur following the rapture predicted by the station.</p></section>
+<section class="part"><p>The network&#x27;s apocalyptic predictions, and its followers reactions to them, led to media descriptions of the network as a doomsday cult. Scholars of apocalyptic groups found the various responses among Family Radio&#x27;s followers to be consistent with what they expected to see among members of a cult, with disillusioned followers concurring that Family Radio is a cult.</p></section>
+<section class="part"><p>Two days after the forecast &quot;Rapture&quot; failed to happen, A Bible Answer, a Bible teaching ministry who had been tired of the &quot;Rapture&quot; predictions, offered to buy 66 full-powered radio stations from Family Radio founder Harold Camping in an effort to get him to resign from preaching this doctrine. The offer came with a catch – they were not to take possession of the stations until October 22, the day after Camping&#x27;s revised set-date for the end of the world. A Bible Answer&#x27;s website called for Camping to resign from the Family Radio board, citing &quot;the self-proclaimed expert on the Bible has brought reproach upon Christ, the Bible, and the church,&quot; and added &quot;After taking the money of his supporters, let Harold give up all he has, to show he believes what he is preaching. He does not or else he would sell. It is time to get new leadership at Family Radio.&quot;</p></section>
+<section class="part"><p>On August 3, 2011, the radio industry website Radio-Info.com reported that Family Radio was putting two of its full-powered FM stations up for sale. These stations were: WKDN in Camden, New Jersey (covering Philadelphia), and WFSI in Annapolis, Maryland (covering Baltimore and Washington, D.C.). The article indicated that the network may have sold the stations to pay off &quot;operating deficits accumulated over the last several years&quot;. WFSI would be purchased in November 2011 by CBS Radio, which converted the station to a Spanish language dance music format under the WLZL call sign. Merlin Media, LLC struck a deal in December 2011 to acquire WKDN, which was relaunched with a talk format under the WWIQ call sign. WWIQ was later sold to Educational Media Foundation in late 2013, and became WKVP, a K-Love affiliate station.</p></section>
+<section class="part"><p>In January 2012, Family Radio applied to the FCC to change the license of station WFME in Newark, New Jersey, near New York City, from non-commercial to commercial. The application quickly prompted conjecture from radio industry monitors that the station would soon be sold. The application was approved in February. Those rumors were confirmed on October 16, 2012, when it was announced that Family Stations would sell WFME to Atlanta-based Cumulus Media for an undisclosed price. A November message from Camping posted on the Family Radio website admitted, &quot;Either we sell WFME or go off the air completely.&quot; The 94.7 signal would be relaunched as country-formatted station, WNSH. Concurrent with 94.7&#x27;s sale to Cumulus, Family Radio purchased FM station WDVY in Mount Kisco, New York from Cumulus, which would soon after adopt Family Radio&#x27;s programming and the WFME-FM callsign.</p></section>
+<section class="part"><p>After 40 years on the air, WYFR, Family Radio&#x27;s shortwave station located in Okeechobee, Florida, ceased operations on July 1, 2013. In December 2013, Radio Miami International, purchased the shortwave transmission complex and began broadcasting from there; the complex now operates under the WRMI call letters.</p></section>
+<section class="part"><p>Harold Camping died from a fall on December 15, 2013, in his home in Alameda, California. His death was confirmed by an employee of the network. Following Camping&#x27;s death, the network reaffirmed its commitment to his teachings, specifically the belief that all churches had become apostate, and that true Christians should not attend church.</p></section>
+<section class="part"><p>On November 21, 2014, The Walt Disney Company announced it would sell WQEW in New York City to Family Radio for $12.95 million, part of Disney&#x27;s decision to end terrestrial distribution of the Radio Disney format. The sale was approved on February 10, 2015, and the station returned on the air on February 27 as the new WFME (AM), thus giving Family Radio full coverage of the New York City metropolitan area for the first time in two years. Concurrent with the sale, the FCC converted WFME&#x27;s broadcasting status from commercial to non-commercial. WFME has since been taken off the air, following Family Radio&#x27;s sale of its transmitter site.</p></section>
+<section class="part"><p>During 2016, Family Radio moved its corporate offices and main studios from Oakland, where it had been based since the network&#x27;s inception, to the adjacent East Bay city of Alameda.</p></section>
+<section class="part"><p>In September 2018, Family Radio formally ceased airing all programs featuring the voice of Harold Camping and discontinued the distribution of his literature. This decision was a two-fold effort to move away from Camping&#x27;s unorthodox theology and to reintroduce programming from outside Bible teaching ministries into the network&#x27;s schedule. The shift included new programming from noted Calvinist teachers such as John MacArthur, John Piper, and R.C. Sproul.</p></section>
+<section class="part"><p>In 2019, Family Radio announced that it would be moving its headquarters from Alameda, California, to Franklin, Tennessee. Following the move, in 2024, parent entity Family Stations was reorganized; its assets were transferred to a new Tennessee-based entity, Loam Media, with no change in ownership or management.</p></section>
+<section class="part"><h2>Ideology and teachings</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Judgment_Bus_New_Orleans_2011.jpg/250px-Judgment_Bus_New_Orleans_2011.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A Family Radio truck promoting its end-times predictions with the claim &quot;The Bible Guarantees It&quot; - Bart Everson, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Judgment_Bus_New_Orleans_2011.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Central to Camping&#x27;s teaching was the belief that each sentence in the Bible is not to be understood only literally, but rather conveys multiple levels of cryptic meanings. In Camping&#x27;s words, &quot;the Bible is an earthly story with a Heavenly meaning.&quot; In Camping&#x27;s publication, &quot;We are Almost There!&quot;, he stated that certain Biblical passages pointed unquestionably to May 21, 2011, as the date of &quot;Rapture&quot;, and pointed to October 21, 2011, as the end of the world. This event did not occur on May 21 or October 21 of that year, and no acknowledgment of false teaching has yet been offered concerning the October 21 event.</p></section>
+<section class="part"><p>As a result of spending millions of dollars to promote his &quot;end of the world&quot; theory, many people sold everything they owned and donated it to Family Radio, sometimes even hundreds of thousands of dollars. The California Attorney General&#x27;s office has been asked by the Freedom from Religion Foundation to investigate Camping and Family Stations, Inc. for &quot;Fraud and Deceit&quot;.</p></section>
+<section class="part"><p>After leaving the Christian Reformed Church in 1987, Camping taught doctrines that largely conflicted with traditional Christian teaching. The principles of Biblical hermeneutics upon which Camping framed his present teachings are:</p></section>
+<section class="part"><p>Following Camping&#x27;s death, the network reaffirmed its commitment to his teachings, specifically the belief that all churches had become apostate, and that true Christians should not attend church. For several years after Camping&#x27;s death in 2013, Family Radio continued to air some of his past broadcasts and distribute his literature. But in October 2018, Family Radio discontinued using any of Camping&#x27;s commentary and content, after outside ministries expressed a reluctance to allow their shows on the network while Camping&#x27;s programs aired, stating &quot;so much of it still contains elements that are very difficult.&quot;</p></section>
+<section class="part"><h2>Stations</h2></section>
+<section class="part"><p>The flagship station for the network of both full-power and low-power translator stations is KEAR in San Francisco. With the sale of KEAR-FM to CBS Radio in 2005, broadcasts from San Francisco moved to an AM radio frequency. Due to FCC rules regarding translator stations, the legal primary station for the translators was changed to KEAR-FM in Sacramento, after the former primary FM station in San Francisco was sold to CBS Radio.</p></section>
+<section class="part"><p>In addition to its full-powered stations, Family Radio is relayed by an additional 18 FM translators:</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>إذاعة الأسرة هي شبكة إذاعية مسيحية لا تستهدف الربح مقرها فرانكلين، تينيسي، الولايات المتحدة.</p></section>
+<section class="part"><p>أنشئت في عام 1959، إذاعة الأسرة، وهي تُبث التدريس باللغة الكالفينية والموسيقى المسيحية. الشبكة معروفة على نطاق واسع لنهاية 2011 الزائفة في التنبؤات. وفي وقت من الأوقات، كان أكبر محطة بث في الولايات المتحدة، حيث كانت 216 محطة إذاعية، أكبر 19 محطة إذاعة في الولايات المتحدة، انخفض عدد المحطات في الشبكة انخفاضاً كبيراً بعد توقعاتها الزائفة لعام 2011 التي تتنبأ بها.</p></section>
+<section class="part"><h2></h2></section>
+<section class="part"><p>وكان أحد أقدم برامج إذاعة الأسرة برنامج حوار هاتفي يسمى المنتدى المفتوح حيث رد هارولد كامبينغ، المشارك في تأسيس الشبكة، والرئيس والمدير العام، على أسئلة وتعليقات المتصلين بالكتاب المقدس، واستخدم المنصة للترويج لتوقعاته المختلفة في نهاية المطاف. تم إلغاء البرنامج أخيراً بعد فترة قصيرة من فشل تنبؤ المخيم الثالث &quot;اللاستريج&quot; والسكتة الدماغية التي عانى منها في يونيو 2011. وكانت البرامج الخارجية التي تبث عبر شبكة إذاعة الأسرة محدودة لأن المخيمات اعتبرت الكنيسة المنظمة مرتدة، وبالتالي فهي خالية من روح الله وتحت سيطرة الشيطان.</p></section>
+<section class="part"><h2>تاريخ التاريخ</h2></section>
+<section class="part"><p>أسسها ريتشارد ه‍. وبدأت إذاعة الأسرة، بمساعدة هارولد كامبينغ ولويد ليندكويست بوصفهما زميلين في مجلس الإدارة الأول، في الحصول على تراخيص البث على الموجات التجارية في عام 1959، وبحلول عام 2006، احتلت المرتبة 19 بين أكبر شركات البث في عدد المحطات الإذاعية المملوكة. أول محطة إذاعية لها، KEAR في سان فرانسيسكو، كاليفورنيا، ثم في 97.3 ميغاهيرتز، وجاءت على الهواء يوم الأربعاء، 4 فبراير 1959.</p></section>
+<section class="part"><p>وفي عام 1992، بدأت إذاعة الأسرة في تعليم أن القبل العظيم بدأ في أيار/مايو 1988، وأن النحت سيحدث في 6 أيلول/سبتمبر 1994، ثم تعديل التاريخ المتوقع إلى ما بين 15 و 27 أيلول/سبتمبر 1994، وتنبيه المستمعين إلى عدم وضع أي خطط طويلة الأجل. وقد أدى ترويج الشبكة لهذه التنبؤات إلى قيام بعض الدول في آسيا بمنع إذاعة الأسرة من بدء عملياتها في بلدانها.</p></section>
+<section class="part"><p>وابتداء من أواخر التسعينات، بدأت إذاعة الأسرة بالتدريج تسقط من خارج الوزارات بسبب التغيرات النظرية في الشبكة. ونظراً لأن أعضاء المجلس تركوا المنظمة، لم يكن يجري استبدالهم. (هارولد كامبينج) كان يُثير التعاليم الخلافية، بينما كانت تتغير، أصبحت محط تركيز الشبكة بأكملها. وحتى أواخر الثمانينات، كانت إذاعة الأسرة تؤيد حضور الكنائس المحلية، ولكن بمجرد أن صرح مخيم أن عمر الكنيسة قد انتهى وأن الشيطان قد استولى على الكنائس، تابع قائلا إنه لم يعد بالإمكان إنقاذ الناس داخل الكنائس وأنه لا ينبغي للمسيحيين أن يكونوا أعضاء أو أن يحضروا خدمات الكنيسة من أي نوع. وأدت أعماله إلى انتقادات متزايدة من مؤيديه السابقين وحملت بعض موظفي إذاعة الأسرة على الاستقالة، ودفعت بعض الوزارات الخارجية إلى ترك الشبكة. وقد منح فقدان هذه البرامج من جدول إذاعة الأسرة المخيم وقتاً أطول للبث للتعبير عن تعاليمه. وفي هذا الوقت تقريبا ، بدأ موظفو راديو العائلة السابقون ، القساوسة ، اختصاصيون في الطائفة الدينية ، وغيرهم ، يصفون إذاعة العائلة علنا بأنها طائفة دينية.</p></section>
+<section class="part"><h2>)</h2></section>
+<section class="part"><p>وبحلول عام 1994، كانت إذاعة الأسرة تمتلك 40 محطة إذاعية على نطاق البلد. ورغم أن أنشطة الإصغاء انخفضت بعد التنبؤات التي قدمتها المنظمة في عام 1994، فقد شهدت المنظمة فيما بعد فترة نمو. وبحلول بداية حملتها الرئيسية الثانية، كانت الشبكة تتألف من 216 محطة من محطات الترددات المتوسطة والترددات المتوسطة وقناتين تلفزيونيتين.</p></section>
+<section class="part"><p>وأفادت إذاعة الأسرة بأن الأصول المالية بلغت ذروتها في عام 2007 حيث بلغت 135 مليون دولار. وخلال الحملة الثانية، زاد إنفاق المنظمة، مما أدى إلى انخفاض في صافي الأصول على الرغم من الارتفاع المطرد في مساهمات المستمعين. وتجاوز مجموع المساهمات 15 مليون دولار في عام 2008. وفي عام 2009، حافظت المنظمة على ميزانية سنوية قدرها 36.7 مليون دولار، وأصول قدرها 117 مليون دولار ومساهمات قدرها 18.4 مليون دولار. وتشير سجلات دائرة الاستخبارات الداخلية من تلك السنة إلى أن الشبكة استخدمت 348 شخصا.</p></section>
+<section class="part"><p>وبحلول عام 2010، انخفضت الأصول إلى 110 ملايين دولار، بينما ارتفعت المساهمات إلى 18.7 مليون دولار، وظلت مستويات الموظفين مستقرة عند 346 موظفا. وفي عام 2011، انخفضت المساهمات إلى 17.2 مليون دولار وانخفضت الأصول إلى 87.6 مليون دولار، وصاحب ذلك انخفاض قدره 26 موظفا. وبنهاية عام 2011، كانت الأصول قد انخفضت مرة أخرى إلى 29.2 مليون دولار بعد انخفاض بنسبة 70 في المائة في التبرعات؛ وفي السنة التالية، حصلت المنظمة على قرض قدره 30 مليون دولار.</p></section>
+<section class="part"><h2>عام 2011 نهاية عام 2011</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Judgment_Day_21_May_2011_%28English%29.jpg/250px-Judgment_Day_21_May_2011_%28English%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A Family Radio billboard predicting the end of the world on May 21, 2011. - User:O&#x27;Dea, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Judgment_Day_21_May_2011_%28English%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2011-rapture-car_%28cropped%29.jpg/250px-2011-rapture-car_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A vehicle advertising the network&#x27;s 2011 end-times predictions and its station in San Francisco - Eli the Bearded, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:2011-rapture-car_%28cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Doomsdayer_in_New_York.jpg/250px-Doomsdayer_in_New_York.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A demonstrator at Radio City Music Hall holding a Family Radio placard promoting its end times predictions - OptimumPx, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Doomsdayer_in_New_York.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وحتى أيار/مايو 2011، أنفقت إذاعة الأسرة حوالي 100 مليون دولار للإعلان عن توقعات نهاية 2011 التي أصبحت الآن غير معتمدة. وفي الفترة التي سبقت اليوم المتوقع للظهور، أنفق العديد من أتباع تعاليم إذاعة الأسرة مدخرات حياتهم للتبرع لإذاعة الأسرة أو الإعلان شخصيا عن التاريخ المتوقع للظهور. و ترك آخرون وظائفهم و باعوا منازلهم و دخلوا في ديون معتمدين على توقعات المخيم وتعزى عدة حالات انتحار إلى تعاليم المحطة التي تُعَدّ نهاية المطاف، وحاولت امرأة في كاليفورنيا قتل ابنتيها بنفسها، اعتقاداً منها بأنها كانت تُنقذهما من الضيق الذي سيحدث بعد النشوة التي تنبأت بها المحطة.</p></section>
+<section class="part"><p>تنبؤات الشبكة المُحدِثة وأتباعها يتفاعلون معهم أدت إلى وصف وسائل الإعلام للشبكة كطائفة يوم القيامة ووجد الباحثون في المجموعات المُحبطة أن مختلف الردود بين أتباع إذاعة الأسرة تتسق مع ما كانوا يتوقعون رؤيته بين أعضاء طائفة دينية، مع خيبة أمل أتباعهم الذين أقروا بأن إذاعة الأسرة طائفة دينية.</p></section>
+<section class="part"><p>بعد يومين من فشل &quot;التخريب&quot; المتوقع في الحدوث، جاء جواب من الكتاب المقدس، وهو خدمة لتعليم الكتاب المقدس كانت قد تعبت من توقعات &quot;التخريب&quot;، وعرضت شراء 66 محطة إذاعية كاملة الطاقة من مؤسسة إذاعة الأسرة هارولد كامبينغ في محاولة لحمله على الاستقالة من الكرازة بهذا العقيدة. جاء العرض مع صيد -- لم يكن من المفترض أن يأخذوا ملكية المحطات حتى 22 أكتوبر، اليوم التالي للمعسكر المنقح تحديد التاريخ لنهاية العالم. دعا موقع على الإنترنت لإجابة الكتاب المقدس المخيم إلى الاستقالة من مجلس إذاعة الأسرة، مستشهداً &quot;الخبير الذي نصب نفسه على الكتاب المقدس جلب التعيير على المسيح، والكتاب المقدس، والكنيسة&quot;، وأضاف &quot;بعد أخذ أموال مؤيديه، دع هارولد يتخلى عن كل ما لديه، ليظهر أنه يؤمن بما هو يبشر به. هو لا أو أنه سيبيع حان الوقت للحصول على قيادة جديدة في إذاعة العائلة</p></section>
+<section class="part"><p>وفي 3 آب/أغسطس 2011، أفاد موقع راديو إنفو.com على شبكة الإنترنت لصناعة الإذاعة أن إذاعة الأسرة تضع اثنتين من محطاتها ذات الطاقة الكاملة على موجات التضمين الترددي للبيع. وهذه المحطات هي: شبكة الاتصالات العالمية في كامدن، نيوجيرسي (تغطي فيلادلفيا)، وWFSI في أنابوليس، ماريلاند (تغطي بالتيمور وواشنطن العاصمة). وأشارت المادة إلى أن الشبكة ربما تكون قد باعت المحطات لدفع &quot;عجز التشغيل المتراكم على مدى السنوات القليلة الماضية&quot;. وستشترى محطة WFSI في تشرين الثاني/نوفمبر 2011 بواسطة إذاعة CBS، التي حولت المحطة إلى موسيقى رقص باللغة الإسبانية في إطار إشارة النداء WLZL. ميرلين ميديا، أبرمت شركة LLC صفقة في ديسمبر 2011 للحصول على WKDN، الذي أعيد إطلاقه مع شكل حوار تحت إشارة نداء WWWISQ. وفي وقت لاحق، بيعت WWIQ لمؤسسة وسائط الإعلام التعليمية في أواخر عام 2013، وأصبحت WKVP، وهي محطة تابعة لشركة K-Low.</p></section>
+<section class="part"><p>وفي كانون الثاني/يناير 2012، قدمت إذاعة الأسرة طلبا إلى لجنة المنافسة النزيهة لتغيير رخصة المحطة WFME في نيوارك، نيوجيرسي، بالقرب من مدينة نيويورك، من محطة غير تجارية إلى محطة تجارية. وسرعان ما دفع هذا التطبيق الى تخمين من شاشات صناعة الراديو بأن المحطة ستباع قريبا. وتمت الموافقة على الطلب في شباط/فبراير. تم تأكيد تلك الشائعات في 16 أكتوبر 2012، عندما أعلن أن محطات الأسرة ستبيع WFME لشركة Media Cumulus في أتلانتا بسعر غير معروف. اعترفت رسالة من المخيم نشرت على موقع إذاعة الأسرة على الإنترنت، &quot;أيا كنا نبيع WFME أو نذهب من الهواء تماما&quot;. وبالتزامن مع بيع 94.7 إلى شركة كوملوس، قامت إذاعة الأسرة بشراء محطة FM في جبل كيسكو، نيويورك، من كوملوس، التي ستُعتمد بعد فترة وجيزة من اعتماد برنامج إذاعة الأسرة وعلامة النداء التي تحمل اسم WFME-FM.</p></section>
+<section class="part"><p>بعد 40 عاما على الهواء، توقفت محطة راديو الأسرة القصيرة في أوكيشوبي، فلوريدا، عن العمل في 1 يوليو 2013. وفي كانون الأول/ديسمبر 2013، اشترت إذاعة ميامي الدولية مجمع البث بالموجات القصيرة وبدأت البث من هناك؛ ويعمل المجمع حالياً بموجب رسائل الاتصال الخاصة بهيئة إدارة الموارد البحرية.</p></section>
+<section class="part"><p>توفي هارولد كامبينج من سقوط في 15 ديسمبر 2013، 2013 في منزله في ألميدا، كاليفورنيا. وأكد وفاته موظف في الشبكة. وبعد وفاة المخيم، أكدت الشبكة من جديد التزامها بتعاليمه، وتحديداً الاعتقاد بأن جميع الكنائس أصبحت مرتدة، وأنه لا ينبغي للمسيحيين الحقيقيين أن يحضروا الكنيسة.</p></section>
+<section class="part"><p>في 21 نوفمبر 2014، أعلنت شركة والت ديزني أنها سوف تبيع WQEW في مدينة نيويورك إلى إذاعة الأسرة لراديو الأسرة بمبلغ 12.95 مليون دولار، وهو جزء من قرار ديزني لإنهاء التوزيع البري لشكل راديو ديزني. تمت الموافقة على البيع في 10 فبراير 2015 وعادت المحطة على الهواء في 27 فبراير كـ (MFE) الجديد، مما أعطى إذاعة الأسرة تغطية كاملة لمنطقة مدينة نيويورك لأول مرة في عامين. وبالتزامن مع عملية البيع، حولت اللجنة الاتحادية للبث الإذاعي حالة البث الإذاعي لWFFE من حالة تجارية إلى حالة غير تجارية. وقد أُخرجت البعثة من الهواء منذ ذلك الحين، بعد بيع إذاعة الأسرة لموقعها المرسل.</p></section>
+<section class="part"><p>وخلال عام 2016، نقلت إذاعة الأسرة مكاتبها المؤسسية واستوديوهاتها الرئيسية من أوكلاند، حيث كان مقرها منذ إنشاء الشبكة، إلى مدينة ألميدا المجاورة في الخليج الشرقي.</p></section>
+<section class="part"><p>في سبتمبر 2018، توقفت إذاعة الأسرة رسميا عن بث جميع البرامج التي تظهر صوت هارولد كامبينغ وتوقفت عن توزيع أدبه. وكان هذا القرار جهدا مزدوجا للابتعاد عن علم اللاهوت غير التقليدي في كامبينج وإعادة برمجة البرامج من خارج تدريس الكتاب المقدس وشمل هذا التحول برمجة جديدة من معلمين بارزين كالكالفينيين مثل جون ماك آرثر وجون بايبر ور. س. -السلسل.</p></section>
+<section class="part"><p>في عام 2019، أعلنت إذاعة الأسرة أنها سوف تنقل مقرها من ألميدا، كاليفورنيا، إلى فرانكلين، تينيسي. وفي أعقاب هذا الانتقال، أعيد تنظيم محطات الأسرة التابعة للكيان الأم في عام 2024؛ ونقلت أصولها إلى كيان جديد مقره تينيسي هو لوم ميديا، دون تغيير في الملكية أو الإدارة.</p></section>
+<section class="part"><h2>علم الإيديولوجيا والتعاليس</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Judgment_Bus_New_Orleans_2011.jpg/250px-Judgment_Bus_New_Orleans_2011.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A Family Radio truck promoting its end-times predictions with the claim &quot;The Bible Guarantees It&quot; - Bart Everson, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Judgment_Bus_New_Orleans_2011.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>كان الاعتقاد المركزي لتعليم المخيم هو أن كل جملة في الكتاب المقدس لا يجب أن تفهم حرفيا فقط، بل بالأحرى لنقل مستويات متعددة من معاني غامضة. في كلمات المخيم، &quot;الإنجيل هو قصة أرضية ذات معنى السماء.&quot; في منشور المخيم، &quot;نحن تقريبا هناك!&quot; ، قال إن بعض مقاطع الإنجيل تشير بلا شك إلى مايو 21 2011، تاريخا لـ&quot;الابتزاز&quot;، وأشار إلى أكتوبر 21 2011، نهاية العالم. ولم يقع هذا الحدث في 21 أيار/مايو أو 21 تشرين الأول/أكتوبر من تلك السنة، ولم يقدم حتى الآن أي إقرار بالتعاليم الزائفة فيما يتعلق بحدث 21 تشرين الأول/أكتوبر.</p></section>
+<section class="part"><p>نتيجة لإنفاق الملايين من الدولارات للترويج لنظريته &quot;نهاية العالم&quot;، باع العديد من الناس كل ما يملكونه وتبرعوا به لإذاعة الأسرة، وأحيانا حتى مئات الآلاف من الدولارات. وقد طلبت مؤسسة الحرية من الدين من مكتب المدعي العام في كاليفورنيا التحقيق في المخيمات ومحطات الأسرة. &quot;ل&quot;الفرود والهلوسة</p></section>
+<section class="part"><p>بعد مغادرة الكنيسة المسيحية الاصلاحية في عام 1987، قام المخيم بتعليم المذاهب التي تتعارض إلى حد كبير مع التعليم المسيحي التقليدي. مبادئ مبادئ المواضع التي وضع عليها المخيم تعاليمه الحالية هي:</p></section>
+<section class="part"><p>وبعد وفاة المخيم، أكدت الشبكة من جديد التزامها بتعاليمه، وتحديداً الاعتقاد بأن جميع الكنائس أصبحت مرتدة، وأنه لا ينبغي للمسيحيين الحقيقيين أن يحضروا الكنيسة. ولسنوات عدة بعد وفاة المخيم في عام 2013، واصلت إذاعة الأسرة بث بعض برامجه السابقة وتوزيع مطبوعاته. ولكن في أكتوبر 2018، توقفت إذاعة الأسرة عن استخدام أي من تعليقات ومحتوى المخيم، بعد أن أعربت الوزارات الخارجية عن ترددها للسماح لمسلسلاتها على الشبكة بينما برامج المخيم بثت،</p></section>
+<section class="part"><h2>الرسو</h2></section>
+<section class="part"><p>والمحطة الرئيسية لشبكة محطات الترجمة التحريرية التي تعمل بالطاقة الكاملة والمحطات التي تعمل بالطاقة المنخفضة هي محطة كير في سان فرانسيسكو. ومع بيع إذاعة CBS في عام 2005 من KEAR-FM إلى إذاعة CBS، انتقلت البرامج الإذاعية من سان فرانسيسكو إلى تردد لاسلكي من طراز AM. ونظرا لقواعد لجنة المنافسة النزيهة فيما يتعلق بمحطات الترجمة، فقد تم تغيير المحطة القانونية الأساسية للمترجمين إلى محطة KEAR-FM في ساكرامنتو، بعد بيع محطة FM الابتدائية السابقة في سان فرانسيسكو إلى إذاعة CBS.</p></section>
+<section class="part"><p>وبالإضافة إلى محطات إذاعة الأسرة التي تعمل بكامل طاقتها، يُنقل 18 مترجما إضافيا من تحريرة FM:</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="cult-awareness-network">Cult Awareness Network</a></div></div></div>
+
+<div class="rate" data-k="family-radio" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Family_Radio" target="_blank" rel="noopener">Wikipedia &mdash; Family Radio</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Family_Radio" target="_blank" rel="noopener">ويكيبيديا &mdash; Family Radio</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

@@ -1,0 +1,297 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Deadman (character)" data-title-ar="Deadman (character)"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deadman (character) &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/deadman-character"><meta property="og:url" content="https://strange-history.pages.dev/deadman-character"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Deadman (character)"><meta property="og:description" content="Over several years, a mysterious stranger has Deadman travel through time to try to save the souls of deceased heroes from Caldera.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Haunted places" data-ar="الأماكن المسكونة">Haunted places</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Haunted places" data-ar="الأماكن المسكونة">Haunted places</div><h1 data-en="Deadman (character)" data-ar="Deadman (character)">Deadman (character)</h1>
+<p class="hook" data-en="Deadman is a superhero appearing in American comic books published by DC Comics." data-ar="">Deadman is a superhero appearing in American comic books published by DC Comics.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>9 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,169 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Deadman is a superhero appearing in American comic books published by DC Comics. Created by scripter Arnold Drake and artist Carmine Infantino, the character made his debut in Strange Adventures #205 (1967). He has been a frequent supporting character in several comic titles since the 1970s, as well as an occasional protagonist in numerous limited series. In his supporting roles, he frequently serves as a member of superhero teams like the Justice League Dark and acts as a recurring, unseen agent for Batman.</p></section>
+<section class="part"><p>Deadman is the superhero persona of Boston Brand, an aerialist who performed at a circus until he was murdered in the middle of his act by an assassin with a hook prosthetic hand. His spirit was then reincarnated by the deity Rama Kushna so that he could take revenge on his killer. As a spirit, he is invisible to the mortal eye and has the abilities of flight, intangibility, and the possession of human bodies. Additionally, he has training in unarmed combat, acrobatics, and also practices in occultism.</p></section>
+<section class="part"><p>Deadman has been adapted into a variety of other media, including television, film, and video games.</p></section>
+<section class="part"><h2>Creation</h2></section>
+<section class="part"><p>Arnold Drake spoke on the development of Deadman and revealed the 1966 original concept sketch of the character, which was initially a muscular skeleton. Drake further stated, &quot;They were looking for something to bolster a magazine that was about to die, and I came up with Deadman, and they were going to turn it down, [but] then they bought the idea, but decided to turn down the title, because they were afraid, that the board would not permit them to title [the comic Deadman], because of the Comics Code of Authority, so I said you fight for that, it&#x27;s a good title, they did and Deadman succeeded.</p></section>
+<section class="part"><p>Drake later recalled in an interview, &quot;So here I was in the middle of a Zen-Buddhist movement and I thought, &#x27;Maybe I can use that for my main character.&#x27;&quot;</p></section>
+<section class="part"><h2>Publication appearances</h2></section>
+<section class="part"><p>Deadman&#x27;s first appearance in Strange Adventures #205, written by Arnold Drake and drawn by Carmine Infantino, included the first known depiction of narcotics in a story approved by the Comics Code Authority. The series is most associated with the art and writing of Neal Adams and the writing of Jack Miller, who took over from Infantino and Drake after the first story. The first story and all of the Adams stories were reprinted in 1985 as a seven-issue series.</p></section>
+<section class="part"><p>Although he appeared occasionally in the 1970s and 1980s as a supporting character in various comics, including Jack Kirby&#x27;s Forever People, Deadman did not get his own series again until 1986, in a four-issue limited series written by Andrew Helfer and drawn by José Luis García-López, which picked up the story where Adams left off. Deadman&#x27;s next major storyline was in Action Comics Weekly, in 1988–1989. After this, he starred in the two-issue series Deadman: Love After Death, drawn by Kelley Jones and written by Mike Baron. This was followed by the limited series Deadman: Exorcism in 1992, also written by Mike Baron and drawn by Kelley Jones. Jones&#x27; gaunt, zombie-like rendition of the character would later appear in the pages of Batman. There was a Deadman ongoing series in 2002, which lasted nine issues, as well as a couple of standalone issues. His cameo appearances also continued, including several issues of Alan Moore&#x27;s run on Swamp Thing, and Neil Gaiman&#x27;s The Books of Magic. He had a cameo in books two and three of Batman: Gotham County Line, which was released in November 2005. In 2009, Deadman was a featured title in the Wednesday Comics.</p></section>
+<section class="part"><p>The character and self-titled series have won several awards, including the 1967 Alley Award for Best New Strip (by Arnold Drake and Carmine Infantino in Strange Adventures), and the 1968 Alley Award Hall of Fame (for Neal Adams). DC Comics published a slipcased hardcover edition collecting the original Deadman stories in December 2001. Deadman&#x27;s retconned origin is revealed in Brightest Day #14 (2010), written by Geoff Johns and Peter Tomasi. Deadman had a three-part miniseries called Deadman: Dark Mansion of Forbidden Love written by Sarah Vaughn with art by Lan Medina.</p></section>
+<section class="part"><h2>Fictional character biography</h2></section>
+<section class="part"><p>Circus trapeze artist Boston Brand performs under the name Deadman, a stage persona that includes a red costume and white corpse makeup. When Brand is murdered during a trapeze performance by a mysterious assailant known only as the Hook, his spirit is given the power to possess any living being by the Hindu god Rama Kushna to search for his murderer and obtain justice. It is established in Green Arrow (vol. 4) #4 that Deadman believes Rama is the supreme being of the universe.</p></section>
+<section class="part"><p>At the end of the Neal Adams story line, Deadman seems to discover the truth behind his murder and the ultimate fate of Hook, who killed him as part of an initiation into a society of contract killers. However, the real Hook is one among many one-handed men who work for an organization known as &quot;The Scavengers&quot;. This group steals advanced technology for a profit. Fighting the Scavengers also led to Deadman gaining an artificial body from the Forever People. This group had rented rooms from Trixie Magruder, an old circus companion of Deadman.</p></section>
+<section class="part"><h2>Various missions</h2></section>
+<section class="part"><p>Rama Kushna also maintained a city for some time, called Nanda Parbat, where she rehabilitated criminals with her power. One of the worst was Darius Caldera, who almost destroyed the world when he left the city. Nanda Parbat later fell due to a combined military and mystical force. All the evil people are now back in the real world, still a danger. Brand&#x27;s twin brother, Cleveland, is killed while possessed by Boston, while he&#x27;s performing Boston&#x27;s circus act. The killer was out to kill Boston Brand. Rama also dies to defeat Jonah, a spirit similar to Deadman. Around this time, Deadman assists the Spectre in battling a demon before being forced to fuse with him after the demon injures him.</p></section>
+<section class="part"><p>Later, Deadman receives a birthday present from his diminutive friend, Max Loomis. Max places himself in a trance to &quot;meet&quot; Deadman and the two take a pleasant journey down &quot;memory lane&quot;, mainly Deadman&#x27;s more pleasant memories of Nanda Parbat. Soon after, Loomis meets with old circus friends and Deadman involves himself in a case of suspected murder. Deadman wants to go after the escapees of Nanda Parbat, but Max thinks pursuing the murder is a better course. Over several years, a mysterious stranger has Deadman travel through time to try to save the souls of deceased heroes from Caldera. Due to the mental influence of various forces, Deadman is unable to use the knowledge of the timestream to benefit humanity. With the assistance of the spirits of the deceased heroes, Deadman defeats Caldera and the powers behind him. Max Loomis provides vital help on the material plane. After that, Boston and Loomis decide to hunt down the other Parbat escapees.</p></section>
+<section class="part"><h2>Youth and Hell</h2></section>
+<section class="part"><p>In the Sins of Youth incident, Deadman is one of the dozens of heroes reduced to a preteen age by Klarion the Witch Boy and an alien machine owned by Doiby Dickles. He assists Secret in confronting Teekl, Klarion&#x27;s cat familiar, in an effort to restore everyone. He also joins in the fight against mystically created and mystically altered villains. During Day of Judgment, Boston Brand travels with a group of heroes to the frozen wastelands of Hell. Their goal is to restart the demonic fires, thus recalling all the demons from the earthly plane. An accident strands Brand and the others under the frozen waters of the River Styx, forcing them to live out what would be, to them, Hell. For Brand, it is that the sharpshooter hits him in the shoulder, thus he survives. Brand feels he needs to die to learn &quot;how to live&quot;. His battles against the demons would come back to haunt him. In the four-part Black Baptism miniseries, Deadman and several other &quot;Sentinels of Magic&quot;, the magical group formed after the Day of Judgment incident, are hunted by the Diablos. Partly fueled by revenge, they subdue many of the Sentinels and drain their magic. The JLA eventually rescue them all and destroy all the Diablos.</p></section>
+<section class="part"><h2>Blackest Night</h2></section>
+<section class="part"><p>Boston Brand begins to hear the voices of the dead and his own remains calling for him to protect them. Being a spirit, he is unable to stop his body from being raised as a Black Lantern. He attempts to possess his own body but is ejected after experiencing extreme pain during the attempt. He assists Batman, Robin, and Red Robin in repelling the Black Lantern invasion. Deadman manages to save Commissioner Gordon from the Black Lanterns by possessing the body of his daughter, spiriting them both to safety.</p></section>
+<section class="part"><p>Deadman is later sent by Batman to possess Jason Blood, invoking the power of Etrigan. Deadman uses Etrigan&#x27;s demon flame to hold back the Black Lanterns, but struggles to maintain control of his body and is forced out. Deadman then frees Batman and Red Robin, who had frozen themselves to escape the Black Lanterns&#x27; onslaught. He is later seen inside the Black Lantern Damage&#x27;s ring, apparently having followed Jean Loring, Mera and the Atom when they shrank down to enter it. He frees Mera and the Atom from Loring by briefly possessing her, allowing them to return to normal size. During this incident, he says he believes possessing the Black Lanterns causes him damage. He is later seen at Nanda Parbat, attempting to stop the Black Lanterns attempting to pass through the spiritual barrier by taking over their bodies and ripping them apart. He briefly loses himself to a Black Lantern&#x27;s personality, but is saved by the Phantom Stranger. The Stranger convinces Deadman to enter his body again, telling them it is his destiny to bring it within Nanda Parbat. With the Stranger&#x27;s help, Deadman forces the black ring off his body, bringing it through the gate of Nanda Parbat. The body, which the Stranger states is of &quot;singular importance&quot;, is placed under the gatekeeper and Blue Devil&#x27;s protection, and Deadman heads out, intent on sharing the information he gleaned while inside the Black Lanterns with Hal Jordan. In the aftermath of the final battle, Deadman is restored to life by a White Lantern ring.</p></section>
+<section class="part"><h2>Brightest Day</h2></section>
+<section class="part"><p>In the 2010–11 miniseries Brightest Day, Deadman discovers that his white ring can resurrect others. He begins to acclimate to living again, including exercising self-preservational habits, but expresses reservations about being alive again. As he attempts to learn what his mission on Earth is, he teams up with Hawk and Dove. Deadman learns that he will cross paths with the person the Entities chose to guard the Earth. The Entity also instructs Deadman to embrace life and those around him, as he led a selfish life in his previous one, realizing the value of others only after he died. In learning to appreciate his new life, Deadman realizes that he and Dove have fallen in love, and reconnects with his grandfather.</p></section>
+<section class="part"><p>The Entity also tells Deadman that when Nekron attacked Earth, he created a &quot;dark avatar&quot; who will try to destroy the Star City forest and Earth&#x27;s soul. The Entity reveals that Earth&#x27;s savior is Alec Holland, and the &quot;dark avatar&quot; is a corrupted Swamp Thing. After Captain Boomerang accidentally kills Deadman, he gives his power ring to Holland, transforming him into a new Swamp Thing who kills the original.</p></section>
+<section class="part"><h2>The New 52</h2></section>
+<section class="part"><p>In The New 52 continuity reboot, Deadman&#x27;s origins are reimagined in the initial run of the anthology series DC Universe Presents. After living a selfish life as Boston Brand, he is forced to possess people as Deadman following his assassination to solve their problems and avoid being sent to Hell. He also features as a member of the supernatural team, Justice League Dark. Deadman uses his possession talents to help take down various supernatural threats, such as Doctor Mist and Felix Faust. Despite their earlier claim, he and Dove try to rekindle their love. However, their attempt fails as Deadman insists on carrying on their relationship forward using borrowed bodies, while Dove shows disdain and repulsion to the idea. Furthermore, by helping out June Moone, they both gain the enmity of a crazed Enchantress.</p></section>
+<section class="part"><h2>DC Rebirth</h2></section>
+<section class="part"><p>As part of the DC Rebirth relaunch, a three-part miniseries, Deadman: Dark Mansion of Forbidden Love was released in October 2016. The story featured the creative team of writer Sarah Vaughn and artist Lan Medina. Deadman also appears in the Trinity book, focused on Batman, Superman, and Wonder Woman, along with Justice League Dark teammates Zatanna and John Constantine.</p></section>
+<section class="part"><h2>Dawn of DC</h2></section>
+<section class="part"><p>In The New Golden Age, Deadman helps Doctor Fate and Detective Chimp fight Per Degaton and investigate Hauhet, the new guiding force behind the Helmet of Fate.</p></section>
+<section class="part"><p>Deadman is a central character in the Knight Terrors event, where he helps battle the nightmare-controlling villain Insomnia. He sacrifices himself to defeat Insomnia, but is resurrected by Rama Kushna.</p></section>
+<section class="part"><h2>Powers and abilities</h2></section>
+<section class="part"><p>As a disembodied spirit, Deadman can fly, become intangible, and possess others. As a White Lantern, he is able to teleport, heal others, and create energy constructs.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>الرجل الميت هو بطل خارق يظهر في الكتب المصورة الأمريكية التي تنشرها دي سي كوميكس. تم إنشاء الشخصية بواسطة الكاتب أرنولد دريك والفنان كارمين إنفانتينو، وقد ظهرت الشخصية لأول مرة في Strange Adventures #205 (1967). لقد كان شخصية داعمة متكررة في العديد من العناوين المصورة منذ السبعينيات، بالإضافة إلى كونه بطل الرواية في بعض الأحيان في العديد من المسلسلات المحدودة. في أدواره الداعمة، غالبًا ما يعمل كعضو في فرق الأبطال الخارقين مثل Justice League Dark ويعمل كوكيل متكرر وغير مرئي لباتمان.</p></section>
+<section class="part"><p>Deadman هي شخصية البطل الخارق لبوسطن براند، وهو طيار جوي قدم عرضًا في السيرك حتى قُتل في منتصف عمله على يد قاتل بيد صناعية خطافية. ثم تجسدت روحه من جديد على يد الإله راما كوشنا حتى يتمكن من الانتقام من قاتله. كروح، فهو غير مرئي للعين البشرية ويتمتع بقدرات الطيران وعدم الملموسة وامتلاك أجساد بشرية. بالإضافة إلى ذلك، فقد تدرب على القتال غير المسلح، والألعاب البهلوانية، وكذلك ممارسات السحر والتنجيم.</p></section>
+<section class="part"><p>لقد تم تكييف Deadman في مجموعة متنوعة من الوسائط الأخرى، بما في ذلك التلفزيون والأفلام وألعاب الفيديو.</p></section>
+<section class="part"><h2>الخلق</h2></section>
+<section class="part"><p>تحدث أرنولد دريك عن تطور Deadman وكشف عن الرسم التخطيطي الأصلي للشخصية لعام 1966، والذي كان في البداية عبارة عن هيكل عظمي عضلي. صرح دريك أيضًا، "لقد كانوا يبحثون عن شيء لدعم مجلة كانت على وشك الموت، وتوصلت إلى Deadman، وكانوا سيرفضونها، [لكن] بعد ذلك اشتروا الفكرة، لكنهم قرروا رفض العنوان، لأنهم كانوا خائفين من أن مجلس الإدارة لن يسمح لهم بتسمية [Deadman الكوميدي]، بسبب قانون سلطة القصص المصورة، لذلك قلت إنك تقاتل من أجل ذلك، إنه عنوان جيد، لقد فعلوا ذلك ونجح Deadman.</p></section>
+<section class="part"><p>يتذكر دريك لاحقًا في إحدى المقابلات: "لقد كنت هنا في منتصف حركة زن البوذية وفكرت، ربما يمكنني استخدام ذلك لشخصيتي الرئيسية".</p></section>
+<section class="part"><h2>ظهور النشر</h2></section>
+<section class="part"><p>أول ظهور لـ Deadman في Strange Adventures #205، الذي كتبه أرنولد دريك ورسمه كارمين إنفانتينو، تضمن أول تصوير معروف للمخدرات في قصة تمت الموافقة عليها من قبل هيئة قانون القصص المصورة. ترتبط السلسلة بشكل كبير بفن وكتابة نيل آدامز وكتابة جاك ميلر الذي تولى المسؤولية خلفًا لإنفانتينو ودريك بعد القصة الأولى. أعيد طبع القصة الأولى وجميع قصص آدامز في عام 1985 كسلسلة من سبعة أعداد.</p></section>
+<section class="part"><p>على الرغم من ظهوره أحيانًا في السبعينيات والثمانينيات كشخصية داعمة في العديد من القصص المصورة، بما في ذلك فيلم Forever People لجاك كيربي، إلا أن Deadman لم يحصل على سلسلته الخاصة مرة أخرى حتى عام 1986، في سلسلة محدودة مكونة من أربعة أعداد كتبها أندرو هيلفر ورسمها خوسيه لويس غارسيا لوبيز، والتي التقطت القصة من حيث توقف آدامز. كانت القصة الرئيسية التالية لـ Deadman في Action Comics Weekly، في 1988-1989. بعد ذلك، قام ببطولة المسلسل المكون من إصدارين Deadman: Love After Death، الذي رسمه كيلي جونز وكتبه مايك بارون. تبع ذلك السلسلة المحدودة Deadman: Exorcism في عام 1992، والتي كتبها أيضًا مايك بارون ورسمها كيلي جونز. سيظهر عرض جونز الهزيل الذي يشبه الزومبي للشخصية لاحقًا في صفحات باتمان. كانت هناك سلسلة Deadman مستمرة في عام 2002، والتي استمرت لتسعة أعداد، بالإضافة إلى عددين مستقلين. استمر ظهوره أيضًا، بما في ذلك العديد من إصدارات آلان مور في Swamp Thing، وNeil Gaiman's The Books of Magic. لقد ظهر في الكتابين الثاني والثالث من باتمان: خط مقاطعة جوثام، الذي صدر في نوفمبر 2005. في عام 2009، كان Deadman عنوانًا مميزًا في الأربعاء كاريكاتير.</p></section>
+<section class="part"><p>فازت الشخصية والسلسلة التي تحمل عنوانًا ذاتيًا بالعديد من الجوائز، بما في ذلك جائزة Alley لعام 1967 لأفضل شريط جديد (بقلم أرنولد دريك وكارمين إنفانتينو في Strange Adventures)، وجائزة Alley Award Hall of Fame لعام 1968 (لنيل آدامز). نشرت دي سي كوميكس طبعة ذات غلاف مقوى تجمع قصص Deadman الأصلية في ديسمبر 2001. تم الكشف عن أصل Deadman المُعاد تكوينه في Brightest Day # 14 (2010)، الذي كتبه جيف جونز وبيتر توماسي. كان لدى Deadman مسلسل قصير من ثلاثة أجزاء يسمى Deadman: Dark Mansion of Forbidden Love كتبه سارة فون مع فن لان ميدينا.</p></section>
+<section class="part"><h2>سيرة شخصية خيالية</h2></section>
+<section class="part"><p>يؤدي فنان الأرجوحة في السيرك بوسطن براند عروضه تحت اسم Deadman، وهي شخصية مسرحية تتضمن زيًا أحمر ومكياج جثة أبيض. عندما يُقتل براند أثناء أداء أرجوحة على يد مهاجم غامض يُعرف باسم الخطاف، تُمنح روحه القدرة على امتلاك أي كائن حي من قبل الإله الهندوسي راما كوشنا للبحث عن قاتله والحصول على العدالة. ثبت في Green Arrow (المجلد 4) # 4 أن ديدمان يعتقد أن راما هو الكائن الأسمى في الكون.</p></section>
+<section class="part"><p>في نهاية قصة نيل آدامز، يبدو أن ديدمان اكتشف الحقيقة وراء مقتله والمصير النهائي لهوك، الذي قتله كجزء من انضمامه إلى مجتمع القتلة المتعاقدين. ومع ذلك، فإن هوك الحقيقي هو واحد من بين العديد من الرجال ذوي اليد الواحدة الذين يعملون في منظمة تُعرف باسم "الزبالين". هذه المجموعة تسرق التكنولوجيا المتقدمة من أجل الربح. أدى قتال الزبالين أيضًا إلى حصول Deadman على جسد اصطناعي من Forever People. استأجرت هذه المجموعة غرفًا من تريكسي ماجرودر، رفيقة ديدمان القديمة في السيرك.</p></section>
+<section class="part"><h2>مهمات مختلفة</h2></section>
+<section class="part"><p>كما احتفظت راما كوشنا بمدينة تدعى ناندا باربات لبعض الوقت، حيث أعادت تأهيل المجرمين بقوتها. أحد أسوأ هؤلاء كان داريوس كالديرا، الذي كاد أن يدمر العالم عندما غادر المدينة. سقطت ناندا باربات لاحقًا بسبب القوة العسكرية والصوفية المشتركة. لقد عاد جميع الأشرار الآن إلى العالم الحقيقي، وما زالوا يشكلون خطرًا. قُتل شقيق براند التوأم، كليفلاند، أثناء استحواذ بوسطن عليه، أثناء قيامه بأداء عرض سيرك في بوسطن. كان القاتل خارجًا لقتل بوسطن براند. يموت راما أيضًا ليهزم جونا، روح مشابهة لـ ديدمان. في هذا الوقت تقريبًا، يساعد Deadman الشبح في محاربة الشيطان قبل أن يُجبر على الاندماج معه بعد أن أصابه الشيطان.</p></section>
+<section class="part"><p>في وقت لاحق، يتلقى ديدمان هدية عيد ميلاد من صديقه الصغير ماكس لوميس. يضع ماكس نفسه في نشوة "للقاء" Deadman ويقوم الاثنان برحلة ممتعة عبر "ممر الذاكرة"، وخاصة ذكريات Deadman الأكثر متعة عن Nanda Parbat. بعد فترة وجيزة، يلتقي لوميس بأصدقاء السيرك القدامى ويتورط ديدمان في قضية قتل مشتبه بها. يريد "ديدمان" ملاحقة الهاربين من "ناندا باربات"، لكن "ماكس" يعتقد أن متابعة جريمة القتل هي المسار الأفضل. على مدى عدة سنوات، قام شخص غريب غامض بجعل Deadman يسافر عبر الزمن لمحاولة إنقاذ أرواح الأبطال المتوفين من كالديرا. نظرًا للتأثير العقلي للقوى المختلفة، فإن Deadman غير قادر على استخدام معرفة الجدول الزمني لإفادة البشرية. بمساعدة أرواح الأبطال المتوفين، يهزم ديدمان كالديرا والقوى التي تقف وراءه. يقدم ماكس لوميس مساعدة حيوية على المستوى المادي. بعد ذلك، قررت بوسطن ولوميس مطاردة الهاربين الآخرين من باربات.</p></section>
+<section class="part"><h2>الشباب والجحيم</h2></section>
+<section class="part"><p>في حادثة خطايا الشباب، يعد Deadman واحدًا من عشرات الأبطال الذين تم تقليصهم إلى سن المراهقة بواسطة Klarion the Witch Boy وآلة فضائية يملكها Doiby Dickles. إنه يساعد Secret في مواجهة Teekl، قطة Klarion المألوفة، في محاولة لاستعادة الجميع. ينضم أيضًا إلى القتال ضد الأشرار الذين تم خلقهم بطريقة غامضة وتم تغييرهم بطريقة غامضة. خلال يوم القيامة، تسافر بوسطن براند مع مجموعة من الأبطال إلى الأراضي القاحلة المتجمدة في الجحيم. هدفهم هو إعادة إشعال النيران الشيطانية، وبالتالي استدعاء جميع الشياطين من المستوى الأرضي. يؤدي حادث إلى بقاء براند والآخرين تحت المياه المتجمدة لنهر ستيكس، مما يجبرهم على العيش في ما يمكن أن يكون بالنسبة لهم جحيمًا. بالنسبة لبراند، الأمر هو أن القناص يضربه في كتفه، فينجو. يشعر براند أنه بحاجة إلى الموت ليتعلم "كيف يعيش". ستعود معاركه ضد الشياطين لتطارده. في المسلسل القصير Black Baptism المكون من أربعة أجزاء، يتم مطاردة Deadman والعديد من "Sentinels of Magic"، المجموعة السحرية التي تشكلت بعد حادثة يوم القيامة، من قبل Diablos. مدفوعًا جزئيًا بالانتقام، قاموا بإخضاع العديد من الحراس واستنزفوا سحرهم. في النهاية ينقذهم JLA جميعًا ويدمر كل Diablos.</p></section>
+<section class="part"><h2>أحلك ليلة</h2></section>
+<section class="part"><p>يبدأ بوسطن براند في سماع أصوات الموتى وبقاياه تطالبه بحمايتهم. كونه روحًا، فهو غير قادر على منع جسده من الظهور باعتباره فانوسًا أسود. يحاول امتلاك جسده ولكن يتم طرده بعد أن عانى من ألم شديد أثناء المحاولة. إنه يساعد باتمان وروبن وريد روبن في صد غزو الفانوس الأسود. تمكن Deadman من إنقاذ المفوض Gordon من Black Lanterns من خلال حيازة جثة ابنته، ونقلهما إلى بر الأمان.</p></section>
+<section class="part"><p>تم إرسال Deadman لاحقًا بواسطة Batman لامتلاك Jason Blood، مستحضرًا قوة Etrigan. يستخدم Deadman شعلة Etrigan الشيطانية لإيقاف Black Lanterns، لكنه يكافح من أجل الحفاظ على السيطرة على جسده ويُجبر على الخروج. يقوم Deadman بعد ذلك بتحرير Batman وRed Robin، اللذين جمدا نفسيهما هربًا من هجوم Black Lanterns. تمت رؤيته لاحقًا داخل حلقة Black Lantern Damage، ويبدو أنه تبع جان لورينج وميرا والذرة عندما انكمشوا لدخولها. يحرر Mera وAtom من Loring بامتلاكها لفترة وجيزة، مما يسمح لهما بالعودة إلى الحجم الطبيعي. خلال هذه الحادثة، قال إنه يعتقد أن امتلاك الفوانيس السوداء يسبب له الضرر. شوهد لاحقًا في ناندا باربات، وهو يحاول إيقاف محاولة الفوانيس السوداء المرور عبر الحاجز الروحي من خلال الاستيلاء على أجسادهم وتمزيقهم. لقد فقد نفسه لفترة وجيزة أمام شخصية Black Lantern، ولكن تم إنقاذه بواسطة Phantom Stranger. يقنع الغريب ديدمان بدخول جسده مرة أخرى، ويخبرهم أن قدره هو إحضاره داخل ناندا باربات. بمساعدة الغريب، يقوم Deadman بإخراج الخاتم الأسود من جسده، ويدخله عبر بوابة Nanda Parbat. يتم وضع الجثة، التي يقول الغريب إنها "ذات أهمية فريدة"، تحت حارس البوابة وحماية الشيطان الأزرق، ويخرج ديدمان، عازمًا على مشاركة المعلومات التي حصل عليها أثناء وجوده داخل الفوانيس السوداء مع هال جوردان. في أعقاب المعركة النهائية، تمت استعادة Deadman إلى الحياة بواسطة حلقة White Lantern.</p></section>
+<section class="part"><h2>ألمع يوم</h2></section>
+<section class="part"><p>في المسلسل القصير 2010-11 ألمع يوم، يكتشف ديدمان أن خاتمه الأبيض يمكنه إحياء الآخرين. يبدأ في التأقلم مع الحياة مرة أخرى، بما في ذلك ممارسة عادات الحفاظ على الذات، لكنه يعرب عن تحفظاته بشأن العودة إلى الحياة مرة أخرى. أثناء محاولته معرفة مهمته على الأرض، يتعاون مع هوك ودوف. يتعلم Deadman أنه سيلتقي بالشخص الذي اختارته الكيانات لحراسة الأرض. كما يوجه الكيان Deadman إلى احتضان الحياة ومن حوله، حيث عاش حياة أنانية في حياته السابقة، ولم يدرك قيمة الآخرين إلا بعد وفاته. أثناء تعلم تقدير حياته الجديدة، يدرك ديدمان أنه وقع في الحب مع دوف، ويتواصل مجددًا مع جده.</p></section>
+<section class="part"><p>يخبر الكيان أيضًا Deadman أنه عندما هاجم Nekron الأرض، أنشأ "صورة رمزية مظلمة" ستحاول تدمير غابة Star City وروح الأرض. يكشف الكيان أن منقذ الأرض هو أليك هولاند، وأن "الصورة الرمزية المظلمة" هي شيء مستنقع تالف. بعد أن قتل الكابتن بوميرانج ديدمان عن طريق الخطأ، أعطى خاتم قوته إلى هولندا، وحوّله إلى شيء مستنقع جديد يقتل الأصل.</p></section>
+<section class="part"><h2>الجديد 52</h2></section>
+<section class="part"><p>في إعادة تشغيل الاستمرارية 52 الجديدة، تمت إعادة تصور أصول Deadman في التشغيل الأولي لسلسلة المختارات DC Universe Presents. بعد أن عاش حياة أنانية مثل بوسطن براند، اضطر إلى امتلاك أشخاص مثل Deadman بعد اغتياله لحل مشاكلهم وتجنب إرسالهم إلى الجحيم. كما أنه يظهر كعضو في الفريق الخارق للطبيعة، Justice League Dark. يستخدم Deadman مواهبه في الاستحواذ للمساعدة في القضاء على العديد من التهديدات الخارقة للطبيعة، مثل Doctor Mist وFelix Faust. على الرغم من ادعاءاتهم السابقة، يحاول هو ودوف إحياء حبهما من جديد. ومع ذلك، فإن محاولتهم باءت بالفشل حيث أصر ديدمان على المضي قدمًا في علاقتهم باستخدام أجساد مستعارة، بينما يظهر دوف ازدراءًا ونفورًا من الفكرة. علاوة على ذلك، من خلال مساعدة June Moone، يكتسب كلاهما عداوة ساحرة مجنونة.</p></section>
+<section class="part"><h2>ولادة العاصمة</h2></section>
+<section class="part"><p>كجزء من إعادة إطلاق DC Rebirth، تم إصدار مسلسل قصير من ثلاثة أجزاء، Deadman: Dark Mansion of Forbidden Love في أكتوبر 2016. ظهرت القصة على الفريق الإبداعي للكاتبة سارة فون والفنانة لان ميدينا. يظهر Deadman أيضًا في كتاب Trinity، الذي يركز على Batman وSuperman وWonder Woman، جنبًا إلى جنب مع زملائه في فريق Justice League Dark Zatanna وجون قسطنطين.</p></section>
+<section class="part"><h2>فجر العاصمة</h2></section>
+<section class="part"><p>في العصر الذهبي الجديد، يساعد Deadman دكتور Fate والمحقق Chimp في قتال Per Degaton والتحقيق في Hauhet، القوة التوجيهية الجديدة وراء خوذة القدر.</p></section>
+<section class="part"><p>Deadman هو شخصية مركزية في حدث Knight Terrors، حيث يساعد في محاربة الشرير الذي يتحكم في الكابوس Insomnia. لقد ضحى بنفسه لهزيمة الأرق، لكن راما كوشنا قام بإحيائه.</p></section>
+<section class="part"><h2>القوى والقدرات</h2></section>
+<section class="part"><p>باعتباره روحًا بلا جسد، يستطيع Deadman الطيران، ويصبح غير ملموس، ويمتلك الآخرين. بصفته White Lantern، فهو قادر على النقل الفوري وشفاء الآخرين وإنشاء تركيبات الطاقة.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="matt-turner-neighbours">Matt Turner (Neighbours)</a></div></div></div>
+
+<div class="rate" data-k="deadman-character" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Deadman_(character)" target="_blank" rel="noopener">Wikipedia &mdash; Deadman (character)</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Deadman_(character)" target="_blank" rel="noopener">ويكيبيديا &mdash; Deadman (character)</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

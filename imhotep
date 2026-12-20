@@ -1,0 +1,287 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Imhotep" data-title-ar="Imhotep"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imhotep &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/imhotep"><meta property="og:url" content="https://strange-history.pages.dev/imhotep"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Imhotep"><meta property="og:description" content="The location of his tomb remains unknown, despite efforts to find it.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/2/26/Imhotep%2C_donated_by_Padisu_MET_DP164134_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Egypt" data-ar="مصر">Egypt</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Imhotep%2C_donated_by_Padisu_MET_DP164134_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Egypt" data-ar="مصر">Egypt</div><h1 data-en="Imhotep" data-ar="Imhotep">Imhotep</h1>
+<p class="hook" data-en="Imhotep (/ɪmˈhoʊtɛp/; Ancient Egyptian: ỉỉ-m-ḥtp &quot;(the one who) comes in peace&quot;; fl." data-ar="">Imhotep (/ɪmˈhoʊtɛp/; Ancient Egyptian: ỉỉ-m-ḥtp &quot;(the one who) comes in peace&quot;; fl.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>5 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,106 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Imhotep (/ɪmˈhoʊtɛp/; Ancient Egyptian: ỉỉ-m-ḥtp &quot;(the one who) comes in peace&quot;; fl. late 27th century BC) was an Egyptian chancellor to the King Djoser, possible architect of Djoser&#x27;s step pyramid, and high priest of the sun god Ra at Heliopolis. Very little is known of Imhotep as a historical figure, but in the 3,000 years following his death, he was gradually glorified and deified.</p></section>
+<section class="part"><p>Traditions from long after Imhotep&#x27;s death treated him as a great author of wisdom texts and especially as a physician. No extant text from his lifetime mentions these capacities, and none mention his name in the first 1,200 years following his death. The Westcar Papyrus of the Hyksos period, written in classical Middle Egyptian (likely around the 13th Dynasty), contains a story about an official performing a miracle for Djoser, possibly Imhotep. However, this section is badly damaged and no mention of this character&#x27;s name survived.[page needed]</p></section>
+<section class="part"><p>Apart from the two short contemporary inscriptions that establish him as chancellor to the Pharaoh, the first surviving text to name Imhotep dates to the time of Amenhotep III (c. 1391–1353 BC). It is addressed to the owner of a tomb and reads:</p></section>
+<section class="part"><p>The wab-priest may give offerings to your ka. The wab-priests may stretch to you their arms with libations on the soil, as it is done for Imhotep with the remains of the water bowl.</p></section>
+<section class="part"><p>It appears that this libation to Imhotep was done regularly, as they are attested on papyri associated with statues of Imhotep until the Late Period (c. 664–332 BC). Wildung (1977) explains the origin of this cult as a slow evolution of intellectuals&#x27; memory of Imhotep, from his death onward. Gardiner finds the cult of Imhotep during the New Kingdom (c. 1550–1077 BC) sufficiently distinct from the usual offerings made to other commoners that the epithet &quot;demigod&quot; is likely justified to describe his veneration.</p></section>
+<section class="part"><p>The first references to the healing abilities of Imhotep occur from the Thirtieth Dynasty (c. 380–343 BC) onward, some 2,200 years after his death.: 127: 44</p></section>
+<section class="part"><p>Imhotep is among fewer than a dozen non-royal Egyptians who were deified after their deaths. The center of his cult was in Memphis. The location of his tomb remains unknown, despite efforts to find it.</p></section>
+<section class="part"><h2>Historicity</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Imhotep_JE_49889.png/250px-Imhotep_JE_49889.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Drawing of statue JE 49889 base inscription, which mentions Imhotep - GDK, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Imhotep_JE_49889.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Imhotep&#x27;s historicity is confirmed by two contemporary inscriptions made during his lifetime on the base or pedestal of one of Djoser&#x27;s statues (Cairo JE 49889) and also by a graffito on the enclosure wall surrounding Sekhemkhet&#x27;s unfinished step pyramid. The latter inscription suggests that Imhotep outlived Djoser by a few years and went on to serve in the construction of King Sekhemkhet&#x27;s pyramid, which was abandoned due to this ruler&#x27;s brief reign.</p></section>
+<section class="part"><p>Imhotep held the ambiguous title bity sensen or bity senwy, unique in ancient Egyptian history. This literally translates as &quot;the King of Lower Egypt, the two brothers&quot;, and could be interpreted to mean that Imhotep might have been twin brother of Pharaoh, which would explain his high position; with no known individuals with similar titles, however, interpretation remains highly speculative. If not a blood relative, he might have been the King&#x27;s confidant or childhood friend.</p></section>
+<section class="part"><h2>Architecture and engineering</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sakkara%2C_la_pyramide_LCCN2017656975.jpg/250px-Sakkara%2C_la_pyramide_LCCN2017656975.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The step pyramid of Djoser - Photoglob Co., publisher, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Sakkara%2C_la_pyramide_LCCN2017656975.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Imhotep was one of the chief officials of the Pharaoh Djoser. Concurring with much later legends, Egyptologists credit him with the design and construction of the Pyramid of Djoser, a step pyramid at Saqqara built during the 3rd Dynasty. He may also have been responsible for the first known use of stone columns to support a building. Despite these later attestations, the pharaonic Egyptians themselves never credited Imhotep as the designer of the stepped pyramid, nor with the invention of stone architecture.</p></section>
+<section class="part"><h2>God of medicine</h2></section>
+<section class="part"><p>Two thousand years after his death, Imhotep&#x27;s status had risen to that of a god of medicine and healing. Eventually, Imhotep was equated with Thoth, the god of architecture, mathematics, and medicine, and patron of scribes: Imhotep&#x27;s cult was merged with that of his own former tutelary god.</p></section>
+<section class="part"><p>He was revered in the region of Thebes as the &quot;brother&quot; of Amenhotep, son of Hapu – another deified architect – in the temples dedicated to Thoth.: v3, p104 Because of his association with health, the Greeks equated Imhotep with Asklepios, their own god of health who also was a deified mortal.</p></section>
+<section class="part"><p>According to myth, Imhotep&#x27;s mother was a mortal named Khereduankh, she too being eventually revered as a demi-goddess as the daughter of Banebdjedet. Alternatively, since Imhotep was known as the &quot;Son of Ptah&quot;,: v?, p106 [volume and issue needed] his mother was sometimes claimed to be Sekhmet, the patron of Upper Egypt whose consort was Ptah.</p></section>
+<section class="part"><h2>Post-Alexander period</h2></section>
+<section class="part"><p>The Upper Egyptian Famine Stela, which dates from the Ptolemaic period (305–30 BC), bears an inscription containing a legend about a famine lasting seven years during the reign of Djoser. Imhotep is credited with having been instrumental in ending it. One of his priests explained the connection between the god Khnum and the rise of the Nile to the Pharaoh, who then had a dream in which the Nile god spoke to him, promising to end the drought.</p></section>
+<section class="part"><p>A demotic papyrus from the temple of Tebtunis, dating to the 2nd century AD, preserves a long story about Imhotep. The Pharaoh Djoser plays a prominent role in the story, which also mentions Imhotep&#x27;s family; his father the god Ptah, his mother Khereduankh, and his younger sister Renpetneferet. At one point Djoser desires Renpetneferet, and Imhotep disguises himself and tries to rescue her. The text also refers to the royal tomb of Djoser. Part of the legend includes an anachronistic battle between the Old Kingdom and the Assyrian armies where Imhotep fights an Assyrian sorceress in a duel of magic.</p></section>
+<section class="part"><p>As an instigator of Egyptian culture, Imhotep&#x27;s idealized image lasted well into the Roman period. In the Ptolemaic period, the Egyptian priest and historian Manetho credited him with inventing the method of a stone-dressed building during Djoser&#x27;s reign, although he was not the first to actually build with stone. Stonewalling, flooring, lintels, and jambs had appeared sporadically during the Archaic Period, even though it is true that a building the size of the step pyramid made entirely out of stone had never before been constructed. Before Djoser, Kings were buried in mastaba tombs.</p></section>
+<section class="part"><h2>Medicine</h2></section>
+<section class="part"><p>Egyptologist James Peter Allen states that &quot;The Greeks equated him with their own god of medicine, Asklepios, although ironically, there is no evidence that Imhotep himself was a physician.&quot;</p></section>
+<section class="part"><p>In his Pulitzer-prize winning “biography” of cancer – The Emperor of All Maladies – Siddhartha Mukherjee cites the oldest identified written diagnosis of cancer to Imhotep.</p></section>
+<section class="part"><h2>In popular culture</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/09/An_invocation_to_I-em-hetep%2C_the_Egyptian_deity_of_medicine._Wellcome_V0018149.jpg/250px-An_invocation_to_I-em-hetep%2C_the_Egyptian_deity_of_medicine._Wellcome_V0018149.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Ernest Board: An invocation to I-em-hetep, the Egyptian deity of medicine, c. 1912 - https://wellcomeimages.org/indexplus/obf_images/be/0d/212a812963673e93, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:An_invocation_to_I-em-hetep%2C_the_Egyptian_deity_of_medicine._Wellcome_V0018149.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Imhotep&#x27;s name is shared by the antagonist of the 1932 film The Mummy, along with its 1999 remake and the latter&#x27;s 2001 sequel.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>إمحوتب (/ɪmˈhoʊtɛp/؛ المصرية القديمة: ỉỉ-m-ḥtp "(الشخص الذي) يأتي بسلام"؛ فلوريدا. أواخر القرن السابع والعشرين قبل الميلاد) كان مستشارًا مصريًا للملك زوسر، والمهندس المحتمل لهرم زوسر المدرج، ورئيس كهنة إله الشمس رع في مصر الجديدة. لا يُعرف سوى القليل جدًا عن إمحوتب كشخصية تاريخية، ولكن خلال 3000 عام بعد وفاته، تم تمجيده وتأليهه تدريجيًا.</p></section>
+<section class="part"><p>تعاملت التقاليد التي تعود إلى فترة طويلة بعد وفاة إمحوتب باعتباره مؤلفًا عظيمًا لنصوص الحكمة وخاصة كطبيب. لا يوجد نص موجود من حياته يذكر هذه الصفات، ولم يذكر أي منهم اسمه في أول 1200 سنة بعد وفاته. تحتوي بردية وستكار الخاصة بفترة الهكسوس، المكتوبة باللغة المصرية الوسطى الكلاسيكية (على الأرجح في الأسرة الثالثة عشرة تقريبًا)، على قصة عن مسؤول يقوم بمعجزة لزوسر، ربما لإمحوتب. ومع ذلك، فإن هذا القسم تعرض لأضرار بالغة ولم يبق أي ذكر لاسم هذه الشخصية.[الصفحة مطلوبة]</p></section>
+<section class="part"><p>بصرف النظر عن النقوش القصيرة المعاصرة التي تثبت أنه مستشار للفرعون، فإن أول نص باقٍ يذكر اسم إمحوتب يعود تاريخه إلى زمن أمنحتب الثالث (حوالي ١٣٩١–١٣٥٣ قبل الميلاد). وهي موجهة إلى صاحب القبر ونصها:</p></section>
+<section class="part"><p>قد يقدم الكاهن الواب القرابين لكا. قد يمدّ كهنة الواب أذرعهم إليك بإراقة السوائل على التربة، كما يحدث مع إمحوتب مع بقايا وعاء الماء.</p></section>
+<section class="part"><p>يبدو أن إراقة الخمر لإمحوتب كانت تتم بانتظام، كما هو موثق على البرديات المرتبطة بتماثيل إمحوتب حتى العصر المتأخر (حوالي 664-332 قبل الميلاد). يشرح ويلدونج (1977) أصل هذه العبادة على أنها تطور بطيء لذاكرة المثقفين عن إمحوتب، منذ وفاته فصاعدًا. يرى جاردينر أن عبادة إمحوتب خلال عصر الدولة الحديثة (حوالي 1550-1077 قبل الميلاد) تختلف بشكل كافٍ عن القرابين المعتادة المقدمة لعامة الناس الآخرين، مما يجعل لقب "نصف إله" مبررًا على الأرجح لوصف تبجيله.</p></section>
+<section class="part"><p>الإشارات الأولى إلى قدرات إيمحوتب العلاجية تعود إلى الأسرة الثلاثين (حوالي 380-343 قبل الميلاد) وما بعده، أي بعد حوالي 2200 عام من وفاته.: 127: 44</p></section>
+<section class="part"><p>إمحوتب هو من بين أقل من عشرة من المصريين غير الملكيين الذين تم تأليههم بعد وفاتهم. وكان مركز طائفته في ممفيس. ولا يزال مكان قبره مجهولا، على الرغم من الجهود المبذولة للعثور عليه.</p></section>
+<section class="part"><h2>التاريخية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Imhotep_JE_49889.png/250px-Imhotep_JE_49889.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Drawing of statue JE 49889 base inscription, which mentions Imhotep - GDK, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Imhotep_JE_49889.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تم تأكيد تاريخية إمحوتب من خلال نقشين معاصرين تم كتابتهما خلال حياته على قاعدة أو قاعدة أحد تماثيل زوسر (القاهرة JE 49889) وأيضًا من خلال الكتابة على الجدران على الجدار المحيط بهرم سخمخت المدرج غير المكتمل. يشير النقش الأخير إلى أن إمحوتب عاش بعد زوسر ببضع سنوات واستمر في العمل في بناء هرم الملك سخمخت، الذي تم التخلي عنه بسبب فترة حكم هذا الحاكم القصيرة.</p></section>
+<section class="part"><p>حمل إمحوتب اللقب الغامض bity Sensen أو bity senwy، وهو لقب فريد من نوعه في التاريخ المصري القديم. يُترجم هذا حرفيًا على أنه "ملك مصر السفلى، الأخوين"، ويمكن تفسيره على أنه يعني أن إمحوتب ربما كان الأخ التوأم لفرعون، وهو ما يفسر مكانته الرفيعة؛ ومع عدم وجود أفراد معروفين يحملون ألقابًا مماثلة، يظل التفسير تخمينيًا إلى حد كبير. إذا لم يكن قريبًا بالدم، فربما كان صديقًا مقربًا للملك أو صديقًا للطفولة.</p></section>
+<section class="part"><h2>الهندسة المعمارية والهندسة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sakkara%2C_la_pyramide_LCCN2017656975.jpg/250px-Sakkara%2C_la_pyramide_LCCN2017656975.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The step pyramid of Djoser - Photoglob Co., publisher, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Sakkara%2C_la_pyramide_LCCN2017656975.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وكان إمحوتب أحد كبار مسئولي الفرعون زوسر. وبالتوافق مع الأساطير اللاحقة، ينسب إليه علماء المصريات الفضل في تصميم وبناء هرم زوسر، وهو هرم مدرج في سقارة تم بناؤه خلال الأسرة الثالثة. وربما كان أيضًا مسؤولاً عن أول استخدام معروف للأعمدة الحجرية لدعم المبنى. على الرغم من هذه الشهادات اللاحقة، لم ينسب الفراعنة المصريون أنفسهم أبدًا الفضل إلى إمحوتب باعتباره مصمم الهرم المدرج، ولا في اختراع العمارة الحجرية.</p></section>
+<section class="part"><h2>إله الطب</h2></section>
+<section class="part"><p>وبعد ألفي عام من وفاته، ارتقت مكانة إمحوتب إلى مرتبة إله الطب والشفاء. في النهاية، تم مساواة إمحوتب بتحوت، إله الهندسة المعمارية والرياضيات والطب وراعي الكتبة: تم دمج عبادة إمحوتب مع عبادة إله الوصاية السابق.</p></section>
+<section class="part"><p>كان يُبجل في منطقة طيبة بصفته "أخ" أمنحتب، ابن حابو - مهندس مؤله آخر - في المعابد المخصصة لتحوت.: الآية ٣، الصفحة ١٠٤ بسبب ارتباطه بالصحة، ساوى اليونانيون إمحوتب مع أسكليبيوس، إله الصحة الخاص بهم والذي كان أيضًا بشرًا مؤلهًا.</p></section>
+<section class="part"><p>وفقًا للأسطورة، كانت والدة إمحوتب بشرًا يُدعى خريدوانخ، وقد تم تبجيلها أيضًا في النهاية باعتبارها نصف إلهة باعتبارها ابنة بانيجدت. وبدلاً من ذلك، نظرًا لأن إمحوتب كان يُعرف باسم "ابن بتاح"،: v؟، صفحة 106 [مطلوب المجلد والعدد] يُزعم أحيانًا أن والدته هي سخمت، راعية صعيد مصر التي كانت قرينتها بتاح.</p></section>
+<section class="part"><h2>فترة ما بعد الإسكندر</h2></section>
+<section class="part"><p>تحمل لوحة المجاعة في صعيد مصر، التي يرجع تاريخها إلى العصر البطلمي (305-30 قبل الميلاد)، نقشًا يحتوي على أسطورة حول مجاعة استمرت سبع سنوات في عهد زوسر. يُنسب إلى إمحوتب أنه كان له دور فعال في إنهائه. وأوضح أحد كهنته العلاقة بين الإله خنوم وارتفاع النيل للفرعون، الذي رأى بعد ذلك حلمًا وكلمه إله النيل ووعده بإنهاء الجفاف.</p></section>
+<section class="part"><p>وتحفظ بردية ديموطيقية من معبد تبتونيس، يرجع تاريخها إلى القرن الثاني الميلادي، قصة طويلة عن إمحوتب. ويلعب الفرعون زوسر دورًا بارزًا في القصة، التي تذكر أيضًا عائلة إمحوتب؛ والده الإله بتاح، وأمه خردوانخ، وأخته الصغرى رنبت نفرت. في مرحلة ما، يرغب زوسر في رينبت نفرت، ويتنكر إمحوتب ويحاول إنقاذها. يشير النص أيضًا إلى مقبرة زوسر الملكية. يتضمن جزء من الأسطورة معركة عفا عليها الزمن بين المملكة القديمة والجيوش الآشورية حيث يقاتل إمحوتب ساحرة آشورية في مبارزة سحرية.</p></section>
+<section class="part"><p>وباعتباره محرضًا على الثقافة المصرية، استمرت صورة إمحوتب المثالية حتى العصر الروماني. وفي العصر البطلمي، نسب إليه الكاهن والمؤرخ المصري مانيتو الفضل في اختراع طريقة البناء بالحجر في عهد زوسر، على الرغم من أنه لم يكن أول من بنى بالحجر بالفعل. ظهرت الحوائط الحجرية والأرضيات والأعتاب والعضادات بشكل متقطع خلال العصر القديم، على الرغم من أنه لم يتم تشييد مبنى بحجم الهرم المدرج المصنوع بالكامل من الحجر من قبل. قبل زوسر، كان الملوك يدفنون في مقابر المصطبة.</p></section>
+<section class="part"><h2>الطب</h2></section>
+<section class="part"><p>يقول عالم المصريات جيمس بيتر ألين أن "الإغريق ساواه مع إله الطب الخاص بهم، أسكليبيوس، على الرغم من أنه من المفارقات أنه لا يوجد دليل على أن إمحوتب نفسه كان طبيبًا".</p></section>
+<section class="part"><p>في كتابه "السيرة الذاتية" للسرطان الحائز على جائزة بوليتزر - إمبراطور كل الأمراض - يستشهد سيدهارتا موخرجي بأقدم تشخيص مكتوب معروف للسرطان لإمحوتب.</p></section>
+<section class="part"><h2>في الثقافة الشعبية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/09/An_invocation_to_I-em-hetep%2C_the_Egyptian_deity_of_medicine._Wellcome_V0018149.jpg/250px-An_invocation_to_I-em-hetep%2C_the_Egyptian_deity_of_medicine._Wellcome_V0018149.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Ernest Board: An invocation to I-em-hetep, the Egyptian deity of medicine, c. 1912 - https://wellcomeimages.org/indexplus/obf_images/be/0d/212a812963673e93, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:An_invocation_to_I-em-hetep%2C_the_Egyptian_deity_of_medicine._Wellcome_V0018149.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>اسم إمحوتب مشترك بين الخصم في فيلم المومياء عام 1932، إلى جانب طبعته الجديدة عام 1999 وتكملة الأخير عام 2001.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="bent-pyramid">Bent Pyramid</a></div></div></div>
+
+<div class="rate" data-k="imhotep" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Imhotep" target="_blank" rel="noopener">Wikipedia &mdash; Imhotep</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: This file was donated to Wikimedia Commons as part of a project by the, CC0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Imhotep" target="_blank" rel="noopener">ويكيبيديا &mdash; Imhotep</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: This file was donated to Wikimedia Commons as part of a project by the, CC0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

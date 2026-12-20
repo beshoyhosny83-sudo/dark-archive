@@ -1,0 +1,315 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Friday the 13th" data-title-ar="Friday the 13th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Friday the 13th &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/friday-the-13th"><meta property="og:url" content="https://strange-history.pages.dev/friday-the-13th"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Friday the 13th"><meta property="og:description" content="It occurs when the 13th day of the month in the Gregorian calendar falls on a Friday, which happens at least once every year but can occur up to three times in the same year.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/4/48/Freitag_der_13._im_Kalender.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Curses" data-ar="اللعنة">Curses</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Freitag_der_13._im_Kalender.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Curses" data-ar="اللعنة">Curses</div><h1 data-en="Friday the 13th" data-ar="Friday the 13th">Friday the 13th</h1>
+<p class="hook" data-en="Friday the 13th is considered an unlucky day in Western superstition." data-ar="">Friday the 13th is considered an unlucky day in Western superstition.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>7 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,542 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Friday the 13th is considered an unlucky day in Western superstition. It occurs when the 13th day of the month in the Gregorian calendar falls on a Friday, which happens at least once every year but can occur up to three times in the same year. For the 13th to fall on Friday, a month&#x27;s first day must be a Sunday.</p></section>
+<section class="part"><h2>Unluckiness of 13</h2></section>
+<section class="part"><p>One source mentioned for the unlucky reputation of the number 13 is a Norse myth about twelve gods having a dinner party in Valhalla. The trickster god Loki, who was not invited, arrived as the thirteenth guest, and arranged for Höðr, the god of darkness, to shoot Balder, the god of joy and gladness, with a mistletoe-tipped arrow. Balder died, triggering much suffering in the world, which caused the number 13 to be considered unlucky.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/%C3%9Altima_Cena_-_Da_Vinci_5.jpg/330px-%C3%9Altima_Cena_-_Da_Vinci_5.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Last Supper by Leonardo da Vinci - Leonardo da Vinci, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:%C3%9Altima_Cena_-_Da_Vinci_5.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The superstition seems to relate to various things, like the story of Jesus&#x27;s Last Supper and crucifixion in which there were thirteen individuals present in the Upper Room on the thirteenth of Nisan Maundy Thursday, the night before his death on Good Friday.</p></section>
+<section class="part"><h2>In conjunction with Friday</h2></section>
+<section class="part"><p>While there is evidence of both Friday and the number 13 being considered unlucky, there is no record of the two items being referred to as especially unlucky in conjunction before the 19th century.</p></section>
+<section class="part"><p>Some cite the arrest of the Knights Templar on Friday, October 13, 1307, by officers of King Philip IV of France as the origin of the Friday the 13th superstition, but it is agreed the origins remain murky.[unreliable source?]</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Rossini_by_Grevedon.jpg/250px-Rossini_by_Grevedon.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Gioachino Rossini by Henri Grevedon - Henri Grevedon / After Hortense Haudebourt-Lescot, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Rossini_by_Grevedon.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In France, Friday 13th might have been associated with misfortune as early as the first half of the 19th century. A character in the 1834 play Les Finesses des Gribouilles states, &quot;I was born on a Friday, December 13th, 1813 from which come all of my misfortunes&quot;.</p></section>
+<section class="part"><p>An early documented reference in English occurs in H. S. Edwards&#x27; biography of Gioachino Rossini, who died on Friday 13th of November 1868:</p></section>
+<section class="part"><p>It is possible that the publication in 1907 of T. W. Lawson&#x27;s popular novel Friday, the Thirteenth, contributed to popularizing the superstition. In the novel, an unscrupulous broker takes advantage of the superstition to create a Wall Street panic on a Friday the 13th.</p></section>
+<section class="part"><h2>Distribution</h2></section>
+<section class="part"><p>Each 400-year Gregorian solar cycle contains 146,097 days (with 97 leap days) or exactly 20,871 weeks. Each cycle contains the same pattern of days of the week and therefore the same pattern of Fridays that are on the 13th. The 13th day of the month is very slightly more likely to be a Friday than any other day of the week.</p></section>
+<section class="part"><p>Any month that starts on a Sunday contains a Friday the 13th, and there is at least one Friday the 13th in every calendar year. The months with a Friday the 13th are determined by the Dominical letter (G, F, GF, etc.) of the year. Years which begin on the same day of the week and are of the same type (i.e. common year or leap year), will have a Friday the 13th in the same months.</p></section>
+<section class="part"><p>This sequence, given here for 1900–2099, follows a 28-year cycle from 1 March 1900 to 28 February 2100:</p></section>
+<section class="part"><h2>Frequency</h2></section>
+<section class="part"><p>Although there is always at least one Friday the 13th per calendar year, it can be as long as 14 months between two Friday the 13ths. The longest period that occurs without a Friday the 13th is 14 months, either from July to September the following year being a common year starting on Tuesday (F) (e.g. 2018–19 and 2029-30), or from August to October the following year being a leap year starting on Saturday (BA) (e.g. 1999–2000 and 2027–28). The shortest period that occurs with a Friday the 13th is just one month, from February to March in a common year starting on Thursday (D) (e.g. 2026 and 2037).</p></section>
+<section class="part"><p>On average, there is a Friday the 13th once every 212.35 days. Friday the 13ths occurs with an average frequency of 1.7218 per year or about 3477 since the year 1 CE.</p></section>
+<section class="part"><p>There can be no more than three Friday the 13ths in a single calendar year; either in February, March, and November in a common year starting on Thursday (such as 2026 or 2037) (D), or January, April, and July in a leap year starting on Sunday (such as 2012 or 2040) (AG).</p></section>
+<section class="part"><p>In the 2000s, there were three Friday the 13ths in 2009, and two Friday the 13ths in 2001, 2002, 2006, and 2007. In the 2010s, there were three Friday the 13ths in 2012 and 2015, and two in 2013, 2017, 2018, and 2019. In the 2020s, there were two Friday the 13ths in 2020, 2023 and 2024, as will be for 2029. There will also be three Friday the 13ths in 2026. The remaining years all have one Friday the 13th.</p></section>
+<section class="part"><p>For the details see the table below; this table is for the Gregorian calendar and Jan/Feb for leap years:</p></section>
+<section class="part"><h2>Social influence</h2></section>
+<section class="part"><p>According to the Stress Management Center and Phobia Institute in Asheville, North Carolina, an estimated 17–21 million people in the United States are affected by paraskavedekatriaphobia, the fear of Friday the 13th, making it the most feared day and date in history. Some people are so paralyzed by fear that they avoid their normal routines in doing business, taking flights or even getting out of bed. It has been estimated that US$ 800–900 million is lost in business on this day. Despite this, representatives for both Delta Air Lines and Continental Airlines (the latter now merged into United Airlines) have stated that their airlines do not suffer from any noticeable drop in travel on those Fridays.</p></section>
+<section class="part"><p>In Finland, a consortium of governmental and nongovernmental organizations led by the Ministry of Social Affairs and Health promotes the National Accident Day (kansallinen tapaturmapäivä) to raise awareness about automotive safety, which always falls on a Friday the 13th. The event is coordinated by the Finnish Red Cross and has been held since 1995.</p></section>
+<section class="part"><h2>Rate of accidents</h2></section>
+<section class="part"><p>A study by Scanlon, Luben, Scanlon, &amp; Singleton (1993) attracted attention from popular science literature,[d][e] as it concluded that &quot;the risk of hospital admission as a result of a transport accident may be increased by as much as 52 percent on the 13th&quot;;: 1584 however, the authors clearly state that &quot;the numbers of admissions from accidents are too small to allow meaningful analysis&quot;.: 1586 Subsequent studies have disproved any correlation between Friday the 13th and the rate of accidents.</p></section>
+<section class="part"><p>On 12 June 2008 the Dutch Centre for Insurance Statistics stated to the contrary, that &quot;fewer accidents and reports of fire and theft occur when the 13th of the month falls on a Friday than on other Fridays, because people are preventatively more careful or just stay home. Statistically speaking, driving is slightly safer on Friday the 13th, at least in the Netherlands; in the last two years, Dutch insurers received reports of an average 7,800 traffic accidents each Friday; but the average figure when the 13th fell on a Friday was just 7,500.&quot;</p></section>
+<section class="part"><p>The four-hour long 2026 FAA nationwide ground stop occurred on Friday, November 13, 2026.</p></section>
+<section class="part"><h2>Tattoo Holiday</h2></section>
+<section class="part"><p>In recent years, Friday the 13th has emerged as a holiday for tattoo parlors and enthusiasts; with many shops running for 24 hours, and offering flash tattoos featuring the number 13 in the design. Some claim that having a number 13 tattoo can be an antidote to bad luck. According to Oliver Peck: &quot;Bad luck would come your way, it would see the number 13, see that bad luck is already there, and it would pass on by.&quot;</p></section>
+<section class="part"><h2>Similar dates</h2></section>
+<section class="part"><p>Similar dates are prevalent in many cultures, although it is unclear whether these similarities are in any way historically connected or only coincidental.</p></section>
+<section class="part"><h2>Tuesday the 13th in Hispanic and Greek culture</h2></section>
+<section class="part"><p>In Hispanic countries, instead of Friday, Tuesday the 13th (martes trece) is considered a day of bad luck.</p></section>
+<section class="part"><p>The Greeks also consider Tuesday (and especially the 13th) an unlucky day. Tuesday is considered dominated by the influence of Ares, the god of war (or Mars, the Roman equivalent). The fall of Constantinople to the Fourth Crusade occurred on Tuesday 13 April 1204, and the Fall of Constantinople to the Ottomans happened on Tuesday 29 May 1453, events that strengthen the superstition about Tuesday. In addition, in Greek the name of the day is Triti (Τρίτη) meaning the third (day of the week), adding weight to the superstition, since bad luck is said to &quot;come in threes&quot;.</p></section>
+<section class="part"><p>There is a Tuesday the 13th in months that begin on a Thursday.</p></section>
+<section class="part"><h2>Friday the 17th in Italy</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Alitalia-17.jpg/330px-Alitalia-17.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An Alitalia airplane without the row 17 - Mdiagom, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Alitalia-17.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In Italian popular culture, Friday the 17th (and not the 13th) is considered a bad luck day. The origin of this belief could be traced in the writing of the number 17, in Roman numerals: XVII. By shuffling the digits of the number one can get the Latin vīxī (&quot;I have lived&quot;, implying death at present), an omen of bad luck. In fact, in Italy, 13 is generally considered a lucky number, although some people may consider 13 an unlucky number as well due to Americanization.</p></section>
+<section class="part"><p>The 2000 parody film Shriek if You Know What I Did Last Friday the Thirteenth was released in Italy with the title Shriek – Hai impegni per venerdì 17? (&quot;Shriek – Do You Have Something to Do on Friday the 17th?&quot;).</p></section>
+<section class="part"><p>There is a Friday the 17th in months that begin on a Wednesday.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>يعتبر يوم الجمعة الثالث عشر يومًا سيئ الحظ في الخرافات الغربية. ويحدث ذلك عندما يصادف اليوم الثالث عشر من الشهر في التقويم الغريغوري يوم الجمعة، وهو ما يحدث مرة واحدة على الأقل كل عام ولكن يمكن أن يحدث ما يصل إلى ثلاث مرات في نفس العام. لكي يقع اليوم الثالث عشر يوم الجمعة، يجب أن يكون اليوم الأول من الشهر هو يوم الأحد.</p></section>
+<section class="part"><h2>سوء الحظ 13</h2></section>
+<section class="part"><p>أحد المصادر المذكورة بسبب السمعة السيئة للرقم 13 هو أسطورة إسكندنافية تتحدث عن اثني عشر إلهًا يقيمون حفل عشاء في فالهالا. وصل الإله المحتال لوكي، الذي لم تتم دعوته، كضيف ثالث عشر، ورتب لهور، إله الظلام، أن يطلق النار على بالدر، إله الفرح والسرور، بسهم ذي رأس الهدال. مات بالدر، مما أثار الكثير من المعاناة في العالم، مما جعل الرقم 13 يعتبر سيئ الحظ.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/%C3%9Altima_Cena_-_Da_Vinci_5.jpg/330px-%C3%9Altima_Cena_-_Da_Vinci_5.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Last Supper by Leonardo da Vinci - Leonardo da Vinci, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:%C3%9Altima_Cena_-_Da_Vinci_5.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يبدو أن الخرافة تتعلق بأشياء مختلفة، مثل قصة العشاء الأخير ليسوع والصلب حيث كان هناك ثلاثة عشر شخصًا حاضرين في العلية في الثالث عشر من شهر نيسان خميس العهد، في الليلة التي سبقت وفاته يوم الجمعة العظيمة.</p></section>
+<section class="part"><h2>بالتزامن مع يوم الجمعة</h2></section>
+<section class="part"><p>في حين أن هناك أدلة على أن كلا من يوم الجمعة والرقم 13 يعتبران غير محظوظين، إلا أنه لا يوجد سجل للعنصرين اللذين يشار إليهما على أنهما غير محظوظين بشكل خاص بالتزامن قبل القرن التاسع عشر.</p></section>
+<section class="part"><p>يستشهد البعض باعتقال فرسان الهيكل يوم الجمعة، 13 أكتوبر 1307، من قبل ضباط الملك فيليب الرابع ملك فرنسا باعتباره أصل خرافة الجمعة الثالثة عشر، ولكن من المتفق عليه أن الأصول لا تزال غامضة. [مصدر غير موثوق؟]</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Rossini_by_Grevedon.jpg/250px-Rossini_by_Grevedon.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Gioachino Rossini by Henri Grevedon - Henri Grevedon / After Hortense Haudebourt-Lescot, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Rossini_by_Grevedon.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في فرنسا، ربما ارتبط يوم الجمعة الثالث عشر بسوء الحظ في وقت مبكر من النصف الأول من القرن التاسع عشر. تقول إحدى الشخصيات في مسرحية Les Finesses des Gribouilles عام 1834، "لقد ولدت يوم الجمعة، 13 ديسمبر 1813، ومنه جاءت كل مصائبي".</p></section>
+<section class="part"><p>يوجد مرجع موثق مبكر باللغة الإنجليزية في السيرة الذاتية التي كتبها إتش إس إدواردز عن جيواتشينو روسيني، الذي توفي يوم الجمعة الموافق 13 نوفمبر 1868:</p></section>
+<section class="part"><p>من الممكن أن يكون نشر رواية تي دبليو لوسون الشهيرة "الجمعة الثالثة عشرة" في عام 1907 قد ساهم في نشر الخرافات. في الرواية، يستغل وسيط عديم الضمير الخرافات لإثارة حالة من الذعر في وول ستريت يوم الجمعة الثالث عشر.</p></section>
+<section class="part"><h2>التوزيع</h2></section>
+<section class="part"><p>تحتوي كل دورة شمسية غريغورية مدتها 400 عام على 146,097 يومًا (مع 97 يومًا كبيسًا) أو 20,871 أسبوعًا بالضبط. تحتوي كل دورة على نفس نمط أيام الأسبوع، وبالتالي نفس نمط أيام الجمعة التي تقع في اليوم الثالث عشر. من المرجح أن يكون اليوم الثالث عشر من الشهر يوم جمعة أكثر من أي يوم آخر في الأسبوع.</p></section>
+<section class="part"><p>أي شهر يبدأ يوم الأحد يحتوي على يوم الجمعة الثالث عشر، وهناك جمعة واحدة على الأقل في الثالث عشر من كل سنة تقويمية. يتم تحديد الأشهر التي تحتوي على يوم الجمعة الثالث عشر بالحرف الدومينيكي (G، F، GF، إلخ) للسنة. السنوات التي تبدأ في نفس اليوم من الأسبوع ومن نفس النوع (أي سنة مشتركة أو سنة كبيسة)، سيكون لها يوم الجمعة الثالث عشر من نفس الأشهر.</p></section>
+<section class="part"><p>هذا التسلسل، الوارد هنا للفترة 1900-2099، يتبع دورة مدتها 28 عامًا من 1 مارس 1900 إلى 28 فبراير 2100:</p></section>
+<section class="part"><h2>التردد</h2></section>
+<section class="part"><p>على الرغم من أن هناك دائمًا يوم جمعة واحد على الأقل في الثالث عشر من كل سنة تقويمية، إلا أنه يمكن أن يستغرق ما يصل إلى 14 شهرًا بين جمعتين في الثالث عشر. أطول فترة تحدث بدون يوم الجمعة الثالث عشر هي 14 شهرًا، إما من يوليو إلى سبتمبر من العام التالي كونها سنة مشتركة تبدأ يوم الثلاثاء (F) (على سبيل المثال 2018–19 و2029-30)، أو من أغسطس إلى أكتوبر من العام التالي كونها سنة كبيسة تبدأ يوم السبت (BA) (على سبيل المثال 1999–2000 و2027–28). أقصر فترة تحدث مع يوم الجمعة 13 هي شهر واحد فقط، من فبراير إلى مارس في سنة مشتركة تبدأ يوم الخميس (د) (مثل 2026 و2037).</p></section>
+<section class="part"><p>في المتوسط، هناك يوم الجمعة الثالث عشر مرة كل 212.35 يومًا. يحدث يوم الجمعة الثالث عشر بمتوسط ​​تكرار يبلغ 1.7218 سنويًا أو حوالي 3477 منذ العام الأول الميلادي.</p></section>
+<section class="part"><p>لا يمكن أن يكون هناك أكثر من ثلاثة أيام جمعة الثالث عشر في سنة تقويمية واحدة؛ إما في فبراير ومارس ونوفمبر في سنة مشتركة تبدأ يوم الخميس (مثل 2026 أو 2037) (د)، أو يناير وأبريل ويوليو في سنة كبيسة تبدأ يوم الأحد (مثل 2012 أو 2040) (AG).</p></section>
+<section class="part"><p>في العقد الأول من القرن الحادي والعشرين، كان هناك ثلاثة أيام جمعة لليوم 13 في عام 2009، ويومين للجمعة لليوم 13 في أعوام 2001 و2002 و2006 و2007. وفي العقد الأول من القرن الحادي والعشرين، كان هناك ثلاثة أيام جمعة لليوم 13 في عامي 2012 و2015، واثنتين في أعوام 2013 و2017 و2018. 2019. في العقد 2020، كان هناك جمعتان لليوم 13 في عام 2020، و2023 و2024، كما سيكون الحال في عام 2029. وسيكون هناك أيضًا ثلاث جمعة لليوم 13 في عام 2026. وجميع السنوات المتبقية بها جمعة واحدة لليوم 13.</p></section>
+<section class="part"><p>للحصول على التفاصيل انظر الجدول أدناه؛ هذا الجدول مخصص للتقويم الميلادي ويناير/فبراير للسنوات الكبيسة:</p></section>
+<section class="part"><h2>التأثير الاجتماعي</h2></section>
+<section class="part"><p>وفقًا لمركز إدارة الإجهاد ومعهد الرهاب في آشفيل بولاية نورث كارولينا، فإن ما يقدر بنحو 17 إلى 21 مليون شخص في الولايات المتحدة يتأثرون برهاب الباراسكافيديكاتريا، وهو الخوف من يوم الجمعة الثالث عشر، مما يجعله اليوم والتاريخ الأكثر رعبًا في التاريخ. يصاب بعض الأشخاص بالشلل الشديد بسبب الخوف لدرجة أنهم يتجنبون أعمالهم الروتينية المعتادة في ممارسة الأعمال التجارية أو ركوب الرحلات الجوية أو حتى النهوض من السرير. تشير التقديرات إلى خسارة ما بين 800 إلى 900 مليون دولار أمريكي في الأعمال التجارية في هذا اليوم. على الرغم من ذلك، ذكر ممثلو كل من خطوط دلتا الجوية وخطوط كونتيننتال الجوية (التي اندمجت الآن في الخطوط الجوية المتحدة) أن شركات الطيران الخاصة بهم لا تعاني من أي انخفاض ملحوظ في السفر في أيام الجمعة تلك.</p></section>
+<section class="part"><p>في فنلندا، يقوم اتحاد من المنظمات الحكومية وغير الحكومية بقيادة وزارة الشؤون الاجتماعية والصحة بالترويج لليوم الوطني للحوادث (kansallinen Tapaturmapäivä) لرفع مستوى الوعي حول سلامة السيارات، والذي يصادف دائمًا يوم الجمعة الثالث عشر. ويتم تنسيق هذا الحدث من قبل الصليب الأحمر الفنلندي ويقام منذ عام 1995.</p></section>
+<section class="part"><h2>معدل الحوادث</h2></section>
+<section class="part"><p>جذبت دراسة أجراها سكانلون ولوبين وسكانلون وسينجلتون (1993) انتباه من الأدبيات العلمية الشعبية، حيث خلصت إلى أن "خطر الدخول إلى المستشفى نتيجة لحادث نقل قد يزيد بنسبة تصل إلى 52 بالمائة في اليوم الثالث عشر"؛: 1584، ومع ذلك، ذكر المؤلفون بوضوح أن "أعداد القبول من الحوادث أصغر من أن تسمح بإجراء تحليل ذي معنى".: 1586 وقد أثبتت الدراسات اللاحقة أي ارتباط بين الجمعة 13th ومعدل الحوادث.</p></section>
+<section class="part"><p>في 12 يونيو 2008، ذكر المركز الهولندي لإحصاءات التأمين عكس ذلك، أن "الحوادث وتقارير الحرائق والسرقة تحدث عندما يصادف يوم الجمعة الثالث عشر من الشهر أقل من أيام الجمعة الأخرى، لأن الناس يكونون أكثر حرصًا من الناحية الوقائية أو يبقون في منازلهم فقط. من الناحية الإحصائية، تكون القيادة أكثر أمانًا قليلاً يوم الجمعة الثالث عشر، على الأقل في هولندا؛ في العامين الماضيين، تلقت شركات التأمين الهولندية تقارير عن متوسط 7800 حادث مروري لكل منها. يوم الجمعة، لكن متوسط العدد عندما صادف يوم الجمعة الثالث عشر كان 7500 فقط."</p></section>
+<section class="part"><p>تم التوقف الأرضي على مستوى البلاد لعام 2026 لمدة أربع ساعات يوم الجمعة 13 نوفمبر 2026.</p></section>
+<section class="part"><h2>عطلة الوشم</h2></section>
+<section class="part"><p>في السنوات الأخيرة، أصبح يوم الجمعة الثالث عشر بمثابة عطلة لصالونات الوشم وعشاقها؛ مع وجود العديد من المحلات التجارية التي تعمل على مدار 24 ساعة، وتقدم تاتو فلاش يضم الرقم 13 في التصميم. يدعي البعض أن وجود وشم رقم 13 يمكن أن يكون ترياقًا لسوء الحظ. وفقًا لأوليفر بيك: "سوف يأتي الحظ السيئ في طريقك، وسوف ترى الرقم 13، وترى أن الحظ السيئ موجود بالفعل، وسوف يمر."</p></section>
+<section class="part"><h2>تواريخ مماثلة</h2></section>
+<section class="part"><p>تنتشر تواريخ مماثلة في العديد من الثقافات، على الرغم من أنه من غير الواضح ما إذا كانت أوجه التشابه هذه مرتبطة تاريخيًا بأي شكل من الأشكال أم أنها مجرد مصادفة.</p></section>
+<section class="part"><h2>الثلاثاء الثالث عشر في الثقافة الإسبانية واليونانية</h2></section>
+<section class="part"><p>في البلدان الإسبانية، بدلاً من يوم الجمعة، يعتبر يوم الثلاثاء الثالث عشر (martes trece) يوم سوء الحظ.</p></section>
+<section class="part"><p>يعتبر اليونانيون أيضًا يوم الثلاثاء (وخاصة الثالث عشر) يومًا سيئ الحظ. يعتبر يوم الثلاثاء يهيمن عليه تأثير آريس، إله الحرب (أو المريخ، المعادل الروماني). وقع سقوط القسطنطينية أمام الحملة الصليبية الرابعة يوم الثلاثاء 13 أبريل 1204، كما حدث سقوط القسطنطينية أمام العثمانيين يوم الثلاثاء 29 مايو 1453، وهي أحداث تعزز الخرافة حول يوم الثلاثاء. بالإضافة إلى ذلك، اسم اليوم في اليونانية هو Triti (Τρίτη) ويعني اليوم الثالث (يوم الأسبوع)، مما يزيد من وزن الخرافة، حيث يقال إن الحظ السيئ "يأتي في ثلاثات".</p></section>
+<section class="part"><p>هناك يوم الثلاثاء الثالث عشر من الأشهر التي تبدأ يوم الخميس.</p></section>
+<section class="part"><h2>الجمعة 17 في إيطاليا</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Alitalia-17.jpg/330px-Alitalia-17.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An Alitalia airplane without the row 17 - Mdiagom, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Alitalia-17.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في الثقافة الشعبية الإيطالية، يعتبر يوم الجمعة السابع عشر (وليس الثالث عشر) يومًا سيئ الحظ. ويمكن إرجاع أصل هذا الاعتقاد إلى كتابة الرقم 17 بالأرقام الرومانية: XVII. من خلال خلط أرقام الرقم واحد يمكن الحصول على الكلمة اللاتينية vīxī ("لقد عشت"، مما يعني الموت في الوقت الحاضر)، وهو نذير سوء الحظ. في الواقع، في إيطاليا، يعتبر 13 رقمًا محظوظًا بشكل عام، على الرغم من أن بعض الناس قد يعتبرون 13 رقمًا سيئ الحظ أيضًا بسبب الأمركة.</p></section>
+<section class="part"><p>فيلم محاكاة ساخرة لعام 2000 صرخ إذا كنت تعرف ما فعلته يوم الجمعة الماضي الثالث عشر تم إصداره في إيطاليا بعنوان Shriek - Hai impegni per venerdì 17؟ ("صرخة - هل لديك شيء لتفعله يوم الجمعة السابع عشر؟").</p></section>
+<section class="part"><p>هناك يوم الجمعة السابع عشر من الأشهر التي تبدأ يوم الأربعاء.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="triskaidekaphobia">Triskaidekaphobia</a></div></div></div>
+
+<div class="rate" data-k="friday-the-13th" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Friday_the_13th" target="_blank" rel="noopener">Wikipedia &mdash; Friday the 13th</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: W.J.Pilsak, CC BY-SA 3.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Friday_the_13th" target="_blank" rel="noopener">ويكيبيديا &mdash; Friday the 13th</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: W.J.Pilsak, CC BY-SA 3.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

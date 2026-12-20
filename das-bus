@@ -1,0 +1,265 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Das Bus" data-title-ar="Das Bus"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Das Bus &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/das-bus"><meta property="og:url" content="https://strange-history.pages.dev/das-bus"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Das Bus"><meta property="og:description" content="They accuse Milhouse of eating everything, while Milhouse instead tries to blame a mysterious island &quot;monster&quot;.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Survival" data-ar="البقاء">Survival</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Survival" data-ar="البقاء">Survival</div><h1 data-en="Das Bus" data-ar="Das Bus">Das Bus</h1>
+<p class="hook" data-en="&quot;Das Bus&quot; is the fourteenth episode of the ninth season of the American animated television series The Simpsons." data-ar="">&quot;Das Bus&quot; is the fourteenth episode of the ninth season of the American animated television series The Simpsons.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>7 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,563 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>&quot;Das Bus&quot; is the fourteenth episode of the ninth season of the American animated television series The Simpsons. It originally aired on Fox in the United States on February 15, 1998. In an extended parody of Lord of the Flies, Bart, Lisa, and other students from Springfield Elementary School are stranded on an island and are forced to work together. Meanwhile, Homer founds his own Internet company. It was written by David X. Cohen and directed by Pete Michels. Guest star James Earl Jones narrates the final scene of the episode.</p></section>
+<section class="part"><h2>Plot</h2></section>
+<section class="part"><p>The Springfield Elementary School Model United Nations club is going on a field trip. On the bus, Bart, Nelson, Ralph, and Milhouse play a game by racing fruit down the aisle, which ends with Milhouse rolling a grapefruit that gets stuck under the bus&#x27;s brake pedal. When Otto tries to press down on the pedal, it squirts juice into his eyes, causing him to lose control and drive the bus off a bridge into a large body of water. While swimming for help, Otto gets swept away by the current and picked up by foreign fishermen, who plan to use him for slave labor below the deck of their ship.</p></section>
+<section class="part"><p>The students swim to a nearby desert island, where everyone falls to accusing each other before Nelson points out that the bus accident was Milhouse&#x27;s fault. Bart tries to tell everyone that being stranded is fun, and imagines a lavish island lifestyle similar to The Swiss Family Robinson, but reality sets in when the island is found to be largely barren. With no natural food, no survival skills and no adult supervision, the kids end up relying on a cooler of snack food that Bart retrieves from the sunken bus. Lisa quickly imposes a rationing system on the cooler, only for the kids to awake the next morning and find that all the food has been eaten overnight. They accuse Milhouse of eating everything, while Milhouse instead tries to blame a mysterious island &quot;monster&quot;. As they prepare to lynch him, Lisa reminds them of why they travelled in the first place – the Model UN – and Milhouse is allowed a trial, with Bart as a judge.</p></section>
+<section class="part"><p>Back at home, Homer discovers that Ned Flanders has his own home-based Internet business and decides he wants to start his own company. However, it turns out that Homer has no idea how to run an Internet business, does not provide any goods or services, and does not even own a computer. He is later visited by Bill Gates and his goons, who offer to buy out Homer&#x27;s company but instead destroy his office.</p></section>
+<section class="part"><p>With Milhouse on trial, Nelson has no case for the prosecution other than trying to coerce a confession out of him, and the trial ends with Bart begrudgingly acquitting Milhouse due to insufficient evidence. However, the other kids refuse to accept Bart&#x27;s verdict, and the situation descends into outright mob rule as Milhouse, Bart and Lisa are chased into a cave. There, the children are spooked by the island&#x27;s &quot;monster&quot;, which turns out to be a wild boar. On one of the boar&#x27;s tusks is an empty bag of chips, revealing that it had eaten the snacks. Lisa realizes that there must be a nearby food source to sustain the boar and sees it licking slime from a nearby rock. Lisa, a vegetarian, is the only one who takes to eating the slime, while the other kids kill and eat the boar instead. A narration by James Earl Jones recounts that the kids learned to live in peace and were rescued soon after by &quot;oh, let&#x27;s say, Moe&quot;.</p></section>
+<section class="part"><h2>Production</h2></section>
+<section class="part"><p>According to the DVD commentary for The Simpsons&#x27; ninth season, the couch gag was suggested by Dan Castellaneta&#x27;s niece. To make the fishermen&#x27;s speech as accurate as possible, Cohen called a friend who spoke Mandarin. When the Chinese actors came, the actors did not feel Mandarin was geographically appropriate, and it was changed to Cantonese, which is spoken more in China&#x27;s coastal regions and would be more appropriate for sailors and fishermen. In a deleted scene, Homer furnishes his home office with anti-stress toys, but becomes angry and stressful himself when he tries each of them due to their failure to work or their immediate breakage due to shoddy manufacturing. The producers said the decision to cut that scene was for timing purposes.</p></section>
+<section class="part"><h2>Cultural references</h2></section>
+<section class="part"><p>Most of the episode&#x27;s plot, namely a group of children trapped on an island and the breakdown of law, order and civility, is a reference to William Golding&#x27;s Lord of the Flies (1954), including the use of deus ex machina as a plot device that saves the children. A main diversion was while the episode showed the kids learning to live in peace, the novel had the boys&#x27; &quot;war&quot; broken up when they are rescued by a Navy ship, which, ironically, was in the middle of a war itself. The title is a play on Das Boot (1981), although it would be &quot;Der Bus&quot; in German.</p></section>
+<section class="part"><p>When the children are squabbling in the classroom, Principal Skinner restores order by banging his shoe on the desk. Skinner&#x27;s actions are a reference to the shoe-banging incident by Soviet leader Nikita Khrushchev at the UN in 1960. The bus plunge off the overpass was inspired by the climax of True Lies (1994), although some animators remarked a similar scene happened in the James Bond film Licence to Kill (1989), where a corrupt cop helps to free the Bond villain from custody.</p></section>
+<section class="part"><p>When the kids are on a manhunt of Lisa, Bart and Milhouse, they use charcoal ash on their faces like war paint, and Ralph Wiggum paints his in a cat style akin to Peter Criss of Kiss. When escaping from the other children, Bart, Lisa and Milhouse have to swing across a gap on a vine; Milhouse goes across first, but refuses to throw the vine back (calling out that &quot;there&#x27;s no time&quot;) in a reference to the opening scene of Raiders of the Lost Ark (1981), where Satipo does the same to Indiana Jones (but as an act of betrayal).</p></section>
+<section class="part"><h2>Reception</h2></section>
+<section class="part"><p>In its original broadcast, &quot;Das Bus&quot; finished 17th in ratings for the week of February 9–15, 1998, with a Nielsen rating of 9.9, equivalent to approximately 9.6 million viewing households. It was the third highest-rated show on the Fox network that week, following The X-Files and King of the Hill. In a 2006 article in USA Today, &quot;Das Bus&quot; was highlighted among the six best episodes of The Simpsons season 9, along with &quot;Trash of the Titans&quot;, &quot;The Last Temptation of Krust&quot;, &quot;The Cartridge Family&quot;, &quot;Dumbbell Indemnity&quot; and &quot;The Joy of Sect&quot;.</p></section>
+<section class="part"><p>The authors of the book I Can&#x27;t Believe It&#x27;s a Bigger and Better Updated Unofficial Simpsons Guide, Warren Martyn and Adrian Wood, called it a &quot;fantastic episode&quot;, adding: &quot;Ignore the Internet business side, and wallow in the cleverness of the children trapped on the island. Bart has never been cleverer, Nelson more menacing, and Milhouse more geekish. Great stuff with a delightful ending that is so witty and obvious, that it&#x27;s annoying you never imagined they&#x27;d get away with it.&quot;</p></section>
+<section class="part"><p>Rowan Kaiser writes that &quot;The kids of Springfield Elementary have long been one of The Simpsons&#x27; most fertile subgenres&quot; and that &quot;Das Bus&quot; &quot;may be one of the best examples.&quot; He asks: &quot;what is it about Springfield&#x27;s children that works so well? There are a few reasons that The Simpsons&#x27; humor works brilliantly with its children. First of all, the show is built on bullshit—both in terms of producing it and calling it out. As &#x27;Das Bus&#x27; begins at Springfield Elementary, the bullshit is thick and luxurious. In large part this is because, in the world of The Simpsons, one of the defining features of childhood is bullshit, and learning to see through it, or deploy it, is a pure sign of growing up. Then in the end, The Simpsons makes certain the viewers are complicit as well. Out of nowhere, they go out and grab the most authoritative voice actor of all time, Darth Vader and CNN&#x27;s James Earl Jones. And they have him bullshit the show out of having to even bother with an ending as anyone with an idea of storytelling or television episode construction would require. &#x27;So the children learned to function as a society. And eventually they were rescued by, oh, let&#x27;s say, Moe.&#x27; And we&#x27;ll put up with it, because it&#x27;s earned that authority, and because in the end, we&#x27;re all no different than the children of Springfield Elementary.&quot;</p></section>
+<section class="part"><p>The episode has become study material for sociology courses at University of California, Berkeley, where it is used to &quot;examine issues of the production and reception of cultural objects, in this case, a satirical cartoon show&quot;, and to figure out what it is &quot;trying to tell audiences about aspects primarily of American society, and, to a lesser extent, about other societies&quot;. Some questions asked in the courses include: &quot;What aspects of American society are being addressed in the episode? What aspects of them are used to make the points? How is the satire conveyed: through language? Drawing? Music? Is the behavior of each character consistent with his/her character as developed over the years? Can we identify elements of the historical/political context that the writers are satirizing? What is the difference between satire and parody?&quot;</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>"داس باص"هي الحلقة الرابعة عشرة من الموسم التاسع من مسلسل الرسوم المتحركة الأمريكي عائلة سمبسون. تم بثه في الأصل على قناة فوكس في الولايات المتحدة في 15 فبراير 1998. في محاكاة ساخرة موسعة لفيلم Lord of the Flies، تقطعت السبل ببارت وليزا وطلاب آخرين من مدرسة سبرينجفيلد الابتدائية على جزيرة وأجبروا على العمل معًا. وفي الوقت نفسه، أسس هوميروس شركة الإنترنت الخاصة به. كتبه ديفيد إكس كوهين وأخرجه بيت ميشيلز. يروي النجم الضيف جيمس إيرل جونز المشهد الأخير من الحلقة.</p></section>
+<section class="part"><h2>مؤامرة</h2></section>
+<section class="part"><p>يقوم نادي مدرسة سبرينجفيلد الابتدائية النموذجية للأمم المتحدة برحلة ميدانية. في الحافلة، يلعب بارت ونيلسون ورالف وميلهاوس لعبة عن طريق سباق الفاكهة في الممر، والتي تنتهي بدحرجة ميلهاوس لفاكهة الجريب فروت التي علقت تحت دواسة فرامل الحافلة. عندما يحاول أوتو الضغط على الدواسة، يتدفق العصير في عينيه، مما يجعله يفقد السيطرة ويقود الحافلة من فوق الجسر إلى مسطح مائي كبير. أثناء السباحة طلبًا للمساعدة، يجرف التيار أوتو ويلتقطه الصيادون الأجانب، الذين يخططون لاستخدامه في العمل بالسخرة أسفل سطح سفينتهم.</p></section>
+<section class="part"><p>يسبح الطلاب إلى جزيرة صحراوية قريبة، حيث يتهم الجميع بعضهم البعض قبل أن يشير نيلسون إلى أن حادث الحافلة كان خطأ ميلهاوس. يحاول "بارت" إخبار الجميع أن تقطعت بهم السبل هو أمر ممتع، ويتخيل أسلوب حياة فخمًا على الجزيرة يشبه "عائلة روبنسون السويسرية"، لكن الواقع يظهر عندما تجد الجزيرة قاحلة إلى حد كبير. مع عدم وجود طعام طبيعي، وعدم وجود مهارات البقاء على قيد الحياة وعدم وجود إشراف من البالغين، ينتهي الأمر بالأطفال بالاعتماد على مبرد من الوجبات الخفيفة التي يستردها بارت من الحافلة الغارقة. تفرض ليزا بسرعة نظام تقنين على المبرد، فقط لكي يستيقظ الأطفال في صباح اليوم التالي ويجدون أن كل الطعام قد تم تناوله طوال الليل. إنهم يتهمون ميلهاوس بأكل كل شيء، بينما يحاول ميلهاوس بدلاً من ذلك إلقاء اللوم على "وحش" ​​الجزيرة الغامض. بينما يستعدون لإعدامه، تذكرهم ليزا بسبب سفرهم في المقام الأول - نموذج الأمم المتحدة - ويسمح لميلهاوس بالمحاكمة، مع بارت كقاضي.</p></section>
+<section class="part"><p>بالعودة إلى المنزل، اكتشف هومر أن نيد فلاندرز لديه شركة خاصة به عبر الإنترنت في المنزل ويقرر أنه يريد أن يبدأ شركته الخاصة. ومع ذلك، اتضح أن هوميروس ليس لديه أي فكرة عن كيفية إدارة الأعمال التجارية عبر الإنترنت، ولا يقدم أي سلع أو خدمات، ولا يمتلك حتى جهاز كمبيوتر. تمت زيارته لاحقًا من قبل بيل جيتس ورفاقه، الذين عرضوا شراء شركة هوميروس ولكنهم بدلاً من ذلك دمروا مكتبه.</p></section>
+<section class="part"><p>مع محاكمة ميلهاوس، ليس لدى نيلسون أي قضية للادعاء سوى محاولة انتزاع اعتراف منه، وتنتهي المحاكمة بتبرئة بارت ميلهاوس على مضض بسبب عدم كفاية الأدلة. ومع ذلك، يرفض الأطفال الآخرون قبول حكم بارت، ويتحول الوضع إلى حكم الغوغاء الصريح حيث تتم مطاردة ميلهاوس وبارت وليزا في الكهف. هناك، يشعر الأطفال بالفزع من "وحش" ​​الجزيرة، والذي تبين أنه خنزير بري. يوجد على أحد أنياب الخنزير كيس فارغ من رقائق البطاطس، مما يكشف أنه أكل الوجبات الخفيفة. تدرك ليزا أنه يجب أن يكون هناك مصدر غذاء قريب لإعالة الخنزير وترى أنه يلعق المادة اللزجة من صخرة قريبة. ليزا، نباتية، هي الوحيدة التي تأكل السلايم، بينما يقتل الأطفال الآخرون الخنزير ويأكلونه بدلاً من ذلك. تروي رواية لجيمس إيرل جونز أن الأطفال تعلموا العيش في سلام وتم إنقاذهم بعد فترة وجيزة من خلال عبارة "أوه، دعنا نقول، مو".</p></section>
+<section class="part"><h2>إنتاج</h2></section>
+<section class="part"><p>وفقًا لتعليق DVD للموسم التاسع لمسلسل The Simpsons، اقترحت ابنة أخت دان كاستيلانيتا هفوة الأريكة. ولجعل حديث الصيادين دقيقًا قدر الإمكان، اتصل كوهين بصديق يتحدث لغة الماندرين. عندما جاء الممثلون الصينيون، لم يشعر الممثلون أن لغة الماندرين مناسبة جغرافيًا، وتم تغييرها إلى الكانتونية، والتي يتم التحدث بها أكثر في المناطق الساحلية في الصين وستكون أكثر ملاءمة للبحارة والصيادين. في مشهد محذوف، يقوم هومر بتجهيز مكتبه المنزلي بألعاب مضادة للتوتر، لكنه يصبح غاضبًا ومجهدًا عندما يحاول كل واحدة منها بسبب فشلها في العمل أو كسرها الفوري بسبب التصنيع الرديء. وقال المنتجون إن قرار قطع هذا المشهد كان لأغراض التوقيت.</p></section>
+<section class="part"><h2>المراجع الثقافية</h2></section>
+<section class="part"><p>معظم حبكة الحلقة، وهي مجموعة من الأطفال المحاصرين على جزيرة وانهيار القانون والنظام والكياسة، هي إشارة إلى ويليام جولدينج سيد الذباب (1954)، بما في ذلك استخدام deus ex machina كأداة مؤامرة تنقذ الأطفال. كان التحويل الرئيسي هو أنه بينما أظهرت الحلقة الأطفال وهم يتعلمون العيش في سلام، فقد اندلعت "حرب" الأولاد عندما أنقذتهم سفينة بحرية، والتي، ومن المفارقات، كانت في منتصف الحرب نفسها. العنوان عبارة عن مسرحية على Das Boot (1981)، على الرغم من أنه سيكون "Der Bus" باللغة الألمانية.</p></section>
+<section class="part"><p>عندما يتشاجر الأطفال في الفصل الدراسي، يستعيد المدير سكينر النظام عن طريق ضرب حذائه على المكتب. تصرفات سكينر هي إشارة إلى حادثة ضرب الحذاء التي قام بها الزعيم السوفييتي نيكيتا خروتشوف في الأمم المتحدة عام 1960. سقوط الحافلة من الجسر مستوحى من ذروة فيلم True Lies (1994)، على الرغم من أن بعض رسامي الرسوم المتحركة لاحظوا حدوث مشهد مماثل في فيلم جيمس بوند رخصة القتل (1989)، حيث يساعد شرطي فاسد في تحرير شرير بوند من الحجز.</p></section>
+<section class="part"><p>عندما يكون الأطفال في مطاردة ليزا وبارت وميلهاوس، فإنهم يستخدمون رماد الفحم على وجوههم مثل طلاء الحرب، ويرسم رالف ويغام وجهه بأسلوب قطة يشبه بيتر كريس أوف كيس. عند الهروب من الأطفال الآخرين، يتعين على بارت وليزا وميلهاوس التأرجح عبر فجوة في كرمة؛ يمر ميلهاوس أولاً، لكنه يرفض رمي الكرمة مرة أخرى (ينادي بأنه "ليس هناك وقت") في إشارة إلى المشهد الافتتاحي لفيلم غزاة الفلك المفقود (1981)، حيث يفعل ساتيبو الشيء نفسه مع إنديانا جونز (ولكن كعمل من أعمال الخيانة).</p></section>
+<section class="part"><h2>الاستقبال</h2></section>
+<section class="part"><p>في بثه الأصلي، احتل "Das Bus" المركز السابع عشر في التصنيفات للأسبوع من 9 إلى 15 فبراير 1998، مع تصنيف Nielsen 9.9، أي ما يعادل حوالي 9.6 مليون أسرة مشاهدة. لقد كان ثالث أعلى عرض تقييمًا على شبكة Fox في ذلك الأسبوع، بعد The X-Files وKing of the Hill. في مقال نُشر عام 2006 في USA Today، تم تسليط الضوء على "Das Bus" ضمن أفضل ست حلقات من مسلسل The Simpsons الموسم التاسع، إلى جانب "Trash of the Titans"، و"The Last Temptation of Krust"، و"The Cartridge Family"، و"Dumbbell Indemnity" و"The Joy of Sect".</p></section>
+<section class="part"><p>مؤلفو الكتاب "لا أستطيع أن أصدق أنه دليل سمبسنز غير رسمي أكبر وأفضل تم تحديثه"، وارن مارتن وأدريان وود، وصفوه بأنه "حلقة رائعة"، مضيفين: "تجاهل الجانب التجاري عبر الإنترنت، وانغمس في ذكاء الأطفال المحاصرين في الجزيرة. لم يكن بارت أكثر ذكاءً من أي وقت مضى، ونيلسون أكثر تهديدًا، وميلهاوس أكثر مهووسًا. أشياء رائعة بنهاية مبهجة وذكية وواضحة للغاية، لدرجة أنها من المزعج أنك لم تتخيل أبدًا أنهم سيفلتون من العقاب."</p></section>
+<section class="part"><p>كتب روان كايزر أن "أطفال مدرسة سبرينجفيلد الابتدائية كانوا منذ فترة طويلة أحد أكثر الأنواع الفرعية خصوبة في عائلة سمبسون" وأن فيلم "Das Bus" "قد يكون أحد أفضل الأمثلة". يتساءل: "ما هو الشيء الذي يعمل بشكل جيد جدًا في أطفال سبرينغفيلد؟ هناك بعض الأسباب التي تجعل فكاهة عائلة سمبسون تعمل بشكل رائع مع أطفالها. أولاً وقبل كل شيء، تم بناء العرض على هراء - سواء من حيث إنتاجه أو وصفه. عندما يبدأ "داس باص" في مدرسة سبرينغفيلد الابتدائية، يكون الهراء سميكًا وفاخرًا. ويرجع هذا إلى حد كبير، في عالم عائلة سمبسون، إلى أن إحدى السمات المميزة للطفولة هي الهراء، وتعلم كيفية الرؤية من خلاله. "إن ذلك، أو نشره، هو علامة واضحة على النضوج. ثم في النهاية، يتأكد مسلسل The Simpsons من أن المشاهدين متواطئون أيضًا. يخرجون من العدم ويختطفون الممثل الصوتي الأكثر موثوقية على الإطلاق، دارث فيدر وجيمس إيرل جونز من قناة سي إن إن، ويطلبون منه أن يزعجهم بالنهاية كما يتطلبها أي شخص لديه فكرة عن رواية القصص أو إنشاء حلقة تلفزيونية." أنقذه، أوه، دعنا نقول، مو. وسوف نتحمل ذلك، لأنه اكتسب تلك السلطة، ولأننا في النهاية، لسنا مختلفين جميعًا عن أطفال مدرسة سبرينجفيلد الابتدائية."</p></section>
+<section class="part"><p>أصبحت الحلقة مادة دراسية لدورات علم الاجتماع في جامعة كاليفورنيا، بيركلي، حيث يتم استخدامها "لدراسة قضايا إنتاج واستقبال الأشياء الثقافية، في هذه الحالة، عرض رسوم متحركة ساخر"، ومعرفة ما "يحاول إخبار الجمهور به حول جوانب المجتمع الأمريكي في المقام الأول، وبدرجة أقل، عن المجتمعات الأخرى". تتضمن بعض الأسئلة المطروحة في الدورات ما يلي: "ما هي جوانب المجتمع الأمريكي التي يتم تناولها في الحلقة؟ ما هي جوانبها المستخدمة لتوضيح النقاط؟ كيف يتم نقل السخرية: من خلال اللغة؟ الرسم؟ الموسيقى؟ هل سلوك كل شخصية يتوافق مع شخصيتها كما تطورت على مر السنين؟ هل يمكننا تحديد عناصر السياق التاريخي/السياسي الذي يسخر منه الكتاب؟ ما الفرق بين الهجاء والمحاكاة الساخرة؟"</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="nation-novel">Nation (novel)</a></div></div></div>
+
+<div class="rate" data-k="das-bus" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Das_Bus" target="_blank" rel="noopener">Wikipedia &mdash; Das Bus</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Das_Bus" target="_blank" rel="noopener">ويكيبيديا &mdash; Das Bus</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

@@ -1,0 +1,281 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Dungeon" data-title-ar="Dungeon"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dungeon &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/dungeon"><meta property="og:url" content="https://strange-history.pages.dev/dungeon"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Dungeon"><meta property="og:description" content="Dungeons are generally associated with medieval castles.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/3/32/BlarneyCastle5.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Torture" data-ar="التعذيب">Torture</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/3/32/BlarneyCastle5.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Torture" data-ar="التعذيب">Torture</div><h1 data-en="Dungeon" data-ar="Dungeon">Dungeon</h1>
+<p class="hook" data-en="A dungeon is a type of prison, usually an underground room or cell, in which prisoners are held." data-ar="">A dungeon is a type of prison, usually an underground room or cell, in which prisoners are held.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>5 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,267 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>A dungeon is a type of prison, usually an underground room or cell, in which prisoners are held. Dungeons are generally associated with medieval castles. They are closely connected in concept both to the prison and the oubliette (the latter a cell only accessible by a trapdoor in its ceiling), and the words are sometimes used interchangeably. In the popular imagination, a dungeon is claustrophobic, strong, damp, and located in a castle under the direct control of a medieval lord. This intentional unpleasantness and personal control over a dungeon contrasts to the modern prison, which provides a civil function.</p></section>
+<section class="part"><h2>Etymology</h2></section>
+<section class="part"><p>The word dungeon derives from the Anglo-Norman donjun, meaning &quot;keep of a castle&quot; or &quot;keep used as a prison&quot;. This in turn derives from the Old French donjon, meaning exclusively &quot;keep&quot;, and possibly the Latin dominus, meaning &quot;master&quot; or &quot;lord&quot;. The sense of &quot;prison in a castle&quot; is first attested in the 13th century Anglo-Norman.</p></section>
+<section class="part"><p>The earlier meaning of &quot;keep&quot; is still in use for academics, although in popular culture, it has come to mean a cell or oubliette.</p></section>
+<section class="part"><p>In French, the term donjon still refers to a keep. Donjon is therefore a false friend to dungeon (although the game Dungeons &amp; Dragons is titled Donjons et Dragons in its French editions).</p></section>
+<section class="part"><h2>Purpose</h2></section>
+<section class="part"><p>Dungeons often served only a temporary need. Not every castle contained one, and most never functioned as long-term prisons for civil use, but instead only until a personal dispute or ransom was settled. They were also often located close to the guardrooms or main gatehouse, often at ground level, in order to prevent the imprisoned from gaining access to the interior and allowing the guards to keep close watch.: 29–30 Many real dungeons are simply a single plain room with a heavy door or accessible only from a hatchway or trapdoor in the floor of the room above.</p></section>
+<section class="part"><p>The use of dungeons for torture, along with their association to common human fears of being trapped underground, have made dungeons a powerful metaphor in a variety of contexts. Dungeons, as a whole, have become associated with underground complexes of cells and torture chambers. As a result, the number of true dungeons in castles is often exaggerated to interest tourists. Many chambers described as dungeons or oubliettes were in fact water-cisterns or even latrines.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Muzej_Me%C4%91imurja%2C_%C4%8Cakovec_-_vrata_tamnice_u_Starom_gradu_Zrinskih.jpg/250px-Muzej_Me%C4%91imurja%2C_%C4%8Cakovec_-_vrata_tamnice_u_Starom_gradu_Zrinskih.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A dungeon door in the Zrinski Castle in Čakovec, Croatia - Silverije, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Muzej_Me%C4%91imurja%2C_%C4%8Cakovec_-_vrata_tamnice_u_Starom_gradu_Zrinskih.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>History</h2></section>
+<section class="part"><p>Few Norman keeps in English castles originally contained prisons, which were more common in Scotland. Imprisonment was not a usual punishment in the Middle Ages, with most prisoners awaiting an imminent trial, sentence or a political solution. Noble prisoners were not generally held in dungeons, but lived in some comfort in castle apartments. The Tower of London is famous for housing political prisoners, and Pontefract Castle at various times held Thomas of Lancaster (1322), Richard II (1400), Earl Rivers (1483), Richard Scrope, Archbishop of York (1405), James I of Scotland (1405–1424) and Charles, Duke of Orléans (1417–1430). Purpose-built prison chambers in castles became more common after the 12th century, when they were built into gatehouses or mural towers. Some castles had larger provision for prisoners, such as the prison tower at Caernarfon Castle.</p></section>
+<section class="part"><p>The identification of dungeons and rooms used to hold prisoners is not always a straightforward task. Alnwick Castle and Cockermouth Castle, both near England&#x27;s border with Scotland, had chambers in their gatehouses which have often been interpreted as oubliettes. However, this has been challenged. These underground rooms (accessed by a door in the ceiling) were built without latrines, and since the gatehouses at Alnwick and Cockermouth provided accommodation it is unlikely that the rooms would have been used to hold prisoners. An alternative explanation was proposed, suggesting that these were strong-rooms where valuables were stored. Folklore often has it that one mode of use for oubliettes in the Borders, which would obviate latrines anyway, was to throw attackers into the oubliette, close the latch, and leave them to die. It seems likely that this gruesome act was threatened more often than it was carried out in practice, with the real aim being deterrence of potential attackers via the notoriety of the rumor that such a fate was entirely possible, and (plausibly) perhaps not unlikely, for anyone who might dare to attack.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Oubliettes.Bastille.png/250px-Oubliettes.Bastille.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Diagram of an alleged oubliette found in the Bastille prison in Paris, from Viollet-le-Duc (1854–1868). the commentary [by le Duc?] speculates that the structure depicted, may actually have been an ice well built to keep ice. - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Oubliettes.Bastille.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>An oubliette (from French oublier &quot;to forget&quot;) is a basement room which is accessible only from a hatch or hole in its high ceiling. &quot;Bottle dungeon&quot; is sometimes simply another term for an oubliette. It has a narrow entrance at the top and sometimes the room below is even so narrow that it would be impossible to lie down but in other designs the actual cell is larger.</p></section>
+<section class="part"><p>The earliest use of oubliette in French dates back to 1374, but its earliest adoption in English is Walter Scott&#x27;s Ivanhoe in 1819: &quot;The place was utterly dark—the oubliette, as I suppose, of their accursed convent.&quot;[full citation needed]</p></section>
+<section class="part"><p>An example of what might be popularly termed an oubliette is the particularly claustrophobic cell in the dungeon of Warwick Castle&#x27;s Caesar&#x27;s Tower, in central England. The access hatch consists of an iron grille. Even turning around (or moving at all) would be nearly impossible in this tiny chamber. However, the tiny chamber that is described as the oubliette, is in reality a short shaft which opens up into a larger chamber with a latrine shaft entering it from above. This suggests that the chamber is in fact a partially back-filled drain. The positioning of the supposed oubliette within the larger dungeon, situated in a small alcove, is typical of garderobe arrangement within medieval buildings. These factors perhaps point to this feature being the remnants of a latrine rather than a cell for holding prisoners.</p></section>
+<section class="part"><h2>In fiction</h2></section>
+<section class="part"><p>Oubliettes and dungeons were a favorite topic of nineteenth century gothic novels or historical novels, where they appeared as symbols of hidden cruelty and tyrannical power. Usually found under medieval castles or abbeys, they are often used in the narrative by villains persecuting blameless characters. For example, in Alexandre Dumas&#x27;s La Reine Margot, Catherine de Medici is portrayed gloating over a victim in the oubliettes of the Louvre.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Warrek%E2%80%99s_Nest.jpg/250px-Warrek%E2%80%99s_Nest.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A &quot;dungeon&quot; map created for a tabletop roleplaying game - Dyson Logos, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Warrek%E2%80%99s_Nest.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Dungeons are common elements in modern fantasy literature, related tabletop, and video games. The most famous examples are the various Dungeons &amp; Dragons media. In this context, the word &quot;dungeon&quot; has come to be used broadly to describe any labyrinthine complex (castle, cave system, etc.) rather than a prison cell or torture chamber specifically. A role-playing game largely consisting of dungeon exploration is called a dungeon crawl.</p></section>
+<section class="part"><p>Near the beginning of Jack Vance&#x27;s high-fantasy Lyonesse Trilogy (1983–1989), King Casmir of Lyonesse commits Prince Aillas of Troicinet, who he believes to be a vagabond, to an oubliette for the crime of having seduced his daughter. After some months, the resourceful prince fashions a ladder from the bones of earlier prisoners and the rope by which he had been lowered, and escapes.</p></section>
+<section class="part"><p>In the musical fantasy film Labyrinth, director Jim Henson includes a scene in which the heroine Sarah is freed from an oubliette by the dwarf Hoggle, who defines it for her as &quot;a place you put people. to forget about &#x27;em!&quot;</p></section>
+<section class="part"><p>In the Thomas Harris novel The Silence of the Lambs, Clarice makes a descent into Gumb&#x27;s basement dungeon labyrinth in the narrative&#x27;s climactic scene, where the killer is described as having an oubliette.</p></section>
+<section class="part"><p>In the Robert A. Heinlein novel Stranger in a Strange Land, the term &quot;oubliette&quot; is used to refer to a trash disposal, much like the &quot;memory holes&quot; in Nineteen Eighty-Four.</p></section>
+<section class="part"><p>The famous short story by Edgar Allan Poe The Pit and the Pendulum describes a condemned to death held captive in a dungeon during the Spanish Inquisition.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>الزنزانة هي نوع من السجون، عادة ما تكون غرفة أو زنزانة تحت الأرض، يُحتجز فيها السجناء. ترتبط الزنزانات عمومًا بقلاع القرون الوسطى. ترتبط ارتباطًا وثيقًا من حيث المفهوم بكل من السجن والأوبليت (الأخيرة عبارة عن زنزانة يمكن الوصول إليها فقط عن طريق باب سحري في سقفها)، ويتم استخدام الكلمات أحيانًا بالتبادل. في الخيال الشعبي، الزنزانة خانقة وقوية ورطبة وتقع في قلعة تحت السيطرة المباشرة لسيد من القرون الوسطى. يتناقض هذا الكراهية المتعمدة والسيطرة الشخصية على الزنزانة مع السجن الحديث الذي يوفر وظيفة مدنية.</p></section>
+<section class="part"><h2>أصل الكلمة</h2></section>
+<section class="part"><p>كلمة زنزانة مشتقة من الكلمة الأنجلو نورمانية دونجون، والتي تعني "الاحتفاظ بالقلعة" أو "الاحتفاظ بها كسجن". وهذا بدوره مشتق من الكلمة الفرنسية القديمة دونجون، والتي تعني حصريًا "يحتفظ"، وربما من الكلمة اللاتينية dominus، والتي تعني "السيد" أو "السيد". تم إثبات معنى "السجن في القلعة" لأول مرة في القرن الثالث عشر الأنجلو نورماندي.</p></section>
+<section class="part"><p>لا يزال المعنى السابق لـ "الاحتفاظ" مستخدمًا للأكاديميين، على الرغم من أنه في الثقافة الشعبية، أصبح يعني خلية أو أوبليت.</p></section>
+<section class="part"><p>في الفرنسية، المصطلح دونجون لا يزال يشير إلى الاحتفاظ. لذلك فإن Donjon هو صديق مزيف للزنزانة (على الرغم من أن اللعبة Dungeons &amp; Dragons تحمل عنوان Donjons et Dragons في نسختها الفرنسية).</p></section>
+<section class="part"><h2>الغرض</h2></section>
+<section class="part"><p>غالبًا ما كانت الزنزانات بمثابة حاجة مؤقتة فقط. لم تكن كل قلعة تحتوي على واحد، ولم يتم استخدام معظمها أبدًا كسجون طويلة الأمد للاستخدام المدني، ولكن بدلاً من ذلك فقط حتى تتم تسوية نزاع شخصي أو فدية. غالبًا ما كانت تقع أيضًا بالقرب من غرف الحراسة أو بوابة الحراسة الرئيسية، وغالبًا ما تكون على مستوى الأرض، وذلك لمنع السجناء من الوصول إلى الداخل والسماح للحراس بمراقبة عن كثب.: 29-30 العديد من الزنزانات الحقيقية هي ببساطة غرفة واحدة عادية ذات باب ثقيل أو يمكن الوصول إليها فقط من فتحة أو باب سحري في أرضية الغرفة أعلاه.</p></section>
+<section class="part"><p>إن استخدام الزنزانات للتعذيب، إلى جانب ارتباطها بالمخاوف البشرية الشائعة من الوقوع في فخ تحت الأرض، جعل من الزنزانات استعارة قوية في مجموعة متنوعة من السياقات. أصبحت الزنزانات بشكل عام مرتبطة بمجمعات تحت الأرض من الزنازين وغرف التعذيب. ونتيجة لذلك، غالبًا ما يتم المبالغة في عدد الزنزانات الحقيقية في القلاع لإثارة اهتمام السياح. العديد من الغرف التي تم وصفها على أنها زنزانات أو أوبليت كانت في الواقع عبارة عن خزانات مياه أو حتى مراحيض.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Muzej_Me%C4%91imurja%2C_%C4%8Cakovec_-_vrata_tamnice_u_Starom_gradu_Zrinskih.jpg/250px-Muzej_Me%C4%91imurja%2C_%C4%8Cakovec_-_vrata_tamnice_u_Starom_gradu_Zrinskih.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A dungeon door in the Zrinski Castle in Čakovec, Croatia - Silverije, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Muzej_Me%C4%91imurja%2C_%C4%8Cakovec_-_vrata_tamnice_u_Starom_gradu_Zrinskih.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>التاريخ</h2></section>
+<section class="part"><p>كان عدد قليل من المباني النورماندية في القلاع الإنجليزية يحتوي في الأصل على سجون، والتي كانت أكثر شيوعًا في اسكتلندا. لم يكن السجن عقوبة معتادة في العصور الوسطى، إذ كان معظم السجناء ينتظرون محاكمة وشيكة أو حكمًا أو حلًا سياسيًا. ولم يكن السجناء النبلاء يُحتجزون عمومًا في زنزانات، بل كانوا يعيشون في بعض الراحة في شقق القلعة. يشتهر برج لندن بإيواء السجناء السياسيين، وقلعة بونتفراكت في أوقات مختلفة كانت تضم توماس لانكستر (1322)، وريتشارد الثاني (1400)، وإيرل ريفرز (1483)، وريتشارد سكروب، رئيس أساقفة يورك (1405)، وجيمس الأول ملك اسكتلندا (1405-1424) وتشارلز، دوق أورليان (1417-1430). أصبحت غرف السجن المبنية خصيصًا في القلاع أكثر شيوعًا بعد القرن الثاني عشر، عندما تم بناؤها في بوابات الحراسة أو الأبراج الجدارية. كانت بعض القلاع تحتوي على مرافق أكبر للسجناء، مثل برج السجن في قلعة كارنارفون.</p></section>
+<section class="part"><p>إن تحديد الزنزانات والغرف المستخدمة لاحتجاز السجناء ليس بالمهمة السهلة دائمًا. كانت قلعة ألنويك وقلعة كوكرماوث، وكلاهما بالقرب من حدود إنجلترا مع اسكتلندا، تحتويان على غرف في بوابات الحراسة الخاصة بهما والتي غالبًا ما يتم تفسيرها على أنها أوبليت. ومع ذلك، فقد تم الطعن في هذا. تم بناء هذه الغرف تحت الأرض (التي يمكن الوصول إليها عن طريق باب في السقف) بدون مراحيض، وبما أن بوابات الحراسة في ألنويك وكوكرماوث توفر أماكن إقامة، فمن غير المرجح أن تكون الغرف قد استخدمت لاحتجاز السجناء. تم اقتراح تفسير بديل، يشير إلى أن هذه كانت غرفًا قوية يتم فيها تخزين الأشياء الثمينة. غالبًا ما يقول الفولكلور أن أحد طرق استخدام الأوبليت في الحدود، والذي من شأنه أن يتجنب المراحيض على أي حال، هو رمي المهاجمين في الأوبليت، وإغلاق المزلاج، وتركهم ليموتوا. ويبدو من المرجح أن هذا العمل الشنيع تم التهديد به في كثير من الأحيان أكثر مما تم تنفيذه في الممارسة العملية، وكان الهدف الحقيقي يتلخص في ردع المهاجمين المحتملين من خلال الشائعات السيئة التي تقول إن مثل هذا المصير ممكن تماما، وربما (معقول) ربما ليس مستبعدا، لأي شخص قد يجرؤ على الهجوم.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Oubliettes.Bastille.png/250px-Oubliettes.Bastille.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Diagram of an alleged oubliette found in the Bastille prison in Paris, from Viollet-le-Duc (1854–1868). the commentary [by le Duc?] speculates that the structure depicted, may actually have been an ice well built to keep ice. - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Oubliettes.Bastille.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>أوبليت (من الفرنسية oublier "للنسي") هي غرفة في الطابق السفلي لا يمكن الوصول إليها إلا من خلال فتحة أو ثقب في سقفها المرتفع. أحيانًا يكون "زنزانة الزجاجة" مجرد مصطلح آخر للأوبليت. لها مدخل ضيق في الأعلى وأحيانًا تكون الغرفة الموجودة بالأسفل ضيقة جدًا بحيث يكون من المستحيل الاستلقاء ولكن في تصميمات أخرى تكون الزنزانة الفعلية أكبر.</p></section>
+<section class="part"><p>يعود أول استخدام لـ oubliette في الفرنسية إلى عام 1374، ولكن أول اعتماد لها باللغة الإنجليزية هو "Ivanhoe" لوالتر سكوت في عام 1819: "كان المكان مظلمًا تمامًا - oubliette، كما أفترض، في ديرهم الملعون".</p></section>
+<section class="part"><p>مثال على ما يمكن أن يطلق عليه شعبيا أوبليت هو الزنزانة الخانقة بشكل خاص في زنزانة برج قيصر في قلعة وارويك، في وسط إنجلترا. تتكون فتحة الوصول من شبكة حديدية. حتى الدوران (أو التحرك على الإطلاق) سيكون مستحيلًا تقريبًا في هذه الغرفة الصغيرة. ومع ذلك، فإن الغرفة الصغيرة التي توصف بأنها أوبليت، هي في الواقع عبارة عن عمود قصير ينفتح على غرفة أكبر مع عمود مرحاض يدخل إليها من الأعلى. يشير هذا إلى أن الغرفة هي في الواقع عبارة عن مصرف مملوء جزئيًا. يعد وضع الأوبليت المفترض داخل الزنزانة الأكبر، الواقعة في كوة صغيرة، نموذجيًا لترتيب الجاردروب داخل مباني العصور الوسطى. وربما تشير هذه العوامل إلى أن هذه الميزة هي بقايا مرحاض وليس زنزانة لاحتجاز السجناء.</p></section>
+<section class="part"><h2>في الخيال</h2></section>
+<section class="part"><p>كانت الأوبليت والأبراج المحصنة موضوعًا مفضلاً للروايات القوطية أو الروايات التاريخية في القرن التاسع عشر، حيث ظهرت كرموز للقسوة الخفية والقوة الاستبدادية. عادة ما يتم العثور عليها تحت قلاع أو أديرة العصور الوسطى، وغالبًا ما يتم استخدامها في السرد من قبل الأشرار الذين يضطهدون الشخصيات البريئة. على سبيل المثال، في لوحة "لا رين مارجوت" لألكسندر دوماس، تم تصوير كاثرين دي ميديشي وهي تشمت بضحية في oubliettes في متحف اللوفر.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Warrek%E2%80%99s_Nest.jpg/250px-Warrek%E2%80%99s_Nest.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A &quot;dungeon&quot; map created for a tabletop roleplaying game - Dyson Logos, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Warrek%E2%80%99s_Nest.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تعد الزنزانات عناصر شائعة في الأدب الخيالي الحديث وألعاب الطاولة وألعاب الفيديو. أشهر الأمثلة هي وسائط Dungeons &amp; Dragons المختلفة. في هذا السياق، أصبحت كلمة "زنزانة" تستخدم على نطاق واسع لوصف أي مجمع متاهة (قلعة، نظام كهف، وما إلى ذلك) بدلاً من زنزانة السجن أو غرفة التعذيب على وجه التحديد. تسمى لعبة لعب الأدوار التي تتكون إلى حد كبير من استكشاف الزنزانات بالزحف إلى الزنزانات.</p></section>
+<section class="part"><p>بالقرب من بداية ثلاثية ليونيس عالية الخيال لجاك فانس (1983-1989)، يُلزم الملك كاسمير ملك ليونيس الأمير أيلاس من ترويسينيت، الذي يعتقد أنه متشرد، بأوبليت لارتكابه جريمة إغواء ابنته. بعد بضعة أشهر، يصنع الأمير واسع الحيلة سلمًا من عظام السجناء السابقين والحبل الذي تم إنزاله به، ثم يهرب.</p></section>
+<section class="part"><p>في الفيلم الخيالي الموسيقي متاهة، قام المخرج جيم هينسون بتضمين مشهد يتم فيه تحرير البطلة سارة من أوبليت بواسطة القزم هوغل، الذي يعرّفها لها بأنه "المكان الذي تضع فيه الناس. لنسيانهم!"</p></section>
+<section class="part"><p>في رواية توماس هاريس صمت الحملان، تنزل كلاريس إلى متاهة زنزانة غامب في الطابق السفلي في مشهد ذروة السرد، حيث يوصف القاتل بأنه يمتلك أوبليت.</p></section>
+<section class="part"><p>في رواية روبرت أ. هاينلين غريب في أرض غريبة، يُستخدم مصطلح "أوبليت" للإشارة إلى مكان التخلص من القمامة، تمامًا مثل "ثقوب الذاكرة" في رواية ألف وتسعمائة وأربعة وثمانون.</p></section>
+<section class="part"><p>تصف القصة القصيرة الشهيرة التي كتبها إدغار آلان بو "الحفرة والبندول" محكومًا عليه بالإعدام أسيرًا في زنزانة أثناء محاكم التفتيش الإسبانية.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="ravensbr-ck-concentration-camp">Ravensbrück concentration camp</a></div></div></div>
+
+<div class="rate" data-k="dungeon" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Dungeon" target="_blank" rel="noopener">Wikipedia &mdash; Dungeon</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: User Thesteve on en.wikipedia, CC BY-SA 4.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Dungeon" target="_blank" rel="noopener">ويكيبيديا &mdash; Dungeon</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: User Thesteve on en.wikipedia, CC BY-SA 4.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

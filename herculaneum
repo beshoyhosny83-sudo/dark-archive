@@ -1,0 +1,365 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Herculaneum" data-title-ar="Herculaneum"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Herculaneum &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/herculaneum"><meta property="og:url" content="https://strange-history.pages.dev/herculaneum"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Herculaneum"><meta property="og:description" content="Herculaneum was buried under a massive pyroclastic flow in the eruption of Mount Vesuvius in 79 AD.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/4/47/Antigua_ciudad_de_Herculano%2C_Italia%2C_2023-03-27%2C_DD_135-138_PAN.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Lost cities" data-ar="المدن المفقودة">Lost cities</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Antigua_ciudad_de_Herculano%2C_Italia%2C_2023-03-27%2C_DD_135-138_PAN.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Lost cities" data-ar="المدن المفقودة">Lost cities</div><h1 data-en="Herculaneum" data-ar="Herculaneum">Herculaneum</h1>
+<p class="hook" data-en="Herculaneum is an ancient Roman town located in the modern-day comune of Ercolano, Campania, Italy." data-ar="">Herculaneum is an ancient Roman town located in the modern-day comune of Ercolano, Campania, Italy.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>13 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,959 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Herculaneum is an ancient Roman town located in the modern-day comune of Ercolano, Campania, Italy. Herculaneum was buried under a massive pyroclastic flow in the eruption of Mount Vesuvius in 79 AD.</p></section>
+<section class="part"><p>Like the nearby city of Pompeii, Herculaneum is notable as one of the few well-preserved ancient Roman cities, as the volcanic material that buried the town helped protect it from looting and weathering. Although less known than Pompeii today, it was the first discovered Vesuvian city. Unlike Pompeii (revealed in 1748 and identified in 1763), the mainly pyroclastic material that covered Herculaneum carbonized and so preserved more wooden objects such as roofs, beds, and doors, as well as other organic-based materials, including food and papyrus.</p></section>
+<section class="part"><p>According to the traditional tale, the city was rediscovered by chance in 1709 during the drilling of a well. Remnants, however, were already found during earlier earthworks. In the years following the site&#x27;s uncovering, treasure-seekers excavated tunnels and took artifacts. Regular excavations commenced in 1738 and have continued irregularly since, but still only a fraction of the site has been revealed. The focus has shifted to preserving already-excavated areas.</p></section>
+<section class="part"><p>Although smaller than Pompeii, with a population of circa 5,000, Herculaneum was wealthier. It flourished as a seaside retreat for the Roman elite, reflected in an extraordinary density of luxurious houses and lavish use of coloured marble cladding. Noted buildings include the Villa of the Papyri and so-called &quot;boat houses&quot; in which skeletal remains of at least 300 people were found.</p></section>
+<section class="part"><h2>History of Herculaneum</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Herculaneum%2C_past%2C_present_and_future_%281908%29_%2814596114730%29.jpg/500px-Herculaneum%2C_past%2C_present_and_future_%281908%29_%2814596114730%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Herculaneum plan showing the ancient site below the modern (1908) town and the 1631 &quot;lava&quot; flow - Internet Archive Book Images, No restrictions &middot; <a href="https://commons.wikimedia.org/wiki/File:Herculaneum%2C_past%2C_present_and_future_%281908%29_%2814596114730%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Dionysius of Halicarnassus states that the Greek hero Heracles (Hercules in Latin) founded the city. However, according to Strabo, the Oscans founded the first settlement. The Etruscans took control of the area, and were later overthrown by the Greeks. The Greeks named the town Heraklion and used it as a trading post because of its proximity to the Gulf of Naples. In the 4th century BC, Herculaneum came under the domination of the Samnites.</p></section>
+<section class="part"><p>In the 2nd century BC the city walls were built (between 2 and 3 metres thick), constructed primarily of large pebbles, with the exception of the coastal section made of opus reticulatum. It participated in the Social War (91–88 BC) on the side of the &quot;Allies&quot; against Rome and was defeated by Titus Didius, a legate of Sulla. Following the war the walls lost their protective purpose and were integrated into houses and adjacent structures, such as the House of the Inn.</p></section>
+<section class="part"><p>The eruption of Mount Vesuvius in AD 79 buried Herculaneum under approximately 20 m (66 ft) of ash. It lay hidden and largely intact until discoveries from wells and tunnels became gradually more widely known, notably following the Prince d&#x27;Elbeuf&#x27;s explorations in the early 18th century. Excavations continued sporadically up to the present and today many streets and buildings are visible, although over 75% of the town remains buried. Today, the Italian towns of Ercolano and Portici lie above Herculaneum. Ercolano was called Resina until 1969 when the modern name was adopted in honour of the old city.</p></section>
+<section class="part"><h2>Eruption of 79 AD</h2></section>
+<section class="part"><p>The course and timeline of the eruption can be reconstructed based on archaeological excavations and two letters from Pliny the Younger to the Roman historian Tacitus.</p></section>
+<section class="part"><p>At around 1 pm on the first day of eruption, Mount Vesuvius began spewing volcanic material thousands of metres into the sky. After the plume had reached a height of 27–33 km (17–21 mi), the top of the column flattened, prompting Pliny to describe it to Tacitus as a stone pine tree. The prevailing winds at the time blew toward the southeast, causing the volcanic material to fall primarily on the city of Pompeii and the surrounding area. Since Herculaneum lay west of Vesuvius, it was only mildly affected by the first phase of the eruption. While roofs in Pompeii collapsed under the weight of falling debris, only a few centimetres of ash fell on Herculaneum, causing little damage; nevertheless, the ash prompted most inhabitants to flee.</p></section>
+<section class="part"><p>The volcano continued spewing up a high-altitude column from which ash and pumice began to fall, blanketing the area. At 1 am the next day, the eruptive column collapsed onto Vesuvius and its flanks. The first pyroclastic surge, formed by a mixture of ash and hot gases, flowed down the mountain and through the mostly-evacuated town of Herculaneum at 160 km/h (100 mph). A succession of six flows and surges buried the city&#x27;s buildings to approximately 20 m (66 ft) depth, causing little damage in some areas and preserving structures, objects and victims almost intact. However, other areas were damaged significantly, knocking down walls, tearing away columns and other large objects; a marble statue of Marcus Nonius Balbus near the baths was blown 15 m (49 ft) away and a carbonised skeleton was found lifted 2.5 m (8 ft 2 in) above ground level in the garden of the House of the Relief of Telephus.</p></section>
+<section class="part"><p>The date of the eruption has been shown to be on or after 17 October. Support for an October/November eruption has long been known in several respects: buried people in the ash were wearing heavier clothing than the light summer clothes typical of August; fresh fruit and vegetables in the shops are typical of October – and conversely the summer fruit typical of August was already being sold in dried, or conserved form. Wine fermenting jars had been sealed, which would have happened around the end of October; coins found in the purse of a woman buried in the ash include one with a 15th imperatorial acclamation among the emperor&#x27;s titles and could not have been minted before the second week of September.</p></section>
+<section class="part"><p>Multidisciplinary research on the lethal effects of the pyroclastic surges in the Vesuvius area has shown that, in the vicinity of Pompeii and Herculaneum, intense heat was the main cause of the death of people who had previously been thought to have died by ash suffocation. Exposure to ≥250 °C (480 °F) had likely killed residents within 10 km, including those sheltering in buildings.</p></section>
+<section class="part"><h2>Archaeology</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Small_Herculaneum_Woman_%28SK_Dresden_Hm_327%29_-_tighter_crop.jpg/250px-Small_Herculaneum_Woman_%28SK_Dresden_Hm_327%29_-_tighter_crop.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Small Herculaneum Woman (Dresden) - Mark Landon, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Small_Herculaneum_Woman_%28SK_Dresden_Hm_327%29_-_tighter_crop.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Prince d&#x27;Elbeuf began constructing a villa in neighbouring Granatello, and to furnish it, he grew intrigued in local tales of wells containing antique sculptures and artworks. In 1709, he acquired the site of a recently dug well and tunnelled out from its bottom in search of sculptures. The tunnel reached what would be later identified as a theatre, where remarkable sculptures were uncovered. Among the earliest sculptures discovered were two exquisitely carved Herculaneum women, currently housed in the Skulpturensammlung in Dresden. The excavation ceased in 1711 out of concern about the stability of the structures above.</p></section>
+<section class="part"><p>Major excavations resumed in 1738 under the patronage of Charles III of Spain, who had recently begun building his nearby palace in Portici. He appointed the Italian military engineer Giovanni Antonio Medrano and Roque Joaquin de Alcubierre to supervise the extensive new project. The publication of &quot;Le Antichità di Ercolano&quot; (&quot;The Antiquities of Herculaneum&quot;) had a striking influence on nascent European Neoclassicism; by the end of the 18th century, motifs from Herculaneum began to appear on fashionable furnishings, including decorative wall-paintings, tripod tables, perfume burners, and teacups. Nonetheless, excavation ceased once again in 1762 as a result of Winckelmann&#x27;s harsh criticism of the treasure-hunting techniques. The discovery of neighbouring Pompeii, substantially simpler to excavate due to a smaller layer of material covering the site (4m as compared to 20m at Herculaneum), diverted attention and effort.</p></section>
+<section class="part"><p>King Francis I ordered land acquisitions and promoted renewed excavations between 1828 and 1837. Acquisitions continued under the newly formed Kingdom of Italy, extending excavations eastwards till 1875.</p></section>
+<section class="part"><p>From 1927 until 1942, Amedeo Maiuri conducted a new campaign, sponsored by Mussolini&#x27;s regime, which unearthed approximately four hectares which today are part of the archaeological park.</p></section>
+<section class="part"><p>Hundreds of skeletons were found in the so-called &quot;boat houses&quot;, by the ancient shoreline, between 1980 and 1981. The excavation was led by archaeologist Giuseppe Maggi.</p></section>
+<section class="part"><p>The Villa of the Papyri, the northwest baths, the House of the Dionysian Reliefs and a large collapsed monument were brought to light between 1996 and 1999. However, the area was left in a chaotic state until major conservation interventions from 2000 through 2007.</p></section>
+<section class="part"><p>Many public and private buildings, including the forum complex, are yet to be excavated.</p></section>
+<section class="part"><h2>The city</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Herculanum_plan_fouilles.jpg/330px-Herculanum_plan_fouilles.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Insulae numbers of main excavated area - Ursus, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Herculanum_plan_fouilles.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The classical street layout separates the city into blocks (insulae), defined by the intersection of the east–west (cardi) and north–south (decumani) streets. Hence Insula II to Insula VII run counterclockwise from Insula II. To the east are two additional blocks: Orientalis I (oI) and Orientalis II (oII). To the south of Orientalis I (oI) lies one additional group of buildings known as the &quot;Suburban District&quot; (SD). Individual buildings have their own entrance number. For example, the House of the Deer is labelled (Ins IV, 3).</p></section>
+<section class="part"><p>The Forum, temples, theatre, numerous houses and necropoles are still buried.</p></section>
+<section class="part"><p>Due to bradyseism, which affects the entire Vesuvius region, portions of the historic city of Herculaneum today lie as much as 4 metres below sea level.</p></section>
+<section class="part"><p>A single main drain collected water from the Forum and from house impluviums, latrines and kitchens along Cardo III. Other drains emptied directly into the street, except latrines equipped with a cesspit. For water supply, the city was directly connected to the Serino aqueduct, built in the Augustan age, which brought water to buildings through a series of lead pipes under the roads, regulated by valves; wells had been used previously.</p></section>
+<section class="part"><h2>The House of Aristides (Ins II, 1)</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Herculaneum_-_Lyre_and_Cupids.jpg/250px-Herculaneum_-_Lyre_and_Cupids.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Cupids playing with a kithara. Roman fresco from Herculaneum - WolfgangRieger, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Herculaneum_-_Lyre_and_Cupids.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The first building in insula II is the House of Aristides. The entrance opens directly onto the atrium, but the ruins are not well preserved due to damage caused by previous excavations. The lower floor was probably used for storage.</p></section>
+<section class="part"><h2>The House of Argus (Ins II, 2)</h2></section>
+<section class="part"><p>The second house in insula II takes its name from a lost fresco of Argus and Io that once adorned a reception room off the large peristyle. This structure was likely one of Herculaneum&#x27;s finest villas. It was the first time that a second story had been unearthed in such detail when the house was discovered in the late 1820s. The excavation uncovered a balcony on the second level overlooking Cardo III, as well as wooden shelving and cupboards now lost.</p></section>
+<section class="part"><h2>The House of the Genius (Ins II, 3)</h2></section>
+<section class="part"><p>North of the House of Argus lies the House of the Genius. Although it has only been partially uncovered, it appears to have been a vast structure. Its name derives from a statue of a Cupid, once part of a candlestick. In the centre of the peristyle are the remains of a rectangular basin.</p></section>
+<section class="part"><h2>The House of the Alcove (Ins IV)</h2></section>
+<section class="part"><p>The house consists of two adjoined structures with a mix of plain, simple spaces and finely-decorated rooms.</p></section>
+<section class="part"><p>The atrium is covered and lacks the usual impluvium. It retains its original flooring of opus tesselatum and opus sectile. A highly adorned biclinium (a dining-couch for two persons) with frescoes in the fourth style and a spacious triclinium originally marble-floored are found off the atrium. Several further rooms, including the apsed alcove after which the house is named, are accessible via a corridor receiving daylight from a small courtyard.</p></section>
+<section class="part"><h2>College of the Augustales</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Giocatrici-di-astragali.JPG/250px-Giocatrici-di-astragali.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A marble tablet from Herculaneum showing women playing knucklebones, depicting Phoebe, Leto, Niobe, Hilearia, and Agle, painted and signed by an artist named &quot;Alexander of Athens&quot;, now in the Museo Archeologico Nazionale (Naples) - Olivierw, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Giocatrici-di-astragali.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Central Baths</h2></section>
+<section class="part"><p>The Central baths (thermae) were built around the 1st century AD. There were separate bathing areas for men and women. The thermae also served as a prominent cultural hub.</p></section>
+<section class="part"><h2>Villa of the Papyri</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Affreschi_romani_-_Ercolano_-_Teseo_liberatore1.JPG/250px-Affreschi_romani_-_Ercolano_-_Teseo_liberatore1.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A fresco depicting Theseus - Stefano Bolognini, Attribution &middot; <a href="https://commons.wikimedia.org/wiki/File:Affreschi_romani_-_Ercolano_-_Teseo_liberatore1.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The famous Villa of the Papyri, was built on the seashore on four terraces. It is thought to have belonged to consul Lucius Calpurnius Piso Caesoninus, Julius Caesar&#x27;s father-in-law, who was a patron of poets and philosophers and built there the only ancient library that has survived virtually intact.</p></section>
+<section class="part"><p>Between 1752 and 1754, a number of blackened, unreadable papyrus scrolls were recovered from the Villa of the Papyri by workmen. These scrolls became known as the Herculaneum papyri or scrolls, the majority of which are today stored at the National Library, Naples. Although badly carbonized, a number of scrolls have been unrolled with varying degrees of success. Computer-enhanced multi-spectral infrared imaging helped make the ink legible. There is now a real prospect that it will be possible to read the unopened rolls using X-rays. The same techniques could be applied to the rolls waiting to be discovered in the as-yet unexcavated part of the villa, eliminating the risk of potential damage from unrolling. Later CT scan revealed the scrolls&#x27; fibres structure, sand, and other debris trapped in the scrolls. These findings help a safer unrolling. However, the text remains illegible.</p></section>
+<section class="part"><p>Two of the rolls stored at the French National Academy in Paris have been extensively examined by X-ray in summer 2009. However, the text imaging failed because Roman writers likely used carbon-based inks, essentially invisible to the X-ray scans. Similar later attempts all failed.</p></section>
+<section class="part"><p>In 2015, a team of scientists managed to increase the contrast between the carbon ink and the carbon-based papyrus using X-ray Phase Contrast Tomography, and read Greek words along the outer papyrus, marking &quot;a revolution for papyrologists&quot;. While researchers can identify certain words on the scrolls, the stories on the scrolls cannot yet be unlocked.</p></section>
+<section class="part"><p>In 2024 the winners of a contest called the Vesuvius Challenge, with the help of AI, managed to reveal hundreds of words across 15 columns of text, corresponding to around 5% of a scroll.</p></section>
+<section class="part"><h2>Boathouses and the Shore</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Herculaneum_Bootshaeuser.jpg/330px-Herculaneum_Bootshaeuser.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>&quot;Boat houses&quot; where skeletons were found - Matthias Holländer at German Wikipedia, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Herculaneum_Bootshaeuser.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In 1980–82, excavations initially turned up more than 55 skeletons on the ancient beach (just in front of the city walls) and in the first six so-called &quot;boat sheds&quot;. Long before this finding, it was believed that the majority of the town&#x27;s inhabitants had managed to flee, as only a few skeletons had been unearthed during the excavations. However, this discovery led to a shift in perspective. The last inhabitants waiting for rescue from the sea were probably killed instantly by the intense heat of the pyroclastic flow, despite being sheltered from direct impact. A study of victims&#x27; postures and the effects on their skeletons seemed to indicate that the first surge caused instant death as a result of fulminant shock due to a temperature of about 500 °C (930 °F). Extreme heat caused hands and feet to contract and perhaps fractured bones and teeth.</p></section>
+<section class="part"><p>After a period of finds being mismanaged and deterioration of skeletons, further excavations in the 1990s uncovered 296 skeletons on the beach or huddled in 9 of the 12 stone vaults facing the sea. While the town was almost completely evacuated, these people found themselves trapped. The &quot;Ring Lady&quot;, named for the rings on her fingers, was discovered there in 1982.</p></section>
+<section class="part"><p>Eventually, 340 bodies were identified in this area. Analyses of the skeletons suggest it was mainly men who died on the beach, while women and children sheltered and died in the boat houses.</p></section>
+<section class="part"><p>A scientific study, published in 2021, showed that chemical analysis of the remains was able to provide further insights into the health and nutrition of Herculaneum&#x27;s population. Stable isotope analysis of bone samples from 17 individuals (11 men and 6 women) revealed the men ate 1.6 times more fish than the women, who consumed more meat, eggs, and dairy; this fits into the wider dietary trend from Herculaneum and Roman Italy.</p></section>
+<section class="part"><p>Casts of skeletons were also produced to replace the original bones after taphonomic study, scientific documentation and excavation. In contrast to Pompeii, where casts resembling the body features of the victims were produced by filling hollowed spaces of the body imprints in the ash deposit with plaster, the shape of corpses at Herculaneum could not be preserved due to the rapid vaporisation and replacement of the flesh of the victims by the hot ash (ca. 500 °C). A cast of the skeletons unearthed in chamber 10 is on display at the Museum of Anthropology in Naples.</p></section>
+<section class="part"><p>Of exceptional interest is the analysis, published in 2021, of one of the skeletons (n. 26) discovered in 1982 on the beach next to a boat (on display in the boat pavilion). The remains belong to a military officer (with an elaborate dagger and belt), who was perhaps involved in a rescue mission.</p></section>
+<section class="part"><h2>Issues of conservation</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ercolano.JPG/250px-Ercolano.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Herculaneum, Ercolano, and Vesuvius - Qfl247 (talk) (later version uploaded by Wereldburger758. Transferred, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Ercolano.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The volcanic ash and debris covering Herculaneum, along with the extreme heat, left it in a remarkable state of preservation for over 1,600 years. However, once excavations began, exposure to the elements began the slow process of deterioration. This was exacerbated by earlier excavation practices, which generally focused on valuable artifacts rather than preserving the archaeological value of the site. Preservation of the skeletal remains became a top priority only in the early 1980s, under the direction of Sara C. Bisel.</p></section>
+<section class="part"><p>Intensive tourism, vandalism, substandard management, and political ineptitude contributed to the deterioration of numerous sites and buildings. Numerous building foundations have been weakened by water damage caused by modern Ercolano. Reconstruction initiatives have often proved counterproductive. However, recent conservation efforts have had greater success. Excavations have been temporarily discontinued to direct all funding to conservation programs.</p></section>
+<section class="part"><p>A large number of artifacts from Herculaneum are preserved in the Naples National Archaeological Museum.</p></section>
+<section class="part"><h2>Modern conservation</h2></section>
+<section class="part"><p>After years of mismanagement, Herculaneum fell into a dire state. However, in 2001, the Packard Humanities Institute began the Herculaneum Conservation Project, a private–public partnership initially set to provide financial aid to local authorities addressing critical issues. The program eventually shifted to include providing skilled expert support and formulating a long-term plan for the site. Since 2001, the Herculaneum Conservation Project has been involved in pilot conservation projects and has partnered with the British School at Rome for training students to maintain the site.</p></section>
+<section class="part"><p>One of the pilot projects started by the Conservation Project was on the tablinum that had been conserved by Maiuri&#x27;s team in 1938. Over time water had seeped into the wall causing the paint to attach to the previously applied wax and curl away from the wall, stripping it of its colour. However, after working in tandem with the Getty Museum, conservators have created a technique where solvents are used to remove some of the wax and lessen the buildup on the walls so that the paint no longer chips off.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>هيركولانيوم هي مدينة رومانية قديمة تقع في مدينة إركولانو الحالية، كامبانيا، إيطاليا. دُفنت هيركولانيوم تحت تدفق هائل من الحمم البركانية أثناء ثوران بركان جبل فيزوف عام 79 بعد الميلاد.</p></section>
+<section class="part"><p>مثل مدينة بومبي القريبة، تعتبر هركولانيوم واحدة من المدن الرومانية القديمة القليلة التي تم الحفاظ عليها جيدًا، حيث ساعدت المواد البركانية التي دفنت المدينة في حمايتها من النهب والعوامل الجوية. على الرغم من أنها أقل شهرة من بومبي اليوم، إلا أنها كانت أول مدينة فيزوف المكتشفة. على عكس بومبي (التي تم الكشف عنها في عام 1748 وتم تحديدها في عام 1763)، فإن المواد الحمم البركانية التي غطت هركولانيوم بشكل رئيسي متفحمة وبالتالي حافظت على المزيد من الأشياء الخشبية مثل الأسطح والأسرة والأبواب، بالإضافة إلى المواد العضوية الأخرى، بما في ذلك المواد الغذائية وورق البردي.</p></section>
+<section class="part"><p>ووفقا للحكاية التقليدية، تم اكتشاف المدينة بالصدفة في عام 1709 أثناء حفر بئر. ومع ذلك، فقد تم بالفعل العثور على بقايا خلال أعمال الحفر السابقة. وفي السنوات التي أعقبت اكتشاف الموقع، قام الباحثون عن الكنوز بحفر الأنفاق وأخذوا القطع الأثرية. بدأت الحفريات المنتظمة في عام 1738 واستمرت بشكل غير منتظم منذ ذلك الحين، ولكن لم يتم الكشف إلا عن جزء صغير من الموقع. تحول التركيز إلى الحفاظ على المناطق التي تم التنقيب فيها بالفعل.</p></section>
+<section class="part"><p>على الرغم من أنها أصغر من بومبي، حيث يبلغ عدد سكانها حوالي 5000 نسمة، إلا أن هركولانيوم كانت أكثر ثراءً. لقد ازدهرت باعتبارها ملاذًا على شاطئ البحر للنخبة الرومانية، وهو ما انعكس في الكثافة غير العادية للمنازل الفاخرة والاستخدام الفخم للكسوة الرخامية الملونة. تشمل المباني الشهيرة فيلا البردي وما يسمى بـ "بيوت القوارب" التي تم العثور فيها على بقايا هياكل عظمية لما لا يقل عن 300 شخص.</p></section>
+<section class="part"><h2>تاريخ هركولانيوم</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Herculaneum%2C_past%2C_present_and_future_%281908%29_%2814596114730%29.jpg/500px-Herculaneum%2C_past%2C_present_and_future_%281908%29_%2814596114730%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Herculaneum plan showing the ancient site below the modern (1908) town and the 1631 &quot;lava&quot; flow - Internet Archive Book Images, No restrictions &middot; <a href="https://commons.wikimedia.org/wiki/File:Herculaneum%2C_past%2C_present_and_future_%281908%29_%2814596114730%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يذكر ديونيسيوس هاليكارناسوس أن البطل اليوناني هيراكليس (هرقل باللاتينية) هو الذي أسس المدينة. ومع ذلك، وفقا لسترابو، أسس الأوسكان أول مستوطنة. سيطر الإتروسكان على المنطقة، ثم أطاح بهم اليونانيون فيما بعد. أطلق اليونانيون على المدينة اسم هيراكليون واستخدموها كمركز تجاري بسبب قربها من خليج نابولي. في القرن الرابع قبل الميلاد، أصبحت هركولانيوم تحت سيطرة السامنيين.</p></section>
+<section class="part"><p>في القرن الثاني قبل الميلاد، تم بناء أسوار المدينة (التي يتراوح سمكها بين 2 و3 أمتار)، والتي شيدت في المقام الأول من الحصى الكبيرة، باستثناء الجزء الساحلي المصنوع من الحصى الشبكي. شاركت في الحرب الاجتماعية (91-88 قبل الميلاد) إلى جانب "الحلفاء" ضد روما وهزمت على يد تيتوس ديديوس، مندوب سولا. بعد الحرب، فقدت الجدران غرضها الوقائي وتم دمجها في المنازل والمباني المجاورة، مثل بيت النزل.</p></section>
+<section class="part"><p>أدى ثوران بركان جبل فيزوف عام 79 بعد الميلاد إلى دفن هيركولانيوم تحت حوالي 20 مترًا (66 قدمًا) من الرماد. ظلت مخفية وسليمة إلى حد كبير حتى أصبحت الاكتشافات من الآبار والأنفاق معروفة على نطاق واسع تدريجيًا، ولا سيما بعد استكشافات الأمير ديلبوف في أوائل القرن الثامن عشر. استمرت الحفريات بشكل متقطع حتى الوقت الحاضر، واليوم يمكن رؤية العديد من الشوارع والمباني، على الرغم من أن أكثر من 75٪ من المدينة لا تزال مدفونة. اليوم، تقع مدينتا إركولانو وبورتيشي الإيطاليتين فوق هيركولانيوم. كانت إركولانو تسمى ريسينا حتى عام 1969 عندما تم اعتماد الاسم الحديث تكريما للمدينة القديمة.</p></section>
+<section class="part"><h2>ثوران 79 م</h2></section>
+<section class="part"><p>يمكن إعادة بناء المسار والجدول الزمني للثوران بناءً على الحفريات الأثرية ورسالتين من بليني الأصغر إلى المؤرخ الروماني تاسيتوس.</p></section>
+<section class="part"><p>وفي حوالي الساعة الواحدة ظهرًا في اليوم الأول لثوران البركان، بدأ جبل فيزوف يقذف المواد البركانية لآلاف الأمتار في السماء. بعد أن وصل العمود إلى ارتفاع 27-33 كم (17-21 ميل)، أصبح الجزء العلوي من العمود مسطحًا، مما دفع بليني إلى وصفه لتاسيتوس بأنه شجرة صنوبر حجرية. وهبت الرياح السائدة حينها باتجاه الجنوب الشرقي، مما تسبب في سقوط المواد البركانية بشكل رئيسي على مدينة بومبي والمنطقة المحيطة بها. نظرًا لأن هركولانيوم تقع غرب فيزوف، فقد تأثرت بشكل طفيف فقط بالمرحلة الأولى من الثوران. وبينما انهارت الأسطح في بومبي تحت وطأة الحطام المتساقط، سقطت بضعة سنتيمترات فقط من الرماد على هيركولانيوم، مما تسبب في أضرار طفيفة. ومع ذلك، دفع الرماد معظم السكان إلى الفرار.</p></section>
+<section class="part"><p>واصل البركان قذف عمود على ارتفاعات عالية بدأ منه الرماد والخفاف يتساقط، ليغطي المنطقة. وفي الساعة الواحدة من صباح اليوم التالي، انهار العمود البركاني على فيزوف وجوانبه. تدفقت الحمم البركانية الأولى، التي تكونت من خليط من الرماد والغازات الساخنة، إلى أسفل الجبل وعبر مدينة هركولانيوم التي تم إخلاؤها في الغالب بسرعة 160 كم / ساعة (100 ميل في الساعة). دفنت سلسلة من ستة تدفقات وأمواج مباني المدينة على عمق حوالي 20 مترًا (66 قدمًا)، مما تسبب في أضرار طفيفة في بعض المناطق وحافظ على الهياكل والأشياء والضحايا سليمة تقريبًا. ومع ذلك، لحقت أضرار جسيمة بمناطق أخرى، حيث هدمت الجدران وتمزيق الأعمدة وغيرها من الأشياء الكبيرة. تم تفجير تمثال رخامي لماركوس نونيوس بالبوس بالقرب من الحمامات على بعد 15 مترًا (49 قدمًا) وتم العثور على هيكل عظمي متفحم مرفوعًا على ارتفاع 2.5 متر (8 قدم 2 بوصة) فوق مستوى سطح الأرض في حديقة House of Relief of Telephus.</p></section>
+<section class="part"><p>لقد ثبت أن تاريخ الثوران هو يوم 17 أكتوبر أو بعده. كان دعم ثوران أكتوبر/نوفمبر معروفًا منذ فترة طويلة من عدة جوانب: كان الأشخاص المدفونون في الرماد يرتدون ملابس أثقل من الملابس الصيفية الخفيفة المعتادة في أغسطس؛ تعتبر الفواكه والخضروات الطازجة في المتاجر نموذجية لشهر أكتوبر - وعلى العكس من ذلك، كانت فاكهة الصيف النموذجية لشهر أغسطس تُباع بالفعل في شكل مجفف أو محفوظ. تم إغلاق جرار تخمير النبيذ، وهو ما كان سيحدث في نهاية شهر أكتوبر تقريبًا؛ تشمل العملات المعدنية التي تم العثور عليها في حقيبة امرأة مدفونة في الرماد واحدة تحمل التزكية الإمبريالية الخامسة عشرة بين ألقاب الإمبراطور ولا يمكن سكها قبل الأسبوع الثاني من سبتمبر.</p></section>
+<section class="part"><p>أظهرت الأبحاث المتعددة التخصصات حول التأثيرات المميتة الناجمة عن طفرات الحمم البركانية في منطقة فيزوف أن الحرارة الشديدة، في محيط بومبي وهيركولانيوم، كانت السبب الرئيسي لوفاة الأشخاص الذين كان يُعتقد في السابق أنهم ماتوا بسبب الاختناق بالرماد. من المحتمل أن يؤدي التعرض لدرجة حرارة ≥250 درجة مئوية (480 درجة فهرنهايت) إلى مقتل السكان على مسافة 10 كيلومترات، بما في ذلك أولئك الذين يحتمون بالمباني.</p></section>
+<section class="part"><h2>علم الآثار</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Small_Herculaneum_Woman_%28SK_Dresden_Hm_327%29_-_tighter_crop.jpg/250px-Small_Herculaneum_Woman_%28SK_Dresden_Hm_327%29_-_tighter_crop.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Small Herculaneum Woman (Dresden) - Mark Landon, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Small_Herculaneum_Woman_%28SK_Dresden_Hm_327%29_-_tighter_crop.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>بدأ الأمير ديلبوف في بناء فيلا في منطقة جراناتيللو المجاورة، ومن أجل تأثيثها، أصبح مفتونًا بالحكايات المحلية عن الآبار التي تحتوي على منحوتات وأعمال فنية قديمة. وفي عام 1709، حصل على موقع بئر حُفر مؤخرًا وحفر نفقًا من قاعه بحثًا عن المنحوتات. وصل النفق إلى ما عرف فيما بعد بأنه مسرح، حيث تم الكشف عن منحوتات رائعة. من بين أقدم المنحوتات المكتشفة كانت امرأتان منحوتتان بشكل رائع من هركولانيوم، وتوجدان حاليًا في Skulpturensammlung في دريسدن. توقفت أعمال التنقيب في عام 1711 بسبب القلق بشأن استقرار الهياكل أعلاه.</p></section>
+<section class="part"><p>استؤنفت الحفريات الكبرى في عام 1738 تحت رعاية تشارلز الثالث ملك إسبانيا، الذي كان قد بدأ مؤخرًا في بناء قصره القريب في بورتيشي. قام بتعيين المهندس العسكري الإيطالي جيوفاني أنطونيو ميدرانو وروكي جواكين دي ألكوبيير للإشراف على المشروع الجديد الواسع النطاق. كان لنشر كتاب "Le Antichità di Ercolano" ("آثار هركولانيوم") تأثير مذهل على الكلاسيكية الجديدة الأوروبية الناشئة. بحلول نهاية القرن الثامن عشر، بدأت الزخارف من هيركولانيوم تظهر على المفروشات العصرية، بما في ذلك اللوحات الجدارية المزخرفة، والطاولات ثلاثية القوائم، وموقد العطور، وفناجين الشاي. ومع ذلك، توقفت أعمال التنقيب مرة أخرى في عام 1762 نتيجة لانتقادات فينكلمان القاسية لتقنيات البحث عن الكنوز. إن اكتشاف مدينة بومبي المجاورة، والتي كانت أسهل في التنقيب بسبب وجود طبقة أصغر من المواد التي تغطي الموقع (4 أمتار مقارنة بـ 20 مترًا في هيركولانيوم)، أدى إلى صرف الانتباه والجهد.</p></section>
+<section class="part"><p>أمر الملك فرانسيس الأول بالاستحواذ على الأراضي وشجع على تجديد الحفريات بين عامي 1828 و1837. واستمرت عمليات الاستحواذ في ظل مملكة إيطاليا المشكلة حديثًا، ووسعت نطاق الحفريات شرقًا حتى عام 1875.</p></section>
+<section class="part"><p>من عام 1927 حتى عام 1942، أجرى أميديو مايوري حملة جديدة، برعاية نظام موسوليني، والتي استخرجت ما يقرب من أربعة هكتارات والتي أصبحت اليوم جزءًا من الحديقة الأثرية.</p></section>
+<section class="part"><p>تم العثور على مئات الهياكل العظمية في ما يسمى بـ "بيوت القوارب"، على الشاطئ القديم، بين عامي 1980 و1981. وقاد عملية التنقيب عالم الآثار جوزيبي ماجي.</p></section>
+<section class="part"><p>تم الكشف عن فيلا البردي والحمامات الشمالية الغربية وبيت النقوش الديونيسيانية ونصب تذكاري كبير منهار بين عامي 1996 و1999. ومع ذلك، ظلت المنطقة في حالة من الفوضى حتى تدخلات الحفاظ الرئيسية من عام 2000 حتى عام 2007.</p></section>
+<section class="part"><p>العديد من المباني العامة والخاصة، بما في ذلك مجمع المنتدى، لم يتم حفرها بعد.</p></section>
+<section class="part"><h2>المدينة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Herculanum_plan_fouilles.jpg/330px-Herculanum_plan_fouilles.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Insulae numbers of main excavated area - Ursus, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Herculanum_plan_fouilles.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يقسم تخطيط الشارع الكلاسيكي المدينة إلى كتل (insulae)، يتم تحديدها من خلال تقاطع الشوارع الشرقية والغربية (كاردي) والشمالية والجنوبية (ديكيوماني). ومن ثم فإن Insula II إلى Insula VII يسيران عكس اتجاه عقارب الساعة من Insula II. إلى الشرق يوجد كتلتان إضافيتان: أورينتاليس 1 (oI) وأورينتاليس 2 (oII). إلى الجنوب من Orientalis I (oI) تقع مجموعة إضافية من المباني المعروفة باسم "منطقة الضواحي" (SD). المباني الفردية لها رقم مدخل خاص بها. على سبيل المثال، تم تسمية بيت الغزلان (Ins IV، 3).</p></section>
+<section class="part"><p>لا يزال المنتدى والمعابد والمسرح والعديد من المنازل والمقابر مدفونة.</p></section>
+<section class="part"><p>بسبب البراديسيا، التي تؤثر على منطقة فيزوف بأكملها، تقع أجزاء من مدينة هركولانيوم التاريخية اليوم على عمق يصل إلى 4 أمتار تحت مستوى سطح البحر.</p></section>
+<section class="part"><p>يتم تجميع المياه من المنتدى ومن مجاري المنزل والمراحيض والمطابخ على طول كاردو الثالث بواسطة مصرف رئيسي واحد. وهناك مصارف أخرى يتم تفريغها مباشرة في الشارع، باستثناء المراحيض المجهزة بالحفر الامتصاصية. بالنسبة لإمدادات المياه، كانت المدينة مرتبطة مباشرة بقناة سيرينو، التي تم بناؤها في العصر الأوغستاني، والتي كانت تنقل المياه إلى المباني من خلال سلسلة من أنابيب الرصاص الموجودة أسفل الطرق، والتي يتم تنظيمها بواسطة الصمامات. وقد تم استخدام الآبار في السابق.</p></section>
+<section class="part"><h2>بيت أريستيدس (Ins II، 1)</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Herculaneum_-_Lyre_and_Cupids.jpg/250px-Herculaneum_-_Lyre_and_Cupids.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Cupids playing with a kithara. Roman fresco from Herculaneum - WolfgangRieger, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Herculaneum_-_Lyre_and_Cupids.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>المبنى الأول في insula II هو بيت أريستيدس. يفتح المدخل مباشرة على الردهة، لكن الآثار لم يتم الحفاظ عليها بشكل جيد بسبب الأضرار الناجمة عن الحفريات السابقة. ربما كان الطابق السفلي يستخدم للتخزين.</p></section>
+<section class="part"><h2>بيت أرجوس (Ins II، 2)</h2></section>
+<section class="part"><p>يأخذ المنزل الثاني في insula II اسمه من لوحة جدارية مفقودة لـ Argus و Io والتي كانت تزين غرفة الاستقبال ذات يوم قبالة المدرج الكبير. من المحتمل أن يكون هذا الهيكل واحدًا من أرقى الفيلات في هيركولانيوم. كانت هذه هي المرة الأولى التي يتم فيها اكتشاف قصة ثانية بمثل هذه التفاصيل عندما تم اكتشاف المنزل في أواخر عشرينيات القرن التاسع عشر. كشفت أعمال التنقيب عن شرفة في الطابق الثاني تطل على كاردو الثالث، بالإضافة إلى رفوف خشبية وخزائن مفقودة الآن.</p></section>
+<section class="part"><h2>بيت العبقرية (Ins II، 3)</h2></section>
+<section class="part"><p>شمال منزل أرجوس يقع بيت العبقري. وعلى الرغم من أنه تم اكتشافه جزئيًا فقط، إلا أنه يبدو أنه كان عبارة عن هيكل ضخم. اسمها مشتق من تمثال كيوبيد، الذي كان ذات يوم جزءًا من الشمعدان. يوجد في وسط العمود بقايا حوض مستطيل.</p></section>
+<section class="part"><h2>بيت الكوة (Ins IV)</h2></section>
+<section class="part"><p>يتكون المنزل من مبنيين متجاورين مع مزيج من المساحات البسيطة والبسيطة والغرف المزينة بدقة.</p></section>
+<section class="part"><p>الأذين مغطى ويفتقر إلى الانحدار المعتاد. إنه يحتفظ بأرضياته الأصلية من opus tesselatum و opus sectile. تم العثور على بيكلينيوم مزخرف للغاية (أريكة طعام لشخصين) مع لوحات جدارية من الطراز الرابع وتريكلينيوم واسع بأرضية رخامية في الأصل خارج الردهة. يمكن الوصول إلى العديد من الغرف الأخرى، بما في ذلك الكوة التي سمي المنزل باسمها، عبر ممر يستقبل ضوء النهار من فناء صغير.</p></section>
+<section class="part"><h2>كلية أوغستاليس</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Giocatrici-di-astragali.JPG/250px-Giocatrici-di-astragali.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A marble tablet from Herculaneum showing women playing knucklebones, depicting Phoebe, Leto, Niobe, Hilearia, and Agle, painted and signed by an artist named &quot;Alexander of Athens&quot;, now in the Museo Archeologico Nazionale (Naples) - Olivierw, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Giocatrici-di-astragali.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>الحمامات المركزية</h2></section>
+<section class="part"><p>تم بناء الحمامات المركزية (thermae) في حوالي القرن الأول الميلادي. وكانت هناك مناطق استحمام منفصلة للرجال والنساء. كانت Thermae أيضًا بمثابة مركز ثقافي بارز.</p></section>
+<section class="part"><h2>فيلا البرديات</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Affreschi_romani_-_Ercolano_-_Teseo_liberatore1.JPG/250px-Affreschi_romani_-_Ercolano_-_Teseo_liberatore1.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A fresco depicting Theseus - Stefano Bolognini, Attribution &middot; <a href="https://commons.wikimedia.org/wiki/File:Affreschi_romani_-_Ercolano_-_Teseo_liberatore1.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تم بناء فيلا البردي الشهيرة على شاطئ البحر على أربع مصاطب. يُعتقد أنها كانت مملوكة للقنصل لوسيوس كالبورنيوس بيزو كيسونينوس، والد زوجة يوليوس قيصر، الذي كان راعيًا للشعراء والفلاسفة وبنى هناك المكتبة القديمة الوحيدة التي نجت سليمة تقريبًا.</p></section>
+<section class="part"><p>بين عامي 1752 و1754، تم انتشال عدد من لفائف البردي السوداء وغير القابلة للقراءة من فيلا البردي من قبل العمال. أصبحت هذه المخطوطات تُعرف باسم برديات أو مخطوطات هيركولانيوم، والتي يتم تخزين معظمها اليوم في المكتبة الوطنية في نابولي. على الرغم من أنها متفحمة بشكل سيئ، فقد تم فتح عدد من اللفائف بدرجات متفاوتة من النجاح. ساعد التصوير بالأشعة تحت الحمراء متعدد الأطياف المعزز بالكمبيوتر في جعل الحبر مقروءًا. هناك الآن احتمال حقيقي بأنه سيكون من الممكن قراءة اللفات غير المفتوحة باستخدام الأشعة السينية. ويمكن تطبيق نفس التقنيات على القوائم التي تنتظر اكتشافها في الجزء الذي لم يتم التنقيب عنه بعد من الفيلا، مما يزيل خطر الضرر المحتمل الناتج عن البسط. كشف التصوير المقطعي لاحقًا عن بنية ألياف المخطوطات والرمال وغيرها من الحطام المحصور في المخطوطات. تساعد هذه النتائج على فتح أكثر أمانًا. ومع ذلك، يبقى النص غير مقروء.</p></section>
+<section class="part"><p>تم فحص اثنتين من اللفات المخزنة في الأكاديمية الوطنية الفرنسية في باريس على نطاق واسع بواسطة الأشعة السينية في صيف عام 2009. ومع ذلك، فشل تصوير النص لأن الكتاب الرومان من المحتمل أنهم استخدموا أحبارًا كربونية، غير مرئية بشكل أساسي لعمليات المسح بالأشعة السينية. فشلت جميع المحاولات اللاحقة المماثلة.</p></section>
+<section class="part"><p>وفي عام 2015، تمكن فريق من العلماء من زيادة التباين بين الحبر الكربوني وورق البردي المعتمد على الكربون باستخدام التصوير المقطعي المتباين الطور بالأشعة السينية، وقراءة الكلمات اليونانية على طول البردي الخارجي، مما يمثل "ثورة لعلماء البرديات". بينما يستطيع الباحثون التعرف على كلمات معينة في المخطوطات، لا يمكن فتح القصص الموجودة في المخطوطات بعد.</p></section>
+<section class="part"><p>في عام 2024، تمكن الفائزون في مسابقة تسمى تحدي فيزوف، بمساعدة الذكاء الاصطناعي، من الكشف عن مئات الكلمات عبر 15 عمودًا من النص، أي ما يعادل حوالي 5٪ من اللفافة.</p></section>
+<section class="part"><h2>المراكب والشاطئ</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Herculaneum_Bootshaeuser.jpg/330px-Herculaneum_Bootshaeuser.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>&quot;Boat houses&quot; where skeletons were found - Matthias Holländer at German Wikipedia, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Herculaneum_Bootshaeuser.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في الفترة ما بين 1980-1982، كشفت الحفريات في البداية عن أكثر من 55 هيكلًا عظميًا على الشاطئ القديم (أمام أسوار المدينة مباشرةً) وفي أول ستة ما يسمى "حظائر القوارب". قبل فترة طويلة من هذا الاكتشاف، كان يعتقد أن غالبية سكان المدينة تمكنوا من الفرار، حيث تم اكتشاف عدد قليل من الهياكل العظمية خلال أعمال التنقيب. ومع ذلك، أدى هذا الاكتشاف إلى تحول في المنظور. من المحتمل أن يكون آخر السكان الذين كانوا ينتظرون الإنقاذ من البحر قد قُتلوا على الفور بسبب الحرارة الشديدة لتدفق الحمم البركانية، على الرغم من أنهم كانوا محميين من التأثير المباشر. يبدو أن دراسة وضعيات الضحايا والتأثيرات على هياكلهم العظمية تشير إلى أن الاندفاع الأول تسبب في الوفاة الفورية نتيجة لصدمة مداهمة بسبب درجة حرارة تبلغ حوالي 500 درجة مئوية (930 درجة فهرنهايت). تسببت الحرارة الشديدة في تقلص اليدين والقدمين وربما كسور في العظام والأسنان.</p></section>
+<section class="part"><p>بعد فترة من سوء إدارة الاكتشافات وتدهور الهياكل العظمية، كشفت الحفريات الإضافية في التسعينيات عن 296 هيكلًا عظميًا على الشاطئ أو متجمعة في 9 من 12 قبوًا حجريًا تواجه البحر. وبينما تم إخلاء المدينة بالكامل تقريبًا، وجد هؤلاء الأشخاص أنفسهم محاصرين. تم اكتشاف "سيدة الخاتم"، التي سميت على اسم الخواتم الموجودة في أصابعها، هناك في عام 1982.</p></section>
+<section class="part"><p>وفي نهاية المطاف، تم التعرف على 340 جثة في هذه المنطقة. تشير تحليلات الهياكل العظمية إلى أن الرجال هم الذين ماتوا على الشاطئ بشكل رئيسي، بينما احتمت النساء والأطفال وماتوا في منازل القوارب.</p></section>
+<section class="part"><p>أظهرت دراسة علمية، نُشرت في عام 2021، أن التحليل الكيميائي للبقايا كان قادرًا على تقديم مزيد من الأفكار حول صحة وتغذية سكان هركولانيوم. وكشف تحليل النظائر المستقرة لعينات العظام من 17 فردًا (11 رجلاً و6 نساء) أن الرجال تناولوا أسماكًا أكثر بمقدار 1.6 مرة من النساء، اللاتي استهلكن المزيد من اللحوم والبيض ومنتجات الألبان. يتناسب هذا مع الاتجاه الغذائي الأوسع من هيركولانيوم وإيطاليا الرومانية.</p></section>
+<section class="part"><p>كما تم إنتاج قوالب الهياكل العظمية لتحل محل العظام الأصلية بعد الدراسة التفونية والتوثيق العلمي والتنقيب. على النقيض من بومبي، حيث تم إنتاج قوالب تشبه ملامح أجساد الضحايا عن طريق ملء المساحات المجوفة من بصمات الجسم في رواسب الرماد بالجبس، لم يكن من الممكن الحفاظ على شكل الجثث في هيركولانيوم بسبب التبخر السريع واستبدال لحم الضحايا بالرماد الساخن (حوالي 500 درجة مئوية). يتم عرض مجموعة من الهياكل العظمية المكتشفة في الغرفة رقم 10 في متحف الأنثروبولوجيا في نابولي.</p></section>
+<section class="part"><p>من المثير للاهتمام بشكل استثنائي التحليل المنشور في عام 2021 لأحد الهياكل العظمية (رقم 26) الذي تم اكتشافه في عام 1982 على الشاطئ بجوار قارب (معروض في جناح القارب). البقايا تعود لضابط عسكري (بحوزته خنجر وحزام متقن الصنع)، ربما كان مشاركًا في مهمة إنقاذ.</p></section>
+<section class="part"><h2>قضايا الحفظ</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ercolano.JPG/250px-Ercolano.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Herculaneum, Ercolano, and Vesuvius - Qfl247 (talk) (later version uploaded by Wereldburger758. Transferred, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Ercolano.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>لقد ترك الرماد البركاني والحطام الذي يغطي هركولانيوم، إلى جانب الحرارة الشديدة، في حالة رائعة من الحفظ لأكثر من 1600 عام. ومع ذلك، بمجرد بدء أعمال التنقيب، بدأ التعرض للعوامل الجوية بعملية التدهور البطيئة. وقد تفاقم هذا الأمر بسبب ممارسات التنقيب السابقة، والتي ركزت بشكل عام على القطع الأثرية القيمة بدلاً من الحفاظ على القيمة الأثرية للموقع. أصبح الحفاظ على بقايا الهيكل العظمي أولوية قصوى فقط في أوائل الثمانينات، تحت إشراف سارة سي بيزل.</p></section>
+<section class="part"><p>ساهمت السياحة المكثفة والتخريب والإدارة المتدنية وعدم الكفاءة السياسية في تدهور العديد من المواقع والمباني. تم إضعاف العديد من أساسات المباني بسبب الأضرار الناجمة عن المياه التي سببها إركولانو الحديث. وكثيراً ما أثبتت مبادرات إعادة الإعمار أنها تؤدي إلى نتائج عكسية. ومع ذلك، حققت جهود الحفظ الأخيرة نجاحًا أكبر. تم إيقاف الحفريات مؤقتًا لتوجيه كل التمويل إلى برامج الحفظ.</p></section>
+<section class="part"><p>يتم الاحتفاظ بعدد كبير من القطع الأثرية من هيركولانيوم في متحف نابولي الأثري الوطني.</p></section>
+<section class="part"><h2>الحفظ الحديث</h2></section>
+<section class="part"><p>وبعد سنوات من سوء الإدارة، سقطت هيركولانيوم في حالة يرثى لها. ومع ذلك، في عام 2001، بدأ معهد باكارد للعلوم الإنسانية مشروع الحفاظ على هيركولانيوم، وهو عبارة عن شراكة بين القطاعين العام والخاص تهدف في البداية إلى تقديم المساعدات المالية للسلطات المحلية لمعالجة القضايا الحرجة. تحول البرنامج في النهاية ليشمل توفير دعم الخبراء الماهرين وصياغة خطة طويلة المدى للموقع. منذ عام 2001، شارك مشروع الحفاظ على هركولانيوم في مشاريع الحفاظ الرائدة ودخل في شراكة مع المدرسة البريطانية في روما لتدريب الطلاب على صيانة الموقع.</p></section>
+<section class="part"><p>أحد المشاريع الرائدة التي بدأها مشروع الترميم كان على التابلينوم الذي تم الحفاظ عليه من قبل فريق مايوري في عام 1938. وبمرور الوقت، تسربت المياه إلى الجدار مما تسبب في التصاق الطلاء بالشمع المطبق مسبقًا وتجعيده بعيدًا عن الحائط، مما أدى إلى تجريده من لونه. ومع ذلك، بعد العمل جنبًا إلى جنب مع متحف جيتي، ابتكر القائمون على الترميم تقنية تستخدم فيها المذيبات لإزالة بعض الشمع وتقليل تراكمه على الجدران حتى لا يتقشر الطلاء.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="petra">Petra</a></div></div></div>
+
+<div class="rate" data-k="herculaneum" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=40.806,14.3482" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Herculaneum" target="_blank" rel="noopener">Wikipedia &mdash; Herculaneum</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Diego Delso, CC BY-SA 4.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Herculaneum" target="_blank" rel="noopener">ويكيبيديا &mdash; Herculaneum</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Diego Delso, CC BY-SA 4.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

@@ -1,0 +1,305 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Heroes Join Forces" data-title-ar="Heroes Join Forces"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heroes Join Forces &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/heroes-join-forces"><meta property="og:url" content="https://strange-history.pages.dev/heroes-join-forces"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Heroes Join Forces"><meta property="og:description" content="Later, Kendra is kidnapped by a mysterious winged man, but Barry and Oliver rescue her and capture him.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Serial killers" data-ar="القتلة المتسلسلون">Serial killers</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Serial killers" data-ar="القتلة المتسلسلون">Serial killers</div><h1 data-en="Heroes Join Forces" data-ar="Heroes Join Forces">Heroes Join Forces</h1>
+<p class="hook" data-en="&quot;Heroes Join Forces&quot; is the second Arrowverse crossover event that features episodes of the television series The Flash and Arrow on The CW." data-ar="">&quot;Heroes Join Forces&quot; is the second Arrowverse crossover event that features episodes of the television series The Flash and Arrow on The CW.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>12 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,846 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>&quot;Heroes Join Forces&quot; is the second Arrowverse crossover event that features episodes of the television series The Flash and Arrow on The CW. The event began on December 1, 2015, with The Flash episode &quot;Legends of Today&quot; and concluded the following day with the Arrow episode &quot;Legends of Yesterday&quot;. The episodes feature characters from Legends of Tomorrow, which was being developed as a spin-off. The crossover sees Barry Allen / Flash and Oliver Queen / Arrow team up to take on Vandal Savage, who is looking for Kendra Saunders and Carter Hall, the reincarnations of Hawkgirl and Hawkman.</p></section>
+<section class="part"><p>A crossover between the two series was announced in January 2015 by The CW President Mark Pedowitz, who stated the network&#x27;s intention to have an Arrowverse crossover every season following the success of the previous year&#x27;s crossover &quot;Flash vs. Arrow&quot;. By September, the scripts for each episode had been written, with filming occurring shortly before the end of the month and into October 2015. The crossover sees every main cast member of each series who appear at least in their own series, with additional actors and characters also reprising their Arrowverse roles.</p></section>
+<section class="part"><p>The episodes received generally positive reviews; however, the Legends setup received mixed responses. Both series experienced season high viewership despite the ratings being down from the previous year&#x27;s crossover. A subsequent crossover occurred the following year, titled &quot;Invasion!&quot;.</p></section>
+<section class="part"><h2>Plot</h2></section>
+<section class="part"><p>Vandal Savage arrives in Central City looking to kill Kendra Saunders. After he attacks Kendra and Cisco Ramon, Barry Allen takes Kendra to Star City and enlists the help of Oliver Queen and his team to protect her. The team is visited by Malcolm Merlyn, who informs them that Savage is an immortal. Later, Kendra is kidnapped by a mysterious winged man, but Barry and Oliver rescue her and capture him. He introduces himself as Carter Hall, and tells them he and Kendra are soulmates who have been connected for millennia. They are destined to die, be reborn, and find each other in each lifetime. Carter also reveals that Savage has killed the pair in all of their previous lives, each time growing stronger, while Savage acquires the Staff of Horus, a deadly mystical weapon. Kendra unlocks her abilities, with Cisco naming her Hawkgirl, and the team decides to regroup in Central City. While there, Oliver witnesses his ex-girlfriend Samantha Clayton with her son William, and realizes the child is likely his. Meanwhile, Caitlin Snow and Harry Wells create a serum capable of temporarily increasing Barry&#x27;s speed so that he can defeat Zoom. Jay Garrick initially refuses to test the serum, but is later forced to do so in order to save Wells&#x27; life when he is shot by Patty Spivot, who mistakes him for Eobard Thawne. Jay advises against using the serum on Barry.</p></section>
+<section class="part"><p>Malcolm orchestrates a meeting between Savage, Barry, and Oliver. Savage demands they turn over Kendra and Carter, threatening to destroy both Central City and Star City with the Staff of Horus. Without Felicity Smoak&#x27;s knowledge, Oliver has Barry perform a paternity test on a strand of William&#x27;s hair, which confirms that he is William&#x27;s father. Confronting Samantha, she agrees to let him see William on condition that he tell no one, including William himself, of the boy&#x27;s parentage; Felicity learns of Oliver&#x27;s paternity from Barry. Frustrated and feeling betrayed that Oliver is still willing to keep secrets from her, she ends their relationship.</p></section>
+<section class="part"><p>Barry and Oliver devise a plan to deliver Kendra and Carter as a ruse to get close enough to Savage to destroy the staff. The plan goes horribly wrong; Kendra&#x27;s powers fail and Savage quickly gains the upper hand, killing both her and Carter before using the staff to destroy Central City. Barry escapes and runs back in time to the point of the original negotiation. Barry informs Oliver of his time travel and the mistakes that led to their defeat. They change their approach to the plan and Barry is able to steal the staff. He and Oliver use it on Savage, turning him into ashes. Kendra and Carter decide to use their powers to help others in another city. Cisco gives Kendra a tracking device. Oliver agrees to Samantha&#x27;s conditions for him to see William. Even though Barry encourages Oliver to tell Felicity about William, who she never learned about due to Barry&#x27;s time traveling, he decides not to reveal the secret to her. Later Merlyn collects Savage&#x27;s ashes while saying that Savage owes him.</p></section>
+<section class="part"><h2>Development</h2></section>
+<section class="part"><p>In January 2015, The CW President Mark Pedowitz stated the network&#x27;s intention to have an Arrowverse crossover every season, after the previous year&#x27;s two-part event with the eighth episodes of the third season of Arrow and the first season of The Flash, titled &quot;Flash vs. Arrow&quot;. In July 2015, Andrew Kreisberg, creator and executive producer on both series, confirmed that the eighth episodes of the fourth season of Arrow and the second season of The Flash would be a two-part crossover. The next month, Kreisberg revealed that the crossover would help lay the groundwork for the new team-up, spin-off series Legends of Tomorrow. Kreisberg said, &quot;Both Arrow and Flash are helping to set those things up, in both big ways and small ways, which is lovely. There&#x27;s going to be a lot happening leading up to the crossover, which is serving as a [sort-of] pilot for Legends.&quot;</p></section>
+<section class="part"><p>Kreisberg described the crossover between both shows as &quot;a superhero a-go-go!&quot;, saying: &quot;It&#x27;s insane to have them all together.&quot; Unlike the 2014 crossover, which was two separate self-contained adventures that involved each show, Marc Guggenheim, executive producer on Arrow, said: &quot;This [year&#x27;s] is a crazy, full-on &#x27;To Be Continued&#x27; crossover,. it really feels like a 2-hour movie [airing] over two nights.&quot; Kreisberg and Guggenheim also reassured fans that both episodes would not focus solely on setting up the spin-off series, and that the crossover is still Oliver Queen and Barry Allen having their own adventure. &quot;These [episodes] have important stuff going on for the narratives of both The Flash and Arrow,&quot; said Kriesberg, while Guggenheim added: &quot;The final moments of The Flash have a pretty big jaw-dropper and we pick up those threads in Arrow. Then we do some things with the characters from Arrow. that are pretty epic and major.&quot;</p></section>
+<section class="part"><p>In The Flash episode, Caitlin and Harry create a drug called Velocity 6 to make Barry faster against Zoom. Kreisberg commented that &quot;It&#x27;s safe to say that there&#x27;ll be a few more iterations of that formula&quot;, but viewers will have to wait and see how everything plays out and the effects on those who use it. Teddy Sears (whose character Jay Garrick uses the drug, which temporarily restores his speed) said while his character is not fixated on restoring his speed, Velocity 6 presents an interesting fix that will tempt him due to his &quot;haunting memories&quot; of his previous life with powers.</p></section>
+<section class="part"><h2>Writing</h2></section>
+<section class="part"><p>In July 2015, Greg Berlanti, creator and executive producer on both series, said:</p></section>
+<section class="part"><p>We&#x27;ve just been breaking into it over the last week or so actually. so we&#x27;re, really, excited about it. We&#x27;ve got a great story lined up for towards the end of the fall, early winter. This year our real hope is to make a crossover that&#x27;s even bigger, and even more rewarding for the audience than the last years [sic].</p></section>
+<section class="part"><p>The scripts for the &quot;Heroes Join Forces&quot; crossover were written in September 2015. Berlanti created the story for the event, and Kreisberg and Guggenheim helped to craft the story of The Flash and Arrow episodes, respectively. The teleplay for The Flash was written by showrunners Aaron and Todd Helbing; Arrow&#x27;s was written by Brian Ford Sullivan and Guggenheim.</p></section>
+<section class="part"><h2>Filming</h2></section>
+<section class="part"><p>Filming of the two episodes occurred from September 25, 2015, until October 15, 2015. The Flash&#x27;s episode was directed by Ralph Hemecker, and Arrow&#x27;s by Thor Freudenthal. Berlanti discussed the logistic nightmare of bringing the three series together since the first couple of episodes of Legends of Tomorrow had already been shot before the filming of the crossover episodes. In addition, there were characters from The Flash and Arrow &quot;that we were also shooting out of those respective shows before we went into shooting Legends to then have to come back and do the introduction of some of the characters here.&quot; Falk Hentschel described the filming as &quot;an acting marathon&quot; constantly moving from one set to another during the day, but had a blast.</p></section>
+<section class="part"><h2>Broadcast</h2></section>
+<section class="part"><p>The crossover episodes were scheduled to be shown at an exclusive fan screening hosted by AT&amp;T on November 22, 2015, but it was cancelled to allow more time for the visual effects to be completed. The first part on The Flash aired on December 1, followed by part two on Arrow on December 2, both on The CW. The crossover was simulcast with the US broadcast in Canada on CTV.</p></section>
+<section class="part"><h2>Home media</h2></section>
+<section class="part"><p>The episodes were released together on Blu-ray and DVD, along with the rest of The Flash&#x27;s second season on September 6, 2016, and Arrow&#x27;s fourth season on August 30, 2016. Bonus features include behind-the-scenes featurettes, audio commentary, deleted scenes, and a blooper reel.</p></section>
+<section class="part"><h2>Ratings</h2></section>
+<section class="part"><p>The Flash episode attracted season two&#x27;s largest viewership – the show&#x27;s largest since February 17, 2015. The episode attracted 12% more viewers and matched the 18–49 rating of the previous episode, &quot;Gorilla Warfare&quot;. It was down 12% in the 18–49 rating from the previous year&#x27;s crossover. The Arrow episode attracted season four&#x27;s largest viewership and 18–49 rating, the best since the previous year&#x27;s crossover with The Flash on December 3, 2014. Viewership improved by 36% and viewers in the 18-49 demographic increased by 27% over the previous episode, &quot;Brotherhood&quot;.</p></section>
+<section class="part"><p>The Canadian broadcast of The Flash was watched by 2.00 million viewers, earning it the highest viewership for that night, and the third highest for the week. The Arrow broadcast had 1.81 million viewers, the fourth highest for that day, and the seventh highest for the week.</p></section>
+<section class="part"><h2>Critical response</h2></section>
+<section class="part"><p>Alasdair Wilkins writing for The A.V. Club described the crossover as &quot;one big 90-minute movie,&quot; and found it is only when the viewer is well into the broadcast that it becomes clear that there are two storylines from separate shows. Wilkins found &quot;Legends Of Today&quot; and &quot;Legends Of Yesterday&quot; charming feeling they &quot;operate on a more epic scale&quot; than either show&#x27;s typical episode. Oliver&#x27;s paternity storyline felt creaky to Wilkins, and he noted the episodes again strained &quot;to set up the latest spin-off&quot;. Despite these faults, he found &quot;the overall effect of this crossover two-parter. pretty damn impressive,&quot; and the &quot;team-up story. grand enough to be more than the sum of its parts&quot;.</p></section>
+<section class="part"><p>Screen Rant&#x27;s Alice Walker also noted the annual Arrow and The Flash crossover suffered from trying to set up Legends. She felt it &quot;too much to ask&quot; from the busy storylines, criticizing the producers for &quot;planting more seeds than they could reap&quot;. She felt the crossovers had ceased to be &quot;a fun way to contrast the two shows,&quot; now that they had to set up a new world.</p></section>
+<section class="part"><p>The review aggregator website Rotten Tomatoes reported an 83% approval rating, based on 12 reviews for the episode. The website&#x27;s critical consensus reads, &quot;Although the plots aren&#x27;t particularly inspired, the talented, enchanting casts of The Flash and Arrow make this crossover episode an undeniable joy to watch.&quot;</p></section>
+<section class="part"><p>Jesse Schedeen of IGN gave The Flash episode a score 7.5 out of 10. He was critical of the episode&#x27;s &quot;wonky pacing and story progression&quot; and given its &quot;legitimate two-part storyline&quot; was disappointed it was not more cohesive than the previous year&#x27;s crossover. He felt the crossover &quot;had a fairly rocky start&quot; and wondered whether Arrow&#x27;s characters were actually necessary to the storyline. Even so, Scheden said, &quot;there was a lot of fun to be had in seeing both teams cross paths and grapple with an increasingly strange world of heroes and villains&quot; and was looking forward to a focused conclusion. The A.V. Club&#x27;s Scott Von Doviak awarded the episode an &quot;A&quot;, saying: &quot;&quot;Legends Of Today&quot; is a sterling example of how to do this crossover thing right.&quot; He noted that the episode wove ongoing storylines &quot;into an expansive DC Universe adventure&quot; calling it &quot;the most purely enjoyable outing of the season so far&quot;.</p></section>
+<section class="part"><p>Dave Trumbore of Collider gave The Flash episode 3 stars out of 5, saying: &quot;Not only did &quot;Legends of Today&quot; – i.e. Hawkman and Hawkgirl – do a good job introducing most of the main players of Legends of Tomorrow, it also provided a solid setup for the new Arrow episode, &quot;Legends of Yesterday&quot;.&quot; He described the show as &quot;big, adventurous fun&quot; but had the same problem as he had with the previous year&#x27;s crossover in that when it gave screen time to The Flash &quot;it lost sight of its own identity&quot;. Entertainment Weekly&#x27;s Jonathon Dornbush gave The Flash episode a positive review, stating, &quot;While The Flash is burdened with part 1,&quot; setting up the showdown in part 2, &quot;Legends of Today&quot; has &quot;its own big moments and plenty of laughs&quot;.</p></section>
+<section class="part"><p>Giving the episode a 7.5 out of 10, Eric Walters of Paste stated, that &quot;Unlike last year, &quot;Legends of Today&quot; did not feel like a Flash episode featuring Team Arrow.&quot; He expected the 2015 crossover would be bigger than previous years&#x27; noting: &quot;It is, but it&#x27;s also far from complete.&quot; He felt that &quot;Legends of Today&quot; was not so much a The Flash episode, but more like &quot;the first half of something much larger&quot;. In the end, he wished &quot;the show had embraced it fully&quot;. Den of Geek&#x27;s Mike Cecchini gave the episode 3.5 stars out of 5, saying: &quot;I&#x27;m really kind of amazed at just how much work &quot;Legends of Today&quot; gets done without just becoming a massive mess.&quot; He described it as &quot;a proper two-parter this year&quot; and concluded: &quot;Amidst all the Legends of Tomorrow hooplah and the fun of getting the teams together, &quot;Legends of Today&quot; still manages to move the main Flash season 2 storyline forward in a couple of neat ways.&quot;</p></section>
+<section class="part"><p>Rotten Tomatoes reported an 88% approval rating, based on 17 reviews for the episode. The website&#x27;s critical consensus reads, &quot;This satisfying conclusion to the most ambitious crossover event yet delivers some thrilling surprises and teases out tantalizing possibilities for the wider Arrowverse.&quot;</p></section>
+<section class="part"><p>Jesse Schedeen gave Arrow&#x27;s episode an 8.7 out of 10, noting that the Flash episode was &quot;saddled with the setup&quot; while &quot;Arrow gets to have fun with the payoff.&quot; He felt the pace and storyline issues in &quot;Legends of Tomorrow,&quot; the Flash episode, were resolved satisfactorily. The inclusion of flashbacks and time travel gave it &quot;a larger scope and an added sense of drama&quot;. As well, the Ollie subplot allowed Stephen Amell &quot;to show a much different and more vulnerable side to his character&quot;. Alisdair Wilkins awarded the episode a B+ noting &quot;how much better the show&#x27;s entire dynamic is this season compared with last year&quot;. He added that &quot;Legends Of Yesterday&quot; shows Oliver&#x27;s conflict between keeping his friends safe and recognizing he cannot be victorious without them.</p></section>
+<section class="part"><p>Dave Trumbore felt the Arrow episode tied up the introduction of Hawkgirl and Hawkman and their nemesis Vandal Savage, and effectively set up the launch of The CW&#x27;s mid-season, spin-off Legends of Tomorrow. He gave it 4 stars out of 5. He added that the crossover specials &quot;do a fantastic job of pulling back the camera to reveal the wider world that their heroes and villains share&quot;. Jonathon Dornbush was impressed with Carlos Valdes&#x27; performance, saying: &quot;While Oliver naturally takes center stage — and Stephen Amell steps up to the task, arguably giving his best performance on the show yet — the secret MVP of the hour is Carlos Valdes&#x27; Cisco, who also happens to steal The Flash&#x27;s half of the crossover.&quot;</p></section>
+<section class="part"><p>Mark Rozeman of Paste gave the Arrow episode an 8.8 out of 10, saying, the episode: &quot;has the freedom to play around with its toys a bit more&quot; compared to the &quot;unavoidable amount of world building and backstory [that] ended up massively bogging down the crossover&#x27;s first installment.&quot; He felt the crossover was fun and a &quot;rollicking good time&quot;. Kain praised the shows&#x27; creative team for &quot;making the special feel like a legitimate event, as opposed to just a half-assed stab at ratings gold&quot;. Mike Cecchini was pleased that the episode was not &quot;another hour of fan service with little substance,&quot; and felt &quot;Legends of Yesterday&quot; was a &quot;really good&quot; Arrow/Oliver Queen episode. He praised Amell&#x27;s performance and highlighted that: &quot;The two teams really gelled nicely, and just as Barry and Ollie felt like real friends during the episode&#x27;s dramatic moments, Flash and Green Arrow felt like natural teammates during the superheroic moments.&quot; He gave the episode 3.5 stars out of 5.</p></section>
+<section class="part"><h2>Accolades</h2></section>
+<section class="part"><p>Collider named the second annual The Flash and Arrow crossover one of the 10 biggest superhero moments of 2015, saying &quot;the two-night crossover event was a great success, reaffirming the fun of the universe they&#x27;ve built and stoking the desire to see it continue to grow&quot;. Zap2it also named both &quot;Legends of Today&quot; and &quot;Legends of Yesterday&quot; as one of the best television episodes of 2015.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>"Heroes Join Forces" هو حدث التقاطع الثاني لـ Arrowverse الذي يعرض حلقات المسلسل التلفزيوني The Flash and Arrow على The CW. بدأ الحدث في 1 ديسمبر 2015 بحلقة The Flash "Legends of Today" واختتم في اليوم التالي بحلقة Arrow "Legends of Yesterday". تتميز الحلقات بشخصيات من اساطير الغد، والتي تم تطويرها لتكون عرضية. يشهد التقاطع تعاون باري ألين / فلاش وأوليفر كوين / آرو لمواجهة فاندال سافاج، الذي يبحث عن كيندرا سوندرز وكارتر هول، تجسيد هوكجيرل وهوكمان.</p></section>
+<section class="part"><p>تم الإعلان عن التقاطع بين السلسلتين في يناير 2015 من قبل رئيس CW مارك بيدويتز، الذي ذكر نية الشبكة في الحصول على تقاطع Arrowverse كل موسم بعد نجاح التقاطع في العام السابق "Flash vs. Arrow". بحلول سبتمبر، تمت كتابة النصوص لكل حلقة، مع حدوث التصوير قبل وقت قصير من نهاية الشهر وحتى أكتوبر 2015. يرى التقاطع أن كل عضو رئيسي في كل سلسلة يظهر على الأقل في مسلسله الخاص، مع ممثلين وشخصيات إضافية يعيدون أيضًا تمثيل أدوار Arrowverse الخاصة بهم.</p></section>
+<section class="part"><p>تلقت الحلقات مراجعات إيجابية بشكل عام. ومع ذلك، تلقى إعداد Legends ردودًا متباينة. شهدت كلتا السلسلتين نسبة مشاهدة عالية في الموسم على الرغم من انخفاض التقييمات عن التقاطع في العام السابق. حدث تقاطع لاحق في العام التالي بعنوان "الغزو!".</p></section>
+<section class="part"><h2>مؤامرة</h2></section>
+<section class="part"><p>يصل فاندال سافاج إلى سنترال سيتي باحثًا عن قتل كيندرا سوندرز. بعد أن هاجم كندرا وسيسكو رامون، أخذ باري ألين كندرا إلى ستار سيتي وطلب المساعدة من أوليفر كوين وفريقه لحمايتها. تمت زيارة الفريق بواسطة مالكولم ميرلين، الذي أخبرهم أن سافاج خالد. في وقت لاحق، يتم اختطاف كندرا من قبل رجل مجنح غامض، لكن باري وأوليفر ينقذانها ويقبضان عليه. يقدم نفسه على أنه كارتر هول، ويخبرهم أنه وكيندرا صديقان للروح مرتبطان منذ آلاف السنين. مقدر لهم أن يموتوا، وأن يولدوا من جديد، وأن يجدوا بعضهم البعض في كل حياة. يكشف كارتر أيضًا أن سافاج قتل الزوجين في كل حياتهما السابقة، وفي كل مرة يزداد قوة، بينما يكتسب سافاج طاقم حورس، وهو سلاح غامض قاتل. تفتح "كيندرا" قدراتها، حيث أطلقت شركة Cisco عليها اسم "Hawkgirl"، ويقرر الفريق إعادة تجميع صفوفه في "سنترال سيتي". أثناء وجوده هناك، يشهد أوليفر صديقته السابقة سامانثا كلايتون مع ابنها ويليام، ويدرك أن الطفل من المحتمل أن يكون طفله. في هذه الأثناء، تقوم كيتلين سنو وهاري ويلز بإنشاء مصل قادر على زيادة سرعة باري مؤقتًا حتى يتمكن من هزيمة Zoom. رفض جاي جاريك في البداية اختبار المصل، لكنه أُجبر لاحقًا على القيام بذلك من أجل إنقاذ حياة ويلز عندما أطلقت عليه باتي سبيفوت النار، التي أخطأت بينه وبين إيوبارد ثون. ينصح جاي بعدم استخدام المصل على باري.</p></section>
+<section class="part"><p>ينظم مالكولم لقاءً بين سافاج وباري وأوليفر. يطالب سافاج بتسليم كيندرا وكارتر، ويهدد بتدمير كل من سنترال سيتي وستار سيتي مع طاقم حورس. بدون علم فيليسيتي سموك، طلب أوليفر من باري إجراء اختبار الأبوة على خصلة من شعر ويليام، مما يؤكد أنه والد ويليام. في مواجهة سامانثا، وافقت على السماح له برؤية ويليام بشرط ألا يخبر أحدًا، بما في ذلك ويليام نفسه، عن نسب الصبي؛ تعلم فيليسيتي بأبوة أوليفر من باري. بالإحباط والشعور بالخيانة لأن أوليفر لا يزال على استعداد لإخفاء الأسرار عنها، أنهت علاقتهما.</p></section>
+<section class="part"><p>يبتكر باري وأوليفر خطة لتسليم كيندرا وكارتر كخدعة للاقتراب بما يكفي من سافاج لتدمير الموظفين. الخطة تسير بشكل خاطئ بشكل فظيع. فشلت قوى كندرا وسرعان ما اكتسبت سافاج اليد العليا، مما أدى إلى مقتلها هي وكارتر قبل استخدام الموظفين لتدمير سنترال سيتي. يهرب باري ويعود بالزمن إلى نقطة التفاوض الأصلي. يخبر باري أوليفر بسفره عبر الزمن والأخطاء التي أدت إلى هزيمتهم. لقد غيروا أسلوبهم في الخطة وأصبح باري قادرًا على سرقة الموظفين. يستخدمه هو وأوليفر على سافاج ويحولونه إلى رماد. قررت كندرا وكارتر استخدام صلاحياتهما لمساعدة الآخرين في مدينة أخرى. شركة Cisco تمنح Kendra جهاز تتبع. يوافق أوليفر على شروط سامانثا لكي يرى ويليام. على الرغم من أن باري شجع أوليفر على إخبار فيليسيتي عن ويليام، الذي لم تعلم عنه أبدًا بسبب سفر باري عبر الزمن، إلا أنه قرر عدم الكشف عن السر لها. لاحقًا يجمع ميرلين رماد سافاج بينما يقول إن سافاج مدين له.</p></section>
+<section class="part"><h2>التنمية</h2></section>
+<section class="part"><p>في يناير 2015، صرح رئيس CW مارك بيدويتز عن نية الشبكة في الحصول على تقاطع Arrowverse في كل موسم، بعد حدث العام السابق المكون من جزأين مع الحلقات الثامنة من الموسم الثالث من Arrow والموسم الأول من The Flash بعنوان "Flash vs. Arrow". في يوليو 2015، أكد أندرو كريسبيرج، المبدع والمنتج التنفيذي في كلتا السلسلتين، أن الحلقات الثامنة من الموسم الرابع من مسلسل Arrow والموسم الثاني من The Flash ستكون عبارة عن تقاطع من جزأين. في الشهر التالي، كشف كريسبيرج أن التقاطع سيساعد في إرساء الأساس للسلسلة العرضية الجديدة للفريق Legends of Tomorrow. قال كريسبيرج، "يساعد كل من Arrow وFlash في إعداد هذه الأشياء، بطرق كبيرة وصغيرة على السواء، وهو أمر جميل. سيكون هناك الكثير مما يحدث قبل التقاطع، والذي يعمل بمثابة طيار [نوعًا ما] لـ Legends."</p></section>
+<section class="part"><p>وصف كريسبيرج التقاطع بين كلا العرضين بأنه "بطل خارق سريع الحركة!"، قائلاً: "من الجنون أن نجمعهم جميعًا معًا". على عكس التقاطع لعام 2014، الذي كان عبارة عن مغامرتين منفصلتين قائمتين بذاتهما يتضمن كل عرض، قال مارك جوجنهايم، المنتج التنفيذي في Arrow: "هذا [العام] عبارة عن تقاطع مجنون وكامل "To Be continue"، إنه يبدو حقًا وكأنه فيلم مدته ساعتان [يُبث] على مدى ليلتين." كما طمأن كريسبيرج وغوغنهايم المعجبين بأن كلتا الحلقتين لن تركزا فقط على إعداد المسلسل العرضي، وأن التقاطع لا يزال أوليفر كوين وباري ألين يخوضان مغامرتهما الخاصة. قال كريسبيرج: "تحتوي هذه [الحلقات] على أشياء مهمة تحدث لروايات كل من The Flash وArrow"، بينما أضاف غوغنهايم: "تحتوي اللحظات الأخيرة من The Flash على قطارة فكية كبيرة جدًا ونحن نلتقط تلك الخيوط في Arrow. ثم نقوم ببعض الأشياء مع شخصيات Arrow. وهي ملحمية ورائعة جدًا."</p></section>
+<section class="part"><p>في حلقة The Flash، ابتكرت كيتلين وهاري عقارًا يسمى Velocity 6 لجعل Barry أسرع ضد Zoom. علق كريسبيرج قائلاً: "من الآمن أن نقول إنه سيكون هناك عدد قليل من التكرارات الإضافية لهذه الصيغة"، ولكن سيتعين على المشاهدين الانتظار ليروا كيف سيحدث كل شيء وتأثيراته على أولئك الذين يستخدمونها. قال تيدي سيرز (الذي تستخدم شخصيته جاي جاريك الدواء الذي يستعيد سرعته مؤقتًا) إنه بينما لا تركز شخصيته على استعادة سرعته، فإن Velocity 6 تقدم إصلاحًا مثيرًا للاهتمام من شأنه أن يغريه بسبب "ذكرياته المؤرقة" عن حياته السابقة مع القوى.</p></section>
+<section class="part"><h2>الكتابة</h2></section>
+<section class="part"><p>في يوليو 2015، قال جريج بيرلانتي، المبدع والمنتج التنفيذي في كلتا السلسلتين:</p></section>
+<section class="part"><p>لقد اقتحمناها للتو خلال الأسبوع الماضي أو نحو ذلك في الواقع. لذلك نحن متحمسون حقًا لذلك. لدينا قصة رائعة مُعدّة في نهاية الخريف، وأوائل الشتاء. أملنا الحقيقي هذا العام هو أن نصنع سيارة كروس أوفر أكبر وأكثر إفادة للجمهور من السنوات الماضية [هكذا].</p></section>
+<section class="part"><p>تمت كتابة نصوص تقاطع "Heroes Join Forces" في سبتمبر 2015. أنشأ بيرلانتي القصة لهذا الحدث، وساعد كريسبيرج وغوغنهايم في صياغة قصة حلقات The Flash وArrow، على التوالي. تمت كتابة teleplay لـ The Flash بواسطة العارضين آرون وتود هيلبينج. السهم كتب بواسطة بريان فورد سوليفان وغوغنهايم.</p></section>
+<section class="part"><h2>تصوير</h2></section>
+<section class="part"><p>تم تصوير الحلقتين في الفترة من 25 سبتمبر 2015 حتى 15 أكتوبر 2015. حلقة الفلاش من إخراج رالف هيميكر، وسهم بواسطة ثور فرودنثال. ناقش بيرلانتي الكابوس اللوجستي المتمثل في جمع المسلسلات الثلاثة معًا منذ أن تم تصوير أول حلقتين من Legends of Tomorrow قبل تصوير حلقات التقاطع. بالإضافة إلى ذلك، كانت هناك شخصيات من The Flash and Arrow "كنا نصورها أيضًا من تلك العروض المعنية قبل أن نبدأ في تصوير Legends ثم يتعين علينا العودة وتقديم بعض الشخصيات هنا." وصف فالك هنتشيل التصوير بأنه "ماراثون تمثيلي" ينتقل باستمرار من مجموعة إلى أخرى خلال النهار، لكنه كان ممتعًا.</p></section>
+<section class="part"><h2>بث</h2></section>
+<section class="part"><p>كان من المقرر عرض حلقات التقاطع في عرض حصري للمعجبين استضافته AT&amp;T في 22 نوفمبر 2015، ولكن تم إلغاؤه لإتاحة مزيد من الوقت لاستكمال التأثيرات المرئية. تم بث الجزء الأول من The Flash في 1 ديسمبر، متبوعًا بالجزء الثاني على Arrow في 2 ديسمبر، وكلاهما على The CW. تم بث التقاطع بشكل متزامن مع البث الأمريكي في كندا على قناة CTV.</p></section>
+<section class="part"><h2>وسائل الإعلام المنزلية</h2></section>
+<section class="part"><p>تم إصدار الحلقات معًا على Blu-ray وDVD، جنبًا إلى جنب مع بقية الموسم الثاني من The Flash في 6 سبتمبر 2016، والموسم الرابع لـ Arrow في 30 أغسطس 2016. تتضمن الميزات الإضافية ميزات من وراء الكواليس وتعليقات صوتية ومشاهد محذوفة وبكرة خطأ.</p></section>
+<section class="part"><h2>التقييمات</h2></section>
+<section class="part"><p>اجتذبت حلقة Flash أكبر نسبة مشاهدة للموسم الثاني - وهي الأكبر منذ 17 فبراير 2015. واجتذبت الحلقة مشاهدين أكثر بنسبة 12٪ وتطابقت مع تصنيف 18-49 للحلقة السابقة "Gorilla Warfare". لقد انخفض بنسبة 12٪ في تصنيف 18-49 عن تقاطع العام السابق. اجتذبت حلقة Arrow أكبر نسبة مشاهدة للموسم الرابع وتقييم 18-49، وهو الأفضل منذ تقاطع العام السابق مع The Flash في 3 ديسمبر 2014. تحسنت نسبة المشاهدة بنسبة 36٪ وزاد المشاهدون في الفئة العمرية 18-49 بنسبة 27٪ مقارنة بالحلقة السابقة "الإخوان".</p></section>
+<section class="part"><p>تمت مشاهدة البث الكندي لمسلسل The Flash من قبل 2.00 مليون مشاهد، مما جعله أعلى نسبة مشاهدة لتلك الليلة، وثالث أعلى نسبة مشاهدة لهذا الأسبوع. حقق بث Arrow 1.81 مليون مشاهد، وهو رابع أعلى معدل لذلك اليوم، وسابع أعلى معدل لهذا الأسبوع.</p></section>
+<section class="part"><h2>استجابة حرجة</h2></section>
+<section class="part"><p>ألاسدير ويلكنز يكتب لـ The A.V. A. V. وصف Club التقاطع بأنه "فيلم كبير مدته 90 دقيقة"، ووجد أنه فقط عندما يكون المشاهد في البث جيدًا يصبح من الواضح أن هناك قصتين من عروض منفصلة. وجد ويلكنز شعورًا ساحرًا بـ "Legends Of Today" و "Legends Of Yesterday" بأنهما "يعملان على نطاق أكثر ملحمية" من الحلقة النموذجية لأي من العرضين. بدت قصة أبوة أوليفر صعبة بالنسبة إلى ويلكنز، وأشار إلى أن الحلقات متوترة مرة أخرى "لإعداد أحدث عرض عرضي". على الرغم من هذه العيوب، فقد وجد "التأثير الإجمالي لهذا التقاطع المكون من جزأين. مثير للإعجاب للغاية"، و"قصة الفريق. كبيرة بما يكفي لتكون أكثر من مجموع أجزائها".</p></section>
+<section class="part"><p>لاحظت Alice Walker من Screen Rant أيضًا أن التقاطع السنوي Arrow و The Flash عانى من محاولة إعداد Legends. شعرت أن "طلب الكثير" من الوقائع المنظورة المزدحمة، وانتقدت المنتجين "لزراعة بذور أكثر مما يمكنهم حصده". لقد شعرت أن عمليات الانتقال لم تعد "وسيلة ممتعة للمقارنة بين العرضين" الآن بعد أن يتعين عليهما إنشاء عالم جديد.</p></section>
+<section class="part"><p>حصل موقع مجمع المراجعة Rotten Tomatoes على نسبة موافقة 83%، بناءً على 12 مراجعة للحلقة. يقول الإجماع النقدي للموقع: "على الرغم من أن الحبكات ليست مستوحاة بشكل خاص، إلا أن الممثلين الساحرين والموهوبين في The Flash and Arrow يجعلون هذه الحلقة المتقاطعة متعة لا يمكن إنكار مشاهدتها."</p></section>
+<section class="part"><p>أعطى جيسي شيددين من IGN حلقة The Flash درجة 7.5 من 10. وانتقد "الوتيرة المتزعزعة وتطور القصة" للحلقة ونظرًا إلى "القصة المشروعة المكونة من جزأين" شعرت بخيبة أمل لأنها لم تكن أكثر تماسكًا من تقاطع العام السابق. لقد شعر أن التقاطع "كانت له بداية صعبة إلى حد ما" وتساءل عما إذا كانت شخصيات Arrow ضرورية بالفعل للقصة. ومع ذلك، قال شيدن: "كان هناك الكثير من المرح في رؤية كلا الفريقين يتقاطعان ويتصارعان مع عالم متزايد الغرابة من الأبطال والأشرار" وكان يتطلع إلى نتيجة مركزة. ايه في. A. V. منح سكوت فون دوفياك من Club الحلقة "أ" قائلاً: ""Legends Of Today" هي مثال ممتاز لكيفية القيام بهذا الشيء المتقاطع بشكل صحيح." وأشار إلى أن الحلقة نسجت أحداثًا مستمرة "في مغامرة موسعة لـ DC Universe" واصفًا إياها بأنها "النزهة الأكثر إمتاعًا في الموسم حتى الآن".</p></section>
+<section class="part"><p>ديف ترومبور مصادم أعطى حلقة The Flash 3 نجوم من أصل 5 قائلاً: "لم تقم "Legends of Today" - أي Hawkman و Hawkgirl - بعمل جيد في تقديم معظم اللاعبين الرئيسيين في Legends of Tomorrow فحسب، بل قدمت أيضًا إعدادًا قويًا لحلقة Arrow الجديدة، "Legends of Yesterday"." ووصف العرض بأنه "متعة كبيرة ومليئة بالمغامرة" ولكن واجه نفس المشكلة التي واجهها مع التقاطع في العام السابق حيث أنه عندما أعطى وقتًا أمام الشاشة لـ The Flash "فقد البصر عن هويته". انترتينمنت ويكلي'س أعطى جوناثون دورنبوش حلقة The Flash مراجعة إيجابية ، قائلاً: "بينما يكون The Flash مثقلًا بالجزء الأول" ، إعداد المواجهة في الجزء الثاني ، فإن "Legends of Today" لها "لحظاتها الكبيرة والكثير من الضحك".</p></section>
+<section class="part"><p>أعطى الحلقة 7.5 من 10، صرح إريك والترز من Paste، أنه "على عكس العام الماضي، لم تبدو "Legends of Today" وكأنها حلقة Flash تضم Team Arrow." وتوقع أن يكون الكروس أوفر 2015 أكبر من الأعوام السابقة، قائلاً: "إنه كذلك، لكنه أيضًا بعيد عن الاكتمال". لقد شعر أن "Legends of Today" لم تكن حلقة من حلقات The Flash، ولكنها أشبه بـ "النصف الأول من شيء أكبر بكثير". وفي النهاية تمنى أن "يحتضنه العرض بالكامل". أعطى مايك تشيني من Den of Geek الحلقة 3.5 نجمة من أصل 5، قائلاً: "أنا مندهش حقًا من مقدار العمل الذي تم إنجازه" Legends of Today "دون أن تصبح مجرد فوضى هائلة." وصفها بأنها "جزء مناسب من جزأين هذا العام" واختتم: "وسط كل الضجيج الخاص بـ Legends of Tomorrow ومتعة جمع الفرق معًا، لا تزال "Legends of Today" قادرة على تحريك قصة Flash Season 2 الرئيسية للأمام بطريقتين أنيقتين."</p></section>
+<section class="part"><p>حصلت Rotten Tomatoes على نسبة موافقة 88%، بناءً على 17 مراجعة للحلقة. يقرأ الإجماع النقدي للموقع، "هذا الاستنتاج المُرضي لحدث التقاطع الأكثر طموحًا يقدم بعض المفاجآت المثيرة ويثير احتمالات محيرة لـ Arrowverse الأوسع."</p></section>
+<section class="part"><p>أعطى جيسي شيددين حلقة Arrow 8.7 من أصل 10، مشيرًا إلى أن حلقة Flash كانت "مثقلة بالإعداد" بينما "يستمتع Arrow بالمكافأة". لقد شعر أن مشكلات الوتيرة والقصة في حلقة Flash "Legends of Tomorrow" قد تم حلها بشكل مرض. إن تضمين ذكريات الماضي والسفر عبر الزمن أعطاها "نطاقًا أكبر وإحساسًا إضافيًا بالدراما". أيضًا، سمحت حبكة Ollie الفرعية لستيفن أميل "بإظهار جانب مختلف كثيرًا وأكثر ضعفًا في شخصيته". منح أليسدير ويلكنز الحلقة درجة B + مشيرًا إلى "مدى تحسن ديناميكية العرض بالكامل هذا الموسم مقارنة بالعام الماضي". وأضاف أن فيلم "Legends Of Yesterday" يُظهر صراع أوليفر بين الحفاظ على سلامة أصدقائه وإدراك أنه لا يمكن أن ينتصر بدونهم.</p></section>
+<section class="part"><p>شعر ديف ترامبور أن حلقة Arrow قيدت تقديم Hawkgirl وHawman وعدوهم Vandal Savage، وأعدت بشكل فعال إطلاق منتصف الموسم لـ CW، العرضي Legends of Tomorrow. لقد أعطاها 4 نجوم من أصل 5. وأضاف أن العروض الخاصة بالكروس أوفر "تقوم بعمل رائع في سحب الكاميرا للخلف للكشف عن العالم الأوسع الذي يشترك فيه أبطالهم وأشرارهم". أبدى جوناثون دورنبوش إعجابه بأداء كارلوس فالديس، قائلاً: "بينما يحتل أوليفر مركز الصدارة بشكل طبيعي - ويتقدم ستيفن أميل إلى مستوى المهمة، ويمكن القول إنه يقدم أفضل أداء له في العرض حتى الآن - فإن أفضل لاعب في الساعة هو سيسكو من كارلوس فالديس، والذي صادف أيضًا أنه سرق نصف التقاطع الخاص بـ The Flash."</p></section>
+<section class="part"><p>أعطى مارك روزمان من Paste حلقة Arrow درجة 8.8 من 10، قائلاً إن الحلقة: "تتمتع بحرية اللعب بألعابها أكثر قليلاً" مقارنة بـ "الكمية التي لا مفر منها من بناء العالم والخلفية الدرامية [التي] انتهى بها الأمر إلى عرقلة الدفعة الأولى من التقاطع بشكل كبير." لقد شعر أن التقاطع كان ممتعًا و"وقتًا ممتعًا". أشاد كين بالفريق الإبداعي للعروض لأنه "جعل الحدث الخاص يبدو وكأنه حدث مشروع، على عكس مجرد طعنة نصف مؤكدة في التصنيف الذهبي". كان مايك تشيني سعيدًا لأن الحلقة لم تكن "ساعة أخرى من خدمة المعجبين مع القليل من المضمون" وشعر أن "Legends of Yesterday" كانت حلقة Arrow / Oliver Queen "جيدة حقًا". وأشاد بأداء Amell وأكد أن: "الفريقان تبلورا بشكل جيد حقًا، وكما شعر Barry وOllie كأصدقاء حقيقيين خلال اللحظات الدرامية في الحلقة، شعر Flash و Green Arrow وكأنهما زملاء طبيعيين في الفريق خلال لحظات الأبطال الخارقين." أعطى الحلقة 3.5 نجمة من أصل 5.</p></section>
+<section class="part"><h2>الأوسمة</h2></section>
+<section class="part"><p>أطلق Collider على تقاطع The Flash and Arrow السنوي الثاني لقب أحد أكبر 10 لحظات للأبطال الخارقين في عام 2015، قائلًا "لقد حقق حدث التقاطع الذي استمر ليلتين نجاحًا كبيرًا، مما أكد من جديد متعة الكون الذي بنوه وأذكى الرغبة في رؤيته يستمر في النمو". قام Zap2it أيضًا بتسمية "Legends of Today" و"Legends of Yesterday" كأحد أفضل الحلقات التلفزيونية لعام 2015.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="nico-blake">Nico Blake</a></div></div></div>
+
+<div class="rate" data-k="heroes-join-forces" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Heroes_Join_Forces" target="_blank" rel="noopener">Wikipedia &mdash; Heroes Join Forces</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Heroes_Join_Forces" target="_blank" rel="noopener">ويكيبيديا &mdash; Heroes Join Forces</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

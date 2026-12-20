@@ -1,0 +1,343 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Fabled Lands" data-title-ar="م"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fabled Lands &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/fabled-lands"><meta property="og:url" content="https://strange-history.pages.dev/fabled-lands"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Fabled Lands"><meta property="og:description" content="Cover art was by Kevin Jenkins with Russ Nicholson and Arun Pottier providing maps and illustrations.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Buried treasure" data-ar="الكنوز المدفونة">Buried treasure</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Buried treasure" data-ar="الكنوز المدفونة">Buried treasure</div><h1 data-en="Fabled Lands" data-ar="م">Fabled Lands</h1>
+<p class="hook" data-en="Fabled Lands is a series of fantasy gamebooks written by established gamebook authors Dave Morris and Jamie Thomson and published by Pan Books, a division of Macmillan in the mid 1990s." data-ar="كتابد لاندز (Dabild Lands) هي سلسلة من كتب الألعاب الخيالية كتبها مؤلفو كتب الألعاب المعمول بهم ديف موريس وجيمي تومسون، ونشرتها بان بوكز، وهي شعبة من ماكميلان في منتصف التسعينات.">Fabled Lands is a series of fantasy gamebooks written by established gamebook authors Dave Morris and Jamie Thomson and published by Pan Books, a division of Macmillan in the mid 1990s.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>13 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,965 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Fabled Lands is a series of fantasy gamebooks written by established gamebook authors Dave Morris and Jamie Thomson and published by Pan Books, a division of Macmillan in the mid 1990s. Cover art was by Kevin Jenkins with Russ Nicholson and Arun Pottier providing maps and illustrations.</p></section>
+<section class="part"><p>Originally planned as a twelve-book series, only six were released between 1995 and 1996 before the series was cancelled. The first two books were also printed under the name Quest in the U.S. by publishers Price Stern Sloan. A Kickstarter campaign was launched in 2015 in order to fund the production of a seventh book, which reached its base target within 45 minutes.</p></section>
+<section class="part"><h2>Overview</h2></section>
+<section class="part"><p>The Fabled Lands books deviated from other mainstream gamebooks (such as the Fighting Fantasy or Lone Wolf series) in a number of ways. The most notable of these was the open-ended, free roaming gameplay. Other gamebooks gave the character a linear quest, with some leniency in how they went about accomplishing it; when they completed the quest, the gamebook ended. The Fabled Lands series gave the player an entire fantasy world to roam around in, doing whatever they wished with no limits or linearity; there was no set quest (although there is a choice of quests) and there is no way to &quot;finish&quot; the series (unless the player dies). There are hundreds of quests in the seven books that were published, of varying lengths. The player is free to pursue these at their leisure, or spend their time doing entirely different things—wandering, trading, exploring or building up their abilities.</p></section>
+<section class="part"><p>Each book contained a different geographic area of the Fabled Lands, and the player could easily travel between regions by switching to another book. The books became increasingly difficult as they progressed, with tougher enemies and harder quests; this was to account for the player becoming more powerful as they went through each book.</p></section>
+<section class="part"><p>Although the final six books in the series were neither published nor written in the 1990s, Dave Morris has indicated in the past that he is interested in reviving the series, saying in an interview:</p></section>
+<section class="part"><p>I&#x27;d love to complete the series. It would take some time to get back into the flow of it, but I still have our (very extensive) notes. I would think the first step might be to set up books 1–6 as Web pages and see what kind of interest they generated. This, I think, is a better format for gamebooks now—we are no longer in the era of the printed word. If that worked out, and the net publisher could set up a subscription system, I think Fabled Lands and many other gamebook series could enjoy quite a renaissance.</p></section>
+<section class="part"><p>On September 13, 2010, Dave Morris indicated that the series had a possible chance of a revival on his blog, saying, in response to a fan query about the future of the fabled lands and particularly the book The Serpent King&#x27;s Domain, &quot;My lips are sealed, though I will say that Frank Johnson, the head of Fabled Lands LLP, was throwing those same words around last week. He might even have thrown in a labyrinth and some legions:)&quot;. In a later announcement, Morris indicated that the publisher was willing to greenlight the production of books 7–12 of the series, provided that the reprintings of books 1–6 each sold approximately ten thousand copies.</p></section>
+<section class="part"><p>In 2015, Book 7 of the series, titled &quot;The Serpent-King&#x27;s Domain,&quot; was funded successfully via a Kickstarter campaign, about 20 years after the last book was written. While series creators Morris and Thomson did not write Book 7, they were involved with the Kickstarter campaign, and Thomson appeared in-person in a promotional video for the Kickstarter campaign. Paul Gresty wrote Book 7, and Mikaël Louys and Richard S. Hetley co-produced. Russ Nicholson returned to provide illustrations and Kevin Jenkins returned to create the cover of Book 7. A playable demo of Book 7 was made available to the public for free download via the Kickstarter campaign page. In 2016, Morris revealed the map of Ankon-Konu, the setting for Book 7, on the Fabled Lands blog. Book 7 is currently available for purchase.</p></section>
+<section class="part"><h2>System</h2></section>
+<section class="part"><p>The Fabled Lands system was fairly simple, as with most other gamebooks. The player has six basic attributes:</p></section>
+<section class="part"><p>The player&#x27;s initial score in each of these six attributes is determined by their chosen profession. There are six different professions to choose from: Warrior, Mage, Priest, Rogue, Troubadour and Wayfarer (a wandering traveller, most similar to Rangers in other fantasy systems). Each profession is proficient or weak in different abilities; for example, Priests have high SANCTITY but low COMBAT scores, and Wayfarers have high SCOUTING but low CHARISMA scores. The player has opportunities to increase these abilities throughout the books by completing quests. For example, after successfully tracking down a wild boar in a forest, the player can roll two dice, and if they score higher than their SCOUTING ability they can increase it by 1. No ability can be raised higher than 12, or drop below 1.</p></section>
+<section class="part"><p>When the player is given the opportunity to use an ability, the task is given a Difficulty rating. The player rolls two dice and adds their score in the ability; to succeed in the task, they must score higher than the difficulty. For example, a player wishes to calm down an angry innkeeper. This might have a CHARISMA score of 9, and the player&#x27;s CHARISMA ability is 3. The player would have to roll 7 or higher to succeed. It is possible to obtain &quot;blessings&quot; in various abilities from different shrines and temples, which allow the player to reroll failed ability rolls. These work once only, however, and cost money.</p></section>
+<section class="part"><p>Combat in the Fabled Lands is an extension of ability rolls; the enemy&#x27;s DEFENSE is the Difficulty, and the player uses their COMBAT skill to try to defeat their opponent. The amount the player rolls above the enemy&#x27;s DEFENSE is how many Stamina points the enemy loses.</p></section>
+<section class="part"><p>The player&#x27;s own DEFENSE score is equal to their Rank + their COMBAT score + the bonus for any armor they are wearing (if any). Their own Stamina score is given when they begin playing, and can be increased by going up in Rank (which gives them 1d6 Stamina).</p></section>
+<section class="part"><p>The player&#x27;s starting Rank is equal to the number of the book they begin in (e.g. a player starting in the first book begins at 1st Rank, while a player starting in the sixth book begins at 6th Rank). The player can increase Rank by performing extremely difficult tasks, such as slaying a dragon or defeating three samurai in unarmed combat (the book will tell the player when they can increase in Rank).</p></section>
+<section class="part"><p>The player can carry up to 12 possessions, which are marked in bold text (e.g. &quot;gold compass&quot;). Some items give ability bonuses - for example, an &quot;amber wand (MAGIC +1)&quot; or a set of &quot;splint armour (DEFENCE + 4)&quot;. The player can carry unlimited amounts of cash.</p></section>
+<section class="part"><p>The series feature a number of smaller quests, which can help the player increase their personal might, status and wealth. Many of these, however, are profession-specific: In the War-Torn Kingdom, for instance, only a Wayfarer will get the Chief Druid&#x27;s mission on the Druid&#x27;s Isle, while in The Plains of Howling Darkness only a Rogue may claim the title of &#x27;Nightstalker&#x27;.</p></section>
+<section class="part"><h2>1. The War-Torn Kingdom (1995)</h2></section>
+<section class="part"><p>Set in the land of Sokara, shortly after a civil war in which the king was overthrown in a military coup. This background provides the book&#x27;s two major quests; the player can choose to either help the heir to the throne and his band of partisans regain power, or assist the new leader General Grieve Marlock in crushing the last few pockets of resistance.</p></section>
+<section class="part"><p>Other quests involve assassinating the king of the rat-men infesting the sewers in the city of Yellowport, looting treasure from the lair of Vayss the Sea Dragon, delivering packages between the druids of the City of Trees and the Forest of Larun, defeating the Black Dragon Knight in combat to the death and rescuing a trapped god from the summit of Devil&#x27;s Peak.</p></section>
+<section class="part"><p>679 sections, body:not(.skin-timeless):not(.skin-minerva).id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) ISBN 0-330-33614-2</p></section>
+<section class="part"><h2>2. Cities of Gold and Glory (1995)</h2></section>
+<section class="part"><p>Set in the prosperous kingdom of Golnir, wealthy from its rich agriculture. A common complaint readers had about the second book was that it was far more difficult to find quests than in the first book. There are still several major quests, however, including slaying a dragon for the Baroness Ravayne (the ruler of Golnir), searching for magical artefacts for the wizard Estragon, bringing to justice a murderer on behalf of his victim&#x27;s ghost, finding the key of stars to gain access to a treasure filled tomb in the Forest of the Forsaken and making a map of the northern mountains.</p></section>
+<section class="part"><p>The quests in the second book have a more whimsical, fairy tale nature to them than those in the first book. This gives Golnir a very strong Merry England atmosphere.</p></section>
+<section class="part"><h2>3. Over the Blood-Dark Sea (1995)</h2></section>
+<section class="part"><p>Set in the Violet Ocean, which separates the northern continent of Harkuna from the southern continent of Ankon-Konu. Travel is severely restricted without a ship, making it a difficult book to start off in, particularly for less experienced gamebook readers. Over the Blood-Dark Sea is also one of the first in the series to feature regular danger—the player is almost always at risk of pirates, storms and even sea monsters.</p></section>
+<section class="part"><p>Key quests include assassinating Amcha, king of the pirates, enrolling at a wizard&#x27;s college in the city of Dweomer to learn magic, searching for buried treasure on hidden islands and climbing the enormous mountain on Starspike Island.</p></section>
+<section class="part"><h2>4. The Plains of Howling Darkness (1995)</h2></section>
+<section class="part"><p>Set in the Great Steppes, an environment of grasslands, plains and tundra similar to Siberia and Mongolia. Key quests include liberating the Citadel of Veris Corin for the King of Sokara (closely linked with quests in The War-Torn Kingdom), releasing the King of Harkuna from his prison underneath the Rimewater (closely linked with quests in The Court of Hidden Faces) and killing the immortal tyrant Kaschuf (based on the legend of Koschei the Deathless) who rules over the village of Vodhya (which requires the player to find and release his soul, hidden on an island in Over The Blood-Dark Sea).</p></section>
+<section class="part"><p>This was the first book in the series to introduce the concept of a harsh environment—out on the Steppes, the player must make constant SCOUTING rolls in order to find enough food, and on the northern steppes the player loses one point of stamina a day from the cold, unless they have a wolf pelt to keep warm.</p></section>
+<section class="part"><h2>5. The Court of Hidden Faces (1996)</h2></section>
+<section class="part"><p>Set in the nation of Uttaku (similar to the Byzantine Empire), which is occupying the kingdom of Old Harkuna (similar to the lands of Arthurian legend). If the player frees the king of Old Harkuna from his prison in The Plains of Howling Darkness, the king can reclaim his land, end the Uttaku occupation and restore prosperity. There is also an abandoned castle in Harkuna which the player can rebuild and claim for himself. Most other major quests involve undertaking tasks for the Uttakin government (the titular Court).</p></section>
+<section class="part"><p>The book takes its title from Uttaku&#x27;s court of ruling nobles, who wear elaborate masks as a status symbol and to hide their faces. The king himself is born without a face at all.</p></section>
+<section class="part"><h2>6. Lords of the Rising Sun (1996)</h2></section>
+<section class="part"><p>Set in a land which is an obvious parallel of classical Japan of the Heian period. Much like The War Torn Kingdom, a revolution is occurring. The self-proclaimed Shogun Yoritomo has declared himself in charge of the eastern seaboard, while the young Imperial Sovereign Takakura rules the country nominally, with real power being in the hands of the chancellor, Lord Kiyomori, who remains in control of the western seaboard. The country is on the brink of a civil war (like Japan during the Genpei War to which the names &quot;Yoritomo&quot; and &quot;Kiyomori&quot; allude). Although the player can undertake quests for both sides of the revolution, the two forces never actually begin war as they do in the first book.</p></section>
+<section class="part"><p>Other major quests involving retrieving a tatsu pearl from a great dragon, exploring Kwaidan Forest to learn the secrets of the tengu, and venturing into the Black Pagoda.</p></section>
+<section class="part"><h2>7. The Serpent King&#x27;s Domain (2018)</h2></section>
+<section class="part"><p>Set in the jungles of the southern continent of Ankon-Konu, a land similar to South America.</p></section>
+<section class="part"><p>This book was not published in the 1990s, but in 2018 after a successful Kickstarter campaign. It was written by Paul Gresty. The spirit realm, Elaz Carnquen, hangs closely over this world, which allows you travel into the spirit realm and engage in spiritual combat using a new value called &quot;Nahual.&quot; Due to the excessive heat of Ankon-Konu, many types of armor (such as plate armor) handicap the player&#x27;s COMBAT value if worn, and other types of armor (such as cotton armor) provide lower defense bonuses without handicaps to a player&#x27;s COMBAT value. Quests include activating the titan at Borotek, restoring order at Ruined Tarshesh over who was to blame for its fall, defeating the Serpent King, Namagal (which requires some mini-quests on its own), and merging with the verdant spire, which allows dominance over the land itself.</p></section>
+<section class="part"><h2>Reception</h2></section>
+<section class="part"><p>Scott Malthouse of The Trollish Delver gave the Fabled Lands series a positive review based upon a playthrough of Book 1, remarking that &quot;Fabled Lands is nothing short of astonishing. It presents a living world that you can do pretty much what you want in. With other books added to your repertoire there is seemingly no end to the adventures that you can have in this fantasy world.&quot;</p></section>
+<section class="part"><p>Steve Faragher reviewed the Fabled Lands series for Arcane magazine, rating it a 5 out of 10 overall. Faragher comments that &quot;All in all, these books represent a pleasant but ultimately unchallenging diversion for younger players. A better option would be to get someone older to run a simple AD&amp;D game.&quot;</p></section>
+<section class="part"><p>Byron Alexander Campbell of Entropy magazine gave the Fabled Lands series a more positive review based upon a playthrough of Book 5, remarking &quot;It&#x27;s not perfect, of course—there&#x27;s a bit too much ticking and erasing boxes, especially when death is always so close on your heels—but damn if it&#x27;s not satisfying. For reasons I can&#x27;t quite describe, being able to trace roads and geographic features on a map and read my way through those same locations, but full of people, weather and birdsong, just feels great. One of the most enticing things about Fabled Lands is the way that every book provides a way in. Each book is a microcosm of the same world, and while they get progressively more challenging with each successive release, there is nothing narratively that compels you to read them in order.&quot;</p></section>
+<section class="part"><h2>App</h2></section>
+<section class="part"><p>Two iPad, iPhone and iPod Touch applications were developed by Megara Entertainment. The first app, based on The War-Torn Kingdom, included new colour art and original coloured in art from Russ Nicholson, and was released on January 20, 2011. The second app was released in June, 2011. Following Megara&#x27;s decision to withdraw from app development in 2012, digital rights reverted to the authors and the apps were withdrawn from sale.</p></section>
+<section class="part"><h2>Roleplaying game</h2></section>
+<section class="part"><p>A Fabled Lands Role Playing Game and 12 source books based on the original game books were planned to be written by Shane Garvey and Jamie Wallis of Greywood Publishing, however only the core book and the first source book (titled Sokara - The War-Torn Kingdom) were released. The RPG rules were based on the original rules of the game books but expanded to accommodate an adventuring party in a pen-and-paper roleplaying context, rather than as a gamebook experience for a solo player. The RPG and first of the source books were released in mid-2011.</p></section>
+<section class="part"><h2>Planned MMO</h2></section>
+<section class="part"><p>In 1996, the authors decided to use their experience with gamebooks to enter the computer games industry—taking the Fabled Lands series with them. They started work at Eidos Interactive on an MMO. Eidos was sceptical as to whether an MMO could be successful, but was interested to see what might happen, and set the authors up with a team to research the relevant technology. The team&#x27;s plans for the game were extremely ambitious for the late 1990s, as the Fabled Lands MMO was supposed to include an advanced AI that acted as a digital gamesmaster, tailoring the experience for each player.</p></section>
+<section class="part"><p>The game was never released; according to Morris and Thomson, this was caused by their own over-ambitious designs, colleagues who didn&#x27;t understand their ideas and the general poor management of game design and development at the time.</p></section>
+<section class="part"><h2>Computer game</h2></section>
+<section class="part"><p>Twenty-five years after the Fabled Lands books were published, Morris and Thomson granted a license to Prime Games to develop a Fabled Lands computer role-playing game. The standalone game is based on content from four of the gamebooks: The War-Torn Kingdom, Cities of Gold and Glory, The Plains of Howling Darkness, and The Court of the Hidden Faces. Together, these books cover the northern continent of Harkuna and its surrounding coastal waters, forming a complete open-ended adventure.</p></section>
+<section class="part"><p>The cRPG was released on Steam in Early Access in 2021, followed by a full release a year later on May 26, 2022. The reception on Steam is Very Positive, with an average score of 8.1/10 based on over 500 user reviews. On December 2, 2022, the cRPG was also released on GOG as a DRM-free game.</p></section>
+<section class="part"><p>Several expansions were released, adapting the remaining published gamebooks. On February 16, 2023, the first DLC expansion based on book 6, Lords of the Rising Sun, was released. On May 23, 2024, a second DLC expansion based on books 3, Over the Blood-Dark Sea, and 7, The Serpent King&#x27;s Domain, followed. On November 27, 2025, the DLC The Castle of Lost Souls was released, adapting the Fabled Lands Quests book of the same name by Paul Gresty.</p></section>
+<section class="part"><p>On October 5, 2023, Fabled Lands was released on the Nintendo Switch for Europe, Australia, and the Americas.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>كتابد لاندز (Dabild Lands) هي سلسلة من كتب الألعاب الخيالية كتبها مؤلفو كتب الألعاب المعمول بهم ديف موريس وجيمي تومسون، ونشرتها بان بوكز، وهي شعبة من ماكميلان في منتصف التسعينات. كان الفن غلاف من قبل كيفين جينكينز مع روس نيكسون و آرون بوتيير تقديم الخرائط والصور.</p></section>
+<section class="part"><p>وكان من المقرر أصلا أن تكون سلسلة من 12 كتابا، ولم يصدر سوى ستة منها بين عامي 1995 و 1996 قبل إلغاء السلسلة. وقد طُبع الكتابان الاولان تحت اسم كويست في الولايات المتحدة. من قبل الناشرين برايس سلون وشُرع في عام 2015 في حملة &quot; كِكْلْستْرِر &quot; لتمويل إنتاج كتاب سابع بلغ هدفه الأساسي في غضون 45 دقيقة.</p></section>
+<section class="part"><h2>أولا - لمحة</h2></section>
+<section class="part"><p>وقد انحرفت كتب الأراضي المبتذلة عن الكتب الرياضية الرئيسية الأخرى (مثل سلسلة &quot; القتال الخيالي &quot; أو &quot; لون وولف &quot; ) بعدد من الطرق. أبرز هذه كانت لعبة التجول الحرة المفتوحة. وهناك مباريات أخرى تعطي الشخصية مهمة خطية، مع بعض التساهل في كيفية إنجازها؛ وعندما أكملوا البحث، انتهى كتاب اللعبة. سلسلة الأراضي المُتَفَلِّرة أعطت اللاعب عالم خيالي كامل للتجول فيه، فعل ما يحلو لهم بدون حدود أو طولية؛ لم يكن هناك مسعى محدد (بالرغم من وجود اختيار للمساعي) وليس هناك طريقة لـ&quot;تَنهي&quot; السلسلة (ما لم يموت اللاعب). هناك مئات من المساعي في الكتب السبعة التي نشرت، بأطوال مختلفة. واللاعب حر في متابعة هذه الأمور في أوقات فراغه، أو في قضاء وقته في القيام بأشياء مختلفة تماماً - مثل النزوح، أو التجارة، أو استكشاف أو بناء قدراته.</p></section>
+<section class="part"><p>يحتوي كل كتاب على منطقة جغرافية مختلفة من أراضي &quot;فابلد&quot;، ويمكن لللاعب أن يسافر بسهولة بين المناطق بالانتقال إلى كتاب آخر. أصبحت الكتب أكثر صعوبة مع تقدمهم، مع أعداء أشد وأصعب المساعي ؛ وكان هذا لحساب اللاعب أصبح أكثر قوة كما مروا من خلال كل كتاب.</p></section>
+<section class="part"><p>وعلى الرغم من أن الكتب الستة الأخيرة في السلسلة لم تنشر أو تُكتب في التسعينات، فقد أشار ديف موريس في الماضي إلى أنه مهتم بإحياء السلسلة، قائلا في مقابلة:</p></section>
+<section class="part"><p>أود أن أكمل السلسلة سيستغرق الأمر بعض الوقت للعودة إلى تدفقه، لكن لا يزال لدي ملاحظاتنا (الكبيرة جداً). أعتقد أن الخطوة الأولى قد تكون إنشاء الكتب 1-6-6 كصفحات على شبكة الويب ونرى ما نوع الاهتمام الذي تولده. أعتقد أن هذا شكل أفضل لكتب الألعاب الآن - نحن لم نعد في عصر الكلمة المطبوعة. إذا نجح ذلك، ويمكن للناشر إنشاء نظام اشتراك، أعتقد أن (فابلد لاندز) والعديد من سلسلة كتب الألعاب الأخرى يمكن أن تتمتع بنهضة كبيرة.</p></section>
+<section class="part"><p>في 13 سبتمبر 2010، أشار ديف موريس إلى أن السلسلة كانت لديها فرصة محتملة للإحياء على مدونته، قائلاً، رداً على استفسار من أحد المعجبين عن مستقبل الأراضي المزيفة، وخاصة كتاب &quot;مجال الملك الثقبان&quot; &quot;شفتاي مختومتان، رغم أنني سأقول إن فرانك جونسون، رئيس شركة فابلد لاندز LLP، كان يلقي بنفس الكلمات الأسبوع الماضي. ربما يكون قد ألقى في متاهة وبعض الفيالق:&quot; في إعلان لاحق، أشار موريس إلى أن الناشر كان على استعداد لتخضير إنتاج الكتب 7-12 من السلسلة، شريطة أن إعادة طباعة الكتب 1-6 بيع كل منها حوالي عشرة آلاف نسخة.</p></section>
+<section class="part"><p>في عام 2015، تم تمويل الكتاب 7 من السلسلة بعنوان &quot;عالم الملك الثعبان&quot; بنجاح من خلال حملة كيكستارتر، بعد 20 عاماً من كتابة الكتاب الأخير. بينما لم يكتب صانعا المسلسل موريس وتومسون الكتاب 7، كانا مشتركين في حملة كيكستارتر، وظهر تومسون شخصيا في شريط فيديو ترويجي لحملة كيكستارتر. كتب بولس ڠريستي الكتاب ٧ ، ومايكل لويس وريتشارد س. هيلي إنتاج. عاد (روس نيكولسون) ليقدم الرسومات وعاد (كيفن جينكينز) ليصنع غلاف الكتاب 7 تم توفير عرض عرضي قابل للمسرحية من الكتاب 7 للجمهور لتحميله مجاناً عبر صفحة حملة كيكستارتر. في عام 2016، كشف موريس خريطة أنكون-كونو، وتهيئة للكتاب 7، على مدونة الأراضي المُتَفَجِّرة. ويمكن حاليا شراء الكتاب 7.</p></section>
+<section class="part"><h2>النظام</h2></section>
+<section class="part"><p>نظام الأراضي المُتَفَجِّرة كان بسيطاً إلى حد ما، كما هو الحال مع معظم كتب الألعاب الأخرى. الـ مُشغّل لـ:</p></section>
+<section class="part"><p>النتيجة الأولية للمشغل في كل من هذه الصفات الست تحدد بواسطة مهنتهم المختارة. وهناك ست مهن مختلفة للاختيار من بينها: المحارب، ماج، الكاهن، روغ، تروبدور، ووافارر (مسافر تتجول، وهو أقرب إلى الحراس في نظم خيالية أخرى). كل مهنة من المهن متقنة أو ضعيفة في قدرات مختلفة؛ على سبيل المثال، لدى القساوسة درجة عالية من التهاون مع عدم وجود درجات منخفضة في المكافحة، و لدى المسافرين درجات عالية من التأريخ ولكن درجات منخفضة في الأوسكار. اللاعب لديه فرص لزيادة هذه القدرات عبر الكتب عن طريق استكمال المساعي. على سبيل المثال، بعد النجاح في تتبع خندق بري في الغابة، يمكن للاعب لفة اثنين من النرد، وإذا كانوا يسجلون أعلى من قدرتهم على التلويح، لا يمكن رفع أي قدرة أعلى من 12، أو هبوط تحت 1.</p></section>
+<section class="part"><p>عندما يعطى اللاعب الفرصة لاستخدام القدرة، فإن المهمة تعطى تقدير من الدرجة الناقلة. يقوم اللاعب برمي نردين ويضيف علامتيهما في القدرة؛ لكي ينجح في المهمة، يجب أن يسجلوا أعلى من الصعوبة. على سبيل المثال، يرغب لاعب في تهدئة حارس حانة غاضب. قد يكون لهذه درجة 9، وقد تكون قدرة اللاعب 3. اللاعب يجب أن يلف 7 أو أعلى للنجاح. من الممكن الحصول على &quot;مشاكل&quot; في قدرات مختلفة من مختلف الأماكن والمعابد، مما يسمح لللاعب بإعادة تدوير لفات القدرة الفاشلة. هذه الأعمال مرة واحدة فقط، ولكن، وتكلفة المال.</p></section>
+<section class="part"><p>القتال في الأراضي المُفَجَّرة هو امتداد لدُرُولِ القدرةِ؛ دفاع العدوِ هو المُعَصَب، واللاعب يستخدم مهارتهُ في كومبات لمحاولة هزيمَة خصمِه. كم عدد النقاط التي يلفها اللاعب فوق دفاع العدو هو عدد النقاط التي تشير إلى فقدان العدو</p></section>
+<section class="part"><p>وتعادل نتيجة اللاعب في الدفاع عن النفس ترتيبه + نتيجة الـ COMBAT + المكافأة لأي درع يرتديه (إن وجد). يتم إعطاءهم درجة الثبات عند بدء اللعب، ويمكن زيادة ذلك من خلال الصعود في رانك (الذي يعطيهم 1d6 ستاميتا).</p></section>
+<section class="part"><p>الـ الـ الـ مُنتقى ترتيب هو إلى رقم من كتاب بوصة مثل. يبدأ اللاعب من أول كتاب يبدأ في الأول في حين يبدأ اللاعب في السادس يبدأ في السادس في السادس. يستطيع اللاعب زيادة درجاته من خلال القيام بمهام صعبة للغاية، مثل قتل تنين أو هزيمة ثلاثة ساموراي في معركة غير مسلحة (الكتاب سيخبر اللاعب عندما يستطيع أن يزيد في الترتيب).</p></section>
+<section class="part"><p>ويمكن لللاعب أن يحمل ما يصل إلى 12 قطعة، وهي تحمل علامة في النص الداكن (مثلاً، في النص المطبوع بالخط الداكن). &quot;بوصلة ذهبية&quot;). وتمنح بعض البنود مكافآت على القدرة - مثل &quot;عصا كهرمانية (MAGIC + 1)&quot; أو مجموعة من &quot;درع طلاء (DFAYC + 4)&quot;. اللاعب يمكنه حمل مبالغ غير محدودة من النقد</p></section>
+<section class="part"><p>وتتمثل سلسلة الحلقات في عدد من المساعي الأصغر حجما، التي يمكن أن تساعد اللاعب على زيادة قوته الشخصية ووضعه وثروته. غير أن العديد من هذه المهام محددة حسب المهنة: ففي المملكة التي تمزقت الحرب، على سبيل المثال، لن يحصل على مهمة رئيس الكهنة في جزيرة درويد إلا مَن يقوم بها أحد المتجولين، بينما في سهول عواء الظلام لا يجوز إلا لروغ أن يطالب بلقب &quot;نايتس تاكر&quot;.</p></section>
+<section class="part"><h2>١ - الحرب - الحرب - مملكة (1995)</h2></section>
+<section class="part"><p>في أرض سوكارا، بعد فترة وجيزة من حرب أهلية حيث أطيح الملك في انقلاب عسكري. هذه الخلفية توفر المسعىين الرئيسيين للكتاب؛ اللاعب يمكنه أن يختار إما مساعدة وريث العرش وفرقته من الأحزاب الحزبية استعادة السلطة، أو مساعدة القائد الجديد الجنرال غريف مارلوك في سحق آخر جيوب المقاومة القليلة.</p></section>
+<section class="part"><p>وتشمل المساعي الأخرى اغتيال ملك الجرذان الذين يغرقون المجاري في مدينة يلوبورت، ونهب الكنز من عرين فايس تنين البحر، وتسليم الطرود بين كهنة مدينة الأشجار وأحراج لارون، وهزيمة فارس التنين الأسود في القتال حتى الموت وإنقاذ إله محاصر من قمة قمة قمة الشيطان.</p></section>
+<section class="part"><p>679 الأقسام، الجسم: (not (.skin-timelttil): not (.skin-minerva.id- lock- free a, body: not (.skin-- timels): not (.skin-minerva) ISBN 0-330-33614-2</p></section>
+<section class="part"><h2>٢ - من نوعات الذهب والجلد )١٩٩٥(</h2></section>
+<section class="part"><p>في مملكة (غولنير) المزدهرة الغنية من زراعتها الغنية وكان هناك شكاوي شائعة لدى القراء حول الكتاب الثاني وهي أن البحث عن المطامح أصعب بكثير من البحث عن المبتغى منه في الكتاب الأول. ومع ذلك، لا تزال هناك عدة محاولات كبيرة، بما في ذلك قتل تنين للبارونية رافاين (حاكم غولنير)، والبحث عن الآثار الفنية السحرية للسحر إستراغون، وتقديم قاتل إلى العدالة بالنيابة عن شبح ضحيته، وإيجاد مفتاح النجوم للحصول على الوصول إلى كنز ممتلأ في غابة فورساكون ووضع خريطة للجبال الشمالية.</p></section>
+<section class="part"><p>البحث في الكتاب الثاني له طبيعة أكثر غرابة وقصة خرافية بالنسبة لهم من تلك التي في الكتاب الأول. هذا يعطي (غولنير) غلافاً جوياً قوياً جداً من إنجلترا</p></section>
+<section class="part"><h2>--- فوق البحر المراق من الدم )١٩٩٥(</h2></section>
+<section class="part"><p>في المحيط البنفسجي، الذي يفصل القارة الشمالية من هاركونا عن قارة أنكون - كونو الجنوبية. ويُفرض تقييد شديد على السفر بدون سفينة، مما يجعل من الصعب البدء في السفر، ولا سيما بالنسبة لقراء كتب الألعاب الأقل خبرة. فوق البحر المظلم الممتد على الدم هو أيضاً أحد أوائل السلسلة التي تظهر خطراً منتظماً - اللاعب دائماً تقريباً في خطر القراصنة والعواصف وحتى وحوش البحر.</p></section>
+<section class="part"><p>وتشمل المساعي الرئيسية اغتيال أمشا، ملك القراصنة، والانخراط في كلية السحرة في مدينة دويمر لتعلم السحر، والبحث عن كنز مدفون في جزر خفية وتسلق الجبل الهائل على جزيرة ستارسبيك.</p></section>
+<section class="part"><h2>-. سهول هول دارك (1995)</h2></section>
+<section class="part"><p>في السهوب الكبرى، بيئة من المراعي والسهول والتندرا مماثلة لسيبيريا ومنغوليا. وتشمل المساعي الرئيسية في هذا المجال تحرير قلعة فيريس كورين لملك سوكارا (التي ترتبط ارتباطا وثيقا بالمساعي في مملكة الحرب - التي مزقتها)، وإطلاق سراح ملك هاركونا من سجنه تحت مياه الريم (التي ترتبط ارتباطا وثيقا بالمساعي في محكمة الوجوه الخفية) وقتل الطاغية الخالد كاشوف (استنادا إلى أسطورة كوستشي اللاهدي) الذي يحكم قرية فوديا (التي تتطلب من اللاعب إيجاد روحه وإطلاقها، المختبئة في جزيرة فوق بحر الدم - الظلام).</p></section>
+<section class="part"><p>كان هذا أول كتاب في السلسلة ليقدم مفهوم بيئة قاسية - خارج على السهوب، يجب على اللاعب أن يصنع لفات ثابتة من أجل إيجاد ما يكفي من الطعام، وعلى السهوب الشمالية يفقد اللاعب نقطة من القدرة على التحمل في يوم واحد من البرد، ما لم يكن لديهم بكرة ذئب للحفاظ على الدفء.</p></section>
+<section class="part"><h2>5 - صندوق الأمم المتحدة محكمة الوجوه الخفية (1996)</h2></section>
+<section class="part"><p>في أمّة أوتاكو (مثل الإمبراطورية البيزنطية)، التي تحتل مملكة هاركونا القديمة (مثل أراضي الأسطورة الأرثوذكسية). إذا حرر اللاعب ملك أول هاركونا من سجنه في سهول الظلام العائل، يمكن للملك استعادة أرضه، وإنهاء احتلال أوتاكو واستعادة الازدهار. وهناك أيضا قلعة مهجورة في هركونا يستطيع اللاعب أن يعيد بناءها ويطالب بها لنفسه. وتشمل معظم المساعي الرئيسية الأخرى الاضطلاع بمهام لحكومة أوتاكين (المحكمة المتينة).</p></section>
+<section class="part"><p>الكتاب يأخذ لقبه من محكمة أوتاكو للنبلاء الحاكمين الذين يرتدون أقنعة متقنة كرمز للمكانة ويخفون وجوههم الملك نفسه ولد بدون وجه على الإطلاق</p></section>
+<section class="part"><h2>٦ - ربات السماء )١٩٩٦(</h2></section>
+<section class="part"><p>في أرض تكون موازية واضحة لليابان الكلاسيكية في فترة الهيان. مثل الحرب التي وقعت في مملكة تورن، هناك ثورة تحدث. أعلن شوغون يوريتومو نفسه مسؤولا عن الساحل الشرقي، في حين يحكم تاكاكورا ولي عهد الإمبراطورية الشاب البلاد اسميا، مع السلطة الحقيقية في أيدي المستشار، اللورد كيوموري، الذي لا يزال يسيطر على الساحل الغربي. البلد على حافة حرب أهلية (مثل اليابان خلال حرب جنبي التي يُطلق عليها اسم &quot;Yoritomo&quot; و&quot;Kiyomori&quot;). على الرغم من أن اللاعب يستطيع القيام بمساعٍ لكلا طرفي الثورة، فإن القوتين لا تبدأان الحرب أبداً كما يفعلان في الكتاب الأول.</p></section>
+<section class="part"><p>واضافت ان هذه التعويذة تشمل استخراج لؤلؤة تاتسو من تنين عظيم ، واستكشاف غابة كوعيدان لتعلم اسرار التنغو ، والقفز الى معبد الاسود.</p></section>
+<section class="part"><h2>-لا شيء. نطاق الملك الأفسنت الملك (2018)</h2></section>
+<section class="part"><p>في غابات قارة أنكون كونو الجنوبية، أرض شبيهة بأمريكا الجنوبية.</p></section>
+<section class="part"><p>لم ينشر هذا الكتاب في التسعينات، ولكن في 2018 بعد نجاح حملة &quot;كوكستلر&quot;. كتبها بول غريستي المملكة الروحية، Elaz Carnquen، تتسكع عن كثب في هذا العالم، الذي يسمح لك بالسفر إلى عالم الروح والمشاركة في معركة روحية باستخدام قيمة جديدة تسمى &quot;ناهوال&quot;. وتشمل هذه المآسي تنشيط التيتان في بوروتيك، وإعادة النظام في ترشيشة المهشمة على من كان مسؤولا عن سقوطه، وهزيمة الملك الثعبان، ناماغال (الذي يتطلب بعض الوصايا الصغيرة من تلقاء نفسه)، والاندماج مع پيروجنت، الذي يسمح بالهيمنة على الأرض نفسها.</p></section>
+<section class="part"><h2>1 م و</h2></section>
+<section class="part"><p>سكوت مالثهاوس من مسلسل تروليش ديلفر أعطى سلسلة الأراضي المُتفَلِّرة مراجعة إيجابية مستندة على منبر من الكتاب 1، إنه يقدم عالماً حياً يمكنك أن تفعل فيه ما تريد مع الكتب الأخرى المضافة إلى مرجعك لا يبدو أن هناك نهاية للمغامرات التي يمكن أن يكون لديك في هذا العالم الخيالي.&quot;</p></section>
+<section class="part"><p>استعرض ستيف فاراغر سلسلة فابلد لاندز لمجلة أركين، وصنفها على أنها 5 من 10 إجمالا. يقول فاراغر: &quot;في كل الأحوال، تمثل هذه الكتب تحويلاً ساراً ولكن في نهاية المطاف لا يقاومه لاعبون صغار السن. الخيار الأفضل هو جعل شخص أكبر سناً يدير لعبة بسيطة في مجال الاثارة والتطوير.&quot;</p></section>
+<section class="part"><p>بايرون كاسندر كامبل من مجلة انتروبي أعطى سلسلة فابلد لاندز مراجعة أكثر إيجابية بناء على من خلال اللعب من الكتاب 5، ملاحظة: &quot;إنه ليس مثاليا، بالطبع -- هناك قليلا الكثير من الوقت والقضايا المحاضة، خصوصا عندما الموت دائما قريب جدا على أعقابك - ولكن اللعنة إذا لم يكن مرضيا. لأسباب لا أستطيع وصفها تماماً، القدرة على تتبع الطرق و المعالم الجغرافية على خريطة وقراءة طريقي خلال نفس تلك المواقع، لكن مليئة بالناس، الطقس و الطيور، واحدة من أكثر الأشياء إثارة حول الأراضي المُتَفَلِّرة هي الطريقة التي كل كتاب يوفر طريقة للدخول. كل كتاب هو عبارة عن مصغرة من نفس العالم، وبينما يزدادون تدريجياً تحدياً مع كل إصدار متعاقب، لا يوجد سرد سردي</p></section>
+<section class="part"><h2>أُصبحت مُنْصب</h2></section>
+<section class="part"><p>وقد طورت شركة ميغارا للترفيه (Megara Entertainment) تطبيقين من تطبيقات الآيباد والآيفون والآيبود. وقد شمل التطبيق الأول، الذي يستند إلى مملكة الحرب - الحرب - الفن اللوني الجديد واللون الأصلي الملون في الفن من روس نيكسون، وأُطلق في 20 يناير 2011. تم إطلاق التطبيق الثاني في يونيو 2011 وبعد قرار ميغارا الانسحاب من تطوير التطبيق في عام 2012، عادت الحقوق الرقمية إلى أصحاب البلاغ وسحبت التطبيقات من البيع.</p></section>
+<section class="part"><h2>تنفيذ</h2></section>
+<section class="part"><p>وكان من المقرر أن يقوم شين غارفي وجيمي واليس من نشر Greywood بكتابة لعبة لعب أدوار الأراضي المكبلة و 12 كتاباً مرجعياً استناداً إلى كتب اللعبة الأصلية، إلا أنه لم يصدر سوى الكتاب الأساسي والكتاب المصدر الأول (العنوان سوكارا - مملكة الحرب - تروم). قواعد RPG كانت تستند إلى القواعد الأصلية لكتب اللعبة لكنها توسعت لاستيعاب طرف مغامر في سياق لعب الأدوار القلم وورقة، بدلا من أن تكون تجربة لعبة للاعب منفرد. وقد أُصدرت القاذفات الأولى من الكتب المرجعية في منتصف عام 2011.</p></section>
+<section class="part"><h2>العدد المقرر</h2></section>
+<section class="part"><p>وفي عام 1996، قرر أصحاب البلاغ استخدام خبرتهم في مجال الكتب الرياضية للدخول في صناعة ألعاب الحاسوب - مع أخذ سلسلة &quot; فابلد لاندز &quot; معهم. بدأوا العمل في إيدوس التفاعلي على MMO. وكان إيدوس متشككاً فيما إذا كان من الممكن أن ينجح إجراء MMO، ولكنه كان مهتماً برؤية ما يمكن أن يحدث، ووضع المؤلفين مع فريق للبحث في التكنولوجيا ذات الصلة. خطط الفريق للمباراة كانت طموحة للغاية في أواخر التسعينات، حيث كان من المفترض أن تتضمن خطة &quot;أيف&quot; متقدمة التي كانت تعمل كمباراة رقمية،</p></section>
+<section class="part"><p>لم يتم إطلاق اللعبة أبداً، وفقاً لـ موريس و تومسون، هذا كان بسبب تصميماتهم الطموحة للغاية، زملاء لم يفهموا أفكارهم والإدارة العامة السيئة لتصميم وتطوير اللعبة في ذلك الوقت.</p></section>
+<section class="part"><h2>هذا</h2></section>
+<section class="part"><p>بعد 25 عاما من نشر كتب الأراضي المكبل، منح موريس وتومسون ترخيصا لألعاب الالعاب الرئيسية لتطوير لعبة لعب دور حاسبات الأراضي المكبل. وتستند اللعبة القائمة بذاتها إلى محتوى من أربعة كتب من كتب الألعاب: مملكة الحرب - تمزق، مدن الذهب والمجد، سهول عوّاء الظلام، ومحكمة الوجوه الخفية. وهذه الكتب تغطي معا قارة هاركونا الشمالية ومياهها الساحلية المحيطة، وتشكل مغامرة كاملة مفتوحة.</p></section>
+<section class="part"><p>وأطلق سراح الفريق في عام 2021، ثم أطلق سراحه بالكامل بعد عام من ذلك في 26 مايو 2022. وحفل الاستقبال على موقع Spitam إيجابي جداً، حيث يبلغ متوسط درجاته 8.1/10 استناداً إلى أكثر من 500 استعراض للمستعملين. في 2 ديسمبر 2022، أطلق سراح CRPG أيضا على GOG على أنها لعبة خالية من DRM.</p></section>
+<section class="part"><p>وأُفرج عن عدة توسعات، مكيفة مع الكتب المتبقية المنشورة. في 16 فبراير 2023، تم إطلاق أول توسع DLC استنادا إلى الكتاب 6، لوردات الشمس. في 23 مايو 2024، توسع ثاني في DLC استنادا إلى الكتاب 3، على بحر الدم المظلم، و 7، و منطقة الملك الثقب، تبعها. في 27 نوفمبر 2025، تم إطلاق قلعة DLC من الأرواح المفقودة، تكييف كتاب مباحث الأراضي المهلكة من نفس الاسم من قبل بول غريستي.</p></section>
+<section class="part"><p>في 5 أكتوبر 2023، تم إطلاق سراح شركة &quot;فابلد لاندز&quot; في &quot;ناينتيندو دوت دوج&quot; لأوروبا وأستراليا والأمريكتين.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="the-quest-for-kalevala">The Quest for Kalevala</a></div></div></div>
+
+<div class="rate" data-k="fabled-lands" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Fabled_Lands" target="_blank" rel="noopener">Wikipedia &mdash; Fabled Lands</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Fabled_Lands" target="_blank" rel="noopener">ويكيبيديا &mdash; Fabled Lands</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

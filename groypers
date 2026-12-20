@@ -1,0 +1,333 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Groypers" data-title-ar="Groypers"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Groypers &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/groypers"><meta property="og:url" content="https://strange-history.pages.dev/groypers"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Groypers"><meta property="og:description" content="They are named after a variant of Pepe the Frog, an Internet meme.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Conspiracy theories" data-ar="نظريات المؤامرة">Conspiracy theories</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Conspiracy theories" data-ar="نظريات المؤامرة">Conspiracy theories</div><h1 data-en="Groypers" data-ar="Groypers">Groypers</h1>
+<p class="hook" data-en="The Groypers, or the Groyper Army, are an informal group of supporters of far-right activist and online streamer Nick Fuentes." data-ar="الغروبون، أو جيش الغروب، هم مجموعة غير رسمية من أنصار ناشط اليمين المتطرف وناشر على الإنترنت نيك فوينتس.">The Groypers, or the Groyper Army, are an informal group of supporters of far-right activist and online streamer Nick Fuentes.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>13 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,030 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Groypers, or the Groyper Army, are an informal group of supporters of far-right activist and online streamer Nick Fuentes. They are named after a variant of Pepe the Frog, an Internet meme. Female Groypers are sometimes called Groypettes.</p></section>
+<section class="part"><p>Groypers have attempted to introduce their politics into mainstream conservatism in the United States by various means, and participated in the January 6 United States Capitol attack as well as the protests leading up to it. They have also targeted other conservative groups and individuals whose agendas they view as contrary to the true meaning of &quot;America First&quot;. The Groyper movement has been described as racist, nativist, fascist, sexist, homophobic, antisemitic, Islamophobic, and an attempt to rebrand the alt-right movement. It has also been called accelerationist.</p></section>
+<section class="part"><p>What was later dubbed &quot;The Groyper War&quot; began in the fall of 2019, when Fuentes launched a social media campaign targeting Turning Point USA&#x27;s &quot;Culture War&quot; college tour, led by Charlie Kirk. Enraged by the firing of a Fuentes ally as well as other political conflicts, Groypers disrupted college events by asking provocative questions about immigration, Israel, and LGBT rights, in an attempt to challenge mainstream conservative figures like Kirk, Donald Trump Jr., and Ben Shapiro, whom they labeled &quot;Conservative Inc.&quot; The war gained traction after a November 2019 UCLA event where Trump Jr. was cut short by Groyper heckling. Fuentes expanded the movement by forming America First Students in January 2020.</p></section>
+<section class="part"><p>In February 2021, the Groyper movement splintered between Fuentes and Patrick Casey over fears of infiltration by federal informants and doxing at the 2021 America First Political Action Conference. America First Students founder Jaden McNeil joined in support of Fuentes and accused Casey of disloyalty, but later broke ties with Fuentes himself. In August 2024, Fuentes initiated &quot;Groyper War 2&quot;, a digital campaign pressuring Donald Trump&#x27;s presidential campaign to adopt his stances, mainly by using memes as a form of trolling or edgelording.</p></section>
+<section class="part"><h2>Origins and symbolism of Groyper meme</h2></section>
+<section class="part"><p>Fuentes&#x27;s followers, initially known as &quot;Nickers&quot;, began to be known as Groypers by 2019. Groypers are named after a cartoon amphibian named &quot;Groyper&quot;, a variant of the Internet meme Pepe the Frog. Groyper is a rotund, green, frog-like creature often depicted sitting with its chin resting on interlocked fingers. Groyper is variously said to be a depiction of Pepe, a character distinct from Pepe but of the same species, or a toad. The Groyper meme was used as early as 2015 and became popular in 2017.</p></section>
+<section class="part"><p>In 2018, a group of computer scientists studying hateful speech on Twitter observed the Groyper image being used frequently in account avatars among accounts identified as &quot;hateful&quot; in their dataset. The researchers observed that the profiles tended to be anonymous and collectively tweeted primarily about politics, race, and religion. They also found that the users were not &quot;lone wolves&quot; and could be identified as a community with a high network centrality. The same year, Right Wing Watch reported that Massachusetts congressional hopeful Shiva Ayyadurai had created a campaign pin featuring a variation of the Groyper image, which RWW described as an attempt to appeal to far-right activists on 4chan, Gab, and Twitter who had adopted the meme.</p></section>
+<section class="part"><h2>Social media engagement</h2></section>
+<section class="part"><p>Groypers are very active online, particularly on Twitter, and have engaged in targeted harassment. Financial Times has reported that many Groypers use &quot;deceptively anodyne&quot; Twitter biographies, describing themselves in terms that downplay their extremism, like &quot;Christian conservative&quot;.</p></section>
+<section class="part"><p>In April 2020, The Daily Dot reported that Fuentes and other Groypers had begun to move to TikTok, where they streamed live and used the &quot;duet&quot; feature to respond to Trump supporters. Groypers particularly targeted one left-wing teenage girl for harassment, first on TikTok and then on other platforms. Fuentes and some other Groyper accounts were banned from TikTok shortly after the Daily Dot article was published.</p></section>
+<section class="part"><h2>Relationship with mainstream conservatism</h2></section>
+<section class="part"><p>Groypers present themselves as defenders of &quot;traditional values&quot;, American nationalism and Christian conservatism shaped by Catholicism. Their ideology diverges sharply from mainstream American conservatives, including the Republican Party. Rather than conserving inherited institutions or practicing prudence and incremental reform, Groypers advance a racialized politics that appeal to xenophobia and resentment. They criticize mainstream conservative organizations as insufficiently nationalist and pro-white, and employ tactics of entryism and radicalization such as gradually introducing their targets to increasingly extreme ideas.</p></section>
+<section class="part"><p>Fuentes has said, &quot;We are the right-wing flank of the Republican Party&quot;. He has summarized his political ambitions by saying, &quot;We have got to be on the right, dragging [Republicans] kicking and screaming into the future. Into a truly reactionary party&quot;. In 2022, Fuentes advocated a &quot;white uprising&quot; to bring Donald Trump back to power and &quot;never leave&quot; and for the U.S. to &quot;stop having elections&quot; and abolish Congress. But less than a year after Trump was reelected, Fuentes said &quot;Trump 2.0 has been a disappointment in literally every way but nobody wants to admit it.&quot; He criticized Trump&#x27;s support of Israel, Trump&#x27;s failure to release the Epstein Files, and the government&#x27;s offering of student visas to Chinese nationals, among other things.</p></section>
+<section class="part"><h2>White nationalism, antisemitism, and social stances</h2></section>
+<section class="part"><p>Groypers are widely recognized as a white nationalist, antisemitic, and homophobic movement.</p></section>
+<section class="part"><p>Fuentes has said he has been &quot;oppressed&quot; by &quot;the Jews&quot; and blamed the Jewish community for antisemitism, claiming that matters &quot;tend to go from zero to sixty&quot; and that &quot;the reason is them&quot;. He has said that matters would get &quot;a lot uglier&quot; for their community if they do not begin to support &quot;people like us&quot;. According to the Anti-Defamation League, Groypers accuse mainstream conservatism and liberalism of &quot;destroying white America&quot;. Groypers generally support Christian nationalism and oppose feminism, globalization, and LGBTQ rights, but Groypers have been called &quot;surprisingly diverse&quot;.</p></section>
+<section class="part"><p>Groypers&#x27; questions often focus on United States–Israel relations, immigration policy, affirmative action, and LGBTQ conservatives. They regularly use antisemitic dog whistles, including questions about the USS Liberty incident and references to the &quot;dancing Israelis&quot; conspiracy theory alleging Israeli involvement in the September 11 attacks.</p></section>
+<section class="part"><p>After the assassination of Charlie Kirk in 2025, various online conspiracy theories tied the Groypers to the assassination. Fuentes immediately condemned the shooting and asked his supporters not to &quot;take up arms&quot;, saying the situation felt &quot;like a nightmare&quot;.</p></section>
+<section class="part"><h2>Origins</h2></section>
+<section class="part"><p>In September 2019, Ashley St. Clair, a &quot;brand ambassador&quot; for the conservative student group Turning Point USA, was photographed at an event featuring several allegedly white nationalist and alt-right figures, including Fuentes, Jacob Wohl, and Anthime Gionet, better known as &quot;Baked Alaska&quot;. After Right Wing Watch brought the photographs to its attention, TPUSA issued a statement that it had severed ties with St. Clair and condemned white nationalism as &quot;abhorrent and un-American&quot;.</p></section>
+<section class="part"><p>At the 2019 Politicon convention, Fuentes tried to attend several Turning Point events featuring Charlie Kirk, including waiting in line to take photos with Kirk and attempting to attend Kirk&#x27;s debate with Kyle Kulinski. Security repeatedly prevented him from approaching Kirk, and Fuentes accused Kirk of suppressing him to avoid a confrontation, as Fuentes had grown critical of Kirk&#x27;s positions, which he said were too weak.</p></section>
+<section class="part"><p>In the fall of 2019, Kirk launched a college speaking tour with TPUSA titled &quot;Culture War&quot;, featuring himself and guests such as Rand Paul, Donald Trump Jr., Kimberly Guilfoyle, Lara Trump, and Dan Crenshaw. In retaliation for St. Clair&#x27;s firing and the Politicon incident, Fuentes began organizing a social media campaign asking his followers to go to Kirk&#x27;s events and ask provocative and controversial leading questions about his stances on immigration, Israel, and LGBT rights to expose Kirk as a &quot;fake conservative&quot;.</p></section>
+<section class="part"><p>At a Culture War event hosted by Ohio State University on October 29, 11 out of 14 questions were asked by Groypers. They included &quot;Can you prove that our white European ideals will be maintained if the country is no longer made up of white European descendants?&quot; They asked Kirk&#x27;s co-host Rob Smith, a gay, black Iraq War veteran, &quot;How does anal sex help us win the culture war?&quot; Fuentes&#x27;s social media campaign against Kirk became known as the &quot;Groyper Wars&quot;. Kirk, Smith, and others at TPUSA, including Benny Johnson, began calling the questioners white supremacists and antisemites.</p></section>
+<section class="part"><p>Conservative commentator Michelle Malkin wrote an article for American Greatness attacking Kirk&#x27;s immigration policies, particularly his stance that immigrants who graduate from U.S. universities should receive green cards. After defending Fuentes and his followers, Malkin was fired as a speaker for Young America&#x27;s Foundation, a rival organization to Turning Point whose events Groypers had also targeted. Malkin later called herself a mother figure to and leader of the Groypers.</p></section>
+<section class="part"><h2>UCLA incident</h2></section>
+<section class="part"><p>Another Turning Point USA event the Groypers targeted was a promotional event for Donald Trump Jr.&#x27;s book Triggered, featuring Trump, Kirk, and Guilfoyle at the University of California, Los Angeles in November 2019. Anticipating further questions from Fuentes&#x27;s followers, it was announced that the event&#x27;s Q&amp;A portion had been canceled, which led to heckling and boos from the mostly pro-Trump audience. The disruptions forced the event, originally scheduled to last two hours, to end after 30 minutes.</p></section>
+<section class="part"><p>The Groyper Wars earned widespread media attention after the UCLA incident with Trump Jr. Chadwick Moore of Spectator USA commented that the ordeal revealed deep divisions within the American right among young voters, particularly Generation Z. Moore claimed this divide was due to the Groypers&#x27; viewing Kirk and others in the mainstream conservative movement as &quot;snatching the baton and appointing themselves the guardians of 2016&#x27;s spoils&quot;, despite holding beliefs that Fuentes and his followers&#x27; beliefs conflict with Trump&#x27;s &quot;Make America Great Again&quot; agenda. Another Spectator author, Ben Sixsmith, claimed that Turning Point&#x27;s unwillingness to respond to controversial questions and use of insults to dismiss its critics revealed the organization&#x27;s hypocrisy after having &quot;promoted themselves as the debate guys&quot;.</p></section>
+<section class="part"><h2>Targeting of mainstream conservatives</h2></section>
+<section class="part"><p>Groypers&#x27; targets for heckling quickly expanded beyond Kirk and TPUSA to other mainstream conservative groups and individuals, which they sometimes collectively call &quot;Conservative Inc.&quot;, including Young America&#x27;s Foundation and its student outreach branch Young Americans for Freedom, which included such speakers as Ben Shapiro and Matt Walsh of The Daily Wire and Jonah Goldberg of The Dispatch. In December 2019, outside a venue where a TPUSA event was being held, Fuentes crossed paths with Shapiro, who was on his way to the event with his wife and children. Fuentes confronted him over his past public speaking comments. Shapiro refused to acknowledge him. Fuentes faced widespread condemnation from politicians and various pundits—including Nikki Haley, Meghan McCain, Sebastian Gorka, Megyn Kelly, and Michael Avenatti—for confronting Shapiro while he was with his family.</p></section>
+<section class="part"><p>Addressing the increase in attention to the far right due to Kirk&#x27;s aggressive questioning, Shapiro gave a speech at Stanford University in which he attacked Fuentes (without naming him) and his followers as essentially a rebranded version of the alt-right.</p></section>
+<section class="part"><h2>Groyper Leadership Conference</h2></section>
+<section class="part"><p>In December 2019, Fuentes held the Groyper Leadership Summit in Florida. A small group attended in person, and others joined via livestream. The event was held at the same time and in the same city as TPUSA&#x27;s Student Action Summit (SAS); Groypers argued with SAS attendees outside their venue, and Fuentes, Patrick Casey, and some Groypers were removed from the SAS venue after attempting to enter. At the Groyper Leadership Summit, Fuentes, Casey, and former InfoWars contributor Jake Lloyd spoke about the Groypers&#x27; strategy and ideology.</p></section>
+<section class="part"><p>In January 2020, Groyper and former leader of Kansas State University&#x27;s TPUSA chapter Jaden McNeil formed the KSU organization America First Students. The group, which shares a name with Fuentes&#x27;s America First podcast, was conceived at the Groyper Leadership Summit, and Groyper leaders have helped promote it. The America First Students organization, which says it formed &quot;in defense of Christian values, strong families, closed borders, and the American worker&quot;, is considered to promote the Groyper movement.</p></section>
+<section class="part"><p>In February 2020, Fuentes spoke at several events held as rival events to the Conservative Political Action Conference. One of these, hosted by the online publication National File, featured Fuentes, Alex Jones of InfoWars, and Proud Boys founder Gavin McInnes. Fuentes hosted the first annual America First Political Action Conference, which included such speakers as Patrick Casey, former Daily Caller author Scott Greer, and Malkin.</p></section>
+<section class="part"><h2>January 6 United States Capitol attack</h2></section>
+<section class="part"><p>Groypers were present at the January 6 United States Capitol attack and prominent among those who participated in the early waves of attack on the Capitol. Exact numbers are not known, but several were arrested. In February 2021, the Anti-Defamation League reported that it had identified ten Groypers or related white supremacists involved in the riots. Fuentes and Casey were on the Capitol steps and celebrated the temporary disruption of Congress, but have not been charged. Both were subpoenaed by the United States House Select Committee on the January 6 Attack in January 2022 for their role in planning the attack.</p></section>
+<section class="part"><h2>Groyper War 2</h2></section>
+<section class="part"><p>In August 2024, Fuentes began a &quot;digital war&quot; against Trump&#x27;s presidential campaign, which he dubbed &quot;Groyper War 2&quot;, referencing his followers&#x27; activities in 2019. In response to Trump&#x27;s poor polling, Fuentes began calling on his followers to &quot;bring the energy with memes, edits, replies, and trolls&quot; aimed at pressuring Trump&#x27;s campaign to adopt further-right positions on race and immigration, as well as urging Trump to fire his campaign advisors Chris LaCivita and Susie Wiles. In addition to directing his followers to make their demands trend on X and Truth Social, Fuentes threatened to &quot;escalate pressure in the real world&quot;, urging followers to withhold their votes and protest Trump rallies in battleground states. A senior researcher for the Institute for Strategic Dialogue speculated that Fuentes&#x27;s &quot;crude&quot; attempts at platform manipulation could be a blueprint for more sophisticated actors, such as hostile states, to engage in foreign election interference due to the lack of enforcement actions taken by X and Truth Social in response to Fuentes&#x27;s brief influence campaign.</p></section>
+<section class="part"><p>Shortly after initiating this effort, Fuentes took credit for Trump&#x27;s rehiring of Corey Lewandowski as a senior campaign advisor. An anonymous source cited by The Washington Post claimed that Fuentes was making it &quot;far more difficult for Trump&quot; to make changes to his campaign &quot;if it looks like he&#x27;s responding to the groypers&quot;.</p></section>
+<section class="part"><p>In September 2024, Fuentes said that he and his followers would begin a door-to-door campaign in Michigan, encouraging voters to pledge not to vote for Trump unless he aligned with the far-right on key issues. This never materialized. In a December 2025 interview, Fuentes said that in the campaign&#x27;s final months, they &quot;sort of abandoned&quot; the effort as Trump gained in the polls, reducing the leverage they had to potentially cost him the election.</p></section>
+<section class="part"><h2>Disavowals and challenges</h2></section>
+<section class="part"><p>The Groyper movement has mostly failed to gain political traction, often being disavowed by the politicians it has attempted to support. Congressman Paul Gosar, the keynote speaker at Fuentes&#x27;s AFPAC II in 2021, disavowed Fuentes and his followers the next day while addressing CPAC. At AFPAC III in 2022, several political figures Fuentes claimed were slated to speak, including Arizona gubernatorial nominee Kari Lake and former acting Director of the U.S. Immigration and Customs Enforcement Thomas Homan, did not attend and disavowed the event upon learning of Fuentes&#x27;s views. The conference&#x27;s keynote speaker, Congresswoman Marjorie Taylor Greene, later said she did not know who Fuentes was and, upon learning of his views, condemned him.</p></section>
+<section class="part"><p>One of the candidates Fuentes endorsed in the 2022 midterms who later disavowed his endorsement was Joe Kent, who ran in Washington&#x27;s 3rd congressional district. In response to Kent&#x27;s disavowal, Fuentes began organizing an online campaign against him, and although Kent ultimately won the Republican nomination, defeating incumbent Congresswoman Jaime Herrera Beutler, he narrowly lost to Marie Gluesenkamp Perez in the general election. A few Republicans supported Perez as a result of both the questioning of Kent&#x27;s past and the motives of right-wing voters and influencers such as Fuentes. Perez also gained mainstream Republican support by flipping on issues such as abortion.</p></section>
+<section class="part"><h2>Electoral involvement</h2></section>
+<section class="part"><p>Of the AFPAC III speakers who did not rescind their support for Fuentes, only two ran for major office: Lieutenant Governor of Idaho Janice McGeachin and Arizona State Senator Wendy Rogers. Rogers won a competitive primary that year and was reelected, but she was censured for her remarks at the conference calling for political violence. McGeachin, who ran for governor of Idaho that year, lost the primary to incumbent Governor Brad Little by a 20-point margin.</p></section>
+<section class="part"><p>Fuentes and the Groyper movement later supported Laura Loomer&#x27;s candidacy for Florida&#x27;s 11th congressional district in 2022. On the night of the primary, Fuentes attended Loomer&#x27;s election watch party, and they were filmed sharing a toast as results came in that seemed to suggest Loomer would defeat incumbent Congressman Daniel Webster; Loomer toasted &quot;to the hostile takeover of the Republican Party&quot;. When additional results came in confirming Loomer&#x27;s loss to Webster by 7 points, she claimed without evidence in a speech to her supporters that her loss was due to voter fraud.</p></section>
+<section class="part"><p>Fuentes endorsed James Fishback for governor of Florida in the 2026 election. Fishback appeared on the X space (audio calls) of user Greg The Groyper.</p></section>
+<section class="part"><h2>Kanye West campaign</h2></section>
+<section class="part"><p>In late 2022 and early 2023, the Groyper movement shifted away from its longtime position of supporting Trump and instead began promoting Kanye West&#x27;s presidential campaign. West brought Fuentes to a dinner at Mar-a-Lago with Trump, which generated significant controversy and raised Fuentes&#x27;s profile; Trump later disavowed Fuentes, saying he was not initially aware of Fuentes&#x27;s views. West&#x27;s campaign soon included Milo Yiannopoulos, Ali Alexander, and Rumble streamer Sneako. Many Groypers, including fellow streamers on Fuentes&#x27;s website Cozy.tv, began using their platforms to promote West&#x27;s antisemitic views. Two Cozy streamers, Dalton Clodfelter and Tyler Russell, began streaming themselves harassing students at college campuses with a table display reading &quot;Ye is Right—Change my Mind&quot;, a slogan that derived from a college tour by right-wing commentator Steven Crowder.</p></section>
+<section class="part"><p>Jewish student groups and allies frequently protested these events, playing music on loudspeakers and chanting to drown out the streamers&#x27; speeches. The planned college tour was canceled after less than a month when Clodfelter lost the funding for both the tour and the Rumble channel associated with it.</p></section>
+<section class="part"><p>On May 4, 2023, it was reported that West had fired Fuentes and Alexander, the latter of whom had become embroiled in a sexual harassment scandal involving young men and underage boys, and rehired Yiannopoulos, who had since split from Fuentes and was the first person to leak the allegations against Alexander, despite initially denying the rumors on an episode of InfoWars.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>الغروبون، أو جيش الغروب، هم مجموعة غير رسمية من أنصار ناشط اليمين المتطرف وناشر على الإنترنت نيك فوينتس. وقد سميت على اسم مجموعة مختلفة من بيب الضفدع، وهو ميم إنترنت. وتسمى أحياناً الأنثى المبتذلة بـ Groypettes.</p></section>
+<section class="part"><p>حاول المهبلون إدخال سياستهم في التيار الرئيسي للمحافظات في الولايات المتحدة بوسائل مختلفة، وشاركوا في هجوم 6 يناير/كانون الثاني في مبنى العاصمة للولايات المتحدة، فضلا عن الاحتجاجات التي أدت إلى ذلك. كما استهدفت جماعات محافظة أخرى وأفراداً آخرين يرون أن جداول أعمالهم تتعارض مع المعنى الحقيقي لـ &quot;America Ilor&quot;) وصفت حركة غروبر بأنها عنصرية، ناتية، فاشية، متحيزة ضد المرأة، كارهة للمثلية، معادية للتعصب، معاداة للتعصب للإسلام، ومحاولة لإعادة تسمية حركة الحق البديل(]] ]] ) كما أنها تسمى أيضاً حركة التسارع.</p></section>
+<section class="part"><p>ما كان يسمى لاحقاً &quot;حرب الغروب&quot; بدأت في خريف عام 2019، عندما أطلق فوينتس حملة إعلامية اجتماعية تستهدف جولة كلية &quot;حرب الثقافة&quot; في الولايات المتحدة الأمريكية، بقيادة تشارلي كيرك. غضبت الغروبون من إطلاق النار على حليف فونتس وغيره من النزاعات السياسية، وتسببت في تعطيل الأحداث الجامعية من خلال طرح أسئلة استفزازية حول الهجرة، إسرائيل، وحقوق المثليات والمثليين ومزدوجي الميل الجنسي ومغايري الهوية الجنسانية، في محاولة لتحدي الشخصيات المحافظة الرئيسية مثل كيرك، دونالد ترامب الابن، وبن شابيرو، الذين وصفوا &quot;Conserveative Inc&quot;. اكتسبت الحرب زخما بعد حدث جامعة كاليفورنيا في نوفمبر 2019 حيث كان ترام الابن. قصّر بواسطة مُتَعَلِّقِ مِنْ مُتَعَلِّقِ. توسعت حركة فوينتس من خلال تشكيل أمريكا طلاب أول في يناير 2020.</p></section>
+<section class="part"><p>في فبراير 2021 انشقت حركة المتشردين بين فوينتس وباتريك كيسي بسبب مخاوف من تسلل المخبرين الفيدراليين و التنصت في مؤتمر أمريكا الأمريكية الأول للعمل السياسي. انضم طالبو أمريكا الأوائل المؤسسون يادن ماكنيل إلى دعم فوينتس واتهموا كايسي بعدم الولاء، ولكن فيما بعد كسروا علاقاتهم مع فوينتس نفسه. (2) في أغسطس 2024، بدأت فوينتس &quot;الحرب الغروية 2&quot;، حملة رقمية ضغطت الحملة الرئاسية دونالد ترامب لاعتماد مواقفه، وذلك أساساً باستخدام الميمات كشكل من أشكال التصييد أو التهوية.</p></section>
+<section class="part"><h2>أصول ورمزية ميم مِيّم تُجْهَر</h2></section>
+<section class="part"><p>أتباع فوينتس، المعروف في البداية باسم &quot;Nickers&quot;،(]) بدأ يعرف باسم غروبرز بحلول عام 2019.(] ]) تم تسمية الأبراج بعد كرتون برمائي اسمه &quot;Groyper&quot;، وهو متغير من الإنترنت mime Pepe Frog. يُقال ان المُجَرَّد مختلف ما يقال انه تصوير لبيب ، شخصية متميزة عن بيبي ولكن من نفس النوع ، او من نفس النوع ، او من الضفدع.</p></section>
+<section class="part"><p>في عام 2018، لاحظت مجموعة من علماء الكمبيوتر الذين يدرسون خطاب الكراهية على تويتر صورة غروبر التي تستخدم بشكل متكرر في حسابات حسابية بين حسابات تم تحديدها على أنها &quot;مثيرة للكراهية&quot; في مجموعة بياناتهم. لاحظ الباحثون ان هذه النبذات غالبا ما تكون مجهولة المصدر وتُغرَّد جماعيا بشكل رئيسي عن السياسة والعرق والدين. كما وجدوا أن المستخدمين لم يكونوا &quot;ذئاباً وحيدة&quot; ويمكن التعرف عليهم على أنهم مجتمع محلي ذو شبكة مركزية عالية. وفي نفس السنة، أفادت منظمة رصد الجناح الأيمن أن شيفا أيادوري، وهو أمل من حزب ماساتشوستس في الكونغرس، قد أنشأ دبوساً لحملة انتخابية ينطوي على تغيير في صورة المصب، والذي وصفه RWW بأنه محاولة للمناشدة للناشطين اليمينيين المتطرفين في 4تشان وغاب وتويتر الذين اعتمدوا الميم.</p></section>
+<section class="part"><h2>مشاركة وسائط الإعلام</h2></section>
+<section class="part"><p>ونشطت هذه الشركات كثيراً على الإنترنت، لا سيما على تويتر، وشاركت في مضايقات مستهدفة. أفادت صحيفة فاينانشيال تايمز أن العديد من هذه الشركات تستخدم سيريات &quot;مخادعة ودينية&quot; على تويتر، تصف نفسها بعبارات تقلل من التطرف، مثل &quot;محافظة كريستيان&quot;.</p></section>
+<section class="part"><p>في أبريل 2020، ذكرت صحيفة Daily Dot أن فوينتس وغيرها من الغرور قد بدأت في الانتقال إلى تيك توك، حيث تدفقت مباشرة واستخدمت ميزة &quot;الضباب&quot; للرد على أنصار ترامب. واستهدفت الغروبون على وجه الخصوص فتاة مراهقة يسارية واحدة من أجل التحرش بها، أولا على موقع تيك توك ثم على منصات أخرى. [ ) حُظر دخول فوينتس وبعض حسابات الأدغال الأخرى من موقع تيك توك بعد فترة وجيزة من نشر مقال دوت اليومي.</p></section>
+<section class="part"><h2>العلاقة مع التيار الرئيسي للمتعددة</h2></section>
+<section class="part"><p>ويُقدِّم المُتَجَهِّرون أنفسهم كمدافعين عن &quot;القيم التقليدية&quot; والقومية الأمريكية والنزعة المحافظة المسيحية التي تشكلها الكاثوليكية. وبدلاً من الحفاظ على المؤسسات الموروثة أو ممارسة الحذر والإصلاح التدريجي، يدفع المغاربة قدماً بسياسة عنصرية تجذب كره الأجانب والاستياء.</p></section>
+<section class="part"><p>قال فوينتس: &quot;نحن الجناح اليميني للحزب الجمهوري&quot;. لقد لخص طموحاته السياسية بقوله: &quot;يجب أن نكون على اليمين، نسحب [الجمهورييييي الركل والصراخ إلى المستقبل. في عام 2022، دعا فوينتس إلى &quot;الانتفاضة البيضاء&quot; لإعادة دونالد ترامب إلى السلطة و&quot;لا تغادر أبدا&quot; وللولايات المتحدة. لكن بعد أقل من سنة من إعادة انتخاب ترامب قال فوينتيس &quot;لقد كانت ترامب 2.0 خيبة أمل حرفياً بكل الطرق ولكن لا أحد يريد أن يعترف بها&quot;(27).</p></section>
+<section class="part"><h2>القومية البيضاء، ومعاداة السامية، والمواقف الاجتماعية</h2></section>
+<section class="part"><p>ويُعترف على نطاق واسع بالمغرور كحركة وطنية بيضاء، معادية للسامية، ومخوفة من المثليين.</p></section>
+<section class="part"><p>قال فوينتيس أنه &quot;مُحبط&quot; من قبل &quot;يهود&quot; ولام المجتمع اليهودي على معاداة السامية، مدعياً أن الأمر المهم &quot;أن يُنتظر أن ينتقل من صفر إلى ستين&quot; و &quot;السبب هو هم&quot;. قال أن الأمور سوف تحصل على &quot;أكثر صبغة&quot; لمجتمعهم إذا لم يبدأوا في دعم &quot;الناس مثلنا&quot; وفقاً لرابطة مكافحة تشويه السمعة، فإن الغوريبرز يتهمون التيار الرئيسي للتحفظ والليبرالية بـ &quot;تدمير أمريكا البيضاء&quot;. يدعم المبتلون عموما القومية المسيحية ويعارضون النسوة، والعولمة، وحقوق المثليات والمثليين ومزدوجي الميل الجنسي ومغايري الهوية الجنسانية، ولكن يسمى المبتذلون &quot;متنوعون بشكل مفاجئ&quot;.</p></section>
+<section class="part"><p>وغالبا ما تركز أسئلة المغرورين على العلاقات بين الولايات المتحدة وإسرائيل، وسياسة الهجرة، والعمل الإيجابي، ومحافظي GTPSQ( ]) وهم يستخدمون بانتظام صافرات الكلاب المعادية للسامية، بما في ذلك الأسئلة المتعلقة بحادثة الولايات المتحدة من أجل الحرية والإشارات إلى نظرية المؤامرة &quot;الإسرائيليون المرقصون&quot; التي تزعم تورط إسرائيل في هجمات 11 أيلول/سبتمبر ).</p></section>
+<section class="part"><p>بعد اغتيال تشارلي كيرك في عام 2025، قامت نظريات مختلفة من المؤامرة على الإنترنت بربط المعجبين بالاغتيال. أدان فوينتس فوراً إطلاق النار وطلب من مؤيديه عدم &quot;حمل السلاح&quot;، قائلاً إن الوضع &quot;مثل كابوس&quot;.]</p></section>
+<section class="part"><h2>)</h2></section>
+<section class="part"><p>في سبتمبر ٢٠١٩ ، آشلي سانت. تم تصوير كلير، &quot;السفير&quot; لمجموعة الطلاب المحافظة مجموعة Turning Point USA، في حدث حضر العديد من الشخصيات التي يزعم أنها قومية بيضاء و يمينية، بما في ذلك فوينتس، وجاكوب وول، وأنثيمي غيونت، المعروفة باسم &quot;باكد ألاسكا&quot;. وبعد ان لفتت منظمة رصد الجناح اليميني انتباهها الى الصور ، أصدرت پوسا بيانا بأنها قطعت صلاتها بسانت. &quot;القومية البيضاء المدانة باعتبارها &quot;القومية البيضاء &quot;البارقة وغير الأمريكية&quot;</p></section>
+<section class="part"><p>في مؤتمر الساسة 2019، حاول فوينتيس لحضور عدة أحداث نقطة تحول تظهر تشارلي كيرك، بما في ذلك الانتظار في الصف لأخذ الصور مع كيرك ومحاولة حضور مناقشة كيرك مع كايل كولينسكي. وقد منعه الأمن مرارا وتكرارا من الاقتراب من كيرك، واتهم فوينتيس كيرك بقمعه لتجنب المواجهة، حيث أن فوينتس قد انتقد مواقف كيرك، التي قال إنها ضعيفة جدا.</p></section>
+<section class="part"><p>في خريف عام 2019، أطلق كيرك جولة كلاسيكية مع TPUSA بعنوان &quot;حرب الثقافة&quot;، مع عرض نفسه وضيوف مثل راند بول، دونالد ترامب الابن، كيمبرلي غيلفويل، لارا ترامب، ودان كرينشو في الانتقام من سانت. بدأ فوينتيس بتنظيم حملة إعلامية اجتماعية تطلب من أتباعه الذهاب إلى أحداث كيرك وطرح أسئلة استفزازية ومثيرة للجدل حول مواقفه من الهجرة، إسرائيل، وحقوق المثليات والمثليين ومزدوجي الميل الجنسي ومغايري الهوية الجنسانية في كشف كيرك باعتباره &quot;محافظاً مزيفاً&quot;.</p></section>
+<section class="part"><p>في مناسبة حول حرب الثقافة استضافتها جامعة ولاية أوهايو في 29 أكتوبر، طرح المعجبون 11 سؤال من أصل 14 سؤالا. تضمنت هذه الأسئلة &quot;هل يمكنك إثبات أن مثلنا الأوروبية البيضاء سوف تستمر إذا لم تعد البلاد مكونة من المنحدرين الأوروبيين البيض؟&quot; سألوا شريك كيرك في استضافة روب سميث، وهو شاذ، أسود محارب حرب العراق، &quot;كيف يمكن للجنس الشرجي أن يساعدنا على الفوز بحرب الثقافة؟&quot; أصبحت حملة وسائل الإعلام الاجتماعية التي يقوم بها فونتس ضد كيرك تعرف باسم &quot;الحروب المروية&quot;(]] 14] كيرك، سميث، وآخرون في TPUSA، بما في ذلك بيني جونسون، بدأت تدعو المستجوبين البيض المتعصبين والمعاديين(40).</p></section>
+<section class="part"><p>كتبت (ميشيل مالكين) تعليقاً محافظاً مقالاً عن &quot;العظمة الأمريكية&quot; التي تهاجم سياسات الهجرة لـ(كيرك)، خاصةً موقفه من المهاجرين الذين يتخرجون من الولايات المتحدة. بعد الدفاع عن فوينتس وأتباعه، طُرد مالكين كمتحدث عن مؤسسة يونغ أمريكا، وهي منظمة منافسة إلى نقطة التحول التي استهدفت أحداثها أيضاً المغاربة( 43]) مالكن في وقت لاحق وصفت نفسها بشخصية الأم وزعيمة غروبرز ).</p></section>
+<section class="part"><h2>حادثة USCCCC</h2></section>
+<section class="part"><p>حدث آخر في نقطة التحول الولايات المتحدة الأمريكية كان المزمورين المستهدف حدثا ترويجيا لكتاب دونالد ترامب الابن، الذي كان مُحرَجا، والذي يُظهر ترامب، كيرك، وغيلفويل في جامعة كاليفورنيا، لوس أنجلوس في نوفمبر 2019. وتوقعاً لمزيد من الأسئلة من أتباع فوينتس، أُعلن أن الجزء الخاص بالسؤال والألف من الحدث قد أُلغي، مما أدى إلى المُضجج والقلق من الجمهور الذي يؤيد الترام في الغالب.</p></section>
+<section class="part"><p>الحرب الغارقة كسبت اهتماماً إعلامياً واسع النطاق بعد حادثة جامعة كاليفورنيا مع ترامب الإبن وعلق شادويك مور من شركة سبكتيتور في الولايات المتحدة الأمريكية بأن المحنة كشفت عن انقسامات عميقة داخل الحق الأمريكي بين الناخبين الشباب، وخاصة الجيل Z. زعم مور أن هذا التقسيم كان راجعاً إلى نظرة المغاربة إلى كيرك وآخرين في الحركة المحافظة الرئيسية على أنهم &quot;يضربون العصا ويعينون أنفسهم الأوصياء على غنائم 2016&quot;، على الرغم من الاعتقاد بأن فوينتس ومعتقدات أتباعه تتعارض مع جدول أعمال ترامب &quot;مصنع أمريكا العظمى مرة أخرى&quot;. وادعى كاتب آخر للمنظر، بن سيكسسميث، أن رغبة نقطة التحول في الرد على الأسئلة الخلافية واستخدام الإهانات لصرف نقادها كشفت النفاق للمنظمة بعد أن &quot;تبهجوا أنفسهم كرجال النقاش&quot;.</p></section>
+<section class="part"><h2>استهداف توجهات التيار الرئيسي للمحافظات</h2></section>
+<section class="part"><p>واتسع نطاق أهداف مضاربي المصارعة بسرعة إلى ما وراء كيرك وتي بي اسا ليشمل فئات محافظة رئيسية أخرى، وهي مجموعات يطلق عليها أحيانا جماعيا اسم &quot;المحافظين على الذات&quot;، بما في ذلك مؤسسة يونغ أمريكا وفرعها التعليمي للاتصال بين الشباب الأمريكيين من أجل الحرية، الذي شمل متكلمين مثل بن شابيرو ومات والش من صحيفة ديلي واير وجونا غولدبرغ من الإرسالية في كانون الأول/ديسمبر 2019، وفي خارج مكان حيث كان يجري تنظيم حدث في جامعة جنوب أفريقيا، عبر فوينتس ممرات مع شابيرو، الذي كان في طريقه إلى الحدث مع زوجته وأطفاله. وواجهه فوينتس بشأن تعليقاته السابقة في مجال الكلام العام. (53) واجه فوينتس إدانة واسعة النطاق من السياسيين ومختلف المستضعفين - بما في ذلك نيكي هايلي، ومغان ماكين، وسيباستيان غوركا، وميجين كيلي، ومايكل أفيناتي - لمواجهتهم شابيرو أثناء وجوده مع أسرته.</p></section>
+<section class="part"><p>وألقى شابيرو خطابا في جامعة ستانفورد، تناول فيه زيادة الاهتمام بالجانب الأقصى بسبب استجواب كيرك العدواني، حيث هاجم فوينتيس (دون تسميته) وأتباعه بوصفهم أساسا نسخة من ألت - رايت ).</p></section>
+<section class="part"><h2>مؤتمر القيادة</h2></section>
+<section class="part"><p>في ديسمبر 2019، عقد فوينتيس مؤتمر قمة القيادة لـ &quot;المتوحشين&quot; في فلوريدا. وحضرت مجموعة صغيرة شخصياً، وانضم آخرون عن طريق برنامج البث الحي. وقد عقد الحدث في نفس الوقت وفي نفس المدينة التي عقد فيها مؤتمر قمة العمل الطلابي في ت.ب.س.س.س.س؛ وتجادل المغاربون مع المشاركين في الجمعية خارج مكان انعقادهم، وأخرج فوينتس وباتريك كيسي وبعض المغارب من مكان انعقاد الجمعية بعد محاولتهم الدخول. في قمة القيادة المُتَجَرِّية، تحدث فوينتيس، كيسي، والمساهم السابق في إنفووارس جيك لويد عن استراتيجية وإيديولوجية المُتَجَهِّرين.</p></section>
+<section class="part"><p>في يناير 2020، قام جروبر والزعيم السابق لTPUSA جامعة ولاية كانساس الفصل جادين مكنيل تشكيل منظمة KSU أمريكا الطلاب الأول. المجموعة التي تشارك اسما مع برنامج أمريكا الأمريكية الأول للبث، تم تشكيلها في قمة القيادة لغروبر، وساعد قادة غروبر على الترويج له. منظمة أمريكا للطلبة الأوائل، التي تقول إنها شكلت &quot;دفاعاً عن القيم المسيحية، عائلات قوية، حدود مغلقة، والعامل الأمريكي&quot;، تعتبر من أجل تعزيز حركة غروبر.</p></section>
+<section class="part"><p>وفي شباط/فبراير 2020، تحدث فوينتس في عدة مناسبات عقدت كأحداث متنافسة مع مؤتمر العمل السياسي المحافظ. وقد استضاف أحد هذه المنظمات، الذي استضافه المنشور الإلكتروني Fuentes Feents وأليكس جونز من InfoWars و Preud Poins Finance Gaffen Mcinnes.( 59]) واستضافت شركة Fuents المؤتمر السنوي الأول لأمريكا الأمريكية للعمل السياسي الأول، الذي ضم متحدثين مثل باتريك كيسي، وكاتب صحيفة ديلي كالر السابق سكوت غرير، ومالكن.</p></section>
+<section class="part"><h2>هجوم على ستراسال الولايات المتحدة الأمريكية</h2></section>
+<section class="part"><p>وكان المُتَبَرِّعون حاضرين في هجوم مبنى العاصمة الأمريكي في 6 كانون الثاني/يناير، وكان من أبرز المشاركين في الموجات المبكرة للهجوم على الكابيتول. وفي شباط/فبراير 2021، أفادت رابطة مكافحة التشهير بأنها حددت هوية عشرة أشخاص من ذوي الأصول أو من ذوي الصلة من ذوي الأصول البيضاء من ذوي الصلة المشاركين في أعمال الشغب. وكان كل من فوينتس وكايسي على وشك أن يخطوا خطوات في مبنى الكونغرس ويحتفلون بالتعطل المؤقت للكونغرس، ولكن لم توجه إليهما أي تهمة.</p></section>
+<section class="part"><h2>الحرب ٢</h2></section>
+<section class="part"><p>في أغسطس 2024، بدأت فوينتس &quot;حرب رقمية&quot; ضد الحملة الرئاسية لبابوم، التي أطلق عليها اسم &quot;حرب الغرور 2&quot;، والتي تشير إلى أنشطة أتباعه في 2019. واستجابة لاقتراع ضعيف في ترام، بدأ فونتس يدعو أتباعه إلى &quot;الضغط على الطاقة بالميمات والتحرير والردود والقرصان&quot; بهدف الضغط على حملة ترامب لاعتماد مواقف اليمينية الأخرى بشأن العرق والهجرة، وكذلك حث ترام على طرد مستشاري حملته الانتخابية كريس لاسيفيتا وسوزي ويلسون. وبالإضافة إلى توجيه أتباعه إلى جعل مطالبهم تتجه نحو X والحقيقة الاجتماعية، هدد فونتس &quot;بضغط تصاعدي في العالم الحقيقي&quot; وحث أتباعه على الامتناع عن التصويت والمسيرات الاحتجاجية في ساحات القتال. واصبح الباحث الأقدم في معهد الحوار الاستراتيجي، بالإضافة إلى توجيهه إلى أتباعه لجعل مطالبهم في X وTreatuchle في X وTreaty Social، يهدد &quot;الفونتاء بالضغط المتصاعد في العالم الحقيقي&quot;، وحثهم على الامتناع عن التصويت والاعتراض على المسيرات في الولايات المتحاربة. وباحث كبير في معهد الحوار الاستراتيجي افترض أن محاولات &quot;الفون&quot; في التلاعب في المنصة في التحايل يمكن أن تكون مخططاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًا لتلاعب بالمنافذ من أجل التلاعب بالمنان&quot; يمكن أن تكون مخططًا للعناصر أكثر تطوراًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًاًا لفاعًاًاًاًا أكثر&quot; كمثل، مثل الدول، مثل الدول الأكثر تطوراًا، مثل الدول، مثل الدول المعاديةًا، مثل الدول، كدول، مثل الدول، قد تكونًا، أو &quot;الالالالالالالالالالال</p></section>
+<section class="part"><p>بعد وقت قصير من بدء هذا الجهد، فوينتيس اعتز لإعادة ترامب تعيين كوري ليواندوسكي كمستشار كبير للحملة الانتخابية. وزعم مصدر مجهول استشهدت به صحيفة واشنطن بوست أن فوينتس كان يجعل من &quot;الأكثر صعوبة لترامب&quot; أن يقوم بتغييرات في حملته الانتخابية &quot;إذا بدا أنه يستجيب للغوانيين&quot;.</p></section>
+<section class="part"><p>في سبتمبر 2024، قال فوينتيس أنه وأتباعه سوف يبدأون حملة من الباب إلى الباب في ميشيغان، تشجيعاً للناخبين على التعهد بعدم التصويت لترامب ما لم ينضم إلى اليمين المتطرف في القضايا الرئيسية. هذا لم يحدث أبداً في مقابلة في ديسمبر 2025، قال فوينتيس أن في الأشهر الأخيرة من الحملة، &quot;تعدد التخلي عن&quot; الجهد مع ترامب كسب في الاقتراع،</p></section>
+<section class="part"><h2>سادساً ومواجهة التحديات</h2></section>
+<section class="part"><p>وقد فشلت حركة براغيبر في معظمها في كسب الجذب السياسي، وكثيرا ما ينبذها الساسة الذين حاولت دعمها. وبول غوسار، المتكلم الرئيسي في الرابطة الثانية لرابطة فونتس في عام 2021، نفى فوينتس وأتباعه في اليوم التالي أثناء مخاطبته للجنة التحالف من أجل السلام في كمبوديا. وفي الرابطة الثالثة لرابطة رابطات الموظفين المدنيين الدوليين في عام 2022، زعمت عدة شخصيات سياسية من فوينتس أنها من المقرر أن تتكلم، بما في ذلك مرشحة ولاية أريزونا كاري ليك والمديرة بالنيابة السابقة للولايات المتحدة. ولم يحضر المؤتمر أو يتخل عنه بعد أن علم بآراء فوينتس(/86]).</p></section>
+<section class="part"><p>وكان أحد المرشحين فونتيس الذي أيده في منتصف المدة 2022، والذي رفض فيما بعد تأييده هو جو كينت، الذي رشح في مقاطعة الكونغرس الثالثة في واشنطن. واستجابة لإنكار كنت، بدأ فوينتيس تنظيم حملة على الإنترنت ضده، ورغم أن كينت فاز في نهاية المطاف في الترشيح الجمهوري، وهزم عضوة الكونغرس الحالية خايمي هيريرا بيتلر، وخسر في ضيق أمام ماري غلوزينكامب بيريز في الانتخابات العامة. وأيد عدد قليل من الجمهوريين بيريز نتيجة لكل من استجواب ماضي كنت ودوافع الناخبين والمؤثرين اليمينيين مثل فوينتيس. وكسب بيريز أيضاً دعماً جمهورياً رئيسياً من خلال قلبه على مسائل مثل الإجهاض.</p></section>
+<section class="part"><h2>)</h2></section>
+<section class="part"><p>ومن بين المتحدثين في الرابطة الثالثة الذين لم يلغوا دعمهم لفوينتس، رشح اثنان فقط لمنصب رئيسي: نائب حاكم إيداهو جانيس ماكغيشين، وسيناتور ولاية أريزونا ويندي روجرز. فاز روجرز في مسابقة في تلك السنة وأعيد انتخابه، ولكنها لقيت لوحاً بسبب ملاحظاتها في المؤتمر الذي دعا إلى العنف السياسي. ماغيشين، الذي ترشح لمنصب حاكم إيداهو في ذلك العام، فقد في المقدمة إلى الحاكم الحالي براد ليتل بفارق 20 نقطة.</p></section>
+<section class="part"><p>وفي ليلة الانتخابات، حضر فوينتس حزب مراقبة الانتخابات التابع للومر، وصوروا وهم يتشاركون نخباً مع النتائج التي جاءت في ذلك حيث بدا أن النتائج توحي بأن لومير سيهزم عضو الكونغرس الحالي دانيال ويبستر؛ ولقّد لومر نخب &quot;إلى الاستيلاء العدائي للحزب الجمهوري&quot;. وعندما جاءت نتائج إضافية لتأكيد خسارة لومير لويستر بمقدار 7 نقاط، ادعت دون دليل في خطاب إلى أنصارها أن خسارتها كانت بسبب تزوير الناخبين(96).</p></section>
+<section class="part"><p>أيد فوينتيس جيمس فيشباك لمنصب حاكم فلوريدا في انتخابات 2026. ظهر في الفضاء X (مكالمات) للمستخدم غريغ المغرّر.</p></section>
+<section class="part"><h2>حملة الكانية الغربية</h2></section>
+<section class="part"><p>في أواخر عام 2022 وأوائل عام 2023، تحولت حركة المزروع بعيدا عن موقعها الطويل الأمد لدعم ترامب وبدلا من ذلك بدأت تعزيز الحملة الرئاسية كاني ويست. جلب فوينتس إلى عشاء في مار لاغو مع ترامب، الذي أثار جدلا كبيرا ورفع من ملف فوينتس؛ ثم رفض في وقت لاحق فوينتس، قائلاً إنه لم يكن على علم في البداية بآراء فوينتس. وشملت حملة الغرب قريباً ما يلي: ميلو يياننوبولوس،( علي ألكسندر، ورامبل دايلر سيناكو.]) بدأ العديد من المبتذلين، بما في ذلك الزميلات المتدفقات على موقع فوينتس على الإنترنت كوزي.تيف، باستخدام منصاتهم للترويج لوجهات نظر الغرب المعادية للسامية.) بدأت اثنتان من مجاري الكوزيور، دالتون كلودفيلتر وتايلر راسل، في التلوين أنفسهم متحرشين بالتلاميذ في حرم الكليات بعرض طاولة تقول: &quot;Ye هو الحق - اغمضوا ذهني&quot; ، وهو شعار مستمد من جولة جامعية بواسطة المعلّق اليميني الملتف.]</p></section>
+<section class="part"><p>كثيراً ما احتجت مجموعات الطلاب والحلفاء اليهود على هذه الأحداث، حيث كانوا يعزفون الموسيقى على مكبرات الصوت ويهتفون لحذف خطب الملوّنات. تم إلغاء الجولة الجامعية المخططة بعد أقل من شهر عندما خسر كلودفلتر التمويل لكل من الجولة وقناة Rmplle المرتبطة بها.</p></section>
+<section class="part"><p>وفي 4 أيار/مايو 2023، أفيد بأن ويست طرد فوينتيس وألكسندر، اللذين أصبحا متورطين في فضيحة تحرش جنسي شارك فيها شباب وصبيان دون السن القانونية، وأعاد توظيف ييانونوبولوس، الذي انشق منذ ذلك الحين عن فوينتيس وكان أول شخص يسرب الادعاءات ضد ألكسندر، رغم إنكاره في البداية الشائعات عن حلقة من مسلسل InfoWaers(109).</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="suicide-of-kurt-cobain">Suicide of Kurt Cobain</a></div></div></div>
+
+<div class="rate" data-k="groypers" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Groypers" target="_blank" rel="noopener">Wikipedia &mdash; Groypers</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Groypers" target="_blank" rel="noopener">ويكيبيديا &mdash; Groypers</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

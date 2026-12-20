@@ -1,0 +1,283 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Hodag" data-title-ar="Hodag"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hodag &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/hodag"><meta property="og:url" content="https://strange-history.pages.dev/hodag"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Hodag"><meta property="og:description" content="Mystery Incorporated episode &quot;The Hodag of Horror&quot; with its vocal effects provided by Dee Bradley Baker.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/4/4a/A_hodag_surrounded_by_a_group_of_armed_men.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Folklore" data-ar="الفولكلور">Folklore</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/A_hodag_surrounded_by_a_group_of_armed_men.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Folklore" data-ar="الفولكلور">Folklore</div><h1 data-en="Hodag" data-ar="Hodag">Hodag</h1>
+<p class="hook" data-en="In American folklore, the hodag is a fearsome critter resembling a large bull-horned carnivore with a row of thick curved spines down its back." data-ar="">In American folklore, the hodag is a fearsome critter resembling a large bull-horned carnivore with a row of thick curved spines down its back.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>4 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>939 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/E._S._Shepard%27s_residence_in_Rhinelander%2C_Wisconsin.png/250px-E._S._Shepard%27s_residence_in_Rhinelander%2C_Wisconsin.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>E. S. Shepard&#x27;s residence in Rhinelander, Wisconsin, the den is to the right where he kept the Hodag - The Wide World Magazine, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:E._S._Shepard%27s_residence_in_Rhinelander%2C_Wisconsin.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/06/The_Hodag.png/250px-The_Hodag.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Hodag - The Wide World Magazine, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:The_Hodag.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>In American folklore, the hodag is a fearsome critter resembling a large bull-horned carnivore with a row of thick curved spines down its back. The hodag was said to be born from the ashes of cremated oxen, as the incarnation of the accumulation of abuse the animals had suffered at the hands of their masters. The history of the hodag is strongly tied to Rhinelander, Wisconsin, where it was claimed to have been discovered. The hodag has figured prominently in early Paul Bunyan stories.</p></section>
+<section class="part"><h2>Origins</h2></section>
+<section class="part"><p>In 1893, newspapers reported the discovery of a hodag in Rhinelander, Wisconsin. The articles claimed the hodag had &quot;the head of a frog, the grinning face of a giant elephant, thick short legs set off by huge claws, the back of a dinosaur, and a long tail with spears at the end&quot;. The reports were instigated by well-known Wisconsin land surveyor, timber cruiser and prankster Eugene Shepard, who rounded up a group of local people to capture the animal. The group reported that they needed to use dynamite to kill the beast.</p></section>
+<section class="part"><p>A photograph of the charred remains of the beast was released to the media. It was &quot;the fiercest, strangest, most frightening monster ever to set razor sharp claws on the earth. It became extinct after its main food source, all white bulldogs, became scarce in the area.&quot;</p></section>
+<section class="part"><p>Luke Sylvester Kerney, co-creator of the monster, created additional mythos surrounding it and Shepard as published in his book The Hodag: And Other Tales of the Logging Camps. According to him, a Hodag can be born when an Ox is verbally abused by its handlers and when it dies its body is not burnt for seven years, and is black in colour. The same book says Shepard determined the Hodag was a missing link between the Icthyosaurus and the Mylodon, and after visiting the tomb of King Tut in Egypt, determined it was originally called the Selblatkey.</p></section>
+<section class="part"><h2>Varients</h2></section>
+<section class="part"><p>The Sidehill Dodge Hodag, also known as the Cyascutus, is a monster also created by Eugene Shepherd, that was a kind of Hodag. It originally dwelt in the hills and bluffs of Southwestern Wisconsin. It is said to have evolved to have longer legs on one side than the other, so that it can more easily walk across the hills, with the shorter legs on the uphill side.</p></section>
+<section class="part"><p>The Pink Cave Hodag originates in lore created by the Wisconsin Speleological Society for its Hodag Hunt, Picnic and Festival at Cherney Maribel Caves Park. It has multiple legs.</p></section>
+<section class="part"><h2>Hoax</h2></section>
+<section class="part"><p>Shepard claimed to have captured another hodag in 1896, and this one was captured alive. According to Shepard&#x27;s reports, he and several bear wrestlers placed chloroform on the end of a long pole, which they worked into the cave of the creature where it was overcome.</p></section>
+<section class="part"><p>He displayed this hodag at the first Oneida County fair. Thousands of people came to see the hodag at the fair or at Shepard&#x27;s display in a shanty at his house. Having connected wires to it, Shepard would occasionally move the creature, which would typically send the already-skittish viewers fleeing the display.</p></section>
+<section class="part"><p>As newspapers locally, statewide, and then nationally began picking up the story of the Hodag, a small group of scientists from the Smithsonian Institution in Washington, D.C., announced they would be traveling to Rhinelander to inspect the apparent discovery. Shepard was then forced to admit that the hodag was a hoax.</p></section>
+<section class="part"><h2>Legacy</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Hodag_002.jpg/250px-Hodag_002.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The hodag statue in front of the Rhinelander chamber of commerce. - Gourami Watcher, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Hodag_002.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The hodag became the official symbol of Rhinelander, Wisconsin. It is the mascot of Rhinelander High School, and lends its name to numerous Rhinelander area businesses and organizations, including the annual music festival, Hodag Country Festival. The city of Rhinelander&#x27;s web site calls Rhinelander &quot;The Home of the Hodag&quot;. A fiberglass sculpture of a hodag, created by Tracy Goberville, a local artist, resides on the grounds of the Rhinelander Area Chamber of Commerce where it draws thousands of visitors each year. Rhinelander Ice Arena houses two hodags, one a full body creature just inside the entrance, and the other one an oversized head that blows smoke and has red eyes that light up, located in the corner just off the ice and which was created by the same artist who designed and built the Chamber Hodag.</p></section>
+<section class="part"><h2>Hoodoo Ski Area, Oregon</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Hoodoo-Ski-Area-Central-Oregon-Resort-Mascot-Harold-The-Hodag.jpg/250px-Hoodoo-Ski-Area-Central-Oregon-Resort-Mascot-Harold-The-Hodag.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Photo taken of the mascot at the Hoodoo Ski Resort. - SkiHoodoo, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Hoodoo-Ski-Area-Central-Oregon-Resort-Mascot-Harold-The-Hodag.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The official mascot of Oregon’s Hoodoo Ski Area is Harold the Hodag. The ski area celebrates Harold’s birthday where Harold can be seen in person as well as skiing the slopes of the ski area. In addition, a large chainsaw carving of Harold by artist Bruce Thor exists in the main lodge, and a caricature of Harold appears on stickers, signage, and marketing materials.</p></section>
+<section class="part"><p>According to the ski area’s website both Harold and current Hoodoo owner Chuck Shepard, a descendant of Hodag discoverer Eugene Shepard, originate from Wisconsin. Although they both reportedly left Wisconsin in the 1970s, it wasn’t until 1999 when Chuck, a real estate investor, found Harold living in the deep snow of the Cascade Mountains.</p></section>
+<section class="part"><h2>As a gift to John F. Kennedy</h2></section>
+<section class="part"><p>A miniature Hodag was gifted to then Senator Kennedy during a campaign visit to Rhinelander. Kennedy stated in a letter to Henry Berquist that he found it to be a provocative conversation piece.</p></section>
+<section class="part"><h2>In popular culture</h2></section>
+<section class="part"><p>The Hodag appears as a villain in the Scooby-Doo! Mystery Incorporated episode &quot;The Hodag of Horror&quot; with its vocal effects provided by Dee Bradley Baker. It was the disguise of Roberto the Chimpanzee who was owned by Ned Fussbuster (voiced by Charles Shaughnessy). They used the Hodag as part of a plot to target a 500 year old cheese.</p></section>
+<section class="part"><p>The Hodag is also a mythical beast in the Harry Potter universe, described in the 2017 expanded edition of Fantastic Beasts and Where to Find Them.[irrelevant citation]</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/E._S._Shepard%27s_residence_in_Rhinelander%2C_Wisconsin.png/250px-E._S._Shepard%27s_residence_in_Rhinelander%2C_Wisconsin.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>E. S. Shepard&#x27;s residence in Rhinelander, Wisconsin, the den is to the right where he kept the Hodag - The Wide World Magazine, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:E._S._Shepard%27s_residence_in_Rhinelander%2C_Wisconsin.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/06/The_Hodag.png/250px-The_Hodag.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Hodag - The Wide World Magazine, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:The_Hodag.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>في الفولكلور الأمريكي، الهودج هو مخلوق مخيف يشبه آكلة اللحوم الكبيرة ذات القرون الثور مع صف من الأشواك المنحنية السميكة أسفل ظهرها. قيل أن الهودج ولد من رماد الثيران المحترقة، كتجسيد لتراكم الإساءات التي عانت منها الحيوانات على أيدي أسيادها. يرتبط تاريخ الهودج ارتباطًا وثيقًا بمدينة راينلاندر بولاية ويسكونسن، حيث يُزعم أنه تم اكتشافه. لقد برز الهودج بشكل بارز في قصص بول بنيان المبكرة.</p></section>
+<section class="part"><h2>أصول</h2></section>
+<section class="part"><p>في عام 1893، ذكرت الصحف اكتشاف هودج في راينلاندر بولاية ويسكونسن. وزعمت المقالات أن الهودج كان لديه "رأس ضفدع، ووجه مبتسم لفيل عملاق، وأرجل قصيرة سميكة تنطلق بمخالب ضخمة، وظهر ديناصور، وذيل طويل مع رماح في نهايته". تم التحريض على هذه التقارير من قبل مساح الأراضي الشهير في ولاية ويسكونسن، وطراد الأخشاب والمخادع يوجين شيبرد، الذي قام بتجميع مجموعة من السكان المحليين للقبض على الحيوان. ذكرت المجموعة أنهم بحاجة لاستخدام الديناميت لقتل الوحش.</p></section>
+<section class="part"><p>وتم نشر صورة لبقايا الوحش المتفحمة لوسائل الإعلام. لقد كان "الوحش الأشرس والأغرب والأكثر رعبًا على الإطلاق الذي وضع مخالب حادة على الأرض. وقد انقرض بعد أن أصبح مصدر غذائه الرئيسي، وهو كلاب البلدغ البيضاء، نادرًا في المنطقة."</p></section>
+<section class="part"><p>قام لوك سيلفستر كيرني، أحد مؤسسي الوحش، بإنشاء أساطير إضافية تحيط به وشيبرد كما هو منشور في كتابه The Hodag: And Other Tales of the Logging Camps. ووفقا له، يمكن أن يولد الهودج عندما يتعرض الثور للإساءة اللفظية من قبل أصحابه وعندما يموت لا يحترق جسده لمدة سبع سنوات، ويكون لونه أسود. ويقول الكتاب نفسه إن شيبرد قرر أن الهودج كان الحلقة المفقودة بين الإكثيوصور والميلودون، وبعد زيارة قبر الملك توت في مصر، قرر أنه كان يسمى في الأصل سيبلاتكي.</p></section>
+<section class="part"><h2>المتغيرات</h2></section>
+<section class="part"><p>إن Sidehill Dodge Hodag، المعروف أيضًا باسم Cyascutus، هو وحش تم إنشاؤه أيضًا بواسطة Eugene Shepherd، وكان ذلك نوعًا من Hodag. كانت تسكن في الأصل في التلال والمنحدرات في جنوب غرب ولاية ويسكونسن. يقال أنه تطور ليصبح لديه أرجل أطول على جانب واحد من الجانب الآخر، بحيث يمكنه المشي بسهولة عبر التلال، مع وجود أرجل أقصر على الجانب الصاعد.</p></section>
+<section class="part"><p>يعود أصل The Pink Cave Hodag إلى التقاليد التي أنشأتها جمعية ويسكونسن لعلم الكهوف من أجل Hodag Hunt والنزهة والمهرجان في متنزه Cherney Maribel Caves Park. لديها أرجل متعددة.</p></section>
+<section class="part"><h2>خدعة</h2></section>
+<section class="part"><p>ادعى شيبرد أنه استولى على هودج آخر في عام 1896، وتم القبض على هذا حيًا. وفقًا لتقارير شيبرد، قام هو والعديد من مصارعي الدببة بوضع الكلوروفورم على نهاية عمود طويل، وعملوا عليه في كهف المخلوق حيث تم التغلب عليه.</p></section>
+<section class="part"><p>لقد عرض هذا الهودج في معرض مقاطعة أونيدا الأول. جاء الآلاف من الناس لرؤية الهودج في المعرض أو في عرض شيبرد في كوخ بمنزله. بعد توصيل الأسلاك به، كان شيبرد يحرك المخلوق أحيانًا، مما يؤدي عادةً إلى فرار المشاهدين المتوترين بالفعل من الشاشة.</p></section>
+<section class="part"><p>عندما بدأت الصحف المحلية وعلى مستوى الولاية ثم على المستوى الوطني في نشر قصة Hodag، أعلنت مجموعة صغيرة من العلماء من معهد سميثسونيان في واشنطن العاصمة، أنهم سيسافرون إلى راينلاندر لتفقد الاكتشاف الواضح. ثم أُجبر شيبرد على الاعتراف بأن الهودج كان مجرد خدعة.</p></section>
+<section class="part"><h2>إرث</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Hodag_002.jpg/250px-Hodag_002.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The hodag statue in front of the Rhinelander chamber of commerce. - Gourami Watcher, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Hodag_002.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>أصبح الهودج الرمز الرسمي لراينلاندر بولاية ويسكونسن. إنها التميمة لمدرسة راينلاندر الثانوية، وأطلقت اسمها على العديد من الشركات والمنظمات في منطقة راينلاندر، بما في ذلك مهرجان الموسيقى السنوي، مهرجان هودج الريفي. يطلق الموقع الإلكتروني لمدينة راينلاندر على راينلاندر اسم "موطن الهودج". يوجد تمثال من الألياف الزجاجية للهوداغ، صممه الفنان المحلي تريسي جوبرفيل، على أرض غرفة التجارة بمنطقة راينلاندر حيث يجذب آلاف الزوار كل عام. تضم ساحة راينلاندر الجليدية اثنين من الهودج، أحدهما مخلوق كامل الجسم داخل المدخل مباشرةً، والآخر رأس كبير الحجم ينفث دخانًا وله عيون حمراء تضيء، ويقع في الزاوية قبالة الجليد مباشرةً والذي تم إنشاؤه بواسطة نفس الفنان الذي صمم وبنى غرفة هودج.</p></section>
+<section class="part"><h2>منطقة هودو للتزلج في أوريغون</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Hoodoo-Ski-Area-Central-Oregon-Resort-Mascot-Harold-The-Hodag.jpg/250px-Hoodoo-Ski-Area-Central-Oregon-Resort-Mascot-Harold-The-Hodag.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Photo taken of the mascot at the Hoodoo Ski Resort. - SkiHoodoo, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Hoodoo-Ski-Area-Central-Oregon-Resort-Mascot-Harold-The-Hodag.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>التميمة الرسمية لمنطقة هودو للتزلج في ولاية أوريغون هي Harold the Hodag. تحتفل منطقة التزلج بعيد ميلاد هارولد حيث يمكن رؤية هارولد شخصيًا بالإضافة إلى التزلج على منحدرات منطقة التزلج. بالإضافة إلى ذلك، يوجد منشار كبير لهارولد للفنان بروس ثور في النزل الرئيسي، وتظهر صورة كاريكاتورية لهارولد على الملصقات واللافتات والمواد التسويقية.</p></section>
+<section class="part"><p>وفقًا لموقع الويب الخاص بمنطقة التزلج، فإن كلاً من هارولد ومالك هودو الحالي تشاك شيبرد، سليل مكتشف هودج يوجين شيبرد، ينحدران من ولاية ويسكونسن. على الرغم من أنهما غادرا ولاية ويسكونسن في السبعينيات، إلا أنه لم يكن الأمر كذلك حتى عام 1999 عندما وجد تشاك، وهو مستثمر عقاري، هارولد يعيش في الثلوج العميقة لجبال كاسكيد.</p></section>
+<section class="part"><h2>كهدية لجون كينيدي</h2></section>
+<section class="part"><p>تم إهداء نموذج مصغر من Hodag إلى السيناتور كينيدي في ذلك الوقت خلال زيارة حملته الانتخابية إلى راينلاندر. صرح كينيدي في رسالة إلى هنري بيركويست أنه وجدها قطعة محادثة استفزازية.</p></section>
+<section class="part"><h2>في الثقافة الشعبية</h2></section>
+<section class="part"><p>يظهر Hodag كشرير في سكوبي دو! حلقة Mystery Incorporated "The Hodag of Horror" بمؤثراتها الصوتية المقدمة من Dee Bradley Baker. لقد كان تمويه روبرتو الشمبانزي الذي كان مملوكًا لنيد فوسباستر (الذي عبر عنه تشارلز شونيسي). لقد استخدموا الهودج كجزء من مؤامرة لاستهداف جبن عمره 500 عام.</p></section>
+<section class="part"><p>Hodag هو أيضًا وحش أسطوري في عالم هاري بوتر، وقد تم وصفه في الطبعة الموسعة لعام 2017 من الوحوش المذهلة وأين يمكن العثور عليها.[اقتباس غير ذي صلة]</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="fur-bearing-trout">Fur-bearing trout</a></div></div></div>
+
+<div class="rate" data-k="hodag" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Hodag" target="_blank" rel="noopener">Wikipedia &mdash; Hodag</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Unknown authorUnknown author, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Hodag" target="_blank" rel="noopener">ويكيبيديا &mdash; Hodag</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Unknown authorUnknown author, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

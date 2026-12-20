@@ -1,0 +1,289 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Informant" data-title-ar="Informant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Informant &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/informant"><meta property="og:url" content="https://strange-history.pages.dev/informant"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Informant"><meta property="og:description" content="Some examples of their use are in connection with Stanley Williams, Cameron Todd Willingham, Thomas Silverstein, Marshall &quot;Eddie&quot; Conway, Temujin Kensu and a suspect in the disappearance of Etan Patz.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/3/3a/Payment_to_an_informant.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Gangsters" data-ar="عصابات المافيا">Gangsters</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Payment_to_an_informant.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Gangsters" data-ar="عصابات المافيا">Gangsters</div><h1 data-en="Informant" data-ar="Informant">Informant</h1>
+<p class="hook" data-en="An informant is a person who provides privileged information, or (usually damaging) information intended to be intimate, concealed, or secret, about a person or organization to an agency, often a government or law…" data-ar="">An informant is a person who provides privileged information, or (usually damaging) information intended to be intimate, concealed, or secret, about a person or organization to an agency, often a government or law…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>4 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>919 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Two_page_totally_confidential%2C_direct_and_immediate_letter_from_the_Minister_of_Finance_to_the_Minister_of_Foreign_Affairs_about_creating_a_foreign_information_network_for_controlling_smuggling.jpg/250px-thumbnail.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Two-page totally confidential, direct and immediate letter from the Iranian Minister of Finance to the Minister of Foreign Affairs (Hossein Fatemi) about creating a foreign information network for controlling smuggling, 15 December 1952 - nlai.ir, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Two_page_totally_confidential%2C_direct_and_immediate_letter_from_the_Minister_of_Finance_to_the_Minister_of_Foreign_Affairs_about_creating_a_foreign_information_network_for_controlling_smuggling.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>An informant is a person who provides privileged information, or (usually damaging) information intended to be intimate, concealed, or secret, about a person or organization to an agency, often a government or law enforcement agency. The term is usually used within the law-enforcement world, where informants are officially known as confidential human sources (CHS), or criminal informants (CI). It can also refer pejoratively to someone who supplies information without the consent of the involved parties. The term is commonly used in politics, industry, entertainment, and academia.</p></section>
+<section class="part"><p>In the United States, a confidential informant or &quot;CI&quot; is &quot;any individual who provides useful and credible information to a law enforcement agency regarding felonious criminal activities and from whom the agency expects or intends to obtain additional useful and credible information regarding such activities in the future&quot;.</p></section>
+<section class="part"><h2>Terminology</h2></section>
+<section class="part"><p>They may also called an informer or, as a slang term, a &quot;snitch&quot;, &quot;rat&quot;, &quot;canary&quot;, &quot;stool pigeon&quot;, &quot;stoolie&quot;, &quot;tout&quot; or &quot;grass&quot;, among other terms.</p></section>
+<section class="part"><h2>Criminal informants</h2></section>
+<section class="part"><p>Informants are extremely common in every-day police work, including homicide and narcotics investigations. Any citizen who provides crime-related information to law enforcement by definition is an informant.</p></section>
+<section class="part"><p>Law enforcement and intelligence agencies may face criticism regarding their conduct towards informants. Informants may be shown leniency for their own crimes in exchange for information, or simply turn out to be dishonest in their information, resulting in the time and money spent acquiring them being wasted.</p></section>
+<section class="part"><p>Informants are often regarded as traitors by their former criminal associates. Whatever the nature of a group, it is likely to feel strong hostility toward any known informers, regard them as threats and inflict punishments ranging from social ostracism through physical abuse and/or death. Informers are therefore generally protected, either by being segregated while in prison or, if they are not incarcerated, relocated under a new identity.</p></section>
+<section class="part"><h2>Motivation</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Program_Aids_-_CHS_Assessing.pdf/page1-250px-Program_Aids_-_CHS_Assessing.pdf.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>FBI Anchorage aid for assessing confidential human sources - United States Federal Bureau of Investigation Anchorage CHS Program, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Program_Aids_-_CHS_Assessing.pdf" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Informants, and especially criminal informants, can be motivated by many reasons. Many informants are not themselves aware of all of their reasons for providing information, but nonetheless do so. Many informants provide information while under stress, duress, emotion and other life factors that can affect the accuracy or veracity of information provided.</p></section>
+<section class="part"><p>Law enforcement officers, prosecutors, defense lawyers, judges and others should be aware of possible motivations so that they can properly approach, assess and verify informants&#x27; information.</p></section>
+<section class="part"><p>Generally, informants&#x27; motivations can be broken down into self-interest, self-preservation and conscience.</p></section>
+<section class="part"><h2>Labor and social movements</h2></section>
+<section class="part"><p>Corporations and the detective agencies that sometimes represent them have historically hired labor spies to monitor or control labor organizations and their activities. Such individuals may be professionals or recruits from the workforce. They may be willing accomplices, or may be tricked into informing on their co-workers&#x27; unionization efforts.</p></section>
+<section class="part"><h2>Politics</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Confidential_Human_Source_Policy_Guide_%28redacted%29.pdf/page1-250px-Confidential_Human_Source_Policy_Guide_%28redacted%29.pdf.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A redacted version of the FBI policy manual concerning the use of informants - United States Federal Bureau of Investigation Directorate of Intellige, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Confidential_Human_Source_Policy_Guide_%28redacted%29.pdf" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Informers alert authorities regarding government officials that are corrupt. Officials may be taking bribes or be participants in a money loop also called a kickback. Informers in some countries receive a percentage of all money recovered by their government.</p></section>
+<section class="part"><p>The ancient Roman historian Lactantius described a judiciary case which involved the prosecution of a woman suspected to have advised another woman not to marry Maximinus II: &quot;Neither indeed was there any accuser, until a certain Jew, one charged with other offences, was induced, through hope of pardon, to give false evidence against the innocent. The equitable and vigilant magistrate conducted him out of the city under a guard, lest the populace should have stoned him. The Jew was ordered to the torture till he should speak as he had been instructed. The innocent were condemned to die. Nor was the promise of pardon made good to the feigned adulterer, for he was fixed to a gibbet, and then he disclosed the whole secret contrivance; and with his last breath he protested to all the beholders that the women died innocent.&quot;</p></section>
+<section class="part"><p>Criminal informant schemes have been used as cover for politically motivated intelligence offensives.</p></section>
+<section class="part"><h2>False testimony</h2></section>
+<section class="part"><p>Jailhouse informants, who report hearsay (admissions against penal interest) which they claim to have heard while the accused is in pretrial detention, usually in exchange for sentence reductions or other inducements, have been the focus of particular controversy. Some examples of their use are in connection with Stanley Williams, Cameron Todd Willingham, Thomas Silverstein, Marshall &quot;Eddie&quot; Conway, Temujin Kensu and a suspect in the disappearance of Etan Patz. The Innocence Project has stated that 15% of all wrongful convictions later exonerated because of DNA results were accompanied by false testimony by jailhouse informants. 50% of murder convictions exonerated by DNA were accompanied by false testimony by jailhouse informants.</p></section>
+<section class="part"><h2>Entrapment</h2></section>
+<section class="part"><p>Payments to informants can incentivize crime which would not have happened without the payments and can result in entrapment. Paid informants and agent provocateurs have often been used to weaken, destabilize and ultimately break movements.</p></section>
+<section class="part"><h2>Slang</h2></section>
+<section class="part"><p>The term &quot;stool pigeon&quot; originates from the antiquated practice of tying a passenger pigeon to a stool. The bird would flap its wings in a futile attempt to escape. The sound of the wings flapping would attract other pigeons to the stool where a large number of birds could be easily killed or captured.</p></section>
+<section class="part"><h2>Russia and Soviet Union</h2></section>
+<section class="part"><p>A system of informants existed in the Russian Empire and was later adopted by the Soviet Union. In Russia, such people were known as osvedomitel or donoschik, and secretly cooperated with law enforcement agencies, such as the secret-police force Okhrana and later the Soviet militsiya or KGB. Officially, those informants were referred to as &quot;secret coworker&quot; (Russian: секретный сотрудник, sekretny sotrudnik) and often were referred by the Russian-derived portmanteau seksot. In some KGB documents has also been used the designation &quot;source of operational information&quot; (Russian: источник оперативной информации, istochnik operativnoi informatsii).</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Two_page_totally_confidential%2C_direct_and_immediate_letter_from_the_Minister_of_Finance_to_the_Minister_of_Foreign_Affairs_about_creating_a_foreign_information_network_for_controlling_smuggling.jpg/250px-thumbnail.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Two-page totally confidential, direct and immediate letter from the Iranian Minister of Finance to the Minister of Foreign Affairs (Hossein Fatemi) about creating a foreign information network for controlling smuggling, 15 December 1952 - nlai.ir, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Two_page_totally_confidential%2C_direct_and_immediate_letter_from_the_Minister_of_Finance_to_the_Minister_of_Foreign_Affairs_about_creating_a_foreign_information_network_for_controlling_smuggling.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>المخبر هو الشخص الذي يقدم معلومات سرية، أو (عادة ما تكون ضارة) معلومات تهدف إلى أن تكون حميمة أو مخفية أو سرية، حول شخص أو منظمة إلى وكالة، غالبًا ما تكون حكومية أو وكالة إنفاذ القانون. يستخدم هذا المصطلح عادة في عالم إنفاذ القانون، حيث يُعرف المخبرون رسميًا بالمصادر البشرية السرية (CHS)، أو المخبرين الجنائيين (CI). ويمكن أيضًا أن يشير بشكل ازدراء إلى شخص يقدم معلومات دون موافقة الأطراف المعنية. يستخدم هذا المصطلح بشكل شائع في السياسة والصناعة والترفيه والأوساط الأكاديمية.</p></section>
+<section class="part"><p>في الولايات المتحدة، المخبر السري أو "CI" هو "أي فرد يقدم معلومات مفيدة وموثوقة إلى وكالة إنفاذ القانون فيما يتعلق بالأنشطة الإجرامية الإجرامية والذي تتوقع الوكالة أو تنوي الحصول منه على معلومات إضافية مفيدة وموثوقة فيما يتعلق بهذه الأنشطة في المستقبل".</p></section>
+<section class="part"><h2>المصطلحات</h2></section>
+<section class="part"><p>قد يطلقون أيضًا على المخبر أو، كمصطلح عام، "واشٍ" أو "فأر" أو "كناري" أو "حمامة البراز" أو "ستولي" أو "توت" أو "عشب"، من بين مصطلحات أخرى.</p></section>
+<section class="part"><h2>المخبرين الجنائيين</h2></section>
+<section class="part"><p>المخبرون شائعون للغاية في عمل الشرطة اليومي، بما في ذلك التحقيقات في جرائم القتل والمخدرات. أي مواطن يقدم معلومات تتعلق بالجريمة إلى جهات إنفاذ القانون بحكم التعريف هو مخبر.</p></section>
+<section class="part"><p>قد تواجه وكالات إنفاذ القانون والاستخبارات انتقادات بشأن سلوكها تجاه المخبرين. قد يُظهر المخبرون تساهلاً مع جرائمهم مقابل الحصول على معلومات، أو ببساطة يتبين أنهم غير صادقين في معلوماتهم، مما يؤدي إلى إهدار الوقت والمال الذي يتم إنفاقه للحصول عليها.</p></section>
+<section class="part"><p>غالبًا ما يُنظر إلى المخبرين على أنهم خونة من قبل شركائهم المجرمين السابقين. ومهما كانت طبيعة المجموعة، فمن المرجح أن تشعر بعداء قوي تجاه أي مخبرين معروفين، وتعتبرهم بمثابة تهديدات وتوقع عليهم عقوبات تتراوح بين النبذ ​​الاجتماعي وحتى الاعتداء الجسدي و/أو الموت. ولذلك يتمتع المخبرون عمومًا بالحماية، إما عن طريق عزلهم أثناء وجودهم في السجن، أو، إذا لم يكونوا مسجونين، يتم نقلهم تحت هوية جديدة.</p></section>
+<section class="part"><h2>الدافع</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Program_Aids_-_CHS_Assessing.pdf/page1-250px-Program_Aids_-_CHS_Assessing.pdf.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>FBI Anchorage aid for assessing confidential human sources - United States Federal Bureau of Investigation Anchorage CHS Program, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Program_Aids_-_CHS_Assessing.pdf" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يمكن تحفيز المخبرين، وخاصة المخبرين الجنائيين، لأسباب عديدة. العديد من المخبرين ليسوا على دراية بجميع الأسباب التي دفعتهم لتقديم المعلومات، لكنهم رغم ذلك يفعلون ذلك. يقدم العديد من المخبرين المعلومات تحت الضغط والإكراه والعاطفة وعوامل الحياة الأخرى التي يمكن أن تؤثر على دقة أو صحة المعلومات المقدمة.</p></section>
+<section class="part"><p>وينبغي أن يكون موظفو إنفاذ القانون والمدعون العامون ومحامو الدفاع والقضاة وغيرهم على دراية بالدوافع المحتملة حتى يتمكنوا من التعامل بشكل صحيح مع معلومات المخبرين وتقييمها والتحقق منها.</p></section>
+<section class="part"><p>بشكل عام، يمكن تقسيم دوافع المخبرين إلى المصلحة الذاتية، والحفاظ على الذات، والضمير.</p></section>
+<section class="part"><h2>الحركات العمالية والاجتماعية</h2></section>
+<section class="part"><p>قامت الشركات ووكالات المباحث التي تمثلها في بعض الأحيان بتعيين جواسيس عماليين تاريخيًا لمراقبة أو التحكم في المنظمات العمالية وأنشطتها. قد يكون هؤلاء الأفراد محترفين أو مجندين من القوى العاملة. وقد يكونون شركاء راغبين في ذلك، أو قد يتم خداعهم للإبلاغ عن الجهود التي يبذلها زملاؤهم في الانضمام إلى النقابات.</p></section>
+<section class="part"><h2>سياسة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Confidential_Human_Source_Policy_Guide_%28redacted%29.pdf/page1-250px-Confidential_Human_Source_Policy_Guide_%28redacted%29.pdf.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A redacted version of the FBI policy manual concerning the use of informants - United States Federal Bureau of Investigation Directorate of Intellige, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Confidential_Human_Source_Policy_Guide_%28redacted%29.pdf" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>ينبه المخبرون السلطات بشأن المسؤولين الحكوميين الفاسدين. قد يتلقى المسؤولون رشاوى أو يكونون مشاركين في حلقة مالية تسمى أيضًا الرشوة. ويحصل المخبرون في بعض البلدان على نسبة مئوية من جميع الأموال التي تستردها حكوماتهم.</p></section>
+<section class="part"><p>وصف المؤرخ الروماني القديم لاكتانتيوس قضية قضائية تضمنت محاكمة امرأة يشتبه في أنها نصحت امرأة أخرى بعدم الزواج من مكسيمينوس الثاني: "لم يكن هناك أي متهم، حتى تم حث يهودي معين، متهم بجرائم أخرى، على أمل العفو، على الإدلاء بشهادة كاذبة ضد الأبرياء. أخرجه القاضي العادل واليقظ خارج المدينة تحت حراسة، خشية أن يرجمه السكان بالحجارة. وأمر اليهودي بالتعذيب حتى يتكلم كما أُمر، حُكم على الأبرياء بالموت، ولم يتم تنفيذ الوعد بالعفو للزاني المتظاهر، لأنه تم تثبيته على المشنقة، ثم كشف عن الحيلة السرية بأكملها، وفي أنفاسه الأخيرة احتج أمام جميع الناظرين بأن النساء ماتن بريئات.</p></section>
+<section class="part"><p>وقد تم استخدام مخططات المخبرين الإجراميين كغطاء لهجمات استخباراتية ذات دوافع سياسية.</p></section>
+<section class="part"><h2>شهادة زور</h2></section>
+<section class="part"><p>كان مخبرو السجن، الذين يبلغون عن الإشاعات (الاعترافات ضد المصلحة الجزائية) التي يزعمون أنهم سمعوها أثناء وجود المتهم في الحبس الاحتياطي، عادةً مقابل تخفيض العقوبة أو إغراءات أخرى، محور جدل خاص. بعض الأمثلة على استخدامها تتعلق بستانلي ويليامز وكاميرون تود ويلينجهام وتوماس سيلفرستين ومارشال "إدي" كونواي وتيموجين كينسو والمشتبه به في اختفاء إيتان باتز. ذكر مشروع البراءة أن 15% من جميع الإدانات الخاطئة التي تم تبرئتها لاحقًا بسبب نتائج الحمض النووي كانت مصحوبة بشهادة زور من قبل مخبرين في السجن. 50% من الإدانات بالقتل التي تم تبرئةها بواسطة الحمض النووي كانت مصحوبة بشهادة زور من قبل مخبرين في السجن.</p></section>
+<section class="part"><h2>فخ</h2></section>
+<section class="part"><p>يمكن للمدفوعات المقدمة للمخبرين أن تحفز الجريمة التي لم تكن لتحدث بدون المدفوعات ويمكن أن تؤدي إلى الوقوع في فخ. وكثيراً ما يتم استخدام المخبرين المأجورين والمحرضين لإضعاف الحركات وزعزعة استقرارها وكسرها في نهاية المطاف.</p></section>
+<section class="part"><h2>عامية</h2></section>
+<section class="part"><p>مصطلح "حمامة البراز" ينشأ من الممارسة القديمة المتمثلة في ربط حمامة الركاب إلى البراز. كان الطائر يرفرف بجناحيه في محاولة يائسة للهروب. إن صوت رفرفة الأجنحة من شأنه أن يجذب الحمام الآخر إلى البراز حيث يمكن قتل أو أسر عدد كبير من الطيور بسهولة.</p></section>
+<section class="part"><h2>روسيا والاتحاد السوفيتي</h2></section>
+<section class="part"><p>كان هناك نظام للمخبرين في الإمبراطورية الروسية وتم اعتماده لاحقًا من قبل الاتحاد السوفيتي. في روسيا، كان هؤلاء الأشخاص يُعرفون باسم osvedomitel أو donoschik، وكانوا يتعاونون سرًا مع وكالات إنفاذ القانون، مثل قوة الشرطة السرية Okhrana ولاحقًا الميليشيات السوفيتية أو KGB. رسميًا، تمت الإشارة إلى هؤلاء المخبرين باسم "زميل العمل السري" (بالروسية: секretный сотнудник، sekretny sotrudnik) وغالبًا ما تمت الإشارة إليهم بواسطة portmanteau seksot المشتقة من روسيا. في بعض وثائق الكي جي بي تم أيضًا استخدام تسمية "مصدر المعلومات التشغيلية" (بالروسية: источник оперативной информации، istochnik Operativnoi informatsii).</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="mafia-commission-trial">Mafia Commission Trial</a></div></div></div>
+<div class="film" style="margin-top:26px;padding:18px 22px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Film: " data-ar="فيلم: ">Film: </span><b style="color:var(--acc);font-weight:500">Judas and the Black Messiah (2021)</b></div>
+<div class="rate" data-k="informant" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Informant" target="_blank" rel="noopener">Wikipedia &mdash; Informant</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Troy Latham, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Informant" target="_blank" rel="noopener">ويكيبيديا &mdash; Informant</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Troy Latham, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

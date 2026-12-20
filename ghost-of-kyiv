@@ -1,0 +1,295 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Ghost of Kyiv" data-title-ar="Ghost of Kyiv"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ghost of Kyiv &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/ghost-of-kyiv"><meta property="og:url" content="https://strange-history.pages.dev/ghost-of-kyiv"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Ghost of Kyiv"><meta property="og:description" content="The origin of the myth is unclear, but it was propagated widely by both Ukrainian and Western media outlets, as well as official sources such as the Armed Forces of Ukraine and the Security Service of Ukraine.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/0/0b/Ghost_of_Kyiv_Art.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Conspiracy theories" data-ar="نظريات المؤامرة">Conspiracy theories</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Ghost_of_Kyiv_Art.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Conspiracy theories" data-ar="نظريات المؤامرة">Conspiracy theories</div><h1 data-en="Ghost of Kyiv" data-ar="Ghost of Kyiv">Ghost of Kyiv</h1>
+<p class="hook" data-en="The Ghost of Kyiv (Ukrainian: Привид Києва, romanized: Pryvyd Kyieva, pronounced [ˈprɪwɪd ˈkɪjewɐ]) is the nickname given to a mythical MiG-29 Fulcrum flying ace who was alleged to have shot down six Russian planes…" data-ar="">The Ghost of Kyiv (Ukrainian: Привид Києва, romanized: Pryvyd Kyieva, pronounced [ˈprɪwɪd ˈkɪjewɐ]) is the nickname given to a mythical MiG-29 Fulcrum flying ace who was alleged to have shot down six Russian planes…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>6 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,416 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Ghost of Kyiv (Ukrainian: Привид Києва, romanized: Pryvyd Kyieva, pronounced [ˈprɪwɪd ˈkɪjewɐ]) is the nickname given to a mythical MiG-29 Fulcrum flying ace who was alleged to have shot down six Russian planes over Kyiv during the Kyiv offensive on 24 February 2022. The origin of the myth is unclear, but it was propagated widely by both Ukrainian and Western media outlets, as well as official sources such as the Armed Forces of Ukraine and the Security Service of Ukraine. The Ghost of Kyiv has been credited as a morale booster for Ukrainians during the Russo-Ukrainian War.</p></section>
+<section class="part"><p>Two months after the story spread, the Ukrainian Air Force acknowledged that it was not factual, and warned people not to &quot;neglect the basic rules of information hygiene&quot; and to &quot;check the sources of information, before spreading it&quot;. Experts[who?] have stated that stories such as Ghost of Kyiv are part of Ukrainian propaganda or a morale-boosting campaign, or potentially both.</p></section>
+<section class="part"><p>In 2024, the 40th Tactical Aviation Brigade, the main Air Force unit active over the skies of Kyiv during the Kyiv offensive, was awarded the honorary title &quot;Ghost of Kyiv&quot;.</p></section>
+<section class="part"><h2>Background and claims</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/54/181009-Z-VM449-513.jpg/250px-181009-Z-VM449-513.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Ukrainian Air Force MiG-29 in 2018. A similar plane was credited to the Ghost of Kyiv. - Tech. Sgt. Charles Vaughn, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:181009-Z-VM449-513.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Story</h2></section>
+<section class="part"><p>On 24 February 2022, Russia began a large-scale invasion of Ukraine in an escalation of a pre-existing war between the two countries. During the Kyiv offensive, which began on the first day of the invasion, videos on social media began widely circulating of fighter jets in Ukraine shortly after the invasion started, including claims of a pilot who took down multiple Russian jets. The claim that a MiG-29 pilot nicknamed the &quot;Ghost of Kyiv&quot; who won six air fights in the skies of Kyiv appeared during the first 30 hours of the invasion. The six planes were reported as two Su-35s, two Su-25s, an Su-27, and an enemy MiG-29. If the flying ace had existed, they would have been the first recorded fighter ace of the 21st century.</p></section>
+<section class="part"><p>The Ukrainian Ministry of Defence claimed that—would the shoot-downs be confirmed—the Ghost of Kyiv could be one of the dozens of experienced pilots of the military reserve who returned to the Armed Forces of Ukraine after Russia invaded. In a tweet, it referred to the Ghost of Kyiv as &quot;the air avenger&quot;. However, Ukrainian commander-in-chief Valerii Zaluzhnyi said he could only confirm a total of six Russian planes downed on the first day of fighting in Ukraine, though there may have been more.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Fighter_pilot_misidentified_as_Ghost_of_Kyiv.jpg/250px-Fighter_pilot_misidentified_as_Ghost_of_Kyiv.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The image tweeted by Poroshenko, later revealed to be fighter pilot Andrii Pilshchykov. - Ministry of Defense of Ukraine, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Fighter_pilot_misidentified_as_Ghost_of_Kyiv.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Former Ukrainian president Petro Poroshenko posted a tweet of a photograph of a fighter pilot, falsely claiming it to be the Ghost of Kyiv. The photo was later found to be an unrelated image from a Ministry of Defense post from 2019. On 27 February, the Security Service of Ukraine said in a Facebook post that the Ghost of Kyiv had shot down 10 aircraft. By March 2, official sources had confirmed neither an individual identity nor an official record for the rumored pilot.</p></section>
+<section class="part"><h2>Doubts</h2></section>
+<section class="part"><p>A day later, however, The Times reported that a Ukrainian military source said the pilot was real and still alive. The Armed Forces of Ukraine posted on Facebook the purported pilot in his helmet with the visor down with the caption: &quot;Hello, occupier, I&#x27;m coming for your soul!&quot;</p></section>
+<section class="part"><p>Military.com stated that the Ghost of Kyiv was &quot;almost certainly a myth, albeit an incredibly useful one as Ukraine tries to rally its citizens to resist Russian conquest&quot;. Newsweek wrote that the Ghost of Kyiv was &quot;very likely not real, but instead, an imaginary hero designed to bolster Ukrainians&#x27; morale in the face of the Russian invasion,&quot; adding that &quot;there is zero evidence the &#x27;Ghost of Kyiv&#x27; exists with Ukrainian authorities not confirming their existence&quot;.</p></section>
+<section class="part"><p>Reexaminations have characterized the Ghost of Kyiv as a part of a larger &quot;information war&quot; to counter the Russian invasion. Task &amp; Purpose and The Times of Israel have described the Ghost of Kyiv as a narrative that&#x27;s an element of Ukraine&#x27;s resistance.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Andrii_Pilshchykov_in_a_helmet%2C_25_April_2019_%282%29.jpg/250px-Andrii_Pilshchykov_in_a_helmet%2C_25_April_2019_%282%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Selfie by Pilshchykov, 25 April 2019. - Ministry of Defense of Ukraine, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Andrii_Pilshchykov_in_a_helmet%2C_25_April_2019_%282%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Clarifications</h2></section>
+<section class="part"><p>The persona is based on confirmed downing of Russian planes, assigned to one heroic figure.</p></section>
+<section class="part"><p>On 30 April 2022, Ukraine&#x27;s Air Force Command admitted the mythical status of the Ghost of Kyiv: &quot;The ghost of Kyiv is a superhero-legend, whose character was created by Ukrainians,&quot; adding that &quot;the #GhostOfKyiv is alive, it embodies the collective spirit of the highly qualified pilots&quot;.</p></section>
+<section class="part"><p>In early 2024, Ukraine Ground Forces spokesperson Illia Yevlash admitted that the pilot is fictional and was created by his team after Ukrainian Force showed repeated ability to down Russian planes:</p></section>
+<section class="part"><p>During a brainstorming session, it seems to me that Volodymyr Fityo (Ukrainian Ground Forces Spokesperson) suggested calling him &quot;The Ghost of Kyiv.&quot; Everyone supported the idea. Later the news agencies, the United News Telemarathon, spread the info. We wrote a post about him twice, and then &quot;The Ghost&quot; began to live [on] his own.</p></section>
+<section class="part"><p>Serhiy Cherevat, spokesman for the Eastern UAF Group, pointed out that the men &quot;create the image of an avenger, a national hero, a flying ace destroying the enemy aircraft.&quot;</p></section>
+<section class="part"><p>An anonymous Ukrainian military expert told BBC that the myth helped &quot;raise morale at a time when people need simple stories&quot;, while the Air Force Command warned people to not &quot;neglect the basic rules of information hygiene&quot; and to &quot;check the sources of information, before spreading it&quot;. The statement came after multiple media outlets published stories wrongly identifying Major Stepan Tarabalka as the man behind the moniker. Tarabalka was a pilot who died on 13 March 2022 during air combat against Russian aircraft and was posthumously awarded the title Hero of Ukraine.</p></section>
+<section class="part"><p>In an interview on June 8, addressing the Ghost of Kyiv myth specifically, Ukrainian government advisor Liubov Tsybulska indicated the importance of avoiding the use of disinformation while acknowledging that mistakes may sometimes happen. She emphasized that the Ukrainian government was &quot;capable of having lessons learned&quot; and further expressed the most important thing was that the misinformation was acknowledged and removed.</p></section>
+<section class="part"><h2>Representations</h2></section>
+<section class="part"><p>After Ukrainian fighter pilot Andrii Pilshchykov died on 25 August 2023, it was revealed that the original photo which purported to show the Ghost of Kyiv, shared by Poroshenko and spread by the media, showed Pilshchykov, who was also one of the original creators of the &quot;Ghost of Kyiv&quot; myth.</p></section>
+<section class="part"><h2>Legacy</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Ghost_of_Kyiv_3D.jpg/250px-Ghost_of_Kyiv_3D.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>3D fan art of the Ghost of Kyiv. - Віщун, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Ghost_of_Kyiv_3D.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Despite the Ghost of Kyiv being an urban legend or instance of war propaganda, the pilot&#x27;s alleged existence has been credited as a major morale boost for the Ukrainian population by bolstering optimism during the Russian invasion. The story was widely shared by Ukrainians on social media and eventually came to be treated by some as a composite character metaphorically representing the actions of the entire Ukrainian air force.</p></section>
+<section class="part"><p>Computer-generated footage of the Ghost of Kyiv winning a dogfight was made using the 2013 video game Digital Combat Simulator and uploaded by a YouTube user. The uploader stated in the description that the footage was not real and was merely a tribute, urging the Ghost of Kyiv, real or fake, to keep fighting. The video was subsequently shared by the official Twitter account of the Ukrainian Armed Forces. The video went viral on social media, although Snopes noted that the circulating video was miscaptioned. Similar to the Ghost of Kyiv, on 26 February 2022, social media reports emerged of a Ukrainian army soldier dubbed the &quot;Ukrainian Reaper&quot;, who supposedly killed over twenty Russian soldiers in combat alone.</p></section>
+<section class="part"><p>Task &amp; Purpose argued that while it was highly unlikely there were even six air-to-air takedowns in total, given their rarity in the 21st century and Ukraine&#x27;s strong missile defense, the Ghost of Kyiv was &quot;real enough&quot; as the spirit of the Ukrainians. Tom Demerly of The Aviationist argued that the Ghost of Kyiv is an &quot;example of bizarre distortions. amplified by the chaos of war&quot;.</p></section>
+<section class="part"><p>In 2024, the 40th Tactical Aviation Brigade, the main Air Force unit active over the skies of Kyiv during the Kyiv offensive was awarded the honorary title &quot;Ghost of Kyiv&quot; in 2024 by a decree issued by President Zelenskyy.</p></section>
+<section class="part"><p>The Ghost of Kyiv has been cited as inspiration for the plot of the video game Ace Combat 8: Wings of Theve. In his review for Mezha, Oleg Danylov compared its story to the Ghost of Kyiv legend, noting that the name of the titular capital city, Theve, echoes Kyiv when rendered as &quot;Tiv&quot; in the review. He also compared the legendary ace&#x27;s role in sustaining the morale of Usean military personnel and civilians to the way stories about the Ghost of Kyiv helped sustain Ukrainian morale during the early days of Russia&#x27;s full-scale invasion of Ukraine.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>شبح كييف (الأوكرانية: Привид Києва، بالحروف اللاتينية: Pryvyd Kyieva، تنطق [ˈprɪwɪd ˈkɪjewɐ]) هو اللقب الذي يطلق على طائرة MiG-29 Fulcrum الأسطورية التي يُزعم أنها أسقطت ست طائرات روسية فوق كييف خلال هجوم كييف في 24 فبراير 2022. أصل الأسطورة هو غير واضح، ولكن تم نشره على نطاق واسع من قبل وسائل الإعلام الأوكرانية والغربية، بالإضافة إلى مصادر رسمية مثل القوات المسلحة الأوكرانية وجهاز الأمن الأوكراني. يُنسب الفضل إلى شبح كييف باعتباره بمثابة معنويات معززة للأوكرانيين خلال الحرب الروسية الأوكرانية.</p></section>
+<section class="part"><p>وبعد شهرين من انتشار القصة، أقرت القوات الجوية الأوكرانية بأنها غير واقعية، وحذرت الناس من "إهمال القواعد الأساسية لنظافة المعلومات" و"التحقق من مصادر المعلومات قبل نشرها". ذكر الخبراء أن قصصًا مثل Ghost of Kyiv هي جزء من الدعاية الأوكرانية أو حملة رفع المعنويات، أو ربما كليهما.</p></section>
+<section class="part"><p>في عام 2024، حصل لواء الطيران التكتيكي الأربعين، وهو الوحدة الرئيسية للقوات الجوية النشطة فوق سماء كييف خلال هجوم كييف، على اللقب الفخري "شبح كييف".</p></section>
+<section class="part"><h2>الخلفية والمطالبات</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/54/181009-Z-VM449-513.jpg/250px-181009-Z-VM449-513.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Ukrainian Air Force MiG-29 in 2018. A similar plane was credited to the Ghost of Kyiv. - Tech. Sgt. Charles Vaughn, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:181009-Z-VM449-513.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>قصة</h2></section>
+<section class="part"><p>في 24 فبراير 2022، بدأت روسيا غزوًا واسع النطاق لأوكرانيا في تصعيد للحرب القائمة مسبقًا بين البلدين. خلال هجوم كييف، الذي بدأ في اليوم الأول من الغزو، بدأت مقاطع الفيديو على وسائل التواصل الاجتماعي تنتشر على نطاق واسع لطائرات مقاتلة في أوكرانيا بعد وقت قصير من بدء الغزو، بما في ذلك ادعاءات الطيار الذي أسقط عدة طائرات روسية. الادعاء بأن طيار ميج 29 الملقب بـ "شبح كييف" الذي انتصر في ست معارك جوية في سماء كييف ظهر خلال الثلاثين ساعة الأولى من الغزو. تم الإبلاغ عن الطائرات الست وهي طائرتان من طراز Su-35، وطائرتان من طراز Su-25، وطائرة من طراز Su-27، وطائرة معادية من طراز MiG-29. لو كان الآس الطائر موجودًا، لكان أول مقاتل آس مسجل في القرن الحادي والعشرين.</p></section>
+<section class="part"><p>زعمت وزارة الدفاع الأوكرانية أنه - في حالة تأكيد عمليات إطلاق النار - يمكن أن يكون شبح كييف واحدًا من عشرات الطيارين ذوي الخبرة في الاحتياط العسكري الذين عادوا إلى القوات المسلحة لأوكرانيا بعد الغزو الروسي. وفي تغريدة، أشارت إلى شبح كييف باسم "منتقم الهواء". ومع ذلك، قال القائد الأعلى للقوات المسلحة الأوكرانية فاليري زالوزني إنه لا يمكنه سوى تأكيد إسقاط ست طائرات روسية في اليوم الأول من القتال في أوكرانيا، رغم أنه ربما يكون هناك المزيد.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Fighter_pilot_misidentified_as_Ghost_of_Kyiv.jpg/250px-Fighter_pilot_misidentified_as_Ghost_of_Kyiv.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The image tweeted by Poroshenko, later revealed to be fighter pilot Andrii Pilshchykov. - Ministry of Defense of Ukraine, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Fighter_pilot_misidentified_as_Ghost_of_Kyiv.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>نشر الرئيس الأوكراني السابق بيترو بوروشينكو تغريدة لصورة طيار مقاتل، مدعيا كذبا أنها شبح كييف. تم العثور على الصورة لاحقًا على أنها صورة غير ذات صلة من منشور لوزارة الدفاع من عام 2019. في 27 فبراير، قال جهاز الأمن الأوكراني في منشور على فيسبوك إن شبح كييف أسقط 10 طائرات. بحلول 2 مارس، لم تؤكد المصادر الرسمية هوية فردية أو سجل رسمي للطيار المشاع.</p></section>
+<section class="part"><h2>شكوك</h2></section>
+<section class="part"><p>لكن بعد يوم واحد، ذكرت صحيفة التايمز أن مصدرًا عسكريًا أوكرانيًا قال إن الطيار حقيقي ولا يزال على قيد الحياة. ونشرت القوات المسلحة الأوكرانية على فيسبوك الطيار المزعوم وهو يرتدي خوذته مع حاجب للأسفل مع تعليق: "مرحبًا أيها المحتل، أنا قادم لروحك!"</p></section>
+<section class="part"><p>ذكر موقع Military.com أن شبح كييف كان "أسطورة شبه مؤكدة، وإن كانت مفيدة بشكل لا يصدق حيث تحاول أوكرانيا حشد مواطنيها لمقاومة الغزو الروسي". كتبت مجلة نيوزويك أن "شبح كييف" "من المحتمل جدًا أنه لم يكن حقيقيًا، ولكنه بدلاً من ذلك، كان بطلًا خياليًا يهدف إلى تعزيز معنويات الأوكرانيين في مواجهة الغزو الروسي"، مضيفًا أنه "لا يوجد أي دليل على وجود "شبح كييف" مع عدم تأكيد السلطات الأوكرانية لوجوده".</p></section>
+<section class="part"><p>وصفت عمليات إعادة الفحص شبح كييف بأنه جزء من "حرب معلومات" أكبر لمواجهة الغزو الروسي. وصفت "المهمة والغرض" و"تايمز أوف إسرائيل" شبح كييف بأنه سرد يمثل عنصرًا من عناصر المقاومة الأوكرانية.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Andrii_Pilshchykov_in_a_helmet%2C_25_April_2019_%282%29.jpg/250px-Andrii_Pilshchykov_in_a_helmet%2C_25_April_2019_%282%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Selfie by Pilshchykov, 25 April 2019. - Ministry of Defense of Ukraine, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Andrii_Pilshchykov_in_a_helmet%2C_25_April_2019_%282%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>توضيحات</h2></section>
+<section class="part"><p>تعتمد الشخصية على الإسقاط المؤكد للطائرات الروسية، وهي مخصصة لشخصية بطولية.</p></section>
+<section class="part"><p>في 30 أبريل 2022، اعترفت قيادة القوات الجوية الأوكرانية بالوضع الأسطوري لشبح كييف: "شبح كييف هو أسطورة خارقة، ابتكر الأوكرانيون شخصيته"، مضيفة أن "#GhostOfKyiv حي، وهو يجسد الروح الجماعية للطيارين المؤهلين تأهيلا عاليا".</p></section>
+<section class="part"><p>في أوائل عام 2024، اعترف المتحدث باسم القوات البرية الأوكرانية إيليا يفلاش بأن الطيار خيالي وتم إنشاؤه من قبل فريقه بعد أن أظهرت القوات الأوكرانية قدرة متكررة على إسقاط الطائرات الروسية:</p></section>
+<section class="part"><p>خلال جلسة عصف ذهني، يبدو لي أن فولوديمير فيتيو (المتحدث باسم القوات البرية الأوكرانية) اقترح أن يطلق عليه لقب "شبح كييف". الجميع أيد الفكرة. وفي وقت لاحق، نشرت وكالات الأنباء، United News Telemarathon، المعلومات. لقد كتبنا عنه مرتين، ثم بدأ "الشبح" يعيش بمفرده.</p></section>
+<section class="part"><p>وأشار سيرهي شيرفات، المتحدث باسم مجموعة UAF الشرقية، إلى أن الرجال "يخلقون صورة منتقم، وبطل قومي، وبطل طائر يدمر طائرات العدو".</p></section>
+<section class="part"><p>وقال خبير عسكري أوكراني مجهول لبي بي سي إن الأسطورة ساعدت في "رفع الروح المعنوية في وقت يحتاج فيه الناس إلى قصص بسيطة"، بينما حذرت قيادة القوات الجوية الناس من "إهمال القواعد الأساسية لنظافة المعلومات" و"التحقق من مصادر المعلومات قبل نشرها". جاء هذا البيان بعد أن نشرت عدة وسائل إعلام قصصًا حددت بشكل خاطئ الرائد ستيبان تارابالكا على أنه الرجل الذي يقف وراء اللقب. كان تارابالكا طيارًا توفي في 13 مارس 2022 أثناء قتال جوي ضد الطائرات الروسية وحصل بعد وفاته على لقب بطل أوكرانيا.</p></section>
+<section class="part"><p>وفي مقابلة أجريت معه في 8 يونيو/حزيران، تناول مستشار الحكومة الأوكرانية ليوبوف تسيبولسكا على وجه التحديد أسطورة شبح كييف، وأشار إلى أهمية تجنب استخدام المعلومات المضللة مع الاعتراف بأن الأخطاء قد تحدث في بعض الأحيان. وشددت على أن الحكومة الأوكرانية "قادرة على تعلم الدروس" وأعربت كذلك عن أن الشيء الأكثر أهمية هو الاعتراف بالمعلومات الخاطئة وإزالتها.</p></section>
+<section class="part"><h2>التمثيلات</h2></section>
+<section class="part"><p>بعد وفاة الطيار المقاتل الأوكراني أندريه بيلشتشيكوف في 25 أغسطس 2023، تم الكشف عن أن الصورة الأصلية التي يُزعم أنها تظهر شبح كييف، والتي شاركها بوروشينكو ونشرتها وسائل الإعلام، أظهرت بيلشتشيكوف، الذي كان أيضًا أحد المبدعين الأصليين لأسطورة "شبح كييف".</p></section>
+<section class="part"><h2>تراث</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Ghost_of_Kyiv_3D.jpg/250px-Ghost_of_Kyiv_3D.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>3D fan art of the Ghost of Kyiv. - Віщун, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Ghost_of_Kyiv_3D.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>على الرغم من كون شبح كييف أسطورة حضرية أو مثال على الدعاية الحربية، إلا أن وجود الطيار المزعوم يُنسب إليه الفضل في تعزيز معنويات السكان الأوكرانيين من خلال تعزيز التفاؤل أثناء الغزو الروسي. تمت مشاركة القصة على نطاق واسع من قبل الأوكرانيين على وسائل التواصل الاجتماعي، وفي النهاية تم التعامل معها من قبل البعض على أنها شخصية مركبة تمثل بشكل مجازي تصرفات القوات الجوية الأوكرانية بأكملها.</p></section>
+<section class="part"><p>تم إنشاء لقطات تم إنشاؤها بواسطة الكمبيوتر لـ Ghost of Kyiv وهو يفوز في معركة عنيفة باستخدام لعبة الفيديو Digital Combat Simulator لعام 2013 وتم تحميلها بواسطة مستخدم YouTube. ذكر القائم بالتحميل في الوصف أن اللقطات لم تكن حقيقية وكانت مجرد تكريم، وحث شبح كييف، الحقيقي أو المزيف، على مواصلة القتال. تمت مشاركة الفيديو لاحقًا عبر الحساب الرسمي للقوات المسلحة الأوكرانية على تويتر. وانتشر الفيديو على نطاق واسع على وسائل التواصل الاجتماعي، على الرغم من أن سنوبس أشار إلى أن الفيديو المتداول تم تصويره بشكل خاطئ. على غرار شبح كييف، في 26 فبراير 2022، ظهرت تقارير على وسائل التواصل الاجتماعي عن جندي في الجيش الأوكراني يُطلق عليه اسم "الحاصد الأوكراني"، والذي يُفترض أنه قتل أكثر من عشرين جنديًا روسيًا في القتال وحده.</p></section>
+<section class="part"><p>جادلت Task &amp; Purpose بأنه على الرغم من أنه من غير المحتمل جدًا أن يكون هناك حتى ست عمليات إزالة جو-جو في المجموع، نظرًا لندرتها في القرن الحادي والعشرين والدفاع الصاروخي القوي لأوكرانيا، فإن شبح كييف كان "حقيقيًا بما فيه الكفاية" مثل روح الأوكرانيين. جادل توم ديميرلي من The Aviationist بأن شبح كييف هو "مثال على التشوهات الغريبة. التي تضخمت بسبب فوضى الحرب".</p></section>
+<section class="part"><p>في عام 2024، حصل لواء الطيران التكتيكي الأربعين، وهو الوحدة الرئيسية للقوات الجوية النشطة فوق سماء كييف أثناء هجوم كييف، على اللقب الفخري "شبح كييف" في عام 2024 بموجب مرسوم أصدره الرئيس زيلينسكي.</p></section>
+<section class="part"><p>تم الاستشهاد بـ Ghost of Kyiv كمصدر إلهام لمؤامرة لعبة الفيديو Ace Combat 8: Wings of Theve. في مراجعته لـ Mezha، قارن أوليغ دانيلوف قصتها بأسطورة Ghost of Kyiv، مشيرًا إلى أن اسم العاصمة الفخرية، Theve، يردد صدى كييف عند تقديمه كـ "Tiv" في المراجعة. كما قارن أيضًا دور الآس الأسطوري في الحفاظ على معنويات الأفراد العسكريين والمدنيين في أوسيان بالطريقة التي ساعدت بها القصص حول شبح كييف في الحفاظ على الروح المعنوية الأوكرانية خلال الأيام الأولى للغزو الروسي واسع النطاق لأوكرانيا.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="reptilian-conspiracy-theory">Reptilian conspiracy theory</a></div></div></div>
+
+<div class="rate" data-k="ghost-of-kyiv" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Ghost_of_Kyiv" target="_blank" rel="noopener">Wikipedia &mdash; Ghost of Kyiv</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Андрій Данкович / Andriy Dankovych, CC BY-SA 4.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Ghost_of_Kyiv" target="_blank" rel="noopener">ويكيبيديا &mdash; Ghost of Kyiv</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Андрій Данкович / Andriy Dankovych, CC BY-SA 4.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

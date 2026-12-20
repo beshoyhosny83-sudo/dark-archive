@@ -1,0 +1,293 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Guardians of the Lost Library" data-title-ar="حراس المكتبة المفقودة"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guardians of the Lost Library &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/guardians-of-the-lost-library"><meta property="og:url" content="https://strange-history.pages.dev/guardians-of-the-lost-library"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Guardians of the Lost Library"><meta property="og:description" content="Although afraid at the time of its creation of cramming too many historical details into the story, Rosa himself mentions in Uncle Scrooge #383 (November, 2008) that in fan mail he receives to this day, &quot;Guardians of the Lost Library&quot; to his own surprise is often referred to as &quot;&#x27;the best Rosa story&#x27; or &#x27;the best Duck story&#x27; or even &#x27;the best comic book story&#x27; (?!) that fans say they&#x27;ve ever read.&quot;">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Buried treasure" data-ar="الكنوز المدفونة">Buried treasure</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Buried treasure" data-ar="الكنوز المدفونة">Buried treasure</div><h1 data-en="Guardians of the Lost Library" data-ar="حراس المكتبة المفقودة">Guardians of the Lost Library</h1>
+<p class="hook" data-en="&quot;Guardians of the Lost Library&quot; is a 1993 comic book story made by Don Rosa for The Walt Disney Company, mentioned by Comics Buyer&#x27;s Guide as &quot;possibly the greatest comic book story of all time&quot;." data-ar="&quot;حراس المكتبة المفقودة&quot; هي قصة كتب هزلية من عام 1993 قام بكتابتها دون روزا لشركة والت ديزني، والتي ذكرتها مجلة كوميكس بيجرز &quot;دليل&quot; على أنها &quot;ربما أعظم قصة قصص هزلية على الإطلاق&quot;.">&quot;Guardians of the Lost Library&quot; is a 1993 comic book story made by Don Rosa for The Walt Disney Company, mentioned by Comics Buyer&#x27;s Guide as &quot;possibly the greatest comic book story of all time&quot;.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>9 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,095 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>&quot;Guardians of the Lost Library&quot; is a 1993 comic book story made by Don Rosa for The Walt Disney Company, mentioned by Comics Buyer&#x27;s Guide as &quot;possibly the greatest comic book story of all time&quot;. Although afraid at the time of its creation of cramming too many historical details into the story, Rosa himself mentions in Uncle Scrooge #383 (November, 2008) that in fan mail he receives to this day, &quot;Guardians of the Lost Library&quot; to his own surprise is often referred to as &quot;&#x27;the best Rosa story&#x27; or &#x27;the best Duck story&#x27; or even &#x27;the best comic book story&#x27; (?!) that fans say they&#x27;ve ever read.&quot;</p></section>
+<section class="part"><p>In this story Scrooge McDuck, Huey, Dewey and Louie, and General Snozzie search for the Lost Library of Alexandria. This story was Don Rosa&#x27;s first use of General Snozzie, the Junior Woodchucks bloodhound.</p></section>
+<section class="part"><p>The story was first published in the Danish Anders And &amp; Co. #1993-42; the first American publication was in Uncle Scrooge Adventures #27, in July 1994.</p></section>
+<section class="part"><h2>Background</h2></section>
+<section class="part"><p>Rosa created &quot;Guardians of the Lost Library&quot; at the request of Scandinavia-based, European Disney publisher Egmont in reference to the fact that Norway had officially declared 1993 to be &quot;The Year of The Book&quot; in order to promote reading (as the story was published in Norway and Denmark in 1993, one year prior to its first edition in the original English). Rosa figured that he would honor the written word best by sending the Ducks on an epic quest for the Library of Alexandria, where he:</p></section>
+<section class="part"><h2>Plot</h2></section>
+<section class="part"><p>Donald Duck and his nephews go to the new Woodchuck Museum to see the exhibit on artifacts from the first Junior Woodchucks. The nephews are particularly enthusiastic about an old, worn, massive volume that is the oldest known copy of the Junior Woodchucks Guidebook.</p></section>
+<section class="part"><p>Scrooge McDuck is also there to get a copy of the Guidebook, which he knows contains an enormous wealth of information. However, the scoutmaster refuses, on the regulation that McDuck is too old to join the organization, and only members are allowed to read its guidebook. Also the scoutmaster suspects, correctly, that Scrooge would use the information mainly to enrich himself, as he has recently done by acquiring the entire log books of the 16th century Spanish fleet to find lost treasures. Scrooge tells the nephews that he would like to find the Library of Alexandria for the same purpose. The head of The Junior Woodchucks organization agrees to sponsor Scrooge&#x27;s trip in the name of science as well as lend out General Snozzie, the Woodchucks bloodhound. Scrooge and the nephews set out to find the lost library, leaving behind Donald totally oblivious to the events as he sits constantly glued to the TV, currently holding the occupation of Scrooge&#x27;s Money Bin guard.</p></section>
+<section class="part"><p>They set out to Egypt, where they find an underground chamber with a million bronze tubes containing the original scrolls of the Library of Alexandria. Unfortunately, it turns out that the scrolls have long crumbled to dust. Cleopatra had however founded a special organization, &quot;The Guardians of the Great Library&quot;, to protect the unique book collection. Still in operation centuries later, the Guardians had extensive parchment copies made of the contents of the library, which were shipped to Byzantium, Greece around 400 AD, to become known as the Library of Constantinople.</p></section>
+<section class="part"><p>In Istanbul, modern-day Turkey, these &quot;100,000 parchment scrolls&quot; (&quot;perhaps they left out the plays and poetry&quot;) once were &quot;the light of the Dark Ages for 800 years&quot; and had &quot;the books from the great libraries of Islam&quot; added to them over time. However, the entire collection finally perished in a fire. Yet the contents survived, since for centuries the Orthodox monks had copied them into the modern technology of 10,000 manuscripts (with each hand-written book holding 10 original scrolls). This Byzantine Library of manuscripts was however stolen in 1204 in the Sack of Constantinople during the Fourth Crusade, with crusader knights bringing the books to Venice.</p></section>
+<section class="part"><p>In Venice, these books were kept in an abbey whose library henceforth &quot;sparked the Renaissance&quot;, inspired &quot;Leonardo and Michelangelo&quot;, and motivated Marco Polo and his father to journey to the Orient, paying back the library by adding the Great Books from Kublai Khan&#x27;s Empire of Cathay to it upon Marco&#x27;s return. The Venice Library was lost in 1485 during the collapse of the abbey&#x27;s bell tower, but following the invention of movable type printing by Johannes Gutenberg in 1439, the rotting books had been saved in their entirety by making their first typeset copy &quot;of about 1,000 volumes&quot;, with each typeset book containing 10 manuscripts.</p></section>
+<section class="part"><p>Inspired by Phoenician accounts dating 600 BCE of rich new lands beyond the Western ocean in the books, Lorenzo de Medici sent a bookdealer named Cristobal Colon in 1484 to buy these 1,000 volumes, but Colon never turned the books over to the Medici family. When Scrooge and the nephews find out that the English name of this bookdealer-turned sailor happens to be Christopher Columbus and that Columbus&#x27;s private library is in Seville, Spain, Scrooge is pacing out the door, &quot;already halfway across France&quot;.</p></section>
+<section class="part"><p>In the Biblioteca Colombina, they are forced to decipher Columbus&#x27; private notes hand-written in a secret, unknown code by means of the Woodchuck Guidebook, to find out Columbus had the library moved to Santo Domingo in 1498, far from the reach of the Medici and the Spanish King, but Ferdinand II of Aragon soon found out and had Columbus put into chains.</p></section>
+<section class="part"><p>Scrooge and the nephews hurry back to Duckburg (where they encounter Donald still in front of the TV, making condescending remarks about their passion for &quot;some dusty old library books&quot;) to search Scrooge&#x27;s above-mentioned Spanish logs to find out whether the library had ever been removed from the island. Apparently, Francisco Pizarro had it moved to his new capital, modern-day Lima, Peru in 1535, where beginning in 1551, the scholars at San Marcos University added &quot;all the knowledge of the Mayans, Aztecs, Incas, and Olmecs&quot;. When the Spanish tried to send the library home to Spain in 1579, the ships were captured by Sir Francis Drake. As the battle had damaged his own ship, Drake was forced to go ashore on the coast of Nova Albion, founding Fort Drake Borough which later became Duckburg, for the sole purpose of burying the library below the fort, on Killmotor Hill where Scrooge built his Money Bin in 1902 (see Fort Duckburg).</p></section>
+<section class="part"><p>Hurrying into old caves and bricked gangways Scrooge never explored before below the Bin, they find a large crypt full of old books. On closer inspection, only the covers are left, since the vellum pages turn out to have been eaten by rats. Scrooge is furious because the library seems to have perished once and for all.</p></section>
+<section class="part"><p>However, in the middle of the room stands a metal case, with the emblem of the Guardians of the Lost Library our heroes first saw in Egypt: an Ibis symbolizing Thoth, the Egyptian deity of wisdom and writing. An inscription on a metal plate by the last survivor of Drakeborough tells how he, on Drake&#x27;s orders, had the library condensed into one single volume with every information no other surviving book in the world included. As the Lost Library&#x27;s last guardian, he had this one book sealed into this rat-proof metal box. Scrooge is triumphant that the unique essence of the library seems to have survived after all, but upon opening the box he is deeply frustrated to find it empty.</p></section>
+<section class="part"><p>The nephews stitch the remaining puzzle together: the British didn&#x27;t find the library when they reoccupied Drakeborough, but Cornelius Coot, the founder of the City of Duckburg, found it during the late 18th century, and left the book to his son Clinton Coot, the founder of the Junior Woodchucks. The very volume that was on display in the Woodchuck Museum at the beginning of the story, it was used as the framework for the Junior Woodchuck&#x27;s Guidebook, the one and only book in the world that Scrooge cannot buy. This not only explains why the Guidebook facilitated them to follow the trail of the Lost Library all over the world with its enormous knowledge base, but also the fact the Junior Woodchuck&#x27;s logo, based on the letters J and two Ws, looks uncannily like the inverted Ibis emblem of the Guardians of the Lost Library.</p></section>
+<section class="part"><p>Later on, Scrooge comments on how depressed he is about not getting the books he has traveled all over the globe for, until the boys remind him that he would have had to turn the library over to Alexandria. Scrooge gets excited about how much money he saved on the fine he would have had to pay otherwise for 1,000,000 library scrolls each overdue for 2,000 years, and Donald complains about the noise drowning out the TV, muttering &quot;Cripes! They&#x27;re still going on about their stupid library! As if messing with books was as interesting as watching TV! Hah! That&#x27;ll be the day!&quot;</p></section>
+<section class="part"><h2>Historical accuracy</h2></section>
+<section class="part"><p>The story contains at least one potential historical error: It apparently claims that Alexander the Great intended Alexandria to be the capital of his empire. Actually, he built it to be the capital of Egypt but not of the entire empire. Babylon was the capital of Alexander&#x27;s empire, even though Alexandria became the capital of the diadochic Ptolemaic Kingdom under Alexander&#x27;s immediate successor Ptolemy I Soter.</p></section>
+<section class="part"><p>The exact quote found in &quot;Guardians of the Lost Library&quot;, &quot;The city was founded by Alexander the Great in the fourth century B. C. to be the capital of his empire!&quot; is a bit ambiguous, meaning either that it was Alexander&#x27;s direct personal intention or that it was about to happen independently of whatever Alexander had intended.</p></section>
+<section class="part"><h2>Disney reference</h2></section>
+<section class="part"><p>Scrooge makes a reference to Mickey Mouse not being published anymore. That was true during the time this story was first published but it was mainly used as an inside joke.</p></section>
+<section class="part"><h2>Duckburg genealogy</h2></section>
+<section class="part"><p>The names Fulton Gearloose and Clinton Coot were first used in this story but it was not revealed that they were the fathers of Gyro Gearloose and Grandma Duck, respectively.</p></section>
+<section class="part"><h2>Other stories by Don Rosa</h2></section>
+<section class="part"><p>&quot;Guardians of the Lost Library&quot; was later referenced in Part 10: The Invader of Fort Duckburg (1994), of Don Rosa&#x27;s The Life and Times of Scrooge McDuck where in 1902 the first three Junior Woodchucks are expelled from their former headquarter, the ruins of Fort Duckburg recently bought by Scrooge. As the boyscouts walk down Killmotor Hill, along with some JWC pennants they carry a large, old volume with the Iris Emblem of the Guardians of the Lost Library with them. One of the Junior Woodchucks says &quot;Someday we&#x27;ve just got to make pocket-size copies of this monster!&quot;</p></section>
+<section class="part"><p>As the condensed book passed on by the last survivor of Drakeborough and found by Clinton Coot is the framework for the first edition of the Junior Woodchucks Guidebook, in Rosa&#x27;s later story The Lost Charts of Columbus (1995), the Junior Woodchucks intend to raise funds for excavations at the site of Cleopatra&#x27;s hidden library in Egypt before it was brought to Byzantium. So they organize a raffle and Gladstone Gander wins a fishing trip to Canada, where he recovers the Golden Helmet from Barks&#x27;s eponymous story, allowing Azure Blue to resume his plans of owning North America. Above-mentioned ancient Phoenician accounts of the Americas having inspired Lorenzo de Medici and Christopher Columbus in &quot;Guardians of the Lost Library&quot; are revisited in this story as well.</p></section>
+<section class="part"><h2>Publication history</h2></section>
+<section class="part"><p>&quot;Guardians of the Lost Library&quot; was first published in Uncle Scrooge Adventures #27, July, 1994. Compared to European prints, this original English-language edition was of a poor quality where on a number of pages the CMYK printing plates had been misaligned resulting in more than obvious color fringing.</p></section>
+<section class="part"><p>The story was eventually re-published at a higher printing quality in Gemstone&#x27;s 60 Years of Uncle $crooge celebratory edition Uncle Scrooge #383, November, 2008 (which turned out to be Gemstone&#x27;s ultimate Disney comic publication, as Boom! Kids was about to take over publishing Disney&#x27;s classic characters starting September, 2009). Again, original art by Rosa was used for the cover, however the artwork used for the 2008 reprint had been initially made by Rosa not specifically as cover art but as part of a series of collectibles related to his stories that had been originally published by French Disney magazine Picsou Magazine in 2004. While the 2008 reprint featured a superior printing quality and the 2008 cover was shaded as usual with North American Disney comics, with the reprinted story itself Gemstone replaced Gladstone Publishing&#x27;s 1994 finer-graded colorization featuring many soft gradients with Egmont&#x27;s European solid-hue color scheme.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>&quot;حراس المكتبة المفقودة&quot; هي قصة كتب هزلية من عام 1993 قام بكتابتها دون روزا لشركة والت ديزني، والتي ذكرتها مجلة كوميكس بيجرز &quot;دليل&quot; على أنها &quot;ربما أعظم قصة قصص هزلية على الإطلاق&quot;. رغم خوف روزا نفسها من أن تحشر في القصة تفاصيل تاريخية كثيرة في القصة، رغم خوفها في وقت خلقها من تجميعها، فقد ذكرت في كتابها في العم سكرودج رقم 383 (تشرين الثاني/نوفمبر 2008) أنه في بريد المعجبين الذي يتلقاه حتى اليوم، &quot;حراس المكتبة المفقودة&quot; إلى مفاجأته غالباً ما يشار إليهم بـ &quot;أفضل قصة روزا&quot; أو &quot;أفضل قصة بطة&quot; أو حتى &quot;أفضل قصة كتب هزلية&quot; (؟) التي يقول المعجبون أنهم قرأوها من قبل.&quot;</p></section>
+<section class="part"><p>في هذه القصة، يبحث Scrowge McDuck، هوي، ديوي، لوي، والجنرال سنوزي عن مكتبة الاسكندرية المفقودة. هذه القصة كانت أول استخدام دون روزا للجنرال سنوزي، كلب وودشاكز البوليسي.</p></section>
+<section class="part"><p>نشرت القصة لأول مرة في الدانمارك أندرس و وشركاه. #1993-42؛ أول منشور أمريكي كان في العم سكروج المغامرات رقم 27، في يوليو 1994.</p></section>
+<section class="part"><h2>أولاً - معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات</h2></section>
+<section class="part"><p>أنشأ روزا &quot;غوارديان المكتبة المفقودة&quot; بناء على طلب من ناشر ديزني الأوروبي في إغمونت، الذي يقوم على أساس اسكندنافية، بالإشارة إلى حقيقة أن النرويج أعلنت رسميا أن عام 1993 هو &quot;سنة الكتاب&quot; من أجل الترويج للقراءة (حيث نشرت القصة في النرويج والدانمرك في عام 1993، قبل سنة من أول طبعة لها في اللغة الإنجليزية الأصلية). تصورت روزا أنه سيكرم الكلمة المكتوبة أفضل بإرسال البطات في رحلة ملحمية لمكتبة الاسكندرية حيث قال:</p></section>
+<section class="part"><h2>المسود</h2></section>
+<section class="part"><p>(دونالد داك) وأبناء أخته يذهبون إلى متحف (وودتشوك) الجديد لرؤية المعرض على التحف من أول (جونيور وودتشوك) وأبناء الأخوين متحمسون بشكل خاص لكتاب قديم، مُهَل، ضخم، وهو أقدم نسخة معروفة من دليل جونيور وودتشوكس.</p></section>
+<section class="part"><p>و(سكروج ماكداك) هناك أيضاً للحصول على نسخة من الدليل، الذي يعرف أنه يحتوي على ثروة هائلة من المعلومات. ومع ذلك، يرفض مدير الكشافة، على أساس اللائحة التي ماكداك هو كبير جدا للانضمام إلى المنظمة، والأعضاء فقط يسمح لقراءة دليلها. كما أن الكشافة المشتبه بهم أيضاً، صحيح، أن سكروجي سيستخدم المعلومات أساساً لإثراء نفسه، كما فعل مؤخراً من خلال الحصول على كامل السجلات من الأسطول الأسباني للقرن السادس عشر لإيجاد الكنوز المفقودة. يخبر سكروج أبناء الأخ برغبته في العثور على مكتبة الاسكندرية لنفس الغرض. رئيس منظمة (جونيور وودتشوكس) وافق على رعاية رحلة (سكروج) باسم العلم، وكذلك إقراض الجنرال (سنوزي)، كلب (وودتشوكس) البوليسي. وحاول سكروج وأبناء الأخوتين العثور على المكتبة المفقودة تاركين وراءهم دونالد غافلين تماما عن الأحداث بينما يجلس دائما ملتصقا بالتلفاز</p></section>
+<section class="part"><p>فذهبوا الى مصر حيث وجدوا غرفة تحت الارض بها مليون انبوب برونزي تحتوي على الاماكن الاصلية لمكتبة الاسكندرية. لسوء الحظ، اتضح أنّ المخطوطات قد انهارت إلى غبار منذ فترة طويلة. على أي حال، أسست كليوباترا منظمة خاصة، &quot;حراس المكتبة الكبرى&quot; لحماية مجموعة الكتب الفريدة. وبعد قرون من ذلك ، كان لدى الحراس نسخ ورقية واسعة النطاق من محتويات المكتبة ، التي شحنت الى بيزنطيوم ، اليونان نحو ٤٠٠ م ، لتصبح معروفة باسم مكتبة القسطنطينية.</p></section>
+<section class="part"><p>في اسطنبول، تركيا الحديثة، هذه &quot;ألف ألف من مخطوطات الرق&quot; (ربما تركوا المسرحيات والشعر) كانت ذات مرة &quot;ضوء العصور المظلمة لمدة 800 سنة&quot; وكان &quot;كتب من مكتبات الإسلام العظيمة&quot; تضاف إليها بمرور الوقت. ومع ذلك، فقد انقضى على المجموعة بأكملها في نهاية المطاف في حريق. ومع ذلك، فإن المحتويات بقيت على قيد الحياة، حيث أن الرهبان الأرثوذكس كانوا قد نسخوها لقرون في التكنولوجيا الحديثة لـ 000 10 مخطوط (مع كل كتاب مكتوب بخط اليد يحمل 10 أحرف أصلية). غير ان مكتبة المخطوطات البيزنطية هذه سُرقت سنة ١٢٠٤ في حقيبة القسطنطينية خلال الحملة الصليبية الرابعة ، مع احضار الفرسان الصليبيون الكتب الى البندقية.</p></section>
+<section class="part"><p>في البندقية، تم الاحتفاظ بهذه الكتب في دير الذي من الآن فصاعداً في مكتبة &quot;ركن النهضة&quot;، ألهمت &quot;ليناردو وميشيل أنجلو&quot;، وحفزت ماركو بولو ووالده على السفر إلى الشرق، فُقدت مكتبة البندقية في عام 1485 أثناء انهيار برج جرس الدير، ولكن بعد اختراع الطباعة من النوع المنقول من قبل يوهانس غوتنبرغ في عام 1439، تم حفظ الكتب المتعفنة بأكملها من خلال جعل نسختها الأولى من النسخ المطبوعة &quot;من حوالي 1000 مجلد&quot;، مع كل كتاب من كتب الطباعة يحتوي على 10 مخطوطات.</p></section>
+<section class="part"><p>استلهم لورينزو دي ميديشي من حسابات فينيزية تعود إلى 600 قبل الميلاد من أراضي جديدة غنية خارج المحيط الغربي في الكتب، وأرسل كتاب failer اسمه كريستوبال كولون في عام 1484 لشراء هذه المجلدات 1000، ولكن كولون لم يسلم الكتب إلى عائلة ميديتشي. عندما يكتشف سكروج وأبناء الأخ أن الاسم الإنجليزي لهذا المُدير للكتب البحار المُتحول هو كريستوفر كولومبوس وأن مكتبة كولومبوس الخاصة في إشفيل، إسبانيا، فإن سكروج يُخرج من الباب، &quot;بالفعل في منتصف الطريق عبر فرنسا&quot;.</p></section>
+<section class="part"><p>في كولومبينا، يضطرون إلى فك رموز مذكرات كولومبوس الخاصة المكتوبة يدويا في سر، غير معروفة بواسطة دليل Woodchuk، لمعرفة أن كولومبوس انتقل المكتبة إلى سانتو دومينغو في عام 1498، بعيدا عن متناول ميديتشي والملك الإسباني، ولكن فرديناند الثاني من أراغون سرعان ما اكتشف ذلك ووضع كولومبوس في سلاسل.</p></section>
+<section class="part"><p>وسرعان ما يعود سكروجي وأبناء الأخ إلى داكبورغ (حيث يواجهون دونالد لا يزال أمام التلفزيون، وإبداء ملاحظات مهذبة حول شغفهم ل &quot;بعض كتب المكتبة القديمة المغبرة&quot;) للبحث في سجلات سكروج الأسبانية المذكورة أعلاه لمعرفة ما إذا كانت المكتبة قد تم نقلها من الجزيرة. على ما يبدو، كان فرانسيسكو بيزارو قد انتقل إلى عاصمة جديدة له، ليما الحديثة، بيرو في عام 1535، حيث بدأ في 1551، وعندما حاول الاسپانيون ارسال المكتبة الى اسبانيا عام ١٥٧٩ ، استولى السير فرانسيس دريك على السفن. وبما أن المعركة ألحقت أضرارا بسفينة دريك، فقد اضطر إلى الذهاب إلى الشاطئ على ساحل نوفا ألبيون، حيث أسس فورت دريك بورو، الذي أصبح لاحقا داكبورغ، لغرض وحيد هو دفن المكتبة تحت الحصن، في تل كيلموتر، حيث بنى سكروغ ماله بن في عام 1902 (انظر فورت داكبورغ).</p></section>
+<section class="part"><p>وسرعان ما يسرعون الى كهوف قديمة و طرق عصابات مطبوخة لم يكتشفوا قط قبل تحت بن، يجدون سرداب كبير مليء بالكتب القديمة. وعند التفتيش عن قرب، لا يبقى سوى الأغطية، حيث أن صفحات الفيلوم تبين أنها قد أكلت من قبل الجرذان. (سكروج) غاضب لأن المكتبة يبدو أنها قد هلكت نهائياً</p></section>
+<section class="part"><p>ومع ذلك، في وسط الغرفة، توجد حالة معدنية، مع شعار حراس المكتبة المفقودة، التي شاهدها أبطالنا لأول مرة في مصر: مُحَرِّس يرمز إلى ثوث، إله الحكمة والكتابة المصري. نقش على لوحة معدنية من قبل آخر ناجي من دريكبورو ينبئ كيف أنه بناء على أوامر دريك، كوصي أخير على المكتبة المفقودة، كان لديه كتاب واحد مُختَصَم في هذا الصندوق المعدني المضاد للجرذان. وانتصر سكروجي في ان الجوهر الفريد للمكتبة يبدو انه نجا بعد كل شيء ، ولكن عند فتح الصندوق ، فهو محبط جدا ان يجده فارغا.</p></section>
+<section class="part"><p>يُخَطِّط أبناء الأخوان اللغز المتبقي معاً: لم يجد البريطانيون المكتبة عندما أعادوا احتلال دريكبورو، ولكن كورنيليوس كوت، مؤسس مدينة داكبورغ، وجدها في أواخر القرن الثامن عشر، وترك الكتاب لابنه كلينتون كوت، مؤسس الوادشاك الأصغر. المجلد ذاته الذي كان معروضاً في متحف وودشاك في بداية القصة، استخدم كإطار لدليل دليل وودشاك الصغير، الكتاب الوحيد في العالم الذي لا يستطيع سكروج شراؤه. هذا لا يفسر فقط لماذا قام الدليل بتسهيلهم لمتابعة أثر المكتبة المفقودة في جميع أنحاء العالم بقاعدة معارفها الهائلة، ولكن أيضا حقيقة أن شعار جونيور وودتشاك،</p></section>
+<section class="part"><p>لاحقا ، يعلِّق سكروڠ على مدى كآبته على عدم حصوله على الكتب التي سافر اليها في كل انحاء العالم ، حتى يذكره الاولاد انه كان سيضطر الى تحويل المكتبة الى الاسكندرية. (سكروج) يتحمس حول مقدار المال الذي وفره على الغرامة التي كان سيدفعها لولا أنّه كان سيدفع مليون مكتبة لـ 000 1 ملفّ تأخر كلّ منها لـ 2000 سنة، و(دونالد) يشكو من الضجيج الذي يُغرق التلفاز، مازالوا يتحدثون عن مكتبتهم الغبية كما لو أن العبث مع الكتب كان مثيراً للاهتمام مثل مشاهدة التلفاز! ماه! &quot;هذا سيكون اليوم&quot;</p></section>
+<section class="part"><h2>الدقة في الأصول</h2></section>
+<section class="part"><p>تحتوي القصة على خطأ تاريخي محتمل واحد على الأقل: فهي تدعي على ما يبدو أن ألكسندر الأكبر كان ينوي أن تكون الاسكندرية عاصمة لإمبراطوريته. في الواقع، هو بناها لتكون عاصمة مصر ولكن ليس الإمبراطورية بأكملها. كانت بابل عاصمة إمبراطورية الإسكندر، على الرغم من أن الإسكندرية أصبحت عاصمة المملكة القديمة في ظل الخلف المباشر الإسكندري لبوليموس الأول سوتر.</p></section>
+<section class="part"><p>الاقتباس الدقيق من &quot;غوارديان المكتبة المفقودة&quot; &quot;المدينة أسسها الإسكندر الأكبر في القرن الرابع قبل الميلاد&quot; جيم - &quot;أن تكون عاصمة امبراطوريته&quot; غامضة بعض الشيء، بمعنى إما أنها كانت نية (الاسكندر) الشخصية المباشرة أو أنها كانت على وشك أن تحدث بشكل مستقل عن أي شيء كان يقصده (الاسكندر).</p></section>
+<section class="part"><h2>&amp; مرجعية</h2></section>
+<section class="part"><p>يشير (سكروج) إلى أن (ميكي ماوس) لم يعد ينشر بعد الآن كان ذلك صحيحاً خلال الوقت الذي نشرت فيه هذه القصة لأول مرة لكنها كانت تستخدم أساساً كمزحة داخلية.</p></section>
+<section class="part"><h2>الصنفان</h2></section>
+<section class="part"><p>الاسمان فولتون جيرلوس و كلينتون كوت استخدما لأول مرة في هذه القصة ولكن لم يكشف أنهما كانا أبوي جيرو جيرلوس و الجدة داك على التوالي.</p></section>
+<section class="part"><h2>قصص أخرى لدون روزا</h2></section>
+<section class="part"><p>تم الرجوع إلى &quot;حراس المكتبة المفقودة&quot; في وقت لاحق في الجزء 10: غزو فورت داكبورغ (1994)، من دون روزا &#x27;حياة و أوقات سكروج ماكدوك حيث في عام 1902 تم طرد أول ثلاثة من صغار الحواش من مقرهم السابق، أنقاض فورت داكبورغ اشتراها مؤخرا من قبل سكروغ. بينما تَمْشي المُتَنَاوُلَ أسفل تلّ Killmotr، جنباً إلى جنب مع بعض بَنَتِي JWC هم يَحْملونَ a حجم كبير قديم مَع رمزِ إيريس لحراس المكتبةِ المفقودةِ مَعهم. أحد المبتدئين في (وودتشوكس) يقول &quot;يوماً ما علينا أن نصنع نسخ من هذا الوحش&quot;</p></section>
+<section class="part"><p>كما أن الكتاب المُكثف الذي أُمر به آخر ناجي من دريكبورو والذي وجده كلينتون كوت هو إطار الطبعة الأولى من دليل كتاب وودتشوكس الصغير، في قصة روزا اللاحقة، الرسوم البيانية المفقودة لـ كولومبوس (1995)، يعتزم الوادشاكس الصغير جمع الأموال للحفريات في موقع مكتبة كليوباترا المخفية في مصر قبل أن يتم إحضارها إلى بيزنطة. لذا قاموا بتنظيم يانصيب و (غلادستون غاندر) فاز برحلة صيد إلى كندا، حيث قام باستعادة الخوذة الذهبية من قصة (باركس) المُسمّاة، كما أن هذه القصة تعيد النظر في الروايات القديمة للفنطيين من الأمريكتين التي سبق ذكرها والتي ألهمت لورينزو دي ميديتشي وكريستوفر كولومبوس في &quot;غوارديان المكتبة المفقودة&quot; في هذه القصة أيضا.</p></section>
+<section class="part"><h2>تاريخ النشر</h2></section>
+<section class="part"><p>&quot;حراس المكتبة المفقودة&quot; نشر لأول مرة في العم سكرودج المغامرات رقم 27، يوليو، 1994. وبالمقارنة مع البصمات الأوروبية، كانت هذه الطبعة الأصلية من اللغة الانكليزية سيئة النوعية حيث في عدد من الصفحات، كانت لوحات طباعة CMYK غير متوائمة مما أدى إلى زيادة التلوين أكثر من واضحة.</p></section>
+<section class="part"><p>في نهاية المطاف تم إعادة نشر القصة في أعلى مستوى من جودة الطباعة في جيمستون في 60 سنة من سنوات العم من الـ 60 من العم وحفلات الاحتفالات طبعة العم سكروغ #383، نوفمبر 2008، (التي تبين أنها في نهاية المطاف من منشورات ديزني الهزلية، كما بوو! كان الأطفال على وشك تولي نشر شخصيات ديزني الكلاسيكية ابتداء من سبتمبر 2009. ومرة أخرى، استخدمت روزا فنها الأصلي في الغلاف، غير أن الأعمال الفنية المستخدمة في إعادة طبع عام 2008 كانت قد أعدتها روزا في البداية ليس على وجه التحديد كفن غلاف بل كجزء من سلسلة من المقتنيات المتصلة بقصصه التي نشرتها أصلا مجلة ديزني الفرنسية Picsou Gaze في عام 2004. في حين أن إعادة طبع 2008 أظهرت جودة طباعة أعلى و غطاء 2008 تم ظلالها كالمعتاد مع أمريكا الشمالية الهزلي ديزني، مع إعادة طباعة القصة نفسها غيمستون استبدلت Gimstone في عام 1994 Gladstone Publishing لغدستون في عام 1994 التلوين المرتبة على درجات دقيقة مع العديد من تدرجات لينة مع مخطط Egmont الأوروبي لللون الصلب.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="treasure-under-glass">Treasure under Glass</a></div></div></div>
+
+<div class="rate" data-k="guardians-of-the-lost-library" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Guardians_of_the_Lost_Library" target="_blank" rel="noopener">Wikipedia &mdash; Guardians of the Lost Library</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Guardians_of_the_Lost_Library" target="_blank" rel="noopener">ويكيبيديا &mdash; Guardians of the Lost Library</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

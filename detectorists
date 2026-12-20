@@ -1,0 +1,289 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Detectorists" data-title-ar="Detectorists"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Detectorists &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/detectorists"><meta property="og:url" content="https://strange-history.pages.dev/detectorists"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Detectorists"><meta property="og:description" content="It is written and directed by Mackenzie Crook, who also stars alongside Toby Jones.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Buried treasure" data-ar="الكنوز المدفونة">Buried treasure</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Buried treasure" data-ar="الكنوز المدفونة">Buried treasure</div><h1 data-en="Detectorists" data-ar="Detectorists">Detectorists</h1>
+<p class="hook" data-en="Detectorists is a British comedy television series first broadcast on BBC Four in October 2014." data-ar="">Detectorists is a British comedy television series first broadcast on BBC Four in October 2014.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>5 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,126 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Detectorists is a British comedy television series first broadcast on BBC Four in October 2014. It is written and directed by Mackenzie Crook, who also stars alongside Toby Jones.</p></section>
+<section class="part"><p>The main characters are keen to point out that they are metal detectorists (people) and not metal detectors (the equipment they use), hence the series title.</p></section>
+<section class="part"><p>The series is set in the fictional small town of Danebury in north Essex. The plot revolves around the lives, loves and metal-detecting ambitions of Andy and Lance, members of the Danebury Metal Detecting Club. The main filming location for the series was Framlingham, a small market town in Suffolk.</p></section>
+<section class="part"><p>Detectorists won a BAFTA at the 2015 British Academy Television Awards for Television Scripted Comedy. In May 2019, it was voted 19th in a Radio Times list of Britain&#x27;s 20 favourite sitcoms by a panel that included sitcom writers and actors. The series was filmed using a single-camera setup approach. The show had three series from 2014 to 2017, with Christmas specials airing in 2015 and 2022.</p></section>
+<section class="part"><h2>Series 2 (2015)</h2></section>
+<section class="part"><p>Series 2 commenced filming in July 2015 and was broadcast from October of that year. The first episode starts with a three-minute sequence showing an Anglo-Saxon priest carrying a holy book and an aestel (a pointer stick similar to that associated with the Alfred Jewel) in a sack and fleeing mounted spearmen. He buries the sack near a standing stone. Time-lapse photography then shows the wooden handle of the aestel decaying, leaving only the jewelled section. The shot pans upwards to reveal Andy and Lance walking across the field in the present day, detecting as they go. Having had no success, they decide to look up the hill. The jewel is shown again, still buried, at the beginning of subsequent episodes.</p></section>
+<section class="part"><h2>Series 3 (2017)</h2></section>
+<section class="part"><p>In March 2017, the BBC released a statement confirming the filming of a third and final series. It was filmed in the summer of 2017 and broadcast from November of that year.</p></section>
+<section class="part"><p>The first episode ends with a historical timeline sequence, backed by the song &quot;Magpie&quot; by The Unthanks. Reviewing the opening episode for The Guardian, Sam Wollaston said: &quot;Mackenzie Crook and Toby Jones shine in the third and final series of this beautifully written and performed slice of life.&quot;</p></section>
+<section class="part"><h2>Christmas Special (2022)</h2></section>
+<section class="part"><p>A 75-minute Christmas special was announced in May 2022. The episode aired on BBC Two on 26 December 2022. It was released on DVD in 2023.</p></section>
+<section class="part"><p>Trouble stalks the Danebury Metal Detecting Club when the local council propose demolition of their base, the local scout hut. The club missed out on a large finder’s fee (for the gold found at the end of the previous series), which instead went to &quot;Simon and Garfunkel&quot;, and need to find a way to raise funds to save the hall.</p></section>
+<section class="part"><h2>Production</h2></section>
+<section class="part"><p>Detectorists was announced by the BBC on 31 January 2014. The series was a Channel X and Lola Entertainment co-production.</p></section>
+<section class="part"><p>Although the series is set in Essex, it was mainly filmed in neighbouring Suffolk, with Framlingham used as a major location. Other locations used in filming include Orford, where Orford Primary School was used as the outside of Becky&#x27;s school, Great Glemham, where interior pub scenes were filmed, and Ipswich. In series 2, the round-tower church at Aldham was used as a recurring location. One location in Essex was used in Detectorists: the scenes involving Lance&#x27;s girlfriend Toni&#x27;s houseboat, &#x27;Elsie&#x27;, were filmed at Paper Mill Lock, Little Baddow. Locations were sourced by Creative England.</p></section>
+<section class="part"><p>Upon deciding to finish the show at the end of series 3, Crook commented &quot;… it took a while to realise that I did want to do six more episodes to finish. I don&#x27;t want to make any sort of big, dramatic announcement that &#x27;never again&#x27;, but I can&#x27;t see myself going back to it.&quot;</p></section>
+<section class="part"><p>Despite ruling out further episodes at the end of series 3, Crook suggested in December 2020 that a fourth series was not out of the question, saying &quot;I&#x27;m just starting the process of thinking &#x27;yeah, we should get the old band back together&#x27;.&quot;</p></section>
+<section class="part"><p>When asked about the possibility of Detectorists returning for a fourth series after the 2022 Christmas special, Crook responded &quot;I’m going to give the same answer I gave at the end of the third series; &quot;probably not&quot;. I guess, dot dot dot, I mean, where can you go after this?&quot;</p></section>
+<section class="part"><p>In December 2024, the BBC screened a 19-minute programme, Mackenzie Crook Remembers… Detectorists, in which Crook reminisces about the making of the series.</p></section>
+<section class="part"><h2>Broadcast</h2></section>
+<section class="part"><p>Overseas, the series premiered in Australia on 9 November 2015 on BBC First. In the United States, the series premiered on streaming subscription service Acorn TV in August 2015.</p></section>
+<section class="part"><h2>Critical response</h2></section>
+<section class="part"><p>Series one of Detectorists was met with positive reviews from a number of UK and US media outlets. David Renshaw, writing for The Guardian, had particular praise for the &quot;delightful double-act&quot; Mackenzie Crook and Toby Jones. Renshaw points to the &quot;biggest ratings BBC4 has ever had for a comedy&quot; as evidence that &quot;Detectorists has clearly struck the sort of gold that Lance and Andy spend hours sweeping the fields for&quot;. Rupert Hawksley, writing for The Daily Telegraph, was particularly impressed with Crook&#x27;s &quot;first-rate writing&quot; and remarked in his review that series one &quot;has all the markings of a classic sitcom&quot;.</p></section>
+<section class="part"><p>Ellen E. Jones of The Independent said that while the show &quot;requires some patience. it has turned out to be one of the best new sitcoms of the year&quot;.</p></section>
+<section class="part"><p>In the US media, The New York Times writer Mike Hale describes Detectorists as a &quot;distinctive creation – not for everyone, but bound to be fiercely loved by those who fall into its rhythms&quot;. Robert Lloyd of the Los Angeles Times &quot;can&#x27;t recommend it enough&quot;, saying: &quot;Like the ordinary lives it magnifies, Detectorists has the air of seeming to be small and immense at once, to be about hardly anything and almost everything. It is full of space and packed with life.&quot;</p></section>
+<section class="part"><p>When the programme returned for a second series, the response was again positive.</p></section>
+<section class="part"><p>On the completion of the third and final series, Radio Times website reviewer Mark Braxton wrote &quot;The series finale. is one of the most satisfying conclusions ever. Series one and two both ended in clever and memorable ways: bittersweet and punch-the-air respectively. But the series three finale has a real poetry to it; Crook seems to be saying: &#x27;Yes, that&#x27;s where we&#x27;ll leave it – I&#x27;m happy with that.&#x27;&quot;</p></section>
+<section class="part"><p>In 2019, The Guardian ranked Detectorists at number 38 in their list of &quot;The 100 best TV shows of the 21st century&quot;.</p></section>
+<section class="part"><p>The series received praise for its authentic portrayal of &quot;a gentler side to maleness and male bonding&quot;, with Ben Dowell of The Times describing the show as being &quot;steeped in a gentle kindness that I hadn&#x27;t seen before&quot;.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>Detectorists هو مسلسل تلفزيوني كوميدي بريطاني تم بثه لأول مرة على بي بي سي فور في أكتوبر 2014. وهو من تأليف وإخراج ماكنزي كروك، الذي يلعب دور البطولة أيضًا بجانب توبي جونز.</p></section>
+<section class="part"><p>تحرص الشخصيات الرئيسية على الإشارة إلى أنهم كاشفو معادن (أشخاص) وليسوا كاشفات معادن (المعدات التي يستخدمونها)، ومن هنا جاء عنوان المسلسل.</p></section>
+<section class="part"><p>تدور أحداث المسلسل في بلدة دانبري الصغيرة الخيالية في شمال إسيكس. تدور الحبكة حول حياة آندي ولانس وأحبائهم وطموحاتهم في الكشف عن المعادن، أعضاء نادي دانبري للكشف عن المعادن. كان موقع التصوير الرئيسي للمسلسل هو فراملينجهام، وهي مدينة سوق صغيرة في سوفولك.</p></section>
+<section class="part"><p>فاز Detectorists بجائزة BAFTA في حفل توزيع جوائز تلفزيون الأكاديمية البريطانية لعام 2015 عن الكوميديا ​​التلفزيونية المكتوبة. في مايو 2019، تم التصويت عليها في المرتبة 19 في قائمة راديو تايمز التي تضم 20 مسلسلًا كوميديًا مفضلاً في بريطانيا من قبل لجنة ضمت مؤلفي وممثلي المسلسلات الهزلية. تم تصوير المسلسل باستخدام أسلوب إعداد الكاميرا الواحدة. كان العرض مكونًا من ثلاث سلاسل من عام 2014 إلى عام 2017، مع بث عروض عيد الميلاد الخاصة في عامي 2015 و2022.</p></section>
+<section class="part"><h2>السلسلة 2 (2015)</h2></section>
+<section class="part"><p>بدأ تصوير المسلسل الثاني في يوليو 2015 وتم بثه اعتبارًا من أكتوبر من ذلك العام. تبدأ الحلقة الأولى بتسلسل مدته ثلاث دقائق يُظهر كاهنًا أنجلو ساكسونيًا يحمل كتابًا مقدسًا و إستل (عصا مؤشر مشابهة لتلك المرتبطة بجوهرة ألفريد) في كيس ورماح هاربين. يدفن الكيس بالقرب من حجر قائم. يُظهر التصوير الفوتوغرافي بفواصل زمنية بعد ذلك المقبض الخشبي للإستل وهو يتحلل، ولم يتبق سوى الجزء المرصع بالجواهر. تتحرك اللقطة لأعلى لتكشف عن آندي ولانس وهما يسيران عبر الملعب في الوقت الحاضر، ويكتشفان تحركهما. بعد عدم تحقيق أي نجاح، قرروا البحث عن التل. تظهر الجوهرة مرة أخرى وهي لا تزال مدفونة في بداية الحلقات اللاحقة.</p></section>
+<section class="part"><h2>السلسلة 3 (2017)</h2></section>
+<section class="part"><p>في مارس 2017، أصدرت هيئة الإذاعة البريطانية بيانًا أكدت فيه تصوير المسلسل الثالث والأخير. تم تصويره في صيف 2017 وتم بثه اعتبارًا من نوفمبر من ذلك العام.</p></section>
+<section class="part"><p>تنتهي الحلقة الأولى بتسلسل زمني تاريخي مدعوم بأغنية "Magpie" للفنان The Unthanks. بمراجعة الحلقة الافتتاحية لـ The Guardian، قال سام ولاستون: "يتألق ماكنزي كروك وتوبي جونز في السلسلة الثالثة والأخيرة من شريحة الحياة المكتوبة والمؤدية بشكل جميل."</p></section>
+<section class="part"><h2>عرض خاص لعيد الميلاد (2022)</h2></section>
+<section class="part"><p>تم الإعلان عن عرض خاص لعيد الميلاد مدته 75 دقيقة في مايو 2022. وتم بث الحلقة على بي بي سي تو في 26 ديسمبر 2022. وتم إصدارها على قرص DVD في عام 2023.</p></section>
+<section class="part"><p>تطارد المشاكل نادي Danebury للكشف عن المعادن عندما يقترح المجلس المحلي هدم قاعدتهم، كوخ الكشافة المحلي. فات النادي رسوم مكتشف كبيرة (مقابل الذهب الذي تم العثور عليه في نهاية السلسلة السابقة)، والتي ذهبت بدلاً من ذلك إلى "Simon and Garfunkel"، ويحتاج إلى إيجاد طريقة لجمع الأموال لإنقاذ القاعة.</p></section>
+<section class="part"><h2>الإنتاج</h2></section>
+<section class="part"><p>تم الإعلان عن Detectorists بواسطة BBC في 31 يناير 2014. كان المسلسل عبارة عن إنتاج مشترك للقناة X و Lola Entertainment.</p></section>
+<section class="part"><p>على الرغم من أن أحداث المسلسل تدور أحداثها في إسيكس، إلا أنه تم تصويره بشكل أساسي في سوفولك المجاورة، مع استخدام فراملينجهام كموقع رئيسي. تشمل المواقع الأخرى المستخدمة في التصوير أورفورد، حيث تم استخدام مدرسة أورفورد الابتدائية كواجهة خارجية لمدرسة بيكي، وجريت جليمهام، حيث تم تصوير مشاهد الحانة الداخلية، وإيبسويتش. في السلسلة 2، تم استخدام الكنيسة ذات البرج الدائري في الدهام كموقع متكرر. تم استخدام موقع واحد في Essex في Detectorists: تم تصوير المشاهد التي تتضمن المركب العائم لصديقة لانس، "Elsie"، في Paper Mill Lock، Little Baddow. تم تحديد المواقع بواسطة Creative England.</p></section>
+<section class="part"><p>عند اتخاذ قرار بإنهاء العرض في نهاية السلسلة 3، علق كروك "... لقد استغرق الأمر بعض الوقت لأدرك أنني أريد القيام بست حلقات أخرى حتى النهاية. لا أريد أن أقوم بأي نوع من الإعلان الدرامي الكبير الذي "لن يحدث مرة أخرى أبدًا"، لكن لا أستطيع أن أرى نفسي أعود إليه."</p></section>
+<section class="part"><p>على الرغم من استبعاد المزيد من الحلقات في نهاية السلسلة 3، اقترح كروك في ديسمبر 2020 أن السلسلة الرابعة ليست مستبعدة، قائلاً "لقد بدأت للتو عملية التفكير" نعم، يجب أن نعيد الفرقة القديمة معًا "."</p></section>
+<section class="part"><p>عندما سئل عن إمكانية عودة Detectorists لسلسلة رابعة بعد عرض عيد الميلاد لعام 2022، أجاب كروك "سأقدم نفس الإجابة التي قدمتها في نهاية السلسلة الثالثة؛ "ربما لا". أعتقد، نقطة، نقطة، أعني، أين يمكنك الذهاب بعد هذا؟"</p></section>
+<section class="part"><p>في ديسمبر 2024، عرضت هيئة الإذاعة البريطانية برنامجًا مدته 19 دقيقة، ماكنزي كروك يتذكر... الكاشفون، حيث يتذكر كروك صناعة المسلسل.</p></section>
+<section class="part"><h2>بث</h2></section>
+<section class="part"><p>في الخارج، عُرض المسلسل لأول مرة في أستراليا في 9 نوفمبر 2015 على قناة بي بي سي فيرست. في الولايات المتحدة، تم عرض المسلسل لأول مرة على خدمة الاشتراك المتدفقة Acorn TV في أغسطس 2015.</p></section>
+<section class="part"><h2>استجابة حرجة</h2></section>
+<section class="part"><p>قوبلت السلسلة الأولى من Detectorists بتعليقات إيجابية من عدد من وسائل الإعلام في المملكة المتحدة والولايات المتحدة. ديفيد رينشو، الذي يكتب لصحيفة الغارديان، أشاد بشكل خاص بـ "الفعل المزدوج المبهج" لماكنزي كروك وتوبي جونز. يشير رينشو إلى "أكبر التقييمات التي حصلت عليها قناة BBC4 للكوميديا ​​على الإطلاق" كدليل على أن "المكتشفين قد اكتشفوا بوضوح نوع الذهب الذي قضى لانس وآندي ساعات في اكتساح الحقول من أجله". روبرت هوكسلي، الذي يكتب لـ الديلي تلغراف، أعجب بشكل خاص بـ "كتابة كروك من الدرجة الأولى" وأشار في مراجعته إلى أن المسلسل الأول "يحتوي على كل علامات المسرحية الهزلية الكلاسيكية".</p></section>
+<section class="part"><p>قالت إلين إي جونز من الإندبندنت إنه على الرغم من أن العرض "يتطلب بعض الصبر. فقد تبين أنه أحد أفضل المسلسلات الكوميدية الجديدة لهذا العام".</p></section>
+<section class="part"><p>في وسائل الإعلام الأمريكية، يصف الكاتب مايك هيل في صحيفة نيويورك تايمز Detectorists بأنهم "إبداع مميز - ليس للجميع، ولكن من المحتم أن يحبه بشدة أولئك الذين يقعون في إيقاعاته". روبرت لويد من مرات لوس انجليس "لا أستطيع أن أوصي به بما فيه الكفاية" ، قائلًا: "مثل الحياة العادية التي تضخمها ، يتمتع Detectorists بجو يبدو صغيرًا وهائلًا في نفس الوقت ، بحيث لا يتعلق بأي شيء تقريبًا وكل شيء تقريبًا. إنه مليء بالمساحة ومليء بالحياة."</p></section>
+<section class="part"><p>وعندما عاد البرنامج بمسلسل ثانٍ، كانت الاستجابة إيجابية مرة أخرى.</p></section>
+<section class="part"><p>عند الانتهاء من السلسلة الثالثة والأخيرة، كتب مارك براكستون، مراجع موقع راديو تايمز، "السلسلة النهائية. هي واحدة من أكثر الاستنتاجات إرضاءً على الإطلاق. انتهت السلسلة الأولى والثانية بطرق ذكية لا تُنسى: حلوة مرة ولكمة الهواء على التوالي. لكن السلسلة الثالثة النهائية تحتوي على شعر حقيقي؛ يبدو أن كروك يقول: "نعم، هذا هو المكان الذي سنتركه فيه - أنا سعيد بذلك"."</p></section>
+<section class="part"><p>في عام 2019، صنفت صحيفة الغارديان Detectorists في المرتبة 38 في قائمة "أفضل 100 برنامج تلفزيوني في القرن الحادي والعشرين".</p></section>
+<section class="part"><p>تلقى المسلسل الثناء على تصويره الأصيل لـ "الجانب اللطيف من الذكورة والترابط الذكوري"، حيث وصف بن دويل من The Times العرض بأنه "غارق في اللطف اللطيف الذي لم أره من قبل".</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="metal-detector">Metal detector</a></div></div></div>
+
+<div class="rate" data-k="detectorists" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Detectorists" target="_blank" rel="noopener">Wikipedia &mdash; Detectorists</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Detectorists" target="_blank" rel="noopener">ويكيبيديا &mdash; Detectorists</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

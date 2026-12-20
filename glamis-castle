@@ -1,0 +1,319 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Glamis Castle" data-title-ar="Glamis Castle"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glamis Castle &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/glamis-castle"><meta property="og:url" content="https://strange-history.pages.dev/glamis-castle"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Glamis Castle"><meta property="og:description" content="It is the home of the Earl of Strathmore and Kinghorne, and is open to the public.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/2/25/Glamis_Castle_-_geograph.org.uk_-_7848853.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Haunted places" data-ar="الأماكن المسكونة">Haunted places</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/2/25/Glamis_Castle_-_geograph.org.uk_-_7848853.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Haunted places" data-ar="الأماكن المسكونة">Haunted places</div><h1 data-en="Glamis Castle" data-ar="Glamis Castle">Glamis Castle</h1>
+<p class="hook" data-en="Glamis Castle is situated beside the village of Glamis (/ˈɡlɑːmz/, glahmz) in Angus, Scotland." data-ar="">Glamis Castle is situated beside the village of Glamis (/ˈɡlɑːmz/, glahmz) in Angus, Scotland.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>7 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,693 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Glamis Castle is situated beside the village of Glamis (/ˈɡlɑːmz/, glahmz) in Angus, Scotland. It is the home of the Earl of Strathmore and Kinghorne, and is open to the public.</p></section>
+<section class="part"><p>Glamis Castle has been the home of the Lyon family since the 14th century, though the present building dates largely from the 17th century. Glamis Castle was the childhood home of Queen Elizabeth the Queen Mother. Her second daughter, Princess Margaret was born there on 21 August 1930.</p></section>
+<section class="part"><p>The castle is protected as a category A listed building, and the grounds are included on the Inventory of Gardens and Designed Landscapes in Scotland, the national listing of significant gardens.</p></section>
+<section class="part"><h2>Setting</h2></section>
+<section class="part"><p>Glamis is set in the broad and fertile lowland valley of Strathmore, in Forfar, county town of Angus, which lies between the Sidlaw Hills to the south and the Grampian Mountains to the north, approximately 20 kilometres (12 mi) inland from the North Sea. The estate surrounding the castle covers more than 57 square kilometres (14,000 acres) and, in addition to parks and gardens, produces several cash crops including lumber and beef.</p></section>
+<section class="part"><p>A mile-long avenue on the grounds is lined with daffodils. In addition other notable features include two streams running through the estate: one of them the Glamis Burn. An arboretum overlooking Glamis Burn features trees from all over the world, many of them rare and several hundred years old.</p></section>
+<section class="part"><h2>History</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Glamis_Morris.jpg/250px-Glamis_Morris.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Glamis Castle in the snow, circa 1880 - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Glamis_Morris.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The vicinity of Glamis Castle has prehistoric traces; for example, a noted intricately carved Pictish stone known as the Eassie Stone was found in a creek-bed at the nearby village of Eassie.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Glamis_sca2.jpg/250px-Glamis_sca2.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Lion sculptures of The Great Sundial on the front lawn - Julien.scavini, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Glamis_sca2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Rosa_%27Glamis_Castle%27.jpg/250px-Rosa_%27Glamis_Castle%27.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Rosa &#x27;Glamis Castle&#x27;, a rose was named after Glamis Castle by the English rosegrower David Austin - Roozitaa, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Rosa_%27Glamis_Castle%27.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Glamis_sca4.jpg/250px-Glamis_sca4.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Sitting room or family room at Glamis. - Julien.scavini, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Glamis_sca4.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In 1034, Malcolm II was murdered at Glamis, where there was a Royal Hunting Lodge. In William Shakespeare&#x27;s play Macbeth (1603–06), the eponymous character resides at Glamis Castle, although the historical King Macbeth (d. 1057) had no connection to the castle.</p></section>
+<section class="part"><p>By 1372, a castle had been built at Glamis, since in that year it was granted by Robert II to Sir John Lyon, Thane of Glamis, husband of the king&#x27;s daughter. Glamis has remained in the Lyon (later Bowes-Lyon) family since this time. The castle was rebuilt as an L-plan tower house in the early 15th century.</p></section>
+<section class="part"><p>The title Lord Glamis was created in 1445 for Sir Patrick Lyon (1402–1459), grandson of Sir John. John Lyon, 6th Lord Glamis, married Janet Douglas, daughter of the Master of Angus, at a time when James V was feuding with the Douglases. In December 1528, Janet was accused of treason for bringing supporters of the Earl of Angus to Edinburgh. She was then charged with poisoning her husband, Lord Glamis, who had died on 17 September 1528. Eventually, she was accused of witchcraft, and was burned at the stake at Edinburgh on 17 July 1537. James V subsequently seized the castle. He stayed at Glamis in November 1538.</p></section>
+<section class="part"><p>In 1543, Glamis was returned to John Lyon, 7th Lord Glamis. In 1606, Patrick Lyon, 9th Lord Glamis, was created Earl of Kinghorne. He began major works on the castle, commemorated by the inscription &quot;Built by Patrick, Lord Glamis, and D[ame] Anna Murray&quot; on the central tower. The English architect Inigo Jones has traditionally been linked to the redesign of the castle, though Historic Scotland consider the King&#x27;s Master Mason William Schaw a more likely candidate, due to the traditional Scottish style of the architecture.</p></section>
+<section class="part"><p>During the Commonwealth of England, Scotland, and Ireland, soldiers were garrisoned at Glamis. In 1670, Patrick Lyon, 3rd Earl of Strathmore and Kinghorne, returned to the castle and found it uninhabitable. Restorations took place until 1689, including the creation of a major Baroque garden. John Lyon, 9th Earl of Strathmore and Kinghorne, succeeded in 1753, and in 1767 he married Mary Eleanor Bowes, heiress to a coal-mining fortune. He set about improving the grounds of the castle in the picturesque style in the 1770s. The south-west wing was rebuilt after a fire in the early 19th century. In the 1920s, a huge fireplace from Gibside, the Bowes-Lyon estate near Gateshead, was removed and placed in Glamis&#x27; Billiard Room. The fireplace displays the coat of arms of the Blakiston family; Gibside heiress Elizabeth Blakiston had married Sir William Bowes. Several interiors, including the Dining Room, also date from the 18th and 19th centuries.</p></section>
+<section class="part"><p>In 1900, Lady Elizabeth Bowes-Lyon was born, the youngest daughter of Claude Bowes-Lyon, 14th Earl of Strathmore and Kinghorne and his wife, Cecilia (née Cavendish-Bentinck). She spent much of her childhood at Glamis, which was used during the First World War as a military hospital. She was particularly instrumental in organising the rescue of the castle&#x27;s contents during a serious fire on 16 September 1916. On 26 April 1923 she married Prince Albert, Duke of York, second son of George V, at Westminster Abbey. Their second daughter, Princess Margaret, was born at Glamis Castle in 1930.</p></section>
+<section class="part"><p>Since 1987, an illustration of the castle has featured on the reverse side of ten pound notes issued by the Royal Bank of Scotland. Glamis is currently the home of Simon Bowes-Lyon, 19th Earl of Strathmore and Kinghorne, who succeeded to the earldom in 2016.</p></section>
+<section class="part"><h2>Statuary</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/CMSJ_IMG_0193_%28640x480%29_%283869550859%29.jpg/250px-CMSJ_IMG_0193_%28640x480%29_%283869550859%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Statue of King Charles I, Glamis - Carlos Menendez San Juan, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:CMSJ_IMG_0193_%28640x480%29_%283869550859%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In the 17th century four &quot;brazen&quot; statues were placed on the approach avenue: Charles I in boots; James VI in a stole; Charles II in Roman dress; and James VII as in his Whitehall portrait. The first two were sculpted by Arnold Quellin.</p></section>
+<section class="part"><h2>The Monster of Glamis</h2></section>
+<section class="part"><p>The most famous legend connected with the castle is that of the Monster of Glamis, a hideously deformed child born to the family. Some accounts came from singer and composer Virginia Gabriel, who stayed at the castle in 1870. In the story, the monster was kept in the castle all his life and his suite of rooms bricked up after his death. Another monster is supposed to have dwelt in Loch Calder near the castle.</p></section>
+<section class="part"><p>An alternative version of the legend is that to every generation of the family a vampire child is born and is walled up in that room.</p></section>
+<section class="part"><p>There is an old story that guests staying at Glamis once hung towels from the windows of every room in a bid to find the bricked-up suite of the monster. When they looked at it from outside, several windows were apparently towel-less. Though this is more likely due to the owners removing them in order so that the guests would not find the rooms, according to several relatives of the family.</p></section>
+<section class="part"><p>The legend of the monster may have been inspired by the true story of the Ogilvies.</p></section>
+<section class="part"><h2>Earl Beardie</h2></section>
+<section class="part"><p>A legend tells of the 15th-century &quot;Earl Beardie,&quot; who has been identified with both Alexander Lyon, 2nd Lord Glamis (died 1486), and with Alexander Lindsay, 4th Earl of Crawford (died 1453). Several versions exist, but they all involve &quot;Earl Beardie&quot; playing cards. However, it was the sabbath, and either his hosts refused to play, or a servant advised him to stop. Lord Beardie became so furious that he claimed that he would play until doomsday, or with the Devil himself, depending on the version. A stranger then appears at the castle and joins Lord Beardie in a game of cards. The stranger is identified with the Devil, who takes Earl Beardie&#x27;s soul and, in some versions, condemns the Earl to play cards until doomsday.</p></section>
+<section class="part"><h2>The 1728 Finhaven Trial</h2></section>
+<section class="part"><p>A prominent full-length portrait of Charles Lyon, 6th Earl of Strathmore and Kinghorne, hangs in the drawing room of Glamis Castle on the far right. On 9 May 1728, following the funeral of the daughter of Patrick Carnegy of Lour in Forfar, the 6th Earl was accidentally killed by his cousin, James Carnegy of Finhaven while attempting to intervene in a physical altercation. Earlier in the day, John Lyon of Brigton had behaved &quot;rudely&quot; toward Finhaven&#x27;s sister, Lady Margaret Auchterhouse.</p></section>
+<section class="part"><p>After leaving the house, Brigton verbally harassed Finhaven and physically pushed him into a street kennel (mire). Enraged by the insult, Finhaven drew his sword to retaliate against Brigton, but accidentally ran through the 6th Earl, who had stepped between the two men to pacify the situation.</p></section>
+<section class="part"><p>As recorded by the minister of Forfar, in subsequent trial records, Finhaven expressed &quot;deep remorse&quot; while imprisoned at the Forfar Tolbooth over the loss of his cousin. Defended by Robert Dundas of Arniston, the Elder, the trial resulted in a &quot;Not Guilty&quot; verdict. This precedent-setting case transformed Scots law by firmly establishing the right of Scottish juries to judge the entire case—including intent—rather than just the physical facts of an incident.</p></section>
+<section class="part"><h2>Other traditions</h2></section>
+<section class="part"><p>According to the official website for Glamis Castle, in 1034, Malcolm II was mortally wounded in a nearby battle and taken to a Royal Hunting Lodge, which sat at the site of the present castle, where he died.</p></section>
+<section class="part"><h2>Description</h2></section>
+<section class="part"><p>The towers in front of the castle each measure 7 metres (23 ft) in diameter and are about 4 metres (13 ft) high, each having a modern parapet. The walls are 1 metre (3 ft 3 in) thick.</p></section>
+<section class="part"><p>There is a small chapel within the castle with seating for 46 people. The story given to visitors by castle tour guides states that one seat in the chapel is always reserved for the &quot;White Lady&quot; (supposedly a ghost which inhabits the castle), thought to be Janet Douglas, Lady Glamis. According to the guides, the chapel is still used regularly for family functions, but no one is allowed to sit in that seat.</p></section>
+<section class="part"><h2>Archives</h2></section>
+<section class="part"><p>The clock tower houses the castle&#x27;s archives which include a wide range of historical material relating to the castle and the Bowes and Lyon families. These include a papal bull and the memoirs of Mary Eleanor Bowes. The Glamis archives have a close connection with the archives at the University of Dundee, and researchers who wish to consult material held in the Glamis Castle Archive do so in the search room at the university.</p></section>
+<section class="part"><h2>In popular culture</h2></section>
+<section class="part"><p>In the British children&#x27;s television series Thomas &amp; Friends, Lord Callan&#x27;s castle is based on Glamis Castle.</p></section>
+<section class="part"><p>The cover design and story of the 1982 Yoko Tsuno album La Proie et l&#x27;ombre, by Roger Leloup, prominently features the fictional &quot;Loch Castle&quot;, which is drawn as being near-identical to Glamis Castle.</p></section>
+<section class="part"><p>In Star Trek The Next Generation, season 7 episode 14, &quot;Sub Rosa&quot;, Glamis Castle is mentioned by the planet&#x27;s Governor.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>تقع قلعة جلاميس بجانب قرية جلاميس (/ˈɡlɑːmz/, glahmz) في أنجوس، اسكتلندا. إنه منزل إيرل ستراثمور وكينغهورن، وهو مفتوح للجمهور.</p></section>
+<section class="part"><p>كانت قلعة جلاميس موطنًا لعائلة ليون منذ القرن الرابع عشر، على الرغم من أن المبنى الحالي يعود تاريخه إلى القرن السابع عشر. كانت قلعة جلاميس موطن الطفولة للملكة إليزابيث الملكة الأم. ولدت ابنتها الثانية الأميرة مارغريت هناك في 21 أغسطس 1930.</p></section>
+<section class="part"><p>القلعة محمية باعتبارها مبنى مدرج من الفئة أ، والأراضي مدرجة في قائمة جرد الحدائق والمناظر الطبيعية المصممة في اسكتلندا، القائمة الوطنية للحدائق المهمة.</p></section>
+<section class="part"><h2>الإعداد</h2></section>
+<section class="part"><p>يقع جلاميس في وادي ستراثمور المنخفض الواسع والخصب، في فورفار، بلدة مقاطعة أنجوس، التي تقع بين تلال سيدلاو إلى الجنوب وجبال جرامبيان إلى الشمال، على بعد حوالي 20 كيلومترًا (12 ميلًا) داخليًا من بحر الشمال. تبلغ مساحة المنطقة المحيطة بالقلعة أكثر من 57 كيلومترًا مربعًا (14000 فدان)، وبالإضافة إلى المتنزهات والحدائق، تنتج العديد من المحاصيل النقدية بما في ذلك الخشب ولحم البقر.</p></section>
+<section class="part"><p>طريق بطول ميل على الأرض تصطف على جانبيه أزهار النرجس البري. بالإضافة إلى ذلك، تشتمل الميزات البارزة الأخرى على مجرىين يمران عبر العقار: أحدهما جلاميس بيرن. يضم المشتل المطل على Glamis Burn أشجارًا من جميع أنحاء العالم، والعديد منها نادر ويبلغ عمره عدة مئات من السنين.</p></section>
+<section class="part"><h2>التاريخ</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Glamis_Morris.jpg/250px-Glamis_Morris.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Glamis Castle in the snow, circa 1880 - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Glamis_Morris.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>المنطقة المجاورة لقلعة جلاميس لها آثار ما قبل التاريخ. على سبيل المثال، تم العثور على حجر بيكتيش منحوت بشكل معقد يُعرف باسم حجر إيسي في قاع جدول في قرية إيسي القريبة.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Glamis_sca2.jpg/250px-Glamis_sca2.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Lion sculptures of The Great Sundial on the front lawn - Julien.scavini, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Glamis_sca2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Rosa_%27Glamis_Castle%27.jpg/250px-Rosa_%27Glamis_Castle%27.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Rosa &#x27;Glamis Castle&#x27;, a rose was named after Glamis Castle by the English rosegrower David Austin - Roozitaa, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Rosa_%27Glamis_Castle%27.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Glamis_sca4.jpg/250px-Glamis_sca4.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Sitting room or family room at Glamis. - Julien.scavini, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Glamis_sca4.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في عام 1034، قُتل مالكولم الثاني في جلاميس، حيث كان يوجد نزل صيد ملكي. في مسرحية ويليام شكسبير ماكبث (1603–06)، تتواجد الشخصية التي تحمل اسمها في قلعة جلاميس، على الرغم من أن الملك ماكبث التاريخي (توفي 1057) لم يكن له أي صلة بالقلعة.</p></section>
+<section class="part"><p>بحلول عام 1372، تم بناء قلعة في جلاميس، حيث منحها روبرت الثاني في ذلك العام إلى السير جون ليون، ثين جلاميس، زوج ابنة الملك. ظل جلاميس في عائلة ليون (لاحقًا Bowes-Lyon) منذ هذا الوقت. أعيد بناء القلعة كمنزل برجي على شكل حرف L في أوائل القرن الخامس عشر.</p></section>
+<section class="part"><p>تم إنشاء لقب اللورد جلاميس عام 1445 للسير باتريك ليون (1402–1459)، حفيد السير جون. جون ليون، اللورد جلاميس السادس، تزوج من جانيت دوغلاس، ابنة سيد أنجوس، في الوقت الذي كان فيه جيمس الخامس يتنازع مع عائلة دوغلاس. في ديسمبر 1528، اتُهمت جانيت بالخيانة لأنها جلبت أنصار إيرل أنجوس إلى إدنبرة. ثم اتُهمت بتسميم زوجها، اللورد جلاميس، الذي توفي في 17 سبتمبر 1528. وفي النهاية، اتُهمت بممارسة السحر، وتم حرقها على الوتد في إدنبرة في 17 يوليو 1537. استولى جيمس الخامس بعد ذلك على القلعة. مكث في جلاميس في نوفمبر 1538.</p></section>
+<section class="part"><p>في عام 1543، أُعيد جلاميس إلى جون ليون، اللورد جلاميس السابع. في عام 1606، تم إنشاء باتريك ليون، اللورد جلاميس التاسع، إيرل كينغهورن. بدأ الأعمال الرئيسية في القلعة، والتي أحياها نقش "بناها باتريك، واللورد جلاميس، ودي [آمي] آنا موراي" على البرج المركزي. تم ربط المهندس المعماري الإنجليزي إنيجو جونز تقليديًا بإعادة تصميم القلعة، على الرغم من أن اسكتلندا التاريخية تعتبر سيد الملك ماسون ويليام شاو مرشحًا أكثر ترجيحًا، بسبب النمط الاسكتلندي التقليدي للهندسة المعمارية.</p></section>
+<section class="part"><p>خلال فترة كومنولث إنجلترا واسكتلندا وأيرلندا، كان الجنود محصنين في جلاميس. في عام 1670، عاد باتريك ليون، إيرل ستراثمور وكينغهورن الثالث، إلى القلعة ووجدها غير صالحة للسكن. تمت عمليات الترميم حتى عام 1689، بما في ذلك إنشاء حديقة باروكية كبيرة. نجح جون ليون، إيرل ستراثمور وكينغهورن التاسع، في عام 1753، وفي عام 1767 تزوج من ماري إليانور باوز، وريثة ثروة تعدين الفحم. شرع في تحسين أراضي القلعة على الطراز الخلاب في سبعينيات القرن الثامن عشر. أعيد بناء الجناح الجنوبي الغربي بعد حريق في أوائل القرن التاسع عشر. في العشرينيات من القرن الماضي، تمت إزالة مدفأة ضخمة من جيبسايد، ملكية Bowes-Lyon بالقرب من جيتسهيد، ووضعها في غرفة البلياردو في جلاميس. تعرض المدفأة شعار النبالة لعائلة بلاكيستون. تزوجت وريثة جيبسايد إليزابيث بلاكيستون من السير ويليام باوز. كما يعود تاريخ العديد من التصميمات الداخلية، بما في ذلك غرفة الطعام، إلى القرنين الثامن عشر والتاسع عشر.</p></section>
+<section class="part"><p>في عام 1900، ولدت السيدة إليزابيث باوز ليون، وهي الابنة الصغرى لكلود باوز ليون، إيرل ستراثمور وكينغهورن الرابع عشر وزوجته سيسيليا (née كافنديش-بنتينك). أمضت الكثير من طفولتها في جلاميس، الذي تم استخدامه خلال الحرب العالمية الأولى كمستشفى عسكري. كان لها دور فعال بشكل خاص في تنظيم إنقاذ محتويات القلعة أثناء حريق خطير في 16 سبتمبر 1916. في 26 أبريل 1923 تزوجت من الأمير ألبرت، دوق يورك، الابن الثاني لجورج الخامس، في كنيسة وستمنستر. ولدت ابنتهما الثانية الأميرة مارغريت في قلعة جلاميس عام 1930.</p></section>
+<section class="part"><p>منذ عام 1987، ظهرت صورة توضيحية للقلعة على الجانب الخلفي من الأوراق النقدية بقيمة عشرة جنيهات صادرة عن البنك الملكي الاسكتلندي. تعد جلاميس حاليًا موطنًا لسيمون باوز ليون، إيرل ستراثمور التاسع عشر وكينغهورن، الذي تولى منصب إيرلدوم في عام 2016.</p></section>
+<section class="part"><h2>التماثيل</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/CMSJ_IMG_0193_%28640x480%29_%283869550859%29.jpg/250px-CMSJ_IMG_0193_%28640x480%29_%283869550859%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Statue of King Charles I, Glamis - Carlos Menendez San Juan, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:CMSJ_IMG_0193_%28640x480%29_%283869550859%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في القرن السابع عشر، تم وضع أربعة تماثيل "وقحة" في شارع الاقتراب: تشارلز الأول يرتدي الأحذية؛ جيمس السادس في سرقة؛ تشارلز الثاني بالزي الروماني؛ وجيمس السابع كما في صورته للوايتهول. تم نحت الأولين بواسطة أرنولد كويلين.</p></section>
+<section class="part"><h2>وحش جلاميس</h2></section>
+<section class="part"><p>الأسطورة الأكثر شهرة المرتبطة بالقلعة هي أسطورة وحش جلاميس، وهو طفل مشوه بشكل بشع ولد للعائلة. جاءت بعض الروايات من المغنية والملحنة فيرجينيا غابرييل، التي أقامت في القلعة عام 1870. في القصة، تم الاحتفاظ بالوحش في القلعة طوال حياته وتم بناء غرفه بالطوب بعد وفاته. من المفترض أن يكون هناك وحش آخر يسكن في بحيرة لوخ كالدر بالقرب من القلعة.</p></section>
+<section class="part"><p>نسخة بديلة من الأسطورة هي أنه في كل جيل من أفراد الأسرة يولد طفل مصاص دماء ويحبس في تلك الغرفة.</p></section>
+<section class="part"><p>هناك قصة قديمة مفادها أن الضيوف المقيمين في Glamis قاموا ذات مرة بتعليق المناشف من نوافذ كل غرفة في محاولة للعثور على جناح الوحش المبني من الطوب. وعندما نظروا إليه من الخارج، كان من الواضح أن العديد من النوافذ كانت خالية من المناشف. على الرغم من أن هذا يرجع على الأرجح إلى قيام المالكين بإزالتها حتى لا يجد الضيوف الغرف، وفقًا للعديد من أقارب العائلة.</p></section>
+<section class="part"><p>ربما تكون أسطورة الوحش مستوحاة من القصة الحقيقية لـ Ogilvies.</p></section>
+<section class="part"><h2>إيرل بيردي</h2></section>
+<section class="part"><p>تحكي أسطورة عن "إيرل بيردي" من القرن الخامس عشر، والذي تم التعرف عليه مع كل من ألكسندر ليون، اللورد جلاميس الثاني (توفي عام 1486)، ومع ألكسندر ليندساي، إيرل كروفورد الرابع (توفي عام 1453). توجد عدة إصدارات، لكنها جميعًا تتضمن أوراق لعب "إيرل بيردي". ومع ذلك، كان يوم السبت، وإما أن مضيفيه رفضوا اللعب، أو نصحه أحد الخدم بالتوقف. أصبح اللورد بيردي غاضبًا جدًا لدرجة أنه ادعى أنه سيلعب حتى يوم القيامة، أو مع الشيطان نفسه، اعتمادًا على النسخة. ثم يظهر شخص غريب في القلعة وينضم إلى اللورد بيردي في لعبة الورق. يتم التعرف على الغريب بالشيطان، الذي يأخذ روح إيرل بيردي، وفي بعض الإصدارات، يحكم على إيرل بلعب الورق حتى يوم القيامة.</p></section>
+<section class="part"><h2>محاكمة فينهافن عام 1728</h2></section>
+<section class="part"><p>صورة بارزة بالطول الكامل لتشارلز ليون، إيرل ستراثمور وكينغهورن السادس، معلقة في غرفة الرسم بقلعة جلاميس في أقصى اليمين. في 9 مايو 1728، بعد جنازة ابنة باتريك كارنيجي من لور في فورفار، قُتل الإيرل السادس بطريق الخطأ على يد ابن عمه جيمس كارنيجي من فينهافن أثناء محاولته التدخل في مشاجرة جسدية. في وقت سابق من اليوم، تصرف جون ليون من بريجتون "بوقاحة" تجاه أخت فينهافن، السيدة مارغريت أوشترهاوس.</p></section>
+<section class="part"><p>بعد مغادرة المنزل، قام بريجتون بمضايقة فينهافن لفظيًا ودفعه جسديًا إلى بيت تربية الكلاب في الشارع (الوحل). غاضبًا من الإهانة، قام فينهافن بسحب سيفه للانتقام من بريجتون، لكنه مر بطريق الخطأ عبر الإيرل السادس، الذي تدخل بين الرجلين لتهدئة الوضع.</p></section>
+<section class="part"><p>كما سجله وزير فورفار، في سجلات المحاكمة اللاحقة، أعرب فينهافن عن "ندمه العميق" أثناء سجنه في فورفار تولبوث بسبب فقدان ابن عمه. دافع عنه روبرت دونداس من أرنيستون الأكبر، وأسفرت المحاكمة عن حكم "غير مذنب". لقد غيرت هذه القضية التي شكلت سابقة القانون الأسكتلندي من خلال ترسيخ حق هيئة المحلفين الاسكتلندية في الحكم على القضية بأكملها - بما في ذلك النية - بدلاً من مجرد الحقائق المادية للحادث.</p></section>
+<section class="part"><h2>تقاليد أخرى</h2></section>
+<section class="part"><p>وفقًا للموقع الرسمي لقلعة جلاميس، في عام 1034، أصيب مالكولم الثاني بجروح قاتلة في معركة قريبة وتم نقله إلى نزل الصيد الملكي، الذي كان يقع في موقع القلعة الحالية، حيث توفي.</p></section>
+<section class="part"><h2>الوصف</h2></section>
+<section class="part"><p>يبلغ قطر كل من الأبراج الموجودة أمام القلعة 7 أمتار (23 قدمًا) ويبلغ ارتفاعها حوالي 4 أمتار (13 قدمًا)، ولكل منها حاجز حديث. يبلغ سمك الجدران مترًا واحدًا (3 قدم 3 بوصات).</p></section>
+<section class="part"><p>توجد كنيسة صغيرة داخل القلعة تتسع لـ 46 شخصًا. تنص القصة التي قدمها المرشدون السياحيون للقلعة للزوار على أن مقعدًا واحدًا في الكنيسة مخصص دائمًا لـ "السيدة البيضاء" (التي يُفترض أنها شبح يسكن القلعة)، ويُعتقد أنها جانيت دوجلاس، السيدة جلاميس. ووفقا للمرشدين، لا تزال الكنيسة تستخدم بانتظام للمناسبات العائلية، ولكن لا يسمح لأحد بالجلوس في هذا المقعد.</p></section>
+<section class="part"><h2>المحفوظات</h2></section>
+<section class="part"><p>يضم برج الساعة أرشيفات القلعة التي تتضمن مجموعة واسعة من المواد التاريخية المتعلقة بالقلعة وعائلتي باوز وليون. وتشمل هذه المرسوم البابوي ومذكرات ماري إليانور باوز. ترتبط أرشيفات جلاميس ارتباطًا وثيقًا بأرشيفات جامعة دندي، والباحثون الذين يرغبون في الرجوع إلى المواد الموجودة في أرشيف قلعة جلاميس يفعلون ذلك في غرفة البحث في الجامعة.</p></section>
+<section class="part"><h2>في الثقافة الشعبية</h2></section>
+<section class="part"><p>في المسلسل التلفزيوني للأطفال البريطاني توماس والأصدقاء، قلعة اللورد كالان مبنية على قلعة جلاميس.</p></section>
+<section class="part"><p>تصميم الغلاف وقصة ألبوم Yoko Tsuno لعام 1982 La Proie et l'ombre، بقلم روجر ليلوب، يظهر بشكل بارز "قلعة بحيرة لوخ" الخيالية، والتي تُعرف بأنها شبه متطابقة مع قلعة جلاميس.</p></section>
+<section class="part"><p>في ستار تريك الجيل القادم، الموسم السابع الحلقة 14، "Sub Rosa"، تم ذكر قلعة جلاميس من قبل حاكم الكوكب.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="edinburgh-vaults">Edinburgh Vaults</a></div></div></div>
+
+<div class="rate" data-k="glamis-castle" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Glamis_Castle" target="_blank" rel="noopener">Wikipedia &mdash; Glamis Castle</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Colin Smith, CC BY-SA 2.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Glamis_Castle" target="_blank" rel="noopener">ويكيبيديا &mdash; Glamis Castle</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Colin Smith, CC BY-SA 2.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

@@ -1,0 +1,385 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Flying Dutchman" data-title-ar="Flying Dutchman"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flying Dutchman &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/flying-dutchman"><meta property="og:url" content="https://strange-history.pages.dev/flying-dutchman"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Flying Dutchman"><meta property="og:description" content="In the 1967 Spider-Man cartoon &quot;Return of the Flying Dutchman&quot;, the ship appears as an illusion created by Mysterio.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/1/18/Flying_Dutchman%2C_the.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Folklore" data-ar="الفولكلور">Folklore</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/1/18/Flying_Dutchman%2C_the.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Folklore" data-ar="الفولكلور">Folklore</div><h1 data-en="Flying Dutchman" data-ar="Flying Dutchman">Flying Dutchman</h1>
+<p class="hook" data-en="The Flying Dutchman (Dutch: De Vliegende Hollander, Afrikaans: Die Vlieënde Hollander) is a legendary ghost ship, allegedly never able to make port and doomed to sail the sea forever." data-ar="">The Flying Dutchman (Dutch: De Vliegende Hollander, Afrikaans: Die Vlieënde Hollander) is a legendary ghost ship, allegedly never able to make port and doomed to sail the sea forever.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 3/5</span><span>15 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,411 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Flying Dutchman (Dutch: De Vliegende Hollander, Afrikaans: Die Vlieënde Hollander) is a legendary ghost ship, allegedly never able to make port and doomed to sail the sea forever. The myths and ghost stories are likely to have originated from the 17th-century Golden Age of the Dutch East India Company (VOC) and of Dutch maritime power. The oldest known extant version of the legend dates from the late 18th century. According to the legend, if hailed by another ship, the crew of the Flying Dutchman might try to send messages to land, or to people long dead. Reported sightings in the 19th and 20th centuries claimed that the ship glowed with a ghostly light. In ocean lore, the sight of this phantom ship functions as a portent of doom. It was commonly believed that the Flying Dutchman was a 17th-century cargo vessel known as a fluyt.</p></section>
+<section class="part"><h2>Origins</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Aernout_Smit_Table_Bay%2C_1683_William_Fehr_Collection_Cape_Town.jpg/250px-Aernout_Smit_Table_Bay%2C_1683_William_Fehr_Collection_Cape_Town.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>View of Table Bay (overlooked by Kaapstad, Dutch Cape Colony) with ships of the Dutch East India Company, c. 1683. - Aernout Smit, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Aernout_Smit_Table_Bay%2C_1683_William_Fehr_Collection_Cape_Town.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Anonymous_The_Noord-Nieuwland_in_Table_Bay%2C_1762.jpg/250px-Anonymous_The_Noord-Nieuwland_in_Table_Bay%2C_1762.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An 18th-century painting of a VOC ship with Table Mountain in the background - AnonymousUnknown author (18th centurydate QS:P,+1750-00-00T00:00:00Z/7, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Anonymous_The_Noord-Nieuwland_in_Table_Bay%2C_1762.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Vereenigde_Oostindische_Compagnie_spiegelretourschip_Amsterdam_replica.jpg/250px-Vereenigde_Oostindische_Compagnie_spiegelretourschip_Amsterdam_replica.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Replica of an East Indiaman of the Dutch East India Company/United East Indies Company (VOC). The legend of the Flying Dutchman is likely to have originated from the 17th-century golden age of the VOC. - McKarri, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Vereenigde_Oostindische_Compagnie_spiegelretourschip_Amsterdam_replica.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The first known print reference to the ship appears in Travels in various part of Europe, Asia and Africa during a series of thirty years and upward (1790) by John MacDonald:</p></section>
+<section class="part"><p>The weather was so stormy that the sailors said they saw the Flying Dutchman. The common story is that this Dutchman came to the Cape in distress of weather and wanted to get into harbour but could not get a pilot to conduct her and was lost and that ever since in very bad weather her vision appears.</p></section>
+<section class="part"><p>The next literary reference appears in Chapter VI of A Voyage to Botany Bay (1795) (also known as A Voyage to New South Wales), attributed to George Barrington (1755–1804):</p></section>
+<section class="part"><p>I had often heard of the superstition of sailors respecting apparitions and doom, but had never given much credit to the report; it seems that some years since a Dutch man-of-war was lost off the Cape of Good Hope, and every soul on board perished; her consort weathered the gale, and arrived soon after at the Cape. Having refitted, and returning to Europe, they were assailed by a violent tempest nearly in the same latitude. In the night watch some of the people saw, or imagined they saw, a vessel standing for them under a press of sail, as though she would run them down: one in particular affirmed it was the ship that had foundered in the former gale, and that it must certainly be her, or the apparition of her; but on its clearing up, the object, a dark thick cloud, disappeared. Nothing could do away the idea of this phenomenon on the minds of the sailors; and, on their relating the circumstances when they arrived in port, the story spread like wild-fire, and the supposed phantom was called the Flying Dutchman. From the Dutch the English seamen got the infatuation, and there are very few Indiamen, but what has some one on board, who pretends to have seen the apparition.</p></section>
+<section class="part"><p>The next literary reference introduces the motif of punishment for a crime, in Scenes of Infancy (Edinburgh, 1803) by John Leyden (1775–1811):</p></section>
+<section class="part"><p>It is a common superstition of mariners, that, in the high southern latitudes on the coast of Africa, hurricanes are frequently ushered in by the appearance of a spectre-ship, denominated the Flying Dutchman. The crew of this vessel are supposed to have been guilty of some dreadful crime, in the infancy of navigation; and to have been stricken with pestilence. and are ordained still to traverse the ocean on which they perished, till the period of their penance expire.</p></section>
+<section class="part"><p>Thomas Moore (1779–1852) places the vessel in the north Atlantic in his poem Written on passing Dead-man&#x27;s Island in the Gulf of St. Lawrence, Late in the evening, September 1804: &quot;Fast gliding along, a gloomy bark / Her sails are full, though the wind is still, / And there blows not a breath her sails to fill.&quot; A footnote adds: &quot;The above lines were suggested by a superstition very common among sailors, who call this ghost-ship, I think, &#x27;the flying Dutch-man&#x27;.&quot;</p></section>
+<section class="part"><p>Sir Walter Scott (1771–1832), a friend of John Leyden&#x27;s, was the first to refer to the vessel as a pirate ship, writing in the notes to Rokeby (first published December 1812) that the ship was &quot;originally a vessel loaded with great wealth, on board of which some horrid act of murder and piracy had been committed&quot; and that the apparition of the ship &quot;is considered by the mariners as the worst of all possible omens&quot;. Scott notes that Leyden shared a similar legend, but that Leyden had named their crime not as piracy, but as being the first ship to bring enslaved people from Africa.</p></section>
+<section class="part"><p>According to some sources, 17th-century Dutch captain Bernard Fokke is the model for the captain of the ghost ship. Fokke was renowned for the speed of his trips from the Netherlands to Java and was suspected of being in league with the Devil. The first version of the legend as a story was printed in Blackwood&#x27;s Edinburgh Magazine for May 1821, which puts the scene as the Cape of Good Hope. This story names the Dutchman’s captain as Hendrick van der Decken and introduces the motifs (elaborated by later writers) of letters addressed to people long dead being offered to other ships for delivery, but if accepted will bring misfortune; and the captain having sworn to round the Cape of Good Hope though it should take until the day of judgment.</p></section>
+<section class="part"><p>She was an Amsterdam vessel and sailed from port seventy years ago. Her master&#x27;s name was Van der Decken. He was a staunch seaman, and would have his own way in spite of the devil. For all that, never a sailor under him had reason to complain; though how it is on board with them nobody knows. The story is this: that in doubling the Cape they were a long day trying to weather the Table Bay. However, the wind headed them, and went against them more and more, and Van der Decken walked the deck, swearing at the wind. Just after sunset a vessel spoke him, asking him if he did not mean to go into the bay that night. Van der Decken replied: &quot;May I be eternally damned if I do, though I should beat about here till the day of judgment.&quot; And to be sure, he never did go into that bay, for it is believed that he continues to beat about in these seas still, and will do so long enough. This vessel is never seen but with foul weather along with her.</p></section>
+<section class="part"><h2>Reported sightings</h2></section>
+<section class="part"><p>There have been many reported or alleged sightings in the 19th and 20th centuries. A well-known sighting was by Prince George of Wales, the future King George V. He was on a three-year voyage during his late adolescence in 1880 with his elder brother Prince Albert Victor of Wales and their tutor John Neill Dalton. They temporarily shipped into HMS Inconstant after the damaged rudder was repaired in their original ship, the 4,000-tonne corvette HMS Bacchante. The prince&#x27;s log (indeterminate as to which prince, due to later editing before publication) records the following for the pre-dawn hours of 11 July 1881, off the coast of Australia:</p></section>
+<section class="part"><p>July 11th. At 4 a.m. the Flying Dutchman crossed our bows. A strange red light as of a phantom ship all aglow, in the midst of which light the masts, spars and sails of a brig 200 yards distant stood out in strong relief as she came up on the port bow, where also the officer of the watch from the bridge clearly saw her, as did the quarterdeck midshipman, who was sent forward at once to the forecastle; but on arriving there was no vestige nor any sign whatever of any material ship was to be seen either near or right away to the horizon, the night being clear and the sea calm. Thirteen persons altogether saw her. At 10.45 a.m. the ordinary seaman who had this morning reported the Flying Dutchman fell from the foretopmast crosstrees on to the topgallant forecastle and was smashed to atoms.</p></section>
+<section class="part"><p>Nicholas Monsarrat, the novelist who wrote The Cruel Sea, described the phenomenon in the Pacific Ocean in his unfinished final book &quot;Master Mariner&quot;, which was partly inspired by this tale (he lived and worked in South Africa after the war) and the story of the Wandering Jew.</p></section>
+<section class="part"><h2>Explanations as an optical illusion</h2></section>
+<section class="part"><p>Probably the most credible explanation is a superior mirage or Fata Morgana seen at sea:</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Superior_mirage_of_the_boats_painting.jpg/250px-Superior_mirage_of_the_boats_painting.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Book illustration showing superior mirages of two boats - Frank R. Stockton, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Superior_mirage_of_the_boats_painting.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The news soon spread through the vessel that a phantom-ship with a ghostly crew was sailing in the air over a phantom-ocean, and that it was a bad omen, and meant that not one of them should ever see land again. The captain was told the wonderful tale, and coming on deck, he explained to the sailors that this strange appearance was caused by the reflection of some ship that was sailing on the water below this image, but at such a distance they could not see it. There were certain conditions of the atmosphere, he said, when the sun&#x27;s rays could form a perfect picture in the air of objects on the earth, like the images one sees in glass or water, but they were not generally upright, as in the case of this ship, but reversed—turned bottom upwards. This appearance in the air is called a mirage. He told a sailor to go up to the foretop and look beyond the phantom-ship. The man obeyed, and reported that he could see on the water, below the ship in the air, one precisely like it. Just then another ship was seen in the air, only this one was a steamship, and was bottom-upwards, as the captain had said these mirages generally appeared. Soon after, the steamship itself came in sight. The sailors were now convinced, and never afterwards believed in phantom-ships.</p></section>
+<section class="part"><p>Another optical effect known as looming occurs when rays of light are bent across different refractive indices. This could make a ship just off the horizon appear hoisted in the air.</p></section>
+<section class="part"><h2>In literature</h2></section>
+<section class="part"><p>The 1797–98 poem by Samuel Taylor Coleridge, The Rime of the Ancient Mariner, contains a similar account of a ghost ship, which may have been influenced by the tale of the Flying Dutchman.</p></section>
+<section class="part"><p>One of the first Flying Dutchman short stories was titled Vanderdecken&#x27;s Message Home; or, the Tenacity of Natural Affection and was published in Blackwood&#x27;s during 1821.</p></section>
+<section class="part"><p>John Boyle O&#x27;Reilly wrote a poem titled The Flying Dutchman (1867). It was first published in The Wild Goose, a handwritten newspaper produced by Fenian convicts being transported to Western Australia.</p></section>
+<section class="part"><p>Dutch poet J. Slauerhoff published a number of related poems, particularly in his 1928 volume Eldorado.</p></section>
+<section class="part"><p>Ward Moore&#x27;s 1951 story Flying Dutchman used the myth as a metaphor for an automated bomber which continues to fly over an Earth where humanity long since totally destroyed itself and all life in a nuclear war.</p></section>
+<section class="part"><p>The second part of Larry Niven&#x27;s science fiction novel Protector is titled Vandervecken [sic] and draws parallels between a major character and the Flying Dutchman.</p></section>
+<section class="part"><p>British author Brian Jacques wrote a trilogy of fantasy/young adult novels concerning two reluctant members of the Dutchman&#x27;s crew, a young boy and his dog, whom an angel charges to help those in need. The first novel was titled Castaways of the Flying Dutchman (2001); the second was titled The Angel&#x27;s Command (2003), and the third was titled Voyage of Slaves (2006).</p></section>
+<section class="part"><p>The comic fantasy Flying Dutch by Tom Holt is a version of the Flying Dutchman story. In this version, the Dutchman is not a ghost ship but crewed by immortals who can only visit land once every seven years when the unbearable smell that is a side-effect of the elixir of life wears off.</p></section>
+<section class="part"><h2>In opera and theatre</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Wagner_-_Der_fliegende_Holl%C3%A4nder_-_Maurice_Renaud_as_the_Dutchman_-_Berger_-_The_Victrola_book_of_the_opera.jpg/250px-Wagner_-_Der_fliegende_Holl%C3%A4nder_-_Maurice_Renaud_as_the_Dutchman_-_Berger_-_The_Victrola_book_of_the_opera.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Depiction of Richard Wagner&#x27;s Opera Der fliegende Holländer - Internet Archive Book Images, No restrictions &middot; <a href="https://commons.wikimedia.org/wiki/File:Wagner_-_Der_fliegende_Holl%C3%A4nder_-_Maurice_Renaud_as_the_Dutchman_-_Berger_-_The_Victrola_book_of_the_opera.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The story was adapted into the English melodrama The Flying Dutchman; or the Phantom Ship: al Drama, in three acts (1826) by Edward Fitzball, with music by George Rodwell. The 48-page text, published c. 1829, acknowledges the Blackwood’s Magazine as the source.</p></section>
+<section class="part"><p>Richard Wagner&#x27;s opera The Flying Dutchman (1843) is adapted from an episode in Heinrich Heine&#x27;s satirical novel The Memoirs of Mister von Schnabelewopski (Aus den Memoiren des Herrn von Schnabelewopski) (1833), in which a character attends a theatrical performance of The Flying Dutchman in Amsterdam. Heine had first used the legend in his Reisebilder: Die Nordsee (Pictures of Travel: the North Sea) (1826), which simply repeats from Blackwood&#x27;s Magazine the features of the vessel being seen in a storm and sending letters addressed to persons long since dead. In his 1833 elaboration, Heine introduced the chance of salvation through a woman&#x27;s devotion and the opportunity to set foot on land every seven years to seek a faithful wife. It was once thought that Heine may have based the episode on Fitzball&#x27;s play, which was playing at the Adelphi Theatre in London, but the run had ended on 7 April 1827 and Heine did not arrive in London until the 14th; it was not published until its revival in 1829. Unlike Fitzball&#x27;s play, which is set off the Cape of Good Hope, Heine&#x27;s account is set in the North Sea off Scotland. Wagner&#x27;s opera was similarly planned to take place off the coast of Scotland, although during the final rehearsals he transferred the action to another part of the North Sea, off Norway.</p></section>
+<section class="part"><p>Pierre-Louis Dietsch composed an opera Le vaisseau fantôme, ou Le maudit des mers (The Phantom Ship, or The Accursed of the Sea), which was first performed on 9 November 1842 at the Paris Opera. The libretto by Paul Foucher and H. Révoil was based on Walter Scott&#x27;s The Pirate as well as Frederick Marryat&#x27;s novel The Phantom Ship and other sources, although Wagner thought it was based on the scenario of his own opera, which he had just sold to the Opera. The similarity of Dietsch&#x27;s opera to Wagner&#x27;s is slight, although Wagner&#x27;s assertion is often repeated. Berlioz thought Le vaisseau fantôme too solemn, but other reviewers were more favourable.</p></section>
+<section class="part"><p>Dutchman (1964), a short play by Amiri Baraka, uses the legend as a symbol of entrapment.</p></section>
+<section class="part"><h2>In art and design</h2></section>
+<section class="part"><p>The Flying Dutchman has been captured in paintings by Albert Ryder, now in the Smithsonian American Art Museum, and by Howard Pyle, whose painting of the Flying Dutchman is on exhibit at the Delaware Art Museum.</p></section>
+<section class="part"><h2>In television</h2></section>
+<section class="part"><p>In &quot;The Buccaneers&quot; 1956, episode 22 of Season 1 features a ghost ship known as The Dutchman. Ultimately, it is found that a crew of pirates had taken the ship after the previous captain was hanged and used it in lucrative business, drawing other ships in, stealing their cargo, then scuttling them, all while haunting the crews. This is ultimately thwarted by Dan Tempest and crew, when they attempt to take the ship to harbor.</p></section>
+<section class="part"><p>In &quot;Judgment Night&quot;, a 1959 episode of Rod Serling&#x27;s The Twilight Zone, the U-boat captain who sank an Allied passenger ship in World War II finds himself doomed to forever relive the experience as a &quot;Flying Dutchman&quot; passenger of the torpedoed ship. Two other Twilight Zone episodes, &quot;The Arrival&quot; and &quot;Death Ship&quot; also refer to the legend. The Flying Dutchman was also featured in &quot;Cave of the Dead&quot;, a 1967 episode of Voyage to the Bottom of the Sea.</p></section>
+<section class="part"><p>In the 1967 Spider-Man cartoon &quot;Return of the Flying Dutchman&quot;, the ship appears as an illusion created by Mysterio.</p></section>
+<section class="part"><p>In the 1976 Land of the Lost episode &quot;Flying Dutchman&quot;, the ship appears captained by Ruben Van de Meer, who attempts to take Holly with him to give him company on his endless voyage.</p></section>
+<section class="part"><p>A ghostly pirate known as the Flying Dutchman appears as a recurring character in the animated television series SpongeBob SquarePants.</p></section>
+<section class="part"><p>In the anime/manga series One Piece, the Flying Dutchman is an undersea pirate ship captained by Vander Decken and his descendants over the course of generations and has maintained a reputation as a ghost ship accordingly through its damaged appearance.</p></section>
+<section class="part"><h2>In comics</h2></section>
+<section class="part"><p>Carl Barks wrote and drew a 1959 comic book story where Uncle Scrooge, Donald Duck and Huey, Dewey, and Louie meet The Flying Dutchman. Barks ultimately explains the &quot;flying&quot; ship as an optical illusion.</p></section>
+<section class="part"><p>Journey Into Mystery #56 (cover date January 1960) includes the story &quot;I Spent a Night in the Haunted Lighthouse&quot; (Author unknown; drawn by Joe Sinnott), in which a tourist stranded in an abandoned lighthouse during a nighttime storm sees a ghostly ship and pirates. The following day, he finds a life preserver from The Flying Dutchman.</p></section>
+<section class="part"><p>Silver Surfer #8–9 (cover date September/October 1969), art by John Buscema and Dan Adkins, with dialogue and editing by Stan Lee, features a retelling of The Flying Dutchman legend. Here, it is the captain of the doomed ship (named Joost van Straaten) who gets the &quot;Flying Dutchman&quot; name, rather than his boat.</p></section>
+<section class="part"><h2>In film</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flying_Dutchman_at_Castaway_Cay.JPG/250px-Flying_Dutchman_at_Castaway_Cay.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Disney&#x27;s Flying Dutchman prop used in Pirates of the Caribbean moored at Castaway Cay cruise ship terminal - EmbraerSkyPilot, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Flying_Dutchman_at_Castaway_Cay.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The story was dramatised in the 1951 film Pandora and the Flying Dutchman, starring James Mason and Ava Gardner. In this version, the Flying Dutchman is a man, not a ship, and the main action takes place on the Mediterranean coast of Spain during the summer of 1930. Centuries earlier, the Dutchman had killed his wife, wrongly believing her to be unfaithful. At his trial, he was unrepentant and cursed God. Providence condemned him to roam the seas until he found the true meaning of love. In the only plot point taken from earlier versions of the story, once every seven years, the Dutchman is allowed ashore for six months to search for a woman who will love him enough to die for him, releasing him from his curse, and he finds her in Pandora, played by Gardner.</p></section>
+<section class="part"><p>The Pirates of the Caribbean franchise features a ship named the Flying Dutchman, which first appeared in Pirates of the Caribbean: Dead Man&#x27;s Chest (2006) and Pirates of the Caribbean: At World&#x27;s End (2007), captained by Davy Jones. In a story partly inspired by Richard Wagner&#x27;s opera, Davy Jones can step on land once every ten years. The Flying Dutchman also made appearances in the video games Disney Infinity, Kingdom Hearts III, and Sea of Thieves.</p></section>
+<section class="part"><h2>In music</h2></section>
+<section class="part"><p>In 1949, RCA Victor, inventors of the single 45 RPM format, released as one of their first singles a recording of the legend in song in bandleader Hugo Winterhalter&#x27;s &quot;The Flying Dutchman&quot;, sung as a sea shanty.</p></section>
+<section class="part"><p>Dutch symphonic black metal band Carach Angren wrote a concept album about the Flying Dutchman entitled Death Came Through a Phantom Ship.</p></section>
+<section class="part"><p>Tin Machine, fronted by David Bowie, mentions it in their song &quot;Amlapura&quot; on the Tin Machine II (1991) album.</p></section>
+<section class="part"><p>&quot;The Flying Dutchman&quot; is a song by the pirate-themed music group The Jolly Rogers. Its lyrics narrate the encounter of a ship crew with the titular ghost ship.</p></section>
+<section class="part"><p>&quot;Flying Dutchman&quot; is a B-side from Tori Amos&#x27;s 1992 debut album Little Earthquakes.</p></section>
+<section class="part"><p>&quot;Flying Dutchman&quot; is a track on Jethro Tull&#x27;s 1979 twelfth studio album Stormwatch.</p></section>
+<section class="part"><p>&quot;Flying Dutchman&quot; is a track on Bleood&#x27;s 2026 debut studio album Kill Your Idols</p></section>
+<section class="part"><h2>In radio drama</h2></section>
+<section class="part"><p>The story was adapted by Judith French into a play, The Dutch Mariner, broadcast on BBC Radio 4 on 13 April 2003.</p></section>
+<section class="part"><h2>In leisure</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Efteling_DSCF5817.JPG/250px-Efteling_DSCF5817.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Flying Dutchman rollercoaster at Efteling amusement park - G.Lanting, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Efteling_DSCF5817.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The Efteling amusement park in the Netherlands has a roller coaster called De Vliegende Hollander (&quot;The Flying Dutchman&quot; in English), which features a captain named Willem van der Decken (nl).</p></section>
+<section class="part"><h2>In aviation</h2></section>
+<section class="part"><p>KLM Royal Dutch Airlines references the endless traveling aspect of the story by having The Flying Dutchman painted on the rear sides of all its aircraft with regular livery.</p></section>
+<section class="part"><h2>In sailing</h2></section>
+<section class="part"><p>There is a design of 20-foot, one-design, high-performance, two-person racing dinghy named the Flying Dutchman. It made its Olympic debut at the 1960 Summer Games competitions in the Gulf of Naples and is still one of the fastest racing dinghies in the world.</p></section>
+<section class="part"><h2>People</h2></section>
+<section class="part"><p>Several people have been nicknamed the &quot;Flying Dutchman&quot;, including Anthony Fokker. Dutch football player Dennis Bergkamp was nicknamed &quot;the Non-Flying Dutchman&quot;, because of his fear of flying. American baseball player Johannes Peter &quot;Honus&quot; Wagner was nicknamed the Flying Dutchman because of his speed and German heritage. Famous Dutch football player Robin van Persie also got the nickname &quot;the Flying Dutchman&quot; after his goal against Spain in the 2014 World Cup because of the way he scored with the header. In the 1970s, the British and American press often dubbed the Dutch rock band Golden Earring &quot;The Flying Dutchmen&quot; because of their exuberant stage act, which included drummer Cesar Zuiderwijk leaping over his drum kit and guitarist George Kooymans performing high jumps. More recently, Dutch Formula 1 driver Max Verstappen is sometimes called &quot;the Flying Dutchman&quot;.</p></section>
+<section class="part"><h2>Horse racing</h2></section>
+<section class="part"><p>The 13th Earl of Eglinton owned a racehorse named The Flying Dutchman.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>الهولندي الطائر (بالهولندية: De Vliegende Hollander، بالأفريكانية: Die Vlieënde Hollander) هي سفينة شبح أسطورية، يُزعم أنها لم تتمكن أبدًا من الوصول إلى الميناء ومحكوم عليها بالإبحار في البحر إلى الأبد. من المحتمل أن تكون الأساطير وقصص الأشباح قد نشأت من العصر الذهبي لشركة الهند الشرقية الهولندية (VOC) في القرن السابع عشر والقوة البحرية الهولندية. تعود أقدم نسخة معروفة من الأسطورة إلى أواخر القرن الثامن عشر. وفقًا للأسطورة، إذا اعترضت سفينة أخرى طاقم السفينة الهولندي الطائر، فقد يحاول إرسال رسائل إلى الأرض، أو إلى أشخاص ماتوا منذ زمن طويل. ادعت المشاهدات المبلغ عنها في القرنين التاسع عشر والعشرين أن السفينة توهجت بضوء شبحي. في تقاليد المحيطات، يعتبر مشهد هذه السفينة الوهمية بمثابة نذير الهلاك. كان من الشائع أن السفينة الهولندية الطائرة كانت سفينة شحن من القرن السابع عشر تُعرف باسم فلويت.</p></section>
+<section class="part"><h2>أصول</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Aernout_Smit_Table_Bay%2C_1683_William_Fehr_Collection_Cape_Town.jpg/250px-Aernout_Smit_Table_Bay%2C_1683_William_Fehr_Collection_Cape_Town.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>View of Table Bay (overlooked by Kaapstad, Dutch Cape Colony) with ships of the Dutch East India Company, c. 1683. - Aernout Smit, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Aernout_Smit_Table_Bay%2C_1683_William_Fehr_Collection_Cape_Town.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Anonymous_The_Noord-Nieuwland_in_Table_Bay%2C_1762.jpg/250px-Anonymous_The_Noord-Nieuwland_in_Table_Bay%2C_1762.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An 18th-century painting of a VOC ship with Table Mountain in the background - AnonymousUnknown author (18th centurydate QS:P,+1750-00-00T00:00:00Z/7, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Anonymous_The_Noord-Nieuwland_in_Table_Bay%2C_1762.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Vereenigde_Oostindische_Compagnie_spiegelretourschip_Amsterdam_replica.jpg/250px-Vereenigde_Oostindische_Compagnie_spiegelretourschip_Amsterdam_replica.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Replica of an East Indiaman of the Dutch East India Company/United East Indies Company (VOC). The legend of the Flying Dutchman is likely to have originated from the 17th-century golden age of the VOC. - McKarri, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Vereenigde_Oostindische_Compagnie_spiegelretourschip_Amsterdam_replica.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يظهر أول مرجع مطبوع معروف للسفينة في رحلات في أجزاء مختلفة من أوروبا وآسيا وأفريقيا خلال سلسلة من ثلاثين عامًا وما فوق (1790) بقلم جون ماكدونالد:</p></section>
+<section class="part"><p>كان الطقس عاصفًا جدًا لدرجة أن البحارة قالوا إنهم رأوا الهولندي الطائر. القصة الشائعة هي أن هذا الهولندي جاء إلى كيب في حالة من سوء الأحوال الجوية وأراد الوصول إلى الميناء لكنه لم يتمكن من الحصول على طيار ليقودها وضاعت منذ ذلك الحين في ظل طقس سيئ للغاية ظهرت رؤيتها.</p></section>
+<section class="part"><p>يظهر المرجع الأدبي التالي في الفصل السادس من رحلة إلى خليج بوتاني (1795) (المعروفة أيضًا باسم رحلة إلى نيو ساوث ويلز)، المنسوبة إلى جورج بارينجتون (1755–1804):</p></section>
+<section class="part"><p>لقد سمعت كثيرًا عن خرافة البحارة الذين يحترمون الظهورات والهلاك، لكنني لم أعطِ هذا التقرير الكثير من المصداقية؛ يبدو أنه مرت عدة سنوات على فقدان سفينة حربية هولندية قبالة رأس الرجاء الصالح، وهلكت كل روح كانت على متنها؛ نجت قرينتها من العاصفة ووصلت بعد فترة وجيزة إلى كيب. بعد إعادة تجهيزهم والعودة إلى أوروبا، تعرضوا لهجوم من عاصفة عنيفة في نفس خط العرض تقريبًا. في المراقبة الليلية، رأى بعض الناس، أو تخيلوا أنهم رأوا، سفينة تقف لهم تحت ضغط الشراع، كما لو كانت ستدهسهم: وأكد أحدهم على وجه الخصوص أن السفينة هي التي غرقت في العاصفة السابقة، وأنها لا بد أنها هي بالتأكيد، أو ظهورها؛ ولكن عند تصفيته، اختفى الجسم، وهو سحابة كثيفة داكنة. لا شيء يمكن أن يلغي فكرة هذه الظاهرة من أذهان البحارة. وعند روايتهم للظروف عند وصولهم إلى الميناء، انتشرت القصة كالنار في الهشيم، وكان الشبح المفترض يسمى الهولندي الطائر. افتتن البحارة الإنجليز من الهولنديين، وهناك عدد قليل جدًا من الهنود، لكن هناك شخصًا على متن السفينة يتظاهر بأنه رأى الظهور.</p></section>
+<section class="part"><p>يقدم المرجع الأدبي التالي فكرة العقاب على الجريمة، في مشاهد الطفولة (إدنبرة، 1803) لجون ليدن (1775-1811):</p></section>
+<section class="part"><p>من الخرافات الشائعة بين البحارة أن الأعاصير في مناطق خطوط العرض الجنوبية المرتفعة على ساحل إفريقيا، غالبًا ما تكون مصحوبة بظهور سفينة شبحية، تسمى الهولندي الطائر. من المفترض أن يكون طاقم هذه السفينة مذنبًا بارتكاب بعض الجرائم المروعة، في بداية الملاحة؛ وأن أصابهم الوباء. وما زالوا مرسومين بعبور المحيط الذي هلكوا فيه حتى تنتهي فترة تكفيرهم.</p></section>
+<section class="part"><p>يضع توماس مور (1779–1852) السفينة في شمال المحيط الأطلسي في قصيدته التي كتبها أثناء عبور جزيرة الرجل الميت في خليج سانت لورانس، في وقت متأخر من مساء سبتمبر 1804: "تزلق بسرعة على طول الطريق، لحاء كئيب / أشرعتها ممتلئة، على الرغم من أن الريح ساكنة، / ولا تهب أشرعتها لتملأها." تضيف حاشية سفلية: "السطور المذكورة أعلاه اقترحتها خرافة شائعة جدًا بين البحارة، الذين يطلقون على هذه السفينة الأشباح، على ما أعتقد، اسم "الرجل الهولندي الطائر"."</p></section>
+<section class="part"><p>كان السير والتر سكوت (1771–1832)، وهو صديق جون ليدن، أول من أشار إلى السفينة على أنها سفينة قرصنة، وكتب في ملاحظات إلى روكبي (نُشرت لأول مرة في ديسمبر 1812) أن السفينة كانت "في الأصل سفينة محملة بثروة كبيرة، وقد ارتكبت على متنها بعض أعمال القتل والقرصنة المروعة" وأن ظهور السفينة "يعتبره البحارة أسوأ البشائر الممكنة". يشير سكوت إلى أن ليدن شاركت أسطورة مماثلة، لكن ليدن لم تسمي جريمتهم على أنها قرصنة، ولكن باعتبارها أول سفينة تجلب العبيد من إفريقيا.</p></section>
+<section class="part"><p>وفقًا لبعض المصادر، فإن القبطان الهولندي برنارد فوكي في القرن السابع عشر هو نموذج لقبطان سفينة الأشباح. اشتهر Fokke بسرعة رحلاته من هولندا إلى جاوة وكان يشتبه في أنه متحالف مع الشيطان. تمت طباعة النسخة الأولى من الأسطورة كقصة في مجلة إدنبره التابعة لبلاكوود في مايو 1821، والتي وضعت المشهد على أنه رأس الرجاء الصالح. تسمي هذه القصة قبطان الهولندي باسم هندريك فان دير ديكن وتقدم الزخارف (التي وضعها كتاب لاحقون) للرسائل الموجهة إلى الأشخاص الذين ماتوا منذ فترة طويلة والتي يتم تقديمها إلى سفن أخرى لتسليمها، ولكن إذا تم قبولها فسوف تجلب سوء الحظ؛ وقد أقسم القبطان على الدوران حول رأس الرجاء الصالح على الرغم من أن الأمر سيستغرق حتى يوم القيامة.</p></section>
+<section class="part"><p>كانت سفينة أمستردام وأبحرت من الميناء منذ سبعين عامًا. كان اسم سيدها فان دير ديكن. لقد كان بحارًا مخلصًا، وكان له طريقته الخاصة على الرغم من الشيطان. ومع كل ذلك، لم يكن لدى أي بحار تحت قيادته سبب للشكوى؛ على الرغم من كيف هو على متن الطائرة معهم لا أحد يعرف. القصة هي كما يلي: أثناء مضاعفة كيب، أمضوا يومًا طويلًا في محاولة التغلب على خليج تيبل. ومع ذلك، كانت الريح تتقدم عليهم، وتتجه ضدهم أكثر فأكثر، وسار فان دير ديكن على سطح السفينة، وهو يشتم الريح. بعد غروب الشمس مباشرة، تحدثت إليه سفينة وسألته عما إذا كان لا يقصد الذهاب إلى الخليج في تلك الليلة. أجاب فان دير ديكن: "أتمنى أن أكون ملعونًا إلى الأبد إذا فعلت ذلك، على الرغم من أنني يجب أن أبقى هنا حتى يوم القيامة". ومن المؤكد أنه لم يذهب إلى هذا الخليج أبدًا، لأنه يُعتقد أنه لا يزال يتجول في هذه البحار، وسيفعل ذلك لفترة كافية. لم يتم رؤية هذه السفينة أبدًا ولكن معها طقس سيئ.</p></section>
+<section class="part"><h2>مشاهدات تم الإبلاغ عنها</h2></section>
+<section class="part"><p>تم الإبلاغ عن العديد من المشاهدات أو المزعومة في القرنين التاسع عشر والعشرين. من المشاهد الشهيرة الأمير جورج ملك ويلز، الملك المستقبلي جورج الخامس. كان في رحلة مدتها ثلاث سنوات خلال أواخر مراهقته في عام 1880 مع شقيقه الأكبر الأمير ألبرت فيكتور أمير ويلز ومعلمهم جون نيل دالتون. تم شحنهم مؤقتًا إلى HMS Inconstant بعد إصلاح الدفة التالفة في سفينتهم الأصلية، السفينة الحربية HMS Bacchante التي يبلغ وزنها 4000 طن. يسجل سجل الأمير (غير محدد أي أمير، بسبب التحرير اللاحق قبل النشر) ما يلي لساعات ما قبل فجر يوم 11 يوليو 1881، قبالة سواحل أستراليا:</p></section>
+<section class="part"><p>11 يوليو. في الساعة الرابعة صباحًا، عبر الهولندي الطائر أقواسنا. ضوء أحمر غريب كما لو كان لسفينة شبحية متوهج تمامًا، في وسط الضوء برزت الصواري والساريات والأشرعة الخاصة بسفينة على بعد 200 ياردة في ارتياح قوي عندما وصلت إلى مقدمة الميناء، حيث رآها أيضًا ضابط المراقبة من الجسر بوضوح، كما فعل ضابط البحرية الذي تم إرساله على الفور إلى النشرة الجوية؛ ولكن عند وصوله لم يكن هناك أي أثر أو أي علامة على الإطلاق لأي سفينة مادية يمكن رؤيتها سواء بالقرب من الأفق أو على بعده مباشرة، حيث كان الليل صافيًا والبحر هادئًا. رآها ثلاثة عشر شخصًا. في الساعة 10.45 صباحًا، أبلغ البحار العادي الذي أبلغ هذا الصباح أن الهولندي الطائر سقط من الأشجار المتقاطعة الأمامية إلى أعلى النشرة الجوية وتحطم إلى ذرات.</p></section>
+<section class="part"><p>نيكولاس مونسارات، الروائي الذي كتب البحر القاسي، وصف الظاهرة في المحيط الهادئ في كتابه الأخير غير المكتمل "سيد مارينر"، والذي كان مستوحى جزئيًا من هذه الحكاية (عاش وعمل في جنوب إفريقيا بعد الحرب) وقصة اليهودي المتجول.</p></section>
+<section class="part"><h2>تفسيرات باعتبارها الوهم البصري</h2></section>
+<section class="part"><p>ربما يكون التفسير الأكثر مصداقية هو السراب المتفوق أو فاتا مورجانا الذي شوهد في البحر:</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Superior_mirage_of_the_boats_painting.jpg/250px-Superior_mirage_of_the_boats_painting.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Book illustration showing superior mirages of two boats - Frank R. Stockton, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Superior_mirage_of_the_boats_painting.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وسرعان ما انتشرت الأخبار عبر السفينة بأن سفينة شبحية بها طاقم شبحي كانت تبحر في الهواء فوق محيط شبحي، وأن ذلك كان نذير شؤم، ويعني أنه لن يرى أي منهم الأرض مرة أخرى. تم إخبار القبطان بالحكاية الرائعة، وعندما وصل إلى سطح السفينة، أوضح للبحارة أن هذا المظهر الغريب كان سببه انعكاس بعض السفن التي كانت تبحر على الماء أسفل هذه الصورة، لكنهم لم يتمكنوا من رؤيتها على هذه المسافة. وقال إن هناك ظروفًا معينة للغلاف الجوي، حيث يمكن لأشعة الشمس أن تشكل صورة مثالية في الهواء للأجسام الموجودة على الأرض، مثل الصور التي يراها المرء في الزجاج أو الماء، لكنها لم تكن مستقيمة بشكل عام، كما في حالة هذه السفينة، ولكنها معكوسة - منقلبة من الأسفل إلى الأعلى. ويسمى هذا الظهور في الهواء بالسراب. طلب من أحد البحارة أن يصعد إلى المقدمة وينظر إلى ما وراء السفينة الوهمية. أطاع الرجل، وأخبره أنه يستطيع أن يرى على الماء، أسفل السفينة في الهواء، واحدًا مثله تمامًا. في تلك اللحظة فقط شوهدت سفينة أخرى في الهواء، هذه فقط كانت سفينة بخارية، وكانت من الأسفل إلى الأعلى، كما قال القبطان إن هذه السراب تظهر بشكل عام. وبعد فترة وجيزة، ظهرت الباخرة نفسها في الأفق. أصبح البحارة الآن مقتنعين، ولم يؤمنوا أبدًا بالسفن الوهمية بعد ذلك.</p></section>
+<section class="part"><p>يحدث تأثير بصري آخر يُعرف باسم "اللوح" عندما تنحني أشعة الضوء عبر معاملات انكسار مختلفة. وهذا يمكن أن يجعل السفينة التي تبدو بعيدة عن الأفق تبدو وكأنها مرفوعة في الهواء.</p></section>
+<section class="part"><h2>في الأدب</h2></section>
+<section class="part"><p>قصيدة 1797-1798 التي كتبها صامويل تايلور كوليردج، قشور البحّار القديم، تحتوي على رواية مماثلة لسفينة الأشباح، والتي ربما تأثرت بحكاية الهولندي الطائر.</p></section>
+<section class="part"><p>إحدى القصص القصيرة الأولى للهولندي الطائر كانت بعنوان رسالة الصفحة الرئيسية لـ Vanderdecken؛ أو تماسك المودة الطبيعية وتم نشره في مجلة بلاكوود خلال عام 1821.</p></section>
+<section class="part"><p>كتب جون بويل أورايلي قصيدة بعنوان الهولندي الطائر (1867). تم نشره لأول مرة في The Wild Goose، وهي صحيفة مكتوبة بخط اليد أنتجها المدانون الفينيون الذين تم نقلهم إلى أستراليا الغربية.</p></section>
+<section class="part"><p>نشر الشاعر الهولندي ج. سلاورهوف عددًا من القصائد ذات الصلة، خاصة في ديوانه "إلدورادو" عام 1928.</p></section>
+<section class="part"><p>استخدمت قصة وارد مور "الهولندي الطائر" عام 1951 الأسطورة كرمز لمهاجم آلي يستمر في التحليق فوق الأرض حيث دمرت البشرية نفسها بالكامل منذ فترة طويلة وكل أشكال الحياة في حرب نووية.</p></section>
+<section class="part"><p>الجزء الثاني من رواية الخيال العلمي للاري نيفن "الحامي" بعنوان Vandervecken [كذا] ويقارن بين شخصية رئيسية والهولندي الطائر.</p></section>
+<section class="part"><p>كتب المؤلف البريطاني بريان جاك ثلاثية من الروايات الخيالية/روايات الشباب تتعلق باثنين من أعضاء طاقم الهولندي المترددين، صبي صغير وكلبه، الذي يكلفه ملاك بمساعدة المحتاجين. الرواية الأولى كانت بعنوان منبوذون الهولندي الطائر (2001)؛ والثاني كان بعنوان أمر الملاك (2003) والثالث كان بعنوان رحلة العبيد (2006).</p></section>
+<section class="part"><p>الخيال الكوميدي Flying Dutch من تأليف Tom Holt هو نسخة من قصة Flying Dutchman. في هذا الإصدار، الهولندي ليس سفينة أشباح ولكنه طاقم من الخالدين الذين لا يمكنهم زيارة الأرض إلا مرة واحدة كل سبع سنوات عندما تتلاشى الرائحة التي لا تطاق والتي تعد أحد الآثار الجانبية لإكسير الحياة.</p></section>
+<section class="part"><h2>في الأوبرا والمسرح</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Wagner_-_Der_fliegende_Holl%C3%A4nder_-_Maurice_Renaud_as_the_Dutchman_-_Berger_-_The_Victrola_book_of_the_opera.jpg/250px-Wagner_-_Der_fliegende_Holl%C3%A4nder_-_Maurice_Renaud_as_the_Dutchman_-_Berger_-_The_Victrola_book_of_the_opera.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Depiction of Richard Wagner&#x27;s Opera Der fliegende Holländer - Internet Archive Book Images, No restrictions &middot; <a href="https://commons.wikimedia.org/wiki/File:Wagner_-_Der_fliegende_Holl%C3%A4nder_-_Maurice_Renaud_as_the_Dutchman_-_Berger_-_The_Victrola_book_of_the_opera.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تم تعديل القصة إلى الميلودراما الإنجليزية The Flying Dutchman. أو السفينة الشبح: الدراما، في ثلاثة أعمال (1826) لإدوارد فيتزبول، مع موسيقى جورج رودويل. النص المكون من 48 صفحة، نُشر ج. 1829، تعترف بمجلة بلاكوود كمصدر.</p></section>
+<section class="part"><p>أوبرا ريتشارد فاغنر الهولندي الطائر (1843) مقتبسة من حلقة في رواية هاينريش هاينه الساخرة مذكرات مستر فون شنابيليووبسكي (Aus den Memoiren des Herrn von Schnabelewopski) (1833)، حيث تحضر إحدى الشخصيات عرضًا مسرحيًا للهولندي الطائر في أمستردام. استخدم هاين الأسطورة لأول مرة في كتابه Reisebilder: Die Nordsee (صور السفر: بحر الشمال) (1826)، والذي يكرر ببساطة من مجلة بلاكوود ملامح السفينة التي شوهدت في العاصفة وترسل رسائل موجهة إلى أشخاص ماتوا منذ فترة طويلة. في كتابه الذي نشره عام 1833، قدم هاين فرصة الخلاص من خلال إخلاص المرأة وفرصة أن تطأ قدمها الأرض كل سبع سنوات للبحث عن زوجة مخلصة. كان يُعتقد ذات مرة أن Heine ربما استند في الحلقة إلى مسرحية فيتزبول، التي كانت تُعرض في مسرح أديلفي في لندن، لكن العرض انتهى في 7 أبريل 1827 ولم يصل Heine إلى لندن حتى الرابع عشر؛ ولم يتم نشرها حتى إحيائها في عام 1829. وعلى عكس مسرحية فيتزبول، التي تدور أحداثها قبالة رأس الرجاء الصالح، فإن رواية هاين تدور أحداثها في بحر الشمال قبالة اسكتلندا. تم التخطيط بالمثل لأوبرا فاغنر لتقام قبالة سواحل اسكتلندا، على الرغم من أنه خلال التدريبات النهائية قام بنقل الحدث إلى جزء آخر من بحر الشمال، قبالة النرويج.</p></section>
+<section class="part"><p>قام بيير لويس ديتش بتأليف أوبرا Le vaisseau fantôme, ou Le maudit des mers (السفينة الشبح، أو ملعون البحر)، والتي عُرضت لأول مرة في 9 نوفمبر 1842 في أوبرا باريس. استند نص النص الذي كتبه بول فوشيه وإتش ريفويل إلى رواية القرصان للكاتب والتر سكوت بالإضافة إلى رواية السفينة الشبح لفريدريك ماريات ومصادر أخرى، على الرغم من أن فاجنر اعتقد أنه يعتمد على سيناريو الأوبرا الخاصة به، والتي كان قد باعها للتو للأوبرا. إن التشابه بين أوبرا ديتش وأوبرا فاغنر طفيف، على الرغم من تكرار تأكيد فاغنر في كثير من الأحيان. اعتقد بيرليوز أن رواية Le vaisseau fantôme مهيبة جدًا، لكن المراجعين الآخرين كانوا أكثر تفضيلاً.</p></section>
+<section class="part"><p>الهولندي (1964)، مسرحية قصيرة لأميري بركة، تستخدم الأسطورة كرمز للوقوع في الفخ.</p></section>
+<section class="part"><h2>في الفن والتصميم</h2></section>
+<section class="part"><p>تم تصوير الهولندي الطائر في لوحات ألبرت رايدر، الموجودة الآن في متحف سميثسونيان للفنون الأمريكية، وهوارد بايل، الذي تُعرض لوحته للهولندي الطائر في متحف ديلاوير للفنون.</p></section>
+<section class="part"><h2>في التلفزيون</h2></section>
+<section class="part"><p>في "The Buccaneers" (1956)، الحلقة 22 من الموسم الأول تعرض سفينة أشباح تُعرف باسم The Dutchman. في النهاية، تبين أن طاقمًا من القراصنة قد استولوا على السفينة بعد شنق القبطان السابق واستخدموها في أعمال مربحة، حيث قاموا بسحب السفن الأخرى وسرقة حمولتها ثم إغراقها، كل ذلك أثناء مطاردة الطاقم. تم إحباط هذا في النهاية بواسطة Dan Tempest وطاقم الطائرة عندما حاولوا نقل السفينة إلى الميناء.</p></section>
+<section class="part"><p>في "ليلة الحساب"، حلقة عام 1959 من منطقة الشفق للمخرج رود سيرلينج، وجد قبطان القارب الذي أغرق سفينة ركاب تابعة للحلفاء في الحرب العالمية الثانية نفسه محكومًا عليه باستعادة التجربة إلى الأبد باعتباره راكبًا "هولنديًا طائرًا" على متن السفينة المنكوبة. تشير أيضًا حلقتان أخريان من منطقة الشفق، "الوصول" و"سفينة الموت"، إلى الأسطورة. ظهر الهولندي الطائر أيضًا في "كهف الموتى"، حلقة عام 1967 من رحلة إلى قاع البحر.</p></section>
+<section class="part"><p>في فيلم الرسوم المتحركة Spider-Man لعام 1967 بعنوان "عودة الهولندي الطائر"، تظهر السفينة على أنها وهم خلقه ميستيريو.</p></section>
+<section class="part"><p>في حلقة Land of the Lost عام 1976 بعنوان "Flying Dutchman"، يبدو أن السفينة كانت بقيادة روبن فان دي مير، الذي يحاول اصطحاب هولي معه لترافقه في رحلته التي لا نهاية لها.</p></section>
+<section class="part"><p>يظهر القرصان الشبحي المعروف باسم الهولندي الطائر كشخصية متكررة في مسلسل الرسوم المتحركة التلفزيوني سبونج بوب سكوير بانتس.</p></section>
+<section class="part"><p>في سلسلة الأنمي/المانجا قطعة واحدة، الهولندي الطائر هي سفينة قرصنة تحت البحر يقودها فاندر ديكن وأحفاده على مر الأجيال وقد حافظت على سمعتها كسفينة أشباح وفقًا لذلك من خلال مظهرها التالف.</p></section>
+<section class="part"><h2>في القصص المصورة</h2></section>
+<section class="part"><p>كتب كارل باركس ورسم قصة كتاب هزلي عام 1959 حيث التقى العم البخيل ودونالد داك وهيوي وديوي ولوي بالهولندي الطائر. يشرح باركس في النهاية السفينة "الطائرة" على أنها خدعة بصرية.</p></section>
+<section class="part"><p>رحلة إلى الغموض رقم 56 (تاريخ الغلاف يناير 1960) تتضمن قصة "قضيت ليلة في المنارة المسكونة" (المؤلف غير معروف، رسمها جو سينوت)، حيث يرى سائح تقطعت به السبل في منارة مهجورة أثناء عاصفة ليلية سفينة شبحية وقراصنة. في اليوم التالي، وجد أداة إنقاذ من The Flying Dutchman.</p></section>
+<section class="part"><p>سيلفر سيرفر #8–9 (تاريخ الغلاف سبتمبر/أكتوبر 1969)، رسم فني لجون بوسيما ودان آدكنز، مع حوار وتحرير بواسطة ستان لي، يعرض إعادة سرد لأسطورة الهولندي الطائر. هنا، قبطان السفينة المنكوبة (المسمى جوست فان ستراتن) هو الذي حصل على اسم "الهولندي الطائر"، بدلاً من قاربه.</p></section>
+<section class="part"><h2>في الفيلم</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flying_Dutchman_at_Castaway_Cay.JPG/250px-Flying_Dutchman_at_Castaway_Cay.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Disney&#x27;s Flying Dutchman prop used in Pirates of the Caribbean moored at Castaway Cay cruise ship terminal - EmbraerSkyPilot, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Flying_Dutchman_at_Castaway_Cay.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تم تصوير القصة في فيلم Pandora and the Flying Dutchman عام 1951، بطولة جيمس ماسون وأفا جاردنر. في هذا الإصدار، الهولندي الطائر هو رجل، وليس سفينة، وتدور الأحداث الرئيسية على ساحل البحر الأبيض المتوسط ​​في إسبانيا خلال صيف عام 1930. قبل قرون، قتل الهولندي زوجته، معتقدًا خطأً أنها غير مخلصة. وفي محاكمته، لم يكن تائبًا ولعن الله. حكمت عليه العناية الإلهية بالتجول في البحار حتى يجد المعنى الحقيقي للحب. في الحبكة الوحيدة المأخوذة من الإصدارات السابقة للقصة، يُسمح للهولندي بالذهاب إلى الشاطئ مرة كل سبع سنوات لمدة ستة أشهر للبحث عن امرأة ستحبه بما يكفي للموت من أجله، وتحرره من لعنته، ويجدها في باندورا، التي يلعبها غاردنر.</p></section>
+<section class="part"><p>تتميز سلسلة قراصنة الكاريبي بسفينة تدعى الطائر الهولندي، والتي ظهرت لأول مرة في قراصنة الكاريبي: صندوق الرجل الميت (2006) وقراصنة الكاريبي: في نهاية العالم (2007)، بقيادة ديفي جونز. في قصة مستوحاة جزئيًا من أوبرا ريتشارد فاغنر، يستطيع ديفي جونز أن يطأ الأرض مرة كل عشر سنوات. ظهر The Flying Dutchman أيضًا في ألعاب الفيديو Disney Infinity وKingdom Hearts III وSea of ​​Thieves.</p></section>
+<section class="part"><h2>في الموسيقى</h2></section>
+<section class="part"><p>في عام 1949، أصدر RCA Victor، مخترع تنسيق 45 دورة في الدقيقة المنفرد، كواحد من أولى أغانيه الفردية تسجيلًا للأسطورة في الأغنية في أغنية "The Flying Dutchman" لقائد الفرقة Hugo Winterhalter، والتي تم غنائها كأكواخ بحرية.</p></section>
+<section class="part"><p>كتبت الفرقة المعدنية السوداء السمفونية الهولندية Carach Angren ألبومًا مفاهيميًا عن الهولندي الطائر بعنوان Death Came Through a Phantom Ship.</p></section>
+<section class="part"><p>ذكرها Tin Machine، في المقدمة David Bowie، في أغنيتهم ​​"Amlapura" في ألبوم Tin Machine II (1991).</p></section>
+<section class="part"><p>"The Flying Dutchman" هي أغنية للمجموعة الموسيقية ذات الطابع القراصنة جولي روجرز. تروي كلماتها لقاء طاقم السفينة مع سفينة الأشباح الفخرية.</p></section>
+<section class="part"><p>"Flying Dutchman" هو الجانب B من الألبوم الأول لـ Tori Amos عام 1992 Little Earthquakes.</p></section>
+<section class="part"><p>"Flying Dutchman" هو مسار من ألبوم الاستوديو الثاني عشر لـ Jethro Tull عام 1979 Stormwatch.</p></section>
+<section class="part"><p>"Flying Dutchman" هو مسار من ألبوم استوديو Bleood الأول لعام 2026 Kill Your Idols</p></section>
+<section class="part"><h2>في الدراما الإذاعية</h2></section>
+<section class="part"><p>حولت جوديث فرينش القصة إلى مسرحية بعنوان The Dutch Mariner، تم بثها على راديو بي بي سي 4 في 13 أبريل 2003.</p></section>
+<section class="part"><h2>في أوقات الفراغ</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Efteling_DSCF5817.JPG/250px-Efteling_DSCF5817.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Flying Dutchman rollercoaster at Efteling amusement park - G.Lanting, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Efteling_DSCF5817.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تحتوي مدينة ملاهي Efteling في هولندا على أفعوانية تسمى De Vliegende Hollander ("The Flying Dutchman" باللغة الإنجليزية)، والتي تضم قبطانًا يُدعى Willem van der Decken (nl).</p></section>
+<section class="part"><h2>في الطيران</h2></section>
+<section class="part"><p>تشير الخطوط الجوية الملكية الهولندية KLM إلى جانب السفر الذي لا نهاية له في القصة من خلال رسم The Flying Dutchman على الجوانب الخلفية لجميع طائراتها باللون العادي.</p></section>
+<section class="part"><h2>في الإبحار</h2></section>
+<section class="part"><p>يوجد تصميم لقارب سباق بطول 20 قدمًا، بتصميم واحد، عالي الأداء، يتسع لشخصين، يُسمى Flying Dutchman. ظهرت لأول مرة في الألعاب الأولمبية في منافسات الألعاب الصيفية لعام 1960 في خليج نابولي، ولا تزال واحدة من أسرع قوارب السباق في العالم.</p></section>
+<section class="part"><h2>الناس</h2></section>
+<section class="part"><p>أطلق على العديد من الأشخاص لقب "الهولندي الطائر"، بما في ذلك أنتوني فوكر. لُقب لاعب كرة القدم الهولندي دينيس بيركامب بـ "الهولندي الذي لا يطير"، بسبب خوفه من الطيران. لُقّب لاعب البيسبول الأمريكي يوهانس بيتر "هونوس" فاغنر بالهولندي الطائر بسبب سرعته وتراثه الألماني. كما حصل لاعب كرة القدم الهولندي الشهير روبن فان بيرسي على لقب "الهولندي الطائر" بعد هدفه في مرمى إسبانيا في كأس العالم 2014 بسبب الطريقة التي سجل بها بالرأس. في سبعينيات القرن العشرين، أطلقت الصحافة البريطانية والأمريكية على فرقة الروك الهولندية Golden Earring اسم "The Flying Dutchmen" بسبب عروضها المسرحية الحماسية، والتي تضمنت قفز عازف الدرامز سيزار زويدرفيك فوق مجموعة طبولته وعازف الجيتار جورج كويمانز وهو يؤدي قفزات عالية. في الآونة الأخيرة، يُطلق على سائق الفورمولا 1 الهولندي ماكس فيرستابين أحيانًا لقب "الهولندي الطائر".</p></section>
+<section class="part"><h2>سباق الخيل</h2></section>
+<section class="part"><p>كان إيرل إجلينتون الثالث عشر يمتلك حصان سباق يُدعى الهولندي الطائر.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="davy-jones-s-locker">Davy Jones&#x27;s locker</a></div></div></div>
+
+<div class="rate" data-k="flying-dutchman" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Flying_Dutchman" target="_blank" rel="noopener">Wikipedia &mdash; Flying Dutchman</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Albert Pinkham Ryder, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Flying_Dutchman" target="_blank" rel="noopener">ويكيبيديا &mdash; Flying Dutchman</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Albert Pinkham Ryder, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>
