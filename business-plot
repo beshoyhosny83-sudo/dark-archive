@@ -1,0 +1,333 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Business Plot" data-title-ar="Business Plot"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business Plot &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/business-plot"><meta property="og:url" content="https://strange-history.pages.dev/business-plot"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Business Plot"><meta property="og:description" content="The Business Plot inspired the 2022 comedy mystery film, Amsterdam, written and directed by American filmmaker David O.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/7/70/Brigadier_General_Smedley_Butler%2C_1927_%2814773211711%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Coups" data-ar="الانقلابات">Coups</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Brigadier_General_Smedley_Butler%2C_1927_%2814773211711%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Coups" data-ar="الانقلابات">Coups</div><h1 data-en="Business Plot" data-ar="Business Plot">Business Plot</h1>
+<p class="hook" data-en="The Business Plot, also called the Wall Street Putsch, was a political conspiracy in 1933 in the United States to overthrow the government of President Franklin D." data-ar="">The Business Plot, also called the Wall Street Putsch, was a political conspiracy in 1933 in the United States to overthrow the government of President Franklin D.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>11 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,555 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Business Plot, also called the Wall Street Putsch, was a political conspiracy in 1933 in the United States to overthrow the government of President Franklin D. Roosevelt and install Smedley Butler as dictator. Butler, a retired Marine Corps major general, testified in 1934 before the House Special Committee on Un-American Activities that wealthy businessmen were plotting to create a fascist veterans&#x27; organization with him as its leader and use it in a coup d&#x27;état. Although no one was prosecuted, the congressional committee final report said that &quot;there is no question that these attempts were discussed, were planned, and might have been placed in execution when and if the financial backers deemed it expedient.&quot;</p></section>
+<section class="part"><p>Most major news media of the time dismissed the plot, with a New York Times editorial characterizing it as a &quot;gigantic hoax&quot;. When the committee&#x27;s final report was released, the Times said the committee &quot;purported to report that a two-month investigation had convinced it that General Butler&#x27;s story of a Fascist march on Washington was alarmingly true&quot; and &quot;alleged that definite proof had been found that the much publicized Fascist march on Washington, which was to have been led by Major Gen. Smedley D. Butler, retired, according to testimony at a hearing, was actually contemplated&quot;. The individuals involved all denied the existence of a plot. While historians have questioned whether a coup was actually close to execution, most agree that some sort of subversive plan was contemplated and discussed.</p></section>
+<section class="part"><h2>Butler and the veterans</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Shacks%2C_put_up_by_the_Bonus_Army_on_the_Anacostia_flats%2C_Washington%2C_DC%2C_burning_after_the_battle_with_the_military%2C_193_-_NARA_-_531102.jpg/250px-Shacks%2C_put_up_by_the_Bonus_Army_on_the_Anacostia_flats%2C_Washington%2C_DC%2C_burning_after_the_battle_with_the_military%2C_193_-_NARA_-_531102.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Shacks erected by the Bonus Army on Washington D.C.&#x27;s Anacostia flats burning in 1932 after being set on fire by the U.S. military - Unknown authorUnknown author or not provided, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Shacks%2C_put_up_by_the_Bonus_Army_on_the_Anacostia_flats%2C_Washington%2C_DC%2C_burning_after_the_battle_with_the_military%2C_193_-_NARA_-_531102.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>On July 17, 1932, thousands of World War I veterans converged on Washington, D.C., set up tent camps, and demanded immediate payment of bonuses due to them according to the World War Adjusted Compensation Act of 1924. The act stated that bonuses would be paid no earlier than 1925, and no later than 1945. Walter W. Waters, a former Army sergeant, led this &quot;Bonus Army&quot;.</p></section>
+<section class="part"><p>It was encouraged by an appearance from retired Marine Corps Major General Smedley Butler, a popular military figure of the time. A few days after Butler&#x27;s arrival, President Herbert Hoover ordered the marchers removed. U.S. Army cavalry troops under the command of General Douglas MacArthur destroyed their camps.</p></section>
+<section class="part"><p>Butler, although a self-described Republican, responded by supporting Democratic Party candidate Franklin D. Roosevelt in the 1932 US presidential election. In 1933, Butler started denouncing capitalism and bankers, going on to explain that for 33 years he had been a &quot;high-class muscle man&quot; for Wall Street, the bankers and big business, labeling himself as a &quot;racketeer for Capitalism&quot;.</p></section>
+<section class="part"><h2>Reaction to Roosevelt</h2></section>
+<section class="part"><p>Roosevelt&#x27;s election was upsetting for many conservative businessmen of the time, as his &quot;campaign promise that the government would provide jobs for all the unemployed had the reverse effect of creating a new wave of unemployment by businessmen frightened by fears of socialism and reckless government spending&quot;. Some writers have said concerns over the gold standard were also involved. Jules Archer, in The Plot to Seize the White House, wrote that with the end of the gold standard, &quot;conservative financiers were horrified. They viewed a currency not solidly backed by gold as inflationary, undermining both private and business fortunes and leading to national bankruptcy. Roosevelt was damned as a socialist or Communist out to destroy private enterprise by sapping the gold backing of wealth in order to subsidize the poor.&quot;</p></section>
+<section class="part"><h2>McCormack–Dickstein Committee</h2></section>
+<section class="part"><p>On November 20, 1934, the U.S. House of Representatives &quot;Special Committee on Un-American Activities Authorized to Investigate Nazi Propaganda and Certain Other Propaganda Activities&quot;, also known as the McCormack–Dickstein Committee, began examining evidence of an alleged plot to seize the White House. On November 24, the committee released a statement detailing the testimony it had heard and its preliminary findings. On February 15, 1935, the committee submitted its final report to the House of Representatives.</p></section>
+<section class="part"><p>During the committee hearings, Butler testified that Wall Street broker Gerald C. MacGuire attempted to recruit him to lead a coup, promising him an army of 500,000 men for a march on Washington, D.C., and financial backing. Butler testified that the pretext for the coup would be that the president&#x27;s health was failing. Despite Butler&#x27;s support for Roosevelt in the election and his reputation as a strong critic of capitalism, Butler said the plotters felt his good reputation and popularity were vital in attracting support amongst the general public and saw him as easier to manipulate than others. Given a successful coup, Butler said that the plan was for him to have held near-absolute power in the newly created position of &quot;Secretary of General Affairs&quot;, while Roosevelt would have assumed a figurehead role.</p></section>
+<section class="part"><p>Those implicated in the plot by Butler all denied any involvement. MacGuire was the only figure identified by Butler who testified before the committee. Others whom Butler accused were not called to testify because the &quot;committee has had no evidence before it that would in the slightest degree warrant calling before it such men. The committee will not take cognizance of names brought into testimony which constitute mere hearsay.&quot;</p></section>
+<section class="part"><p>On the final day of the committee, January 29, 1935, John L. Spivak published the first of two articles in the Communist magazine New Masses, revealing portions of testimony to the committee that had been redacted as hearsay. Spivak argued that the plot was part of a plan by J. P. Morgan and other financiers who were coordinating with fascist groups to overthrow Roosevelt.</p></section>
+<section class="part"><p>Historian Hans Schmidt concludes that while Spivak made a cogent argument for taking the suppressed testimony seriously, he embellished his article with his &quot;overblown&quot; claims regarding Jewish financiers, which Schmidt dismisses as guilt by association not supported by the evidence of the Butler-MacGuire conversations themselves.</p></section>
+<section class="part"><p>On March 25, 1935, MacGuire died in a hospital in New Haven, Connecticut, at the age of 36. His attending doctor at the hospital attributed the death to pneumonia and its complications, but also said that the accusations against MacGuire had led to his weakened condition and collapse which in turn led to the pneumonia.</p></section>
+<section class="part"><h2>Butler&#x27;s testimony in detail</h2></section>
+<section class="part"><p>On July 1, 1933, Butler met with MacGuire and Bill Doyle for the first time. MacGuire was a $100-a-week bond salesman for Wall Street banking firm Grayson Murphy &amp; Company and a member of the American Legion Department of Connecticut. Doyle was commander of the American Legion Department of Massachusetts. Butler stated that he was asked to run for National Commander of the American Legion.</p></section>
+<section class="part"><p>On July 3 or 4, Butler held a second meeting with MacGuire and Doyle. He stated that they offered to get hundreds of supporters at the American Legion convention to ask for a speech. MacGuire left a typewritten speech with Butler that they proposed he read at the convention. &quot;It urged the American Legion convention to adopt a resolution calling for the United States to return to the gold standard, so that when veterans were paid the bonus promised to them, the money they received would not be worthless paper.&quot; The inclusion of this demand further increased Butler&#x27;s suspicion.</p></section>
+<section class="part"><p>Around August 1, MacGuire visited Butler alone. Butler stated that MacGuire told him business executive Grayson Murphy underwrote the formation of the American Legion in New York, and Butler told MacGuire that the American Legion was &quot;nothing but a strikebreaking outfit.&quot; Butler never saw Doyle again.</p></section>
+<section class="part"><p>On September 24, MacGuire visited Butler&#x27;s hotel room in Newark. In late September Butler met with Robert Sterling Clark. Clark was an art collector and an heir to the Singer Corporation fortune. MacGuire had known Clark when Clark was a second lieutenant in China during the Boxer Rebellion, where he had been nicknamed &quot;the millionaire lieutenant&quot;.</p></section>
+<section class="part"><p>During the first half of 1934, MacGuire traveled to Europe and mailed postcards to Butler. On March 6, MacGuire wrote Clark and Clark&#x27;s attorney a letter describing the Croix-de-Feu, a nationalist French league of the Interwar period.</p></section>
+<section class="part"><p>On August 22, Butler met MacGuire at a hotel, the last time Butler met him. According to Butler&#x27;s account, it was on this occasion that MacGuire asked Butler to run a new veterans&#x27; organization and lead a coup attempt against the President. Butler revealed the story of the plot to Paul Comly French, a Philadelphia Record reporter.</p></section>
+<section class="part"><p>On September 13, French, who had once been Butler&#x27;s personal secretary, met MacGuire in his office. MacGuire was open about his fascist desires and the plot to take over the government. In late September, Butler told Veterans of Foreign Wars (VFW) commander James E. Van Zandt that co-conspirators would be meeting him at an upcoming Veterans of Foreign Wars convention.</p></section>
+<section class="part"><p>On November 20, the McCormack-Dickstein Committee began examining evidence. French broke the story in the Philadelphia Record and the New York Post on November 21. On November 22, The New York Times wrote its first article on the story and described it as a &quot;gigantic hoax&quot;.</p></section>
+<section class="part"><h2>Committee reports</h2></section>
+<section class="part"><p>The Congressional committee preliminary report of November 24, 1934 said:</p></section>
+<section class="part"><p>This committee has had no evidence before it that would in the slightest degree warrant calling before it such men as John W. Davis, Gen. Hugh Johnson, General Harbord, Thomas W. Lamont, Admiral Sims, or Hanford MacNider.</p></section>
+<section class="part"><p>The committee will not take cognizance of names brought into the testimony which constitute mere hearsay.</p></section>
+<section class="part"><p>This committee is not concerned with premature newspaper accounts especially when given and published prior to the taking of the testimony.</p></section>
+<section class="part"><p>As the result of information which has been in possession of this committee for some time, it was decided to hear the story of Maj. Gen. Smedley D. Butler and such others as might have knowledge germane to the issue.</p></section>
+<section class="part"><p>The congressional committee final report, released on February 15, 1935, said:</p></section>
+<section class="part"><p>In the last few weeks of the committee&#x27;s official life it received evidence showing that certain persons had made an attempt to establish a fascist organization in this country. No evidence was presented and this committee had none to show a connection between this effort and any fascist activity of any European country. There is no question that these attempts were discussed, were planned, and might have been placed in execution when and if the financial backers deemed it expedient.</p></section>
+<section class="part"><p>This committee received evidence from Maj. Gen Smedley D. Butler (retired), twice decorated by the Congress of the United States. He testified before the committee as to conversations with one Gerald C. MacGuire in which the latter is alleged to have suggested the formation of a fascist army under the leadership of General Butler.</p></section>
+<section class="part"><p>MacGuire denied these allegations under oath, but your committee was able to verify all the pertinent statements made by General Butler, with the exception of the direct statement suggesting the creation of the organization. This, however, was corroborated in the correspondence of MacGuire with his principal, Robert Sterling Clark, of New York City, while MacGuire was abroad studying the various forms of veterans organizations of Fascist character.</p></section>
+<section class="part"><h2>Contemporaneous reaction</h2></section>
+<section class="part"><p>On November 21, 1934, one day into the committee gathering testimony, The New York Times ran an article with the headline, &quot;Gen. Butler Bares &#x27;Fascist Plot&#x27; To Seize Government by Force; Says Bond Salesman, as Representative of Wall St. Group, Asked Him to Lead Army of 500,000 in March on Capital – Those Named Make Angry Denials – Dickstein Gets Charge&quot;.</p></section>
+<section class="part"><p>The Philadelphia Record also reported on the story on November 21 and 22, 1934.</p></section>
+<section class="part"><p>A November 22, 1934, New York Times editorial published just two days into committee testimony dismissed Butler&#x27;s story as &quot;a gigantic hoax&quot; and a &quot;bald and unconvincing narrative.&quot;</p></section>
+<section class="part"><p>Time magazine reported on December 3, 1934, that the committee &quot;alleged that definite proof had been found that the much publicized Fascist march on Washington, which was to have been led by Maj. Gen. Smedley D. Butler, retired, according to testimony at a hearing, was actually contemplated&quot;.</p></section>
+<section class="part"><p>By February 16, 1935, one day after the committee had released its final report, The New York Times had changed its tone, running on page one the headline: &quot;Asks Laws To Curb Foreign Agitators; Committee In Report To House Attacks Nazis As The Chief Propagandists In Nation. State Department Acts Checks Activities Of An Italian Consul – Plan For March On Capital Is Held Proved.&quot; The article stated, &quot;It also alleged that definite proof had been found that the much publicized Fascist march on Washington, which was to have been led by Major. Gen. Smedley D. Butler, retired, according to testimony at a hearing, was actually contemplated. The committee recalled testimony by General Butler, saying he had testified that Gerald C. MacGuire had tried to persuade him to accept the leadership of a Fascist army.&quot;</p></section>
+<section class="part"><p>Separately, VFW commander James E. Van Zandt stated to the press, &quot;Less than two months&quot; after Gen. Butler warned him, &quot;he had been approached by &#x27;agents of Wall Street&#x27; to lead a Fascist dictatorship in the United States under the guise of a &#x27;Veterans Organization&#x27;.&quot;</p></section>
+<section class="part"><h2>Later reactions</h2></section>
+<section class="part"><p>Pulitzer Prize-winning historian Arthur M. Schlesinger, Jr. said in 1958, &quot;Most people agreed with Mayor La Guardia of New York in dismissing it as a &#x27;cocktail putsch&#x27;&quot;. In Schlesinger&#x27;s summation of the affair in 1958, &quot;No doubt, MacGuire did have some wild scheme in mind, though the gap between contemplation and execution was considerable, and it can hardly be supposed that the Republic was in much danger.&quot;</p></section>
+<section class="part"><p>In 1990, historian Robert F. Burk wrote, &quot;At their core, the accusations probably consisted of a mixture of actual attempts at influence peddling by a small core of financiers with ties to veterans organizations and the self-serving accusations of Butler against the enemies of his pacifist and populist causes.&quot;</p></section>
+<section class="part"><p>Historian Hans Schmidt wrote, &quot;Even if Butler was telling the truth, as there seems little reason to doubt, there remains the unfathomable problem of MacGuire&#x27;s motives and veracity. He may have been working both ends against the middle, as Butler at one point suspected. In any case, MacGuire emerged from the HUAC hearings as an inconsequential trickster whose base dealings could not possibly be taken alone as verifying such a momentous undertaking. If he was acting as an intermediary in a genuine probe, or as agent provocateur sent to fool Butler, his employers were at least clever enough to keep their distance and see to it that he self-destructed on the witness stand.&quot;</p></section>
+<section class="part"><h2>Prescott Bush</h2></section>
+<section class="part"><p>In July 2007, a BBC investigation reported that Prescott Bush, father of U.S. President George H. W. Bush and grandfather of then-president George W. Bush, was to have been a &quot;key liaison&quot; between the 1933 Business Plotters and the newly emerged Nazi regime in Germany. This has been disputed by Jonathan Katz as a misconception caused by a clerical research error. According to Katz, &quot;Prescott Bush was too involved with the actual Nazis to be involved with something that was so home grown as the Business Plot.&quot;</p></section>
+<section class="part"><h2>Film adaptations</h2></section>
+<section class="part"><p>City of Angels, Stephen J. Cannell’s 1976 television detective series set in 1930s Los Angeles, featured a three-part pilot, later released separately on VHS and DVD, &quot;The November Plan,&quot; loosely based on the Business Plot.</p></section>
+<section class="part"><p>The Business Plot inspired the 2022 comedy mystery film, Amsterdam, written and directed by American filmmaker David O. Russell, starring Christian Bale, Margot Robbie and John David Washington as a trio of protagonists who uncover the conspiracy and prevent it from materializing. General Gil Dillenbeck, played by Robert De Niro, is based on Major General Smedley Butler. During the end of the film, a clip of Dillenbeck speaking before the congressional committee is played alongside footage of Butler&#x27;s actual testimony, revealing it to be the same speech.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>كانت مؤامرة الأعمال، والتي تسمى أيضًا انقلاب وول ستريت، مؤامرة سياسية حدثت عام 1933 في الولايات المتحدة للإطاحة بحكومة الرئيس فرانكلين روزفلت وتنصيب سميدلي بتلر دكتاتورًا. شهد بتلر، وهو لواء متقاعد من مشاة البحرية، في عام 1934 أمام اللجنة الخاصة بمجلس النواب المعنية بالأنشطة غير الأمريكية، أن رجال الأعمال الأثرياء كانوا يخططون لإنشاء منظمة فاشية للمحاربين القدامى معه كزعيم لها واستخدامها في انقلاب. وعلى الرغم من عدم محاكمة أي شخص، إلا أن التقرير النهائي للجنة الكونجرس ذكر أنه "ليس هناك شك في أن هذه المحاولات تمت مناقشتها، وتم التخطيط لها، وربما تم تنفيذها عندما وإذا رأى الداعمون الماليون ذلك مناسبًا".</p></section>
+<section class="part"><p>رفضت معظم وسائل الإعلام الكبرى في ذلك الوقت المؤامرة، ووصفتها افتتاحية صحيفة نيويورك تايمز بأنها "خدعة عملاقة". عندما صدر التقرير النهائي للجنة، قالت التايمز إن اللجنة "زعمت أنها أبلغت بأن تحقيقًا دام شهرين أقنعها بأن قصة الجنرال بتلر عن المسيرة الفاشية إلى واشنطن كانت صحيحة بشكل مثير للقلق" و"زعمت أنه تم العثور على دليل قاطع على أن المسيرة الفاشية التي حظيت بتغطية إعلامية كبيرة إلى واشنطن، والتي كان من المقرر أن يقودها اللواء المتقاعد سميدلي دي بتلر، وفقًا لشهادته في جلسة الاستماع، كانت قيد التخطيط بالفعل". ونفى جميع الأفراد المتورطين وجود مؤامرة. وبينما تساءل المؤرخون عما إذا كان الانقلاب قد اقترب بالفعل من التنفيذ، فإن معظمهم يتفقون على أنه تم التفكير في نوع من الخطة التخريبية ومناقشتها.</p></section>
+<section class="part"><h2>بتلر والمحاربين القدامى</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Shacks%2C_put_up_by_the_Bonus_Army_on_the_Anacostia_flats%2C_Washington%2C_DC%2C_burning_after_the_battle_with_the_military%2C_193_-_NARA_-_531102.jpg/250px-Shacks%2C_put_up_by_the_Bonus_Army_on_the_Anacostia_flats%2C_Washington%2C_DC%2C_burning_after_the_battle_with_the_military%2C_193_-_NARA_-_531102.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Shacks erected by the Bonus Army on Washington D.C.&#x27;s Anacostia flats burning in 1932 after being set on fire by the U.S. military - Unknown authorUnknown author or not provided, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Shacks%2C_put_up_by_the_Bonus_Army_on_the_Anacostia_flats%2C_Washington%2C_DC%2C_burning_after_the_battle_with_the_military%2C_193_-_NARA_-_531102.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في 17 يوليو 1932، تجمع الآلاف من قدامى المحاربين في الحرب العالمية الأولى في واشنطن العاصمة، وأقاموا معسكرات خيام، وطالبوا بالدفع الفوري للمكافآت المستحقة لهم وفقًا لقانون التعويضات المعدلة للحرب العالمية لعام 1924. وينص القانون على أنه لن يتم دفع المكافآت قبل عام 1925، وفي موعد لا يتجاوز عام 1945. قاد والتر دبليو ووترز، وهو رقيب سابق في الجيش، "جيش المكافآت" هذا.</p></section>
+<section class="part"><p>وقد شجعها ظهور اللواء المتقاعد من مشاة البحرية سميدلي بتلر، وهو شخصية عسكرية شعبية في ذلك الوقت. بعد أيام قليلة من وصول بتلر، أمر الرئيس هربرت هوفر بإزالة المتظاهرين. قامت قوات سلاح الفرسان التابعة للجيش الأمريكي بقيادة الجنرال دوجلاس ماك آرثر بتدمير معسكراتهم.</p></section>
+<section class="part"><p>رد بتلر، على الرغم من أنه وصف نفسه بالجمهوري، بدعم مرشح الحزب الديمقراطي فرانكلين روزفلت في الانتخابات الرئاسية الأمريكية عام 1932. في عام 1933، بدأ بتلر في إدانة الرأسمالية والمصرفيين، واستمر في شرح أنه لمدة 33 عامًا كان "رجل العضلات من الدرجة العالية" في وول ستريت والمصرفيين والشركات الكبرى، واصفًا نفسه بأنه "مبتز للرأسمالية".</p></section>
+<section class="part"><h2>رد الفعل على روزفلت</h2></section>
+<section class="part"><p>كان انتخاب روزفلت مزعجًا للعديد من رجال الأعمال المحافظين في ذلك الوقت، لأن "وعده خلال حملته الانتخابية بأن الحكومة ستوفر فرص عمل لجميع العاطلين عن العمل كان له تأثير عكسي يتمثل في خلق موجة جديدة من البطالة بين رجال الأعمال الخائفين من المخاوف من الاشتراكية والإنفاق الحكومي المتهور". وقال بعض الكتاب إن المخاوف بشأن معيار الذهب كانت متضمنة أيضًا. كتب جولز آرتشر، في كتابه "مؤامرة للاستيلاء على البيت الأبيض"، أنه مع نهاية معيار الذهب، "شعر الممولين المحافظين بالرعب. لقد نظروا إلى العملة غير المدعومة بقوة بالذهب باعتبارها تضخمية، وتقوض ثروات القطاع الخاص والتجاري وتؤدي إلى الإفلاس الوطني. وقد تم اللعنة على روزفلت باعتباره اشتراكيًا أو شيوعيًا يسعى إلى تدمير المشاريع الخاصة عن طريق استنزاف الدعم الذهبي للثروة من أجل دعم الفقراء".</p></section>
+<section class="part"><h2>لجنة ماكورماك-ديكشتاين</h2></section>
+<section class="part"><p>في 20 نوفمبر 1934، بدأ مجلس النواب الأمريكي "اللجنة الخاصة المعنية بالأنشطة غير الأمريكية المرخصة بالتحقيق في الدعاية النازية وبعض الأنشطة الدعائية الأخرى"، المعروفة أيضًا باسم لجنة ماكورماك-ديكستين، في فحص الأدلة على مؤامرة مزعومة للاستيلاء على البيت الأبيض. في 24 نوفمبر/تشرين الثاني، أصدرت اللجنة بيانا يتضمن تفاصيل الشهادة التي استمعت إليها والنتائج الأولية التي توصلت إليها. وفي 15 فبراير 1935 قدمت اللجنة تقريرها النهائي إلى مجلس النواب.</p></section>
+<section class="part"><p>خلال جلسات استماع اللجنة، شهد بتلر أن وسيط وول ستريت جيرالد سي ماكغواير حاول تجنيده لقيادة انقلاب، ووعده بجيش قوامه 500 ألف رجل لمسيرة إلى واشنطن العاصمة، وبدعم مالي. وشهد بتلر أن ذريعة الانقلاب هي تدهور صحة الرئيس. على الرغم من دعم بتلر لروزفلت في الانتخابات وسمعته كمنتقد قوي للرأسمالية، قال بتلر إن المتآمرين شعروا أن سمعته الطيبة وشعبيته كانت حيوية في جذب الدعم بين عامة الناس ورأوا أنه أسهل في التلاعب به من الآخرين. نظرًا للانقلاب الناجح، قال بتلر إن الخطة كانت تتمثل في أن يحتفظ بسلطة شبه مطلقة في المنصب الذي تم إنشاؤه حديثًا وهو "سكرتير الشؤون العامة"، بينما كان روزفلت يتولى دورًا صوريًا.</p></section>
+<section class="part"><p>ونفى جميع المتورطين في مؤامرة بتلر أي تورط لهم. وكان ماكغواير هو الشخصية الوحيدة التي حددها بتلر والتي أدلت بشهادتها أمام اللجنة. ولم يتم استدعاء الآخرين الذين اتهمهم بتلر للإدلاء بشهادتهم لأن "اللجنة ليس لديها أي دليل أمامها يستدعي بأي حال من الأحوال استدعاء هؤلاء الرجال أمامها. ولن تأخذ اللجنة علمًا بالأسماء المقدمة للشهادة والتي تشكل مجرد إشاعات".</p></section>
+<section class="part"><p>في اليوم الأخير للجنة، 29 يناير 1935، نشر جون إل. سبيفاك أول مقالتين في المجلة الشيوعية جماهير جديدة، وكشف عن أجزاء من الشهادة المقدمة إلى اللجنة والتي تم تنقيحها باعتبارها إشاعات. جادل سبيفاك بأن المؤامرة كانت جزءًا من خطة وضعها جي بي مورغان وممولون آخرون كانوا ينسقون مع الجماعات الفاشية للإطاحة بروزفلت.</p></section>
+<section class="part"><p>يخلص المؤرخ هانز شميدت إلى أنه في حين قدم سبيفاك حجة مقنعة لأخذ الشهادة المحذوفة على محمل الجد، فقد قام بتزيين مقالته بادعاءاته "المبالغ فيها" فيما يتعلق بالممولين اليهود، والتي يرفضها شميدت باعتبارها مذنبة بالارتباط غير مدعومة بالأدلة من محادثات بتلر-ماكغواير نفسها.</p></section>
+<section class="part"><p>في 25 مارس 1935، توفي ماكغواير في مستشفى في نيو هيفن، كونيتيكت، عن عمر يناهز 36 عامًا. أرجع طبيبه المعالج في المستشفى الوفاة إلى الالتهاب الرئوي ومضاعفاته، لكنه قال أيضًا إن الاتهامات الموجهة إلى ماكغواير أدت إلى ضعف حالته وانهياره مما أدى بدوره إلى الالتهاب الرئوي.</p></section>
+<section class="part"><h2>شهادة بتلر بالتفصيل</h2></section>
+<section class="part"><p>في 1 يوليو 1933، التقى بتلر مع ماكغواير وبيل دويل للمرة الأولى. كان MacGuire بائع سندات بقيمة 100 دولار في الأسبوع لشركة Grayson Murphy &amp; Company المصرفية في وول ستريت وعضوًا في قسم الفيلق الأمريكي في ولاية كونيتيكت. كان دويل قائدًا لقسم الفيلق الأمريكي في ماساتشوستس. صرح بتلر أنه طُلب منه الترشح لمنصب القائد الوطني للفيلق الأمريكي.</p></section>
+<section class="part"><p>في 3 أو 4 يوليو، عقد بتلر اجتماعًا ثانيًا مع ماكغواير ودويل. وذكر أنهم عرضوا حشد مئات المؤيدين في مؤتمر American Legion لطلب إلقاء خطاب. ترك MacGuire خطابًا مكتوبًا على الآلة الكاتبة مع بتلر واقترحوا عليه أن يقرأه في المؤتمر. "وحثت مؤتمر الفيلق الأمريكي على تبني قرار يدعو الولايات المتحدة إلى العودة إلى معيار الذهب، بحيث عندما يحصل المحاربون القدامى على المكافآت الموعودة لهم، فإن الأموال التي يتلقونها لن تكون ورقًا عديم القيمة". أدى إدراج هذا الطلب إلى زيادة شكوك بتلر.</p></section>
+<section class="part"><p>في حوالي الأول من أغسطس، زار ماكغواير بتلر وحده. صرح بتلر أن MacGuire أخبره أن المدير التنفيذي للأعمال Grayson Murphy تعهد بتشكيل American Legion في نيويورك، وأخبر بتلر MacGuire أن American Legion "ليس سوى جماعة لكسر الإضراب". لم ير بتلر دويل مرة أخرى.</p></section>
+<section class="part"><p>في 24 سبتمبر، زار ماكغواير غرفة فندق بتلر في نيوارك. في أواخر سبتمبر التقى بتلر مع روبرت ستيرلنج كلارك. كان كلارك جامعًا فنيًا ووريثًا لثروة شركة Singer Corporation. كان ماكغواير يعرف كلارك عندما كان كلارك ملازمًا ثانيًا في الصين خلال تمرد الملاكمين، حيث كان يلقب بـ "الملازم المليونير".</p></section>
+<section class="part"><p>خلال النصف الأول من عام 1934، سافر ماكغواير إلى أوروبا وأرسل بطاقات بريدية إلى بتلر. في 6 مارس، كتب ماكغواير خطابًا لمحامي كلارك وكلارك يصف فيه Croix-de-Feu، وهو رابطة فرنسية قومية في فترة ما بين الحربين العالميتين.</p></section>
+<section class="part"><p>في 22 أغسطس، التقى بتلر بماكغواير في أحد الفنادق، وكانت آخر مرة التقى به بتلر. وفقًا لرواية بتلر، في هذه المناسبة طلب ماكجواير من بتلر إدارة منظمة جديدة للمحاربين القدامى وقيادة محاولة انقلاب ضد الرئيس. كشف بتلر قصة المؤامرة لبول كوملي فرينش، مراسل فيلادلفيا ريكورد.</p></section>
+<section class="part"><p>في 13 سبتمبر، التقى فرينش، الذي كان في السابق السكرتير الشخصي لبتلر، بماغواير في مكتبه. كان MacGuire منفتحًا بشأن رغباته الفاشية ومؤامرة الاستيلاء على الحكومة. في أواخر سبتمبر، أخبر بتلر قائد قدامى المحاربين في الحروب الخارجية (VFW) جيمس إي فان زاندت أن المتآمرين المشاركين سيجتمعون معه في مؤتمر قادم للمحاربين القدامى في الحروب الخارجية.</p></section>
+<section class="part"><p>في 20 نوفمبر، بدأت لجنة ماكورماك-ديكشتاين فحص الأدلة. نشر الفرنسيون القصة في فيلادلفيا ريكورد ونيويورك بوست في 21 نوفمبر. في 22 نوفمبر، كتبت صحيفة نيويورك تايمز أول مقال لها عن القصة ووصفتها بأنها "خدعة عملاقة".</p></section>
+<section class="part"><h2>تقارير اللجنة</h2></section>
+<section class="part"><p>قال التقرير الأولي للجنة الكونجرس بتاريخ 24 نوفمبر 1934:</p></section>
+<section class="part"><p>لم يكن لدى هذه اللجنة أي دليل أمامها يستدعي بأي حال من الأحوال استدعاء رجال مثل جون دبليو ديفيس، أو الجنرال هيو جونسون، أو الجنرال هاربورد، أو توماس دبليو لامونت، أو الأدميرال سيمز، أو هانفورد ماكنيدر.</p></section>
+<section class="part"><p>ولن تأخذ اللجنة علماً بالأسماء الواردة في الشهادة والتي تعتبر مجرد إشاعات.</p></section>
+<section class="part"><p>هذه اللجنة غير معنية بالحسابات الصحفية المبكرة خاصة عندما يتم تقديمها ونشرها قبل أخذ الشهادة.</p></section>
+<section class="part"><p>ونتيجة للمعلومات التي كانت بحوزة هذه اللجنة لبعض الوقت، فقد تقرر الاستماع إلى قصة اللواء سميدلي د. بتلر وآخرين ممن قد يكون لديهم معرفة وثيقة الصلة بالقضية.</p></section>
+<section class="part"><p>وجاء في التقرير النهائي للجنة الكونجرس، الصادر في 15 فبراير 1935، ما يلي:</p></section>
+<section class="part"><p>وفي الأسابيع القليلة الأخيرة من الحياة الرسمية للجنة، تلقت أدلة تثبت أن بعض الأشخاص قاموا بمحاولة إنشاء منظمة فاشية في هذا البلد. لم يتم تقديم أي دليل ولم يكن لدى هذه اللجنة ما يثبت وجود صلة بين هذا الجهد وأي نشاط فاشي لأي دولة أوروبية. ليس هناك شك في أن هذه المحاولات تمت مناقشتها، وتم التخطيط لها، وربما تم تنفيذها عندما رأى الداعمون الماليون ذلك مناسبًا.</p></section>
+<section class="part"><p>تلقت هذه اللجنة أدلة من اللواء سميدلي د. بتلر (المتقاعد)، الذي حصل على أوسمة مرتين من قبل الكونجرس الأمريكي. وأدلى بشهادته أمام اللجنة فيما يتعلق بالمحادثات مع جيرالد سي ماكغواير والتي زُعم أن الأخير اقترح فيها تشكيل جيش فاشي تحت قيادة الجنرال بتلر.</p></section>
+<section class="part"><p>نفى ماكغواير هذه الادعاءات تحت القسم، لكن لجنتك تمكنت من التحقق من جميع التصريحات ذات الصلة التي أدلى بها الجنرال بتلر، باستثناء البيان المباشر الذي يشير إلى إنشاء المنظمة. ومع ذلك، تم تأكيد ذلك في مراسلات ماكجواير مع مديره، روبرت ستيرلنج كلارك، من مدينة نيويورك، بينما كان ماكجواير في الخارج يدرس الأشكال المختلفة لمنظمات المحاربين القدامى ذات الطابع الفاشية.</p></section>
+<section class="part"><h2>رد فعل معاصر</h2></section>
+<section class="part"><p>في 21 نوفمبر 1934، بعد يوم واحد من انعقاد اللجنة لجمع الشهادات، نشرت صحيفة نيويورك تايمز مقالًا بعنوان "الجنرال بتلر يكشف عن مؤامرة فاشية للاستيلاء على الحكومة بالقوة؛ يقول بائع السندات، بصفته ممثلًا لمجموعة وول سانت، طلب منه قيادة جيش قوامه 500 ألف جندي في مارس على رأس المال - أولئك الذين وردت أسماؤهم ينفون غاضبون - ديكشتاين يتلقى الاتهام".</p></section>
+<section class="part"><p>كما أوردت صحيفة فيلادلفيا ريكورد القصة في 21 و22 نوفمبر 1934.</p></section>
+<section class="part"><p>في 22 نوفمبر 1934، نشرت صحيفة نيويورك تايمز مقالة افتتاحية بعد يومين فقط من شهادة اللجنة رفضت قصة بتلر ووصفتها بأنها "خدعة ضخمة" و"سرد أصلع وغير مقنع".</p></section>
+<section class="part"><p>ذكرت مجلة تايم في 3 ديسمبر 1934، أن اللجنة "زعمت أنه تم العثور على دليل قاطع على أن المسيرة الفاشية التي حظيت بتغطية إعلامية كبيرة إلى واشنطن، والتي كان من المقرر أن يقودها اللواء المتقاعد سميدلي دي بتلر، وفقًا لشهادة في جلسة استماع، تم التفكير فيها بالفعل".</p></section>
+<section class="part"><p>بحلول 16 فبراير 1935، بعد يوم واحد من إصدار اللجنة لتقريرها النهائي، غيرت صحيفة نيويورك تايمز لهجتها، حيث نشرت في الصفحة الأولى عنوانًا رئيسيًا: "تطالب بقوانين لكبح المحرضين الأجانب؛ اللجنة في تقريرها عن الهجمات على منازل النازيين باعتبارها كبار المروجين في الأمة. وزارة الخارجية تتصرف للتحقق من أنشطة القنصل الإيطالي - تم إثبات خطة مسيرة على رأس المال". وجاء في المقال: "كما زعمت أنه تم العثور على دليل قاطع على أن المسيرة الفاشية التي حظيت بتغطية إعلامية كبيرة إلى واشنطن، والتي كان من المقرر أن يقودها الرائد الجنرال سميدلي دي بتلر، المتقاعد، وفقًا لشهادة في جلسة استماع، تم التفكير فيها بالفعل. واستدعت اللجنة شهادة الجنرال بتلر، قائلة إنه شهد بأن جيرالد سي ماكغواير حاول إقناعه بقبول قيادة الجيش الفاشي".</p></section>
+<section class="part"><p>بشكل منفصل، صرح قائد VFW جيمس إي فان زاندت للصحافة، "بعد أقل من شهرين" من تحذير الجنرال بتلر له، "لقد اتصل به" عملاء وول ستريت "لقيادة دكتاتورية فاشية في الولايات المتحدة تحت ستار" منظمة المحاربين القدامى "."</p></section>
+<section class="part"><h2>ردود أفعال لاحقة</h2></section>
+<section class="part"><p>قال المؤرخ الحائز على جائزة بوليتزر آرثر إم شليزنجر الابن في عام 1958، "اتفق معظم الناس مع عمدة نيويورك لاغوارديا في رفض الأمر ووصفه بأنه" انقلاب كوكتيل "". في تلخيص شليزنجر للقضية في عام 1958، "لا شك أن ماكغواير كان لديه مخطط جامح في ذهنه، على الرغم من أن الفجوة بين التأمل والتنفيذ كانت كبيرة، ومن الصعب الافتراض أن الجمهورية كانت في خطر كبير".</p></section>
+<section class="part"><p>في عام 1990، كتب المؤرخ روبرت ف. بيرك، "ربما تكونت الاتهامات في جوهرها من مزيج من المحاولات الفعلية لاستغلال النفوذ من قبل مجموعة صغيرة من الممولين الذين لهم علاقات مع منظمات المحاربين القدامى واتهامات بتلر التي تخدم مصالحهم الذاتية ضد أعداء قضاياه السلمية والشعبوية".</p></section>
+<section class="part"><p>كتب المؤرخ هانز شميدت، "حتى لو كان بتلر يقول الحقيقة، حيث يبدو أن هناك سببًا وجيهًا للشك، تظل هناك مشكلة لا يمكن فهمها تتمثل في دوافع MacGuire وصدقه. ربما كان يعمل على طرفي نقيض، كما اشتبه بتلر في وقت ما. على أي حال، ظهر MacGuire من جلسات الاستماع في HUAC باعتباره محتالًا غير مهم لا يمكن اعتبار تعاملاته الأساسية وحدها بمثابة التحقق من مثل هذا التعهد البالغ الأهمية. إذا كان يتصرف مثل كوسيط في تحقيق حقيقي، أو كعميل محرض تم إرساله لخداع بتلر، كان أصحاب العمل على الأقل أذكياء بما يكفي للحفاظ على مسافة بينهم والتأكد من أنه يدمر نفسه على منصة الشهود.</p></section>
+<section class="part"><h2>بريسكوت بوش</h2></section>
+<section class="part"><p>في يوليو 2007، أفاد تحقيق أجرته هيئة الإذاعة البريطانية أن بريسكوت بوش، والد الرئيس الأمريكي جورج بوش الأب وجد الرئيس آنذاك جورج دبليو بوش، كان من المفترض أن يكون "حلقة الاتصال الرئيسية" بين المتآمرين التجاريين عام 1933 والنظام النازي الناشئ حديثًا في ألمانيا. لقد اعترض جوناثان كاتز على هذا باعتباره مفهومًا خاطئًا ناتجًا عن خطأ بحثي كتابي. وفقًا لكاتز، "كان بريسكوت بوش متورطًا جدًا مع النازيين الفعليين بحيث لم يكن متورطًا في شيء كان نشأ محليًا مثل مؤامرة الأعمال".</p></section>
+<section class="part"><h2>تعديلات الفيلم</h2></section>
+<section class="part"><p>مدينة الملائكة، سلسلة تحقيقات تلفزيونية لستيفن ج. كانيل عام 1976 تدور أحداثها في لوس أنجلوس في ثلاثينيات القرن العشرين، وظهرت في حلقة تجريبية من ثلاثة أجزاء، تم إصدارها لاحقًا بشكل منفصل على VHS وDVD، "خطة نوفمبر"، والتي تعتمد بشكل فضفاض على مؤامرة الأعمال.</p></section>
+<section class="part"><p>ألهمت The Business Plot الفيلم الكوميدي الغامض لعام 2022، أمستردام، من تأليف وإخراج المخرج الأمريكي ديفيد أو راسل، وبطولة كريستيان بيل ومارجوت روبي وجون ديفيد واشنطن كثلاثي من الأبطال الذين يكشفون المؤامرة ويمنعونها من التحقق. الجنرال جيل ديلينبيك، الذي لعب دوره روبرت دي نيرو، مستوحى من شخصية اللواء سميدلي بتلر. في نهاية الفيلم، يتم عرض مقطع لديلينبيك وهو يتحدث أمام لجنة الكونجرس جنبًا إلى جنب مع لقطات من شهادة بتلر الفعلية، مما يكشف أنه نفس الخطاب.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="proclamation-of-the-republic-brazil">Proclamation of the Republic (Brazil)</a></div></div></div>
+
+<div class="rate" data-k="business-plot" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Business_Plot" target="_blank" rel="noopener">Wikipedia &mdash; Business Plot</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Official USMC photograph USMC Archives from Quantico, USA, CC BY 2.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Business_Plot" target="_blank" rel="noopener">ويكيبيديا &mdash; Business Plot</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Official USMC photograph USMC Archives from Quantico, USA, CC BY 2.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

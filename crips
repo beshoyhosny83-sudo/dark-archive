@@ -1,0 +1,299 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Crips" data-title-ar="Crips"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crips &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/crips"><meta property="og:url" content="https://strange-history.pages.dev/crips"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Crips"><meta property="og:description" content="Founded in Los Angeles, California, in 1969, mainly by Raymond Washington and Stanley Williams, the Crips began as an alliance between two autonomous gangs, and developed into a loosely connected network of individual &quot;sets&quot;, often engaged in open warfare with one another.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/b/b7/Crip_tattoos.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Gangsters" data-ar="عصابات المافيا">Gangsters</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Crip_tattoos.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Gangsters" data-ar="عصابات المافيا">Gangsters</div><h1 data-en="Crips" data-ar="Crips">Crips</h1>
+<p class="hook" data-en="The Crips are a primarily African-American alliance of street gangs that are based in the coastal regions of Southern California." data-ar="">The Crips are a primarily African-American alliance of street gangs that are based in the coastal regions of Southern California.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>8 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,874 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Crips are a primarily African-American alliance of street gangs that are based in the coastal regions of Southern California. Founded in Los Angeles, California, in 1969, mainly by Raymond Washington and Stanley Williams, the Crips began as an alliance between two autonomous gangs, and developed into a loosely connected network of individual &quot;sets&quot;, often engaged in open warfare with one another. Its members have traditionally worn blue clothing since around 1973.</p></section>
+<section class="part"><p>The Crips are one of the largest and most violent associations of street gangs in the United States. With an estimated 30,000 to 35,000 members in 2008, the gangs&#x27; members have been involved in murders, robberies, and drug dealing, among other crimes. They have a long and bitter rivalry with the Bloods.</p></section>
+<section class="part"><p>Some self-identified Crips have been convicted of federal racketeering.</p></section>
+<section class="part"><h2>Etymology</h2></section>
+<section class="part"><p>Some sources suggest that the original name for the alliance, &quot;Cribs&quot;, was narrowed down from a list of many options and chosen unanimously from three final choices, over the Black Overlords and the Assassins. Cribs was chosen to reflect the young age of the majority of the gang members. The name evolved into &quot;Crips&quot; when gang members began carrying around canes to display their &quot;pimp&quot; status. People in the neighborhood then began calling them cripples, or &quot;Crips&quot; for short. In February 1972 the Los Angeles Times used the term.</p></section>
+<section class="part"><p>Another source suggests &quot;Crips&quot; may have evolved from &quot;Cripplers&quot;, a 1970s street gang in Watts, of which Washington was a member. The name had no political, organizational, cryptic, or acronymic meaning, though some have suggested it stands for &quot;Common Revolution In Progress&quot;, a backronym. According to the film Bastards of the Party, directed by a former member of the Bloods, the name represented &quot;Community Revolutionary Interparty Service&quot; or &quot;Community Reform Interparty Service&quot;.</p></section>
+<section class="part"><h2>History</h2></section>
+<section class="part"><p>Gang activity in South Central Los Angeles has its roots in a variety of factors dating to the 1950s, including: post-World War II economic decline leading to joblessness and poverty; racial segregation of young African American men, who were excluded from organizations such as the Boy Scouts, leading to the formation of black &quot;street clubs&quot;; and the waning of black nationalist organizations such as the Black Panther Party and the Black Power Movement.</p></section>
+<section class="part"><p>Stanley Tookie Williams met Raymond Lee Washington in 1969, and the two decided to unite their local gang members from the west and east sides of South Central Los Angeles in order to battle neighboring street gangs. Most of the members were 17 years old. Williams however appears to discount the sometimes-cited founding date of 1969 in his memoir, Blue Rage, Black Redemption.</p></section>
+<section class="part"><p>In his memoir, Williams also refuted claims that the group was a spin-off of the Black Panther Party or formed for a community agenda, writing that it &quot;depicted a fighting alliance against street gangs—nothing more, nothing less.&quot; Washington, who attended Fremont High School, was the leader of the East Side Crips, and Williams, who attended Washington High School, led the West Side Crips.</p></section>
+<section class="part"><p>Williams recalled that a blue bandana was first worn by Crips founding member Curtis &quot;Buddha&quot; Morrow, as a part of his color-coordinated clothing of blue Levis, a blue shirt, and dark blue suspenders. A blue bandana was worn in tribute to Morrow after he was shot and killed on February 23, 1973. The color then became associated with Crips.</p></section>
+<section class="part"><p>By 1978, there were 45 Crip gangs, called sets, in Los Angeles. They were heavily involved in the production of PCP, marijuana and amphetamines. On March 11, 1979, Williams, a member of the Westside Crips, was arrested for four murders and on August 9, 1979, Washington was gunned down. Washington had been against Crip infighting and after his death several Crip sets started fighting against each other. The Crips&#x27; leadership was dismantled, prompting a deadly gang war between the Rollin&#x27; 60 Neighborhood Crips and Eight Tray Gangster Crips that led nearby Crip sets to choose sides and align themselves with either the Neighborhood Crips or the Gangster Crips, waging large-scale war in South Central and other cities. The East Coast Crips (from East Los Angeles) and the Hoover Crips directly severed their alliance after Washington&#x27;s death. By 1980, the Crips were in turmoil, warring with the Bloods and against each other.</p></section>
+<section class="part"><h2>Nicaraguan Revolution, Contras, and increased drug trafficking</h2></section>
+<section class="part"><p>After the Nicaraguan Revolution in 1979, many of the former government people of Anastasio Somoza Debayle fled to the U.S. and were supported by the CIA to counter the communists. Enrique Bermúdez was allegedly picked by the CIA to head the contras, who met with Oscar Danilo Blandón and Norwin Meneses to discuss fundraising. They decided to use drug trafficking to raise funds, and targeted black communities in South Los Angeles.</p></section>
+<section class="part"><p>The gang&#x27;s growth and influence increased significantly in the early 1980s when crack cocaine boomed and Crip sets began distributing the drug. Large profits induced many Crips to establish new markets in other cities and states. As a result, Crips membership grew steadily and the street gang was one of the nation&#x27;s largest by the late 1980s. In 1999, there were at least 600 Crip sets with more than 30,000 members transporting drugs in the United States.</p></section>
+<section class="part"><h2>Membership</h2></section>
+<section class="part"><p>As of 2015, the Crips gang consists of between approximately 30,000 and 35,000 members and 800 sets, active in 221 cities and 41 U.S. states. The states with the highest estimated number of Crip sets are California, Texas, Oklahoma, and Missouri. Members typically consist of young African American men, but can be white, Hispanic, Asian, and Pacific Islander. The gang also began to establish a presence in Canada in the early 1990s; Crip sets are active in the Canadian cities of Montreal and Toronto.</p></section>
+<section class="part"><p>In 1992, the LAPD estimated 15,742 Crips in 108 sets; other source estimates were 30,000 to 35,000 in 600 sets in California.</p></section>
+<section class="part"><p>Crips have served in the United States armed forces and on military bases in the United States and abroad.</p></section>
+<section class="part"><h2>Practices</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/BK_graffiti.jpg/250px-BK_graffiti.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>&quot;BK&quot; (&quot;blood killer&quot;) graffiti, Alexandria, Virginia - T Hansen from Fort Knox, United States(incidental), CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:BK_graffiti.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Language</h2></section>
+<section class="part"><p>Some practices of Crip gang life include graffiti and substitutions and deletions of particular letters of the alphabet. The letter &quot;b&quot; in the word &quot;blood&quot; is &quot;disrespected&quot; among certain Crip sets and written with a cross inside it because of its association with the enemy. The letters &quot;CK&quot;, which are interpreted to stand for &quot;Crip killer&quot;, are avoided and replaced by &quot;cc&quot;. For example, the words &quot;kick back&quot; are written &quot;kicc bacc&quot;, and block is written as &quot;blocc&quot;. Many other words and letters are also altered due to symbolic associations. Crips traditionally refer to each other as &quot;Cuz&quot; or &quot;Cuzz&quot;, which itself is sometimes used as a moniker for a Crip. &quot;Crab&quot; is the most disrespectful epithet to call a Crip, and can warrant fatal retaliation. Crips in prison modules in the 1970s and 1980s sometimes spoke Swahili to maintain privacy from guards and rival gangs.</p></section>
+<section class="part"><h2>Criminal rackets and street activities</h2></section>
+<section class="part"><p>As with most criminal street gangs, Crips have benefited monetarily from illicit activities such as illegal gambling, drug-dealing, pimping, larceny, and robbery. Crips also profit from extorting local drug dealers who are not members of the gang. Along with profitable rackets such as these, they also participate in vandalism and property crime, often for gang-pride reasons or simply enjoyment. This can include public graffiti (tagging) and &quot;joyriding&quot; in stolen vehicles.</p></section>
+<section class="part"><p>The gang&#x27;s current primary source of income is street-level drug distribution, however many Crip members also make notable amounts of funds from the black market sale of illicit firearms. The gang&#x27;s size and power was greatly augmented by the profits from the street sale of crack cocaine throughout the 1980s. The gang&#x27;s initial phase of growth and popularity was due to the explosion of crack cocaine in the United States during the 1980s.</p></section>
+<section class="part"><h2>Crip-on-Crip rivalries</h2></section>
+<section class="part"><p>The Crips became popular throughout southern Los Angeles as more youth gangs joined; at one point they outnumbered non-Crip gangs by 3 to 1, sparking disputes with non-Crip gangs, including the L.A. Brims, Athens Park Boys, the Bishops, The Drill Company, and the Denver Lanes. By 1971 the gang&#x27;s notoriety had spread across Los Angeles.</p></section>
+<section class="part"><p>By 1971, a gang on Piru Street in Compton, California, known as the Piru Street Boys, formed and associated itself with the Crips as a set. After two years of peace, a feud began between the Pirus and the other Crip sets. It later turned violent as gang warfare ensued between former allies. This battle continued and by 1973, the Pirus wanted to end the violence and called a meeting with other gangs targeted by the Crips. After a long discussion, the Pirus broke all connections to the Crips and started an organization that would later be called the Bloods, a street gang infamous for its rivalry with the Crips.</p></section>
+<section class="part"><p>Since then, other conflicts and feuds were started between many of the remaining Crip sets. As well as feuding with Bloods, they also fight each other — for example, the Rolling 60s Neighborhood Crips and 83 Gangster Crips have been rivals since 1979. In Watts, the Grape Street Crips and the PJ Watts Crips have feuded so much that the PJ Watts Crips even teamed up with a local Blood set, the Bounty Hunter Bloods, to fight the Grape Street Crips. In the mid-1990s, the Hoover Crips rivalries and wars with other Crip sets caused them to become independent and drop the Crip name, calling themselves the Hoover Criminals.</p></section>
+<section class="part"><h2>Rivalry with the Bloods</h2></section>
+<section class="part"><p>The Bloods are the Crips&#x27; main rival. The Bloods initially formed to provide Piru Street Gang members protection from the Crips. The rivalry started in the 1960s when Washington and other Crip members attacked Sylvester Scott and Benson Owens, two students at Centennial High School. After the incident, Scott formed the Pirus, while Owens established the West Piru gang. In late 1972, several gangs that felt victimized by the Crips due to their escalating attacks joined the Pirus to create a new federation of non-Crip gangs that later became known as Bloods. Between 1972 and 1979, the rivalry between the Crips and Bloods grew, accounting for a majority of the gang-related murders in southern Los Angeles. Members of the Bloods and Crips occasionally fight each other and, as of 2010, are responsible for a significant portion of gang-related murders in Los Angeles. This rivalry is also believed to be behind the 2022 Sacramento shooting, where six people were killed. On June 15, 2025, a teenager allegedly opened fire during a festival in West Valley City, Utah, killing three people including an eight-month-old infant and wounding two others; one of the two wounded was pregnant and the fetus was not delivered as a result, thus leading a fourth murder charge. The shooter was suspected to be a Titanic Crip Gang member and was feuding with alleged Bloods members as gang epithets were being espoused during a friction; at least one of the victims had ties or friendships with the Bloods gang.</p></section>
+<section class="part"><h2>Alliance with the Folk Nation</h2></section>
+<section class="part"><p>In the late 1980s and early 1990s, as many Crip gang members were being sent to various prisons across the country, an alliance was formed between the Crips and the Folk Nation in Midwest and Southern U.S. prisons. This alliance was established to protect gang members incarcerated in state and federal prison. It is strongest within the prisons, and less effective outside. The alliance between the Crips and Folks is known as &quot;8-ball&quot;. A broken 8-ball indicates a disagreement or &quot;beef&quot; between Folks and Crips.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>The Crips هو في المقام الأول تحالف أمريكي أفريقي من عصابات الشوارع المتمركزة في المناطق الساحلية في جنوب كاليفورنيا. تأسست جماعة كريبس في لوس أنجلوس، كاليفورنيا، في عام 1969، على يد ريموند واشنطن وستانلي ويليامز بشكل رئيسي، وبدأت كتحالف بين عصابتين مستقلتين، وتطورت إلى شبكة غير متصلة بشكل فضفاض من "المجموعات" الفردية، وغالبًا ما تشارك في حرب مفتوحة مع بعضها البعض. يرتدي أعضاؤها الملابس الزرقاء تقليديًا منذ عام 1973 تقريبًا.</p></section>
+<section class="part"><p>تعد The Crips واحدة من أكبر وأعنف جمعيات عصابات الشوارع في الولايات المتحدة. مع ما يقدر بنحو 30.000 إلى 35.000 عضو في عام 2008، تورط أعضاء العصابات في جرائم القتل والسرقة وتجارة المخدرات، من بين جرائم أخرى. لديهم تنافس طويل ومرير مع الدماء.</p></section>
+<section class="part"><p>وقد أدين بعض كريبس الذين حددوا أنفسهم بتهمة الابتزاز الفيدرالي.</p></section>
+<section class="part"><h2>أصل الكلمة</h2></section>
+<section class="part"><p>تشير بعض المصادر إلى أن الاسم الأصلي للتحالف، "كريبس"، تم تضييق نطاقه من قائمة تضم العديد من الخيارات وتم اختياره بالإجماع من بين ثلاثة اختيارات نهائية، على Black Overlords وAssassins. تم اختيار أسرة الأطفال لتعكس صغر سن غالبية أعضاء العصابة. تطور الاسم إلى "كريبس" عندما بدأ أعضاء العصابة يحملون العصي لعرض حالة "القواد" الخاصة بهم. ثم بدأ الناس في الحي يطلقون عليهم اسم "المعاقين" أو "كريبس" للاختصار. في فبراير 1972، استخدمت صحيفة لوس أنجلوس تايمز هذا المصطلح.</p></section>
+<section class="part"><p>يشير مصدر آخر إلى أن "كريبس" ربما تطورت من "كريبلرز"، وهي عصابة شوارع في السبعينيات في واتس، والتي كانت واشنطن عضوًا فيها. لم يكن للاسم أي معنى سياسي أو تنظيمي أو غامض أو مختصر، على الرغم من أن البعض اقترح أنه يرمز إلى "الثورة المشتركة قيد التقدم"، وهو اسم خلفي. بحسب الفيلم أوباش الحزب، من إخراج عضو سابق في منظمة الدماء، كان الاسم يمثل "خدمة الأحزاب المشتركة الثورية المجتمعية" أو "خدمة الأحزاب المشتركة لإصلاح المجتمع".</p></section>
+<section class="part"><h2>التاريخ</h2></section>
+<section class="part"><p>تعود جذور نشاط العصابات في جنوب وسط لوس أنجلوس إلى مجموعة متنوعة من العوامل التي يعود تاريخها إلى الخمسينيات من القرن الماضي، بما في ذلك: التدهور الاقتصادي بعد الحرب العالمية الثانية الذي أدى إلى البطالة والفقر؛ الفصل العنصري ضد الشباب الأمريكيين من أصل أفريقي، الذين تم استبعادهم من منظمات مثل الكشافة، مما أدى إلى تشكيل "نوادي الشوارع" السوداء؛ وانحسار المنظمات القومية السوداء مثل حزب الفهد الأسود وحركة القوة السوداء.</p></section>
+<section class="part"><p>التقى ستانلي توكي ويليامز بريموند لي واشنطن في عام 1969، وقرر الاثنان توحيد أعضاء عصابتهما المحلية من الجانبين الغربي والشرقي لجنوب وسط لوس أنجلوس من أجل محاربة عصابات الشوارع المجاورة. كان عمر معظم الأعضاء 17 عامًا. ومع ذلك، يبدو أن ويليامز يستبعد تاريخ التأسيس الذي يُستشهد به أحيانًا وهو عام 1969 في مذكراته، الغضب الأزرق، الفداء الأسود.</p></section>
+<section class="part"><p>في مذكراته، دحض ويليامز أيضًا الادعاءات القائلة بأن المجموعة كانت منبثقة عن حزب الفهد الأسود أو تم تشكيلها لأجندة مجتمعية، وكتب أنها "تصور تحالفًا قتاليًا ضد عصابات الشوارع - لا أكثر ولا أقل". كان واشنطن، الذي التحق بمدرسة فريمونت الثانوية، قائد فريق إيست سايد كريبس، وقاد ويليامز، الذي التحق بمدرسة واشنطن الثانوية، فريق ويست سايد كريبس.</p></section>
+<section class="part"><p>أشار ويليامز إلى أن العضو المؤسس لكريبس كيرتس "بوذا" مورو كان يرتدي باندانا زرقاء لأول مرة، كجزء من ملابسه المنسقة الألوان المكونة من أزرق ليفيس، وقميص أزرق، وحمالات زرقاء داكنة. تم ارتداء باندانا زرقاء تكريمًا لمورو بعد إطلاق النار عليه ومقتله في 23 فبراير 1973. ثم أصبح اللون مرتبطًا بكريبس.</p></section>
+<section class="part"><p>بحلول عام 1978، كان هناك 45 عصابة كريب، تسمى مجموعات، في لوس أنجلوس. لقد شاركوا بشكل كبير في إنتاج PCP والماريجوانا والأمفيتامينات. في 11 مارس 1979، ألقي القبض على ويليامز، وهو عضو في ويستسايد كريبس، لارتكابه أربع جرائم قتل، وفي 9 أغسطس 1979، قُتل واشنطن بالرصاص. كانت واشنطن ضد الاقتتال الداخلي في كريب وبعد وفاته بدأت عدة مجموعات من كريب في القتال ضد بعضها البعض. تم تفكيك قيادة Crips، مما أدى إلى نشوب حرب عصابات مميتة بين Rollin' 60 Neighborhood Crips وEight Tray Gangster Crips التي قادت مجموعات Crips القريبة إلى اختيار الجانبين والانضمام إما إلى Neighborhood Crips أو Gangster Crips، وشن حرب واسعة النطاق في جنوب وسط المدينة ومدن أخرى. قطعت عائلة إيست كوست كريبس (من شرق لوس أنجلوس) وهوفر كريبس تحالفهما مباشرة بعد وفاة واشنطن. بحلول عام 1980، كانت عائلة كريبس في حالة اضطراب، وتتحارب مع فصيلة الدماء وضد بعضها البعض.</p></section>
+<section class="part"><h2>ثورة نيكاراغوا، والكونترا، وزيادة تهريب المخدرات</h2></section>
+<section class="part"><p>بعد ثورة نيكاراغوا في عام 1979، فر العديد من أعضاء حكومة أناستاسيو سوموزا ديبايل السابقة إلى الولايات المتحدة وحصلوا على دعم من وكالة المخابرات المركزية لمواجهة الشيوعيين. ويُزعم أن وكالة المخابرات المركزية اختارت إنريكي بيرموديز لرئاسة الكونترا، الذي التقى مع أوسكار دانيلو بلاندون ونوروين مينيسيس لمناقشة جمع التبرعات. قرروا استخدام تهريب المخدرات لجمع الأموال، واستهدفوا المجتمعات السوداء في جنوب لوس أنجلوس.</p></section>
+<section class="part"><p>زاد نمو العصابة ونفوذها بشكل ملحوظ في أوائل الثمانينيات عندما ازدهر الكوكايين وبدأت مجموعات كريب في توزيع المخدرات. دفعت الأرباح الكبيرة العديد من كريبس إلى إنشاء أسواق جديدة في مدن وولايات أخرى. ونتيجة لذلك، نمت عضوية كريبس بشكل مطرد وأصبحت عصابات الشوارع واحدة من أكبر العصابات في البلاد بحلول أواخر الثمانينيات. في عام 1999، كان هناك ما لا يقل عن 600 مجموعة كريب تضم أكثر من 30 ألف عضو ينقلون المخدرات في الولايات المتحدة.</p></section>
+<section class="part"><h2>العضوية</h2></section>
+<section class="part"><p>اعتبارًا من عام 2015، تتكون عصابة كريبس من حوالي 30.000 إلى 35.000 عضو و800 مجموعة، تنشط في 221 مدينة و41 ولاية أمريكية. الولايات التي لديها أكبر عدد تقديري من مجموعات كريب هي كاليفورنيا وتكساس وأوكلاهوما وميسوري. يتكون الأعضاء عادةً من شباب أمريكيين من أصل أفريقي، ولكن يمكن أن يكونوا من البيض والإسبانيين والآسيويين وجزر المحيط الهادئ. بدأت العصابة أيضًا في ترسيخ وجودها في كندا في أوائل التسعينيات. تنشط مجموعات Crip في مدينتي مونتريال وتورنتو الكنديتين.</p></section>
+<section class="part"><p>في عام 1992، قدرت شرطة لوس أنجلوس 15.742 كريبس في 108 مجموعات؛ تقديرات المصادر الأخرى كانت 30.000 إلى 35.000 في 600 مجموعة في كاليفورنيا.</p></section>
+<section class="part"><p>خدم كريبس في القوات المسلحة للولايات المتحدة وفي القواعد العسكرية في الولايات المتحدة وخارجها.</p></section>
+<section class="part"><h2>الممارسات</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/BK_graffiti.jpg/250px-BK_graffiti.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>&quot;BK&quot; (&quot;blood killer&quot;) graffiti, Alexandria, Virginia - T Hansen from Fort Knox, United States(incidental), CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:BK_graffiti.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>اللغة</h2></section>
+<section class="part"><p>تتضمن بعض ممارسات حياة عصابة كريب الكتابة على الجدران واستبدال وحذف أحرف معينة من الأبجدية. الحرف "ب" في كلمة "دم" هو "غير محترم" بين مجموعات معينة من الكريب ومكتوب بداخله صليب بسبب ارتباطه بالعدو. تم تجنب الأحرف "CK"، التي يتم تفسيرها على أنها تعني "Crip Killer"، واستبدالها بـ "cc". على سبيل المثال، تتم كتابة الكلمات "kick back" "kicc bacc"، ويتم كتابة block كـ "blocc". يتم أيضًا تغيير العديد من الكلمات والحروف الأخرى بسبب الارتباطات الرمزية. يشير Crips تقليديًا إلى بعضهم البعض باسم "Cuz" أو "Cuzz"، والذي يستخدم أحيانًا كلقب لـ Crips. "السلطعون" هو اللقب الأكثر عدم احترام الذي يمكن إطلاقه على الكريب، ويمكن أن يستدعي الانتقام القاتل. في بعض الأحيان تحدثت حالات الاختناق في وحدات السجون في السبعينيات والثمانينيات من القرن الماضي باللغة السواحيلية للحفاظ على الخصوصية من الحراس والعصابات المتنافسة.</p></section>
+<section class="part"><h2>المضارب الإجرامية وأنشطة الشوارع</h2></section>
+<section class="part"><p>كما هو الحال مع معظم عصابات الشوارع الإجرامية، استفاد كريبس ماليًا من الأنشطة غير المشروعة مثل المقامرة غير القانونية وتجارة المخدرات والقوادة والسرقة والسرقة. يستفيد Crips أيضًا من ابتزاز تجار المخدرات المحليين الذين ليسوا أعضاء في العصابة. إلى جانب المضارب المربحة مثل هذه، فإنهم يشاركون أيضًا في أعمال التخريب وجرائم الممتلكات، غالبًا لأسباب تتعلق بفخر العصابات أو لمجرد الاستمتاع. يمكن أن يشمل ذلك الكتابة على الجدران العامة (وضع العلامات) و"القيادة الممتعة" في المركبات المسروقة.</p></section>
+<section class="part"><p>مصدر الدخل الرئيسي الحالي للعصابة هو توزيع المخدرات على مستوى الشارع، ومع ذلك فإن العديد من أعضاء كريب يحصلون أيضًا على مبالغ ملحوظة من الأموال من بيع الأسلحة النارية غير المشروعة في السوق السوداء. تم تعزيز حجم العصابة وقوتها بشكل كبير من خلال الأرباح الناتجة عن بيع الكوكايين في الشوارع طوال الثمانينيات. كانت المرحلة الأولى من النمو والشعبية للعصابة بسبب انفجار الكوكايين في الولايات المتحدة خلال الثمانينيات.</p></section>
+<section class="part"><h2>منافسات كريب أون كريب</h2></section>
+<section class="part"><p>أصبحت فرقة Crips مشهورة في جميع أنحاء جنوب لوس أنجلوس مع انضمام المزيد من عصابات الشباب. في وقت ما، فاق عددهم العصابات غير التابعة لكريب بنسبة 3 إلى 1، مما أثار نزاعات مع العصابات غير التابعة لكريب، بما في ذلك لوس أنجلوس بريمز، وأثينا بارك بويز، والأساقفة، وشركة الحفر، ودنفر لاينز. بحلول عام 1971، انتشرت سمعة العصابة السيئة في جميع أنحاء لوس أنجلوس.</p></section>
+<section class="part"><p>بحلول عام 1971، تشكلت عصابة في شارع بيرو في كومبتون، كاليفورنيا، تُعرف باسم Piru Street Boys، وارتبطت بعائلة كريبس كمجموعة. بعد عامين من السلام، بدأ الخلاف بين Pirus ومجموعات Crip الأخرى. وتحولت فيما بعد إلى أعمال عنف مع اندلاع حرب العصابات بين الحلفاء السابقين. استمرت هذه المعركة وبحلول عام 1973، أراد بيروس إنهاء العنف ودعا إلى اجتماع مع العصابات الأخرى التي استهدفتها عائلة كريبس. بعد نقاش طويل، قطع Pirus جميع الاتصالات مع Crips وأنشأ منظمة ستُسمى لاحقًا The Bloods، وهي عصابة شوارع مشهورة بتنافسها مع Crips.</p></section>
+<section class="part"><p>منذ ذلك الحين، بدأت صراعات وخلافات أخرى بين العديد من مجموعات Crip المتبقية. بالإضافة إلى العداء مع Bloods، فإنهم يقاتلون أيضًا بعضهم البعض - على سبيل المثال، كان فريق Rolling 60s Neighborhood Crips و83 Gangster Crips متنافسين منذ عام 1979. في واتس، تنازع كل من Grape Street Crips وPJ Watts Crips لدرجة أن PJ Watts Crips تعاونت مع مجموعة Blood المحلية، Bounty Hunter Bloods، لمحاربة Grape Street Crips. في منتصف التسعينيات، أدت المنافسات والحروب بين مجموعة هوفر كريبس مع مجموعات كريب الأخرى إلى استقلالهم وإسقاط اسم كريب، وأطلقوا على أنفسهم اسم مجرمي هوفر.</p></section>
+<section class="part"><h2>التنافس مع الدماء</h2></section>
+<section class="part"><p>The Bloods هي المنافس الرئيسي لـ Crips. تم تشكيل The Bloods في البداية لتوفير الحماية لأعضاء Piru Street Gang من Crips. بدأ التنافس في الستينيات عندما هاجم واشنطن وأعضاء كريب الآخرون سيلفستر سكوت وبنسون أوينز، وهما طالبان في مدرسة سينتينيال الثانوية. بعد الحادث، شكل سكوت عصابة بيروس، بينما أسس أوينز عصابة ويست بيرو. في أواخر عام 1972، انضمت العديد من العصابات التي شعرت بأنها ضحية لعصابة كريبس بسبب هجماتها المتصاعدة إلى بيروس لإنشاء اتحاد جديد للعصابات غير التابعة لكريب والذي أصبح يُعرف فيما بعد باسم Bloods. بين عامي 1972 و1979، نما التنافس بين عصابتي كريبس وبلود، وهو ما يمثل غالبية جرائم القتل المرتبطة بالعصابات في جنوب لوس أنجلوس. يتقاتل أعضاء Bloods and Crips أحيانًا مع بعضهم البعض، واعتبارًا من عام 2010، أصبحوا مسؤولين عن جزء كبير من جرائم القتل المرتبطة بالعصابات في لوس أنجلوس. ويُعتقد أيضًا أن هذا التنافس كان وراء إطلاق النار في سكرامنتو عام 2022، حيث قُتل ستة أشخاص. في 15 يونيو 2025، زُعم أن مراهقًا فتح النار خلال مهرجان في ويست فالي سيتي بولاية يوتا، مما أسفر عن مقتل ثلاثة أشخاص من بينهم رضيع يبلغ من العمر ثمانية أشهر وإصابة اثنين آخرين؛ وكانت إحدى الجريحتين حاملاً ولم يولد الجنين نتيجة لذلك، مما أدى إلى توجيه تهمة القتل الرابعة. كان يُشتبه في أن مطلق النار هو عضو في Titanic Crip Gang وكان يتنازع مع أعضاء Bloods المزعومين حيث تم تبني ألقاب العصابة أثناء الاحتكاك. كان لواحد على الأقل من الضحايا علاقات أو صداقات مع عصابة Bloods.</p></section>
+<section class="part"><h2>التحالف مع الأمة الشعبية</h2></section>
+<section class="part"><p>في أواخر الثمانينيات وأوائل التسعينيات من القرن العشرين، عندما تم إرسال العديد من أعضاء عصابة كريب إلى سجون مختلفة في جميع أنحاء البلاد، تم تشكيل تحالف بين كريبس والأمة الشعبية في سجون الغرب الأوسط وجنوب الولايات المتحدة. تم إنشاء هذا التحالف لحماية أعضاء العصابات المسجونين في سجون الولاية والسجون الفيدرالية. وهو أقوى داخل السجون، وأقل فعالية خارجها. يُعرف التحالف بين Crips و Folks باسم "8-ball". تشير الكرة الثمانية المكسورة إلى وجود خلاف أو "لحم بقري" بين Folks وCrips.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="street-racing">Street racing</a></div></div></div>
+
+<div class="rate" data-k="crips" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Crips" target="_blank" rel="noopener">Wikipedia &mdash; Crips</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Florida Department of Corrections, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Crips" target="_blank" rel="noopener">ويكيبيديا &mdash; Crips</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Florida Department of Corrections, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

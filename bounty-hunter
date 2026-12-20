@@ -1,0 +1,299 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Bounty hunter" data-title-ar="صيّا"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bounty hunter &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/bounty-hunter"><meta property="og:url" content="https://strange-history.pages.dev/bounty-hunter"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Bounty hunter"><meta property="og:description" content="The occupation, officially known as a bail enforcement agent or fugitive recovery agent, has traditionally operated outside the legal constraints that govern police officers and other agents of the state.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Spies" data-ar="الجواسيس">Spies</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Spies" data-ar="الجواسيس">Spies</div><h1 data-en="Bounty hunter" data-ar="صيّا">Bounty hunter</h1>
+<p class="hook" data-en="A bounty hunter in the United States is a private agent working for a bail bondsman who captures fugitives or criminals for a commission or bounty." data-ar="صائد جوائز في الولايات المتحدة هو عميل خاص يعمل لحساب سند كفالة الذي يقبض على الهاربين أو المجرمين من أجل عمولة أو مكافأة.">A bounty hunter in the United States is a private agent working for a bail bondsman who captures fugitives or criminals for a commission or bounty.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>8 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,850 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>A bounty hunter in the United States is a private agent working for a bail bondsman who captures fugitives or criminals for a commission or bounty. The occupation, officially known as a bail enforcement agent or fugitive recovery agent, has traditionally operated outside the legal constraints that govern police officers and other agents of the state. This is because a bail agreement between a defendant and a bail bondsman is essentially a civil contract that it is incumbent upon the bondsman to enforce. Since they are not police officers, bounty hunters are exposed to legal liabilities from which agents of the state are protected as these immunities enable police to perform their functions effectively without fear of lawsuits. Bounty hunters are typically independent contractors paid a commission of the total bail amount that is owed by the fugitive and co-signer; they provide their own professional liability insurance and only get paid if they are able to find the &quot;skip&quot; and bring them in.</p></section>
+<section class="part"><p>Bounty hunting is a vestige of common law, which was created during the Middle Ages. In the United States, bounty hunters primarily draw their legal imprimatur from an 1872 Supreme Court decision, Taylor v. Taintor. The practice historically existed in many parts of the world; however, as of the 21st century, it is found almost exclusively in the United States as it is illegal under the laws of most other countries. State laws vary widely as to the legality of the practice; Illinois, Kentucky, Oregon, and Wisconsin have outlawed commercial bail bonds, while most states have few or no training requirements for bail agents or bounty hunters, and only 22 states require that bounty hunters be licensed.</p></section>
+<section class="part"><h2>The Old West</h2></section>
+<section class="part"><p>In 1873, the Supreme Court noted that bounty hunters were a part of the U.S. law enforcement system with a decision in Taylor v. Taintor:</p></section>
+<section class="part"><p>When the bail is given, the principal is regarded as delivered to the custody of his sureties. Their domain is a continuance of the original imprisonment. Whenever they choose to do so, they may seize him and deliver him up to his discharge; and if it cannot be done at once, they may imprison him until it can be done. They may exercise their rights in person or by agent. They may pursue him into another state; may arrest him on the Sabbath; and if necessary, may break and enter his house for that purpose. The seizure is not made by virtue of due process. None is needed. It is likened to the arrest by the sheriff of an escaped prisoner.</p></section>
+<section class="part"><p>Bounty hunters at the time were used to catch wanted criminals and children who ran away from the American Indian boarding schools.</p></section>
+<section class="part"><h2>Modern times</h2></section>
+<section class="part"><p>In modern times, bounty hunters carry out arrests mostly of those who have skipped bail or whose bail has been revoked; but are often referred to as and typically prefer to be identified by more formal titles such as &quot;bail enforcement agents&quot; or &quot;fugitive recovery agents&quot;.</p></section>
+<section class="part"><p>When undertaking arrest warrants, agents may wear bullet-resistant vests, badges, and other clothing bearing the inscription &quot;bail enforcement agent&quot; or similar titles. Many agents arm themselves with firearms, or sometimes with less lethal weapons, such as tasers, batons, tear gas (CS gas, pepper spray), or pepper spray projectiles.</p></section>
+<section class="part"><p>The National Association of Fugitive Recovery Agents is the professional association representing this industry.</p></section>
+<section class="part"><h2>Domestic practice</h2></section>
+<section class="part"><p>Bounty hunters in the United States are employed by bail bondsmen. The bounty hunter is usually paid about 10% of the total bail amount, but this commission can vary on an individual, case-by-case basis, usually depending upon the difficulty level of the assignment and the approach used to exonerate the bail bond. If the fugitive eludes bail, the bondsman, not the bounty hunter, is responsible for 100% of the total bail amount. This is a way of ensuring clients arrive at trial. As of 2003, bounty hunters claimed to catch 31,500 bail jumpers per year, about 90% of people who jump bail.</p></section>
+<section class="part"><p>Bounty hunters have varying levels of authority in their duties with regard to their targets, depending on which states they operate in. Barring restrictions applicable state by state, a bounty hunter may enter the fugitive&#x27;s legal residence without any warrant, besides the original bail bonds contract signed by the fugitive, to execute a re-arrest.</p></section>
+<section class="part"><p>In some states, bounty hunters do not undergo any formal training, and are generally unlicensed, only requiring sanction from a bail bondsman to operate. In other states, however, they are held to varying standards of training and license. State legal requirements are often imposed on out-of-state bounty hunters, so a fugitive could temporarily escape rearrest by entering a state in which the bail agent has limited or no jurisdiction.</p></section>
+<section class="part"><h2>Laws and regulation</h2></section>
+<section class="part"><p>In the United States legal system, the 1873 U.S. Supreme Court case Taylor v. Taintor, 16 Wall[clarification needed] (83 U.S. 366[clarification needed], 21 L.Ed. 287), is cited as having established that the person into whose custody an accused is remanded as part of the accuser&#x27;s bail has sweeping rights to that person. Though this may have been accurate at the time the decision was reached, the portion cited was obiter dictum and has no binding precedential value.</p></section>
+<section class="part"><p>As of 2008, four states, Illinois, Kentucky, Oregon, and Wisconsin, prohibit the practice, as they have abolished commercial bail bonds and banned the commercial bail bonds industry within their borders. As of 2012, Nebraska and Maine similarly prohibit surety bail bonds. The states of Texas and California require a license to engage in bounty hunting while other states may have no restrictions.</p></section>
+<section class="part"><p>There have been some states that have rolled out specific laws that govern bounty hunting. For example, Minnesota laws provide that a bounty hunter cannot drive a white, black, maroon, or dark green vehicle, or wear any colors that are reserved for the police in the state (e.g. maroon, which is worn by the Minnesota State Patrol).</p></section>
+<section class="part"><p>The State of Connecticut has a detailed licensing process which requires any person who wants to engage in the business as a bail enforcement agent, (BEA) (bounty hunter) to first obtain a professional license from the Commissioner of Public Safety; specifically detailing that &quot;No person shall, as surety on a bond in a criminal proceeding or as an agent of such surety, engage in the business of taking or attempting to take into custody the principal on the bond who has failed to appear in court and for whom a re-arrest warrant or capias has been issued unless such person is licensed as a bail enforcement agent&quot;. Connecticut has strict standards which require bail enforcement agents (BEAs) to pass an extensive background check and, while engaging in fugitive recovery operations, wear a uniform, notify the local police barrack, wear a badge, and only carry licensed and approved firearms, including handguns and long guns which are permitted. Recently, the Connecticut State Police converted its bail enforcement agent licensing unit to reflect the role bail enforcement agents (BEAs) play in the Connecticut criminal justice system; placing them in the newly defined Department of Emergency Services and Public Protection.</p></section>
+<section class="part"><p>Several schools in Connecticut have obtained certification by the Connecticut State Police to pre-license bail enforcement agents in a minimum of 20 hours of criminal justice training and a minimum of eight hours of firearms training. Some of the more advanced schools offer specialized training in the area of tactical firearms to prepare BEAs for conducting dangerous recovery operations.</p></section>
+<section class="part"><p>In Florida, only a &quot;limited surety agent&quot; licensed by the Florida Department of Financial Services&#x27; Bureau of Agent and Agency Licensing may legally apprehend bail fugitives in addition to law enforcement&#x27;s ability to arrest a fugitive pursuant to a bench warrant. According to the Chapter 648 of Florida Statute regarding Bail Bond Agents, &quot;A person may not represent himself or herself to be a bail enforcement agent, bounty hunter, or other similar title in this state.&quot;</p></section>
+<section class="part"><p>Louisiana requires bounty hunters to wear clothing identifying them as such.</p></section>
+<section class="part"><p>A Nevada bounty hunter is referred to as a bail enforcement agent (BEA) or bail enforcement solicitor. In order to meet state requirements, the bail agent must complete a minimum 80 hours of training (or a POST certification), and pass the required examinations and obtain a bail enforcement agent (BEA) license by the Nevada Division of Insurance within nine months of employment. To acquire such license, one must be at least 21 years old, a United States citizen, have a high school diploma or equivalent, and undergo the required training and pass a state examination.</p></section>
+<section class="part"><p>While Ohio continues to utilize bail enforcement agents, it is a misdemeanor crime for those in the profession to refer to themselves as a &quot;bounty hunter&quot; in that state.</p></section>
+<section class="part"><p>A Texas bounty hunter is required to be a peace officer, Level III (armed) security officer, or a private investigator.[better source needed ]</p></section>
+<section class="part"><h2>International action by American bounty hunters</h2></section>
+<section class="part"><p>International extradition exists only by authority of an international treaty with the nation where the fugitive is located. Extradition treaties limit extradition to certain offenses and not all fugitives can be extradited. Generally, the crime being charged against the fugitive must be recognized as a crime in the jurisdiction from which extradition is being sought.</p></section>
+<section class="part"><p>Bail fugitive recovery agents may run into serious legal problems if they try to apprehend fugitives outside the United States, where they have no legal authority to arrest, and taking a person into custody could be charged as kidnapping or some other serious crime. While the United States government and most states recognize a bail agent or fugitive recovery agent&#x27;s powers of arrest, the governments in other countries, including sovereign Native American territories within the United States, do not recognize a bail agent&#x27;s or fugitive recovery agent&#x27;s powers of arrest.</p></section>
+<section class="part"><p>Bounty hunter Duane &quot;Dog&quot; Chapman, star of the TV series Dog the Bounty Hunter, was arrested in Mexico after he apprehended the multi-millionaire rapist and fugitive Andrew Luster. Chapman was subsequently released, but was later declared a fugitive by a Mexican prosecutor and was subsequently arrested in the United States to be extradited back to Mexico. All charges were later dropped due to the crime passing the statute of limitations date. Chapman has maintained that under Mexico&#x27;s citizen arrest law, he and his crew acted under proper policy.</p></section>
+<section class="part"><h2>Legal action against bounty hunters</h2></section>
+<section class="part"><p>Daniel Kear of Fairfax, Virginia, pursued and abducted Sidney Jaffe at a residence in Canada and returned him to Florida to face trial. Kear was extradited to Canada in 1983, and convicted of kidnapping.</p></section>
+<section class="part"><p>Several bounty hunters have been arrested for killing a fugitive or apprehending the wrong individuals.</p></section>
+<section class="part"><p>Unlike police officers, they have no legal protections against injuries to non-fugitives and few legal protections against injuries to their targets.</p></section>
+<section class="part"><p>In a Texas case, bounty hunters Richard James and his partner DG Pearson were arrested in 2001 for felony charges during an arrest. The charges were levied by the fugitive and his family, but were later dismissed against the hunters after the fugitive&#x27;s wife shot a deputy sheriff in another arrest attempt of the fugitive by the county sheriff&#x27;s department. The hunters sued the fugitive and family, winning the civil suit for malicious prosecution with a judgment amount of $1.5 million.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>صائد جوائز في الولايات المتحدة هو عميل خاص يعمل لحساب سند كفالة الذي يقبض على الهاربين أو المجرمين من أجل عمولة أو مكافأة. وقد جرت العادة على أن يكون الاحتلال، المعروف رسمياً باسم وكيل إنفاذ الكفالة أو وكيل استرداد الهاربين، قد عمل خارج القيود القانونية التي تحكم ضباط الشرطة وغيرهم من موظفي الدولة. هذا لأن اتفاق الكفالة بين المدعى عليه و سند الكفالة هو أساسا عقد مدني يقع على عاتق الوكيل أن ينفذه. ونظراً لأن هؤلاء ليسوا من ضباط الشرطة، فإن صائدي الجوائز يتعرضون لمسؤوليات قانونية تحمي موظفي الدولة من هذه المسؤوليات، لأن هذه الحصانات تمكن الشرطة من أداء مهامها بفعالية دون خوف من رفع دعاوى. صائدو الجوائز هم عادة مقاولون مستقلون يدفعون عمولة من المبلغ الكلي للكفالة المستحقة على الهارب والموقع المشارك؛ ويقدمون تأمينهم الخاص الخاص بالمسؤولية المهنية، ولا يحصلون على أجر إلا إذا تمكنوا من العثور على &quot;التسلل&quot; وجلبهم.</p></section>
+<section class="part"><p>صيد الخير هو من أملاك القانون العام الذي أنشئ خلال العصور الوسطى. وفي الولايات المتحدة، يستمد صائدو الجوائز في المقام الأول تعابيرهم القانونية من حكم أصدرته المحكمة العليا في 1872، تايلور ضد الولايات المتحدة الأمريكية. تينتور. وكانت الممارسة موجودة تاريخيا في أنحاء كثيرة من العالم؛ غير أنه، اعتبارا من القرن الحادي والعشرين، كانت توجد بصورة شبه حصرية في الولايات المتحدة لأنها غير قانونية بموجب قوانين معظم البلدان الأخرى. وتتباين قوانين الولايات إلى حد كبير فيما يتعلق بمشروعية الممارسة؛ فقد قامت كل من إلينوي، وكنتاكي، وأوريغون، وويسكونسن بحظر سندات الكفالة التجارية، في حين أن معظم الولايات لديها متطلبات قليلة أو منعدمة لتدريب وكلاء الكفالة أو صائدي الجوائز، ولا تشترط سوى 22 ولاية الترخيص بصائدي الجوائز.</p></section>
+<section class="part"><h2>القديمة الغربية</h2></section>
+<section class="part"><p>في عام 1873، لاحظت المحكمة العليا أن صائدي الجوائز كانوا جزءا من الولايات المتحدة. (أ) نظام إنفاذ القانون مع قرار في قضية تايلور ضد فرنسا (Tilor v. التاينتور:</p></section>
+<section class="part"><p>وعند الإفراج بكفالة، يعتبر أن المسؤول الأول يسلم إلى عهدة أكفاءه. مجالهم هو استمرار السجن الأصلي وكلما اختاروا ان يفعلوا ذلك، يقبضوا عليه وينقذوه الى اخراجه. وان لم يكن ذلك ممكنا في الحال، فلهم ان يسجنوه حتى يتم. ويجوز لهم ممارسة حقوقهم شخصيا أو بواسطة وكيل. فيطردونه الى حالة اخرى. في السبت يقبض عليه. وعند الضرورة يكسرون ويدخلون بيته لذلك الغرض. ولا يتم الحجز بموجب الإجراءات القانونية الواجبة. لا حاجة إلى أي منها. ويُشبه ذلك باعتقال مدير الشرطة سجين هارب.</p></section>
+<section class="part"><p>صائدو الجوائز في ذلك الوقت كانوا يُستخدمون للقبض على المجرمين المطلوبين والأطفال الذين يهربون من المدارس الداخلية الهندية الأمريكية.</p></section>
+<section class="part"><h2>العصر الحديث</h2></section>
+<section class="part"><p>وفي العصر الحديث، يقوم صائدو الجوائز بعمليات اعتقال في الغالب لأولئك الذين تجاوزوا الكفالة أو الذين ألغيت كفالتهم؛ ولكن كثيراً ما يشار إليهم على أنهم يفضلون عادة أن تحددهم ألقاب رسمية أكثر مثل &quot;وكلاء إنفاذ إجراءات الإبطال&quot; أو &quot;وكلاء الاسترداد النافع&quot;.</p></section>
+<section class="part"><p>وعند إصدار أوامر القبض، يجوز للوكلاء ارتداء سترات واقية من الرصاص وشارات وغير ذلك من الملابس التي تحمل علامة &quot;وكيل إنفاذ إجراءات الإبطال&quot; أو ألقاب مشابهة. وكثير من العوامل يسلح نفسه بالأسلحة النارية، أو أحيانا بأسلحة أقل فتكا، مثل الصعقات، والهراوات، والغازات المسيلة للدموع (غاز الرش، والفلفل)، أو قذائف الرش بالفلفل.</p></section>
+<section class="part"><p>الرابطة الوطنية لوكلاء الاسترجاع الهاربين هي الرابطة المهنية التي تمثل هذه الصناعة.</p></section>
+<section class="part"><h2>الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة الممارسة</h2></section>
+<section class="part"><p>الصيادون في الولايات المتحدة يعملون لدى سندات الكفالة وعادة ما يدفع لصائد الجوائز حوالي 10 في المائة من المبلغ الإجمالي للكفالات، ولكن هذه اللجنة يمكن أن تختلف على أساس فردي، كل حالة على حدة، وذلك عادة حسب مستوى صعوبة المهمة والنهج المستخدم في إعفاء الكفالة. إذا هرب الهارب بكفالة، فإنّ الكفيل، وليس صائد الجوائز، سيكون مسؤولاً عن 100% من المبلغ الإجمالي للكفالات. هذه طريقة لضمان وصول العملاء للمحاكمة في عام 2003، ادعى صائدو الجوائز أنهم يقبضون على 31500 من المقفزين بكفالة سنويا، حوالي 90% من الناس الذين يقفزون بكفالة.</p></section>
+<section class="part"><p>ويتفاوت مستوى السلطة في أداء الصيادين الذين يتبرعون لهم في أداء واجباتهم فيما يتعلق بأهدافهم، تبعاً للدول التي يعملون فيها. وفي حالة عدم وجود قيود تنطبق على الدولة الواحدة، يجوز لصائد الجوائز دخول مكان الإقامة القانوني للهارب دون أي أمر قضائي، إلى جانب عقد الكفالة الأصلي الموقع من الهارب، لتنفيذ عملية إعادة اعتقال.</p></section>
+<section class="part"><p>وفي بعض الولايات، لا يخضع صائدو الجوائز لأي تدريب رسمي، وهم عموماً غير مرخص لهم، ولا يتطلبون سوى جزاء من أحد دافعي الكفالة للعمل. غير أن هذه المعايير تُخضع في دول أخرى لمعايير مختلفة من التدريب والترخيص. وكثيرا ما تفرض الشروط القانونية للدولة على صيادي الجوائز من خارج الولايات، بحيث يمكن للهارب أن يهرب مؤقتا من إعادة الاعتقال بدخوله دولة يكون فيها وكيل الكفالة محدود الولاية أو لا يتمتع بأي ولاية قضائية.</p></section>
+<section class="part"><h2>القوانين واللوائح</h2></section>
+<section class="part"><p>في النظام القانوني للولايات المتحدة، الولايات المتحدة الأمريكية 1873. قضية المحكمة العليا تايلور ضد فرنسا تانتور ، ١٦ وُلْد [الشهادة مطلوبة] ( ٨٣ الولايات المتحدة ) 366[يلزم توضيح]، 21 L.Ed. ويُذكر أن صاحب البلاغ قد أثبت أن الشخص الذي يودع المتهم في الحبس الاحتياطي كجزء من كفالة المتهم يتمتع بحقوق كاملة في ذلك الشخص. ورغم أن ذلك ربما كان دقيقا وقت التوصل إلى القرار، فإن الجزء المذكور كان عبارة عن حكم مسبق وليس له قيمة سابقة ملزمة.</p></section>
+<section class="part"><p>واعتباراً من عام 2008، تحظر أربع ولايات، هي إلينوي، وكنتاكي، وأوريغون، وويسكونسن، هذه الممارسة، حيث ألغت سندات الكفالة التجارية وحظرت صناعة سندات الكفالة التجارية داخل حدودها. واعتباراً من عام 2012، تحظر نبراسكا وماين بالمثل سندات الكفالة الضامنة. ولاية تكساس وكاليفورنيا تتطلب ترخيصاً للقيام بصيد المكافآت بينما الولايات الأخرى قد لا يكون لديها قيود</p></section>
+<section class="part"><p>وقد صدرت بعض الولايات قوانين محددة تحكم صيد الجوائز. على سبيل المثال، تنص قوانين مينيسوتا على أن صياد الجوائز لا يستطيع قيادة سيارة خضراء سوداء بيضاء أو سوداء أو مارونية أو سوداء اللون، أو ارتداء أي ألوان محجوزة للشرطة في الولاية (مثلاً، لا يمكن أن تكون سيارة خضراء سوداء اللون أو سوداء اللون أو مارونية أو سوداء اللون أو سوداء اللون، أو أن يرتدي أي ألوان مخصصة للشرطة في الولاية (مثلاً، لا يجوز أن تكون السيارة بيضاء اللون أو سوداء اللون أو مارونية اللون أو أي لون أخضر داكن). مارون، الذي ترتديه دورية ولاية مينيسوتا.</p></section>
+<section class="part"><p>ولدى ولاية كونيتيكت عملية ترخيص مفصلة تقتضي من أي شخص يرغب في المشاركة في الأعمال التجارية كوكيل لإنفاذ الكفالة، (وكالة إنفاذ الكفالة) (صائد أسنان) أن يحصل أولاً على ترخيص مهني من مفوض السلامة العامة؛ وتفصّل تحديداً أنه &quot;لا يجوز لأي شخص، كضمان على سند في دعوى جنائية أو كوكيل لمثل هذا الضمان، أن يزاول أعمال أخذ أو محاولة احتجاز رأس مال الكفالة الذي لم يمثل أمام المحكمة والذي صدر بحقه أمر بإعادة القبض أو أمر بالحجز على شخص ما لم يكن هذا الشخص مرخصاً به كوكيل لإنفاذ الكفالة&quot;. ولدى كونيتيكت معايير صارمة تقتضي من موظفي إنفاذ الإفراج بكفالة أن يجتازوا عملية تفتيش شامل لخلفياتهم، وأن يرتديوا زياً موحداً أثناء مزاولة عمليات استرداد الهاربين، وأن يخطروا ثكنة الشرطة المحلية، وأن يحملوا شارة، وألا يحملون سوى أسلحة نارية مرخصة ومعتمدة، بما في ذلك المسدسات اليدوية والأسلحة الطويلة المسموح بها. وفي الآونة الأخيرة، قامت شرطة ولاية كونيتيكت بتحويل وحدة ترخيص وكيل إنفاذ الكفالة التابعة لها لتعكس الدور الذي يؤديه موظفو إنفاذ الكفالة في نظام العدالة الجنائية في كونيتيكت؛ ووضعهم في إدارة خدمات الطوارئ والحماية العامة التي تم تحديدها حديثاً.</p></section>
+<section class="part"><p>وحصلت عدة مدارس في كونيتيكت على شهادة من شرطة ولاية كونيتيكت لوكلاء إنفاذ الكفالة قبل الترخيص لهم في ما لا يقل عن 20 ساعة من التدريب في مجال العدالة الجنائية و 8 ساعات على الأقل من التدريب في مجال الأسلحة النارية. وتقدم بعض المدارس الأكثر تقدما تدريبا متخصصا في مجال الأسلحة النارية التكتيكية لإعداد مناطق البكالوريا للقيام بعمليات الانتعاش الخطيرة.</p></section>
+<section class="part"><p>في فلوريدا، فقط &quot;وكيل ضمان محدود&quot; مرخص من قبل وزارة فلوريدا الخدمات المالية مكتب وكيل وكالة ورخص الوكالة يمكن قانونا القبض على هاربين بكفالة بالإضافة إلى قدرة إنفاذ القانون على القبض على هارب عملا بتفويض من المحكمة. وفقاً للفصل 648 من نظام فلوريدا الأساسي فيما يتعلق بوكلاء السندات الكفالة &quot;قد لا يمثل الشخص نفسه أو نفسها ليكون وكيلاً لإنفاذ الكفالة أو صائد جوائز أو أي لقب مماثل آخر في هذه الولاية&quot;</p></section>
+<section class="part"><p>تتطلب (لويزيانا) من الصيادين أن يلبسوا ملابس تحدد هويتهم على هذا النحو</p></section>
+<section class="part"><p>ويشار إلى صائد الجوائز في نيفادا بأنه وكيل لإنفاذ الكفالة أو وكيل لإنفاذ الكفالة. وبغية استيفاء متطلبات الدولة، يجب على وكيل الكفالة أن يكمل ما لا يقل عن 80 ساعة من التدريب (أو شهادة بشهادة العمل قبل المهني)، وأن يجتاز الامتحانات المطلوبة ويحصل على رخصة من شعبة التأمين في نيفادا لوكيل إنفاذ الكفالة في غضون تسعة أشهر من العمل. ولاكتساب هذه الرخصة، يجب أن يكون الشخص في سن 21 سنة على الأقل، وهو مواطن أمريكي، وأن يكون حاصلاً على دبلوم في المدرسة الثانوية أو ما يعادله، وأن يخضع للتدريب المطلوب ويجتاز امتحاناً حكومياً.</p></section>
+<section class="part"><p>وفي حين تواصل أوهايو استخدام وكلاء إنفاذ الكفالة، فإن من الجرائم المجنحة أن يشير أولئك الذين يعملون في المهنة إلى أنفسهم بأنهم &quot;صائدون للشرف&quot; في تلك الولاية.</p></section>
+<section class="part"><p>يُطلب من صائد الجوائز في تكساس أن يكون ضابط سلام، أو ضابط أمن من المستوى الثالث (السلاح)، أو محقق خاص. [مصدر أفضل مطلوب]</p></section>
+<section class="part"><h2>العمل الدولي الذي يقوم به صائدو الجوائز الأمريكية</h2></section>
+<section class="part"><p>ولا يوجد تسليم دولي إلا بموجب سلطة معاهدة دولية مع الدولة التي يوجد فيها الهارب. وتقصر معاهدات تسليم المجرمين التسليم على بعض الجرائم ولا يمكن تسليم جميع الهاربين. وعموما، يجب الاعتراف بالجريمة التي توجه ضد الهارب بوصفها جريمة في الولاية القضائية التي يُطلب التسليم منها.</p></section>
+<section class="part"><p>وقد يواجه الهاربون من العدالة مشاكل قانونية خطيرة إذا حاولوا إلقاء القبض على هاربين خارج الولايات المتحدة، حيث لا يملكون سلطة قانونية للقبض عليهم، ويمكن اتهام الشخص الذي يحتجز في السجن بالاختطاف أو بارتكاب جريمة خطيرة أخرى. وبينما تعترف حكومة الولايات المتحدة ومعظم الولايات بوكيل كفالة أو بسلطات وكيل استرداد الهاربين في الاعتقال، فإن الحكومات في بلدان أخرى، بما في ذلك أقاليم أمريكا الأصلية ذات السيادة داخل الولايات المتحدة، لا تعترف بسلطات القبض على وكيل كفالة أو وكيل استرداد هارب.</p></section>
+<section class="part"><p>صائد الخير دوان دوان دوغ تشابمان، نجم المسلسل التلفزيوني للكلاب و الصياد الموهوب، تم القبض عليه في المكسيك بعد أن قبض على المغتصب المتعدد الملايين و الهارب أندرو لوستر. وأُطلق سراح تشابمان فيما بعد، لكنه أُعلن لاحقاً هارباً من قبل مدعٍ مكسيكي واعتُقل لاحقاً في الولايات المتحدة الأمريكية لتسليمه إلى المكسيك. وأسقطت جميع التهم فيما بعد بسبب الجريمة التي تجاوزت تاريخ التقادم. وقد أكد تشابمان أنه بموجب قانون اعتقال المواطنين المكسيكيين، تصرف هو وطاقمه وفقاً للسياسة السليمة.</p></section>
+<section class="part"><h2>الإجراءات القانونية ضد الصيادين</h2></section>
+<section class="part"><p>وطارد واختطف دانييل كار من فيرفاكس، فيرجينيا، سيدني جافي في مسكن في كندا وأعاده إلى فلوريدا للمحاكمة. وسُلمت كار إلى كندا في عام 1983، وأُدينت بالاختطاف.</p></section>
+<section class="part"><p>تم القبض على العديد من صائدي الجوائز لقتلهم هارباً أو القبض على الأفراد الخطأ</p></section>
+<section class="part"><p>وعلى خلاف ضباط الشرطة، لا تتوفر لهم أي حماية قانونية من الإصابات التي تلحق بغير المخالفين، كما لا تتوفر لهم سوى القليل من الحماية القانونية من الإصابات التي تلحق بأهدافهم.</p></section>
+<section class="part"><p>في قضية تكساس، صائدو الجوائز ريتشارد جيمس وشريكه DG Pearson اعتقلوا في 2001 بتهمة جناية أثناء الاعتقال. وقد استخرجت التهم من الهارب وأسرته، ولكن تم فصلها لاحقاً ضد الصيادين بعد أن أطلقت زوجة الهارب النار على نائب عمدة في محاولة أخرى للقبض على الهارب من قبل إدارة مأمور المقاطعة. الصيادون رفعوا دعوى قضائية ضد الهارب و العائلة، فربحوا الدعوى المدنية للمقاضاة الكيدية بمبلغ حكم قدره 1.5 مليون دولار.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="steganography">Steganography</a></div></div></div>
+<div class="film" style="margin-top:26px;padding:18px 22px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Films: " data-ar="أفلام: ">Films: </span><b style="color:var(--acc);font-weight:500">Critters (1986) · Critters 2: The Main Course (1988)</b></div>
+<div class="rate" data-k="bounty-hunter" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Bounty_hunter" target="_blank" rel="noopener">Wikipedia &mdash; Bounty hunter</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Bounty_hunter" target="_blank" rel="noopener">ويكيبيديا &mdash; Bounty hunter</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

@@ -1,0 +1,315 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Aswang" data-title-ar="Aswang"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aswang &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/aswang"><meta property="og:url" content="https://strange-history.pages.dev/aswang"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Aswang"><meta property="og:description" content="The aswang is the subject of a wide variety of myths, stories, arts, and films, as it is well known throughout the Philippines.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/b/b1/Aswang%2C_common_form.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Folklore" data-ar="الفولكلور">Folklore</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Aswang%2C_common_form.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Folklore" data-ar="الفولكلور">Folklore</div><h1 data-en="Aswang" data-ar="Aswang">Aswang</h1>
+<p class="hook" data-en="Aswang is a general term used to describe various evil and malevolent shape-shifting creatures found in Filipino folklore, such as vampires, ghouls, witches, viscera suckers, and transforming human-beast hybrids…" data-ar="">Aswang is a general term used to describe various evil and malevolent shape-shifting creatures found in Filipino folklore, such as vampires, ghouls, witches, viscera suckers, and transforming human-beast hybrids…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>12 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,661 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Malakas_and_Maganda_Emerging_from_Bamboo_BambooMan.jpg/120px-Malakas_and_Maganda_Emerging_from_Bamboo_BambooMan.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The original uploader was Rodsan18 at English Wikipedia. (Original tex, CC BY 2.5 &middot; <a href="https://commons.wikimedia.org/wiki/File:Malakas_and_Maganda_Emerging_from_Bamboo_BambooMan.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>Aswang is a general term used to describe various evil and malevolent shape-shifting creatures found in Filipino folklore, such as vampires, ghouls, witches, viscera suckers, and transforming human-beast hybrids (usually dogs, cats, pigs). The aswang is the subject of a wide variety of myths, stories, arts, and films, as it is well known throughout the Philippines. Spanish colonists noted that the aswang was the most feared among the mythical creatures of the Philippines, even in the 16th century. Although with no specific motive other than harming others, their behavior can be interpreted as an inversion of the traditional Filipino values. The aswang is especially popular in the southern parts of Luzon, and some parts of Mindanao and Visayas, especially the Visayan province of Capiz.</p></section>
+<section class="part"><h2>Etymology</h2></section>
+<section class="part"><p>Aswang is derived from Greater Central Philippine *aswang (&quot;vampire,&quot; &quot;evil spirit,&quot; or &quot;witch&quot;). Its cognates include Cebuano, Aklanon, Bikol, and Kapampangan aswang; Tagalog aswang, asuwang, or uswang; Maranao ansoang (&quot;demon witch&quot;); Mansaka asoang (&quot;demon&quot;); and Sangir ansuang (&quot;giant&quot;). It is also believed to be the origin of the Eastern Indonesian beliefs in suangi (also keswange or iwangi; &quot;evil spirit,&quot; &quot;witch,&quot; or &quot;ghost&quot;).</p></section>
+<section class="part"><h2>Historical accounts</h2></section>
+<section class="part"><p>&quot;The sixth was called silagan, whose office it was, if they saw anyone clothed in white, to tear out his liver and eat it, thus causing his death. This, like the preceding, was in the island of Catanduanes. Moreover, no one should regard this as merely a fable, for in Calavan, the intestines of a Spanish notary were reportedly pulled out through the anus in this manner. He was later buried in Calilaya by Father Fray Juan de Mérida.</p></section>
+<section class="part"><p>The seventh was called manananggal, and his purpose was to show himself at night to many persons, without his head or entrails. According to the account, the devil was able to separate and carry his head to various places, or merely made it appear as though he had done so. By morning, he would return or reattach the head to his body, which remained alive and seemingly unharmed throughout the ordeal. This appears to be a fable, although the natives claim to have witnessed it, perhaps because they were led to believe it by the devil. This occurs in Catanduanes.</p></section>
+<section class="part"><p>The eighth creature was referred to as the osuang, a term equivalent to “sorcerer.” According to the account, people claimed to have witnessed this being flying through the air, attacking and killing men, and consuming their flesh. This was found among the Visayan Islands, while such beliefs did not exist among the Tagalogs.&quot;</p></section>
+<section class="part"><h2>Description and taxonomy</h2></section>
+<section class="part"><p>According to Maximo Ramos, the term &quot;aswang&quot; can be thought of as an aggregate term for a multitude of Filipino supernatural creatures. These creatures can be organized into five categories that parallel creatures from Western traditions. These categories are the vampire, the self-segmenting viscera sucker, the weredog, the witch, and the ghoul.</p></section>
+<section class="part"><h2>The vampire</h2></section>
+<section class="part"><p>The vampire aswang assumes the appearance of a beautiful woman. It shares a diet of blood with vampires from Western cultures; however, it differs in that it sucks blood using a proboscis-like tongue rather than sharpened teeth. Furthermore, aswang does not reside in tombs. Some live in forests far from human communities, but the aswang can infiltrate human society by marrying into a community, either slowly draining their husband of blood or using him strictly as a hideout and leaving at night to raid other villages, thereby maintaining their cover. One example of a vampire aswang is the Tagalog mandurugo, said to live in the region of Capiz.</p></section>
+<section class="part"><h2>The viscera sucker</h2></section>
+<section class="part"><p>The viscera sucker, also known as a manananggal, is said to have a diet of internal organs or the phlegmatic discharge of the sick. Like the vampire aswang, it consumes its food with its tongue, which is narrow and tubular but not pointed like that of the vampire. By day, it takes the shape of an attractive, light-skinned, and long-haired woman. At night, it grows wings and segments itself, leaving behind its body from the waist downwards. It takes great care to hide its lower half, then flies in searches for victims. It is particularly attracted to fetuses developing inside pregnant women.Viscera suckers are said to live in domiciles deep in the jungle, if not the trees themselves. But like the vampire aswang, most infiltrate human communities via marriage.</p></section>
+<section class="part"><h2>The weredog</h2></section>
+<section class="part"><p>Maximo Ramos refers to this category as the weredog, though the creature does not necessarily transform into a dog. Ramos reasons that the creature of a given region is named after their most ferocious creature. As such, for example, Europe has werewolves, India has weretigers, and Africa has wereleopards. The Philippines has no indigenous wolf population, thus making weredog the more appropriate term. Like the previous aswang, the weredog infiltrates villages and turns into a creature at night, around midnight. The creature is most commonly a dog, but a cat or pig is also possible. The weredog then kills and eats people, particularly pregnant women on the road at night, and does not let their long hair hang loose. (Doing so is said to protect against these aswang.) The weredog is said to develop a taste for human flesh by eating food spat on, or licked, by another weredog. (The same is said of the viscera sucker.) Unlike the previous aswang, the weredog does not infiltrate human communities through marriage, but as a traveler of some sort, such as a peddler or a construction labourer.</p></section>
+<section class="part"><h2>The witch</h2></section>
+<section class="part"><p>Witch aswangs are characterized by extreme vindictiveness; they curse those who have crossed them by causing objects such as rice, bones, or insects to emerge from their victims&#x27; bodily orifices. They possess eyes that reflect images upside down and have elongated irises, and they dwell on the outskirts of towns and villages. In the Philippines, these witches are feared, shunned, and hated. A woman can become an aswang only if she already possesses certain traits associated with aswangs. Upon transformation, her powers intensify, making her even more formidable than other witches. If an aswang is captured, she is executed immediately without question. Ordinary witches, by contrast, are simply avoided and regarded with fear; however, if an incident occurs near a witch&#x27;s residence, the community may seek her out to blame and punish.</p></section>
+<section class="part"><h2>The ghoul</h2></section>
+<section class="part"><p>Ghoul aswang are described as humanoid but generally concealed. Their diet consists of human corpses; they are carrion-eaters. Their nails and teeth are sharp and strong to help with the theft and consumption of the corpses. Their diet makes them smell rank and pungent. They gather in trees near cemeteries to exhume and consume the fresh burials.</p></section>
+<section class="part"><h2>Behavior</h2></section>
+<section class="part"><p>Aswangs commonly dwell at night in locations such as cemeteries and woods, as their powers are significantly, or sometimes totally, reduced during the daytime. However, despite being described as wild monsters that often live in the wilderness and outskirts of society, aswang are also described as creatures that are capable of living within close proximity of or even within the confines of a village, leading to several reports of aswang attacks within large, populated towns and cities. Their ability to adapt and live within the urban and rural environments populated by humans while still maintaining their feral, monstrous nature is cited as a feature that distinguishes aswang from most other monsters. Aswang also generally have a fear of light. Wakes were often brightly lit to ensure that aswang would not come to the funeral to steal and devour the corpse. They also have a disdain for noise, but on rare occasions, described as aswang attending noisy parties.</p></section>
+<section class="part"><p>Aswang are traditionally described as one-dimensional monsters and inherently evil by nature, with no explicable motives beyond harming and devouring other creatures. Their overtly evil behaviour may be described as an reversal of traditional Filipino values. Traditional aswang have no bias when selecting their prey and will not hesitate to target their own kin: an inversion of the traditional Filipino value of strong kinship and family closeness. Aswang are described as being unclean and favoring raw human meat over the food found in traditional Filipino culture. The aswang are also often described as lewd in behaviour, with female aswang often exposing their genitals to contrast with the values of traditional modesty.</p></section>
+<section class="part"><p>There are several remedies and countermeasures to drive away or slay aswang. The different countermeasures often vary depending on the cultural and symbolic significance of each tool. Holy objects, spices, salt, ash, the tail of a stingray, large crustaceans, vinegar, betel nut chew, and urine are all listed as tools for protection against aswang. The reversal of a ladder leading to the house was also said to be a countermeasure against aswang.</p></section>
+<section class="part"><p>Because aswang were believed to be the cause of miscarriages, countermeasures to drive aswang away and prevent them from prowling during childbirth were developed. One method is for the husband of the child-bearing wife to remain under the house naked while furiously waving a sword. Sharp sticks or bolos should be inserted between the bamboos of the house floor to prevent aswang from lurking under the house. Additionally, sick people should not stay in houses with holes and are told not to groan in order not to attract aswang.</p></section>
+<section class="part"><p>There is also a special anti-aswang oil that can be developed. To make this oil, select a particular coconut and watch it grow. Pick it at twilight during a full moon when it is wet and gloomy; the breeze should also be chilly. The coconut should be grated, and its juice must be squeezed out. Boil the mixture until it becomes oil. Recite secret prayers and throw all the waste into the ocean so that aswang cannot trace whoever made the oil. Once complete, the oil should be hung at the door of the house; it will boil when an aswang is near.</p></section>
+<section class="part"><p>There are other methods of detecting aswang without the use of the special oil. Scratching noises heard from the ceiling of a house are often a sign of a nearby aswang. An aswang in disguise can be detected by seeing if your reflection in the creature&#x27;s eye is inverted. Additionally, dogs, cats, and pigs with no tails are said to be aswang in disguise. During holy masses, aswang will also attempt to dodge the blessings.</p></section>
+<section class="part"><p>To kill a witch aswang, a bolo knife can be used to strike the middle of the witch&#x27;s back; if that area is not struck, the witch can lick its wounds to heal its injuries. After slaying an aswang with a bolo, the bolo must be planted under the ground. Firearms are not advised for killing aswang, and it is useless to stab and slash at an aswang while it is in the form of an animal. Magic prayers can be used to make the aswang vulnerable; while it is in this helpless state, its body must be cut into pieces. If the aswang is cut into two pieces, each piece must be separated and taken to opposite river banks.</p></section>
+<section class="part"><h2>Origins and influences</h2></section>
+<section class="part"><p>Because of the archipelagic geography of the Philippines and the primarily oral mode of inheriting and imparting narratives from the past for preservation or didactic purposes, stories about the aswang have evolved and adapted according to the locality in question.</p></section>
+<section class="part"><p>The aswang was born out of Philippine folklore, with stories of this terrifying creature dating back to at least the 16th century, when Spanish colonizers created the first written record of the monster. The Spanish noted that of all the monsters in their folklore, the aswang was the most feared by native people. One of the most famous origins of the term aswang came from the aswang tradition in the Bicol region during the sixteenth century. The Bicolanos believed in the God named Gugurang, who was the good God that acted as the beneficent of their region, the defender and guardian of their homes, and their protector against the evil of the God Asuang. The God Asuang, however, was the evil God and rival, who attempted to always cause harm to Gugurang and found pleasure in doing so. Gugurang was always praised by the Bicolanos, and Asuang shunned and cursed.</p></section>
+<section class="part"><p>However, in another story, Gugurang is portrayed as a fire-wielding God who, if displeased with the humans, would cause Mt. Mayon to erupt. The aswang had no control over the people and became jealous of Gugurang&#x27;s power. As the aswang begged for Gugurang&#x27;s fire, Gugurang felt that the aswang was only trying to have fire to win the favor of the people, and the two began to argue for centuries. But the aswang was able to steal fire by turning himself invisible and hiding the fire in a coconut shell. However, the aswang was unable to control the power and caused the entire world to catch fire. Gugurang followed the flames, which led him to the aswang and took the fire back. He called the Gods to help him put out the fire with rain and take revenge on the aswang by making thunder and lightning strike the mountains. The act brought all the evils and destruction in the land, which the people had never forgotten the aswang for.</p></section>
+<section class="part"><p>Aswang are most commonly associated with the province of Capiz, which lies on the island of Panay at the Western Visayas region, so much so that Capiz has come to be dubbed as the creature&#x27;s &quot;hometown&quot;. In an April 29, 2019, documentary of Kapuso Mo, Jessica Soho (KMJS), aswang are also allegedly sighted in Himamaylan, Negros Occidental, which also lies in Western Visayas, where several residents have been reportedly terrorized by the appearance of the aswang at night. The KMJS team tried to substantiate the resident&#x27;s claim by installing cameras to capture the alleged creature, but to no avail.</p></section>
+<section class="part"><p>From the lens of social anthropology, what inspired the legends of the aswang can be traced back to two possible sources: the behaviour of the wildlife within the region, and the prominence of X-linked dystonia parkinsonism within the region.</p></section>
+<section class="part"><p>Sounds attributed to the aswang&#x27;s hunting calls (&quot;tiktik&quot; and &quot;wakwak&quot;) are similar to the sounds of nocturnal forest wildlife such as bats and Philippine flying lemurs (which are locally called kagwang). The sounds they make have resulted in them being hunted, under the suspicion that these creatures are aswang in disguise.</p></section>
+<section class="part"><p>X-linked dystonia parkinsonism (XDP) is a genetic form of dystonia found almost entirely among males of Filipino descent (XDP Canada). It is also known as the Dystonia of Panay, due to the fact that most current cases today can be traced back to a common ancestor in Panay. According to the most recent studies, 93% of current cases today are located on Panay Island, with 63% of those being located in Capiz.</p></section>
+<section class="part"><p>Individuals diagnosed with this disease exhibit debilitating symptoms that put them in a &quot;transforming state&quot;, which results in their &quot;bodies twisting, tongues protruding from their mouths, [and] salivating.&quot; With the disorder being endemic to the region for generations, the visible symptoms have been interpreted as a major contribution to the prevalence of narratives surrounding Capiz as the home of the aswang. Individuals afflicted with this disease are branded as aswang and are socially ostracized, which prevents their families from seeking effective medical treatment and forces them to isolate themselves from the larger community.</p></section>
+<section class="part"><h2>Influences in contemporary society</h2></section>
+<section class="part"><p>The folklore of the aswang has been interpreted as having influenced certain idiosyncrasies of the Filipino people. Maximo Ramos, focusing on the ghoul-aspect and viscera-sucker aspect of the aswang, proposes that certain behaviours of modern-day Filipinos can be traced back to older traditions and customs that were geared towards protecting themselves from the aswang. Some of the contemporary behaviours he mentions include:</p></section>
+<section class="part"><h2>In film</h2></section>
+<section class="part"><p>The aswang was depicted in the 1933 horror film Ang Aswang, regarded as the first sound film produced in the Philippines with William Smith as the sound engineer; it is now possibly lost. Two years later, the 1935 thriller film Sumpa ng Aswang (lit. &#x27;Curse of the aswang&#x27;), directed by Agapito Conchu and starring Tembong, Rosa del Rosario and Patring Carvajal, was produced by Filippine Films.</p></section>
+<section class="part"><p>In later years, the aswang has been depicted in several Philippine films:</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Malakas_and_Maganda_Emerging_from_Bamboo_BambooMan.jpg/120px-Malakas_and_Maganda_Emerging_from_Bamboo_BambooMan.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The original uploader was Rodsan18 at English Wikipedia. (Original tex, CC BY 2.5 &middot; <a href="https://commons.wikimedia.org/wiki/File:Malakas_and_Maganda_Emerging_from_Bamboo_BambooMan.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>Aswang هو مصطلح عام يستخدم لوصف العديد من المخلوقات الشريرة والحاقدة المتغيرة الشكل الموجودة في الفولكلور الفلبيني، مثل مصاصي الدماء، والغيلان، والساحرات، ومصاصي الأحشاء، والهجينة بين البشر والوحوش (عادةً الكلاب والقطط والخنازير). الأسوانج هو موضوع مجموعة واسعة من الأساطير والقصص والفنون والأفلام، كما هو معروف في جميع أنحاء الفلبين. لاحظ المستعمرون الإسبان أن الأسوانج كان الأكثر رعبًا بين المخلوقات الأسطورية في الفلبين، حتى في القرن السادس عشر. على الرغم من عدم وجود دافع محدد سوى إيذاء الآخرين، إلا أن سلوكهم يمكن تفسيره على أنه انقلاب للقيم الفلبينية التقليدية. يحظى الأسوانج بشعبية خاصة في الأجزاء الجنوبية من لوزون، وبعض أجزاء من مينداناو وفيساياس، وخاصة مقاطعة فيسايان في كابيز.</p></section>
+<section class="part"><h2>أصل الكلمة</h2></section>
+<section class="part"><p>Aswang مشتق من وسط الفلبين الكبرى *aswang ("مصاص الدماء" أو "الروح الشريرة" أو "الساحرة"). تشمل أمثالها السيبيونو، والأكلانون، والبيكول، والكابامبانجان أسوانج؛ التاغالوغية أسوانج، أسوانج، أو أوسوانج؛ ماراناو أنسوانج ("الساحرة الشيطانية")؛ مانساكا أسوانج ("شيطان")؛ و سانجير أنسوانج ("العملاق"). ويُعتقد أيضًا أنه أصل معتقدات إندونيسيا الشرقية في سوانغي (أيضًا كيسوانج أو إيوانجي؛ "الروح الشريرة" أو "الساحرة" أو "الشبح").</p></section>
+<section class="part"><h2>حسابات تاريخية</h2></section>
+<section class="part"><p>"السادس كان يُدعى سيلاغان، وكان مكتبه، إذا رأوا أي شخص يرتدي ملابس بيضاء، أن يمزقوا كبده ويأكلوه، مما يتسبب في وفاته. كان هذا، مثل السابق، في جزيرة كاتاندوانيس. علاوة على ذلك، لا ينبغي لأحد أن يعتبر هذا مجرد خرافة، لأنه في كالافان، ورد أن أمعاء كاتب عدل إسباني تم انتزاعها من خلال فتحة الشرج بهذه الطريقة. ودُفن لاحقًا في كالايا على يد الأب فراي خوان دي ميريدا.</p></section>
+<section class="part"><p>السابع كان يُدعى مانانانغغال، وكان غرضه أن يُظهر نفسه ليلاً للعديد من الأشخاص، بدون رأسه أو أحشائه. وبحسب الرواية، كان الشيطان قادرًا على فصل رأسه وحمله إلى أماكن مختلفة، أو فقط جعله يبدو كما لو أنه فعل ذلك. بحلول الصباح، كان يعود أو يعيد ربط رأسه بجسده، الذي ظل على قيد الحياة ولم يصب بأذى على ما يبدو طوال المحنة. يبدو أن هذه أسطورة، على الرغم من أن السكان الأصليين يزعمون أنهم شهدوها، ربما لأنهم دفعوا إلى تصديقها من قبل الشيطان. يحدث هذا في كاتاندوانيس.</p></section>
+<section class="part"><p>تمت الإشارة إلى المخلوق الثامن باسم أوسوانغ، وهو مصطلح يعادل "الساحر". وبحسب الرواية، ادعى الناس أنهم شاهدوا هذا وهو يطير في الهواء ويهاجم ويقتل الرجال ويأكل لحومهم. وقد وجد هذا في جزر فيسايان، في حين لم تكن مثل هذه المعتقدات موجودة بين التاغالوغيين."</p></section>
+<section class="part"><h2>الوصف والتصنيف</h2></section>
+<section class="part"><p>وفقًا لماكسيمو راموس، يمكن اعتبار مصطلح "أسوانج" مصطلحًا إجماليًا لعدد كبير من المخلوقات الفلبينية الخارقة للطبيعة. يمكن تنظيم هذه المخلوقات في خمس فئات توازي مخلوقات من التقاليد الغربية. هذه الفئات هي مصاص الدماء، ومصاص الأحشاء المجزأ ذاتيًا، والكلب، والساحرة، والغول.</p></section>
+<section class="part"><h2>مصاص الدماء</h2></section>
+<section class="part"><p>مصاص الدماء أسوانج يتخذ مظهر امرأة جميلة. يشترك في نظام غذائي من الدم مع مصاصي الدماء من الثقافات الغربية. لكنه يختلف في أنه يمتص الدم باستخدام لسان يشبه الخرطوم بدلاً من الأسنان الحادة. علاوة على ذلك، فإن الأسوانج لا يقيم في المقابر. يعيش البعض في غابات بعيدة عن المجتمعات البشرية، لكن يمكن لأسوانج التسلل إلى المجتمع البشري عن طريق الزواج من مجتمع ما، إما باستنزاف دماء زوجهم ببطء أو استخدامه بشكل صارم كمخبأ والمغادرة ليلًا لمداهمة قرى أخرى، وبالتالي الحفاظ على غطاءهم. أحد الأمثلة على مصاصي الدماء أسوانج هو التغالوغ ماندوروغو، الذي يقال أنه يعيش في منطقة كابيز.</p></section>
+<section class="part"><h2>مصاصة الأحشاء</h2></section>
+<section class="part"><p>يقال إن مصاص الأحشاء، المعروف أيضًا باسم مانانانغغال، لديه نظام غذائي يتكون من الأعضاء الداخلية أو إفرازات بلغمية للمريض. مثل مصاص الدماء أسوانج، فهو يأكل طعامه بلسانه الضيق وأنبوبي ولكنه غير مدبب مثل لسان مصاص الدماء. وفي النهار يأخذ شكل امرأة جذابة، فاتحة البشرة، وطويلة الشعر. وفي الليل تنمو أجنحتها وتقطع نفسها، تاركة وراءها جسمها من الخصر إلى الأسفل. يحرص بشدة على إخفاء نصفه السفلي، ثم يطير بحثًا عن الضحايا. وهي تنجذب بشكل خاص إلى الأجنة التي تتطور داخل النساء الحوامل. ويقال إن مصاصي الأحشاء يعيشون في أماكن في أعماق الغابة، إن لم يكن في الأشجار نفسها. ولكن مثل مصاص الدماء أسوانج، فإن معظمهم يتسللون إلى المجتمعات البشرية عن طريق الزواج.</p></section>
+<section class="part"><h2>الكلب</h2></section>
+<section class="part"><p>يشير ماكسيمو راموس إلى هذه الفئة باسم الكلب، على الرغم من أن المخلوق لا يتحول بالضرورة إلى كلب. أسباب راموس أن مخلوق منطقة معينة سمي على اسم أكثر مخلوقاتهم شراسة. على هذا النحو، على سبيل المثال، أوروبا لديها ذئاب ضارية، والهند لديها نمور، وأفريقيا لديها نمور ضارية. لا يوجد في الفلبين مجموعة من الذئاب الأصلية، مما يجعل مصطلح "الذئاب" أكثر ملاءمة. مثل الأسوانج السابق، يتسلل الكلب المستذئب إلى القرى ويتحول إلى مخلوق في الليل، حوالي منتصف الليل. غالبًا ما يكون هذا المخلوق كلبًا، ولكن من الممكن أيضًا أن يكون قطة أو خنزيرًا. ثم يقتل الكلب ويأكل الناس، وخاصة النساء الحوامل على الطريق ليلا، ولا يترك شعرهم الطويل يتدلى. (يقال إن القيام بذلك يحمي من هذه الأسوانج.) ويقال إن الكلب يطور طعمًا للحم البشري عن طريق تناول الطعام الذي يبصق عليه كلب آخر أو يلعقه. (ويقال الشيء نفسه عن مصاصة الأحشاء.) على عكس أسوانج السابق، لا يتسلل الكلب الذئب إلى المجتمعات البشرية من خلال الزواج، ولكن كمسافر من نوع ما، مثل بائع متجول أو عامل بناء.</p></section>
+<section class="part"><h2>الساحرة</h2></section>
+<section class="part"><p>تتميز أسوانج الساحرة بالانتقام الشديد. يلعنون من عبروهم عن طريق إخراج أشياء مثل الأرز أو العظام أو الحشرات من فتحات أجساد ضحاياهم. يمتلكون عيوناً تعكس الصور رأساً على عقب، ولها قزحية متطاولة، ويسكنون أطراف المدن والقرى. في الفلبين، هؤلاء السحرة مخيفون ومنبوذون ومكروهون. لا يمكن للمرأة أن تصبح أسوانج إلا إذا كانت تمتلك بالفعل سمات معينة مرتبطة بالأسوانج. عند التحول، تتكثف قوتها، مما يجعلها أكثر روعة من السحرة الآخرين. إذا تم القبض على أسوانج، فسيتم إعدامها على الفور دون سؤال. وعلى النقيض من ذلك، يتم ببساطة تجنب السحرة العاديين والنظر إليهم بخوف؛ ومع ذلك، إذا وقع حادث بالقرب من منزل الساحرة، فقد يسعى المجتمع إلى إلقاء اللوم عليها ومعاقبتها.</p></section>
+<section class="part"><h2>الغول</h2></section>
+<section class="part"><p>يوصف غول أسوانج بأنه يشبه الإنسان ولكنه مخفي بشكل عام. نظامهم الغذائي يتكون من الجثث البشرية. هم أكلة الجيف. أظافرهم وأسنانهم حادة وقوية تساعد في سرقة الجثث وأكلها. نظامهم الغذائي يجعل رائحتهم كريهة ولاذعة. يتجمعون على الأشجار بالقرب من المقابر لاستخراج الجثث واستهلاك المدافن الطازجة.</p></section>
+<section class="part"><h2>سلوك</h2></section>
+<section class="part"><p>عادة ما يسكن الأسوانج ليلاً في مواقع مثل المقابر والغابات، حيث تقل قوتهم بشكل كبير، أو في بعض الأحيان تمامًا، خلال النهار. ومع ذلك، على الرغم من وصفها بأنها وحوش برية تعيش غالبًا في البرية وضواحي المجتمع، إلا أن الأسوانج توصف أيضًا بأنها مخلوقات قادرة على العيش على مقربة من القرية أو حتى داخل حدودها، مما أدى إلى عدة تقارير عن هجمات الأسوانج داخل البلدات والمدن الكبيرة المأهولة بالسكان. يتم الاستشهاد بقدرتهم على التكيف والعيش داخل البيئات الحضرية والريفية التي يسكنها البشر مع الحفاظ على طبيعتهم الوحشية والوحشية كميزة تميز الأسوانج عن معظم الوحوش الأخرى. Aswang أيضًا لديه خوف من الضوء بشكل عام. غالبًا ما كانت الاستيقاظ مضاءة بشكل ساطع لضمان عدم حضور أسوانج إلى الجنازة لسرقة الجثة والتهامها. لديهم أيضًا ازدراء للضوضاء، ولكن في مناسبات نادرة، يتم وصفهم بأنهم يحضرون الحفلات الصاخبة.</p></section>
+<section class="part"><p>يتم وصف Aswang تقليديًا على أنها وحوش أحادية البعد وهي شريرة بطبيعتها، مع عدم وجود دوافع يمكن تفسيرها بخلاف إيذاء المخلوقات الأخرى والتهامها. ويمكن وصف سلوكهم الشرير الصريح بأنه انعكاس للقيم الفلبينية التقليدية. ليس لدى الأسوانج التقليدي أي تحيز عند اختيار فرائسه ولن يتردد في استهداف أقاربه: وهو انعكاس للقيمة الفلبينية التقليدية المتمثلة في القرابة القوية والتقارب العائلي. توصف أسوانج بأنها غير نظيفة وتفضل اللحوم البشرية النيئة على الطعام الموجود في الثقافة الفلبينية التقليدية. غالبًا ما يتم وصف الأسوانج أيضًا على أنهم بذيئة في السلوك، حيث غالبًا ما تكشف أنثى الأسوانج أعضائها التناسلية على النقيض من قيم التواضع التقليدية.</p></section>
+<section class="part"><p>هناك العديد من العلاجات والتدابير المضادة للابتعاد أو قتل أسوانج. غالبًا ما تختلف الإجراءات المضادة المختلفة اعتمادًا على الأهمية الثقافية والرمزية لكل أداة. الأشياء المقدسة، والتوابل، والملح، والرماد، وذيل الراي اللساع، والقشريات الكبيرة، والخل، ومضغ جوز التنبول، والبول كلها مدرجة كأدوات للحماية ضد الأسوانج. وقيل أيضًا أن عكس السلم المؤدي إلى المنزل كان بمثابة إجراء مضاد ضد أسوانج.</p></section>
+<section class="part"><p>نظرًا للاعتقاد بأن الأسوانج هو سبب حالات الإجهاض، فقد تم تطوير إجراءات مضادة لإبعاد الأسوانج ومنعهم من التجول أثناء الولادة. إحدى الطرق هي أن يبقى زوج الزوجة التي تحمل طفلاً عارياً تحت المنزل بينما يلوح بسيفه بشدة. يجب إدخال العصي الحادة أو الكتل بين الخيزران الموجود في أرضية المنزل لمنع أسوانج من التواجد تحت المنزل. بالإضافة إلى ذلك، لا ينبغي للمرضى البقاء في المنازل التي بها ثقوب، ويقال لهم ألا يتأوهوا حتى لا يجذبوا الأسوانج.</p></section>
+<section class="part"><p>يوجد أيضًا زيت خاص مضاد للأسوانج يمكن تطويره. لصنع هذا الزيت، اختر ثمرة جوز هند معينة وشاهدها وهي تنمو. اختره عند الشفق أثناء اكتمال القمر عندما يكون رطبًا وكئيبًا؛ يجب أن يكون النسيم باردًا أيضًا. يجب أن يبشر جوز الهند، ويجب عصر عصيره. قومي بغلي الخليط حتى يتحول إلى زيت. قم بتلاوة صلوات سرية وإلقاء كل النفايات في المحيط حتى لا يتمكن أسوانج من تتبع من صنع الزيت. وبعد الانتهاء من ذلك، ينبغي تعليق الزيت على باب المنزل؛ سوف يغلي عندما يقترب أسوانج.</p></section>
+<section class="part"><p>هناك طرق أخرى للكشف عن الأسوانج دون استخدام الزيت الخاص. غالبًا ما تكون أصوات الخدش التي تُسمع من سقف المنزل علامة على وجود أسوانج قريب. يمكن اكتشاف أسوانج مقنع من خلال معرفة ما إذا كان انعكاسك في عين المخلوق مقلوبًا. بالإضافة إلى ذلك، يُقال إن الكلاب والقطط والخنازير التي ليس لها ذيول تكون متخفية. خلال القداسات المقدسة، سيحاول أسوانج أيضًا مراوغة البركات.</p></section>
+<section class="part"><p>لقتل ساحرة أسوانج، يمكن استخدام سكين بولو لضرب منتصف ظهر الساحرة؛ إذا لم يتم ضرب تلك المنطقة، يمكن للساحرة أن تلعق جروحها لشفاء جروحها. بعد ذبح أسوانج بالبولو، يجب زرع البولو تحت الأرض. لا يُنصح باستخدام الأسلحة النارية لقتل الأسوانج، ومن غير المجدي طعن الأسوانج أو قطعه وهو على شكل حيوان. يمكن استخدام الصلوات السحرية لجعل الأسوانج عرضة للخطر؛ وبينما هو في هذه الحالة العاجزة، يجب تقطيع جسده إلى قطع. إذا تم قطع الأسوانج إلى قطعتين، فيجب فصل كل قطعة ونقلها إلى ضفتي النهر المتقابلتين.</p></section>
+<section class="part"><h2>الأصول والتأثيرات</h2></section>
+<section class="part"><p>بسبب الجغرافيا الأرخبيلية للفلبين والطريقة الشفهية في المقام الأول لوراثة ونقل روايات الماضي بغرض الحفظ أو لأغراض تعليمية، فقد تطورت القصص حول الأسوانج وتكيفت وفقًا للمنطقة المحلية المعنية.</p></section>
+<section class="part"><p>وُلِد الأسوانج من الفولكلور الفلبيني، مع قصص عن هذا المخلوق المرعب يعود تاريخها إلى القرن السادس عشر على الأقل، عندما أنشأ المستعمرون الإسبان أول سجل مكتوب للوحش. لاحظ الإسبان أنه من بين جميع الوحوش في فولكلورهم، كان الأسوانج هو الأكثر رعبًا لدى السكان الأصليين. أحد أشهر أصول مصطلح أسوانج جاء من تقليد أسوانج في منطقة بيكول خلال القرن السادس عشر. آمن آل بيكولانوس بالإله المسمى جوجورانج، وهو الإله الصالح الذي كان بمثابة المتبرع لمنطقتهم، والمدافع والحارس عن منازلهم، وحاميهم ضد شر الإله أسوانج. ومع ذلك، كان الإله Asuang هو الإله الشرير والمنافس، الذي حاول دائمًا إلحاق الأذى بـ Gugurang ووجد المتعة في القيام بذلك. تم الإشادة دائمًا بـ Gugurang من قبل Bicolanos ، وكان Asuang يتجنب ويلعن.</p></section>
+<section class="part"><p>ومع ذلك، في قصة أخرى، تم تصوير جوجورانج على أنه إله يستخدم النار، والذي إذا لم يرضي البشر، فسوف يتسبب في ثوران جبل مايون. لم يكن لدى الأسوانج أي سيطرة على الناس وأصبحوا يشعرون بالغيرة من قوة جوجورانج. عندما توسل الأسوانج لإشعال النار في جوجورانج، شعر جوجورانج أن الأسوانج كان يحاول فقط إشعال النار لكسب استحسان الناس، وبدأ الاثنان في الجدال لعدة قرون. لكن الأسوانج كان قادرًا على سرقة النار عن طريق جعل نفسه غير مرئي وإخفاء النار في قشرة جوز الهند. ومع ذلك، لم يتمكن الأسوانج من السيطرة على القوة وتسبب في اشتعال النيران في العالم بأكمله. تبع جوجورانج النيران التي قادته إلى أسوانج وأعاد النار. دعا الآلهة لمساعدته في إطفاء النار بالمطر والانتقام من الأسوانج بجعل الرعد والبرق يضربان الجبال. جلب هذا الفعل كل الشرور والدمار في الأرض، وهو ما لم ينسه الناس أبدًا.</p></section>
+<section class="part"><p>ترتبط أسوانج بشكل شائع بمقاطعة كابيز، التي تقع في جزيرة باناي في منطقة فيساياس الغربية، لدرجة أن كابيز أصبحت تُعرف باسم "مسقط رأس" المخلوق. في فيلم وثائقي بتاريخ 29 أبريل 2019 لكابوسو مو، جيسيكا سوهو (KMJS)، يُزعم أيضًا أنه تم رؤية أسوانج في هيماميلان، نيجروس أوكسيدنتال، والتي تقع أيضًا في فيساياس الغربية، حيث ورد أن العديد من السكان قد تعرضوا للرعب من ظهور أسوانج في الليل. وحاول فريق KMJS إثبات ادعاء المقيم عن طريق تركيب كاميرات لالتقاط المخلوق المزعوم، ولكن دون جدوى.</p></section>
+<section class="part"><p>من منظور الأنثروبولوجيا الاجتماعية، يمكن إرجاع ما ألهم أساطير الأسوانج إلى مصدرين محتملين: سلوك الحياة البرية داخل المنطقة، وبروز خلل التوتر العضلي باركنسون المرتبط بالكروموسوم X داخل المنطقة.</p></section>
+<section class="part"><p>الأصوات المنسوبة إلى نداءات صيد الأسوانج ("tiktik" و"wakwak") تشبه أصوات الحياة البرية في الغابات الليلية مثل الخفافيش والليمور الطائر الفلبيني (والتي تسمى محليًا kagwang). أدت الأصوات التي يصدرونها إلى اصطيادهم، للاشتباه في أن هذه المخلوقات متخفية.</p></section>
+<section class="part"><p>خلل التوتر العضلي المرتبط بالكروموسوم X (XDP) هو شكل وراثي من خلل التوتر العضلي الموجود بالكامل تقريبًا بين الذكور من أصل فلبيني (XDP Canada). يُعرف أيضًا باسم خلل التوتر العضلي في باناي، نظرًا لأن معظم الحالات الحالية اليوم يمكن إرجاعها إلى سلف مشترك في باناي. وفقًا لأحدث الدراسات، فإن 93% من الحالات الحالية تقع في جزيرة باناي، و63% منها في كابيز.</p></section>
+<section class="part"><p>تظهر على الأفراد الذين تم تشخيص إصابتهم بهذا المرض أعراض منهكة تضعهم في "حالة تحول"، مما يؤدي إلى "التواء أجسادهم، وبروز ألسنتهم من أفواههم، [و] سيلان اللعاب". ومع توطن هذا الاضطراب في المنطقة لعدة أجيال، فقد تم تفسير الأعراض المرئية على أنها مساهمة كبيرة في انتشار الروايات المحيطة بكابيز باعتبارها موطن الأسوانج. يتم تصنيف الأفراد المصابين بهذا المرض على أنهم أسوانج ويتم نبذهم اجتماعيًا، مما يمنع أسرهم من البحث عن علاج طبي فعال ويجبرهم على عزل أنفسهم عن المجتمع الأكبر.</p></section>
+<section class="part"><h2>التأثيرات في المجتمع المعاصر</h2></section>
+<section class="part"><p>تم تفسير فولكلور الأسوانج على أنه أثر على بعض خصوصيات الشعب الفلبيني. يقترح ماكسيمو راموس، الذي يركز على جانب الغول ومصاص الأحشاء في الأسوانج، أن بعض سلوكيات الفلبينيين في العصر الحديث يمكن إرجاعها إلى التقاليد والعادات القديمة التي كانت موجهة نحو حماية أنفسهم من الأسوانج. ومن السلوكيات المعاصرة التي ذكرها ما يلي:</p></section>
+<section class="part"><h2>في الفيلم</h2></section>
+<section class="part"><p>تم تصوير الأسوانج في فيلم الرعب عام 1933 أنج أسوانج، والذي يعتبر أول فيلم صوتي تم إنتاجه في الفلبين مع ويليام سميث كمهندس الصوت. ربما يكون الآن مفقودًا. بعد ذلك بعامين، تم إنتاج فيلم الإثارة عام 1935 Sumpa ng Aswang (مضاء "Curse of the aswang")، من إخراج Agapito Conchu وبطولة Tembong وRosa del Rosario وPatring Carvajal، بواسطة شركة أفلام فلبينية.</p></section>
+<section class="part"><p>في السنوات اللاحقة، تم تصوير الأسوانج في العديد من الأفلام الفلبينية:</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="tikbalang">Tikbalang</a></div></div></div>
+
+<div class="rate" data-k="aswang" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Aswang" target="_blank" rel="noopener">Wikipedia &mdash; Aswang</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: H.M.Bec, CC BY-SA 4.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Aswang" target="_blank" rel="noopener">ويكيبيديا &mdash; Aswang</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: H.M.Bec, CC BY-SA 4.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

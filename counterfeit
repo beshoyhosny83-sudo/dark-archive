@@ -1,0 +1,291 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Counterfeit" data-title-ar="Counterfeit"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Counterfeit &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/counterfeit"><meta property="og:url" content="https://strange-history.pages.dev/counterfeit"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Counterfeit"><meta property="og:description" content="Counterfeiting generally involves creating an imitation of a genuine item that closely resembles the original to deceive others into believing it is authentic.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/5/53/Counterfeit_designer_shirts.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Gangsters" data-ar="عصابات المافيا">Gangsters</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Counterfeit_designer_shirts.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Gangsters" data-ar="عصابات المافيا">Gangsters</div><h1 data-en="Counterfeit" data-ar="Counterfeit">Counterfeit</h1>
+<p class="hook" data-en="A counterfeit is a fake or unauthorized replica of a genuine product, such as money, documents, designer items, or other valuable goods." data-ar="">A counterfeit is a fake or unauthorized replica of a genuine product, such as money, documents, designer items, or other valuable goods.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>6 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,320 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>A counterfeit is a fake or unauthorized replica of a genuine product, such as money, documents, designer items, or other valuable goods. Counterfeiting generally involves creating an imitation of a genuine item that closely resembles the original to deceive others into believing it is authentic. It is a form of Financial Crime and is widely associated with the forgery of money. It also occurs in a wide range of product categories, including automotive and aerospace parts, cosmetics and fragrances, designer clothing, electronics, food and drink, handbags, pharmaceuticals, pesticides, shoes and watches, software, tobacco and cigarettes and other trademarked or copyright protected products.</p></section>
+<section class="part"><p>Counterfeit products are often made to take advantage of the higher value of the original product, typically using lower-quality materials or production methods. Counterfeit food, drinks, medicines, and personal care products can contain harmful or inactive ingredients, causing anything from mild issues to serious, life-threatening ones. Counterfeit footwear, clothing, and accessories have been found to contain high levels of lead, arsenic, and phthalates.</p></section>
+<section class="part"><h2>Forgery of money or government bonds</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Realfalso.jpg/250px-Realfalso.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Counterfeit Brazilian real banknotes - Daniel Isaia/Agência Brasil, CC BY 3.0 br &middot; <a href="https://commons.wikimedia.org/wiki/File:Realfalso.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Counterfeit money is currency that is produced without the legal sanction of the state or government; this is a crime in all jurisdictions of the world. The United States Secret Service, mostly known for its guarding-of-officials task, was initially organized primarily to combat the counterfeiting of U.S. dollars in the wake of the American Civil War. Both sides had printed counterfeit notes in attempts to destabilize the other&#x27;s economy, an example of economic warfare.</p></section>
+<section class="part"><p>Counterfeit government bonds are public debt instruments that are produced without legal sanction, with the intention of &quot;cashing them in&quot; for authentic currency or using them as collateral to secure loans or lines of credit through legitimate channels.</p></section>
+<section class="part"><h2>Counterfeiting of documents</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/CBP_checking_authenticity_of_a_travel_document.jpg/250px-CBP_checking_authenticity_of_a_travel_document.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>U.S. CBP Office of Field Operations agent checking the authenticity of a travel document at an international airport using a stereo microscope - James R. Tourtellotte, CBP, U.S. Dept. of Homeland Security, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:CBP_checking_authenticity_of_a_travel_document.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Forgery is the process of making facsimiles or adapting documents with the intention to deceive. It is a form of fraud, and is often a key technique in the execution of identity theft. Uttering is a term in United States law for the forgery of non-official documents, such as a trucking company&#x27;s time and weight logs.</p></section>
+<section class="part"><p>Questioned document examination is a scientific process for investigating many aspects of various documents, and is often used to examine the provenance and verity of a suspected forgery. Security printing is a printing industry specialty, focused on creating legal documents which are difficult to forge.</p></section>
+<section class="part"><h2>Counterfeit goods</h2></section>
+<section class="part"><p>Counterfeit goods are products that illegally use a registered trademark on items identical or similar to the original, designed to mislead buyers into thinking they are purchasing authentic products. Similarly, pirated goods infringe copyright, typically involving unauthorized reproductions or distributions of copyrighted works, such as movies, music, or software. The exact definitions of both counterfeit and pirated goods can vary by country, depending on local intellectual property laws.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/66/CBP_with_bag_of_seized_counterfeit_Viagra.jpg/250px-CBP_with_bag_of_seized_counterfeit_Viagra.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bulk bag of counterfeit Viagra - James R. Tourtellotte, U.S. Customs and Border Protection, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:CBP_with_bag_of_seized_counterfeit_Viagra.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The colloquial terms &quot;dupe&quot; (short for &quot;duplicate&quot;) or &quot;knockoff&quot; are often used interchangeably with &quot;counterfeit,&quot; though they have different meanings. Dupes and knockoffs generally mimic the physical look of other products without copying the brand name or logo of a trademarked item, unlike counterfeits. Despite this distinction, counterfeits are frequently misleadingly marketed as dupes.</p></section>
+<section class="part"><p>According to the Organisation for Economic Co-operation and Development (OECD), the presence of counterfeit goods in global trade has grown substantially. In 2005, counterfeit and illegally copied products accounted for up to $200 billion in international trade. This figure rose to $250 billion by 2007, representing 1.95% of world trade, up from 1.85% in 2000. By 2019, counterfeit and pirated goods made up approximately 2.5% of global trade, valued at an estimated $464 billion. In the EU, imports of counterfeit and pirated products reached as high as €119 billion (approximately $134 billion), accounting for up to 5.8% of total imports in 2019. By 2021, OECD and EUIPO estimated that global trade in counterfeit goods reached $467 billionm representing 2.3% of global trade.</p></section>
+<section class="part"><p>The increase in counterfeit goods sales, driven by the rise of globalized supply chains and e-commerce, is enabled through the use of small packages, sometimes referred to as de minimis shipments. Counterfeit goods purchased from e-commerce websites or social media apps are shipped in small packages to bypass customs inspections and exploit de minimis benefits, such as duty-free imports and expedited customs processing, allowing them to reach buyers directly. In 2023, 92% of counterfeit seizures in the U.S. involved small packages.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/LG%EC%A0%84%EC%9E%90%2C_%27%EB%8F%85%ED%95%9C_%EC%A7%9D%ED%89%81_%EB%8C%80%EC%9D%91%27_%EB%82%98%EC%84%B0%EB%8B%A4.jpg/250px-LG%EC%A0%84%EC%9E%90%2C_%27%EB%8F%85%ED%95%9C_%EC%A7%9D%ED%89%81_%EB%8C%80%EC%9D%91%27_%EB%82%98%EC%84%B0%EB%8B%A4.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Counterfeit LG brand and products, such as televisions, monitors, air conditioners, etc. - LG전자, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:LG%EC%A0%84%EC%9E%90%2C_%27%EB%8F%85%ED%95%9C_%EC%A7%9D%ED%89%81_%EB%8C%80%EC%9D%91%27_%EB%82%98%EC%84%B0%EB%8B%A4.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>China (including Hong Kong) is a major source of counterfeit goods, responsible for an estimated 80% of the world&#x27;s counterfeits, contributing over 1.5% to its GDP, and accounting for 84% of all counterfeit items seized by U.S. Customs and Border Protection in 2023. Other significant sources include India, Thailand, the Philippines, Turkey, Vietnam, Colombia, Mexico, and the United Arab Emirates.</p></section>
+<section class="part"><p>The most frequently seized counterfeit items are footwear, clothing, leather goods, and electrical machinery and electronic equipment.</p></section>
+<section class="part"><p>In 2023, apparel and accessories made up 26.2% of the counterfeit goods seized by U.S. Customs and Border Protection. More than $1 billion of counterfeit of luxury goods, including handbags, shoes and other merchandise, were discovered by federal agents in New York that year. Two men were charged and over 219,000 items were seized. This is believed to have been the biggest cache of counterfeit goods seized in the USA to date.</p></section>
+<section class="part"><p>Counterfeit pharmaceuticals pose serious risks to public health. Some lack active ingredients, others have incorrect dosages or contain wrong or lethal substances. The OECD estimated that in 2016, international trade in counterfeit pharmaceutical products was $4.4 billion, excluding domestic production and consumption. It also estimated that between 72,000 and 169,000 children may die every year from pneumonia after receiving counterfeit drugs, and that counterfeit anti-malarial medication may be responsible for a further 116,000 deaths worldwide annually. In 2025, law enforcement agencies in 30 countries led by Europol seized counterfeit medicines, weight-loss drugs and illicit doping substances worth more than €33 million, resulting in over 3,000 prosecutions.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/An_authentic_flash_memory_IC_and_its_counterfeit_replica.png/250px-An_authentic_flash_memory_IC_and_its_counterfeit_replica.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An authentic Intel flash memory IC (right) and a counterfeit replica (left); although the packaging of these ICs is the same, the X-ray images reveal that the inside structure of the fake one is different - KiarashKevin86, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:An_authentic_flash_memory_IC_and_its_counterfeit_replica.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Counterfeit components are also present in the military supply chain. A report from an investigation initiated by the United States Senate Committee on Armed Services in March 2011 revealed over 1,800 cases of suspected counterfeit electronic parts within more than 1 million defense-related products. A follow-up report in 2012 found that counterfeit parts came &quot;overwhelmingly from China.&quot; By 2022, concerns over counterfeit components in the supply chain persisted, notably affecting the F-35 fighter jets. In 2023, Forbes reported that Chinese materials, components, and software were still present in the Department of Defense&#x27;s supply chain.</p></section>
+<section class="part"><h2>Counterfeit culture</h2></section>
+<section class="part"><p>Counterfeit culture is the thriving market surrounding fake streetwear, luxury and designer goods. Most commonly, these markets originate out of areas where the inability to buy popular streetwear and luxury brands has fueled more sophisticated markets for counterfeit goods. These markets have spawned the emergence of a tribe of widely available copycat brands.</p></section>
+<section class="part"><p>In countries like North Korea and Russia where trade sanctions were imposed in the past to prevent the importation of popular brands, demand was stimulated for available counterfeit alternatives. The economic standing of a country or region also contributed to the demand for these products as the average consumer can&#x27;t afford luxury prices but will gain the same social impact purchasing a knock-off whose quality is almost indistinguishable from the original&#x27;s.</p></section>
+<section class="part"><p>Designers have even begun to acknowledge the trend of counterfeit culture by referencing fake or knock-off goods in their designs. This brought counterfeit culture into the realm of popular culture and has essentially shifted global acceptance towards becoming more lenient of these products as an appropriate alternative.</p></section>
+<section class="part"><h2>Anti-counterfeiting technologies</h2></section>
+<section class="part"><p>Anti-counterfeiting technologies are added to products or their packaging to allow consumers or inspectors to check whether a product is authentic. The EUIPO Observatory on Infringements of Intellectual Property Rights has developed an anti-counterfeiting technology guide, to address the lack of information on technology solutions available on the market and help companies improve their protection against counterfeiting. In this guide, the main anti-counterfeiting technologies currently on the market are described, and classified into five main categories:</p></section>
+<section class="part"><p>The International Standard Organization has also published standards related to the implementation of anti-counterfeiting solutions, including ISO 12931 and ISO 22381.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>المقلدة هي نسخة طبق الأصل مزيفة أو غير مصرح بها لمنتج أصلي، مثل النقود أو المستندات أو العناصر المصممة أو غيرها من السلع القيمة. يتضمن التزييف عمومًا إنشاء تقليد لعنصر أصلي يشبه إلى حد كبير الأصل لخداع الآخرين للاعتقاد بأنه أصلي. وهو شكل من أشكال الجرائم المالية ويرتبط على نطاق واسع بتزوير الأموال. كما أنها تحدث في مجموعة واسعة من فئات المنتجات، بما في ذلك قطع غيار السيارات والفضاء، ومستحضرات التجميل والعطور، والملابس المصممة، والإلكترونيات، والأغذية والمشروبات، وحقائب اليد، والأدوية، والمبيدات الحشرية، والأحذية والساعات، والبرمجيات، والتبغ والسجائر وغيرها من المنتجات ذات العلامات التجارية أو المحمية بحقوق الطبع والنشر.</p></section>
+<section class="part"><p>غالبًا ما يتم تصنيع المنتجات المقلدة للاستفادة من القيمة الأعلى للمنتج الأصلي، وعادةً ما يتم ذلك باستخدام مواد أو طرق إنتاج أقل جودة. يمكن أن تحتوي الأطعمة والمشروبات والأدوية ومنتجات العناية الشخصية المزيفة على مكونات ضارة أو غير نشطة، مما يسبب أي شيء بدءًا من المشكلات الخفيفة إلى المشكلات الخطيرة التي تهدد الحياة. تم العثور على الأحذية والملابس والإكسسوارات المقلدة تحتوي على مستويات عالية من الرصاص والزرنيخ والفثالات.</p></section>
+<section class="part"><h2>تزوير الأموال أو السندات الحكومية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Realfalso.jpg/250px-Realfalso.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Counterfeit Brazilian real banknotes - Daniel Isaia/Agência Brasil, CC BY 3.0 br &middot; <a href="https://commons.wikimedia.org/wiki/File:Realfalso.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>النقود المزيفة هي العملة التي يتم إنتاجها دون موافقة قانونية من الدولة أو الحكومة؛ وهذه جريمة في جميع الولايات القضائية في العالم. تم تنظيم الخدمة السرية للولايات المتحدة، المعروفة في الغالب بمهام حراسة المسؤولين، في المقام الأول لمكافحة تزييف الدولار الأمريكي في أعقاب الحرب الأهلية الأمريكية. قام كلا الجانبين بطباعة أوراق نقدية مزيفة في محاولة لزعزعة استقرار اقتصاد الطرف الآخر، وهو مثال على الحرب الاقتصادية.</p></section>
+<section class="part"><p>السندات الحكومية المزيفة هي أدوات دين عام يتم إنتاجها دون عقوبة قانونية، بهدف "صرفها" مقابل عملة أصلية أو استخدامها كضمان لتأمين القروض أو خطوط الائتمان من خلال القنوات المشروعة.</p></section>
+<section class="part"><h2>تزوير الوثائق</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/CBP_checking_authenticity_of_a_travel_document.jpg/250px-CBP_checking_authenticity_of_a_travel_document.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>U.S. CBP Office of Field Operations agent checking the authenticity of a travel document at an international airport using a stereo microscope - James R. Tourtellotte, CBP, U.S. Dept. of Homeland Security, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:CBP_checking_authenticity_of_a_travel_document.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>التزوير هو عملية عمل نسخ طبق الأصل أو تعديل المستندات بقصد الخداع. إنه شكل من أشكال الاحتيال، وغالبًا ما يكون أسلوبًا رئيسيًا في تنفيذ سرقة الهوية. النطق هو مصطلح في قانون الولايات المتحدة يشير إلى تزوير المستندات غير الرسمية، مثل سجلات الوقت والوزن الخاصة بشركة النقل بالشاحنات.</p></section>
+<section class="part"><p>فحص المستندات المشكوك فيها هو عملية علمية للتحقق من العديد من جوانب المستندات المختلفة، وغالبًا ما يستخدم لفحص مصدر وحقيقة التزوير المشتبه به. تعد الطباعة الأمنية أحد تخصصات صناعة الطباعة، حيث تركز على إنشاء المستندات القانونية التي يصعب تزويرها.</p></section>
+<section class="part"><h2>البضائع المقلدة</h2></section>
+<section class="part"><p>السلع المقلدة هي منتجات تستخدم علامة تجارية مسجلة بشكل غير قانوني على سلع مماثلة أو مشابهة للسلع الأصلية، وتهدف إلى تضليل المشترين وجعلهم يعتقدون أنهم يشترون منتجات أصلية. وبالمثل، تنتهك السلع المقرصنة حقوق الطبع والنشر، والتي تتضمن عادةً نسخًا أو توزيعًا غير مصرح به للأعمال المحمية بحقوق الطبع والنشر، مثل الأفلام أو الموسيقى أو البرامج. يمكن أن تختلف التعريفات الدقيقة لكل من السلع المقلدة والمقرصنة حسب البلد، اعتمادًا على قوانين الملكية الفكرية المحلية.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/66/CBP_with_bag_of_seized_counterfeit_Viagra.jpg/250px-CBP_with_bag_of_seized_counterfeit_Viagra.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bulk bag of counterfeit Viagra - James R. Tourtellotte, U.S. Customs and Border Protection, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:CBP_with_bag_of_seized_counterfeit_Viagra.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>غالبًا ما يتم استخدام المصطلحات العامية "dupe" (اختصار لـ "duplicate") أو "knockoff" بالتبادل مع "المزيف"، على الرغم من أن لهما معاني مختلفة. تحاكي المنتجات المقلدة والمقلدة عمومًا المظهر المادي للمنتجات الأخرى دون نسخ اسم العلامة التجارية أو الشعار الخاص بمنتج يحمل علامة تجارية، على عكس المنتجات المقلدة. وعلى الرغم من هذا التمييز، كثيرًا ما يتم تسويق المنتجات المقلدة بشكل مضلل على أنها مزيفة.</p></section>
+<section class="part"><p>وفقاً لمنظمة التعاون الاقتصادي والتنمية (OECD)، فقد زاد وجود السلع المقلدة في التجارة العالمية بشكل كبير. وفي عام 2005، بلغت قيمة المنتجات المقلدة والمقلدة بشكل غير قانوني ما يصل إلى 200 مليار دولار في التجارة الدولية. وارتفع هذا الرقم إلى 250 مليار دولار بحلول عام 2007، وهو ما يمثل 1.95% من التجارة العالمية، مقارنة بـ 1.85% في عام 2000. وبحلول عام 2019، شكلت السلع المقلدة والمقرصنة حوالي 2.5% من التجارة العالمية، بقيمة تقدر بنحو 464 مليار دولار. وفي الاتحاد الأوروبي، وصلت واردات المنتجات المقلدة والمقرصنة إلى 119 مليار يورو (حوالي 134 مليار دولار)، وهو ما يمثل ما يصل إلى 5.8% من إجمالي الواردات في عام 2019. وبحلول عام 2021، قدرت منظمة التعاون الاقتصادي والتنمية والاتحاد الأوروبي للملكية الفكرية أن التجارة العالمية في السلع المقلدة ستصل إلى 467 مليار دولار تمثل 2.3% من التجارة العالمية.</p></section>
+<section class="part"><p>يتم تمكين الزيادة في مبيعات السلع المقلدة، مدفوعة بظهور سلاسل التوريد العالمية والتجارة الإلكترونية، من خلال استخدام الطرود الصغيرة، والتي يشار إليها أحيانًا باسم الشحنات الصغيرة. يتم شحن السلع المقلدة المشتراة من مواقع التجارة الإلكترونية أو تطبيقات الوسائط الاجتماعية في عبوات صغيرة لتجاوز عمليات التفتيش الجمركي واستغلال الحد الأدنى من المزايا، مثل الواردات المعفاة من الرسوم الجمركية والمعالجة الجمركية المعجلة، مما يسمح لها بالوصول إلى المشترين مباشرة. في عام 2023، كانت 92% من المضبوطات المزيفة في الولايات المتحدة تتعلق بعبوات صغيرة.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/LG%EC%A0%84%EC%9E%90%2C_%27%EB%8F%85%ED%95%9C_%EC%A7%9D%ED%89%81_%EB%8C%80%EC%9D%91%27_%EB%82%98%EC%84%B0%EB%8B%A4.jpg/250px-LG%EC%A0%84%EC%9E%90%2C_%27%EB%8F%85%ED%95%9C_%EC%A7%9D%ED%89%81_%EB%8C%80%EC%9D%91%27_%EB%82%98%EC%84%B0%EB%8B%A4.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Counterfeit LG brand and products, such as televisions, monitors, air conditioners, etc. - LG전자, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:LG%EC%A0%84%EC%9E%90%2C_%27%EB%8F%85%ED%95%9C_%EC%A7%9D%ED%89%81_%EB%8C%80%EC%9D%91%27_%EB%82%98%EC%84%B0%EB%8B%A4.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تعد الصين (بما في ذلك هونج كونج) مصدرًا رئيسيًا للسلع المقلدة، فهي مسؤولة عن ما يقدر بنحو 80% من المنتجات المقلدة في العالم، وتساهم بأكثر من 1.5% من الناتج المحلي الإجمالي، وتمثل 84% من جميع العناصر المقلدة التي صادرتها الجمارك وحماية الحدود الأمريكية في عام 2023. وتشمل المصادر الهامة الأخرى الهند وتايلاند والفلبين وتركيا وفيتنام وكولومبيا والمكسيك والإمارات العربية المتحدة.</p></section>
+<section class="part"><p>وأكثر السلع المقلدة التي يتم ضبطها هي الأحذية والملابس والسلع الجلدية والآلات الكهربائية والمعدات الإلكترونية.</p></section>
+<section class="part"><p>في عام 2023، شكلت الملابس والإكسسوارات 26.2% من البضائع المقلدة التي صادرتها الجمارك وحماية الحدود الأمريكية. اكتشف عملاء اتحاديون في نيويورك في ذلك العام ما يزيد عن مليار دولار من السلع الفاخرة المزيفة، بما في ذلك حقائب اليد والأحذية وغيرها من البضائع. تم توجيه التهم إلى رجلين وتم الاستيلاء على أكثر من 219000 قطعة. ويعتقد أن هذا هو أكبر مخبأ للسلع المقلدة التي يتم ضبطها في الولايات المتحدة حتى الآن.</p></section>
+<section class="part"><p>تشكل الأدوية المزيفة مخاطر جسيمة على الصحة العامة. بعضها يفتقر إلى المكونات النشطة، والبعض الآخر لديه جرعات غير صحيحة أو يحتوي على مواد خاطئة أو قاتلة. وقدرت منظمة التعاون الاقتصادي والتنمية أنه في عام 2016، بلغت التجارة الدولية في المنتجات الصيدلانية المزيفة 4.4 مليار دولار، باستثناء الإنتاج والاستهلاك المحلي. وتشير تقديرات أيضاً إلى أن ما بين 72 ألف إلى 169 ألف طفل قد يموتون كل عام بسبب الالتهاب الرئوي بعد تناول الأدوية المزيفة، وأن الأدوية المزيفة المضادة للملاريا قد تكون مسؤولة عن 116 ألف حالة وفاة أخرى في مختلف أنحاء العالم سنوياً. في عام 2025، صادرت وكالات إنفاذ القانون في 30 دولة بقيادة اليوروبول أدوية مزيفة وأدوية إنقاص الوزن ومواد منشطات غير مشروعة بقيمة تزيد عن 33 مليون يورو، مما أدى إلى أكثر من 3000 محاكمة.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/An_authentic_flash_memory_IC_and_its_counterfeit_replica.png/250px-An_authentic_flash_memory_IC_and_its_counterfeit_replica.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An authentic Intel flash memory IC (right) and a counterfeit replica (left); although the packaging of these ICs is the same, the X-ray images reveal that the inside structure of the fake one is different - KiarashKevin86, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:An_authentic_flash_memory_IC_and_its_counterfeit_replica.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>المكونات المقلدة موجودة أيضًا في سلسلة التوريد العسكرية. كشف تقرير من التحقيق الذي بدأته لجنة مجلس الشيوخ الأمريكي المعنية بالقوات المسلحة في مارس 2011 عن أكثر من 1800 حالة من الأجزاء الإلكترونية المزيفة المشتبه بها ضمن أكثر من مليون منتج متعلق بالدفاع. ووجد تقرير متابعة في عام 2012 أن الأجزاء المقلدة جاءت "بأغلبية ساحقة من الصين". وبحلول عام 2022، استمرت المخاوف بشأن المكونات المزيفة في سلسلة التوريد، مما أثر بشكل خاص على الطائرات المقاتلة من طراز F-35. في عام 2023، ذكرت مجلة فوربس أن المواد والمكونات والبرامج الصينية لا تزال موجودة في سلسلة التوريد التابعة لوزارة الدفاع.</p></section>
+<section class="part"><h2>الثقافة المزيفة</h2></section>
+<section class="part"><p>الثقافة المزيفة هي السوق المزدهرة المحيطة بملابس الشارع والسلع الفاخرة والمصممة المزيفة. والأكثر شيوعًا هو أن هذه الأسواق تنشأ من المناطق التي أدى فيها عدم القدرة على شراء ملابس الشارع الشهيرة والعلامات التجارية الفاخرة إلى تغذية أسواق أكثر تطوراً للسلع المقلدة. وقد ولدت هذه الأسواق ظهور قبيلة من العلامات التجارية المقلدة المتاحة على نطاق واسع.</p></section>
+<section class="part"><p>وفي بلدان مثل كوريا الشمالية وروسيا حيث فُرضت عقوبات تجارية في الماضي لمنع استيراد العلامات التجارية الشهيرة، تم تحفيز الطلب على البدائل المقلدة المتاحة. ساهم الوضع الاقتصادي لبلد أو منطقة أيضًا في الطلب على هذه المنتجات حيث لا يستطيع المستهلك العادي تحمل الأسعار الفاخرة ولكنه سيحصل على نفس التأثير الاجتماعي عند شراء نسخة مقلدة لا يمكن تمييز جودتها تقريبًا عن الجودة الأصلية.</p></section>
+<section class="part"><p>حتى أن المصممين بدأوا في الاعتراف باتجاه الثقافة المقلدة من خلال الإشارة إلى السلع المزيفة أو المقلدة في تصميماتهم. وقد أدى هذا إلى إدخال الثقافة المزيفة إلى عالم الثقافة الشعبية وأدى بشكل أساسي إلى تحويل القبول العالمي نحو أن يصبح أكثر تساهلاً مع هذه المنتجات كبديل مناسب.</p></section>
+<section class="part"><h2>تقنيات مكافحة التزييف</h2></section>
+<section class="part"><p>تتم إضافة تقنيات مكافحة التزييف إلى المنتجات أو عبواتها للسماح للمستهلكين أو المفتشين بالتحقق مما إذا كان المنتج أصليًا. قام مرصد الاتحاد الأوروبي للملكية الفكرية المعني بانتهاكات حقوق الملكية الفكرية بتطوير دليل تكنولوجي لمكافحة التزييف، لمعالجة نقص المعلومات حول الحلول التكنولوجية المتاحة في السوق ومساعدة الشركات على تحسين حمايتها ضد التزييف. في هذا الدليل، يتم وصف التقنيات الرئيسية لمكافحة التزييف الموجودة حاليًا في السوق، وتصنيفها إلى خمس فئات رئيسية:</p></section>
+<section class="part"><p>كما نشرت منظمة المعايير الدولية معايير تتعلق بتنفيذ حلول مكافحة التزييف، بما في ذلك ISO 12931 وISO 22381.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="robbery">Robbery</a></div></div></div>
+<div class="film" style="margin-top:26px;padding:18px 22px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Films: " data-ar="أفلام: ">Films: </span><b style="color:var(--acc);font-weight:500">The Translators (2020) · Black Box (2022)</b></div>
+<div class="rate" data-k="counterfeit" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Counterfeit" target="_blank" rel="noopener">Wikipedia &mdash; Counterfeit</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: David Shankbone, CC BY 3.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Counterfeit" target="_blank" rel="noopener">ويكيبيديا &mdash; Counterfeit</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: David Shankbone, CC BY 3.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

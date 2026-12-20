@@ -1,0 +1,277 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Black Shuck" data-title-ar="Black Shuck"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Black Shuck &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/black-shuck"><meta property="og:url" content="https://strange-history.pages.dev/black-shuck"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Black Shuck"><meta property="og:description" content="In English folklore, Black Shuck, Old Shuck, Old Shock or simply Shuck is the name given to a ghostly black dog which is said to roam the coastline an">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Folklore" data-ar="الفولكلور">Folklore</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Folklore" data-ar="الفولكلور">Folklore</div><h1 data-en="Black Shuck" data-ar="Black Shuck">Black Shuck</h1>
+<p class="hook" data-en="In English folklore, Black Shuck, Old Shuck, Old Shock or simply Shuck is the name given to a ghostly black dog which is said to roam the coastline and countryside of East Anglia, one of many such black dogs…" data-ar="">In English folklore, Black Shuck, Old Shuck, Old Shock or simply Shuck is the name given to a ghostly black dog which is said to roam the coastline and countryside of East Anglia, one of many such black dogs…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>5 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,210 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>In English folklore, Black Shuck, Old Shuck, Old Shock or simply Shuck is the name given to a ghostly black dog which is said to roam the coastline and countryside of East Anglia, one of many such black dogs recorded in folklore across the British Isles.[better source needed ] Accounts of Black Shuck form part of the folklore of Norfolk, Suffolk, the Cambridgeshire Fens and Essex, and descriptions of the creature&#x27;s appearance and nature vary considerably; it is sometimes recorded as an omen of death, but, in other instances, is described as companionable.</p></section>
+<section class="part"><p>According to the Oxford English Dictionary, the name Shuck derives from the Old English word scucca &#x27;devil, fiend&#x27;, perhaps from the root skuh &#x27;to terrify&#x27;. The first mention in print of &quot;Black Shuck&quot; is by Reverend E. S. Taylor in an 1850 edition of the journal Notes and Queries which describes &quot;Shuck the Dog-fiend&quot;; &quot;This phantom I have heard many persons in East Norfolk, and even Cambridgeshire, describe as having seen as a black shaggy dog, with fiery eyes and of immense size, and who visits churchyards at midnight.&quot;</p></section>
+<section class="part"><p>Abraham Fleming&#x27;s account of the appearance of A strange, and terrible wunder in 1577 at Bungay, Suffolk, is a famous account of the beast. Images of sinister black dogs have become part of the iconography of the area and have appeared in popular culture. Writing in 1877, Walter Rye stated that Shuck was &quot;the most curious of our local apparitions, as they are no doubt varieties of the same animal.&quot;</p></section>
+<section class="part"><h2>Descriptions</h2></section>
+<section class="part"><p>Descriptions of Black Shuck vary in both shape and size, from that of a large dog to being the size of a calf or horse. W. A. Dutt, in his 1901 Highways &amp; Byways in East Anglia describes the creature thus:</p></section>
+<section class="part"><p>He takes the form of a huge black dog, and prowls along dark lanes and lonesome field footpaths, where, although his howling makes the hearer&#x27;s blood run cold, his footfalls make no sound. You may know him at once, should you see him, by his fiery eye; he has but one, and that, like the Cyclops&#x27;, is in the middle of his head. But such an encounter might bring you the worst of luck: it is even said that to meet him is to be warned that your death will occur before the end of the year. So you will do well to shut your eyes if you hear him howling; shut them even if you are uncertain whether it is the dog fiend or the voice of the wind you hear. Should you never set eyes on our Norfolk Snarleyow you may perhaps doubt his existence, and, like other learned folks, tell us that his story is nothing but the old Scandinavian myth of the black hound of Odin, brought to us by the Vikings who long ago settled down on the Norfolk coast.</p></section>
+<section class="part"><p>Dr Simon Sherwood suggests that the earliest surviving description of devilish black hounds is an account of an incident in the Peterborough Abbey recorded in the Peterborough Chronicle (one version of the Anglo-Saxon Chronicle) around 1127:</p></section>
+<section class="part"><p>Let no-one be surprised at the truth of what we are about to relate, for it was common knowledge throughout the whole country that immediately after [Abbot Henry of Poitou&#x27;s arrival at Peterborough Abbey]—it was the Sunday when they sing Exurge Quare—many men both saw and heard a great number of huntsmen hunting. The huntsmen were black, huge and hideous, and rode on black horses and on black he-goats and the hounds were jet black with eyes like saucers and horrible. This was seen in the very deer park of the town of Peterborough and in all the woods that stretch from that same town to Stamford, and in the night the monks heard them sounding and winding their horns. Reliable witnesses who kept watch in the night declared that there might well have been as many as twenty or thirty of them winding their horns as near they could tell. This was seen and heard from the time of his arrival all through Lent and right up to Easter.</p></section>
+<section class="part"><p>This account also appears to describe the Europe-wide phenomenon of a Wild Hunt.</p></section>
+<section class="part"><h2>Bungay and Blythburgh</h2></section>
+<section class="part"><p>One of the most notable reports of Black Shuck is of his appearance at the churches of Bungay and Blythburgh in Suffolk. On 4 August 1577, at Blythburgh, Black Shuck is said to have burst in through the doors of Holy Trinity Church to a clap of thunder. He ran up the nave, past a large congregation, killing a man and boy and causing the church steeple to collapse through the roof. As the dog left, he left scorch marks on the north door which can be seen at the church to this day.</p></section>
+<section class="part"><p>The encounter on the same day at St Mary&#x27;s Church, Bungay was described in A Straunge and Terrible Wunder by Abraham Fleming in 1577:</p></section>
+<section class="part"><p>This black dog, or the divel in such a likenesse (God hee knoweth al who worketh all,) running all along down the body of the church with great swiftnesse, and incredible haste, among the people, in a visible fourm and shape, passed between two persons, as they were kneeling uppon their knees, and occupied in prayer as it seemed, wrung the necks of them bothe at one instant clene backward, in somuch that even at a momet where they kneeled, they stragely dyed.</p></section>
+<section class="part"><p>Fleming was a translator and editor for several printing houses in London, and therefore probably only published his account based on exaggerated oral accounts. Other local accounts attribute the event to the Devil (Fleming calls the animal &quot;the Divel in such a likeness&quot;). The scorch marks on the door are referred to by the locals as &quot;the devil&#x27;s fingerprints&quot;, and the event is remembered in this verse:</p></section>
+<section class="part"><p>All down the church in midst of fire, the hellish monster flew, and, passing onward to the quire, he many people slew.</p></section>
+<section class="part"><h2>Littleport</h2></section>
+<section class="part"><p>Littleport, Cambridgeshire is home to two different legends of spectral black dogs, which have been linked to the Black Shuck folklore, but differ in significant aspects: local folklorist W.H. Barrett relates the story of a huge black dog haunting the area after being killed rescuing a local girl from a lustful friar in pre-reformation times, while fellow folklorist Enid Porter relates stories of a black dog haunting the A10 road after its owner drowned in the nearby River Great Ouse in the 1800s.</p></section>
+<section class="part"><h2>In popular culture</h2></section>
+<section class="part"><p>British rock band Down I Go have a song called &quot;Black Shuck&quot; on their 2019 EP All Down the Church in Midst of Fire the Hellish Monster Flew, and Passing Onward to the Quire, He Many People Slew.[better source needed ]</p></section>
+<section class="part"><p>The Black Shuck appears in Rahel Kapsaski&#x27;s 2020 stop-motion animated folk horror film Curse of the Black Shuck released by Troma.</p></section>
+<section class="part"><p>Black Shuck is a track with &#x27;knot-in-the-stomach insistent strings&#x27; on These Feral Lands Volume 1, a 2020 release by musician Laura Cannell, comedian Stewart Lee, and others.</p></section>
+<section class="part"><p>In the 2005 fantasy young adult novel series, May Bird, a team of Black Shuck dogs accompany one of the series villains, the boogeyman.</p></section>
+<section class="part"><p>The town of Bungay hosts an annual Black Shuck Festival each summer, celebrating the Black Shuck&#x27;s association with the town along with other folklore and artistic endeavours.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>في الفولكلور الإنجليزي، بلاك شوك، أولد شوك، أولد شوك أو ببساطة شوك هو الاسم الذي يطلق على كلب أسود شبحي يقال إنه يتجول على الساحل وريف إيست أنجليا، وهو واحد من العديد من الكلاب السوداء المسجلة في الفولكلور عبر الجزر البريطانية. [بحاجة لمصدر أفضل] تشكل روايات بلاك شوك جزءًا من الفولكلور في نورفولك، سوفولك، كامبريدجشير فينز وإسيكس، وتختلف أوصاف مظهر المخلوق وطبيعته بشكل كبير؛ يتم تسجيله في بعض الأحيان على أنه نذير الموت، ولكن في حالات أخرى، يوصف بأنه رفيق.</p></section>
+<section class="part"><p>وفقًا لقاموس أكسفورد الإنجليزي، فإن اسم Shuck مشتق من الكلمة الإنجليزية القديمة scucca والتي تعني "الشيطان، الشرير"، ربما من الجذر skuh الذي يعني "للرعب". أول ذكر مطبوع لـ "Black Shuck" هو من قبل القس E. S. Taylor في طبعة عام 1850 من مجلة Notes and Queries التي تصف "Shuck the Dog-fiend". "لقد سمعت العديد من الأشخاص في شرق نورفولك، وحتى كامبريدجشير، يصفون هذا الشبح بأنه كلب أسود أشعث، ذو عيون نارية وحجم هائل، ويزور باحات الكنائس في منتصف الليل."</p></section>
+<section class="part"><p>رواية أبراهام فليمنج عن ظهور عجيبة غريبة ورهيبة عام 1577 في بونجاي، سوفولك، هي رواية مشهورة عن الوحش. أصبحت صور الكلاب السوداء الشريرة جزءًا من أيقونية المنطقة وظهرت في الثقافة الشعبية. كتب والتر راي في عام 1877، أن شوك كان "الأكثر فضولًا من بين ظهوراتنا المحلية، حيث إنها بلا شك أنواع مختلفة من نفس الحيوان".</p></section>
+<section class="part"><h2>الأوصاف</h2></section>
+<section class="part"><p>تختلف أوصاف Black Shuck من حيث الشكل والحجم، بدءًا من كلب كبير إلى حجم عجل أو حصان. يصف دبليو إيه دوت، في كتابه "الطرق السريعة والطرق الجانبية في إيست أنجليا" الصادر عام 1901، المخلوق على النحو التالي:</p></section>
+<section class="part"><p>يأخذ شكل كلب أسود ضخم، ويتجول على طول الممرات المظلمة وممرات المشاة الميدانية المنعزلة، حيث، على الرغم من أن عواءه يجعل دماء المستمع تبرد، إلا أن وقع أقدامه لا يصدر أي صوت. قد تعرفه على الفور إذا رأيته بعينه النارية؛ ليس لديه سوى واحد، وهو، مثل العملاق، في منتصف رأسه. لكن مثل هذا اللقاء قد يجلب لك أسوأ الحظ: حتى أنه يقال إن مقابلته يعني تحذيرك من أن وفاتك ستحدث قبل نهاية العام. لذا من الأفضل أن تغمض عينيك إذا سمعته يعوي؛ أغلقها حتى لو كنت غير متأكد ما إذا كان هو صوت الكلب الشرير أم صوت الريح الذي تسمعه. إذا لم تضع عينك على نورفولك سنارليو، فربما تشك في وجوده، ومثل غيره من المتعلمين، أخبرنا أن قصته ليست سوى الأسطورة الإسكندنافية القديمة لكلب أودين الأسود، التي جلبها إلينا الفايكنج الذين استقروا منذ فترة طويلة على ساحل نورفولك.</p></section>
+<section class="part"><p>يقترح الدكتور سايمون شيروود أن أقدم وصف باقٍ لكلاب الصيد السوداء الشيطانية هو وصف لحادث وقع في دير بيتربورو مسجل في بيتربورو كرونيكل (نسخة واحدة من الأنجلوسكسونية كرونيكل) حوالي عام 1127:</p></section>
+<section class="part"><p>لا ينبغي لأحد أن يتفاجأ من حقيقة ما نحن على وشك سرده، لأنه كان من المعروف في جميع أنحاء البلاد أنه مباشرة بعد [وصول رئيس الأباتي هنري بواتو إلى دير بيتربورو] - كان يوم الأحد عندما يغنون Exurge Quare - رأى العديد من الرجال وسمعوا عددًا كبيرًا من الصيادين وهم يصطادون. كان الصيادون سودًا، ضخمين وبشعين، وكانوا يمتطون خيولًا سوداء وماعزًا سوداء، وكانت كلاب الصيد سوداء اللون وعيونها فظيعة مثل الصحون. وقد شوهد هذا في حديقة الغزلان ذاتها في مدينة بيتربورو وفي جميع الغابات الممتدة من تلك المدينة نفسها إلى ستامفورد، وفي الليل سمعهم الرهبان وهم يقرعون أبواقهم. أعلن الشهود الموثوقون الذين ظلوا يراقبون الليل أنه ربما كان هناك ما يصل إلى عشرين أو ثلاثين منهم يلوحون بأبواقهم قدر استطاعتهم. وقد رأينا هذا وسمعناه منذ وصوله طوال الصوم الكبير وحتى عيد الفصح.</p></section>
+<section class="part"><p>يبدو أن هذا الحساب يصف أيضًا ظاهرة الصيد البري على مستوى أوروبا.</p></section>
+<section class="part"><h2>بونجاي وبليثبرج</h2></section>
+<section class="part"><p>أحد أبرز التقارير عن Black Shuck هو ظهوره في كنائس Bungay وBlythburgh في سوفولك. في 4 أغسطس 1577، في بليثبرج، قيل إن بلاك شوك اقتحم أبواب كنيسة الثالوث المقدس وسط تصفيق الرعد. ركض في صحن الكنيسة، متجاوزًا حشدًا كبيرًا، فقتل رجلاً وصبيًا وتسبب في انهيار برج الكنيسة من خلال السقف. وعندما غادر الكلب، ترك علامات حروق على الباب الشمالي يمكن رؤيتها في الكنيسة حتى يومنا هذا.</p></section>
+<section class="part"><p>تم وصف اللقاء في نفس اليوم في كنيسة القديسة مريم في بونجاي في كتابه "عجائب غريبة ورهيبة" بقلم أبراهام فليمنج عام 1577:</p></section>
+<section class="part"><p>هذا الكلب الأسود، أو الغواص في مثل هذا الشبه (الله يعلم كل من يعمل كل شيء)، يجري على طول جسد الكنيسة بسرعة كبيرة، وسرعة لا تصدق، بين الناس، في شكل رباعي وشكل مرئي، ويمر بين شخصين، بينما كانا راكعين على ركبهما، ومنشغلين بالصلاة كما يبدو، وضغط رقبتيهما في لحظة واحدة إلى الوراء، لدرجة أنه حتى في لحظة ركوعهما، أنها مصبوغة بشكل غريب.</p></section>
+<section class="part"><p>كان فليمنج مترجمًا ومحررًا للعديد من دور الطباعة في لندن، وبالتالي ربما لم ينشر روايته إلا بناءً على روايات شفهية مبالغ فيها. تنسب روايات محلية أخرى الحدث إلى الشيطان (يطلق فليمنج على الحيوان اسم "الغوص في مثل هذا الشبه"). ويطلق السكان المحليون على علامات الحروق الموجودة على الباب اسم "بصمات الشيطان"، ويذكر الحدث في هذه الآية:</p></section>
+<section class="part"><p>في كل أنحاء الكنيسة وسط النار، طار الوحش الجهنمي، ومضى قدمًا نحو الرصيف، فقتل عددًا كبيرًا من الناس.</p></section>
+<section class="part"><h2>ليتلبورت</h2></section>
+<section class="part"><p>تعد ليتلبورت، كامبريدجشير موطنًا لأسطورتين مختلفتين عن الكلاب السوداء الطيفية، والتي تم ربطها بفولكلور بلاك شوك، ولكنها تختلف في جوانب مهمة: عالم الفولكلور المحلي دبليو إتش. يروي باريت قصة كلب أسود ضخم يطارد المنطقة بعد مقتله وهو ينقذ فتاة محلية من راهب شهواني في أوقات ما قبل الإصلاح، بينما يروي زميله عالم الفولكلور إنيد بورتر قصصًا عن كلب أسود يطارد الطريق A10 بعد أن غرق صاحبه في نهر جريت أوس القريب في القرن التاسع عشر.</p></section>
+<section class="part"><h2>في الثقافة الشعبية</h2></section>
+<section class="part"><p>فرقة الروك البريطانية Down I Go لديها أغنية بعنوان "Black Shuck" في EP لعام 2019 All Down the Church in Midst of Fire the Hellish Monster Flew، و Passing Onward to the Quire، He Many People Slew. [بحاجة لمصدر أفضل]</p></section>
+<section class="part"><p>يظهر The Black Shuck في فيلم الرعب الشعبي المتحرك بإيقاف الحركة لعام 2020 للمخرج راحيل كابساسكي Curse of the Black Shuck الذي أصدرته شركة Troma.</p></section>
+<section class="part"><p>Black Shuck عبارة عن مسار يحتوي على "أوتار ملحة بعقدة في المعدة" في هذه الأراضي الوحشية المجلد 1، إصدار عام 2020 للموسيقي لورا كانيل والممثل الكوميدي ستيوارت لي وآخرين.</p></section>
+<section class="part"><p>في سلسلة الروايات الخيالية للشباب البالغين لعام 2005، ماي بيرد، يرافق فريق من كلاب بلاك شوك أحد أشرار المسلسل، البعبع.</p></section>
+<section class="part"><p>تستضيف مدينة بونغاي مهرجان بلاك شوك السنوي كل صيف، للاحتفال بارتباط بلاك شوك بالمدينة إلى جانب المساعي الفولكلورية والفنية الأخرى.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="the-hound-of-the-baskervilles">The Hound of the Baskervilles</a></div></div></div>
+
+<div class="rate" data-k="black-shuck" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Black_Shuck" target="_blank" rel="noopener">Wikipedia &mdash; Black Shuck</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Black_Shuck" target="_blank" rel="noopener">ويكيبيديا &mdash; Black Shuck</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

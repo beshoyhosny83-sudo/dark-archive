@@ -1,0 +1,281 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Curse of the Bambino" data-title-ar="لعنة الپامبيون"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Curse of the Bambino &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/curse-of-the-bambino"><meta property="og:url" content="https://strange-history.pages.dev/curse-of-the-bambino"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Curse of the Bambino"><meta property="og:description" content="The superstition was named after Babe Ruth, colloquially known as &quot;The Bambino&quot;, who played for the Red Sox until his contract was sold to the New York Yankees in 1920.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/9/9e/Babe_Ruth_Red_Sox_1918.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Curses" data-ar="اللعنة">Curses</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Babe_Ruth_Red_Sox_1918.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Curses" data-ar="اللعنة">Curses</div><h1 data-en="Curse of the Bambino" data-ar="لعنة الپامبيون">Curse of the Bambino</h1>
+<p class="hook" data-en="The Curse of the Bambino was a superstitious sports curse in Major League Baseball (MLB) derived from the 86-year championship drought of the Boston Red Sox between 1918 and 2004." data-ar="لعنة بامبينو كانت لعنة رياضية خرافية في بطولة الدوري الرئيسي Bisball (MLB) المستمدة من بطولة 86 سنة من الجفاف في بوسطن ريد سوكس بين 1918 و 2004.">The Curse of the Bambino was a superstitious sports curse in Major League Baseball (MLB) derived from the 86-year championship drought of the Boston Red Sox between 1918 and 2004.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>7 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,596 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Curse of the Bambino was a superstitious sports curse in Major League Baseball (MLB) derived from the 86-year championship drought of the Boston Red Sox between 1918 and 2004. The superstition was named after Babe Ruth, colloquially known as &quot;The Bambino&quot;, who played for the Red Sox until his contract was sold to the New York Yankees in 1920. While some fans took the curse seriously, most used the expression in a tongue-in-cheek manner.</p></section>
+<section class="part"><p>Prior to the drought, the Red Sox had been one of the most successful professional baseball franchises. They won five of the first fifteen World Series titles, including the first in 1903, more than any other MLB team at the time. During this period, Ruth was a contributor to the Red Sox&#x27;s three championships in 1915, 1916, and 1918. Following the sale of Ruth, however, the once lackluster Yankees became one of the most dominant professional sports franchises in North America, winning more than twice as many World Series titles as any other MLB team. The curse became a focal point of the Red Sox–Yankees rivalry over the years.</p></section>
+<section class="part"><p>The &quot;curse&quot; ended when the Red Sox won the 2004 World Series. The Red Sox&#x27;s championship was prefaced by them overcoming a 3–0 deficit against the Yankees in the 2004 American League Championship Series (ALCS), the first and, as of 2026[update], only time an MLB team won a best-of-seven playoff series after losing the first three games.</p></section>
+<section class="part"><p>The curse had been such a part of Boston culture that when a &quot;reverse curve&quot; road sign on Longfellow Bridge over the city&#x27;s Storrow Drive was graffitied to read &quot;Reverse The Curse&quot;, officials left it in place until the Red Sox won the 2004 World Series. After the World Series that year, the road sign was edited to read &quot;Reversed Curse&quot; in celebration before its removal. On the 20th anniversary of their World Series win, the sign was displayed on a duck boat during the Red Sox 2024 home opener parade.</p></section>
+<section class="part"><h2>Lore</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Harry-frazee.jpg/250px-Harry-frazee.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Harry Frazee sold Babe Ruth to the Yankees - Bains News Service, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Harry-frazee.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Although the selling of Ruth has often been noted as the beginning of the Red Sox&#x27;s decline, the term &quot;curse of the Bambino&quot; was not in common use until the publication of the book The Curse of the Bambino by Dan Shaughnessy in 1990. It became a key part of Red Sox lore in the media thereafter, and Shaughnessy&#x27;s book became required reading in some high school English classes in New England.</p></section>
+<section class="part"><p>The curse first appears at the end of chapter two in a letter to Mr. Shaughnessy from Rev. Darrell Berger of the First Parish Unitarian Church in Scituate, Massachusetts. As an avid fan and occasional baseball writer and broadcaster whose congregation dates from Puritan times, he was in a unique position to place the frustration of Red Sox fans into historical prospective. He replies to Mr. Shaughnessy&#x27;s inquiry as to why &quot;curse&quot; is an applicable term, citing The House of the Seven Gables, a tale of how one&#x27;s continuing ill fortune can be spun into a curse.</p></section>
+<section class="part"><p>In both cases you have a cursed family because of evil that had been done and it&#x27;s passed down several generations later. I think of the selling of Ruth as the sin that cannot be atoned for. There hasn&#x27;t been a savior that can come along and make that atonement. The Sox over and over again keep paying for that sin. Frazee sins against Sox fans by selling Ruth. This severs trust between fans and ownership that has never healed. A curse is also merely a folkwise way of explaining the unexplainable, but who wants to leave it at that? So is the Old Testament. The key for the curse to be lifted is acknowledgement that both sin and curse exist and why, in the same way an alcoholic or any dysfunctional relationship must be named before it can heal. The great danger of a curse is that the closer it gets to being overcome, the greater the anxiety becomes. Anxiety causes bad things to happen and the curse continues.</p></section>
+<section class="part"><p>Although the title drought dated back to 1918, the sale of Ruth to the Yankees was completed January 3, 1920. In standard curse lore, Red Sox owner and theatrical producer Harry Frazee used the proceeds from the sale to finance the production of a Broadway musical, usually said to be No, No, Nanette. In fact, Frazee backed many productions before and after Ruth&#x27;s sale, and No, No, Nanette did not see its first performance until five years after the Ruth sale and two years after Frazee sold the Red Sox. In 1921, Red Sox manager Ed Barrow left to take over as general manager of the Yankees. Other Red Sox players were also later sold or traded to the Yankees.</p></section>
+<section class="part"><p>Neither the lore, nor the debunking of it, entirely tells the story. As Leigh Montville wrote in The Big Bam: The Life and Times of Babe Ruth, the production No, No, Nanette had originated as a non-musical stage play called My Lady Friends, which opened on Broadway in December 1919. That play had, indeed, been financed as a direct result of the Ruth deal. Various researchers, including Montville and Shaughnessy, have pointed out that Frazee had close ties to the Yankees owners, and that many of the player deals, as well as the mortgage deal for Fenway Park itself, had to do with financing his plays.</p></section>
+<section class="part"><p>Yankee fans taunted the Red Sox with chants of &quot;1918!&quot; one weekend in September 1990. The demeaning chant echoed at Yankee Stadium each time the Red Sox were there. Yankees fans also taunted the Red Sox with signs saying &quot;1918!&quot;, &quot;CURSE OF THE BAMBINO&quot;, pictures of Babe Ruth, and wearing &quot;1918!&quot; T-shirts each time they were at the stadium. The chant was only heard at Yankee Stadium.</p></section>
+<section class="part"><h2>Reportedly cursed results</h2></section>
+<section class="part"><p>Before Babe Ruth left Boston, the Red Sox had won five of the first fifteen World Series, with Ruth pitching for the 1916 and 1918 championship teams (he was with the Red Sox for the 1915 World Series, but manager Bill Carrigan used him only once, as a pinch-hitter, and he did not pitch). The Yankees had not played in any World Series up to that time. In the 84 years after the sale, the Yankees played in 39 World Series, winning 26 of them, twice as many as any other team in Major League Baseball. Meanwhile, over the same time span, the Red Sox played in only four World Series and lost each in seven games.</p></section>
+<section class="part"><p>Even losses that occurred many years before the first mention of the supposed curse, in 1986, have been attributed to it. Some of these instances are listed below:</p></section>
+<section class="part"><h2>Attempts to break the curse</h2></section>
+<section class="part"><p>Red Sox fans attempted various methods over the years to exorcise their famous curse. These included placing a Boston cap atop Mount Everest and burning a Yankees cap at its base camp and finding a piano owned by Ruth that he had supposedly pushed into a pond near his Sudbury, Massachusetts farm, Home Plate Farm.</p></section>
+<section class="part"><p>In 1976, Laurie Cabot was brought in to end a 10-game losing streak. While the losing streak ended, the Curse of the Bambino did not.</p></section>
+<section class="part"><p>In Ken Burns&#x27;s 1994 documentary Baseball, former Red Sox pitcher Bill Lee suggested that the Red Sox should exhume the body of Babe Ruth, transport it back to Fenway and publicly apologize for trading Ruth to the Yankees.</p></section>
+<section class="part"><p>Some declared the curse broken during a game on August 31, 2004, when a foul ball hit by Manny Ramírez flew into Section 9, Box 95, Row AA and struck a boy&#x27;s face, knocking two of his teeth out. Sixteen-year-old Lee Gavin, a Boston fan whose favorite player was Ramirez, lived on the Sudbury farm owned by Ruth. That same day, the Yankees suffered their worst loss in team history, a 22–0 clobbering at home against the Cleveland Indians.</p></section>
+<section class="part"><p>Some fans also cite a comedy curse-breaking ceremony performed by musician Jimmy Buffett and his warm-up team (one dressed as Ruth and one dressed as a witch doctor) at a Fenway concert in September 2004. Just after being traded to the Red Sox, Curt Schilling appeared in an advertisement for the Ford F-150 pickup truck hitchhiking with a sign indicating he was going to Boston. When picked up, he said that he had &quot;an 86-year-old curse&quot; to break.</p></section>
+<section class="part"><h2>End of the curse</h2></section>
+<section class="part"><p>In 2004, the Red Sox once again met the Yankees in the American League Championship Series. The Red Sox lost the first three games, including losing Game 3 at Fenway by the lopsided score of 19–8.</p></section>
+<section class="part"><p>The Red Sox trailed 4–3 in the bottom of the ninth inning of Game 4. But the team tied the game with a walk by Kevin Millar and a stolen base by pinch-runner Dave Roberts, followed by an RBI single against Yankee closer Mariano Rivera by third baseman Bill Mueller, and won on a two-run home run in the 12th inning by David Ortiz. The Red Sox won the next three games to become the first and only MLB team to win a seven-game postseason series after losing the first three games.</p></section>
+<section class="part"><p>The Red Sox then faced the St. Louis Cardinals, the team to whom they had lost in 1946 and 1967, and led throughout the series, winning in a four-game sweep. Cardinals shortstop Édgar Rentería, who wore the same number as Ruth (3), was the final out of the series, a ground ball back to pitcher Keith Foulke. Fox commentator Joe Buck famously called the grounder with: &quot;Back to Foulke. Red Sox fans have longed to hear it: The Boston Red Sox are World Champions!&quot;</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>لعنة بامبينو كانت لعنة رياضية خرافية في بطولة الدوري الرئيسي Bisball (MLB) المستمدة من بطولة 86 سنة من الجفاف في بوسطن ريد سوكس بين 1918 و 2004. تم تسمية هذه الخرافة باسم باب روث، المعروفة باسم &quot;البامبينو&quot;، والتي لعبت لريد سوكس حتى بيع عقده إلى نيويورك يانكي في عام 1920. بينما أخذ بعض المعجبين اللعنة على محمل الجد، استخدم معظمهم التعبير بطريقة لسانية في تشيكية.</p></section>
+<section class="part"><p>قبل الجفاف، كان ريد سوكس أحد أكثر الامتيازات المهنية للبيسبول نجاحا. فازوا بخمسة من أول خمسة عشر عنواناً من سلسلة العالم، بما في ذلك أولها في عام 1903، أكثر من أي فريق آخر في MLB في ذلك الوقت. خلال هذه الفترة، كانت روث مساهما في بطولة ريد سوكس الثلاث في 1915 و 1916 و 1918. بعد بيع روث، ومع ذلك، أصبح في وقت من الأوقات اليانكيز غير المتفوق واحد من أكثر الامتيازات الرياضية المهنية المهيمنة في أمريكا الشمالية، وفاز أكثر من ضعف عدد الألقاب العالمية سلسلة كما أي فريق آخر MLB. أصبحت اللعنة نقطة محورية لتنافس (ريد سوكس يانكيس) على مر السنين</p></section>
+<section class="part"><p>انتهى &quot;الزقز&quot; عندما فاز فريق ريد سوكس في سلسلة العالم 2004 بطولة السوكس الحمراء تم تنصيبها من قبلهم التغلب على عجز 3-0 ضد اليانكيز في بطولة الدوري الأمريكي 2004 (ALCS)، الأول، واعتباراً من 2026 [تحديث]، فقط المرة فقط فريق MLB فاز أفضل من سبعة سلسلة مباريات بعد خسارة أول ثلاثة ألعاب.</p></section>
+<section class="part"><p>كانت اللعنة جزءاً من ثقافة بوسطن بحيث عندما كان علامة &quot;الانحناء العكسي&quot; على طريق جسر لونجفيلو فوق محرك المدينة تم كتابتها على شكل &quot;عكس اللعنه&quot; بعد سلسلة العالم في ذلك العام، تم تحرير إشارة الطريق إلى أن يكون نصها &quot;اللعنه المُعَرَّفة&quot; احتفالاً قبل إزالتها. في الذكرى العشرين لفوزهم في بطولة العالم، تم عرض اللافتة على قارب بطة أثناء استعراض افتتاحية ريد سوكس 2024.</p></section>
+<section class="part"><h2>ل</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Harry-frazee.jpg/250px-Harry-frazee.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Harry Frazee sold Babe Ruth to the Yankees - Bains News Service, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Harry-frazee.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>ورغم أن بيع روث كثيرا ما لوحظ على أنه بداية هبوط ريد سوكس، فإن مصطلح &quot;اللعنة من بامبينو&quot; لم يكن شائع الاستخدام حتى نشر كتاب لعنة البوبنيو الذي كتبه دان شاهوغنيسي في عام 1990. أصبح جزءاً رئيسياً من ريد سوكس في وسائل الإعلام بعد ذلك، وأصبح كتاب شاهوغنيسي مطلوباً للقراءة في بعض فصول اللغة الإنجليزية في نيو إنجلاند.</p></section>
+<section class="part"><p>اللعنه الأولى تظهر فى نهاية الفصل الثانى فى رساله الى السيد من Rev. داريل بيرغر من الكنيسة الوحدوية للبارشيين في مدينة ماساتشوستس. كمعجبة متأنقة وكاتبة البيسبول وإذاعة عرضية تعود جماعتها إلى زمن بوريتان، كان في وضع فريد لوضع إحباط معجبي ريد سوكس في آفاق تاريخية. وهو يرد على السيد أ. تحقيق شاهونيسي عن سبب كون كلمة &quot;الذراء&quot; مصطلح قابل للتطبيق، مستشهداً ببيت الـ 7 قوابل، قصة عن كيف يمكن أن تُنقل ثروة المرء السيئة المستمرة إلى لعنة.</p></section>
+<section class="part"><p>في كلتا الحالتين لديك عائلة ملعونة بسبب الشر الذي تم فعله و قد تم تناقله بعد عدة أجيال أنا أفكر في بيع روث كخطيئة لا يمكن تأليفها لم يكن هناك منقذ يمكنه أن يأتي ويصنع ذلك التكفير السُّحُوك مرارا وتكرارا يستمرّون بالدفع لتلك الخطيئة &quot;خطايا مُكَفَّرة ضدّ مُعجبي &quot;سوكس&quot; ببيع &quot;روث هذا يفرق الثقة بين المعجبين والملكية التي لم تشفى أبداً اللعنة هي أيضا مجرد طريقة شعبية لتفسير ما لا يمكن تفسيره، ولكن من يريد أن يترك الأمر عند ذلك؟ وكذلك العهد القديم مفتاح اللعنة هو الاعتراف بوجود الخطيئة واللعنة معاً، ولماذا، بنفس الطريقة يجب تسمية علاقة مدمنة على الكحول أو أي علاقة مختلة قبل أن تشفى. الخطر الكبير للعنة هو أنه كلما اقتربت من التغلب عليها كلما زاد القلق القلق يسبب أشياء سيئة تحدث و اللعنة تستمر</p></section>
+<section class="part"><p>على الرغم من أن تاريخ الجفاف يعود إلى عام 1918، بيع روث إلى اليانكيز تم الانتهاء من 3 يناير 1920. في لوري اللعنه القياسيه، مالك ريد سوكس والمنتج المسرحي هاري فرازي استخدم عائدات البيع لتمويل إنتاج مسرحية برودواي الموسيقية، عادة ما يقال أنها لا، لا، نانيت. في الواقع، دعمت فراز العديد من المنتجات قبل وبعد بيع روث، و لا، لا، نانييت لم ترى أداءها الأول حتى خمس سنوات بعد بيع روث وبعد سنتين من بيع فرازي للسوكس الأحمر. في عام 1921، مدير ريد سوكس إيد بارو غادر ليتولى منصب المدير العام لليانكيز. لاعبين آخرين من ريد سوكس تم بيعهم أو تداولهم لاحقاً مع اليانكيز</p></section>
+<section class="part"><p>لا التقليد، ولا التكهن منه، تماما تروي القصة. كما كتب لي مونتفيل في Big Bam: حياة و أوقات بيب روث، الإنتاج رقم، لا، نانيت نشأت كمسرحية مسرحية غير موسيقية تسمى My Diddy Friends، التي افتتحت في برودواي في ديسمبر 1919. وقد تم تمويل هذه المسرحية كنتيجة مباشرة لصفقة روث. أشار باحثون مختلفون، بما في ذلك مونتفيل وشوهوجنيسي، إلى أن فرازي كان لديه علاقات وثيقة مع مالكي اليانكيز، وأن العديد من اللاعبين يتعاملون، فضلا عن صفقة الرهن العقاري لفنواي بارك نفسه، كان له علاقة بتمويل مسرحياته.</p></section>
+<section class="part"><p>&quot;معجبون &quot;يانكي سخروا من فريق &quot;ريد سوكس بغناء &quot;1918&quot; في عطلة نهاية أسبوع في سبتمبر 1990 كان يُردد في ملعب اليانكي في كل مرة كان فيها (ريد سوكس) هناك كما سخر مشجعو اليانكيز من السوكس الأحمر بعلامات تقول &quot;1918!&quot; ، &quot;مشهد بامبينو&quot; ، صور لبيب روث ، وارتدوا &quot;1918!&quot; قمصان تي شيرت في كل مرة كانوا في الملعب. كان هناك صوت فقط في الـ &quot;يانكي ستاديم&quot;.</p></section>
+<section class="part"><h2>النتائج المسقط حسب الظر</h2></section>
+<section class="part"><p>قبل أن تغادر بيب روث بوسطن، فازت ريد سوكس بخمسة من أول خمسة عشر بطولة عالمية، مع روث ترشيح لفرق البطولة 1916 و1918 (كان مع ريد سوكس لسلسلة العالم 1915، ولكن المدير بيل كاريغان استخدمه مرة واحدة فقط، كضربة قرص، ولم يقذف). لم يلعب اليانكيز في أي سلسلة عالمية حتى ذلك الوقت. في الـ 84 سنة التي تلت البيع لعب اليانكيز في 39 بطولة العالم، وفازوا بـ 26 منهم، ضعف أي فريق آخر في دوري البيسبول الرئيسي. في الوقت نفسه، وعلى مدى نفس الوقت، لعب ريد سوكس في أربع بطولة العالم فقط وخسر كل في سبع مباريات.</p></section>
+<section class="part"><p>وحتى الخسائر التي حدثت قبل سنوات عديدة من أول ذكر لللعنة المفترضة في عام 1986، نُسبت إليها. وفيما يلي بعض هذه الأمثلة:</p></section>
+<section class="part"><h2>محاولات كسر اللعنة</h2></section>
+<section class="part"><p>مرّة مرّت على مرّ السنين لطرد لعنتهم الشهيرة. ومن بين هذه التدابير وضع سقف بوسطن أعلى جبل إيفرست وحرق قبعة يانكي في معسكر القاعدة الخاص به وإيجاد بيانو تملكه روث والذي يفترض أنه دفعه إلى بركة بالقرب من مزرعة سودبري، ماساتشوستس، مزرعة بيت بليت.</p></section>
+<section class="part"><p>في عام 1976، تم جلب (لوري كابوت) لإنهاء 10 مباريات خاسرة بينما انتهت الخسارة، لم يكن لعنة بامبينو.</p></section>
+<section class="part"><p>في فيلم &quot;بيسبول&quot; الوثائقي لـ &quot;كين بيرنز&quot; في عام 1994، اقترح بيل لي، الذي كان يُطلق على ريد سوكس سابقاً، أن يستخرج فريق ريد سوكس جثة بيب روث،</p></section>
+<section class="part"><p>أعلن البعض عن اللعنه التي تم كسرها خلال مباراة في 31 أغسطس 2004 عندما ضربت كرة فاشلة من قبل ماني راميريز طار إلى القسم 9، صندوق 95، واضربت AA ووجه صبي، وضربت اثنين من أسنانه خارج. لي غافين، وهو من معجبي بوسطن الذي كان لاعبه المفضل راميرز، يعيش في مزرعة سودبيري التي تملكها روث. في نفس اليوم، عانى اليانكيز من أسوأ خسارة في تاريخ الفريق، 22-0 ضرب في المنزل ضد كليفلاند الهنود.</p></section>
+<section class="part"><p>كما يشير بعض المعجبين إلى حفل فكاهة كوميدي لإثارة اللعنة قام به الموسيقي جيمي بوفيت وفريقه للحفاوة (أحدهم يرتدي زي روث والآخر يرتدي زي طبيب ساحر) في حفل فينواي في أيلول/سبتمبر 2004. بعد أن تم تداولها مع شركة ريد سوكس، ظهر كورت شيلينغ في إعلان لشاحنة فورد F-150 الصغيرة التي كانت تتجول مع إشارة تشير إلى أنه ذاهب إلى بوسطن. عندما تم التقاطه قال أنه لديه &quot;لعنة عمرها 86 عاماً&quot; ليكسرها</p></section>
+<section class="part"><h2>نهاية نهاية اللعنة</h2></section>
+<section class="part"><p>في عام 2004، التقى ريد سوكس مرة أخرى مع اليانكيز في بطولة الدوري الأمريكية. خسر السوكس الأحمر أول ثلاثة ألعاب، بما في ذلك خسارة لعبة 3 في فينوي من خلال نقطة غير مائلة من 19-8.</p></section>
+<section class="part"><p>Sox الأحمر كان 4 - 3 في أسفل الشوط التاسع من اللعبة 4. لكن الفريق ربط اللعبة بمسيرة من قبل كيفن ميلر وقاعدة مسروقة من قبل رائِع القرص ديف روبرتس، تبعه RBI واحد ضد يانكي أقرب ماريانو ريفيرا من قبل لاعب القاعدة الثالث بيل مولر، وفاز على جولتين في جولة 12 من قبل ديفيد أورتيز. فازت ريد سوكس في الألعاب الثلاث التالية لتصبح أول ووحيد فريق MLB للفوز بسبع ألعاب بعد الموسم بعد خسارة أول ثلاث ألعاب.</p></section>
+<section class="part"><p>ثم واجه السوس الأحمر سانت. &quot;ككاردينال&quot; لويس، الفريق الذي خسروا له في 1946 و1967، وقادوا طوال السلسلة، وفازوا في أربع مباريات مسح. وكان الكاردينالون دونغ ستوب في دور ريتريا، الذين كانوا يرتدون نفس الرقم الذي كانت ترتديه روث (3)، آخر من سلسلة، كرة أرضية إلى الرماية كيث فولك. علّق فوكس جو باك الشهير دعا الأرضي مع: &quot;عد إلى Fulke. معجبون ريد سوكس يتوقون لسماعها: فريق بوسطن ريد سوكس هم أبطال العالم!&quot;</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="curse-of-the-billy-goat">Curse of the Billy Goat</a></div></div></div>
+
+<div class="rate" data-k="curse-of-the-bambino" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Curse_of_the_Bambino" target="_blank" rel="noopener">Wikipedia &mdash; Curse of the Bambino</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: National Photo Company, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Curse_of_the_Bambino" target="_blank" rel="noopener">ويكيبيديا &mdash; Curse of the Bambino</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: National Photo Company, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

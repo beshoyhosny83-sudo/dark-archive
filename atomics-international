@@ -1,0 +1,301 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Atomics International" data-title-ar="التـقـرار"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atomics International &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/atomics-international"><meta property="og:url" content="https://strange-history.pages.dev/atomics-international"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Atomics International"><meta property="og:description" content="Atomics International was responsible for a number of accomplishments relating to nuclear energy: design, construction and operation of the first nuclear reactor in California (1952), the first nuclear reactor to produce power for a commercial power grid in the United States (1957) and the first nuclear reactor launched into outer space by the United States (1965).">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/3/3c/SRE_ANS_Award.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Nuclear disasters" data-ar="الكوارث النووية">Nuclear disasters</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/SRE_ANS_Award.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Nuclear disasters" data-ar="الكوارث النووية">Nuclear disasters</div><h1 data-en="Atomics International" data-ar="التـقـرار">Atomics International</h1>
+<p class="hook" data-en="Atomics International was a division of the North American Aviation company (later acquired by the Rockwell International company) which engaged principally in the early development of nuclear technology and…" data-ar="وكانت منظمة Atrods International شعبة تابعة لشركة الطيران لأمريكا الشمالية (التي اقتنتها شركة روكويل الدولية) التي شاركت أساسا في التطوير المبكر للتكنولوجيا النووية والمفاعلات النووية من أجل التطبيقات التجارية…">Atomics International was a division of the North American Aviation company (later acquired by the Rockwell International company) which engaged principally in the early development of nuclear technology and…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>11 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,423 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Atomics International was a division of the North American Aviation company (later acquired by the Rockwell International company) which engaged principally in the early development of nuclear technology and nuclear reactors for both commercial and government applications. Atomics International was responsible for a number of accomplishments relating to nuclear energy: design, construction and operation of the first nuclear reactor in California (1952), the first nuclear reactor to produce power for a commercial power grid in the United States (1957) and the first nuclear reactor launched into outer space by the United States (1965).</p></section>
+<section class="part"><p>Atomics International undertook the development of nuclear reactors soon after being established: a series of commercial nuclear power reactors beginning with the Sodium Reactor Experiment (SRE) and a range of compact nuclear reactors culminating with the Systems for Auxiliary Nuclear Power SNAP-10A system. Both efforts were successful, despite nuclear accidents at the Santa Susana Field Laboratory, but overall interest in nuclear power steadily declined. The division transitioned to non-nuclear energy-related projects such as coal gasification and gradually ceased designing and testing nuclear reactors. Atomics International was eventually merged with another division (Rocketdyne division) of the same parent company (Rockwell International). As of 2010, all of the Atomics International facilities, except for the few remaining facilities located in the Area IV test area at the Santa Susana Field Laboratory (SSFL), have been demolished, cleaned and reused, or awaiting final cleanup.</p></section>
+<section class="part"><h2>Company history</h2></section>
+<section class="part"><p>Following World War II, the potential of nuclear power captured the interest of the United States Government and the general public. In 1948, North American Aviation created an internal organization called the Atomic Energy Research Department (AERD) to manage its government and commercial nuclear research and development activities. The Atomic Energy Research Department designed, constructed and operated a 5 watt thermal aqueous homogeneous reactor at Downey, California, which on April 21, 1952, became the first nuclear reactor to operate in the State of California. In 1955, the AERD was renamed the Atomics International division of North American Aviation.</p></section>
+<section class="part"><h2>SRE – Sodium Reactor Experiment</h2></section>
+<section class="part"><p>The Sodium Reactor Experiment was the result of Atomics International initially focusing on developing and commercializing reactor technology by undertaking the design of a nuclear power reactor capable of producing electricity on a commercial basis. Atomics International decided sodium was a more appropriate nuclear reactor coolant than water. Sodium was chosen because it has excellent heat transfer properties, has a low operating pressure at typical reactor temperatures and it has a relatively low melting point. When used as a coolant for a nuclear reactor, water requires heavy piping since at the high reactor temperatures, water is kept under pressure. In the event of an accident, the sudden breach of the high temperature water system (among other things) necessitates a special containment vessel to capture the released pressure.</p></section>
+<section class="part"><p>Experience gained from conducting basic nuclear technology development provided Atomics International with the experience and practical knowledge necessary for the design, construction and operation of the Sodium Reactor Experiment nuclear reactor. On July 12, 1957, the Sodium Reactor Experiment became the first nuclear reactor in the United States to produce electrical power for a commercial power grid by powering the nearby city of Moorpark. In July 1959 an accident where the narrow internal cooling channels within the reactor fuel assemblies became obstructed by an organic contaminant causing 13 of 43 reactor core fuel elements to partially melt. Atomics International personnel repaired the reactor which was restarted in September, 1960 and operated until 1964. The company subsequently designed and developed a concept demonstration sodium cooled nuclear power unit for the Hallam Nuclear Generating Station in Nebraska and a concept demonstration organic (Santowax) cooled nuclear power unit for the Piqua Nuclear Generating Station, in Ohio as experimental demonstration projects for the Atomic Energy Commission. The Piqua reactor was a 45.5 MWe organically moderated and cooled reactor while Hallam was a liquid metal cooled reactor using metallic sodium with graphite as the moderator. Both Hallam and Piqua were beset by technical problems and operated only a few years before being permanently shut down.</p></section>
+<section class="part"><h2>SNAP – Systems for Nuclear Auxiliary Power</h2></section>
+<section class="part"><p>Development of a compact nuclear reactor for the Systems for Nuclear Auxiliary Power (SNAP) program largely coincided with Atomic International&#x27;s Sodium Reactor Experiment effort. In the mid-1950s, Atomics International was chosen as the prime contractor to the U.S. Government for the development of the compact SNAP nuclear reactor. The number of specialized facilities located at the Santa Susana Field Laboratory rapidly increased. Following the successful 1965 launch of the SNAP 10A reactor, the U.S. Government canceled the program leaving a number of government–owned facilities at the site. In 1966, the Liquid Metal Information Center (later renamed the Energy Technology Engineering Center) was established by the U. S. Department of Energy as their center of liquid metal-related research. The ETEC reused many of the buildings formerly used in the SNAP program.</p></section>
+<section class="part"><h2>Other nuclear energy projects</h2></section>
+<section class="part"><p>Atomics International also engaged in a number of commercial projects. Atomics International built and operated the Atomics International Hot Lab (later renamed the Rockwell International Hot Lab) at the Santa Susana Field Laboratory. This facility performed the disassembly of fuel rods to support the on-site research and development of the SNAP reactors and for the decladding of nuclear fuel rods from off-site commercial nuclear reactors. Atomics International also developed a coal gasification process using molten salt technology.</p></section>
+<section class="part"><p>As time passed, nuclear research and development activities steadily declined. As a result of this decline, Atomics International was organizationally combined with other Rockwell International operations to become the Energy Systems Group in 1978. Atomics International ceased as an autonomous business division, however, their remaining business activities were performed as the Atomics International division of Energy Systems Group, Rockwell International.</p></section>
+<section class="part"><p>The remaining Atomics International business operations were merged into the Rocketdyne division of Rockwell International in 1984 when the Energy Systems Group was ended. Nuclear research programs and operations ceased in 1989 and all non-nuclear research ended in 1998. Rockwell International sold the Rocketdyne division to The Boeing Company in 1996. In 2005, Boeing sold Rocketdyne to United Technologies Corporation who combined it with an existing division and renamed them Pratt &amp; Whitney Rocketdyne. Boeing retained ownership of the Santa Susana Field Laboratory property, including Area IV, with its environmental cleanup responsibilities. The Hamilton Sundstrand division of United Technologies Corporation became the recipient of the remaining technical knowledge from the Atomics International nuclear-related activities.</p></section>
+<section class="part"><h2>Facilities and operations</h2></section>
+<section class="part"><p>Atomics International has its beginnings in Downey then moved to several locations in the western end of California&#x27;s San Fernando Valley in Canoga Park. Since all of the Atomics International facilities involved radioactive materials to some extent, documentation is available regarding the historical operations at each site.</p></section>
+<section class="part"><h2>Downey Facility</h2></section>
+<section class="part"><p>The Atomic Energy Research Development Group began operations in the North American Aviation plant located on Lakewood Drive in Downey, California. They performed basic research and constructed at least one aqueous homogeneous reactor named the Water Boiler Neutron Source. The four watt reactor was shut down and moved to the Santa Susana Field Laboratory in December 1955. The reactor-related facilities were examined and determined to be free of residual radioactivity and reused as general office space. The Downey facility was transferred to the City of Downey and the buildings subsequently demolished and replaced with a variety of commercial buildings.</p></section>
+<section class="part"><h2>Vanowen Boulevard Facility</h2></section>
+<section class="part"><p>Atomics International occupied a building at the corner of Owensmouth Avenue and Vanowen Street in Canoga Park, California, adjacent to the Rocketdyne Canoga facility. Principal work performed at the Vanowen facility included fuel development for the SNAP program, and radiochemistry. The site also supported the design, development and operation of two small aqueous homogeneous reactors, the 5 watt L-47 reactor and the ten watt L-77 reactor. By 1960, both reactors were closed and the radioactive materials removed from the site. Atomics International moved to their new DeSoto Avenue headquarters and Rocketdyne assumed the control of the Vanowen building. The Vanowen building was demolished in 2007.</p></section>
+<section class="part"><h2>De Soto Avenue Facility</h2></section>
+<section class="part"><p>In 1959, Atomics International established their headquarters at a complex of buildings located along De Soto Avenue in Canoga Park, California. The De Soto facility hosted the operation of a ten watt L-77 aqueous homogeneous reactor, nuclear reactor fuel fabrication, a gamma irradiation facility, and a radiochemistry laboratory. All of the operations involving radioactive materials were removed by the mid-1990s. The property is now owned and operated by Aerojet Rocketdyne.</p></section>
+<section class="part"><h2>Thompson-Ramo-Wooldridge Facility</h2></section>
+<section class="part"><p>Space was leased from Thompson-Ramo-Wooldridge Inc, renamed TRW in 1965, for nuclear research projects. It was located at Fallbrook Avenue and Roscoe Boulevard in Canoga Park (present day West Hills).</p></section>
+<section class="part"><h2>Santa Susana Field Laboratory (SSFL), Area IV Facility</h2></section>
+<section class="part"><p>From 1953 to 1989, three primary types of operations were conducted in the Ventura County Simi Hills at Santa Susana Field Laboratory (SSFL) Area IV: Development and testing of nuclear reactors, nuclear support operations, and non-nuclear energy research and development at the Energy Technology Engineering Center.</p></section>
+<section class="part"><p>The research operations conducted by Atomics International are known to have caused some degree[clarification needed] of chemical and radiological contamination to Area IV. The U.S. Department of Energy has accepted responsibility for the cleanup of both chemical and radiological impacts within Area IV under the 2010 Administrative Order on Consent (AOC). The AOC requires the DOE to clean up both chemical and radiological contaminants to background concentrations within the underlying soils of the 290-acre Area IV. In May 2009, the US Environmental Protection Agency began a $41.5 million survey to determine the nature and extent of any radiological contamination within Area IV.</p></section>
+<section class="part"><p>The Advanced Epithermal Thorium Reactor was built for the Southwest Atomic Power Association at Building 100 in 1960. The AETR was used to test twenty different reactor core configurations by using an apparatus which supported a range of geometries. The AETR program was terminated in 1972.</p></section>
+<section class="part"><p>Atomics International designed and built a range of low-power (5 to 50,000 watts thermal) nuclear reactors for research, training and isotope production purposes. This aqueous homogeneous reactor type of low-power nuclear reactor used a 93% enriched uranyl sulphate solution held in a critical configuration in a spherical vessel. Reactivity was controlled using an arrangement of control rods within tubes penetrating the reactor vessel. The solution did not boil; rather, neutron and gamma flux caused radiolytic decomposition of water into hydrogen and oxygen in the form of tiny bubbles that gave the impression of boiling. One reactor model, the L-54, was purchased and installed by a number[clarification needed] of United States universities and foreign research institutions, including Japan. The Japanese Atomic Research Institute renamed theirs Japan Research Reactor-1 (JRR-1) and the government of Japan issued a commemorative postage stamp noting the establishment of Japan&#x27;s first nuclear reactor in 1957. The reactor was decommissioned in 1970 and is now maintained as a a museum exhibit with a Japanese-language website Archived April 2, 2011, at the Wayback Machine at Tokaimura, Japan</p></section>
+<section class="part"><p>The Sodium Reactor Experiment (SRE) was an experimental nuclear reactor which operated from 1957 to 1964. On July 12, 1957, its electrical generating system produced the first electricity generated from a nuclear power system to supply a commercial power grid in the United States by powering homes in the nearby city of Moorpark. In July 1959, the narrow internal cooling channels within the reactor fuel rod assemblies became obstructed by an unintended byproduct-produced organic contaminant, causing 13 of 43 reactor fuel elements to partially melt in an incident. Atomics International personnel repaired the reactor, which was restarted in September 1960 and operated with minor incidents[clarification needed] until 1964.</p></section>
+<section class="part"><p>The objective of the Systems for Nuclear Auxiliary Power program undertaken in 1955 by the United States was the development of compact, lightweight, reliable atomic electric devices for space, land and sea. The Atomic Energy Commission – AEC (predecessor to the Department of Energy – DOE), was the procurement agency for the Department of Defense (DOD) and National Aeronautics and Space Administration – NASA requirements. The AEC was responsible for developing technologies that would allow the requirement to be fulfilled and for carrying out the initial phases of operational tests. From the period 1955 to 1973 when the program was terminated, approximately $850 million then-years dollars were spent by the United States to develop the SNAP nuclear reactors.</p></section>
+<section class="part"><p>Atomics International was the prime contractor to the AEC for the development of the SNAP reactors. In the late 1950s to the early 1960s, Atomics International established a number of government-owned facilities to support the SNAP program at the Energy Technology Engineering Center (ETEC) in Area IV of the Santa Susana Field Laboratory (SSFL). The SNAP-10A was the only nuclear reactor launched and flight tested by the United States. The City of Los Angeles issued a proclamation to recognize the accomplishment. The facilities included underground test facilities to test the compact SNAP nuclear reactors, non-nuclear test and support buildings, and administrative offices. Atomics International developed and tested five different SNAP reactors under the Systems for Nuclear Auxiliary Power Program.</p></section>
+<section class="part"><p>At the Santa Susana Field Laboratory, approximately twenty facilities were designed and built in Area IV to manage radioactive materials in support of the nuclear reactor programs. These operations included fuel fabrication, storage and reprocessing, radioactive measurement and calibration and radioactive waste management and disposal preparation. As of January 2010, only the Radioactive Materials Handling Facility remains in operation in support of the DOE&#x27;s cleanup effort.</p></section>
+<section class="part"><p>The Energy Technology Engineering Center (ETEC) specialized in the non-nuclear testing of components which were primarily designed to transfer heat from a nuclear reactor using liquid metals instead of water or gas. Atomics International operated the ETEC as a separate division at SSFL under contract to the U.S. Department of Energy. The ETEC operated from 1966 to 1998.</p></section>
+<section class="part"><h2>Ownership and licensing</h2></section>
+<section class="part"><p>Atomics International was a division of a private company which engaged in the commercial enterprise of selling products and services to other companies, Universities and foreign governments. Atomics International also conducted research and development for the United States Government. Operating both as a contractor to the U.S. Government and as a commercial company, Atomics International maintained authorizations allowing for the use of radioactive materials in either situation. Activities using radioactive materials owned by the Department of Energy were supervised by that government agency and no licensing was required. For facilities such as the DeSoto, Vanowen operated under a permit to operate granted and monitored by the Nuclear Regulatory Commission or the California State Department of Health Services, Radiological Health Branch. Four buildings at SSFL were licensed by the NRC: Rockwell International Hot Lab (4020), The L-85 reactor building (4093), Nuclear Materials Development Facility (4055), and the Fast Critical Experiment Laboratory (4100). Personnel radiation exposure limitations were generally lower for those working in facilities licensed by the NRC as opposed to sites overseen by the DOE and operating personnel frequently rotated between the facilities.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>وكانت منظمة Atrods International شعبة تابعة لشركة الطيران لأمريكا الشمالية (التي اقتنتها شركة روكويل الدولية) التي شاركت أساسا في التطوير المبكر للتكنولوجيا النووية والمفاعلات النووية من أجل التطبيقات التجارية والحكومية على السواء. وكانت المنظمة مسؤولة عن عدد من الإنجازات المتصلة بالطاقة النووية: تصميم أول مفاعل نووي في كاليفورنيا (1952)، أول مفاعل نووي ينتج الطاقة لشبكة طاقة تجارية في الولايات المتحدة (1957)، أول مفاعل نووي تطلقه الولايات المتحدة (1965) في الفضاء الخارجي، وبناء وتشغيل هذا المفاعل.</p></section>
+<section class="part"><p>وقد اضطلعت المنظمة الدولية للذريات بتطوير مفاعلات نووية بعد إنشائها بفترة وجيزة: مجموعة من مفاعلات الطاقة النووية التجارية تبدأ بتجربة مفاعل الصوديوم ومجموعة من المفاعلات النووية الصغيرة التي تتوج بنظم نظام SNAP-10A للطاقة النووية المساعدة. وتكللت الجهود بالنجاح، رغم الحوادث النووية التي وقعت في مختبر سانتا سوزانا الميداني، ولكن الاهتمام العام بالطاقة النووية انخفض باطراد. وانتقلت الشعبة إلى مشاريع غير نووية متصلة بالطاقة النووية مثل تحويل الفحم إلى غاز، وتوقفت تدريجيا عن تصميم واختبار المفاعلات النووية. وفي نهاية المطاف، أدمجت المنظمة الدولية للطاقة الذرية في شعبة أخرى (شعبة روكيتدين) تابعة لنفس الشركة الأم (Rockwell International). واعتبارا من عام 2010، تم هدم جميع المرافق الدولية للذرّيات، باستثناء المرافق القليلة المتبقية الموجودة في منطقة اختبار المنطقة الرابعة في مختبر سانتا سوزانا الميداني، أو تم تنظيفها وإعادة استخدامها، أو هي في انتظار التنظيف النهائي.</p></section>
+<section class="part"><h2>تاريخ التاريخ</h2></section>
+<section class="part"><p>وفي أعقاب الحرب العالمية الثانية، حظيت إمكانات الطاقة النووية باهتمام حكومة الولايات المتحدة والجمهور العام. وفي عام 1948، أنشأت شركة الطيران الأمريكية الشمالية منظمة داخلية تسمى إدارة بحوث الطاقة الذرية لإدارة أنشطتها الحكومية والتجارية في مجال البحث والتطوير النوويين. قامت إدارة بحوث الطاقة الذرية بتصميم وبناء وتشغيل مفاعل مائي حراري متجانس 5 واط في داوني، كاليفورنيا، أصبح في 21 أبريل 1952 أول مفاعل نووي يعمل في ولاية كاليفورنيا. وفي عام 1955، أعيدت تسمية AERD لتصبح الشعبة الدولية الذرية للطيران الأمريكي الشمالي.</p></section>
+<section class="part"><h2>س س س ر ر- اختبار في مجال</h2></section>
+<section class="part"><p>وكانت تجربة مفاعل الصوديوم نتيجة لتجربة مفاعل الصوديوم التي أجرتها منظمة الذرّيات الدولية التي ركّزت في البداية على تطوير تكنولوجيا المفاعلات وتسويقها عن طريق تصميم مفاعل للطاقة النووية قادر على إنتاج الكهرباء على أساس تجاري. قررت منظمة الذّكرى الدولية أن الصوديوم هو مبرد مفاعل نووي أكثر ملاءمة من الماء وقد اختير الصوديوم لأنه يتميز بخصائص ممتازة لنقل الحرارة، وله ضغط تشغيل منخفض في درجات حرارة المفاعل النموذجية، وله نقطة انصهار منخفضة نسبياً. وعندما تستخدم المياه كمبرد لمفاعل نووي، فإنها تتطلب أنابيب ثقيلة لأن الماء يظل تحت الضغط في درجات الحرارة العالية للمفاعلات. وفي حالة وقوع حادث، فإن الخرق المفاجئ لنظام المياه العالي الحرارة (من بين أمور أخرى) يستلزم وجود سفينة خاصة للاحتواء لضبط الضغط المتسرب.</p></section>
+<section class="part"><p>والخبرة المكتسبة من تطوير التكنولوجيا النووية الأساسية تزود المنظمة الدولية للذريات بالخبرة والمعرفة العملية اللازمة لتصميم المفاعل النووي التجريبي لفاعل الصوديوم وتشييده وتشغيله. في 12 يوليو 1957، أصبحت تجربة مفاعل الصوديوم أول مفاعل نووي في الولايات المتحدة لإنتاج الطاقة الكهربائية لشبكة الطاقة التجارية من خلال تشغيل مدينة موربارك المجاورة. وفي تموز/يوليه 1959، وقع حادث حيث تعطلت قنوات التبريد الداخلية الضيقة داخل مجمعات وقود المفاعلات بسبب ملوثات عضوية تسببت في ذوبان 13 من 43 عنصرا من عناصر الوقود الأساسية. قام موظفو المنظمة الدولية للطاقة الذرية بإصلاح المفاعل الذي أعيد تشغيله في أيلول/سبتمبر 1960 وعمل حتى عام 1964. وقامت الشركة لاحقا بتصميم وتطوير وحدة للطاقة النووية المبردة الصوديوم، وهي وحدة نموذجية مفاهيميا، لمحطة هالام للتنوير النووي في نبراسكا ووحدة للقوى النووية المبردة العضوية (سنتوواكس)، كمشروعين تجريبيين لتجريب لجنة الطاقة الذرية. وكان مفاعل البيكوا مفاعلاً مُداراً ومبرداً من الناحية العضوية يبلغ 45.5 ميغاواط بينما كان هالام مفاعلاً سائلاً معدنياً مُبرداً باستخدام الصوديوم المعدني مع الغرافيت كمدير. وكان كل من هالام وبيكوا يعاني من مشاكل تقنية ولم يعملا إلا قبل بضع سنوات من إغلاقهما بصورة دائمة.</p></section>
+<section class="part"><h2>نظم الطاقة النووية المساعدة</h2></section>
+<section class="part"><p>وقد تزامن إلى حد كبير تطوير مفاعل نووي مُقَدَّس لبرنامج نظم الطاقة النووية المساعدة مع جهود تجربة مفاعل الصوديوم التي بذلتها المنظمة الدولية للطاقة الذرية. في منتصف الخمسينات، تم اختيار المنظمة الدولية للتذرّع كمتعهد رئيسي للولايات المتحدة. - حكومة لتطوير المفاعل النووي المُتفَق عليه في SNAP. وقد ازداد بسرعة عدد المرافق المتخصصة الموجودة في مختبر سانتا سوزانا الميداني. بعد إطلاق مفاعل SNAP 10A، الولايات المتحدة الأمريكية بنجاح عام 1965. الحكومة ألغت البرنامج الذي يترك عدداً من المرافق الحكومية في الموقع وفي عام 1966، أنشأت الولايات المتحدة مركز المعلومات عن المعادن السائلة (الذي أعيدت تسميته فيما بعد بمركز هندسة تكنولوجيا الطاقة). S. وزارة الطاقة كمركز للبحوث السائلة ذات الصلة بالمعادن. وقد أعادت اللجنة الاقتصادية لأوروبا استخدام العديد من المباني التي كانت تستخدم سابقا في برنامج SNAP.</p></section>
+<section class="part"><h2>مشاريع الطاقة النووية الأخرى</h2></section>
+<section class="part"><p>كما شاركت المنظمة في عدد من المشاريع التجارية. قامت المنظمة الدولية للذريات ببناء وتشغيل مختبر الهوت الدولي للذريات (الذي أعيدت تسميته لاحقا مختبر روكويل الدولي للهوت) في مختبر سانتا سوزانا الميداني. وقام هذا المرفق بتفكيك قضبان الوقود لدعم البحث والتطوير في الموقع لمفاعلات SNAP ولإزالة قضبان الوقود النووي من المفاعلات النووية التجارية خارج الموقع. كما طورت المنظمة الدولية للذرية عملية لتغويز الفحم باستخدام تكنولوجيا الملح المذاق.</p></section>
+<section class="part"><p>ومع مرور الوقت، انخفضت أنشطة البحث والتطوير النوويين باطراد. ونتيجة لهذا الانخفاض، اقترنت المنظمة الدولية للطاقة الذرية من الناحية التنظيمية بعمليات أخرى تابعة لمنظمة روكويل الدولية لتصبح مجموعة نظم الطاقة في عام 1978. وتوقفت المنظمة الدولية للطاقة الذرية كشعبة مستقلة للأعمال التجارية، غير أن أنشطتها التجارية المتبقية كانت تؤدي بوصفها الشعبة الدولية للطاقة الذرية لمجموعة نظم الطاقة، وهي مجموعة روكويل الدولية.</p></section>
+<section class="part"><p>أما العمليات التجارية الدولية المتبقية فقد أدمجت في شعبة روكويل الدولية في عام 1984 عندما انتهت أعمال مجموعة نظم الطاقة. وتوقفت برامج وعمليات البحوث النووية في عام 1989، وانتهت جميع البحوث غير النووية في عام 1998. باعت شركة روكويل الدولية شعبة روكيدين إلى شركة بوينغ في عام 1996. في عام 2005، باعت بوينج روكيتدين لشركة United Technology Corporation إلى شركة دمجها مع شعبة قائمة وأعادت تسميتها برات وتويت روكيتدين. واحتفظت بوينغ بملكية ممتلكات مختبر سانتا سوزانا الميداني، بما في ذلك المنطقة الرابعة، ومسؤولياتها عن التنظيف البيئي. وأصبحت شعبة هاملتون ساندستراند التابعة لشركة التكنولوجيات المتحدة تتلقى المعارف التقنية المتبقية من الأنشطة الدولية الذرية المتصلة بالطاقة النووية.</p></section>
+<section class="part"><h2>المرافق والعمليات</h2></section>
+<section class="part"><p>بدأت المنظمة الدولية للذريات بداياتها في داوني ثم انتقلت إلى عدة مواقع في الطرف الغربي من وادي سان فرناندو في كاليفورنيا في حديقة كانوغا. وبما أن جميع المرافق الدولية للطاقة الذرية تشمل إلى حد ما مواد مشعة، فإن الوثائق متاحة فيما يتعلق بالعمليات التاريخية في كل موقع.</p></section>
+<section class="part"><h2>مرفق المُدوي</h2></section>
+<section class="part"><p>وبدأ الفريق عملياته في مصنع الطيران لأمريكا الشمالية الواقع في ليكوود درايف في داوني، كاليفورنيا. وقد قاموا بأبحاث أساسية وشيدوا على الأقل مفاعلا واحدا متجانسا مائيا واحدا على الأقل يسمى &quot; مصدر نيوترونات زيتون الماء &quot;. وأغلق المفاعلات الأربعة العاملة بالواط ونُقل إلى مختبر سانتا سوزانا الميداني في كانون الأول/ديسمبر 1955. وفحصت المرافق المتصلة بالمفاعلات وتقرر أنها خالية من النشاط الإشعاعي المتبقي، وأعيد استخدامها كحيز مكتبي عام. ونُقل مرفق داوني إلى مدينة داوني، ثم هدمت المباني واستبدلت بمجموعة متنوعة من المباني التجارية.</p></section>
+<section class="part"><h2>مرفق فانوين</h2></section>
+<section class="part"><p>احتلت المنظمة الدولية للطاقة الذرية مبنى في زاوية شارع أوينزماوث وفانوين في كانوغا بارك، كاليفورنيا، بجوار مرفق روكيتدين كانوغا. وشملت الأعمال الرئيسية التي أُنجزت في مرفق فانوين تطوير الوقود لبرنامج SNAP، والكيمياء الإشعاعية. كما دعم الموقع تصميم وتطوير وتشغيل مفاعلين صغيرين متجانسين مائيا، ومفاعل 5 واط L-47 ومفاعل 10 واط L-77. وبحلول عام 1960، أُغلق كلا المفاعلين وأُزيلت المواد المشعة من الموقع. انتقلت المنظمة الدولية للذرية إلى مقرها الجديد في شارع ديسكوتو، وتتولى روكيتدين السيطرة على مبنى فانوين. وهُدم مبنى فانوين في عام 2007.</p></section>
+<section class="part"><h2>مرفق دو سوتو</h2></section>
+<section class="part"><p>في عام 1959، أنشأت المنظمة الدولية للذرّيات مقارها في مجمع من المباني الواقعة على طول جادة دي سوتو في كانوغا بارك، كاليفورنيا. واستضاف مرفق دي سوتو تشغيل مفاعل متجانس مائي من 10 واط من L-77، وصنع وقود المفاعلات النووية، ومرفق إشعاع غاما، ومختبر كيميائي إشعاعي. وقد أزيلت جميع العمليات المتعلقة بالمواد المشعة بحلول منتصف التسعينات. وتملك هذه الممتلكات الآن شركة Aerojet Rocketdin وتديرها.</p></section>
+<section class="part"><h2>مرفق الـدم</h2></section>
+<section class="part"><p>وقد استأجر الفضاء من شركة تومسون Ramo-Woldridge Inc، التي أعيدت تسميتها TRW في عام 1965، من أجل مشاريع البحوث النووية. يقع في شارع فالبروك وشارع روسكو في حديقة كانوغا (التي تقع اليوم غرب التلال).</p></section>
+<section class="part"><h2>مختبر ميداني (SSLSF)، مرفق المنطقة الرابعة</h2></section>
+<section class="part"><p>وفي الفترة من عام 1953 إلى عام 1989، أجريت ثلاثة أنواع رئيسية من العمليات في مقاطعة فينتورا سيمي هيلز في منطقة سانتا سوزانا الميدانية للمنطقة الرابعة من مختبر سانتا سوزانا الميداني: تطوير واختبار المفاعلات النووية، وعمليات الدعم النووي، والبحث والتطوير في مجال الطاقة غير النووية في مركز هندسة تكنولوجيا الطاقة.</p></section>
+<section class="part"><p>ومن المعروف أن عمليات البحث التي أجرتها منظمة الذرّة الدولية قد تسببت في درجة [حاجة إلى توضيح] من التلوث الكيميائي والإشعاعي للمنطقة الرابعة. الولايات المتحدة الأمريكية وقبلت وزارة الطاقة المسؤولية عن تنظيف كل من الآثار الكيميائية والإشعاعية داخل المنطقة الرابعة بموجب الأمر الإداري للموافقة لعام 2010. وتطلب اللجنة من الكيان التشغيلي المعين أن ينظف الملوثات الكيميائية والإشعاعية على السواء لتبلغ التركيزات الخلفية داخل التربة الكامنة في المنطقة الرابعة من المنطقة الممتدة 290 فداناً. وفي أيار/مايو 2009، بدأت وكالة حماية البيئة في الولايات المتحدة دراسة استقصائية قيمتها 41.5 مليون دولار لتحديد طبيعة ونطاق أي تلوث إشعاعي داخل المنطقة الرابعة.</p></section>
+<section class="part"><p>تم بناء مفاعل ثوريوم عالي الحرارة للثوريوم المتقدم لرابطة الطاقة الذرية الجنوبية الغربية في المبنى 100 في عام 1960. وقد استخدم هذا النظام لاختبار 20 تشكيلاً أساسياً مختلفاً من تشكيلات المفاعل باستخدام جهاز يدعم مجموعة من الجيومترات. تم إنهاء برنامج AETR في عام 1972.</p></section>
+<section class="part"><p>وقامت المنظمة الدولية للذريات بتصميم وبناء مجموعة من المفاعلات النووية ذات الطاقة المنخفضة (5 إلى 50000 واط حرارية) لأغراض البحث والتدريب وإنتاج النظائر. وهذا النوع المتجانس من مفاعلات الطاقة النووية المنخفضة من مفاعلات الماء المستخدمة لقوى منخفضة استخدم حلاً لسلفات كبريتات اليورانيوم الإثراءي الـ 93 في المائة، وهو مُحتفظ به في تشكيلات حرجة في سفينة كروية. وقد تم التحكم في النشاط باستخدام ترتيب لعواصف التحكم داخل أنابيب تخترق وعاء المفاعل. ولم يغلي الحل؛ بل إن النيوترون وتدفق جاما تسببا في تحلل الماء في الهيدروجين والأكسجين في شكل فقاعات صغيرة تعطي انطباعاً بالغلي. وتم شراء أحد نماذج المفاعلات، وهو طراز L-54، وتركيبه بواسطة عدد من [التأكيدات اللازمة] من الجامعات الأمريكية ومؤسسات البحوث الأجنبية، بما فيها اليابان. غيرت تسمية المعهد الياباني للبحوث الذرية إلى مفاعلها الياباني الأول للبحوث، وأصدرت حكومة اليابان طابع بريد تذكاري أشارت فيه إلى إنشاء أول مفاعل نووي لليابان في عام 1957. تم إيقاف تشغيل المفاعل في عام 1970، وهو الآن مُصَمَّم كعرض متحف مع موقع إلكتروني باللغة اليابانية</p></section>
+<section class="part"><p>كان اختبار مفاعل الصوديوم مفاعلا نوويا تجريبيا يعمل من 1957 إلى 1964. في 12 يوليو 1957، أنتج نظام توليد الكهرباء لديها أول كهرباء تولد من نظام الطاقة النووية لتوفير شبكة الطاقة التجارية في الولايات المتحدة من خلال تشغيل المنازل في مدينة موربارك المجاورة. وفي تموز/يوليه 1959، أعاق ملوثات عضوية منتجة غير مقصودة، من خلال ملوثات عضوية منتجة من المنتجات غير المقصودة، قنوات التبريد الداخلية الضيقة داخل مجمعات قضبان الوقود المفاعلات، مما أدى إلى ذوبان 13 عنصرا من عناصر الوقود المفاعلي البالغ عددها 43 عنصرا في حادث ما. وقام الموظفون الدوليون بتصحيح المفاعل الذي أعيد تشغيله في أيلول/سبتمبر 1960 وعمل مع حوادث طفيفة [يلزم توضيحها] حتى عام 1964.</p></section>
+<section class="part"><p>وكان الهدف من برنامج نظم الطاقة النووية المساعدة الذي اضطلعت به الولايات المتحدة في عام 1955 هو استحداث أجهزة كهربائية ذرية صغيرة خفيفة الوزن وموثوقة في الفضاء والأرض والبحر. كانت لجنة الطاقة الذرية - الوكالة الأوروبية للطاقة (المشرفة على وزارة الطاقة - المؤسسة التشغيلية)، وكالة المشتريات لوزارة الدفاع والإدارة الوطنية للملاحة الجوية والفضاء - متطلبات ناسا. وكانت اللجنة الاقتصادية لأفريقيا مسؤولة عن تطوير تكنولوجيات تسمح باستيفاء الشرط وتنفيذ المراحل الأولية من الاختبارات التشغيلية. ومن الفترة من عام 1955 إلى عام 1973 عندما أنهي البرنامج، أنفقت الولايات المتحدة حوالي 850 مليون دولار في السنة من ذلك الوقت لتطوير المفاعلات النووية SNAP.</p></section>
+<section class="part"><p>وكانت المنظمة الدولية للطاقة الذرية هي المتعاقد الرئيسي مع الجماعة الاقتصادية الأفريقية لتطوير مفاعلات SNAP. في أواخر الخمسينات وحتى أوائل الستينات، أنشأت المنظمة الدولية للذريات عددا من المرافق المملوكة للحكومة لدعم برنامج SNAP في مركز هندسة تكنولوجيا الطاقة في المنطقة الرابعة من مختبر سانتا سوزانا الميداني. وكانت هذه الوكالة هي المفاعل النووي الوحيد الذي أطلقته الولايات المتحدة واجرّبت عملية التحليق التي قامت بها. أصدرت مدينة لوس انجلوس إعلاناً للاعتراف بالإنجاز وتشمل المرافق مرافق الاختبار تحت الأرض لاختبار المفاعلات النووية المُدمجة في نظام SNAP، ومباني التجارب غير النووية والدعم، والمكاتب الإدارية. قامت المنظمة الدولية للذرّة بتطوير واختبار خمسة مفاعلات مختلفة من مفاعلات SLAP في إطار نظام برنامج الطاقة النووية المساعدة.</p></section>
+<section class="part"><p>وفي مختبر سانتا سوزانا الميداني، صمم نحو 20 مرفقا وشيدت في المنطقة الرابعة لإدارة المواد المشعة دعما لبرامج المفاعلات النووية. وشملت هذه العمليات تصنيع الوقود وتخزينه وإعادة معالجته، والقياس الإشعاعي والمعايرة، وإدارة النفايات المشعة وإعدادها للتخلص منها. وحتى كانون الثاني/يناير 2010، لم يبق قيد التشغيل سوى مرفق مناولة المواد المشعة لدعم جهود التنظيف التي يبذلها الكيان التشغيلي المعين.</p></section>
+<section class="part"><p>ويتخصص مركز هندسة تكنولوجيا الطاقة في إجراء التجارب غير النووية على المكونات التي صممت أساسا لنقل الحرارة من مفاعل نووي يستخدم معادن سائلة بدلا من الماء أو الغاز. قامت شركة Atomics International بتشغيل ETEC كقسم منفصل في SSFL بموجب عقد مع الولايات المتحدة. وزارة الطاقة. وقد عمل هذا المركز من عام 1966 إلى عام 1998.</p></section>
+<section class="part"><h2>التملك والترخيص</h2></section>
+<section class="part"><p>وقال إن منظمة Atomics International هي شعبة تابعة لشركة خاصة تعمل في مشروع تجاري لبيع المنتجات والخدمات إلى شركات أخرى وجامعات وحكومات أجنبية. كما أجرت المنظمة الدولية للطاقة الذرية بحوثاً وتطويراً لحكومة الولايات المتحدة. يعمل كلاهما كمقاول للولايات المتحدة وتحتفظ شركة Aomods International، بوصفها حكومة وبوصفها شركة تجارية، بأذون تسمح باستخدام المواد المشعة في أي من الحالتين. وتشرف تلك الوكالة الحكومية على الأنشطة التي تستخدم المواد المشعة التي تملكها وزارة الطاقة، ولا يلزم الحصول على ترخيص. وفيما يتعلق بمرافق مثل شركة ديسوتو، كانت شركة فانوين تعمل بموجب ترخيص للعمل تمنحه وترصده اللجنة التنظيمية النووية أو فرع الصحة الإشعاعية التابع لوزارة الخدمات الصحية في ولاية كاليفورنيا. وكان المجلس الوطني للمقاومة الوطنية قد أصدر ترخيصا لأربعة مبان في مقر القوات المسلحة الليبرية: مختبر روكويل الدولي للحرارة (4020)، ومبنى مفاعل L-85 (4093)، ومرفق تطوير المواد النووية (4055)، ومختبر التجارب الحرجة السريعة (4100). وكانت القيود المفروضة على تعرض الأفراد للإشعاعات أقل عموماً بالنسبة للعاملين في المرافق المرخص لها من قبل لجنة المصالحة الوطنية، مقارنة بالمواقع التي يشرف عليها الكيان التشغيلي المعين، وكثيراً ما يتناوب موظفو التشغيل بين المرافق.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="nuclear-labor-issues">Nuclear labor issues</a></div></div></div>
+
+<div class="rate" data-k="atomics-international" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=34.229,-118.714" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Atomics_International" target="_blank" rel="noopener">Wikipedia &mdash; Atomics International</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Atomics_International" target="_blank" rel="noopener">ويكيبيديا &mdash; Atomics International</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

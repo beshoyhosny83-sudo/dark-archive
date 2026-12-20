@@ -1,0 +1,281 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Black Mass" data-title-ar="Black Mass"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Black Mass &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/black-mass"><meta property="og:url" content="https://strange-history.pages.dev/black-mass"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Black Mass"><meta property="og:description" content="Although alleged to have existed for centuries in different forms by Christian sources, only its modern forms are attested, and are intentionally a sacrilegious and blasphemous parody of a Catholic Mass.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/5/50/Thumbnail_IMG_487dd1.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Occult" data-ar="السحر والتنجيم">Occult</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/5/50/Thumbnail_IMG_487dd1.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Occult" data-ar="السحر والتنجيم">Occult</div><h1 data-en="Black Mass" data-ar="Black Mass">Black Mass</h1>
+<p class="hook" data-en="A Black Mass is a ceremony celebrated by various Satanic groups." data-ar="">A Black Mass is a ceremony celebrated by various Satanic groups.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>12 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,757 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>A Black Mass is a ceremony celebrated by various Satanic groups. Although alleged to have existed for centuries in different forms by Christian sources, only its modern forms are attested, and are intentionally a sacrilegious and blasphemous parody of a Catholic Mass.</p></section>
+<section class="part"><p>In the 19th century the Black Mass became popularized in French literature, in books such as Satanism and Witchcraft, by Jules Michelet, and Là-bas, by Joris-Karl Huysmans.</p></section>
+<section class="part"><p>Modern revivals began with H.T.F. Rhodes&#x27; book The Satanic Mass published in London in 1954, and there is now a range of modern versions of the Black Mass performed by various groups.</p></section>
+<section class="part"><h2>Early Catholicism</h2></section>
+<section class="part"><p>The Catholic Church regards the Mass as its most important ritual, going back to apostolic times. In general, its various liturgies followed the outline of Liturgy of the Word, Offertory, Liturgy of the Eucharist and Benediction, which developed into what is known as the Mass. However, as early Christianity became more established and its influence began to spread, the early Church Fathers began to describe a few heretical groups practicing their own versions of Masses. Some of these rituals were of a sexual nature. The fourth-century AD heresiologist Epiphanius of Salamis, for instance, claims that a libertine Gnostic sect known as the Borborites engaged in a version of the Eucharist in which they would smear their hands with menstrual blood and semen and consume them as the blood and body of Christ respectively. He also alleges that, whenever one of the women in their church was experiencing her period, they would take her menstrual blood and everyone in the church would eat it as part of a sacred ritual. Saint Augustine, also writing in the fourth century, describes a group referred to as &quot;Catharistas&quot; (&quot;purifiers&quot;), who added the mixture of male and female sexual fluids to flour to create a &quot;Sacrament&quot; which they ate, in the belief that they were purifying the substance through eating it.</p></section>
+<section class="part"><h2>Medieval Roman Catholic parodies and additions to the Mass</h2></section>
+<section class="part"><p>Within the Church, the rite of the Mass was not completely fixed, and there were places at the end of the Offertory for the Secret prayers, when the priest could insert private prayers for various personal needs. These practices became especially prevalent in France (see Pre-Tridentine Mass). As these types of personal prayers within the Mass spread, the institution of the Low Mass became quite common, where priests would hire their services out to perform various Masses for the needs of their clients (Votive Masses)—such as blessing crops or cattle, achieving success in some enterprise, obtaining love, or even cursing enemies (one way this latter was done was by inserting the enemy&#x27;s name in a Mass for the dead, accompanied by burying an image of the enemy). Although these practices were condemned by Church authorities as superstitious and sacrilegious abuses, they still occurred secretively. In the 12th and 13th centuries there was a great surplus of clerics and monks who might be inclined to perform these Masses, as younger sons were often sent off to religious universities, and after their studies, needed to find a livelihood. Also within the Church, the ritual of the Mass was sometimes reworked to create light-hearted parodies of it for certain festivities. Some of these became quasi-tolerated practices at times—though never accepted by official Church authorities—such as a festive parody of the Mass called &quot;The Feast of Asses&quot;, in which Balaam&#x27;s ass (from the Old Testament) would begin talking and saying parts of the Mass. A similar parody was the Feast of Fools. Though often condemned, practitioners of such activities, called &quot;Goliards&quot;, continued despite the Church&#x27;s disapproval.</p></section>
+<section class="part"><p>Another result of the surplus of (sometimes disillusioned) clerical students was the appearance of the Latin writings of the Goliards and wandering clerics (clerici vagantes). There began to appear more cynical and heretical parodies of the Mass, also written in ecclesiastical Latin, known as &quot;drinkers&#x27; Masses&quot; and &quot;gamblers&#x27; Masses,&quot; which lamented the situation of drunk, gambling monks, and instead of calling to &quot;Deus&quot; (God), called to &quot;Bacchus&quot; (the Roman god of wine) and &quot;Decius&quot; (the god of dice, which were used in gambling). Some of the earliest of these Latin parody works are found in the medieval Latin collection of poetry, Carmina Burana, written around 1230. At the time these wandering clerics were spreading their Latin writings and parodies of the Mass, the Cathars, who also spread their teachings through wandering clerics, were also active. Due to the proximity in time and location of the Goliards, the Cathars, and the witches, all of whom were seen as threatening the authority of the Catholic Church and its head, the Papacy in Rome, some historians have postulated that these wandering clerics may have at times offered their services for performing heretical, or &quot;black&quot; Masses on various occasions.</p></section>
+<section class="part"><p>A further source of late Medieval and Early Modern involvement with parodies and alterations of the Mass were the writings of the European witch-hunt, which saw witches as being agents of the Devil, who were described as inverting the Christian Mass and employing the stolen Host for diabolical ends. Witch-hunter&#x27;s manuals such as the Malleus Maleficarum (1487) and the Compendium Maleficarum (1608) allude to these supposed practices. The first complete depiction of a blasphemy of the Mass in connection with the Witches&#x27; Sabbath, was given in Florimond de Raemond&#x27;s 1597 French work, The Antichrist (written as a Catholic response to the Protestant claim that the Pope was the Antichrist). He uses the following description of a witches&#x27; meeting as a sign that Satanic practices are prevalent in the world, and a sign that the Antichrist&#x27;s power is on the rise:</p></section>
+<section class="part"><p>An Italian man took her [Jeanne Bosdeau] to a field on Saint John&#x27;s Eve. The man made a large ring with a rod of holly, muttering a few words which he read from a black book. Thereupon appeared a large, horned goat, all black, accompanied by two women, as well as a man dressed as a priest. The goat asked the Italian who this girl was, and having replied that he had brought her to be his, the goat made him make the sign of the cross with his left hand [the sign of the cross was always to be made with the right hand only in the Catholic Church, so this was seen as an inversion of its meaning]. Then he commanded all of them to come and greet him, which they did, kissing his rear. The goat had a lighted black candle between his two horns, from which the others lit their own candles. The goat took the woman aside, laid her in the woods, and carnally knew her, to which she took an extreme displeasure, suffered much pain, and felt his seed as cold as ice. Every Wednesday and Friday of each month the general meeting was held, where she went numerous times, with more than sixty other persons, all of whom carried a black candle, lighted from the candle that the goat had between his horns. After that they all began to dance in circles, their backs turned to one another. The person who was performing the service was clothed in a black robe without a cross. He raised a round slice of turnip, dyed black, instead of the Host, and cried at the Elevation: Master, help us. Water was put in the chalice instead of wine, and to make &#x27;holy water&#x27;, the goat urinated into a hole on the ground, and the person who was performing the service asperged the attendants with a black asperges (sprinkling of water). In this group they performed the practices of witchcraft, and every one gave a story of what they had done. They were to poison, to bewitch, to bind, to cure illnesses with charms, to make waste the fruits of the earth, and other such maladies.</p></section>
+<section class="part"><p>The most sophisticated and detailed descriptions of the Black Mass to have been produced in early modern Europe are found in the Basque witch-hunts of 1609–1614. It has recently been argued by academics including Emma Wilby that the emphasis on the Black Mass in these trials evolved out of a particularly creative interaction between interrogators keen to find evidence of the rite and a Basque peasantry who were deeply committed to a wide range of unorthodox religious practices such as &quot;cursing&quot; Masses, liturgical misrule and the widespread misuse of Catholic ritual elements in forbidden magical conjurations. An impressive account of the rite was given by suspects from the Spanish-Basque village of Zugarramurdi, who claimed that:</p></section>
+<section class="part"><p>… and on such nights the Devil says mass, to which end his servants set up an altar with black and ugly altar cloths under a dossal of old, black and torn cloth and an altarpiece with images and figures of the Devil, and before mass begins they have a missal ready and all the other things needed for saying it, and the Devil hears the confessions of all the witches, who admit as sins the times they have been to church, the masses they have heard, the good deeds they have done and the evil deeds they have failed to do, and once they have confessed to the Devil he dresses in certain long, black and ugly vestments and he begins his mass, his servants singing it in hoarse, low and out-of-tune voices, and in a certain part of it he preaches a sermon to them in which he tells them not to be vainglorious in searching for a god other than the one they have, for he is a good god, and that though in this life they must endure hardship, work and poverty, in the next they will enjoy much rest [.] and then they go down on their knees in the presence of the Devil and kiss him on his left hand and chest and shameful parts and under the tail, and once they have all made this offering and veneration the Devil continues his mass and lifts up a round thing of the size of a Host which is black like the sole of a shoe, on which an image of the Devil is painted, and as he lifts it he says “this is my body,” and while they are all on their knees beating themselves on their chests, in veneration they say “aquerragoite, aquerraveite” which means “he-goat up, he-goat down,” and in the same way he lifts up a sort of chalice, seemingly of black wood, and once the mass has ended he gives them communion while they are on their knees around him and giving each of them a sort of black shape on which there is an image of the Devil, which is very sharp to swallow, and he gives them a draught of a very bitter drink which noticeably chills their hearts.</p></section>
+<section class="part"><h2>Early modern France</h2></section>
+<section class="part"><p>Between the 16th and the 19th centuries, many examples of interest in the Black Mass come from France.</p></section>
+<section class="part"><h2>Late 19th century and early 20th century scholarly interest in the Black Mass</h2></section>
+<section class="part"><p>Scholarly studies on the Black Mass relied almost completely on French and Latin sources (which also came from France):</p></section>
+<section class="part"><h2>20th century</h2></section>
+<section class="part"><p>The usual assumption is that the Satanic ceremony or service is always called a Black Mass. A Black Mass is not the magical ceremony practiced by Satanists. The Satanist would only employ the use of a Black Mass as a form of psychodrama. Furthermore, a Black Mass does not necessarily imply that the performers of such are Satanists. A Black Mass is essentially a parody on the religious service of the Roman Catholic Church, but can be loosely applied to a satire on any religious ceremony.</p></section>
+<section class="part"><h2>Modern Black Mass</h2></section>
+<section class="part"><p>In spite of the huge amount of French literature discussing the Black Mass (Messe Noire) at the end of the 19th century and early 20th century, no set of written instructions for performing one, from any purported group of Satanists, turned up in writing until the 1960s, and appeared not in France, but in the United States. As can be seen from these first Black Masses and Satanic Masses appearing in the U.S., the creators drew heavily from occult novelists such as Dennis Wheatley and Joris-Karl Huysmans, and from non-fiction occult writers popular in the 1960s, such as Grillot de Givry, author of the popular illustrated book Witchcraft, Magic and Alchemy, and H. T. F. Rhodes, who provided a title for the satanic ritual in his 1954 book The Satanic Mass. Herbert Sloane, the founder of an early Satanist group, the Ophite Cultus Satanas, speaks of Satanists performing the ritual of the &quot;Satanic Mass&quot; in a letter he wrote in 1968 (see the article on his group), and in 1968 and 1969 also appeared the first two recordings of Satanic rituals, both entitled the &quot;Satanic Mass&quot;:</p></section>
+<section class="part"><p>Soon after Coven produced their Satanic Mass recording, the Church of Satan began publishing their own versions of traditional Black Masses, two of which are available to the public. The first, created for the Church of Satan by Wayne West in 1970, was entitled &quot;Missa Solemnis&quot; (named after the Missa Solemnis version of the Latin Mass; originally published only in pamphlet form, later published in Michael Aquino&#x27;s history of The Church of Satan), and the second, created by an unknown author, was entitled &quot;Le Messe Noir&quot; (published in Anton LaVey&#x27;s 1972 book The Satanic Rituals).</p></section>
+<section class="part"><p>The Church of Satan&#x27;s and Coven&#x27;s Satanic Masses both contain the Latin phrase &quot;In nomine Dei nostri Satanas Luciferi Excelsi&quot; (In the name of our God, Satan Lucifer of the Most High), as well as the phrases &quot;Rege Satanas&quot; and &quot;Ave Satanas&quot; (these three Latin phrases also appear in the 1969 Satanic Bible). The early Black Masses modify other Latin parts of the Roman Catholic Missal to make them into Satanic versions. The Church of Satan&#x27;s two Black Masses also use the French text of the Black Mass in Huysmans&#x27; Là-Bas to a great extent. (West only uses the English translation, LaVey publishes also the original French). Thus, the Black Mass found in The Satanic Rituals is a combination of English, French, and Latin. Further, in keeping with the traditional description of the Black Mass, all three also require a consecrated Host taken from a Catholic church, as a central part of the ceremony.</p></section>
+<section class="part"><p>A writer using the pseudonym &quot;Aubrey Melech&quot; published, in 1986, a Black Mass entirely in Latin, entitled &quot;Missa Niger&quot;. (This Black Mass is available on the Internet). Aubrey Melech&#x27;s Black Mass contains almost exactly the same original Latin phrases as the Black Mass published by LaVey in The Satanic Rituals. The difference is that the amount of Latin has now more than doubled, so that the entire Black Mass is in Latin. Unlike Coven and Wayne West, LaVey and Melech do not give the source for the Latin material in their Black Mass, merely implying that they received it from someone else, without saying who. It is clear that the Latin sections of the two Black Masses that LaVey and Melech published are based on the same original Latin text, and also, that it is a unique text not connected with the other early Black Masses.</p></section>
+<section class="part"><h2>The language of the Black Mass</h2></section>
+<section class="part"><p>The French sections that LaVey published were quotations from Huysmans&#x27;s Là-bas. The Latin of Melech and LaVey is based on the Roman Catholic Latin Missal, reworded so as to give it a Satanic meaning (e.g. the Roman Mass starts &quot;In nomine Patris, et Filii, et Spiritus Sancti, introibo ad altare Dei&quot;, while LaVey&#x27;s version, printed in the Satanic Rituals, starts &quot;In nomine magni dei nostri Satanas, introibo ad altare Domini Inferi&quot;). There are a small amount of copyist errors, and a number of grammatical errors (mainly due to the author not adjusting the grammar after modifying the Latin phrases). For example, &quot;dignum&quot; from the Mass, is once incorrectly spelled &quot;clignum&quot;, in the printed Satanic Rituals. Another example, also appearing once, is &quot;laefificat&quot; instead of &quot;laetificat&quot;. One of the more obvious grammatical errors is &quot;ego vos benedictio&quot;, &quot;I bless you&quot;, which should have been &quot;ego vos benedico&quot;. Another grammatical peculiarity is that, throughout his version of the Mass, LaVey does not decline the name Satanas, as is typically done in Latin if the endings are used, but uses only the one form of the word regardless of the case. Melech uses Satanus. &quot;Satanas&quot; as a name for Satan appears in some examples of Latin texts popularly associated with satanism and witchcraft, such as the medieval pact with the Devil purportedly written by Urbain Grandier. Both Black Masses end with the Latin expression &quot;Ave, Satanas!&quot;—Meaning either &quot;Welcome, Satan!&quot;, or &quot;Hail Satan!&quot; (expressing the opposite sentiments of the similar statement made by Jesus to Satan in the Latin Vulgate Bible (Latin Vulgate, Matthew 4:10), &quot;Vade, Satanas!&quot;—&quot;Go away, Satan!&quot;).</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>القداس الأسود هو احتفال تحتفل به مجموعات شيطانية مختلفة. على الرغم من ادعاء وجودها لعدة قرون بأشكال مختلفة من قبل المصادر المسيحية، إلا أن أشكالها الحديثة فقط هي الموثقة، وهي محاكاة ساخرة تدنيس وتجديف للقداس الكاثوليكي.</p></section>
+<section class="part"><p>في القرن التاسع عشر، أصبح القداس الأسود شائعًا في الأدب الفرنسي، في كتب مثل عبادة الشيطان والسحر، بقلم جول ميشليه، ولاباس، بقلم جوريس كارل هويسمانز.</p></section>
+<section class="part"><p>بدأت النهضة الحديثة مع H.T.F. كتاب رودس القداس الشيطاني نُشر في لندن عام 1954، ويوجد الآن مجموعة من الإصدارات الحديثة للقداس الأسود تؤديها مجموعات مختلفة.</p></section>
+<section class="part"><h2>الكاثوليكية المبكرة</h2></section>
+<section class="part"><p>وتعتبر الكنيسة الكاثوليكية القداس أهم طقوسها، إذ يعود تاريخها إلى العصر الرسولي. بشكل عام، اتبعت طقوسها المختلفة الخطوط العريضة ليتورجيا الكلمة، والتقدمة، وقداس القربان المقدس، والبركة، والتي تطورت إلى ما يعرف بالقداس. ومع ذلك، عندما أصبحت المسيحية المبكرة أكثر رسوخًا وبدأ تأثيرها في الانتشار، بدأ آباء الكنيسة الأوائل في وصف بعض المجموعات الهرطقة التي تمارس نسختها الخاصة من القداسات. وكانت بعض هذه الطقوس ذات طبيعة جنسية. على سبيل المثال، يدعي عالم الهرطقة أبيفانيوس السلامي، الذي عاش في القرن الرابع الميلادي، أن طائفة غنوصية متحررة تعرف باسم البوبوريين انخرطت في نسخة من القربان المقدس حيث كانوا يلطخون أيديهم بدم الحيض والمني ويستهلكونهما كدم وجسد المسيح على التوالي. ويزعم أيضًا أنه كلما كانت إحدى النساء في كنيستهم تعاني من الدورة الشهرية، كانوا يأخذون دم الحيض ويأكله كل من في الكنيسة كجزء من طقوس مقدسة. يصف القديس أوغسطينوس، الذي كتب أيضًا في القرن الرابع، مجموعة يشار إليها باسم "الكاثاريستاس" ("المطهرون")، الذين أضافوا خليط السوائل الجنسية الذكرية والأنثوية إلى الدقيق لإنشاء "سر" يأكلونه، معتقدين أنهم كانوا يطهرون المادة من خلال تناولها.</p></section>
+<section class="part"><h2>المحاكاة الساخرة للروم الكاثوليك في العصور الوسطى وإضافات إلى القداس</h2></section>
+<section class="part"><p>داخل الكنيسة، لم يكن طقس القداس ثابتًا تمامًا، وكانت هناك أماكن في نهاية التقدمة للصلوات السرية، حيث يمكن للكاهن إدخال صلوات خاصة لمختلف الاحتياجات الشخصية. أصبحت هذه الممارسات سائدة بشكل خاص في فرنسا (انظر قداس ما قبل ترايدنتين). مع انتشار هذه الأنواع من الصلوات الشخصية داخل القداس، أصبحت مؤسسة القداس المنخفض شائعة جدًا، حيث يقوم الكهنة بتأجير خدماتهم لأداء قداسات مختلفة لتلبية احتياجات عملائهم (القداس النذري) - مثل مباركة المحاصيل أو الماشية، أو تحقيق النجاح في بعض المشاريع، أو الحصول على الحب، أو حتى لعنة الأعداء (إحدى الطرق التي تم بها القيام بهذا الأخير كانت عن طريق إدخال اسم العدو في قداس للموتى، مصحوبًا بدفن صورة للعدو). على الرغم من إدانة سلطات الكنيسة لهذه الممارسات باعتبارها انتهاكات خرافية ومدنسة، إلا أنها لا تزال تحدث سرًا. في القرنين الثاني عشر والثالث عشر، كان هناك فائض كبير من رجال الدين والرهبان الذين قد يميلون إلى أداء هذه القداسات، حيث كان الأبناء الأصغر سنًا يُرسلون في كثير من الأحيان إلى الجامعات الدينية، وبعد دراستهم، كانوا بحاجة إلى العثور على مصدر رزق. داخل الكنيسة أيضًا، تمت إعادة صياغة طقوس القداس في بعض الأحيان لإنشاء محاكاة ساخرة لها في بعض الاحتفالات. أصبحت بعض هذه الممارسات شبه مقبولة في بعض الأحيان - على الرغم من عدم قبولها أبدًا من قبل سلطات الكنيسة الرسمية - مثل محاكاة ساخرة احتفالية للقداس تسمى "عيد الحمير"، حيث يبدأ حمار بلعام (من العهد القديم) في التحدث وقول أجزاء من القداس. وكانت محاكاة ساخرة مماثلة هي عيد الحمقى. على الرغم من إدانة ممارسين مثل هذه الأنشطة في كثير من الأحيان، إلا أن ممارسيها، الذين يطلق عليهم "جولياردز"، استمروا على الرغم من رفض الكنيسة.</p></section>
+<section class="part"><p>نتيجة أخرى لفائض الطلاب الدينيين (المصابين بخيبة أمل في بعض الأحيان) كانت ظهور الكتابات اللاتينية لـ Goliards ورجال الدين المتجولين (clerici vagantes). بدأت تظهر المزيد من المحاكاة الساخرة للقداس، المكتوبة أيضًا باللغة اللاتينية الكنسية، والمعروفة باسم "قداس الشاربين" و"قداس المقامرين"، والتي تنعي حالة الرهبان المخمورين والمقامرين، وبدلاً من الدعوة إلى "ديوس" (الله)، تمت دعوتها إلى "باخوس" (إله النبيذ الروماني) و"ديسيوس" (إله النرد الذي كان يستخدم في القمار). تم العثور على بعض من أقدم أعمال المحاكاة الساخرة اللاتينية هذه في مجموعة الشعر اللاتينية في العصور الوسطى، كارمينا بورانا، المكتوبة حوالي عام 1230. في الوقت الذي كان فيه رجال الدين المتجولون ينشرون كتاباتهم اللاتينية ومحاكاة القداس، كان الكاثار، الذين نشروا تعاليمهم أيضًا من خلال رجال الدين المتجولين، نشطين أيضًا. نظرًا لقرب الوقت والمكان من الغولياردز والكاثار والسحرة، الذين كان يُنظر إليهم جميعًا على أنهم يهددون سلطة الكنيسة الكاثوليكية ورئيسها، البابوية في روما، فقد افترض بعض المؤرخين أن هؤلاء رجال الدين المتجولين ربما عرضوا في بعض الأحيان خدماتهم لأداء قداسات هرطقة أو "سوداء" في مناسبات مختلفة.</p></section>
+<section class="part"><p>مصدر آخر للمشاركة في أواخر العصور الوسطى وأوائل العصر الحديث في المحاكاة الساخرة وتعديلات القداس كانت كتابات مطاردة الساحرات الأوروبية، التي اعتبرت السحرة عملاء للشيطان، الذين وُصفوا بأنهم يقلبون القداس المسيحي ويستخدمون المضيف المسروق لتحقيق أهداف شيطانية. تشير كتيبات صائدي السحرة مثل Malleus Maleficarum (1487) وخلاصة Maleficarum (1608) إلى هذه الممارسات المفترضة. أول تصوير كامل للتجديف على القداس فيما يتعلق بسبت الساحرات، تم تقديمه في العمل الفرنسي لفلوريموند دي رايموند عام 1597، المسيح الدجال (الذي كتب كرد كاثوليكي على الادعاء البروتستانتي بأن البابا هو المسيح الدجال). ويستخدم الوصف التالي لاجتماع السحرة كعلامة على أن الممارسات الشيطانية منتشرة في العالم، وعلامة على أن قوة المسيح الدجال آخذة في الارتفاع:</p></section>
+<section class="part"><p>أخذها رجل إيطالي [جين بوسدو] إلى حقل عشية القديس يوحنا. صنع الرجل خاتمًا كبيرًا بقضيب من نبات القدس، ويتمتم ببعض الكلمات التي قرأها من كتاب أسود. وعندها ظهر عنزة كبيرة ذات قرون، سوداء اللون بالكامل، برفقة امرأتين، ورجل يرتدي زي كاهن. سألت الماعز الإيطالي من هي هذه الفتاة، وأجاب بأنه أحضرها لتكون له، وجعلته الماعز يرسم إشارة الصليب بيده اليسرى [كانت علامة الصليب تُرسم دائمًا باليد اليمنى فقط في الكنيسة الكاثوليكية، لذلك كان يُنظر إلى هذا على أنه انعكاس لمعناها]. ثم أمر الجميع أن يأتوا ويسلموا عليه ففعلوا وقبلوا مؤخرته. وكان للعنزة شمعة سوداء مضاءة بين قرنيه، أضاء منها الآخرون شموعهم. أخذت الماعز المرأة جانبًا، ووضعتها في الغابة، وتعرفت عليها جسديًا، الأمر الذي أثار استياءها الشديد، وعانت من الكثير من الألم، وشعرت بنسلته باردة مثل الجليد. كل أربعاء وجمعة من كل شهر كان يُعقد الاجتماع العام، حيث ذهبت عدة مرات، مع أكثر من ستين شخصًا آخر، كل منهم يحمل شمعة سوداء، مضاءة من الشمعة التي كانت تحملها العنزة بين قرنيه. بعد ذلك بدأوا جميعًا بالرقص في دوائر، وأدار ظهورهم لبعضهم البعض. وكان الشخص الذي يؤدي الخدمة يلبس ثوبًا أسود بدون صليب. رفع شريحة مستديرة من اللفت، مصبوغة باللون الأسود، بدلاً من القربان، وصرخ في الارتفاع: يا معلم، ساعدنا. تم وضع الماء في الكأس بدلاً من النبيذ، ولصنع "الماء المقدس"، يتبول الماعز في حفرة على الأرض، ويقوم الشخص الذي كان يؤدي الخدمة برش الحاضرين برش أسود (رش الماء). وقاموا في هذه المجموعة بأعمال السحر، وكل واحد منهم روى قصة ما فعلوه. وكان عليهم أن يسموا، ويسحروا، ويربطوا، ويداووا الأمراض بالسحر، ويفسدوا ثمار الأرض، ونحو ذلك من الأمراض.</p></section>
+<section class="part"><p>تم العثور على الأوصاف الأكثر تعقيدًا وتفصيلاً للقداس الأسود التي تم إنتاجها في أوائل أوروبا الحديثة في مطاردة الساحرات الباسكية في الفترة من 1609 إلى 1614. وقد جادل مؤخرًا أكاديميون، بما في ذلك إيما ويلبي، بأن التركيز على القداس الأسود في هذه المحاكمات تطور من التفاعل الإبداعي بشكل خاص بين المحققين الحريصين على العثور على أدلة على الطقوس والفلاحين الباسكيين الذين كانوا ملتزمين بشدة بمجموعة واسعة من الممارسات الدينية غير التقليدية مثل جماهير "اللعنة"، وسوء الحكم الليتورجي، وإساءة استخدام عناصر الطقوس الكاثوليكية على نطاق واسع في التعاويذ السحرية المحظورة. تم تقديم وصف مثير للإعجاب للطقوس من قبل المشتبه بهم من قرية زوغاراموردي الإسبانية الباسكية، الذين زعموا أن:</p></section>
+<section class="part"><p>... وفي مثل هذه الليالي يقول الشيطان القداس، ولهذه الغاية يقوم خدمه بإعداد مذبح بأقمشة مذبح سوداء وقبيحة تحت طبقة من القماش القديم والأسود والممزق ومذبح عليه صور وأشكال الشيطان، وقبل بدء القداس يكون لديهم كتاب قداس جاهز وكل الأشياء الأخرى اللازمة لقوله، ويسمع الشيطان اعترافات جميع السحرة، الذين يعترفون بخطايا الأوقات التي قضوها في الكنيسة، والقداديس التي سمعوها، والأعمال الصالحة التي قاموا بها. والأفعال الشريرة التي فشلوا في فعلها، وبمجرد اعترافهم للشيطان، يلبس ثيابًا معينة طويلة سوداء قبيحة ويبدأ قداسه، ويغنيها خدمه بأصوات أجش خافتة وغير متناغمة، وفي جزء معين منها يلقي عليهم خطبة يخبرهم فيها ألا يتكبروا في البحث عن إله غير الذي لديهم، لأنه إله صالح، وأنه على الرغم من أنهم في هذه الحياة يجب عليهم تحمل المشقة، والعمل والفقر، في اليوم التالي سوف يتمتعون براحة كبيرة [.] ثم ينزلون على ركبهم في حضور الشيطان ويقبلونه على يده اليسرى وصدره وأجزاءه المخزية وتحت الذيل، وبمجرد أن يقدموا جميعًا هذا التقدمة والتبجيل، يواصل الشيطان قداسه ويرفع شيئًا مستديرًا بحجم القربان، وهو أسود مثل نعل الحذاء، عليه صورة الشيطان، وعندما يرفعه يقول "هذا هو جسدي"، وبينما هم جميعًا على ذلك ركبهم يضربون أنفسهم على صدورهم، في تبجيل يقولون "aquerragoite، aquerraveite" التي تعني "عنزة لأعلى، عنزة لأسفل"، وبنفس الطريقة يرفع نوعًا من الكأس، على ما يبدو من الخشب الأسود، وبمجرد انتهاء القداس يمنحهم القربان وهم على ركبهم حوله ويعطي كل واحد منهم نوعًا من الشكل الأسود الذي توجد عليه صورة الشيطان، وهي حادة جدًا لابتلاعها، ويعطيهم مشروع مشروب مرير للغاية يبرد قلوبهم بشكل ملحوظ.</p></section>
+<section class="part"><h2>فرنسا الحديثة المبكرة</h2></section>
+<section class="part"><p>بين القرنين السادس عشر والتاسع عشر، جاءت العديد من الأمثلة على الاهتمام بالقداس الأسود من فرنسا.</p></section>
+<section class="part"><h2>الاهتمام العلمي في أواخر القرن التاسع عشر وأوائل القرن العشرين بالقداس الأسود</h2></section>
+<section class="part"><p>اعتمدت الدراسات العلمية حول القداس الأسود بشكل شبه كامل على المصادر الفرنسية واللاتينية (التي جاءت أيضًا من فرنسا):</p></section>
+<section class="part"><h2>القرن العشرين</h2></section>
+<section class="part"><p>الافتراض المعتاد هو أن الحفل أو الخدمة الشيطانية تسمى دائمًا القداس الأسود. القداس الأسود ليس الحفل السحري الذي يمارسه عبدة الشيطان. سوف يستخدم الشيطاني فقط استخدام القداس الأسود كشكل من أشكال الدراما النفسية. علاوة على ذلك، فإن القداس الأسود لا يعني بالضرورة أن مؤديه هم عبدة الشيطان. القداس الأسود هو في الأساس محاكاة ساخرة للخدمة الدينية للكنيسة الرومانية الكاثوليكية، ولكن يمكن تطبيقه بشكل فضفاض على هجاء أي احتفال ديني.</p></section>
+<section class="part"><h2>الكتلة السوداء الحديثة</h2></section>
+<section class="part"><p>على الرغم من الكم الهائل من الأدب الفرنسي الذي يناقش القداس الأسود (Messe Noire) في نهاية القرن التاسع عشر وأوائل القرن العشرين، لم تظهر أي مجموعة من التعليمات المكتوبة لأداء القداس الأسود، من أي مجموعة مزعومة من عبدة الشيطان، كتابيًا حتى الستينيات، ولم تظهر في فرنسا، بل في الولايات المتحدة. كما يتبين من ظهور هذه القداسات السوداء والقداسات الشيطانية الأولى في الولايات المتحدة، اعتمد المبدعون بشكل كبير على الروائيين السحريين مثل دينيس ويتلي وجوريس كارل هويسمانز، ومن كتاب السحر والتنجيم الواقعيين المشهورين في الستينيات، مثل جريلوت دي جيفري، مؤلف الكتاب المصور الشهير السحر والسحر والكيمياء، وإتش تي إف رودس، الذي قدم عنوان للطقوس الشيطانية في كتابه عام 1954 القداس الشيطاني. يتحدث هربرت سلون، مؤسس مجموعة شيطانية مبكرة، أوفيت عبادة الشيطان، عن عبدة الشيطان يؤدون طقوس "القداس الشيطاني" في رسالة كتبها عام 1968 (انظر المقال عن مجموعته)، وفي عامي 1968 و1969 ظهر أيضًا أول تسجيلين للطقوس الشيطانية، وكلاهما بعنوان "القداس الشيطاني":</p></section>
+<section class="part"><p>بعد فترة وجيزة من إنتاج كوفن تسجيل القداس الشيطاني، بدأت كنيسة الشيطان في نشر نسخها الخاصة من القداس الأسود التقليدي، اثنان منها متاحان للجمهور. الأول، أنشأه واين ويست لكنيسة الشيطان في عام 1970، وكان بعنوان "Missa Solemnis" (سمي على اسم نسخة Missa Solemnis من القداس اللاتيني؛ نُشر في الأصل في شكل كتيب فقط، ثم نُشر لاحقًا في تاريخ كنيسة الشيطان لمايكل أكينو)، والثاني، أنشأه مؤلف غير معروف، وكان بعنوان "Le Messe Noir" (نُشر في كتاب أنطون لافي عام 1972 الطقوس الشيطانية).</p></section>
+<section class="part"><p>تحتوي كل من كنيسة الشيطان والقداسات الشيطانية في كوفن على العبارة اللاتينية "In nomine Dei nostri satanas Luciferi Excelsi" (باسم إلهنا، الشيطان لوسيفر العلي)، بالإضافة إلى العبارات "Rege satanas" و"Ave satanas" (تظهر هذه العبارات اللاتينية الثلاث أيضًا في الكتاب المقدس الشيطاني لعام 1969). قامت الجماهير السوداء المبكرة بتعديل الأجزاء اللاتينية الأخرى من كتاب القداس الروماني الكاثوليكي لتحويلها إلى نسخ شيطانية. تستخدم القداسين الأسودين لكنيسة الشيطان أيضًا النص الفرنسي للقداس الأسود في Là-Bas لـ Huysmans إلى حد كبير. (يستخدم West الترجمة الإنجليزية فقط، وتنشر LaVey أيضًا النسخة الفرنسية الأصلية). وهكذا فإن القداس الأسود الموجود في كتاب الطقوس الشيطانية هو مزيج من اللغات الإنجليزية والفرنسية واللاتينية. علاوة على ذلك، وتماشيًا مع الوصف التقليدي للقداس الأسود، يتطلب الثلاثة أيضًا قربانًا مقدسًا مأخوذًا من الكنيسة الكاثوليكية، كجزء أساسي من الحفل.</p></section>
+<section class="part"><p>نشر كاتب يستخدم الاسم المستعار "أوبري ميليش" عام 1986 قداسًا أسود بالكامل باللغة اللاتينية بعنوان "ميسا النيجر". (هذا القداس الأسود متاح على الإنترنت). يحتوي كتاب "القداس الأسود" لأوبري ميليك على نفس العبارات اللاتينية الأصلية تقريبًا مثل "القداس الأسود" الذي نشره لافي في "الطقوس الشيطانية". الفرق هو أن كمية اللاتينية قد تضاعفت الآن، بحيث أن القداس الأسود بأكمله مكتوب باللاتينية. على عكس كوفن وواين ويست، لا يذكر لافي وميليتش مصدر المادة اللاتينية في قداسهم الأسود، بل يشيران فقط إلى أنهم حصلوا عليها من شخص آخر، دون ذكر من. من الواضح أن الأقسام اللاتينية من القداسين الأسودين اللذين نشرهما لافي وميليتش مبنية على نفس النص اللاتيني الأصلي، كما أنها نص فريد غير مرتبط بالقداسات السوداء المبكرة الأخرى.</p></section>
+<section class="part"><h2>لغة القداس الأسود</h2></section>
+<section class="part"><p>الأقسام الفرنسية التي نشرها LaVey كانت اقتباسات من Huysmans's Là-bas. تعتمد لغة Melech و LaVey اللاتينية على كتاب القداس اللاتيني الكاثوليكي الروماني، الذي تمت إعادة صياغته لإعطائه معنى شيطانيًا (على سبيل المثال، يبدأ القداس الروماني "In nomine Patris, et Filii, et Spiritus Sancti, introibo ad altare Dei"، بينما نسخة LaVey، المطبوعة في الطقوس الشيطانية، تبدأ "In nomine magni dei nostri satanas, introibo ad altare Domini" إنفيري"). هناك قدر بسيط من أخطاء الناسخ، وعدد من الأخطاء النحوية (يرجع ذلك أساسًا إلى عدم قيام المؤلف بتعديل القواعد النحوية بعد تعديل العبارات اللاتينية). على سبيل المثال، تمت كتابة كلمة "dignum" من القداس بشكل غير صحيح في "الطقوس الشيطانية" المطبوعة. مثال آخر، يظهر أيضًا مرة واحدة، هو "laefificat" بدلاً من "laetificat". أحد الأخطاء النحوية الأكثر وضوحًا هو "ego vos benedictio"، "أباركك"، والذي كان ينبغي أن يكون "ego vos benedico". خصوصية نحوية أخرى هي أنه خلال نسخته من القداس، لا يرفض LaVey اسم الشيطان، كما يحدث عادةً في اللاتينية إذا تم استخدام النهايات، ولكنه يستخدم فقط شكل واحد من الكلمة بغض النظر عن الحالة. ملك يستخدم الشيطان. يظهر "الشياطين" كاسم للشيطان في بعض أمثلة النصوص اللاتينية المرتبطة شعبيًا بالشيطانية والسحر، مثل ميثاق القرون الوسطى مع الشيطان الذي يُزعم أنه كتبه أوربان غراندييه. ينتهي كلا القداسين الأسودين بالتعبير اللاتيني "Ave، satanas!" - ويعني إما "مرحبًا أيها الشيطان!"، أو "السلام على الشيطان!" (التعبير عن المشاعر المعاكسة للبيان المماثل الذي أدلى به يسوع للشيطان في النسخة اللاتينية للكتاب المقدس (النسخة اللاتينية للانجيل، متى 4:10)، "فاد، الشيطان!" - "اذهب بعيدا، الشيطان!").</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="santa-muerte">Santa Muerte</a></div></div></div>
+
+<div class="rate" data-k="black-mass" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Black_Mass" target="_blank" rel="noopener">Wikipedia &mdash; Black Mass</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Black_Mass" target="_blank" rel="noopener">ويكيبيديا &mdash; Black Mass</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

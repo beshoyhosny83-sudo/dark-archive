@@ -1,0 +1,261 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Curse of Tippecanoe" data-title-ar="Curse of Tippecanoe"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Curse of Tippecanoe &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/curse-of-tippecanoe"><meta property="og:url" content="https://strange-history.pages.dev/curse-of-tippecanoe"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Curse of Tippecanoe"><meta property="og:description" content="According to the legend, Tenskwatawa, leader of Native American tribes defeated in 1811 at the Battle of Tippecanoe by a military expedition led by William Henry Harrison, had cursed the &quot;Great White Fathers&quot;.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/6/69/Albert_Gallatin_Hoit_-_William_Henry_Harrison_-_Google_Art_Project_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Curses" data-ar="اللعنة">Curses</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/6/69/Albert_Gallatin_Hoit_-_William_Henry_Harrison_-_Google_Art_Project_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Curses" data-ar="اللعنة">Curses</div><h1 data-en="Curse of Tippecanoe" data-ar="Curse of Tippecanoe">Curse of Tippecanoe</h1>
+<p class="hook" data-en="The Curse of Tippecanoe (also known as Tecumseh&#x27;s Curse, the 20-year Curse or the Zero Curse) is an urban legend about the deaths in office of presidents of the United States who were elected in years divisible by…" data-ar="">The Curse of Tippecanoe (also known as Tecumseh&#x27;s Curse, the 20-year Curse or the Zero Curse) is an urban legend about the deaths in office of presidents of the United States who were elected in years divisible by…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>4 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>933 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Curse of Tippecanoe (also known as Tecumseh&#x27;s Curse, the 20-year Curse or the Zero Curse) is an urban legend about the deaths in office of presidents of the United States who were elected in years divisible by 20. According to the legend, Tenskwatawa, leader of Native American tribes defeated in 1811 at the Battle of Tippecanoe by a military expedition led by William Henry Harrison, had cursed the &quot;Great White Fathers&quot;.</p></section>
+<section class="part"><p>Since 1840, eight presidents have died in office. Seven of them were elected in years divisible by 20: William Henry Harrison (1840), Abraham Lincoln (1860), James A. Garfield (1880), William McKinley (1900), Warren G. Harding (1920), Franklin D. Roosevelt (1940), and John F. Kennedy (1960). Three former presidents elected in applicable years did not die in office: Ronald Reagan in 1980, George W. Bush in 2000, and Joe Biden in 2020.</p></section>
+<section class="part"><h2>History</h2></section>
+<section class="part"><p>William Henry Harrison was elected president in 1840 and died in 1841, just a month after being sworn in. In Tecumseh&#x27;s War, Shawnee leader Tecumseh and his younger brother Tenskwatawa organized a confederation of Indian tribes to resist the westward expansion of the United States. In the 1811 Battle of Tippecanoe, Harrison defeated Tenskwatawa and his troops, acting as the governor of the Indiana Territory. Harrison thus earned the moniker &quot;Old Tippecanoe&quot;.</p></section>
+<section class="part"><p>In 1931 and 1948, the trivia book series Ripley&#x27;s Believe It or Not! noted the pattern and termed it the &quot;Curse of Tippecanoe&quot;. Strange as It Seems by John Hix ran a cartoon prior to the election of 1940 titled &quot;Curse over the White House!&quot; and claimed that &quot;In the last 100 years, Every U.S. President Elected at 20-Year Intervals Has Died In Office!&quot; In February 1960, journalist Ed Koterba noted that &quot;The next President of the United States will face an eerie curse that for more than a century has hung over every chief executive elected in a year ending with zero.&quot; Both of their hints at the elected president&#x27;s death came true, with Franklin D. Roosevelt&#x27;s death in 1945 and John F. Kennedy&#x27;s assassination in 1963.</p></section>
+<section class="part"><p>The first written account to refer to the source of the curse was an article by Lloyd Shearer in 1980 in Parade magazine. It is claimed[by whom?] that when Tecumseh was killed in a later battle, Tenskwatawa set a curse against Harrison.</p></section>
+<section class="part"><p>Running for re-election in 1980, President Jimmy Carter was asked about the curse at a campaign stop in Dayton, Ohio, on October 2 of that year while taking questions from the crowd. A high school student asked Carter if he was concerned about &quot;predictions that every 20 years or election years ending in zero, the President dies in office.&quot; Carter replied, &quot;I&#x27;ve seen those predictions. [.] I&#x27;m not afraid. If I knew it was going to happen, I would go ahead and be President and do the best I could till the last day I could.&quot; He failed to win a second term but later became the oldest former president at 100 years old, dying at that age on December 29, 2024.</p></section>
+<section class="part"><p>Since the assassination of John F. Kennedy in 1963, no president has died in office. Ronald Reagan was shot and wounded two months after his 1981 inauguration. Days after Reagan survived the shooting, columnist Jack Anderson wrote &quot;Reagan and the Eerie Zero Factor&quot; in The Daily Intelligencer and asserted that the 40th president either had disproved the superstition or had nine lives. As the oldest man to be elected president at that time, Reagan also survived surgery in 1985. First Lady Nancy Reagan was reported to have hired psychics and astrologers to try to protect her husband from the effects of the curse. Reagan left office in 1989 and ultimately died from natural causes in 2004. He was 93 years old and had survived his presidency by 15 years.</p></section>
+<section class="part"><p>Elected in 2000, George W. Bush also survived two terms in office. In 2005, a live grenade was thrown at him but failed to explode. Bush left office in 2009 and is currently living.</p></section>
+<section class="part"><p>Joe Biden, elected in 2020, served a single term. Biden&#x27;s presidency ended without incident, casting further doubt on the validity of the supposed curse. He left office in 2025 and is currently living.</p></section>
+<section class="part"><p>The only one of the eight presidents who died in office who was not elected in a year covered by the curse was Zachary Taylor, elected in 1848, but died in 1850, a year ending in zero. Like Reagan and Bush, many presidents outside the curse have faced assassination attempts or medical problems.</p></section>
+<section class="part"><h2>Commentary</h2></section>
+<section class="part"><p>Snopes rates the claim that a &quot;death curse threatens U.S. presidents elected in years evenly divisible by twenty&quot; a legend and undocumented folktale not supported by actual records of Tecumseh cursing the &quot;Great White Fathers&quot; after his defeat at Tippecanoe. Multiple sources have called the failure of the curse after 1960 a disproof of a curse as an explanation for the deaths in office.</p></section>
+<section class="part"><p>According to Timothy Redmond of the Skeptical Inquirer, the supposed curse demonstrates a number of logical fallacies, including confusing correlation with causation, cherry picking, and moving the goalposts. In layman&#x27;s terms, out of many unlikely eerie patterns, at least one of those hypothetical patterns is likely to come true.</p></section>
+<section class="part"><p>In 2009, Steve Friess of Slate sought to interview notable presidential historians and security experts such as Michael Beschloss, Doris Kearns Goodwin, and Richard A. Clarke on the alleged curse, but none of them returned his calls. Michael S. Sherry, an American history professor at Northwestern University, replied, &quot;I doubt I have anything profound to say about this particular factoid, odd though it is.&quot;</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>لعنة تيبيكانو (المعروفة أيضًا باسم لعنة تيكومسيه أو لعنة العشرين عامًا أو لعنة الصفر) هي أسطورة حضرية تتحدث عن وفاة رؤساء الولايات المتحدة أثناء مناصبهم والذين تم انتخابهم في سنوات قابلة للقسمة على 20. وفقًا للأسطورة، فإن تيسكواتاوا، زعيم القبائل الأمريكية الأصلية، الذي هزم في عام 1811 في معركة تيبيكانو على يد حملة عسكرية بقيادة ويليام هنري هاريسون، قد لعن "العظمى" الآباء البيض".</p></section>
+<section class="part"><p>منذ عام 1840، توفي ثمانية رؤساء في مناصبهم. تم انتخاب سبعة منهم في سنوات قابلة للقسمة على 20: ويليام هنري هاريسون (1840)، أبراهام لينكولن (1860)، جيمس أ. ثلاثة رؤساء سابقين تم انتخابهم في السنوات المعمول بها لم يمتوا وهم في مناصبهم: رونالد ريغان في عام 1980، وجورج دبليو بوش في عام 2000، وجو بايدن في عام 2020.</p></section>
+<section class="part"><h2>التاريخ</h2></section>
+<section class="part"><p>تم انتخاب ويليام هنري هاريسون رئيسًا في عام 1840 وتوفي في عام 1841، بعد شهر واحد فقط من أدائه اليمين الدستورية. في حرب تيكومسيه، نظم زعيم شاوني تيكومسيه وشقيقه الأصغر تنسكواتاوا اتحادًا للقبائل الهندية لمقاومة التوسع غربًا للولايات المتحدة. في معركة تيبيكانوي عام 1811، هزم هاريسون تينسكواتاوا وقواته، بصفته حاكم إقليم إنديانا. وهكذا حصل هاريسون على لقب "Old Tippecanoe".</p></section>
+<section class="part"><p>في عامي 1931 و1948، صدرت سلسلة كتب التوافه ريبلي صدق أو لا تصدق! لاحظ النمط وأطلق عليه اسم "لعنة تيبيكانوي". غريب كما يبدو بقلم جون هيكس نشر رسمًا كاريكاتوريًا قبل انتخابات عام 1940 بعنوان "لعنة على البيت الأبيض!" وادعى أنه "في المائة عام الماضية، توفي كل رئيس أمريكي منتخب على فترات 20 عامًا وهو في منصبه!" في فبراير/شباط 1960، أشار الصحفي إد كوتربا إلى أن "الرئيس القادم للولايات المتحدة سيواجه لعنة مخيفة ظلت تخيم على كل رئيس تنفيذي يُنتخب لأكثر من قرن من الزمان في عام ينتهي بالصفر". وقد تحققت تلميحاتهم حول وفاة الرئيس المنتخب، مع وفاة فرانكلين روزفلت في عام 1945، واغتيال جون كينيدي في عام 1963.</p></section>
+<section class="part"><p>أول رواية مكتوبة تشير إلى مصدر اللعنة كانت مقالة كتبها لويد شيرر عام 1980 في مجلة باريد. يُزعم [من قبل من؟] أنه عندما قُتل تيكومسيه في معركة لاحقة، وضع تنسكواتاوا لعنة على هاريسون.</p></section>
+<section class="part"><p>أثناء ترشحه لإعادة انتخابه عام 1980، سُئل الرئيس جيمي كارتر عن اللعنة في إحدى محطات الحملة الانتخابية في دايتون، أوهايو، في 2 أكتوبر من ذلك العام أثناء تلقي أسئلة من الجمهور. سأل أحد طلاب المدرسة الثانوية كارتر عما إذا كان يشعر بالقلق بشأن "التنبؤات التي تفيد بأن الرئيس يموت في منصبه كل 20 عامًا أو سنوات انتخابية تنتهي بالصفر". أجاب كارتر: "لقد رأيت تلك التوقعات. [.] أنا لست خائفًا. إذا علمت أن ذلك سيحدث، فسأمضي قدمًا وأصبح رئيسًا وأبذل قصارى جهدي حتى آخر يوم أستطيع ذلك". وفشل في الفوز بولاية ثانية لكنه أصبح فيما بعد أكبر رئيس سابق سنا بعمر 100 عام، وتوفي في هذا العمر في 29 ديسمبر 2024.</p></section>
+<section class="part"><p>منذ اغتيال جون كينيدي عام 1963، لم يمت أي رئيس وهو في منصبه. أصيب رونالد ريغان بالرصاص بعد شهرين من تنصيبه رئيسا عام 1981. بعد أيام من نجاة ريغان من إطلاق النار، كتب كاتب العمود جاك أندرسون "ريغان والعامل الصفري المخيف" في صحيفة ديلي إنتليجنسر وأكد أن الرئيس الأربعين إما دحض الخرافات أو كان لديه تسعة أرواح. وباعتباره أكبر رجل سنا ينتخب رئيسا في ذلك الوقت، فقد نجا ريغان أيضا من عملية جراحية في عام 1985. وأفادت التقارير أن السيدة الأولى نانسي ريغان استأجرت وسطاء ومنجمين لمحاولة حماية زوجها من آثار اللعنة. ترك ريغان منصبه في عام 1989، وتوفي في نهاية المطاف لأسباب طبيعية في عام 2004. وكان يبلغ من العمر 93 عامًا، وقد مضى على رئاسته 15 عامًا.</p></section>
+<section class="part"><p>وقد انتخب جورج دبليو بوش في عام 2000، واستمر في منصبه لفترتين. وفي عام 2005، ألقيت عليه قنبلة يدوية لكنها لم تنفجر. ترك بوش منصبه في عام 2009 ويعيش حاليا.</p></section>
+<section class="part"><p>وخدم جو بايدن، المنتخب عام 2020، لفترة ولاية واحدة. وانتهت رئاسة بايدن دون وقوع أي حادث، مما ألقى مزيدا من الشك على صحة اللعنة المفترضة. ترك منصبه عام 2025 ويعيش حاليًا.</p></section>
+<section class="part"><p>وكان الوحيد من بين الرؤساء الثمانية الذين ماتوا في مناصبهم ولم يُنتخب في عام غمرته اللعنة هو زاكاري تايلور، الذي انتخب عام 1848، لكنه توفي عام 1850، وهو عام انتهى بالصفر. ومثل ريغان وبوش، واجه العديد من الرؤساء خارج نطاق اللعنة محاولات اغتيال أو مشاكل طبية.</p></section>
+<section class="part"><h2>تعليق</h2></section>
+<section class="part"><p>يصنف سنوبس الادعاء بأن "لعنة الموت تهدد رؤساء الولايات المتحدة المنتخبين في سنوات قابلة للقسمة بالتساوي على عشرين" وهي أسطورة وحكاية شعبية غير موثقة لا تدعمها السجلات الفعلية لتيكومسيه وهو يلعن "الآباء البيض العظماء" بعد هزيمته في تيبيكانوي. وصفت مصادر متعددة فشل اللعنة بعد عام 1960 بأنه دحض للعنة كتفسير للوفيات في مناصبهم.</p></section>
+<section class="part"><p>وفقا لتيموثي ريدموند من المتشككين، فإن اللعنة المفترضة توضح عددا من المغالطات المنطقية، بما في ذلك الارتباط المربك مع السببية، واختيار الكرز، وتحريك قوائم المرمى. بعبارات عامة، من بين العديد من الأنماط الغريبة غير المتوقعة، من المرجح أن يصبح واحد على الأقل من تلك الأنماط الافتراضية حقيقة.</p></section>
+<section class="part"><p>في عام 2009، سعى ستيف فريس من مجلة Slate إلى إجراء مقابلات مع مؤرخين رئاسيين بارزين وخبراء أمنيين مثل مايكل بيشلوس، ودوريس كيرنز جودوين، وريتشارد أ. كلارك بشأن اللعنة المزعومة، لكن لم يرد أي منهم على مكالماته. أجاب مايكل إس شيري، أستاذ التاريخ الأمريكي في جامعة نورث وسترن، "أشك في أن لدي أي شيء عميق لأقوله عن هذه الحقيقة بالذات، على الرغم من غرابتها."</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="curse-of-strahd">Curse of Strahd</a></div></div></div>
+
+<div class="rate" data-k="curse-of-tippecanoe" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Curse_of_Tippecanoe" target="_blank" rel="noopener">Wikipedia &mdash; Curse of Tippecanoe</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Albert Gallatin Hoit, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Curse_of_Tippecanoe" target="_blank" rel="noopener">ويكيبيديا &mdash; Curse of Tippecanoe</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Albert Gallatin Hoit, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

@@ -1,0 +1,325 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="BGI Group" data-title-ar="BGI Group"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BGI Group &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/bgi-group"><meta property="og:url" content="https://strange-history.pages.dev/bgi-group"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="BGI Group"><meta property="og:description" content="The company was originally formed in 1999 as a genetics research center to participate in the Human Genome Project.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/7/72/Bgi_group_logo.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Medical scandals" data-ar="فضائح طبية">Medical scandals</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/7/72/Bgi_group_logo.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Medical scandals" data-ar="فضائح طبية">Medical scandals</div><h1 data-en="BGI Group" data-ar="BGI Group">BGI Group</h1>
+<p class="hook" data-en="BGI Group, formerly Beijing Genomics Institute, is a Chinese genomics company with headquarters in Yantian, Shenzhen." data-ar="">BGI Group, formerly Beijing Genomics Institute, is a Chinese genomics company with headquarters in Yantian, Shenzhen.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>11 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,583 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>BGI Group, formerly Beijing Genomics Institute, is a Chinese genomics company with headquarters in Yantian, Shenzhen. The company was originally formed in 1999 as a genetics research center to participate in the Human Genome Project. It also sequences the genomes of other animals, plants and microorganisms.</p></section>
+<section class="part"><p>BGI has transformed from a small research institute, notable for decoding the DNA of pandas and rice plants, into a diversified company active in animal cloning, health testing, and contract research. BGI&#x27;s earlier research was continued by the Beijing Institute of Genomics, Chinese Academy of Sciences. BGI Research, the group&#x27;s nonprofit division, works with the Institute of Genomics and operates the China National GeneBank under a contract with the Chinese government. BGI Genomics, a subsidiary, was listed on the Shenzhen Stock Exchange in 2017. The company is supported by several China Government Guidance Funds and Chinese state-owned enterprises.</p></section>
+<section class="part"><p>Starting in 2021, details came to light about multiple controversies involving the BGI Group. These controversies include alleged collaboration with the People&#x27;s Liberation Army (PLA) and use of genetic data from prenatal tests. BGI denied that it shares prenatal genetics data with the PLA.</p></section>
+<section class="part"><h2>Beijing Genomics Institute</h2></section>
+<section class="part"><p>Wang Jian, Yu Jun, Yang Huanming and Liu Siqi created BGI, originally named Beijing Genomics Institute, in September 1999, in Beijing, China as a non-governmental independent research institute in order to participate in the Human Genome Project as China&#x27;s representative. After the project was completed, funding dried up, after which BGI moved to Hangzhou in exchange for funding from the Hangzhou Municipal Government. In 2002, BGI sequenced the rice genome, which was a cover story in the journal Science. In 2003, BGI decoded the SARS virus genome and created a kit for detection of the virus. In 2003, the Chinese Academy of Sciences founded the Beijing Institute of Genomics in cooperation with BGI, with Yang Huanming as its first director. BGI Hangzhou and the Zhejiang University also founded a new research institute, the James D. Watson Institute of Genome Sciences, Zhejiang University.: 39</p></section>
+<section class="part"><h2>Spin-off from the Beijing Genomics Institute</h2></section>
+<section class="part"><p>In 2007, BGI broke away from the Chinese Academy of Sciences, became a private company, and relocated to Shenzhen. Yu Jun left BGI at this time purportedly selling his stake to the other 3 founders for a nominal sum. In 2008, BGI published the first human genome of an Asian individual.</p></section>
+<section class="part"><p>In 2010, BGI bought 128 Illumina HiSeq 2000 gene-sequencing machines, which was backed by US$1.5 billion in &quot;collaborative funds&quot; over the next 10 years from the state lender China Development Bank. By the end of the year, they reportedly had a budget of $30 million. In 2010, BGI Americas was established with its main office in Cambridge, Massachusetts, US, and BGI Europe was established in Copenhagen, Denmark. By 2018, BGI opened offices and laboratories in Seattle and San Jose in US, and London in the UK, as well were founded BGI Asia Pacific with offices in Hong Kong, Kobe (Japan), Bangkok (Thailand), Laos, Singapore, Brisbane (Australia) and many others.[independent source needed]</p></section>
+<section class="part"><p>In 2011, BGI reported it employed 4,000 scientists and technicians, and had a $192 million in revenue. BGI did the genome sequencing for the deadly 2011 Germany E. coli O104:H4 outbreak in three days and released it under an open license. Since 2012, it has started to commercialize its services, having investments from China Life Insurance Company, CITIC Group&#x27;s Goldstone Investment, Jack Ma&#x27;s Yunfeng Capital, and SoftBank China Capital. That year they also launched their own scientific journal, GigaScience, partnering with BioMed Central to publish data-heavy life science papers. A new partnership was subsequently formed between the GigaScience Press department of BGI and Oxford University Press and since 2017 GigaScience has been co-published with the Oxford University Press. In September 2025 BGI removed the international Editorial, Software and GigaDB teams, and BGI Chief Scientist Xu Xun appointed himself as publisher and editor-in-chief. In November 2025 the majority of the Editorial Board resigned citing concerns the lack of any consultation and concerns about how these changes may affect the journal&#x27;s long-standing commitment to publishing rigorously reviewed, reproducible research.</p></section>
+<section class="part"><p>In 2013, BGI bought Complete Genomics of Mountain View, California, a major supplier of DNA sequencing technology, for US$118 million, after gaining approval from the Committee on Foreign Investment in the United States. Complete Genomics is a US-based subsidiary of MGI, MGI was a subsidiary of BGI before it was spun out and listed on the Shanghai Stock Exchange in 2022.</p></section>
+<section class="part"><p>In 2015, BGI signed a collaboration with the Zhongshan Hospital&#x27; Center for Clinical Precision Medicine in Shanghai, opened in May 2015 with a budget of ¥100 million. They are reportedly being involved as a sequencing institution in China&#x27;s US$9.2-billion research project for medical care which will last for 15 years. In May 2017, was announced formation of West Coast Innovation Center, co-located in Seattle and San Jose, on the first location planned to work on precision medicine and feature collaborations with University of Washington, the Allen Institute for Brain Science, the Bill &amp; Melinda Gates Foundation, and Washington State University, while on the second&#x27;s already existing laboratory with 100 employees to develop the next-generation sequencing technologies. In May 2018, reached an agreement with Mount Sinai Hospital (Toronto), Canada, for first installation of BGISEQ platforms in North America.</p></section>
+<section class="part"><p>BGI Genomics, a subsidiary of the group made an initial public offering in July 2017 at Shenzhen Stock Exchange. In 2018, the BGI was reportedly 85.3% owned by Wang Jian, and the group owns 42.4% of its main unit BGI Genomics.</p></section>
+<section class="part"><p>In 2019, it was reported that a BGI subsidiary, Forensic Genomics International, had created a WeChat-enabled database of genetic profiles of people across the country. In July 2020, it was reported that BGI returned a Paycheck Protection Program loan following media scrutiny.</p></section>
+<section class="part"><p>In 2021, state-owned enterprises of State Development and Investment Corporation and China Merchants Group took ownership stakes in BGI Genomics.</p></section>
+<section class="part"><p>GigaScience Press is the Hong Kong-based publishing arm of BGI Group, currently publishing the open access journals GigaScience (co-published with Oxford University Press), GigaByte, and the GigaDB data publishing platform. Focusing on open science, its journals have combined data publishing, transparent open peer review alongside carrying out other experiments in publishing more reproducible papers.</p></section>
+<section class="part"><p>Their journals have won the Association of American Publishers&#x27; PROSE Award for Innovation in journal publishing in 2018, and the ALPSP Award for Innovation in Publishing in 2022 for these efforts. In 2025, GigaScience Press won one of the first Crossref Excellence in Metadata awards based on the quality of their metadata.</p></section>
+<section class="part"><h2>U.S. sanctions</h2></section>
+<section class="part"><p>In July 2020, the United States Department of Commerce&#x27;s Bureau of Industry and Security placed two BGI subsidiaries on its Entity List for assisting in alleged human rights abuses due to its genetic analysis work in Xinjiang. In March 2023, the United States Department of Commerce added BGI Research and BGI Tech Solutions (Hongkong) to the Entity List over allegations of surveillance and repression of ethnic minorities.</p></section>
+<section class="part"><p>BGI subsequently hired lobbyists at Steptoe &amp; Johnson to soften language in the National Defense Authorization Act for Fiscal Year 2024 that would prohibit government funding of BGI and its subsidiaries.</p></section>
+<section class="part"><p>As of 2024, BGI is identified in a list by the United States Department of Defense as a Chinese military company operating in the U.S. In April 2024, the United States House Select Committee on Strategic Competition between the United States and the Chinese Communist Party asked the Department of Defense for an explanation for why BGI subsidiaries Innomics and STOmics were not included in the same list. In October 2026, the United States Department of Homeland Security barred imports of BGI products into the U.S. under the Uyghur Forced Labor Prevention Act.</p></section>
+<section class="part"><h2>E. coli</h2></section>
+<section class="part"><p>In 2011, BGI sequenced the genome of E. coli bacteria causing an epidemic in Europe to identify genes that lead to resistance to antibiotics.</p></section>
+<section class="part"><h2>COVID-19</h2></section>
+<section class="part"><p>In January 2020, BGI Genomics announced its real-time fluorescent RT-PCR kit that helps in identification of SARS-CoV-2 virus that causes COVID-19. This was subsequently verified and authorized for use in 14 countries and regions, including emergency use listing by the World Health Organization. BGI Genomics reported that by April 2021 the RT-PCR kits had been distributed to more than 180 countries and regions. BGI also developed biosafety level 2 high-throughput nucleic acid detection laboratories, named Huo-Yan laboratories.</p></section>
+<section class="part"><p>In the first half of 2020, BGI Group offered to help the state of California set up COVID-19 testing labs at cost. The government of California rejected the offer due to geopolitical concerns, but Santa Clara County did buy COVID-19 test kits and equipment from BGI.</p></section>
+<section class="part"><p>On 25 August 2020, Reuters reported that about 3,700 people in Sweden were told in error that they had the coronavirus due to a fault in a COVID-19 testing kit from BGI Genomics. Despite being the 5th test to be given WHO Emergency Use Listing, and getting top marks in sensitivity tests in a Dutch study independently validating commercially available tests. BGI Genomics defended the product, blaming differences in thresholds used between labs looking at very low levels of the virus.</p></section>
+<section class="part"><h2>Bioinformatics technology</h2></section>
+<section class="part"><p>The annual budget for the computer center was US$9 million. In the same year, BGI&#x27;s computational biologists developed the first successful algorithm, based on graph theory, for aligning billions of 25 to 75-base pair strings produced by next-generation sequencers, specifically Illumina&#x27;s Genome Analyzer, during de novo sequencing.</p></section>
+<section class="part"><p>SOAPdenovo is part of &quot;Short Oligonucleotide Analysis Package&quot; (SOAP), a suite of tools developed by BGI for de novo assembly of human-sized genomes, alignment, SNP detection, resequencing, indel finding, and structural variation analysis. Built for the Illumina sequencers&#x27; short reads, SOAPdenovo has been used to assemble multiple human genomes (identifying an eight kilobase insertion not detected by mapping to the human reference genome) and animals, like the giant panda.</p></section>
+<section class="part"><p>Up until 2015, BGI had released BGISEQ-100, based on Thermo Fisher Scientific&#x27;s Ion Torrent device, and BGISEQ-1000, for both of which received an approval from the CFDA for a NIFTY (Non-invasive Fetal Trisomy Test) prenatal test. In October 2015, BGI launched BGISEQ-500, a larger desktop sequencing system. It reportedly received more than 500 orders for the system and run over 112,000 tests until late 2016. The China National GeneBank, opened by BGI and Chinese Government in September 2016, has 150 instruments of the system. The BGISEQ-500 was developed as a sequencing platform capable of competing with Illumina&#x27;s platforms. In November 2016, BGI launched BGISEQ-50, a miniature version of desktop sequencer. In 2017, BGI began offering WGS for $600. In September 2022, MGI launched DNBSeq-G99, a new ultra-high-speed, mid-to-low throughput sequencer.</p></section>
+<section class="part"><p>In 2021, BGI developed Stereo-seq, its genome wide Spatial transcriptomics technology and released the first research findings from a consortium of scientific users of the technology in 2022. In 2022, BGI-Research and University of Chinese Academy of Sciences together with scientists globally, used sequencing technologies to undertake single cell sequencing to expand the understanding of early human embryonic development, to complete the first whole-body cell atlas of a non-human primate, to complete the world&#x27;s first body-wide single cell transcriptome atlas of pigs, and to study the brains of ants to explain for the first time how the social division of labor within ant colonies is determined by functional specialization of their brains at cellular levels.</p></section>
+<section class="part"><h2>Agriculture and biodiversity</h2></section>
+<section class="part"><p>In 2002, BGI published the genome of the indica variety of rice. In 2014, BGI also collaborated on a project to re-sequence 3,000 rice genomes from 89 countries.</p></section>
+<section class="part"><p>BGI is a member of the international Earth BioGenome Project which aims to sequence the DNA of all known eukaryotic species on Earth. BGI has contributed to the 10KP Genome Sequencing Project, an affiliated project to sequence over 10,000 plant genomes.</p></section>
+<section class="part"><h2>Animal Kingdom</h2></section>
+<section class="part"><p>In 2004, BGI was a Member of the International Chicken Genome Consortium that published the genome of the chicken. In 2009, BGI published the genome of the Giant Panda.</p></section>
+<section class="part"><p>In 2014, BGI and scientists from 20 countries worked together to complete the genome-wide sequencing of 48 bird species. In 2020, BGI contributed to the completion of whole genome sequencing of 363 genomes from 92.4% of bird families.</p></section>
+<section class="part"><p>In 2022, BGI led research that published the world&#x27;s first spatiotemporal map of axolotl brain regeneration. During the same year, a study carried out by BGI, Northeast Forestry University, and other institutions revealed the genomics consequences of inbreeding in the South China tiger by examining its chromosome-scale genomes and comparing it with the Amur tiger.</p></section>
+<section class="part"><p>In 2023, BGI and a scientific consortium jointly published a primate brain cell atlas.</p></section>
+<section class="part"><h2>Legal disputes</h2></section>
+<section class="part"><p>In 2019, competitor Illumina, Inc. filed multiple patent infringement lawsuits against BGI. In response, BGI has filed patent infringement lawsuits against Illumina alleging violations of federal antitrust and California unfair competition laws. In May 2022 a US court ordered Illumina to pay US$333.8 million to BGI Group after finding that Illumina&#x27;s DNA-sequencing systems infringed two of BGI&#x27;s patents. The ruling also stated Illumina infringed the patents willfully, and that three patents it had accused BGI&#x27;s Complete Genomics subsidiary of infringing were invalid. In July 2022 Illumina and MGI Tech Co. and Complete Genomics, settled US suits on DNA-sequencing technology, with Illumina agreeing to pay $325 million to settle all US litigation. As part of the settlement Illumina will receive a license to the BGI affiliates&#x27; patents, and both companies agreed to not sue each other for patent or antitrust violations in the United States for three years.</p></section>
+<section class="part"><p>In a September 2024 testimony before the United States House Select Committee on Strategic Competition between the United States and the Chinese Communist Party, academic Anna B. Puglisi stated that she received legal threats from BGI Group for a report she wrote while serving Georgetown University&#x27;s Center for Security and Emerging Technology.</p></section>
+<section class="part"><h2>Collaboration with the People&#x27;s Liberation Army</h2></section>
+<section class="part"><p>In January 2021, Reuters reported that BGI has worked with the People&#x27;s Liberation Army (PLA) and affiliated institutions such as the National University of Defense Technology on efforts to enhance soldiers&#x27; strength and other projects. In July 2021, Reuters reported that BGI developed a prenatal test, with the assistance of the People&#x27;s Liberation Army, which is also used for genetic data collection. In an interview with the South China Morning Post, a BGI representative denied the Reuters report. The South China Morning Post stated that BGI published papers with the People&#x27;s Liberation Army General Hospital and the Army Medical University, explaining in the article that in China &quot;many top-notch hospitals are affiliated with the military.&quot; BGI further stated &quot;All NIPT data collected overseas are stored in BGI&#x27;s laboratory in Hong Kong and are destroyed after five years, as stipulated by General Data Protection Regulation (GDPR)&quot;. BGI also stated &quot;BGI has never been asked to provide, nor has it provided data from its NIFTY tests to Chinese authorities for national security or national defense security purposes.&quot;</p></section>
+<section class="part"><p>In response to the Reuters report, a German privacy regulator launched a probe of a German company&#x27;s use of BGI&#x27;s prenatal genetic tests. In August 2021, the UK announced a registration requirement with the Medicines and Healthcare products Regulatory Agency for BGI&#x27;s prenatal tests. Regulators in Australia, Estonia, Canada, and Poland also raised concerns as did the U.S. National Counterintelligence and Security Center.</p></section>
+<section class="part"><p>In November 2021, Reuters reported that a University of Copenhagen professor, Guojie Zhang, who was also employed by BGI was developing drugs for the PLA to assist soldiers with managing altitude sickness. BGI stated that the study &quot;was not carried out for military purposes.&quot; On 1 December 2021, the University of Copenhagen commented on the Reuters report.</p></section>
+<section class="part"><p>In October 2022, the United States Department of Defense added BGI Genomics Co, a listed subsidiary, to a list of &quot;Chinese military companies&quot; operating in the U.S.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>مجموعة بي جي آي، معهد بكين لعلم الجينوم سابقًا، هي شركة جينوم صينية يقع مقرها الرئيسي في يانتيان، شنتشن. تأسست الشركة في الأصل عام 1999 كمركز لأبحاث علم الوراثة للمشاركة في مشروع الجينوم البشري. كما أنه يقوم بتسلسل جينومات الحيوانات والنباتات والكائنات الحية الدقيقة الأخرى.</p></section>
+<section class="part"><p>لقد تحولت شركة BGI من معهد أبحاث صغير، معروف بفك رموز الحمض النووي لحيوانات الباندا ونباتات الأرز، إلى شركة متنوعة تنشط في مجال استنساخ الحيوانات، والاختبارات الصحية، والأبحاث التعاقدية. وقد واصل معهد بكين لعلم الجينوم، التابع للأكاديمية الصينية للعلوم، أبحاث BGI السابقة. وتعمل شركة BGI Research، وهي القسم غير الربحي التابع للمجموعة، مع معهد علم الجينوم وتدير بنك الجينات الوطني الصيني بموجب عقد مع الحكومة الصينية. تم إدراج شركة BGI Genomics، وهي شركة تابعة، في بورصة Shenzhen للأوراق المالية في عام 2017. وتحظى الشركة بدعم العديد من صناديق التوجيه الحكومية الصينية والشركات الصينية المملوكة للدولة.</p></section>
+<section class="part"><p>بدءًا من عام 2021، ظهرت تفاصيل حول العديد من الخلافات المتعلقة بمجموعة BGI. تشمل هذه الخلافات التعاون المزعوم مع جيش التحرير الشعبي (PLA) واستخدام البيانات الجينية من اختبارات ما قبل الولادة. ونفت شركة BGI أنها تشارك البيانات الوراثية السابقة للولادة مع جيش التحرير الشعبي الصيني.</p></section>
+<section class="part"><h2>معهد بكين لعلم الجينوم</h2></section>
+<section class="part"><p>قام وانغ جيان، ويو جون، ويانغ هوانمينغ، وليو سيكي بإنشاء معهد BGI، الذي كان يُسمى في الأصل معهد بكين لعلم الجينوم، في سبتمبر 1999، في بكين، الصين كمعهد أبحاث مستقل غير حكومي من أجل المشاركة في مشروع الجينوم البشري كممثل للصين. بعد اكتمال المشروع، نضب التمويل، وبعد ذلك انتقلت شركة BGI إلى هانغتشو مقابل الحصول على تمويل من حكومة بلدية هانغتشو. في عام 2002، قامت شركة BGI بتسلسل جينوم الأرز، والذي كان بمثابة قصة غلاف في مجلة Science. في عام 2003، قامت شركة BGI بفك تشفير جينوم فيروس السارس وإنشاء مجموعة أدوات للكشف عن الفيروس. وفي عام 2003، أسست الأكاديمية الصينية للعلوم معهد بكين لعلم الجينوم بالتعاون مع شركة BGI، وكان يانغ هوانمينغ أول مدير له. كما أسست BGI Hangzhou وجامعة Zhejiang معهدًا جديدًا للأبحاث، وهو معهد James D. Watson لعلوم الجينوم بجامعة Zhejiang.: 39</p></section>
+<section class="part"><h2>عرضية من معهد بكين للجينوم</h2></section>
+<section class="part"><p>وفي عام 2007، انفصلت شركة BGI عن الأكاديمية الصينية للعلوم، وأصبحت شركة خاصة، وانتقلت إلى شنتشن. غادر Yu Jun BGI في هذا الوقت باعًا حصته إلى المؤسسين الثلاثة الآخرين مقابل مبلغ رمزي. في عام 2008، نشرت BGI أول جينوم بشري لفرد آسيوي.</p></section>
+<section class="part"><p>في عام 2010، اشترت شركة بي جي آي 128 آلة لتسلسل الجينات من طراز Illumina HiSeq 2000، والتي كانت مدعومة بمبلغ 1.5 مليار دولار أمريكي في هيئة "صناديق تعاونية" على مدى السنوات العشر التالية من بنك التنمية الصيني المقرض الحكومي. وبحلول نهاية العام، ورد أن لديهم ميزانية قدرها 30 مليون دولار. في عام 2010، تم تأسيس BGI Americas ومكتبها الرئيسي في كامبريدج، ماساتشوستس، الولايات المتحدة، وتم تأسيس BGI Europe في كوبنهاجن، الدنمارك. بحلول عام 2018، افتتحت BGI مكاتب ومختبرات في سياتل وسان خوسيه في الولايات المتحدة، ولندن في المملكة المتحدة، كما تم تأسيس BGI في منطقة آسيا والمحيط الهادئ ولها مكاتب في هونغ كونغ، وكوبي (اليابان)، وبانكوك (تايلاند)، ولاوس، وسنغافورة، وبريسبان (أستراليا) وغيرها الكثير. [مطلوب مصدر مستقل]</p></section>
+<section class="part"><p>في عام 2011، ذكرت شركة BGI أنها وظفت 4000 عالم وفني، وحققت إيرادات بقيمة 192 مليون دولار. قامت شركة BGI بتسلسل الجينوم لتفشي بكتيريا E. coli O104:H4 القاتلة عام 2011 في ألمانيا في ثلاثة أيام وأطلقتها بموجب ترخيص مفتوح. منذ عام 2012، بدأت في تسويق خدماتها، باستثمارات من شركة الصين للتأمين على الحياة، وشركة غولدستون للاستثمار التابعة لمجموعة سيتيك، وشركة يونفينج كابيتال التابعة لجاك ما، وشركة سوفت بنك تشاينا كابيتال. وفي ذلك العام، أطلقوا أيضًا مجلتهم العلمية الخاصة، GigaScience، بالشراكة مع BioMed Central لنشر أوراق علوم الحياة الغنية بالبيانات. تم تشكيل شراكة جديدة لاحقًا بين قسم مطبعة GigaScience في BGI ومطبعة جامعة أكسفورد، ومنذ عام 2017 تم نشر GigaScience بالاشتراك مع مطبعة جامعة أكسفورد. في سبتمبر 2025، قامت BGI بإزالة فرق التحرير والبرمجيات وGigaDB الدولية، وعين كبير علماء BGI Xu Xun نفسه ناشرًا ورئيسًا للتحرير. في نوفمبر 2025، استقالت غالبية أعضاء هيئة التحرير بسبب مخاوف من عدم وجود أي مشاورات ومخاوف بشأن كيفية تأثير هذه التغييرات على التزام المجلة طويل الأمد بنشر أبحاث قابلة للتكرار ومراجعة بدقة.</p></section>
+<section class="part"><p>في عام 2013، اشترت شركة BGI شركة Complete Genomics of Mountain View، كاليفورنيا، وهي المورد الرئيسي لتكنولوجيا تسلسل الحمض النووي، مقابل 118 مليون دولار أمريكي، بعد الحصول على موافقة لجنة الاستثمار الأجنبي في الولايات المتحدة. Complete Genomics هي شركة تابعة لشركة MGI مقرها الولايات المتحدة، وكانت MGI شركة تابعة لـ BGI قبل أن يتم تأسيسها وإدراجها في بورصة شنغهاي في عام 2022.</p></section>
+<section class="part"><p>في عام 2015، وقعت شركة BGI تعاونًا مع مركز الطب الدقيق السريري التابع لمستشفى تشونغشان في شنغهاي، والذي تم افتتاحه في مايو 2015 بميزانية قدرها 100 مليون ين. ويقال إنهم يشاركون كمؤسسة تسلسل في مشروع بحثي صيني بقيمة 9.2 مليار دولار أمريكي للرعاية الطبية والذي سيستمر لمدة 15 عامًا. في مايو 2017، تم الإعلان عن تشكيل مركز الساحل الغربي للابتكار، الموجود في سياتل وسان خوسيه، في الموقع الأول المخطط للعمل في الطب الدقيق والتعاون المميز مع جامعة واشنطن، ومعهد ألين لعلوم الدماغ، ومؤسسة بيل وميليندا غيتس، وجامعة ولاية واشنطن، بينما في المختبر الثاني الموجود بالفعل والذي يضم 100 موظف لتطوير تقنيات التسلسل من الجيل التالي. في مايو 2018، تم التوصل إلى اتفاق مع مستشفى ماونت سيناي (تورنتو)، كندا، للتركيب الأول لمنصات BGIEQ في أمريكا الشمالية.</p></section>
+<section class="part"><p>قدمت شركة BGI Genomics، وهي شركة تابعة للمجموعة، طرحًا عامًا أوليًا في يوليو 2017 في بورصة شنتشن. في عام 2018، ورد أن مجموعة BGI كانت مملوكة بنسبة 85.3% لوانغ جيان، وتمتلك المجموعة 42.4% من وحدتها الرئيسية BGI Genomics.</p></section>
+<section class="part"><p>في عام 2019، تم الإبلاغ عن أن إحدى الشركات التابعة لشركة BGI، وهي Forensic Genomics International، قد أنشأت قاعدة بيانات مدعومة بـ WeChat للملفات الوراثية للأشخاص في جميع أنحاء البلاد. في يوليو 2020، أفيد أن شركة BGI أعادت قرض برنامج حماية الراتب بعد تدقيق وسائل الإعلام.</p></section>
+<section class="part"><p>وفي عام 2021، استحوذت الشركات المملوكة للدولة التابعة لمؤسسة الدولة للتنمية والاستثمار ومجموعة التجار الصينية على حصص ملكية في شركة بي جي آي جينوميكس.</p></section>
+<section class="part"><p>GigaScience Press هي ذراع النشر لمجموعة BGI ومقرها هونج كونج، وتنشر حاليًا مجلات الوصول المفتوح GigaScience (التي تم نشرها بالاشتراك مع مطبعة جامعة أكسفورد)، وGigaByte، ومنصة نشر بيانات GigaDB. ومن خلال التركيز على العلوم المفتوحة، جمعت مجلاتها بين نشر البيانات ومراجعة النظراء المفتوحة الشفافة إلى جانب إجراء تجارب أخرى في نشر المزيد من الأوراق البحثية القابلة للتكرار.</p></section>
+<section class="part"><p>فازت مجلاتهم بجائزة PROSE للابتكار في نشر المجلات من رابطة الناشرين الأمريكيين في عام 2018، وجائزة ALPSP للابتكار في النشر في عام 2022 لهذه الجهود. في عام 2025، فازت GigaScience Press بواحدة من أولى جوائز Crossref للتميز في البيانات الوصفية بناءً على جودة البيانات الوصفية الخاصة بها.</p></section>
+<section class="part"><h2>العقوبات الأمريكية</h2></section>
+<section class="part"><p>في يوليو 2020، وضع مكتب الصناعة والأمن التابع لوزارة التجارة الأمريكية شركتين تابعتين لـ BGI على قائمة الكيانات الخاصة به للمساعدة في انتهاكات حقوق الإنسان المزعومة بسبب أعمال التحليل الجيني في شينجيانغ. في مارس 2023، أضافت وزارة التجارة الأمريكية BGI Research وBGI Tech Solutions (هونج كونج) إلى قائمة الكيانات بسبب مزاعم مراقبة وقمع الأقليات العرقية.</p></section>
+<section class="part"><p>قامت شركة BGI بعد ذلك بتعيين جماعات ضغط في شركة Steptoe &amp; Johnson لتخفيف اللغة في قانون تفويض الدفاع الوطني للسنة المالية 2024 والذي من شأنه أن يحظر التمويل الحكومي لشركة BGI والشركات التابعة لها.</p></section>
+<section class="part"><p>اعتبارًا من عام 2024، تم تحديد شركة بي جي آي في قائمة وزارة الدفاع الأمريكية باعتبارها شركة عسكرية صينية تعمل في الولايات المتحدة. في أبريل 2024، طلبت لجنة مجلس النواب الأمريكي المختارة المعنية بالمنافسة الاستراتيجية بين الولايات المتحدة والحزب الشيوعي الصيني من وزارة الدفاع توضيحًا لسبب عدم إدراج الشركات التابعة لشركة بي جي آي إنوميكس وستوميكس في نفس القائمة. في أكتوبر 2026، منعت وزارة الأمن الداخلي الأمريكية واردات منتجات BGI إلى الولايات المتحدة بموجب قانون منع العمل القسري للأويغور.</p></section>
+<section class="part"><h2>الإشريكية القولونية</h2></section>
+<section class="part"><p>في عام 2011، قامت شركة BGI بتسلسل جينوم بكتيريا الإشريكية القولونية المسببة للوباء في أوروبا لتحديد الجينات التي تؤدي إلى مقاومة المضادات الحيوية.</p></section>
+<section class="part"><h2>كوفيد-19</h2></section>
+<section class="part"><p>في يناير 2020، أعلنت شركة BGI Genomics عن مجموعة RT-PCR الفلورية في الوقت الفعلي والتي تساعد في تحديد فيروس SARS-CoV-2 الذي يسبب فيروس كورونا (COVID-19). وتم التحقق من ذلك لاحقًا والترخيص باستخدامه في 14 دولة ومنطقة، بما في ذلك قائمة الاستخدام في حالات الطوارئ من قبل منظمة الصحة العالمية. وأفادت شركة BGI Genomics أنه بحلول أبريل 2021، تم توزيع مجموعات RT-PCR على أكثر من 180 دولة ومنطقة. قامت شركة BGI أيضًا بتطوير مختبرات الكشف عن الحمض النووي عالية الإنتاجية من المستوى 2 للسلامة الحيوية، والتي تسمى مختبرات Huo-Yan.</p></section>
+<section class="part"><p>في النصف الأول من عام 2020، عرضت مجموعة BGI مساعدة ولاية كاليفورنيا في إنشاء مختبرات اختبار كوفيد-19 بسعر التكلفة. رفضت حكومة كاليفورنيا العرض بسبب مخاوف جيوسياسية، لكن مقاطعة سانتا كلارا اشترت مجموعات ومعدات اختبار كوفيد-19 من شركة BGI.</p></section>
+<section class="part"><p>في 25 أغسطس 2020، ذكرت وكالة رويترز أنه تم إخبار حوالي 3700 شخص في السويد عن طريق الخطأ بأنهم مصابون بفيروس كورونا بسبب خطأ في مجموعة اختبار كوفيد-19 من شركة BGI Genomics. على الرغم من كونه الاختبار الخامس الذي يتم منحه قائمة استخدامات الطوارئ لمنظمة الصحة العالمية، والحصول على أعلى الدرجات في اختبارات الحساسية في دراسة هولندية تتحقق بشكل مستقل من صحة الاختبارات المتاحة تجاريًا. ودافعت شركة BGI Genomics عن المنتج، وألقت باللوم على الاختلافات في العتبات المستخدمة بين المختبرات التي تبحث في مستويات منخفضة جدًا من الفيروس.</p></section>
+<section class="part"><h2>تكنولوجيا المعلوماتية الحيوية</h2></section>
+<section class="part"><p>بلغت الميزانية السنوية لمركز الكمبيوتر 9 ملايين دولار أمريكي. في نفس العام، طور علماء الأحياء الحسابية في BGI أول خوارزمية ناجحة، استنادًا إلى نظرية الرسم البياني، لمحاذاة مليارات من 25 إلى 75 زوجًا من السلاسل التي تنتجها أجهزة التسلسل من الجيل التالي، وتحديدًا محلل الجينوم من Illumina، أثناء التسلسل الجديد.</p></section>
+<section class="part"><p>يعد SOAPdenovo جزءًا من "حزمة تحليل قليل النوكليوتيدات القصيرة" (SOAP)، وهي مجموعة من الأدوات التي طورتها BGI للتجميع الجديد للجينومات ذات الحجم البشري، والمحاذاة، واكتشاف SNP، وإعادة التسلسل، وإيجاد indel، وتحليل التباين الهيكلي. تم تصميم SOAPdenovo خصيصًا للقراءات القصيرة لأجهزة تسلسل Illumina، وقد تم استخدامه لتجميع جينومات بشرية متعددة (تحديد إدخال ثمانية كيلو قاعدة لم يتم اكتشافه عن طريق رسم خريطة للجينوم المرجعي البشري) والحيوانات، مثل الباندا العملاقة.</p></section>
+<section class="part"><p>حتى عام 2015، أصدرت BGI BGIEQ-100، استنادًا إلى جهاز Ion Torrent الخاص بشركة Thermo Fisher Scientific، وBGISEQ-1000، وكلاهما حصل على موافقة من CFDA لإجراء اختبار ما قبل الولادة NIFTY (اختبار التثلث الصبغي الجنيني غير الجراحي). في أكتوبر 2015، أطلقت BGI BGIEQ-500، وهو نظام تسلسل سطح مكتب أكبر. وبحسب ما ورد، فقد تلقى أكثر من 500 طلب للنظام وأجرى أكثر من 112000 اختبار حتى أواخر عام 2016. ويضم بنك الجينات الوطني الصيني، الذي افتتحته شركة BGI والحكومة الصينية في سبتمبر 2016، 150 أداة للنظام. تم تطوير BGIEQ-500 كمنصة تسلسل قادرة على التنافس مع منصات Illumina. في نوفمبر 2016، أطلقت BGI BGIEQ-50، وهو إصدار مصغر من جهاز تسلسل سطح المكتب. في عام 2017، بدأت BGI في تقديم WGS مقابل 600 دولار. في سبتمبر 2022، أطلقت MGI DNBSeq-G99، وهو جهاز تسلسل جديد عالي السرعة ومتوسط ​​إلى منخفض.</p></section>
+<section class="part"><p>في عام 2021، طورت BGI تقنية Stereo-seq، وهي تقنية النسخ المكاني على نطاق الجينوم وأصدرت أول نتائج بحثية من اتحاد المستخدمين العلميين للتكنولوجيا في عام 2022. في عام 2022، استخدمت BGI-Research والأكاديمية الصينية للعلوم، جنبًا إلى جنب مع العلماء على مستوى العالم، تقنيات التسلسل لإجراء تسلسل خلية واحدة لتوسيع فهم التطور الجنيني البشري المبكر، لاستكمال أول أطلس لخلايا الجسم بالكامل لكائن غير بشري. الرئيسيات، لاستكمال أول أطلس نسخة للخنازير من خلية واحدة على مستوى الجسم، ولدراسة أدمغة النمل لشرح لأول مرة كيف يتم تحديد التقسيم الاجتماعي للعمل داخل مستعمرات النمل من خلال التخصص الوظيفي لأدمغتهم على المستويات الخلوية.</p></section>
+<section class="part"><h2>الزراعة والتنوع البيولوجي</h2></section>
+<section class="part"><p>في عام 2002، نشرت BGI جينوم صنف إنديكا من الأرز. وفي عام 2014، تعاونت BGI أيضًا في مشروع لإعادة تسلسل 3000 جينوم أرز من 89 دولة.</p></section>
+<section class="part"><p>BGI هي عضو في مشروع Earth BioGenome الدولي الذي يهدف إلى تسلسل الحمض النووي لجميع الأنواع حقيقية النواة المعروفة على الأرض. ساهمت شركة BGI في مشروع تسلسل الجينوم 10KP، وهو مشروع تابع لتسلسل أكثر من 10000 جينوم نباتي.</p></section>
+<section class="part"><h2>مملكة الحيوان</h2></section>
+<section class="part"><p>في عام 2004، كانت BGI عضوًا في الاتحاد الدولي لجينوم الدجاج الذي نشر جينوم الدجاج. في عام 2009، نشرت BGI الجينوم للباندا العملاقة.</p></section>
+<section class="part"><p>في عام 2014، عملت BGI وعلماء من 20 دولة معًا لإكمال التسلسل الجينومي لـ 48 نوعًا من الطيور. وفي عام 2020، ساهمت شركة BGI في استكمال تسلسل الجينوم الكامل لـ 363 جينومًا من 92.4% من عائلات الطيور.</p></section>
+<section class="part"><p>في عام 2022، قادت BGI بحثًا نشر أول خريطة زمانية مكانية في العالم لتجديد دماغ قنفذ البحر. خلال نفس العام، كشفت دراسة أجرتها BGI وجامعة نورث إيست فورستري ومؤسسات أخرى عن العواقب الجينومية لتزاوج الأقارب في نمر جنوب الصين من خلال فحص جينوماته على نطاق الكروموسوم ومقارنتها بنمر آمور.</p></section>
+<section class="part"><p>في عام 2023، نشرت شركة BGI واتحاد علمي بشكل مشترك أطلسًا لخلايا دماغ الرئيسيات.</p></section>
+<section class="part"><h2>النزاعات القانونية</h2></section>
+<section class="part"><p>في عام 2019، رفعت شركة Illumina, Inc. المنافسة العديد من الدعاوى القضائية المتعلقة بانتهاك براءات الاختراع ضد شركة BGI. ردًا على ذلك، رفعت شركة BGI دعاوى قضائية لانتهاك براءات الاختراع ضد شركة Illumina بدعوى حدوث انتهاكات لقوانين مكافحة الاحتكار الفيدرالية وقوانين المنافسة غير العادلة في كاليفورنيا. في مايو 2022، أمرت محكمة أمريكية شركة Illumina بدفع 333.8 مليون دولار أمريكي لمجموعة BGI بعد أن وجدت أن أنظمة تسلسل الحمض النووي الخاصة بشركة Illumina تنتهك اثنتين من براءات اختراع BGI. كما ذكر الحكم أيضًا أن شركة Illumina انتهكت براءات الاختراع عمدًا، وأن ثلاث براءات اختراع اتهمت شركة Complete Genomics التابعة لشركة BGI بالانتهاك كانت غير صالحة. في يوليو 2022، قامت شركة Illumina وشركة MGI Tech Co. وشركة Complete Genomics بتسوية الدعاوى القضائية الأمريكية بشأن تكنولوجيا تسلسل الحمض النووي، مع موافقة شركة Illumina على دفع 325 مليون دولار لتسوية جميع الدعاوى القضائية الأمريكية. وكجزء من التسوية، ستحصل شركة Illumina على ترخيص لبراءات اختراع الشركات التابعة لـ BGI، واتفقت الشركتان على عدم مقاضاة بعضهما البعض بسبب انتهاكات براءات الاختراع أو مكافحة الاحتكار في الولايات المتحدة لمدة ثلاث سنوات.</p></section>
+<section class="part"><p>في شهادة أدلت بها في سبتمبر 2024 أمام اللجنة المختارة بمجلس النواب الأمريكي المعنية بالمنافسة الاستراتيجية بين الولايات المتحدة والحزب الشيوعي الصيني، ذكرت الأكاديمية آنا بي بوجليسي أنها تلقت تهديدات قانونية من مجموعة BGI بسبب تقرير كتبته أثناء خدمتها في مركز جامعة جورج تاون للأمن والتكنولوجيا الناشئة.</p></section>
+<section class="part"><h2>بالتعاون مع جيش التحرير الشعبي</h2></section>
+<section class="part"><p>في يناير 2021، ذكرت رويترز أن BGI عملت مع جيش التحرير الشعبي (PLA) والمؤسسات التابعة له مثل الجامعة الوطنية لتكنولوجيا الدفاع في الجهود المبذولة لتعزيز قوة الجنود ومشاريع أخرى. في يوليو 2021، ذكرت رويترز أن شركة BGI طورت اختبار ما قبل الولادة، بمساعدة جيش التحرير الشعبي، والذي يستخدم أيضًا لجمع البيانات الجينية. وفي مقابلة مع صحيفة ساوث تشاينا مورنينج بوست، نفى ممثل BGI تقرير رويترز. وذكرت صحيفة ساوث تشاينا مورنينج بوست أن شركة BGI نشرت أوراقًا مع المستشفى العام لجيش التحرير الشعبي وجامعة الطب العسكرية، موضحة في المقال أن "العديد من المستشفيات الرائدة في الصين تابعة للجيش". وذكرت BGI أيضًا أن "جميع بيانات NIPT التي تم جمعها في الخارج يتم تخزينها في مختبر BGI في هونغ كونغ ويتم تدميرها بعد خمس سنوات، وفقًا لما تنص عليه اللائحة العامة لحماية البيانات (GDPR)". ذكرت BGI أيضًا أنه "لم يُطلب من BGI أبدًا تقديم، ولم تقدم بيانات من اختبارات NIFTY الخاصة بها إلى السلطات الصينية لأغراض الأمن القومي أو أمن الدفاع الوطني."</p></section>
+<section class="part"><p>ردًا على تقرير رويترز، أطلقت هيئة تنظيم الخصوصية الألمانية تحقيقًا في استخدام شركة ألمانية للاختبارات الجينية السابقة للولادة التي تقدمها شركة BGI. في أغسطس 2021، أعلنت المملكة المتحدة عن شرط التسجيل لدى وكالة تنظيم الأدوية ومنتجات الرعاية الصحية لاختبارات ما قبل الولادة الخاصة بشركة BGI. كما أثار المنظمون في أستراليا وإستونيا وكندا وبولندا مخاوف، كما فعل المركز الوطني الأمريكي لمكافحة التجسس والأمن.</p></section>
+<section class="part"><p>في نوفمبر 2021، ذكرت رويترز أن الأستاذ بجامعة كوبنهاغن، غوجي تشانغ، الذي كان يعمل أيضًا في شركة BGI، كان يطور أدوية لجيش التحرير الشعبي لمساعدة الجنود في إدارة داء المرتفعات. وذكرت BGI أن الدراسة "لم يتم إجراؤها لأغراض عسكرية". وفي 1 ديسمبر 2021، علقت جامعة كوبنهاجن على تقرير رويترز.</p></section>
+<section class="part"><p>في أكتوبر 2022، أضافت وزارة الدفاع الأمريكية شركة BGI Genomics Co، وهي شركة فرعية مدرجة، إلى قائمة "الشركات العسكرية الصينية" العاملة في الولايات المتحدة.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="purdue-pharma">Purdue Pharma</a></div></div></div>
+
+<div class="rate" data-k="bgi-group" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/BGI_Group" target="_blank" rel="noopener">Wikipedia &mdash; BGI Group</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: BGI Group, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/BGI_Group" target="_blank" rel="noopener">ويكيبيديا &mdash; BGI Group</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: BGI Group, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

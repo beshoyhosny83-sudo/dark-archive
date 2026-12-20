@@ -1,0 +1,299 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Banditry" data-title-ar="Banditry"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Banditry &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/banditry"><meta property="og:url" content="https://strange-history.pages.dev/banditry"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Banditry"><meta property="og:description" content="A person who engages in banditry is known as a bandit and primarily commits crimes such as robbery and brigandage, piracy, and thievery.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/7/7d/Briganti_1862_from_Bisaccia.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Gangsters" data-ar="عصابات المافيا">Gangsters</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Briganti_1862_from_Bisaccia.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Gangsters" data-ar="عصابات المافيا">Gangsters</div><h1 data-en="Banditry" data-ar="Banditry">Banditry</h1>
+<p class="hook" data-en="Banditry is the act of marauding or robbing, sometimes in semi-organized groups." data-ar="">Banditry is the act of marauding or robbing, sometimes in semi-organized groups.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>9 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,160 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Banditry is the act of marauding or robbing, sometimes in semi-organized groups. A person who engages in banditry is known as a bandit and primarily commits crimes such as robbery and brigandage, piracy, and thievery.</p></section>
+<section class="part"><h2>Definitions</h2></section>
+<section class="part"><p>The word bandit, a word which was in English use around the 1590s, derives from Italian bandito (plural banditi). The word banditry was first used in 1861. The usually refers to an individual who was outlawed by the state and engaged in theft.</p></section>
+<section class="part"><p>In modern usage the word has become a synonym for &quot;thief&quot;, hence the term &quot;one-armed bandit&quot; for gambling machines that can leave the gambler with no money.</p></section>
+<section class="part"><h2>Social bandit</h2></section>
+<section class="part"><p>&quot;Social banditry&quot; is a term invented by the historian Eric Hobsbawm in his 1959 book Primitive Rebels, a study of popular forms of resistance that also incorporate behaviour characterized as illegal. He further expanded the field in the 1969 study Bandits. Social banditry is a widespread phenomenon that has occurred in many societies throughout recorded history, and forms of social banditry still exist, as evidenced by piracy and organized crime syndicates.</p></section>
+<section class="part"><h2>History</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Dalton_Gang_memento_mori_1892.jpg/250px-Dalton_Gang_memento_mori_1892.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Members of the Dalton Gang on display following the Battle of Coffeyville in 1892 – left to right: Bill Power, Bob Dalton, Grat Dalton, and Dick Broadwell - Unknown authorUnknown author, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Dalton_Gang_memento_mori_1892.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Europe</h2></section>
+<section class="part"><p>Tradition depicts medieval German robber barons as bandits.</p></section>
+<section class="part"><p>In France and other parts of western Europe, large bands of armed men became an important form of banditry during periods of prolonged warfare. During the Hundred Years&#x27; War, groups of routiers—mercenaries and soldiers who supported themselves through warfare and plunder—operated across large areas of France. After the Treaty of Brétigny in 1360, unemployed soldiers formed or joined bands that continued to raid and pillage the countryside, including the notorious Tard-Venus. Some of these companies were highly organised and could number hundreds or thousands of armed men.</p></section>
+<section class="part"><p>In the Balkans under Ottoman rule, armed groups known as hajduks were active from at least the 15th century. They generally operated in small bands from mountainous areas and preyed on officials, merchants and travellers. Later Balkan traditions often portrayed them as popular heroes and fighters against Ottoman rule, although their activities also included ordinary banditry.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Cornelis_de_Wael_-_Attack_of_brigands.jpeg/250px-Cornelis_de_Wael_-_Attack_of_brigands.jpeg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A 17th-century bandit attack as depicted by Flemish painter Cornelis de Wael. - Cornelis de Wael, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Cornelis_de_Wael_-_Attack_of_brigands.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In Italy in the late 16th century, the bandit Marco Sciarra assembled several smaller groups into a large and well-organised armed force operating between the Papal States and the Kingdom of Naples. He styled himself the Re della Campagna (&quot;King of the Campagna&quot;) and was able to resist government forces for several years. His activities illustrate how bandit groups could acquire military organisation and political influence in early modern Europe.</p></section>
+<section class="part"><p>During the five years before his death in 1590, about 5,000 bandits were executed under Pope Sixtus V, while an estimated 27,000 others were reportedly still at large in Central Italy.</p></section>
+<section class="part"><p>In the Anglo-Scottish borderlands, the Border Reivers carried out organised raids, livestock theft and other forms of cross-border banditry throughout the 16th century.</p></section>
+<section class="part"><p>Banditry or brigandry, while existing in Italy since pre-historic times, became particularly widespread in Southern Italy following the Unification of Italy in the 1860s. Brigands such as Carmine Crocco, Michelina Di Cesare, Ninco Nanco, and Nicola Napolitano were active during this period and eventually developed followings as folk heroes. Brigandage in Southern Italy continued sporadically following the 1870s, with brigands such as Giuseppe Musolino and Francesco Paolo Varsallona forming bandit gangs at the turn of the 20th century. Salvatore Giuliano and Gaspare Pisciotta formed a brigand group in Sicily in the 1940s to 1950 and similarly became known as folk heroes. Sardinia has a long history of banditry, with the bandit and kidnapping group anonima sarda being the most recent manifestation of this phenomenon.</p></section>
+<section class="part"><p>In Nazi-occupied Europe from 1939 to 1945, the German doctrine of Bandenbekämpfung (&quot;bandit fighting&quot;) portrayed opponents of the Greater Germanic Reich as &quot;bandits&quot; — dangerous criminals who did not deserve any consideration as human beings. German authorities suppressed partisan opposition with maximum force and, usually, with the mass slavery of civilians from partisan-controlled areas.</p></section>
+<section class="part"><h2>China</h2></section>
+<section class="part"><p>Banditry (Dao, qiangdao) in Ming China (1368–1644) was defined by the Ming government as &quot;&#x27;robbery by force&quot; punishable by death&quot;.: 528–529 But throughout the dynasty, people had entered into the occupation of banditry for various reasons and the occupation of banditry was fluid and temporary.</p></section>
+<section class="part"><p>By the late Ming dynasty, banditry had developed into large-scale armed rebellions. From the late 1620s, droughts and famines contributed to the growth of mobile rebel groups in northern and central China, commonly described by the Ming government as roving bandits (liúkòu). Some groups grew into large armies and established control over extensive territories. Among their most prominent leaders were Li Zicheng and Zhang Xianzhong, whose forces contributed to the collapse of Ming rule. Li Zicheng captured Beijing in 1644, following which the last Ming emperor committed suicide, while Zhang Xianzhong established the short-lived Xi dynasty in Sichuan.</p></section>
+<section class="part"><p>Ming China was largely an agricultural society and contemporary observers remarked that famine and subsequent hardship often gave rise to banditry.: 82–83 In his 1991 book Disorder under Heaven: Collective Violence in the Ming Dynasty, James W. Tong uses data from provincial and prefectural gazetteers of the Ming and the Qing Dynasties to analyze patterns of violence during the Ming Dynasty.: 36–37 Tong analyzes that the peasants had to make a &quot;rational choice&quot; between surviving harsh conditions and surviving through illegal activities of banditry. He identifies multiple important factors in peasants&#x27; calculation of whether to become bandits or not, such as the government&#x27;s ability to punish bandits.: 83–90 Tong concludes that his &quot;rational choice model predicts that there would be more rebellions and banditry where the likelihood of surviving hardship is minimal but the likelihood of surviving as an outlaw is maximal.&quot;: 93 As a result, Tong finds that banditry, like other types of collective violence, had a spatial and temporal pattern.: 6 Banditry was especially pervasive in the southern provinces (most notably Guangdong and Fujian) and the second half of the dynasty (1506-1644).: 45–49</p></section>
+<section class="part"><p>However, the Northern China and the middle Ming period (1450–1525) had their fair share of banditry. Mounted banditry was the major and pervasive type of banditry plaguing roads around the capital Beijing and its surrounding areas, administrated and named as the Capital Region.: 529–530 Xiangmazei (whistling arrow bandits) was a category of mounted bandits named after their practice of firing whistling arrows to alert their victims.: 529–530 Whistling arrow bandits had troubled the Capital Region throughout the first three decades of the sixteenth century.: 529–530 They had posed such serious threat that special police attention was given to them and failure to arrest them on time incurred severer punishment (further information on Ming justice system can be found in History of criminal justice).: 543</p></section>
+<section class="part"><p>Ming historian David M. Robinson identifies some prominent causes of banditry in the Capital Region. The Region was agriculturally disadvantaged due to constant flood, and thus the peasants often lived in poverty.: 532–533 Furthermore, the Region&#x27;s economy provided plentiful opportunities for highway robbery. In addition to the highly developed economy of Beijing, the Region also contained numerous commercial cities; these cities not only attracted merchants but also bandits.: 532–533 Robinson also points out that many eunuchs in Beijing resorted to banditry.: 535 As Shih-Shan Henry Tsai explained, self-castration was just another way to escape impoverishment; and when a group of eunuchs failed to find employment in the palace, they often turned to mob violence.</p></section>
+<section class="part"><p>The Capital Region also housed a huge number of soldiers with Ming&#x27;s system of hereditary military and a major portion of bandits were actually soldiers stationed in the region.: 536–37 In 1449, Mongolian soldiers in the service of Ming attacked and plundered Beijing area.: 533–534 Another report of 1489 attested that soldiers had raided in Henan province.: 59 Robinson points out that &quot;dire economic straits&quot; forced soldiers to use illegal means to make a living.: 56 Also, policies and conditions in the Capital Region provided opportunities for soldiers/bandits to dodge governmental punishment. During the Ming Dynasty, military and civil jurisdictions were separated.: 58 This was especially troubling when soldiers lived physically far from their superiors: when soldiers committed robbery, civil officials had no jurisdiction nor power to apprehend them.: 59 Policy of transporting nearby garrisons to Beijing for annual training also created opportunities for banditry. One official reported that soldiers travelling by the Grand Canal from adjacent garrisons to the capital committed robbery and murder against civilian travelers and merchants; on the land, these soldiers had fallen into mounted banditry as well.: 540</p></section>
+<section class="part"><p>Bandits’ technique involved the martial skills to use various weapons, ranging from bows and arrows to swords.: 528 Another important skill was horsemanship, especially in the Northern Capital Region, where mounted banditry concentrated. As shown above, a large number of bandits were actually garrison soldiers and had access to and able usage of weapons and armors. Another skill was the ability to deploy road blocks to stop and prey on travelers.: 528</p></section>
+<section class="part"><p>Once they forcefully acquired goods and commodities, bandits had to sell them. One 1485 official report revealed that local people, some probably working as fences (see Fences in Ming China), purchased stolen animals and goods from highway bandits at lower prices.: 538–539 Robinson further points out that &quot; widespread network to dispose of the stolen livestock linked&quot; towns in the Capital Region to nearby provinces.: 538–539</p></section>
+<section class="part"><p>Neither the career nor the identity of a bandit was permanent. Some bandits actually had a settled life and were even married. Veritable Records of the Ming Dynasty relates that the great bandit Zhang Mao lived in a big mansion in his hometown Wenan.: 100–101 Similarly, Zhang&#x27;s comrades Liu Brothers and Tiger Yang had wives and children.: 112–113</p></section>
+<section class="part"><p>Bandits often operated in groups under one or more leaders. These charismatic leaders were not only skilled in fighting and riding but also possessed material and social capital. One exemplary leader was Zhang Mao of Wenan. He had assembled a massive following and by using his connection and wealth, he managed to bribe and befriend important eunuchs in the court.: 100–101</p></section>
+<section class="part"><p>Of course, the Ming government used a heavy hand to crack down on banditry. Local commanders and constables were responsible for apprehending bandits, but the emperors often dispatched special censors to cope with rampant banditry.: 107–108 Ning Gao was one of the censors of 1509, and he employed gruesome means such as display of severed heads and body parts to kill off existing bandits and to intimidate potential ones.: 107–108 Other than escaping to difficult terrains, powerful bandits used their connections with high-standing figures in the capital to negotiate safety. In one occasion, the influential eunuch Zhang Zhong helped his sworn brother Zhang Mao to negotiate with a commander sent to hunt down local bandits.: 105–106 However, such patronage did not guarantee immunity. An effective and determined official, empowered by influential superiors or eunuchs, could pose a severe threat to bandits’ survival. Through a well-planned raid, Ning Gao, a client of another powerful eunuch Liu Jin, successfully wounded and captured Zhang Mao, who was then transported to Beijing and executed.: 109</p></section>
+<section class="part"><p>Even though bandits were subject to capital punishment, they could still be incorporated into the regime, serving as local police forces and personal soldiers employed by officials to secure order and suppress bandits.: 82–83 Such transition was not permanent and could often be reversed. Tiger Yang once served as a personal military retainer of the aforementioned Ning Gao before turning to banditry; similarly, when facing unemployment, some of Ning&#x27;s former &quot;bandit catchers&quot; simply joined the bandit leaders Liu Brothers.: 112–113</p></section>
+<section class="part"><p>The career of banditry often led leaders to assemble more bandits and army deserters and organize predatory gangs into active rebel groups. One example was Gao Yingxiang, who started as a mounted bandit in Shaanxi and later became an important rebel leader in late Ming. Another example would be Deng Maoqi, a bandit in Fujian who perpetrated robbery on roads and in villages in the late 1440s. His gang of bandits eventually grew into a rebel army and Deng conducted attacks on the government in Fujian. Bandit-rebels were not only common in late Ming. In 1510 and 1511, several bandit gangs under the leadership of Liu Brothers, Tiger Yang raided and plundered Shandong and Henan.: 122–124 Their illegal actions eventually evolved into open rebellion against the Ming Dynasty as they blatantly besieged cities, seized imperial weaponry, extended area of operation southward, and even assumed rhetoric and attire of an imperial dynasty.: 126–134 The rebellion took the Ming almost two years to crush.: 153</p></section>
+<section class="part"><p>Similarly, small groups of local bandits could also end up joining larger groups of rebels. Robinson points out that bandits obviously perceived the benefits of supporting rebel cause but they also could be repelled to join; as a result, the 1510s rebels attracted a lot of local bandits and outlaws as they moved from one place to another.: 135, 140</p></section>
+<section class="part"><p>Marauding was one of the most common peasant reactions to oppression and hardship. In early Republican China, the growth of warlord armies during the Warlord era was also accompanied by a dramatic increase in bandit activity exploiting the lawlessness. By 1930, the total bandit population was estimated to be 20 million.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>اللصوصية هي أعمال الغزو أو السرقة، التي تتم أحيانًا في مجموعات شبه منظمة. يُعرف الشخص الذي يشارك في أعمال اللصوصية بقطاع الطرق ويرتكب في المقام الأول جرائم مثل السرقة وقطع الطرق والقرصنة والسرقة.</p></section>
+<section class="part"><h2>التعاريف</h2></section>
+<section class="part"><p>كلمة قطاع الطرق، وهي كلمة كانت تستخدم باللغة الإنجليزية حوالي تسعينيات القرن السادس عشر، مشتقة من كلمة بانديتو الإيطالية (جمع بانديتي). تم استخدام كلمة اللصوصية لأول مرة في عام 1861. وتشير عادة إلى فرد تم حظره من قبل الدولة وشارك في السرقة.</p></section>
+<section class="part"><p>في الاستخدام الحديث، أصبحت الكلمة مرادفة لكلمة "لص"، ومن هنا جاء مصطلح "قطاع الطرق ذو الذراع الواحدة" لآلات القمار التي يمكن أن تترك المقامر بلا مال.</p></section>
+<section class="part"><h2>قطاع الطرق الاجتماعي</h2></section>
+<section class="part"><p>"اللصوصية الاجتماعية" هو مصطلح اخترعه المؤرخ إريك هوبسباوم في كتابه الصادر عام 1959 بعنوان "المتمردون البدائيون"، وهو دراسة لأشكال المقاومة الشعبية التي تتضمن أيضًا سلوكًا يوصف بأنه غير قانوني. قام بتوسيع المجال بشكل أكبر في دراسة قطاع الطرق عام 1969. اللصوصية الاجتماعية هي ظاهرة واسعة الانتشار حدثت في العديد من المجتمعات عبر التاريخ المسجل، ولا تزال أشكال اللصوصية الاجتماعية موجودة، كما يتضح من القرصنة وعصابات الجريمة المنظمة.</p></section>
+<section class="part"><h2>التاريخ</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Dalton_Gang_memento_mori_1892.jpg/250px-Dalton_Gang_memento_mori_1892.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Members of the Dalton Gang on display following the Battle of Coffeyville in 1892 – left to right: Bill Power, Bob Dalton, Grat Dalton, and Dick Broadwell - Unknown authorUnknown author, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Dalton_Gang_memento_mori_1892.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>أوروبا</h2></section>
+<section class="part"><p>يصور التقليد بارونات اللصوص الألمان في العصور الوسطى على أنهم قطاع طرق.</p></section>
+<section class="part"><p>في فرنسا وأجزاء أخرى من أوروبا الغربية، أصبحت العصابات الكبيرة من الرجال المسلحين شكلاً مهمًا من أشكال اللصوصية خلال فترات الحرب الطويلة. خلال حرب المائة عام، عملت مجموعات من المرتزقة والجنود الذين دعموا أنفسهم من خلال الحرب والنهب في مناطق واسعة من فرنسا. بعد معاهدة بريتيني عام 1360، شكل الجنود العاطلون عن العمل أو انضموا إلى العصابات التي واصلت مداهمة ونهب الريف، بما في ذلك تارد فينوس سيئة السمعة. وكانت بعض هذه الشركات منظمة للغاية ويمكن أن يصل عددها إلى مئات أو آلاف من الرجال المسلحين.</p></section>
+<section class="part"><p>في منطقة البلقان تحت الحكم العثماني، كانت الجماعات المسلحة المعروفة باسم "هاجدوك" نشطة منذ القرن الخامس عشر على الأقل. لقد عملوا بشكل عام في مجموعات صغيرة من المناطق الجبلية وافترسوا المسؤولين والتجار والمسافرين. غالبًا ما صورتهم تقاليد البلقان اللاحقة كأبطال شعبيين ومقاتلين ضد الحكم العثماني، على الرغم من أن أنشطتهم شملت أيضًا أعمال اللصوصية العادية.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Cornelis_de_Wael_-_Attack_of_brigands.jpeg/250px-Cornelis_de_Wael_-_Attack_of_brigands.jpeg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A 17th-century bandit attack as depicted by Flemish painter Cornelis de Wael. - Cornelis de Wael, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Cornelis_de_Wael_-_Attack_of_brigands.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في إيطاليا في أواخر القرن السادس عشر، قام قاطع الطريق ماركو سيارا بتجميع عدة مجموعات أصغر في قوة مسلحة كبيرة ومنظمة تنظيمًا جيدًا تعمل بين الولايات البابوية ومملكة نابولي. أطلق على نفسه لقب Re della Campagna ("ملك كامبانيا") وكان قادرًا على مقاومة القوات الحكومية لعدة سنوات. توضح أنشطته كيف يمكن لمجموعات قطاع الطرق اكتساب التنظيم العسكري والنفوذ السياسي في أوائل أوروبا الحديثة.</p></section>
+<section class="part"><p>خلال السنوات الخمس التي سبقت وفاته في عام 1590، تم إعدام حوالي 5000 من قطاع الطرق في عهد البابا سيكستوس الخامس، بينما ما زال ما يقدر بنحو 27000 آخرين طلقاء في وسط إيطاليا.</p></section>
+<section class="part"><p>في المناطق الحدودية الأنجلو اسكتلندية، نفذ نهر الحدود غارات منظمة وسرقة الماشية وأشكال أخرى من اللصوصية عبر الحدود طوال القرن السادس عشر.</p></section>
+<section class="part"><p>اللصوصية أو قطع الطرق، على الرغم من وجودها في إيطاليا منذ عصور ما قبل التاريخ، أصبحت منتشرة بشكل خاص في جنوب إيطاليا بعد توحيد إيطاليا في ستينيات القرن التاسع عشر. كان قطاع الطرق مثل كارمين كروكو، وميشلينا دي سيزار، ونينكو نانكو، ونيكولا نابوليتانو نشطين خلال هذه الفترة، وفي النهاية طوروا أتباعًا كأبطال شعبيين. استمرت قطع الطرق في جنوب إيطاليا بشكل متقطع بعد سبعينيات القرن التاسع عشر، حيث شكل قطاع الطرق مثل جوزيبي موسولينو وفرانشيسكو باولو فارسالونا عصابات قطاع الطرق في مطلع القرن العشرين. شكّل سلفاتوري جوليانو وجاسبار بيسكيوتا مجموعة من قطاع الطرق في صقلية في الأربعينيات إلى الخمسينيات من القرن الماضي، وأصبحا يُعرفان بالمثل بالأبطال الشعبيين. تتمتع سردينيا بتاريخ طويل من أعمال اللصوصية، حيث تعد مجموعة قطاع الطرق والاختطاف أنونيما ساردا أحدث مظهر لهذه الظاهرة.</p></section>
+<section class="part"><p>في أوروبا التي احتلها النازيون من عام 1939 إلى عام 1945، صورت العقيدة الألمانية Bandenbekämpfung ("قتال قطاع الطرق") معارضي الرايخ الجرماني الأكبر على أنهم "قطاع طرق" - مجرمون خطرون لا يستحقون أي اعتبار كبشر. قمعت السلطات الألمانية المعارضة الحزبية بأقصى قدر من القوة، وعادةً، من خلال العبودية الجماعية للمدنيين من المناطق التي يسيطر عليها الحزبيون.</p></section>
+<section class="part"><h2>الصين</h2></section>
+<section class="part"><p>تم تعريف اللصوصية (داو، تشيانغداو) في مينغ الصين (1368–1644) من قبل حكومة مينغ على أنها ""السطو بالقوة" التي يعاقب عليها بالإعدام".: 528-529 ولكن طوال فترة الأسرة الحاكمة، دخل الناس في احتلال اللصوصية لأسباب مختلفة وكان احتلال اللصوصية سلسًا ومؤقتًا.</p></section>
+<section class="part"><p>بحلول أواخر عهد أسرة مينغ، تطورت أعمال اللصوصية إلى تمردات مسلحة واسعة النطاق. منذ أواخر عشرينيات القرن السابع عشر، ساهم الجفاف والمجاعات في نمو الجماعات المتمردة المتنقلة في شمال ووسط الصين، والتي وصفتها حكومة مينغ عادةً بقطاع الطرق المتجولين (liúkòu). نمت بعض المجموعات إلى جيوش كبيرة وسيطرت على مناطق واسعة. وكان من أبرز قادتهم لي تسيتشنغ وتشانغ شيان تشونغ، اللذين ساهمت قواتهما في انهيار حكم مينغ. استولى لي تسيتشنغ على بكين في عام 1644، وبعد ذلك انتحر آخر إمبراطور مينغ، في حين أسس تشانغ شيان تشونغ أسرة شي التي لم تدم طويلاً في سيتشوان.</p></section>
+<section class="part"><p>كانت مينغ الصين مجتمعًا زراعيًا إلى حد كبير، وقد لاحظ المراقبون المعاصرون أن المجاعة والمصاعب اللاحقة غالبًا ما تؤدي إلى أعمال اللصوصية. كان على الفلاحين أن يتخذوا "اختيارًا عقلانيًا" بين البقاء على قيد الحياة في الظروف القاسية والبقاء على قيد الحياة من خلال أنشطة اللصوصية غير القانونية. ويحدد عوامل مهمة متعددة في حسابات الفلاحين حول ما إذا كانوا سيصبحون قطاع طرق أم لا، مثل قدرة الحكومة على معاقبة قطاع الطرق.: 83-90 ويخلص تونغ إلى أن "نموذج الاختيار العقلاني الخاص به يتنبأ بأنه سيكون هناك المزيد من التمردات واللصوصية حيث يكون احتمال البقاء على قيد الحياة في المشقة ضئيلًا ولكن احتمال البقاء على قيد الحياة كخارج عن القانون هو الحد الأقصى.": 93 ونتيجة لذلك، يجد تونغ أن اللصوصية، مثل الأنواع الأخرى من العنف الجماعي، نمط مكاني وزماني.: 6 كانت أعمال اللصوصية منتشرة بشكل خاص في المقاطعات الجنوبية (أبرزها قوانغدونغ وفوجيان) والنصف الثاني من الأسرة (1506-1644).: 45-49</p></section>
+<section class="part"><p>ومع ذلك، كان لشمال الصين وفترة مينغ الوسطى (1450-1525) نصيبهم العادل من أعمال اللصوصية. كانت اللصوصية المركبة هي النوع الرئيسي والمنتشر من اللصوصية التي ابتليت بها الطرق حول العاصمة بكين والمناطق المحيطة بها، وتم إدارتها وتسمى باسم منطقة العاصمة.: 529-530 Xiangmazei (صفير قطاع الطرق السهام) كانت فئة من قطاع الطرق الخيالة سميت على اسم ممارستهم لإطلاق سهام صفير لتنبيه ضحاياهم.: 529-530 صفير قطاع الطرق السهام أزعجت منطقة العاصمة طوال العقود الثلاثة الأولى من القرن السادس عشر. القرن.: 529-530 لقد شكلوا تهديدًا خطيرًا لدرجة أن الشرطة أولت لهم اهتمامًا خاصًا، والفشل في القبض عليهم في الوقت المحدد أدى إلى عقوبة أشد (يمكن العثور على مزيد من المعلومات حول نظام العدالة في مينغ في تاريخ العدالة الجنائية).: 543</p></section>
+<section class="part"><p>يحدد مؤرخ مينغ ديفيد إم روبنسون بعض الأسباب البارزة لأعمال اللصوصية في منطقة العاصمة. كانت المنطقة محرومة زراعيًا بسبب الفيضانات المستمرة، وبالتالي عاش الفلاحون في كثير من الأحيان في فقر. علاوة على ذلك، قدم اقتصاد المنطقة فرصًا وفيرة لسرقة الطرق السريعة. بالإضافة إلى اقتصاد بكين المتطور للغاية، احتوت المنطقة أيضًا على العديد من المدن التجارية؛ لم تجتذب هذه المدن التجار فحسب، بل جذبت قطاع الطرق أيضًا.: ​​532-533 يشير روبنسون أيضًا إلى أن العديد من الخصيان في بكين لجأوا إلى اللصوصية.: 535 كما أوضح شيه شان هنري تساي، كان الإخصاء الذاتي مجرد طريقة أخرى للهروب من الفقر؛ وعندما فشلت مجموعة من الخصيان في العثور على عمل في القصر، غالبًا ما لجأوا إلى عنف الغوغاء.</p></section>
+<section class="part"><p>تضم منطقة العاصمة أيضًا عددًا كبيرًا من الجنود الذين يتبعون نظام مينغ العسكري الوراثي، وكان جزء كبير من قطاع الطرق جنودًا متمركزين في المنطقة.: 536–37 في عام 1449، هاجم الجنود المنغوليون في خدمة مينغ منطقة بكين ونهبوها. المضيق" أجبر الجنود على استخدام وسائل غير قانونية لكسب لقمة العيش. 56 كما أتاحت السياسات والظروف في منطقة العاصمة فرصًا للجنود وقطاع الطرق لتفادي العقوبات الحكومية. خلال عهد أسرة مينغ، تم فصل السلطات القضائية العسكرية والمدنية.58 وكان هذا مثيرًا للقلق بشكل خاص عندما كان الجنود يعيشون بعيدًا عن رؤسائهم: عندما ارتكب الجنود عمليات سطو، لم يكن لدى المسؤولين المدنيين أي سلطة قضائية أو سلطة لإلقاء القبض عليهم.59. كما خلقت سياسة نقل الحاميات القريبة إلى بكين للتدريب السنوي فرصًا لقطع الطرق. أفاد أحد المسؤولين أن الجنود الذين يسافرون عبر القناة الكبرى من الحاميات المجاورة إلى العاصمة ارتكبوا عمليات سطو وقتل ضد المسافرين والتجار المدنيين؛ على الأرض، وقع هؤلاء الجنود في قطاع الطرق أيضًا.: 540</p></section>
+<section class="part"><p>تضمنت تقنية قطاع الطرق المهارات القتالية لاستخدام أسلحة مختلفة، بدءًا من الأقواس والسهام إلى السيوف. ومن المهارات المهمة الأخرى هي الفروسية، خاصة في منطقة العاصمة الشمالية، حيث تتركز أعمال قطع الطرق على الخيالة. كما هو موضح أعلاه، كان عدد كبير من قطاع الطرق في الواقع جنودًا في الحامية وكان لديهم إمكانية الوصول إلى الأسلحة والدروع واستخدامها بشكل قادر. ومن المهارات الأخرى القدرة على نشر حواجز الطرق لإيقاف المسافرين وتفترسهم.: 528</p></section>
+<section class="part"><p>بمجرد حصولهم على السلع والسلع بالقوة، كان على قطاع الطرق بيعها. كشف أحد التقارير الرسمية لعام 1485 أن السكان المحليين، الذين ربما يعمل بعضهم كأسوار (انظر الأسوار في الصين المينغية)، اشتروا حيوانات وبضائع مسروقة من قطاع الطرق على الطرق السريعة بأسعار أقل. ويشير روبنسون أيضًا إلى أن "شبكة واسعة النطاق للتخلص من الماشية المسروقة مرتبطة" بالمدن في منطقة العاصمة بالمقاطعات المجاورة.: 538-539</p></section>
+<section class="part"><p>لم تكن مهنة ولا هوية قطاع الطرق دائمة. في الواقع، كان لبعض قطاع الطرق حياة مستقرة وكانوا متزوجين. تشير السجلات الحقيقية لسلالة مينغ إلى أن قاطع الطريق العظيم تشانغ ماو عاش في قصر كبير في مسقط رأسه وينان. وبالمثل، كان لرفاق تشانغ ليو براذرز وتايجر يانغ زوجات وأطفال.: 112-113</p></section>
+<section class="part"><p>غالبًا ما يعمل قطاع الطرق في مجموعات تحت قيادة واحد أو أكثر. لم يكن هؤلاء القادة الكاريزميون ماهرين في القتال وركوب الخيل فحسب، بل كانوا يمتلكون أيضًا رأس المال المادي والاجتماعي. كان أحد القادة المثاليين هو تشانغ ماو من وينان. لقد جمع عددًا كبيرًا من المتابعين، وباستخدام علاقاته وثروته، تمكن من رشوة وتكوين صداقات مع الخصيان المهمين في المحكمة.: 100-101</p></section>
+<section class="part"><p>وبطبيعة الحال، استخدمت حكومة مينغ يداً ثقيلة للقضاء على قطاع الطرق. كان القادة والشرطيون المحليون مسؤولين عن القبض على قطاع الطرق، لكن الأباطرة غالبًا ما أرسلوا رقباء خاصين للتعامل مع أعمال اللصوصية المتفشية.: 107-108 كان نينغ جاو أحد الرقباء في عام 1509، واستخدم وسائل مروعة مثل عرض الرؤوس المقطوعة وأجزاء الجسم لقتل قطاع الطرق الحاليين وترهيب قطاع الطرق المحتملين.: 107-108 بخلاف الهروب إلى التضاريس الصعبة، كان الأقوياء استخدم قطاع الطرق علاقاتهم مع شخصيات رفيعة المستوى في العاصمة للتفاوض بشأن السلامة. في إحدى المناسبات، ساعد الخصي ذو النفوذ تشانغ تشونغ شقيقه المحلف تشانغ ماو في التفاوض مع قائد أُرسل لمطاردة قطاع الطرق المحليين. ومع ذلك، فإن مثل هذه الرعاية لم تضمن الحصانة. إن المسؤول الفعال والحازم، الذي يتم تمكينه من قبل رؤسائه أو الخصيان ذوي النفوذ، يمكن أن يشكل تهديدًا خطيرًا لبقاء قطاع الطرق. من خلال غارة مخططة جيدًا، نجح نينغ جاو، عميل خصي قوي آخر ليو جين، في إصابة وأسر تشانغ ماو، الذي تم نقله بعد ذلك إلى بكين وإعدامه.: 109</p></section>
+<section class="part"><p>على الرغم من أن قطاع الطرق كانوا يخضعون لعقوبة الإعدام، إلا أنه لا يزال من الممكن دمجهم في النظام، حيث يعملون كقوات شرطة محلية وجنود شخصيين يستخدمهم المسؤولون لتأمين النظام وقمع قطاع الطرق. لم يكن هذا التحول دائمًا ويمكن عكسه في كثير من الأحيان. خدم Tiger Yang ذات مرة كخادم عسكري شخصي لـ Ning Gao المذكور أعلاه قبل أن يتحول إلى اللصوصية. وبالمثل، عند مواجهة البطالة، انضم بعض "صائدي قطاع الطرق" السابقين في نينغ ببساطة إلى قادة قطاع الطرق ليو براذرز.: 112-113</p></section>
+<section class="part"><p>غالبًا ما أدت مهنة اللصوصية إلى قيام القادة بتجميع المزيد من قطاع الطرق والفارين من الجيش وتنظيم العصابات المفترسة في مجموعات متمردة نشطة. أحد الأمثلة كان جاو ينجكسيانج، الذي بدأ كقاطع طريق في شنشي وأصبح فيما بعد زعيمًا مهمًا للمتمردين في أواخر مينغ. مثال آخر هو دينغ ماوكي، قاطع طريق في فوجيان ارتكب عمليات سطو على الطرق والقرى في أواخر أربعينيات القرن الخامس عشر. نمت عصابته من قطاع الطرق في النهاية إلى جيش متمرد وشن دينغ هجمات على الحكومة في فوجيان. لم يكن متمردو قطاع الطرق شائعين في أواخر عهد مينغ فحسب. في عامي 1510 و1511، داهمت العديد من عصابات قطاع الطرق تحت قيادة ليو براذرز، تايجر يانج، ونهبت شاندونغ وخنان. تطورت أعمالهم غير القانونية في النهاية إلى تمرد مفتوح ضد أسرة مينغ حيث حاصروا المدن بشكل صارخ، واستولوا على الأسلحة الإمبراطورية، ووسعوا منطقة العمليات جنوبًا، بل وافترضوا خطابًا وملابسًا لسلالة إمبراطورية. 126-134 استغرق التمرد ما يقرب من عامين لسحق مينغ.: 153</p></section>
+<section class="part"><p>وبالمثل، قد ينتهي الأمر بمجموعات صغيرة من قطاع الطرق المحليين إلى الانضمام إلى مجموعات أكبر من المتمردين. يشير روبنسون إلى أن قطاع الطرق أدركوا بوضوح فوائد دعم قضية المتمردين ولكن من الممكن أيضًا صدهم للانضمام؛ ونتيجة لذلك، اجتذب متمردو العقد الأول من القرن السادس عشر الكثير من قطاع الطرق المحليين والخارجين عن القانون أثناء انتقالهم من مكان إلى آخر.: 135، 140</p></section>
+<section class="part"><p>كان النهب أحد أكثر ردود فعل الفلاحين شيوعًا على القمع والمصاعب. في أوائل الصين الجمهورية، كان نمو جيوش أمراء الحرب خلال عصر أمراء الحرب مصحوبًا أيضًا بزيادة كبيرة في نشاط قطاع الطرق الذين يستغلون الفوضى. بحلول عام 1930، قُدر إجمالي عدد قطاع الطرق بنحو 20 مليونًا.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="sacra-corona-unita">Sacra Corona Unita</a></div></div></div>
+<div class="film" style="margin-top:26px;padding:18px 22px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Film: " data-ar="فيلم: ">Film: </span><b style="color:var(--acc);font-weight:500">Seven Samurai (1965)</b></div>
+<div class="rate" data-k="banditry" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Banditry" target="_blank" rel="noopener">Wikipedia &mdash; Banditry</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: http://www.prato.linux.it/~lmasetti/antiwarsongs/canzone.php?id=4065&amp;l, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Banditry" target="_blank" rel="noopener">ويكيبيديا &mdash; Banditry</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: http://www.prato.linux.it/~lmasetti/antiwarsongs/canzone.php?id=4065&amp;l, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

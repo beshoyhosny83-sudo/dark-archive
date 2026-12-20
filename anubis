@@ -1,0 +1,297 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Anubis" data-title-ar="Anubis"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anubis &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/anubis"><meta property="og:url" content="https://strange-history.pages.dev/anubis"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Anubis"><meta property="og:description" content="Anubis (/əˈnjuːbɪs/ ⓘ; Ancient Greek: Ἄνουβις), also known as Inpu, Inpw, Jnpw, or Anpu in Ancient Egyptian (Coptic: ⲁⲛⲟⲩⲡ, romanized: Anoup), is the ">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Egypt" data-ar="مصر">Egypt</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Egypt" data-ar="مصر">Egypt</div><h1 data-en="Anubis" data-ar="Anubis">Anubis</h1>
+<p class="hook" data-en="Anubis (/əˈnjuːbɪs/ ⓘ; Ancient Greek: Ἄνουβις), also known as Inpu, Inpw, Jnpw, or Anpu in Ancient Egyptian (Coptic: ⲁⲛⲟⲩⲡ, romanized: Anoup), is the god of funerary rites, protector of graves, and guide to the…" data-ar="">Anubis (/əˈnjuːbɪs/ ⓘ; Ancient Greek: Ἄνουβις), also known as Inpu, Inpw, Jnpw, or Anpu in Ancient Egyptian (Coptic: ⲁⲛⲟⲩⲡ, romanized: Anoup), is the god of funerary rites, protector of graves, and guide to the…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>9 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,102 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Anubis (/əˈnjuːbɪs/ ⓘ; Ancient Greek: Ἄνουβις), also known as Inpu, Inpw, Jnpw, or Anpu in Ancient Egyptian (Coptic: ⲁⲛⲟⲩⲡ, romanized: Anoup), is the god of funerary rites, protector of graves, and guide to the underworld in ancient Egyptian religion, usually depicted as a canine or a man with a canine head.</p></section>
+<section class="part"><p>Like many ancient Egyptian deities, Anubis assumed different roles in various contexts. Depicted as a protector of graves as early as the First Dynasty (c. 3100 – c. 2890 BC), Anubis was also an embalmer. By the Middle Kingdom (c. 2055–1650 BC), he was replaced by Osiris in his role as lord of the underworld. One of his prominent roles was as a god who ushered souls into the afterlife. He attended the weighing scale during the &quot;Weighing of the Heart&quot;, in which it was determined whether a soul would be allowed to enter the realm of the dead. Anubis is one of the most frequently depicted and mentioned gods in the Egyptian pantheon; however, few major myths involved him.</p></section>
+<section class="part"><p>Anubis was depicted in black, a color that symbolized regeneration, life, the soil of the Nile River, and the discoloration of the corpse after embalming. Anubis is associated with Wepwawet, another Egyptian god portrayed with a dog&#x27;s head or in canine form, but with grey or white fur. Historians assume that the two figures were eventually combined. Anubis&#x27;s female counterpart is Anput. His daughter is the serpent goddess Kebechet.</p></section>
+<section class="part"><h2>Name</h2></section>
+<section class="part"><p>&quot;Anubis&quot; is a Greek rendering of this god&#x27;s Egyptian name. Before the Greeks arrived in Egypt, around the 7th century BC, the god was known as Anpu or Inpu. The root of the name in ancient Egyptian language means &quot;a royal child.&quot; Inpu has a root to &quot;inp&quot;, which means &quot;to decay.&quot; The god was also known as &quot;First of the Westerners,&quot; &quot;Lord of the Sacred Land,&quot; &quot;He Who is Upon his Sacred Mountain,&quot; &quot;Ruler of the Nine Bows,&quot; &quot;The Dog who Swallows Millions,&quot; &quot;Master of Secrets,&quot; &quot;He Who is in the Place of Embalming,&quot; and &quot;Foremost of the Divine Booth.&quot; The positions that he had were also reflected in the titles he held such as &quot;He Who Is upon His Mountain,&quot; &quot;Lord of the Sacred Land,&quot; &quot;Foremost of the Westerners,&quot; and &quot;He Who Is in the Place of Embalming.&quot;</p></section>
+<section class="part"><p>In the Old Kingdom (c. 2686 BC – c. 2181 BC), the standard way of writing his name in hieroglyphs was composed of the sound signs inpw followed by a jackal over a ḥtp sign:</p></section>
+<section class="part"><p>A new form with the jackal on a tall stand appeared in the late Old Kingdom and became common thereafter:</p></section>
+<section class="part"><p>Anubis&#x27;s name jnpw was possibly pronounced [aˈna.pʰa(w)], based on Coptic Anoup and the Akkadian transcription ⟨a-na-pa⟩ (𒀀𒈾𒉺) in the name &lt;ri-a-na-pa&gt; &quot;Reanapa&quot; that appears in Amarna letter EA 315. However, this transcription may also be interpreted as rˁ-nfr, a name similar to that of Prince Ranefer of the Fourth Dynasty.</p></section>
+<section class="part"><h2>History</h2></section>
+<section class="part"><p>In Egypt&#x27;s Early Dynastic period (c. 3100 – c. 2686 BC), Anubis was portrayed in full animal form, with a &quot;jackal&quot; head and body. A jackal god, probably Anubis, is depicted in stone inscriptions from the reigns of Hor-Aha, Djer, and other pharaohs of the First Dynasty. Since Predynastic Egypt, when the dead were buried in shallow graves, jackals had been strongly associated with cemeteries because they were scavengers that uncovered human bodies and ate their flesh. In the spirit of &quot;fighting like with like,&quot; a jackal was chosen to protect the dead, because &quot;a common problem (and cause of concern) must have been the digging up of bodies, shortly after burial, by jackals and other wild dogs which lived on the margins of the cultivation.&quot;</p></section>
+<section class="part"><p>In the Old Kingdom, Anubis was the most important god of the dead. He was replaced in that role by Osiris during the Middle Kingdom (2000–1700 BC). In the Roman era, which started in 30 BC, tomb paintings depict him holding the hand of deceased persons to guide them to Osiris.</p></section>
+<section class="part"><p>The parentage of Anubis varied between myths, times and sources. In early mythology, he was portrayed as a son of Ra. In the Coffin Texts, which were written in the First Intermediate Period (c. 2181–2055 BC), Anubis is the son of either the cow goddess Hesat or the cat-headed Bastet. Another tradition depicted him as the son of Ra and Nephthys. More commonly, however, he is recognized as the offspring of Osiris and Isis. In later periods, particularly during the Ptolemaic era, Anubis was sometimes described as the son of Isis and Serapis, a Hellenized form of Osiris designed to appeal to Egypt&#x27;s growing Greek population. The Greek Plutarch (c. 40–120 AD) reported a tradition that Anubis was the illegitimate son of Nephthys and Osiris, but that he was adopted by Osiris&#x27;s wife Isis:</p></section>
+<section class="part"><p>For when Isis found out that Osiris loved her sister and had relations with her in mistaking her sister for herself, and when she saw a proof of it in the form of a garland of clover that he had left to Nephthys – she was looking for a baby, because Nephthys abandoned it at once after it had been born for fear of Set; and when Isis found the baby helped by the dogs which with great difficulties lead her there, she raised him and he became her guard and ally by the name of Anubis.</p></section>
+<section class="part"><p>George Hart sees this story as an &quot;attempt to incorporate the independent deity Anubis into the Osirian pantheon.&quot; An Egyptian papyrus from the Roman period (30–380 AD) simply called Anubis the &quot;son of Isis.&quot; In Nubia, Anubis was seen as the husband of his mother Nephthys.</p></section>
+<section class="part"><p>In the Ptolemaic period (350–30 BC), when Egypt became a Hellenistic kingdom ruled by Greek pharaohs, Anubis was merged with the Greek god Hermes, becoming Hermanubis. The two gods were considered similar because they both guided souls to the afterlife. The center of this cult was in uten-ha/Sa-ka/ Cynopolis, a place whose Greek name means &quot;city of dogs.&quot; In Book XI of The Golden Ass by Apuleius, there is evidence that the worship of this god was continued in Rome through at least the 2nd century. Indeed, Hermanubis also appears in the alchemical and hermetical literature of the Middle Ages and the Renaissance.</p></section>
+<section class="part"><p>Although the Greeks and Romans typically scorned Egyptian animal-headed gods as bizarre and primitive (Anubis was mockingly called &quot;Barker&quot; by the Greeks), Anubis was sometimes associated with Sirius in the heavens and Cerberus and Hades in the underworld. In his dialogues, Plato often has Socrates utter oaths &quot;by the dog&quot; (Greek: kai me ton kuna), &quot;by the dog of Egypt&quot;, and &quot;by the dog, the god of the Egyptians&quot;, both for emphasis and to appeal to Anubis as an arbiter of truth in the underworld.</p></section>
+<section class="part"><h2>Embalmer</h2></section>
+<section class="part"><p>As jmy-wt (Imiut or the Imiut fetish) &quot;He who is in the place of embalming&quot;, Anubis was associated with mummification. He was also called ḫnty zḥ-nṯr &quot;He who presides over the god&#x27;s booth&quot;, in which &quot;booth&quot; could refer either to the place where embalming was carried out or the pharaoh&#x27;s burial chamber.</p></section>
+<section class="part"><p>In the Osiris myth, Anubis helped Isis to embalm Osiris. Indeed, when the Osiris myth emerged, it was said that after Osiris had been killed by Set, Osiris&#x27;s organs were given to Anubis as a gift. With this connection, Anubis became the patron god of embalmers; during the rites of mummification, illustrations from the Book of the Dead often show a wolf-mask-wearing priest supporting the upright mummy.</p></section>
+<section class="part"><h2>Protector of tombs</h2></section>
+<section class="part"><p>Anubis was a protector of graves and cemeteries. Several epithets attached to his name in Egyptian texts and inscriptions referred to that role. Khenty-Amentiu, which means &quot;foremost of the westerners&quot; and was also the name of a different canine funerary god, alluded to his protecting function because the dead were usually buried on the west bank of the Nile. He took other names in connection with his funerary role, such as tpy-ḏw.f (Tepy-djuef) &quot;He who is upon his mountain&quot; (i.e. keeping guard over tombs from above) and nb-t3-ḏsr (Neb-ta-djeser) &quot;Lord of the sacred land&quot;, which designates him as a god of the desert necropolis.</p></section>
+<section class="part"><p>The Jumilhac papyrus recounts another tale where Anubis protected the body of Osiris from Set. Set attempted to attack the body of Osiris by transforming himself into a leopard. Anubis stopped and subdued Set, however, and he branded Set&#x27;s skin with a hot iron rod. Anubis then flayed Set and wore his skin as a warning against evil-doers who would desecrate the tombs of the dead. Priests who attended to the dead wore leopard skin in order to commemorate Anubis&#x27;s victory over Set. The legend of Anubis branding the hide of Set in leopard form was used to explain how the leopard got its spots.</p></section>
+<section class="part"><h2>Guide of souls</h2></section>
+<section class="part"><p>By the late pharaonic era (664–332 BC), Anubis was often depicted as guiding individuals across the threshold from the world of the living to the afterlife. Though a similar role was sometimes performed by the cow-headed Hathor, Anubis was more commonly chosen to fulfill that function. Greek writers from the Roman period of Egyptian history designated that role as that of &quot;psychopomp&quot;, a Greek term meaning &quot;guide of souls&quot; that they used to refer to their own god Hermes, who also played that role in Greek religion. Funerary art from that period represents Anubis guiding either men or women dressed in Greek clothes into the presence of Osiris, who by then had long replaced Anubis as ruler of the underworld.</p></section>
+<section class="part"><h2>Weigher of hearts</h2></section>
+<section class="part"><p>One of the roles of Anubis was as the &quot;Guardian of the Scales.&quot; The critical scene depicting the weighing of the heart, in the Book of the Dead, shows Anubis performing a measurement that determined whether the person was worthy of entering the realm of the dead (the underworld, known as Duat). By weighing the heart of a deceased person against ma&#x27;at, who was often represented as an ostrich feather, Anubis dictated the fate of souls. Souls heavier than a feather would be devoured by Ammit, and souls lighter than a feather would ascend to a heavenly existence.</p></section>
+<section class="part"><h2>Portrayal in art</h2></section>
+<section class="part"><p>Anubis was one of the most frequently represented deities in ancient Egyptian art. He is depicted in royal tombs as early as the First Dynasty. The god is typically treating a king&#x27;s corpse, providing sovereign to mummification rituals and funerals, or standing with fellow gods at the Weighing of the Heart of the Soul in the Hall of Two Truths. One of his most popular representations is of him, with the body of a man and the head of a jackal with pointed ears, standing or kneeling, holding a gold scale while a heart of the soul is being weighed against Ma&#x27;at&#x27;s white truth feather.</p></section>
+<section class="part"><p>In the early dynastic period, he was depicted in animal form, as a black canine. Anubis&#x27;s distinctive black color did not represent the animal, rather it had several symbolic meanings. It represented &quot;the discolouration of the corpse after its treatment with natron and the smearing of the wrappings with a resinous substance during mummification.&quot; Being the color of the fertile silt of the River Nile, to Egyptians, black also symbolized fertility and the possibility of rebirth in the afterlife. In the Middle Kingdom, Anubis was often portrayed as a man with the head of a jackal. The African jackal was the species depicted and the template of numerous Ancient Egyptian deities, including Anubis. An extremely rare depiction of him in fully human form was found in a chapel of Ramesses II in Abydos.</p></section>
+<section class="part"><p>Anubis is often depicted wearing a ribbon and holding a nḫ3ḫ3 &quot;flail&quot; in the crook of his arm. Another of Anubis&#x27;s attributes was the jmy-wt or imiut fetish, named for his role in embalming. In funerary contexts, Anubis is shown either attending to a deceased person&#x27;s mummy or sitting atop a tomb protecting it. New Kingdom tomb-seals also depict Anubis sitting atop the nine bows that symbolize his domination over the enemies of Egypt.</p></section>
+<section class="part"><h2>Worship</h2></section>
+<section class="part"><p>Although he does not appear in many myths, he was extremely popular with Egyptians and those of other cultures. The Greeks linked him to their god Hermes, the god who guided the dead to the afterlife. The pairing was later known as Hermanubis. Anubis was heavily worshipped because, despite modern beliefs, he gave the people hope. People marveled in the guarantee that their body would be respected at death, their soul would be protected and justly judged.</p></section>
+<section class="part"><p>Anubis had male priests who sported wood masks with the god&#x27;s likeness when performing rituals. His cult center was at Cynopolis in Upper Egypt but memorials were built everywhere and he was universally revered in every part of the nation.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>أنوبيس (/əˈnjuːbɪs/ ⓘ; اليونانية القديمة: Ἄνουβις)، المعروف أيضًا باسم Inpu، Inpw، Jnpw، أو Anpu في المصرية القديمة (القبطية: ⲁⲛⲟⲩⲡ، بالحروف اللاتينية: Anoup)، هو إله الطقوس الجنائزية، وحامي المقابر، ودليل العالم السفلي في الديانة المصرية القديمة. عادة ما يتم تصويره على أنه ناب أو رجل برأس ناب.</p></section>
+<section class="part"><p>مثل العديد من الآلهة المصرية القديمة، تولى أنوبيس أدوارًا مختلفة في سياقات مختلفة. تم تصوير أنوبيس على أنه حامي القبور في وقت مبكر من الأسرة الأولى (حوالي 3100 - حوالي 2890 قبل الميلاد)، وكان أنوبيس أيضًا محنطًا. بحلول عصر الدولة الوسطى (حوالي 2055-1650 قبل الميلاد)، تم استبداله بأوزوريس في دوره كسيد للعالم السفلي. كان أحد أدواره البارزة هو دور الإله الذي يرشد النفوس إلى الحياة الآخرة. لقد حضر الميزان أثناء "وزن القلب"، حيث تم تحديد ما إذا كان سيتم السماح للروح بالدخول إلى عالم الموتى. أنوبيس هو أحد الآلهة الأكثر تصويرًا وذكرًا في الآلهة المصرية؛ ومع ذلك، هناك عدد قليل من الأساطير الرئيسية المتعلقة به.</p></section>
+<section class="part"><p>تم تصوير أنوبيس باللون الأسود، وهو اللون الذي يرمز إلى التجدد والحياة وتربة نهر النيل وتغير لون الجثة بعد التحنيط. يرتبط أنوبيس بـ ويبواوت، وهو إله مصري آخر يصور برأس كلب أو على شكل ناب، ولكن بفراء رمادي أو أبيض. ويفترض المؤرخون أن الشخصيتين تم دمجهما في النهاية. نظيرة أنوبيس الأنثوية هي أنبوت. ابنته هي الإلهة الثعبان كيبيشت.</p></section>
+<section class="part"><h2>الاسم</h2></section>
+<section class="part"><p>"أنوبيس" هو ترجمة يونانية للاسم المصري لهذا الإله. قبل وصول اليونانيين إلى مصر، في حوالي القرن السابع قبل الميلاد، كان الإله يُعرف باسم أنبو أو إنبو. جذر الاسم في اللغة المصرية القديمة يعني "الطفل الملكي". Inpu له جذر لـ "inp"، وهو ما يعني "الانحلال". كان الإله معروفًا أيضًا باسم "أول الغربيين"، و"رب الأرض المقدسة"، و"الذي على جبله المقدس"، و"حاكم الأقواس التسعة"، و"الكلب الذي يبتلع الملايين"، و"سيد الأسرار"، و"الذي في مكان التحنيط"، و"مقدم المقصور الإلهي". كما انعكست مواقفه في الألقاب التي حملها مثل "الذي على جبله"، و"رب الأرض المقدسة"، و"مقدم الغربيين"، و"الذي في مكان التحنيط".</p></section>
+<section class="part"><p>في عصر الدولة القديمة (حوالي 2686 قبل الميلاد - حوالي 2181 قبل الميلاد)، كانت الطريقة القياسية لكتابة اسمه بالهيروغليفية تتكون من علامات الصوت inpw متبوعة بابن آوى فوق علامة ḥtp:</p></section>
+<section class="part"><p>ظهر شكل جديد لابن آوى على منصة عالية في أواخر الدولة القديمة وأصبح شائعًا بعد ذلك:</p></section>
+<section class="part"><p>ربما تم نطق اسم أنوبيس jnpw [aˈna.pʰa(w)]، استنادًا إلى النسخ القبطي أنوب والنسخ الأكادي ⟨a-na-pa⟩ (𒀀𒈾𒉺) في الاسم &lt;ri-a-na-pa&gt; "Reanapa" الذي يظهر في حرف العمارنة EA 315. ومع ذلك، يمكن تفسير هذا النسخ أيضًا على أنه rˁ-nfr، وهو اسم مشابه لاسم الأمير رنفر من الأسرة الرابعة.</p></section>
+<section class="part"><h2>التاريخ</h2></section>
+<section class="part"><p>في عصر الأسرات المبكرة في مصر (حوالي 3100 - 2686 قبل الميلاد)، تم تصوير أنوبيس في شكل حيوان كامل، برأس وجسم "ابن آوى". تم تصوير إله ابن آوى، على الأرجح أنوبيس، في نقوش حجرية من عهد حور عحا وجر وغيرهم من فراعنة الأسرة الأولى. منذ عصر ما قبل الأسرات في مصر، عندما كان الموتى يُدفنون في مقابر ضحلة، ارتبطت بنات آوى بقوة بالمقابر لأنها كانت تقوم بالكشف عن الجثث البشرية وأكل لحمها. انطلاقًا من روح "القتال بالمثل"، تم اختيار ابن آوى لحماية الموتى، لأن "المشكلة الشائعة (وسبب القلق) كانت لا بد أن تكون انتشال الجثث، بعد وقت قصير من الدفن، من قبل ابن آوى والكلاب البرية الأخرى التي تعيش على هامش الزراعة".</p></section>
+<section class="part"><p>وفي الدولة القديمة، كان أنوبيس هو أهم إله الموتى. وقد حل محله في هذا الدور أوزوريس خلال عصر الدولة الوسطى (2000-1700 قبل الميلاد). وفي العصر الروماني الذي بدأ عام 30 قبل الميلاد، تصوره لوحات المقبرة وهو يمسك بأيدي المتوفين ليرشدهم إلى أوزوريس.</p></section>
+<section class="part"><p>تنوعت نسب أنوبيس بين الأساطير والأزمنة والمصادر. في الأساطير المبكرة، تم تصويره على أنه ابن رع. في نصوص التوابيت، التي كتبت في الفترة الانتقالية الأولى (حوالي 2181-2055 قبل الميلاد)، فإن أنوبيس هو ابن إما للإلهة البقرة هيسات أو باستت برأس القطة. تقليد آخر يصوره على أنه ابن رع ونفتيس. ولكن الأكثر شيوعًا هو أنه من نسل أوزوريس وإيزيس. في فترات لاحقة، خاصة خلال العصر البطلمي، كان أنوبيس يوصف أحيانًا بأنه ابن إيزيس وسيرابيس، وهو شكل هيليني من أوزوريس مصمم لجذب السكان اليونانيين المتزايدين في مصر. أفاد بلوتارخ اليوناني (حوالي 40-120 م) عن تقليد مفاده أن أنوبيس كان الابن غير الشرعي لنيفتيس وأوزوريس، ولكن تم تبنيه من قبل زوجة أوزوريس إيزيس:</p></section>
+<section class="part"><p>لأنه عندما اكتشفت إيزيس أن أوزوريس كان يحب أختها وكان على علاقة بها، إذ ظنت أن أختها هي نفسها، وعندما رأت دليلًا على ذلك في شكل إكليل من البرسيم تركه لنفتيس – كانت تبحث عن طفل، لأن نفتيس تخلت عنه فورًا بعد ولادته خوفًا من ست؛ وعندما وجدت إيزيس الطفل بمساعدة الكلاب التي قادتها إلى هناك بصعوبات كبيرة، قامت بتربيته وأصبح حارسها وحليفها باسم أنوبيس.</p></section>
+<section class="part"><p>يرى جورج هارت هذه القصة على أنها "محاولة لدمج الإله المستقل أنوبيس في البانثيون الأوزيري". بردية مصرية من العصر الروماني (30-380 م) تسمى ببساطة أنوبيس "ابن إيزيس". في النوبة، كان يُنظر إلى أنوبيس على أنه زوج والدته نفتيس.</p></section>
+<section class="part"><p>في العصر البطلمي (350-30 قبل الميلاد)، عندما أصبحت مصر مملكة هلينستية يحكمها الفراعنة اليونانيون، تم دمج أنوبيس مع الإله اليوناني هيرميس، ليصبح هيرمانوبيس. واعتبر الإلهان متشابهين لأنهما يرشدان النفوس إلى الحياة الآخرة. وكان مركز هذه العبادة في أوتن-ها/سا-كا/سينوبوليس، وهو مكان يعني اسمه اليوناني "مدينة الكلاب". في الكتاب الحادي عشر من كتاب الحمار الذهبي لأبوليوس، هناك دليل على أن عبادة هذا الإله استمرت في روما خلال القرن الثاني على الأقل. في الواقع، يظهر هيرمانوبيس أيضًا في الأدب الكيميائي والمحكم في العصور الوسطى وعصر النهضة.</p></section>
+<section class="part"><p>على الرغم من أن الإغريق والرومان كانوا يحتقرون الآلهة المصرية ذات الرؤوس الحيوانية باعتبارها غريبة وبدائية (أطلق اليونانيون على أنوبيس اسم "باركر" على سبيل السخرية)، إلا أن أنوبيس كان يرتبط أحيانًا بسيريوس في السماء وسيربيروس وهاديس في العالم السفلي. في حواراته، كثيرًا ما كان أفلاطون يقسم سقراط "بالكلب" (باليونانية: كاي مي تون كونا)، و"بكلب مصر"، و"بالكلب إله المصريين"، سواء للتأكيد أو لمناشدة أنوبيس باعتباره حكمًا للحقيقة في العالم السفلي.</p></section>
+<section class="part"><h2>محنط</h2></section>
+<section class="part"><p>بصفته jmy-wt (إيميوت أو صنم إيميوت) "الذي في مكان التحنيط"، كان أنوبيس مرتبطًا بالتحنيط. كان يُطلق عليه أيضًا اسم "حنتي ز-نير" ("الذي يرأس حجرة الإله")، حيث يمكن أن تشير كلمة "كشك" إما إلى المكان الذي تم فيه التحنيط أو إلى غرفة دفن الفرعون.</p></section>
+<section class="part"><p>في أسطورة أوزوريس، ساعد أنوبيس إيزيس في تحنيط أوزوريس. في الواقع، عندما ظهرت أسطورة أوزوريس، قيل أنه بعد مقتل أوزوريس على يد ست، تم تقديم أعضاء أوزوريس إلى أنوبيس كهدية. وبهذا الارتباط، أصبح أنوبيس الإله الراعي للمحنطين؛ أثناء طقوس التحنيط، غالبًا ما تُظهر الرسوم التوضيحية من كتاب الموتى كاهنًا يرتدي قناع الذئب يدعم المومياء المنتصبة.</p></section>
+<section class="part"><h2>حامي المقابر</h2></section>
+<section class="part"><p>وكان أنوبيس حامياً للمقابر والمقابر. وتشير العديد من الألقاب المرتبطة باسمه في النصوص والنقوش المصرية إلى هذا الدور. خينتي-أمنتيو، والذي يعني "أقدم الغربيين" وهو أيضًا اسم لإله جنائزي مختلف، يشير إلى وظيفته الحمائية لأن الموتى يُدفنون عادةً على الضفة الغربية لنهر النيل. أخذ أسماء أخرى فيما يتعلق بدوره الجنائزي، مثل tpy-ḏw.f (Tepy-djuef) "الذي على جبله" (أي يحرس المقابر من الأعلى) وnb-t3-ḏsr (نب-تا-جسر) "رب الأرض المقدسة"، مما يجعله إله جبانة الصحراء.</p></section>
+<section class="part"><p>تروي بردية جوميلهاك قصة أخرى حيث قام أنوبيس بحماية جسد أوزوريس من ست. حاول ست مهاجمة جسد أوزوريس بتحويل نفسه إلى نمر. أوقف أنوبيس ست وأخضعه، ووصم جلد ست بقضيب حديدي ساخن. ثم قام أنوبيس بسلخ ست وارتدى جلده كتحذير من الأشرار الذين يدنسون مقابر الموتى. كان الكهنة الذين خدموا الموتى يرتدون جلد النمر لإحياء ذكرى انتصار أنوبيس على ست. تم استخدام أسطورة أنوبيس التي وسمت جلد ست على شكل نمر لشرح كيف حصل النمر على بقعه.</p></section>
+<section class="part"><h2>دليل النفوس</h2></section>
+<section class="part"><p>بحلول أواخر العصر الفرعوني (664-332 قبل الميلاد)، كان يتم تصوير أنوبيس غالبًا على أنه يرشد الأفراد عبر العتبة من عالم الأحياء إلى الحياة الآخرة. على الرغم من أن حتحور ذات رأس البقرة كانت تؤدي أحيانًا دورًا مشابهًا، إلا أنه تم اختيار أنوبيس بشكل أكثر شيوعًا للقيام بهذه الوظيفة. حدد الكتاب اليونانيون من الفترة الرومانية من التاريخ المصري هذا الدور بأنه دور "psychopomp"، وهو مصطلح يوناني يعني "مرشد النفوس" الذي استخدموه للإشارة إلى إلههم هيرميس، الذي لعب هذا الدور أيضًا في الديانة اليونانية. يمثل الفن الجنائزي من تلك الفترة أنوبيس وهو يرشد الرجال أو النساء الذين يرتدون الملابس اليونانية إلى حضور أوزوريس، الذي كان بحلول ذلك الوقت قد حل محل أنوبيس لفترة طويلة كحاكم للعالم السفلي.</p></section>
+<section class="part"><h2>ميزان القلوب</h2></section>
+<section class="part"><p>كان أحد أدوار أنوبيس هو "حارس الميزان". المشهد النقدي الذي يصور وزن القلب، في كتاب الموتى، يُظهر أنوبيس يقوم بإجراء قياس يحدد ما إذا كان الشخص يستحق الدخول إلى عالم الموتى (العالم السفلي، المعروف باسم دوات). من خلال وزن قلب الشخص المتوفى مقابل ماعت، الذي غالبًا ما كان يُمثل على شكل ريشة نعامة، كان أنوبيس يملي مصير الأرواح. النفوس الأثقل من الريشة يلتهمها عميت، والأرواح الأخف من الريشة تصعد إلى الوجود السماوي.</p></section>
+<section class="part"><h2>تصوير في الفن</h2></section>
+<section class="part"><p>كان أنوبيس أحد الآلهة الأكثر تمثيلاً في الفن المصري القديم. وقد تم تصويره في المقابر الملكية منذ الأسرة الأولى. يعالج الإله عادة جثة الملك، ويقدم السيادة لطقوس التحنيط والجنازات، أو يقف مع زملائه الآلهة عند وزن قلب الروح في قاعة الحقيقتين. أحد أكثر تمثيلاته شعبية هو جسد رجل ورأس ابن آوى بأذنين مدببتين، واقفًا أو راكعًا، ويحمل ميزانًا ذهبيًا بينما يتم وزن قلب الروح مع ريشة الحقيقة البيضاء لماعت.</p></section>
+<section class="part"><p>وفي أوائل عصر الأسرات، تم تصويره على شكل حيوان، على شكل كلب أسود. اللون الأسود المميز لأنوبيس لم يكن يمثل الحيوان، بل كان له عدة معانٍ رمزية. وهي تمثل "تغير لون الجثة بعد معالجتها بالنطرون وتلطيخ الأغلفة بمادة راتنجية أثناء التحنيط". كونه لون الطمي الخصب لنهر النيل، بالنسبة للمصريين، يرمز اللون الأسود أيضًا إلى الخصوبة وإمكانية الولادة من جديد في الحياة الآخرة. في المملكة الوسطى، كان أنوبيس يُصوَّر في كثير من الأحيان على أنه رجل برأس ابن آوى. كان ابن آوى الأفريقي هو النوع الذي تم تصويره وهو نموذج للعديد من الآلهة المصرية القديمة، بما في ذلك أنوبيس. تم العثور على تصوير نادر للغاية له في شكل بشري كامل في مقصورة رمسيس الثاني في أبيدوس.</p></section>
+<section class="part"><p>غالبًا ما يتم تصوير أنوبيس وهو يرتدي شريطًا ويحمل "مضربة" nḫ3ḫ3 في ثنية ذراعه. من سمات أنوبيس الأخرى الوثن jmy-wt أو imiut، الذي سمي على اسم دوره في التحنيط. في السياقات الجنائزية، يظهر أنوبيس إما وهو يعتني بمومياء الشخص المتوفى أو يجلس فوق قبر يحميها. كما تصور أختام مقابر المملكة الحديثة أنوبيس جالسًا فوق الأقواس التسعة التي ترمز إلى هيمنته على أعداء مصر.</p></section>
+<section class="part"><h2>العبادة</h2></section>
+<section class="part"><p>وعلى الرغم من أنه لا يظهر في العديد من الأساطير، إلا أنه كان يتمتع بشعبية كبيرة لدى المصريين وذوي الثقافات الأخرى. وقد ربطه اليونانيون بإلههم هرمس، الإله الذي يرشد الموتى إلى الحياة الآخرة. عُرف الاقتران فيما بعد باسم هيرمانوبيس. كان أنوبيس يحظى بعبادة كبيرة لأنه، على الرغم من المعتقدات الحديثة، كان يمنح الناس الأمل. وتعجب الناس من ضمان احترام أجسادهم عند الموت، وحماية أرواحهم ودينونتهم بعدل.</p></section>
+<section class="part"><p>كان لأنوبيس كهنة ذكور يرتدون أقنعة خشبية على شكل الإله عند أداء الطقوس. كان مركز عبادته في سينوبوليس في صعيد مصر ولكن تم بناء النصب التذكارية في كل مكان وكان يحظى باحترام عالمي في كل جزء من البلاد.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="ra">Ra</a></div></div></div>
+
+<div class="rate" data-k="anubis" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Anubis" target="_blank" rel="noopener">Wikipedia &mdash; Anubis</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Anubis" target="_blank" rel="noopener">ويكيبيديا &mdash; Anubis</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

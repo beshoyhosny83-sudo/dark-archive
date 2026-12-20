@@ -1,0 +1,321 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Black Manta" data-title-ar="Black Manta"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Black Manta &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/black-manta"><meta property="og:url" content="https://strange-history.pages.dev/black-manta"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Black Manta"><meta property="og:description" content="Black Manta delivered the relic scepter to a mysterious Atlantean, who was revealed to be his employer, but the Others ambushed them and attacked.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Pirates" data-ar="القراصنة">Pirates</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Pirates" data-ar="القراصنة">Pirates</div><h1 data-en="Black Manta" data-ar="Black Manta">Black Manta</h1>
+<p class="hook" data-en="Black Manta (David Milton Hyde) is a supervillain appearing in American comic books published by DC Comics." data-ar="">Black Manta (David Milton Hyde) is a supervillain appearing in American comic books published by DC Comics.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>14 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,254 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Black Manta (David Milton Hyde) is a supervillain appearing in American comic books published by DC Comics. Created by writer Bob Haney and artist Nick Cardy, the character first appeared in Aquaman #35 (September 1967). He has since endured as the archenemy of the superhero Aquaman.</p></section>
+<section class="part"><p>Black Manta has had numerous origin stories throughout his comic book appearances, having been a young boy kidnapped and enslaved by pirates on their ship; an orphan subjected to cruel experiments in Arkham Asylum; and a high-seas treasure hunter caught in a mutual cycle of vengeance with Aquaman over the deaths of their fathers. Despite these different versions of his past, Black Manta is consistently depicted as a ruthless underwater mercenary who is obsessed with ruining Aquaman&#x27;s life. As Aquaman&#x27;s nemesis, Black Manta has been part of the superhero&#x27;s defining stories, including the murder of Arthur Curry Jr.–Aquaman&#x27;s infant son–and numerous attempts to destroy Aquaman&#x27;s home kingdom of Atlantis. A black armored suit with a large, bug-eyed metal helmet serves as Black Manta&#x27;s visual motif.</p></section>
+<section class="part"><p>The character has been adapted in various media incarnations. Yahya Abdul-Mateen II portrayed Black Manta in the DC Extended Universe films Aquaman (2018) and Aquaman and the Lost Kingdom (2023), while Kevin Michael Richardson, Khary Payton, and others have provided his voice in animation and video games.</p></section>
+<section class="part"><h2>Varying origins</h2></section>
+<section class="part"><p>Black Manta had no definitive origin story until #6 of the 1993 Aquaman series. In this origin, the child who would become Black Manta grew up in Baltimore, Maryland, and loved to play by the Chesapeake Bay. In his youth, he was kidnapped and forced to work on a ship for an unspecified amount of time, where he was physically abused by his captors. At one point, he saw Aquaman with his dolphin friends and tried to signal him for help but was not seen. Finally, he was forced to defend himself, killing one of his tormentors on the ship with a knife. Hating the emotionless sea and Aquaman, whom he saw as its representative, he was determined to become its master.</p></section>
+<section class="part"><p>An alternative version was given in #8 of the 2003 Aquaman series. In this origin, the boy who would become Black Manta was an autistic orphan placed in Gotham City&#x27;s Arkham Asylum. He felt comfortable in freezing cold water but found cotton sheets excruciatingly painful. Because the attendants at Arkham did not know how to deal with autism, they would end up restraining him to the bed as he struggled and screamed whenever they tried putting him to bed. In this version, young Black Manta was also fascinated when he saw Aquaman on television. The boy would end up being subjected to experimental treatments. One treatment seemed to clear the boy&#x27;s head, but left him violent as a result; he killed the scientist who had administered the treatment and escaped from Arkham.</p></section>
+<section class="part"><h2>Criminal career</h2></section>
+<section class="part"><p>As an adult, Black Manta designed a costume (primarily a black wetsuit with a bug-eyed helmet, that was able to shoot rays from its eyes) and fashioned a high-tech submersible inspired by manta rays. Taking the name Black Manta, he and his masked army became a formidable force, engaging in at least one unrecorded clash with Aquaman prior to his first appearance as a rival to the Ocean Master (and before joining the short-lived Injustice League in the retcon Silver Age third-week event).</p></section>
+<section class="part"><p>Black Manta and Aquaman battled repeatedly over the next several years. During one of these clashes, it is revealed that Black Manta is actually black, whose stated objective at one point was for black people to dominate the ocean after having been oppressed for so long on dry land; though it was soon revealed by Cal Durham, one of his more idealistic henchmen, that Manta was more obsessed with his own personal desires. During most of his appearances, his main goals are defeating Aquaman and gaining power for himself through the conquest of Atlantis. Finally, Manta kills Arthur Curry, Jr., Aquaman&#x27;s son, which leaves Aquaman obsessed with revenge.</p></section>
+<section class="part"><p>During the &quot;Underworld Unleashed&quot; storyline, the demon Neron transforms Black Manta into a humanoid manta ray in exchange for his soul. After a while, he returns to wearing his original outfit which covers his new appearance. At one point he engages in drug smuggling from his new base in Star City, where he is opposed by a returning Green Arrow and Aquaman.</p></section>
+<section class="part"><p>In a later confrontation, Aquaman, sporting the Lady of the Lake&#x27;s Healing Hand, reverses Neron&#x27;s alterations to Black Manta and rewires Manta&#x27;s afflicted brain, rendering him non-autistic for the first time in his life. Unfortunately, Manta remains a violent criminal, lulling Aquaman into a false sense of partnership and almost killing the Sea King in the process.</p></section>
+<section class="part"><p>In later events, Black Manta is used as a genetic manipulation test subject to make water breathers. This succeeds; since then, Black Manta has returned to the oceans to face Aquaman once again.</p></section>
+<section class="part"><p>Black Manta causes a disturbance in Sub Diego in which Captain Marley is severely injured. Aquaman summons various predatory sea-life to attack Black Manta and leaves him for dead. It is later revealed that Black Manta was able to survive by generating an electric charge with his suit.</p></section>
+<section class="part"><p>One Year Later, he overtakes Sub Diego but is forced to flee when King Shark bites off his face.</p></section>
+<section class="part"><p>When Aquaman dies at the end of the 2003 series, Black Manta begins working for Libra as part of the Secret Society of Super Villains. However, after Libra betrays the group and helps Darkseid conquer the Earth, Black Manta quits.</p></section>
+<section class="part"><p>In a 2011 Brightest Day storyline called &quot;Aquawar&quot;, Black Manta has retired from his criminal ways. He has opened a fish market to earn an honest living. When he discovers that Aquaman has been resurrected following the end of the Blackest Night, Black Manta murders the customers in the store and burns down his shorefront house as he resumes his criminal career and vendetta against Aquaman.</p></section>
+<section class="part"><p>The Death Squad battles Black Manta, but before the fight continues too long, Siren stops them. She informs Black Manta that they need to work together to find his son, showing him a hard water image of Jackson Hyde. It is also revealed during this time that Black Manta&#x27;s real name is David. Black Manta and Siren locate Jackson and attempt to kill his foster father. Jackson fights back but is unable to stop Black Manta from shooting a trident-shaped dart at his foster father. At the last moment, Aquaman intervenes, blocking the fatal shot. Black Manta then faces his old nemesis again. During the battle, Aquaman pulls Jackson and his foster father to safety. In a flashback, it is revealed that Black Manta was once a treasure hunter who, along with his wife, was captured while exploring the Bermuda Triangle. Their captors were the other-dimensional residents of Xebel, and the two were tortured mercilessly. The captors experimented on Black Manta&#x27;s pregnant wife which gave the unborn child powers similar to those of the residents of Xebel. Fearing the child (Jackson) would be used as a pawn in an invasion of Earth, Xebel princess Mera kidnapped the child and took him to Earth, where she arranged him to be adopted and raised far away from water to keep him from her people. Black Manta ultimately escaped from Xebel, though his wife ultimately died. After Jackson learns the truth behind his origin, Aquaman and Jackson (now calling himself Aqualad) are ambushed by Siren and the Xebel soldiers on a California beach, where innocent citizens become caught in the crossfire. As Aquaman is about to strike back at Siren, Black Manta springs from the water and severs Aquaman&#x27;s right hand. Jackson attacks his father, berating him for siding with the people who killed his own wife, only for Black Manta to throw Jackson to the ground and coldly state that both he and his mother meant nothing to him. As Black Manta prepares to impale his son with one of his blades, Mera arrives with Aquagirl, who saves Jackson by striking Black Manta in the face. Jackson and Mera work together to seal Black Manta, Siren, and the rest of the invaders away in the Bermuda Triangle. Black Manta vows from within the prison to get his son, Jackson.</p></section>
+<section class="part"><h2>The New 52</h2></section>
+<section class="part"><p>In 2011, &quot;The New 52&quot; rebooted the DC universe. In this continuity, Black Manta&#x27;s real name is David. His family are descended from a tribe of Atlanteans called the Deserters. In David&#x27;s early life, Aquaman killed Black Manta&#x27;s father Jesse Hyde by accident in retaliation for attacking Aquaman&#x27;s father Thomas Curry when Stephen Shin contracted David to obtain the DNA of Aquaman, who later mistook Jesse for David when exacting vengeance.</p></section>
+<section class="part"><p>Black Manta kills a woman named Kahina the Seer, a former teammate of Aquaman, and steals her Atlantean relic. He then vows to kill her entire family before getting his revenge on Aquaman. A flashback shows that Aquaman created a team known as the Others (forged of six Atlantean relics from the Dead King&#x27;s tomb) who are trying to catch Black Manta, but they fail and Black Manta escapes. Black Manta goes after Aquaman&#x27;s former teammate Prisoner-of-War in Heidelberg.</p></section>
+<section class="part"><p>Seeking revenge, Black Manta attempted to kill all of Aquaman&#x27;s family and friends. When Black Manta chased Prisoner-of-War, he was confronted by Aquaman in a battle. During the attack, Black Manta stole one of Ya&#x27;Wara&#x27;s Atlantean relics and teleported to Stephen Shin, Aquaman&#x27;s former friend. Black Manta then tasered Mera and pulled Shin to him to teleport away.</p></section>
+<section class="part"><p>Meanwhile, the Others were reunited and discovered that there was a seventh Atlantean relic in the Dead King&#x27;s tomb. Manta took Shin captive in the Dead King&#x27;s tomb to find the seventh relic and located in the Dead King&#x27;s throne. Manta prepared to kill Shin but was thwarted when Aquaman and the Others attacked his henchmen. Black Manta killed Vostok-X and escaped with the relic scepter. After Vostok-X&#x27;s death, Aquaman, through tears, swore that he would kill Manta in revenge. Black Manta delivered the relic scepter to a mysterious Atlantean, who was revealed to be his employer, but the Others ambushed them and attacked. The mysterious Atlantean managed to grab the relic scepter and escape while Black Manta was forced to battle the Others, resulting in Manta and his henchmen being taken away by the authorities. While in Belle Reve, Black Manta refused to join Amanda Waller&#x27;s Suicide Squad.</p></section>
+<section class="part"><p>During the Forever Evil storyline, Waller approached Black Manta again to join the Suicide Squad. Black Manta declined again at the same time as Deathstorm and Power Ring invade Belle Reve. After hearing Waller&#x27;s offer to join the Suicide Squad, Black Manta retrieved his equipment during Belle Reve&#x27;s prison break and accepted the Secret Society&#x27;s coin. At the Justice League&#x27;s Watchtower, after claiming Aquaman&#x27;s trident, Black Manta tossed the coin in the ocean. Black Manta took the trident to his father&#x27;s grave stating his quest to kill Aquaman was over. Looking up, he witnessed Ultraman moving the moon in front of the sun resulting in the creation of massive tidal waves. The waves washed the grave of Black Manta&#x27;s father away which gave him a new purpose: to destroy the Crime Syndicate. After retrieving Black Adam&#x27;s body from the ocean, Black Manta met up with Lex Luthor, Subject B-0, and Captain Cold, where he informed them of what Ultraman&#x27;s actions did to his father&#x27;s grave. Lex Luthor realizes that with the help of B-0, Adam, Black Manta, and Captain Cold, he might be able to stop the Crime Syndicate.</p></section>
+<section class="part"><h2>DC Rebirth</h2></section>
+<section class="part"><p>In 2016, DC Comics implemented another relaunch of its books called &quot;DC Rebirth&quot; which restored its continuity to a form much as it was prior to &quot;The New 52&quot;.</p></section>
+<section class="part"><p>Black Manta&#x27;s first DC Rebirth appearance was in the one-shot Aquaman: Rebirth #1, acting as the narrator until he reveals himself at the very end. Manta later appeared in Aquaman vol. 8 #1, in which he attacks Spindrift Station, an Atlantean embassy built by Aquaman near his hometown of Amnesty Bay to promote relations between Atlantis and the surface. Black Manta fights with Aquaman, and even wounds him, but the fight is ended with words about how hollow and empty Black Manta&#x27;s purpose in life truly is. He is eventually taken into custody by the U.S. military, but the vehicle transporting him is attacked by N.E.M.O. forces. A woman named Blackjack takes him to the organization&#x27;s base in Antarctica, where he meets the Fisher King. N.E.M.O plans to discredit Aquaman in the eyes of the world by manipulating conflicts with the United States and other surface nations, and Black Manta decides to continue this mission after killing the Fisher King and claiming the title for himself. In Aquaman vol. 8 #7, Manta appears at a meeting of the N.E.M.O board in Venice, Italy, where he kills those who oppose his rule as the Fisher King and commands the Shaggy Man to attack Atlantis. Later, Manta oversees N.E.M.O&#x27;s usage of Atlantean pretender forces against the U.S., which prompts the nation to declare war on Atlantis. After a team of American Aquamarines, super-soldiers who can take on the form of sharks and other aquatic creatures, fails to assassinate Aquaman, the Atlantean king attacks Black Manta on his ship in the Azores in issue #15. Rather than surrender, Black Manta blows up the ship and all aboard, but Aquaman and Blackjack escape.</p></section>
+<section class="part"><p>It is revealed that Manta survived the explosion, perhaps with the help of Blackjack, and has become obsessed with finding his illegitimate son Jackson Hyde, who has joined the Teen Titans. Manta&#x27;s desire to find him stems from his remembrance of a lost relic with power over the sea itself, The Black Pearl, a weapon which can bend the oceans to the user&#x27;s whim, which once belonged to a notorious Atlantean pirate who died in Xebel. Knowing only a denizen of Xebel had the map to its keep and only Xebelian hands could unseal it, he nearly murdered Hyde&#x27;s mother to get to him. With his son in tow, Manta and Jackson set out to find his prize, needing his son to unlock the trove that the pearl was sealed in. Eventually, a clash broke out between him and the Teen Titans after achieving his goal and with it, power to dominate the world. He was finally bested by Aqualad, who near fatally electrocuted him before taking the pearl ring from his hand.</p></section>
+<section class="part"><p>During the &quot;Year of the Villain&quot; event, Lex Luthor&#x27;s Apex Lex form visited Black Manta. He gave him a gift in the form of the Mecha Manta which was programmed with the farmed data and DNA of Jesse Hyde.</p></section>
+<section class="part"><p>While at Doctor Mist&#x27;s headquarters, Black Manta was approached by his former underling Devil Ray for aid in completing the Trident of Orichalcum that is made from the Orichalcum stone that he found as it can only be wielded properly by someone of Deserter heritage as it is revealed that Black Manta&#x27;s heritage comes from Atlantis&#x27; Deserter branch. After fighting Devil Ray who was unable to go through with detonating the poison bombs around Atlantis, Black Manta confiscated the Trident of Orichalcum and allowed Devil Ray to leave while advising him not to go down the same path as him.</p></section>
+<section class="part"><h2>Skills and abilities</h2></section>
+<section class="part"><p>Black Manta is regarded as one of Aquaman&#x27;s most formidable adversaries, with Amanda Waller classifying him as a &quot;Code Alpha&quot; threat during her time as director of A.R.G.U.S. While Black Manta does not possess innate superpowers, he compensates with exceptional combat skills, excelling both on land and underwater. His expertise in underwater combat is particularly notable. Black Manta&#x27;s combat abilities are formidable enough to engage in combat with characters such as Deathstroke. Black Manta is depicted as exceptionally intelligent, having designed his own distinctive battle-suit and arsenal of advanced weaponry built into it. He is also known for his abilities as a treasure hunter, having collected various ancient artifacts that sometimes contain magical power which he&#x27;ll sometimes use as weapons. Black Manta commands N.E.M.O., his own organization of henchmen and has the capability to provide artificial gills, although he has not personally undergone the experimental process himself.</p></section>
+<section class="part"><h2>Equipment and resources</h2></section>
+<section class="part"><p>Black Manta dons an armored battle suit that serves multiple purposes, allowing him to rival Aquaman and other Atlanteans. The suit provides him with an unlimited air supply, communication capabilities, enhanced strength, and the ability to withstand the ocean&#x27;s extreme pressures. The helmet lenses are equipped with advanced laser beams capable of cutting through carbon steel, as well as infrared vision. The suit is insulated and its dark coloration provides camouflage benefits, allowing him to even adopt other disguises.</p></section>
+<section class="part"><p>Black Manta has obtained powerful artifacts, including the Black Pearl, which grants him control over the oceans briefly until Aqualad recovered it from him. He also briefly possessed the Bone Crown, allowing him to control the Death Kraken although its original sea god master could only control it. Moreover, he formerly wielded a fragment of Arion&#x27;s Tear of Extinction, enabling him to kill divine beings. Black Manta later incorporated Orichalcum, a mystical mineral connected to several Atlantis tribes, into his technology. Notably, he collaborated with Devil Ray to create a magical trident with various mystical abilities.</p></section>
+<section class="part"><h2>Justice</h2></section>
+<section class="part"><p>Black Manta appeared as one of the major villains in the 2005-2006 Justice miniseries by Alex Ross and Jim Krueger as part of the Legion of Doom. This version appears to be based on the time period when Black Manta fought for African Americans as shown by all of his henchmen being black and his city being completely populated by African Americans. He is first seen luring Aquaman into an ambush and controlling Aquaman&#x27;s sharks into attacking him before taking Aquaman to Brainiac. When Lex Luthor makes his speech to the world to join him in saving it, Black Manta is one of the villains alongside him.</p></section>
+<section class="part"><p>As the Legion begins kidnapping the people close to the heroes, Black Manta takes control of Garth and forces him to assault Mera and kidnap Aquaman&#x27;s son. During the Justice League&#x27;s attack on the Hall of Doom, Black Manta faces off against Aquaman for the entire battle. Black Manta is one of the few villains to escape the Justice League and teleport to his city along with Aquaman&#x27;s son, who follows behind him. Aquaman eventually finds Black Manta&#x27;s hideout, but Black Manta&#x27;s men savagely beat him in front of his son, comparing it to the treatment of his own people. Aquaman counters Black Manta is doing the same by using Doctor Sivana&#x27;s technology to control his men, smashing the pack on Black Manta&#x27;s suit to free his henchmen from Black Manta&#x27;s control. Black Manta realizes that Aquaman was right, but makes one last effort to kill him in desperation. He is quickly struck down by Aquaman, saying that Black Manta never really had a chance to begin with.</p></section>
+<section class="part"><h2>JLA/Avengers</h2></section>
+<section class="part"><p>Black Manta appears in JLA/Avengers #4 where he is shown trapped by Plastic Man.</p></section>
+<section class="part"><h2>Flashpoint</h2></section>
+<section class="part"><p>In the alternate timeline of the Flashpoint event, Black Manta was an inmate at the military Doom prison before the prison break.</p></section>
+<section class="part"><h2>DC x Sonic the Hedgehog</h2></section>
+<section class="part"><p>Black Manta appears in DC x Sonic the Hedgehog, where he is a member of the Legion of Doom. Also appearing is Metal Manta, a robotic duplicate created by Doctor Eggman as a member of the Metal Legion.</p></section>
+<section class="part"><h2>Film</h2></section>
+<section class="part"><p>Black Manta appears in films set in the DC Extended Universe (DCEU), portrayed by Yahya Abdul-Mateen II. This version is David Kane, a pirate whose grandfather served as a frogman in the U.S. Navy during World War II under the codename &quot;Manta&quot;.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>بلاك مانتا (ديفيد ميلتون هايد) هو شرير خارق يظهر في الكتب المصورة الأمريكية التي نشرتها دي سي كوميكس. تم إنشاء الشخصية بواسطة الكاتب بوب هاني والفنان نيك كاردي، وظهرت الشخصية لأول مرة في أكوامان العدد 35 (سبتمبر 1967). لقد عانى منذ ذلك الحين باعتباره العدو اللدود للبطل الخارق أكوامان.</p></section>
+<section class="part"><p>كان لدى Black Manta العديد من القصص الأصلية طوال ظهوره في الكتاب الهزلي، حيث كان صبيًا صغيرًا تم اختطافه واستعباده من قبل القراصنة على متن سفينتهم؛ يتيم يتعرض لتجارب قاسية في Arkham Asylum؛ وصائد كنوز في أعالي البحار يقع في دائرة انتقام متبادلة مع أكوامان بسبب وفاة آبائهم. على الرغم من هذه الإصدارات المختلفة من ماضيه، يتم تصوير Black Manta باستمرار على أنه مرتزق لا يرحم تحت الماء ومهووس بتدمير حياة Aquaman. بصفته عدو أكوامان، كان بلاك مانتا جزءًا من القصص المميزة للبطل الخارق، بما في ذلك مقتل آرثر كاري جونيور - ابن أكوامان الرضيع - والمحاولات العديدة لتدمير مملكة أتلانتس موطن أكوامان. تعمل البدلة السوداء المدرعة مع خوذة معدنية كبيرة ذات عيون حشرة كعنصر مرئي لـ Black Manta.</p></section>
+<section class="part"><p>تم تكييف الشخصية في تجسيدات إعلامية مختلفة. قام يحيى عبد المتين الثاني بتصوير بلاك مانتا في أفلام DC Extended Universe Aquaman (2018) وAquaman and the Lost Kingdom (2023)، بينما قدم كيفن مايكل ريتشاردسون وخاري بايتون وآخرون صوته في الرسوم المتحركة وألعاب الفيديو.</p></section>
+<section class="part"><h2>أصول متفاوتة</h2></section>
+<section class="part"><p>لم يكن لدى Black Manta قصة أصل محددة حتى رقم 6 من سلسلة Aquaman لعام 1993. في هذا الأصل، نشأ الطفل الذي سيصبح بلاك مانتا في بالتيمور بولاية ماريلاند، وأحب اللعب بجانب خليج تشيسابيك. في شبابه، تم اختطافه وإجباره على العمل على متن سفينة لفترة غير محددة من الوقت، حيث تعرض للإيذاء الجسدي من قبل خاطفيه. في مرحلة ما، رأى أكوامان مع أصدقائه الدلافين وحاول الإشارة إليه طلبًا للمساعدة ولكن لم يتم رؤيته. أخيرًا، أُجبر على الدفاع عن نفسه، فقتل أحد معذبيه على متن السفينة بسكين. كان يكره البحر عديم المشاعر وأكوامان، الذي رآه ممثلًا له، وكان مصممًا على أن يصبح سيده.</p></section>
+<section class="part"><p>تم تقديم نسخة بديلة في رقم 8 من سلسلة Aquaman لعام 2003. في هذا الأصل، كان الصبي الذي سيصبح بلاك مانتا يتيمًا مصابًا بالتوحد تم وضعه في Arkham Asylum بمدينة جوثام. لقد شعر بالراحة في الماء البارد المتجمد لكنه وجد ملاءات القطن مؤلمة بشكل مؤلم. نظرًا لأن الحاضرين في أركام لم يعرفوا كيفية التعامل مع مرض التوحد، فقد انتهى بهم الأمر إلى تقييده في السرير بينما كان يكافح ويصرخ كلما حاولوا وضعه في السرير. في هذا الإصدار، كان الشاب بلاك مانتا مفتونًا أيضًا عندما رأى Aquaman على شاشة التلفزيون. سينتهي الأمر بالصبي بالخضوع لعلاجات تجريبية. يبدو أن إحدى العلاجات قد طهرت رأس الصبي، لكنها تركته عنيفًا نتيجة لذلك؛ قتل العالم الذي أعطى العلاج وهرب من أركام.</p></section>
+<section class="part"><h2>مهنة إجرامية</h2></section>
+<section class="part"><p>كشخص بالغ، صمم بلاك مانتا زيًا (في المقام الأول بدلة غطس سوداء مع خوذة ذات عين حشرة، والتي كانت قادرة على إطلاق الأشعة من عينيه) وصمم غواصة عالية التقنية مستوحاة من أشعة مانتا. أخذ اسم Black Manta، وأصبح هو وجيشه المقنع قوة هائلة، وانخرطوا في اشتباك واحد غير مسجل على الأقل مع Aquaman قبل ظهوره الأول كمنافس لـ Ocean Master (وقبل الانضمام إلى Injustice League التي لم تدم طويلاً في حدث الأسبوع الثالث من retcon Silver Age).</p></section>
+<section class="part"><p>قاتل بلاك مانتا وأكوامان بشكل متكرر على مدى السنوات العديدة التالية. خلال إحدى هذه الاشتباكات، تم الكشف عن أن بلاك مانتا هو في الواقع أسود، وكان هدفه المعلن في وقت ما هو أن يسيطر السود على المحيط بعد تعرضهم للاضطهاد لفترة طويلة على الأرض الجافة؛ على الرغم من أنه سرعان ما كشف كال دورهام، أحد أتباعه الأكثر مثالية، أن مانتا كان أكثر هوسًا برغباته الشخصية. خلال معظم ظهوراته، كانت أهدافه الرئيسية هي هزيمة أكوامان واكتساب القوة لنفسه من خلال غزو أتلانتس. أخيرًا، يقتل مانتا آرثر كاري الابن، ابن أكوامان، مما يترك أكوامان مهووسًا بالانتقام.</p></section>
+<section class="part"><p>خلال قصة "Underworld Unleashed"، يقوم الشيطان Neron بتحويل Black Manta إلى إنسان مانتا راي مقابل روحه. وبعد فترة يعود إلى ارتداء ملابسه الأصلية التي تغطي مظهره الجديد. في مرحلة ما، انخرط في تهريب المخدرات من قاعدته الجديدة في ستار سيتي، حيث يعارضه عودة Green Arrow وAquaman.</p></section>
+<section class="part"><p>في مواجهة لاحقة، قام Aquaman، الذي يرتدي يد سيدة البحيرة العلاجية، بعكس تعديلات نيرون على Black Manta وإعادة توصيل دماغ مانتا المصاب، مما يجعله غير مصاب بالتوحد لأول مرة في حياته. لسوء الحظ، يظل مانتا مجرمًا عنيفًا، مما يدفع Aquaman إلى شعور زائف بالشراكة ويكاد يقتل ملك البحر في هذه العملية.</p></section>
+<section class="part"><p>في الأحداث اللاحقة، يتم استخدام بلاك مانتا كموضوع اختبار للتلاعب الجيني لصنع أجهزة تنفس مائية. نجح هذا. منذ ذلك الحين، عاد بلاك مانتا إلى المحيطات لمواجهة أكوامان مرة أخرى.</p></section>
+<section class="part"><p>يتسبب Black Manta في حدوث اضطراب في Sub Diego حيث أصيب الكابتن مارلي بجروح خطيرة. يستدعي Aquaman العديد من الحياة البحرية المفترسة لمهاجمة Black Manta ويتركه ليموت. تم الكشف لاحقًا أن Black Manta كان قادرًا على البقاء على قيد الحياة من خلال توليد شحنة كهربائية ببدلته.</p></section>
+<section class="part"><p>بعد عام واحد، يتفوق على ساب دييغو لكنه يضطر إلى الفرار عندما يعض كينغ شارك وجهه.</p></section>
+<section class="part"><p>عندما يموت Aquaman في نهاية سلسلة 2003، يبدأ Black Manta العمل لدى Libra كجزء من Secret Society of Super Villains. ومع ذلك، بعد أن خانت Libra المجموعة وساعدت Darkseid في التغلب على الأرض، استقال Black Manta.</p></section>
+<section class="part"><p>في قصة Brightest Day لعام 2011 بعنوان "Aquawar"، تقاعد بلاك مانتا من طرقه الإجرامية. لقد فتح سوق السمك لكسب لقمة العيش الكريم. عندما يكتشف أن Aquaman قد تم إحياؤه بعد نهاية Blackest Night، يقتل Black Manta العملاء في المتجر ويحرق منزله المواجه للشاطئ بينما يستأنف مسيرته الإجرامية والثأر ضد Aquaman.</p></section>
+<section class="part"><p>تقاتل فرقة الموت بلاك مانتا، ولكن قبل أن يستمر القتال لفترة طويلة، توقفهم سيرين. أبلغت بلاك مانتا أنهم بحاجة إلى العمل معًا للعثور على ابنه، وأظهرت له صورة الماء العسر لجاكسون هايد. تم الكشف أيضًا خلال هذا الوقت أن الاسم الحقيقي لـ Black Manta هو David. يحدد بلاك مانتا وسيرين مكان جاكسون ويحاولان قتل والده بالتبني. يقاوم جاكسون لكنه غير قادر على منع بلاك مانتا من إطلاق سهم على شكل ترايدنت على والده بالتبني. في اللحظة الأخيرة، يتدخل أكوامان، ويمنع الطلقة القاتلة. ثم يواجه بلاك مانتا خصمه القديم مرة أخرى. خلال المعركة، يقوم أكوامان بسحب جاكسون ووالده بالتبني إلى بر الأمان. في الفلاش باك، تم الكشف عن أن بلاك مانتا كان ذات يوم صيادًا للكنوز وتم القبض عليه مع زوجته أثناء استكشاف مثلث برمودا. كان خاطفوهم من سكان Xebel ذوي الأبعاد الأخرى، وقد تعرض الاثنان للتعذيب بلا رحمة. أجرى الخاطفون تجارب على زوجة بلاك مانتا الحامل والتي أعطت الجنين صلاحيات مماثلة لتلك التي يتمتع بها سكان Xebel. خوفًا من استخدام الطفل (جاكسون) كبيدق في غزو الأرض، اختطفت أميرة Xebel Mera الطفل وأخذته إلى الأرض، حيث رتبت لتبنيه وتربيته بعيدًا عن الماء لإبعاده عن شعبها. هرب بلاك مانتا في النهاية من Xebel، على الرغم من وفاة زوجته في النهاية. بعد أن عرف جاكسون الحقيقة وراء أصله، تعرض أكوامان وجاكسون (الذي يطلق على نفسه الآن اسم أكوالاد) لكمين من قبل سيرين وجنود Xebel على شاطئ كاليفورنيا، حيث وقع مواطنون أبرياء في مرمى النيران. بينما كان Aquaman على وشك الرد على Siren، ينبثق Black Manta من الماء ويقطع يد Aquaman اليمنى. يهاجم جاكسون والده، ويوبخه لوقوفه إلى جانب الأشخاص الذين قتلوا زوجته، فقط لكي يقوم بلاك مانتا بإلقاء جاكسون على الأرض ويقول ببرود أنه ووالدته لا يعنيان شيئًا بالنسبة له. بينما يستعد بلاك مانتا لطعن ابنه بإحدى شفراته، يصل ميرا مع أكواجيرل، الذي ينقذ جاكسون بضرب بلاك مانتا في وجهه. يعمل جاكسون وميرا معًا لإغلاق بلاك مانتا وسيرين وبقية الغزاة بعيدًا في مثلث برمودا. يتعهد بلاك مانتا من داخل السجن بإحضار ابنه جاكسون.</p></section>
+<section class="part"><h2>الجديد 52</h2></section>
+<section class="part"><p>في عام 2011، أعاد فيلم "The New 52" تشغيل عالم DC. في هذه الاستمرارية، الاسم الحقيقي لبلاك مانتا هو ديفيد. تنحدر عائلته من قبيلة من الأطلنطيين تسمى الهاربين. في بداية حياة ديفيد، قتل أكوامان والد بلاك مانتا جيسي هايد عن طريق الصدفة انتقامًا لمهاجمته والد أكوامان توماس كاري عندما تعاقد ستيفن شين مع ديفيد للحصول على الحمض النووي لأكوامان، الذي أخطأ فيما بعد في أن جيسي هو ديفيد عند الانتقام.</p></section>
+<section class="part"><p>تقتل بلاك مانتا امرأة تدعى كاهينا الرائي، وهي زميلة سابقة في فريق أكوامان، وتسرق بقاياها الأطلنطية. ثم تعهد بقتل عائلتها بأكملها قبل الانتقام من أكوامان. يُظهر الفلاش باك أن Aquaman أنشأ فريقًا يُعرف باسم الآخرين (مكون من ستة آثار أطلنطية من قبر الملك الميت) الذين يحاولون القبض على Black Manta، لكنهم فشلوا وهرب Black Manta. يلاحق Black Manta زميل Aquaman السابق أسير الحرب في هايدلبرغ.</p></section>
+<section class="part"><p>سعيًا للانتقام، حاول بلاك مانتا قتل جميع أفراد عائلة أكوامان وأصدقائه. عندما طارد بلاك مانتا أسير الحرب، واجهه أكوامان في معركة. أثناء الهجوم، سرق بلاك مانتا إحدى آثار Ya'Wara الأطلنطية وانتقل فوريًا إلى ستيفن شين، صديق Aquaman السابق. ثم قام بلاك مانتا بصعق ميرا وسحب شين إليه للانتقال بعيدًا.</p></section>
+<section class="part"><p>في هذه الأثناء، تم لم شمل الآخرين واكتشفوا أن هناك بقايا أطلنطية السابعة في قبر الملك الميت. أخذ مانتا شين أسيرًا في قبر الملك الميت للعثور على الأثر السابع ويقع في عرش الملك الميت. استعد مانتا لقتل شين ولكن تم إحباطه عندما هاجم أكوامان والآخرون أتباعه. قتل بلاك مانتا Vostok-X وهرب مع الصولجان المتبقي. بعد وفاة Vostok-X، أقسم Aquaman بالدموع أنه سيقتل Manta انتقامًا. قام بلاك مانتا بتسليم الصولجان الأثري إلى أطلنطي غامض، والذي تم الكشف عن أنه صاحب عمله، لكن الآخرين نصبوا لهم كمينًا وهاجموهم. تمكن الأطلنطي الغامض من الاستيلاء على الصولجان المتبقي والهروب بينما أُجبر بلاك مانتا على محاربة الآخرين، مما أدى إلى أخذ مانتا وأتباعه بعيدًا من قبل السلطات. أثناء وجوده في Belle Reve، رفض Black Manta الانضمام إلى فرقة Amanda Waller الانتحارية.</p></section>
+<section class="part"><p>خلال قصة Forever Evil، اقترب والر من Black Manta مرة أخرى للانضمام إلى الفرقة الانتحارية. انخفض Black Manta مرة أخرى في نفس الوقت الذي غزت فيه Deathstorm و Power Ring Belle Reve. بعد سماع عرض والر للانضمام إلى الفرقة الانتحارية، استعاد بلاك مانتا معداته أثناء هروب بيل ريف من السجن وقبل عملة الجمعية السرية. في برج المراقبة التابع لـ Justice League، بعد المطالبة برمح ثلاثي الشعب الخاص بـ Aquaman، ألقى Black Manta العملة المعدنية في المحيط. أخذ بلاك مانتا ترايدنت إلى قبر والده قائلاً إن سعيه لقتل أكوامان قد انتهى. نظر للأعلى، وشاهد ألترامان يحرك القمر أمام الشمس مما أدى إلى خلق موجات مد هائلة. جرفت الأمواج قبر والد بلاك مانتا مما أعطاه هدفًا جديدًا: تدمير نقابة الجريمة. بعد انتشال جثة بلاك آدم من المحيط، التقى بلاك مانتا مع ليكس لوثر، والموضوع B-0، والكابتن كولد، حيث أبلغهم بما فعلته تصرفات الترامان بقبر والده. يدرك ليكس لوثر أنه بمساعدة B-0 وآدم وبلاك مانتا وكابتن كولد، قد يكون قادرًا على إيقاف نقابة الجريمة.</p></section>
+<section class="part"><h2>ولادة العاصمة</h2></section>
+<section class="part"><p>في عام 2016، نفذت دي سي كوميكس عملية إعادة إطلاق أخرى لكتبها بعنوان "DC Rebirth" والتي أعادت استمراريتها إلى الشكل الذي كانت عليه قبل "The New 52".</p></section>
+<section class="part"><p>كان أول ظهور لـ Black Manta في DC Rebirth في لقطة واحدة Aquaman: Rebirth # 1، حيث كان بمثابة الراوي حتى يكشف عن نفسه في النهاية. ظهر مانتا لاحقًا في مجلد Aquaman. 8 #1، حيث هاجم محطة سبيندريفت، وهي سفارة أطلنطية بناها أكوامان بالقرب من مسقط رأسه في خليج العفو لتعزيز العلاقات بين أتلانتس والسطح. يتقاتل Black Manta مع Aquaman، بل ويجرحه، لكن القتال ينتهي بكلمات حول مدى جوفاء وفراغ هدف Black Manta في الحياة. تم احتجازه في النهاية من قبل الجيش الأمريكي، لكن السيارة التي تنقله تعرضت لهجوم من قبل N. E. M. O. القوات. تأخذه امرأة تدعى بلاك جاك إلى قاعدة المنظمة في القارة القطبية الجنوبية، حيث يلتقي بفيشر كينغ. تخطط N.E.M.O لتشويه سمعة Aquaman في أعين العالم من خلال التلاعب بالصراعات مع الولايات المتحدة ودول السطح الأخرى، ويقرر Black Manta مواصلة هذه المهمة بعد قتل Fisher King والمطالبة باللقب لنفسه. في أكوامان المجلد. 8 #7، يظهر مانتا في اجتماع مجلس إدارة N.E.M. O في البندقية، إيطاليا، حيث يقتل أولئك الذين يعارضون حكمه باعتباره فيشر كينج ويأمر الرجل الأشعث بمهاجمة أتلانتس. في وقت لاحق، أشرف مانتا على استخدام N. E. M. O لقوات أتلانتس المتظاهرة ضد الولايات المتحدة، مما دفع الأمة إلى إعلان الحرب على أتلانتس. بعد فشل فريق من American Aquamarines، وهم جنود خارقون يمكنهم اتخاذ شكل أسماك القرش والمخلوقات المائية الأخرى، في اغتيال Aquaman، يهاجم الملك الأطلنطي Black Manta على سفينته في جزر الأزور في الإصدار رقم 15. بدلاً من الاستسلام، قام بلاك مانتا بتفجير السفينة وكل من كان على متنها، لكن أكوامان وبلاك جاك يهربان.</p></section>
+<section class="part"><p>تم الكشف عن أن مانتا نجا من الانفجار، ربما بمساعدة لعبة ورق، وأصبح مهووسًا بالعثور على ابنه غير الشرعي جاكسون هايد، الذي انضم إلى Teen Titans. تنبع رغبة مانتا في العثور عليه من تذكره لآثار مفقودة لها قوة على البحر نفسه، اللؤلؤة السوداء، وهو سلاح يمكنه ثني المحيطات حسب رغبة المستخدم، والذي كان في السابق مملوكًا لقرصان أطلنطي سيئ السمعة توفي في Xebel. مع العلم أن أحد سكان Xebel فقط لديه الخريطة في مكانه وأن أيدي Xebelian فقط هي التي يمكنها فتحها، كاد أن يقتل والدة Hyde للوصول إليه. مع ابنه، شرع مانتا وجاكسون في العثور على جائزته، ويحتاجان إلى ابنه لفتح الكنز الدفين الذي كانت اللؤلؤة مختومة فيه. وفي النهاية، اندلع صراع بينه وبين Teen Titans بعد تحقيق هدفه ومعه القوة للسيطرة على العالم. أخيرًا تفوق عليه أكوالاد، الذي كاد أن يصعقه بالكهرباء قبل أن يأخذ خاتم اللؤلؤ من يده.</p></section>
+<section class="part"><p>خلال حدث "عام الشرير"، قام نموذج Apex Lex الخاص بـ Lex Luthor بزيارة Black Manta. قدم له هدية على شكل Mecha Manta والتي تمت برمجتها باستخدام البيانات المزروعة والحمض النووي لجيسي هايد.</p></section>
+<section class="part"><p>أثناء وجوده في مقر دكتور ميست، اتصل تابعه السابق Devil Ray بـ Black Manta للمساعدة في إكمال Trident of Orichalcum المصنوع من حجر Orichalcum الذي وجده لأنه لا يمكن استخدامه بشكل صحيح إلا من قبل شخص من تراث Deserter حيث تم الكشف عن أن تراث Black Manta يأتي من فرع Deserter في Atlantis. بعد قتال Devil Ray الذي لم يتمكن من تفجير القنابل السامة حول أتلانتس، صادر Black Manta ترايدنت Orichalcum وسمح لـ Devil Ray بالمغادرة بينما نصحه بعدم السير في نفس الطريق الذي سلكه.</p></section>
+<section class="part"><h2>المهارات والقدرات</h2></section>
+<section class="part"><p>يعتبر Black Manta أحد ألد أعداء Aquaman، حيث صنفته أماندا والر على أنه تهديد "Code Alpha" خلال فترة عملها كمديرة لـ A. R. G.U. على الرغم من أن بلاك مانتا لا يمتلك قوى خارقة فطرية، إلا أنه يعوض ذلك بمهارات قتالية استثنائية، ويتفوق على الأرض وتحت الماء. خبرته في القتال تحت الماء ملحوظة بشكل خاص. تعد القدرات القتالية لدى Black Manta هائلة بما يكفي للمشاركة في القتال مع شخصيات مثل Deathstroke. تم تصوير بلاك مانتا على أنه ذكي بشكل استثنائي، حيث صمم بدلة المعركة المميزة الخاصة به وترسانة الأسلحة المتقدمة المضمنة فيها. وهو معروف أيضًا بقدراته كصياد كنوز، حيث قام بجمع العديد من القطع الأثرية القديمة التي تحتوي أحيانًا على قوة سحرية يستخدمها أحيانًا كأسلحة. يقود Black Manta N. E. M. O.، منظمته الخاصة من أتباعه ولديه القدرة على توفير خياشيم صناعية، على الرغم من أنه لم يخضع شخصيًا للعملية التجريبية بنفسه.</p></section>
+<section class="part"><h2>المعدات والموارد</h2></section>
+<section class="part"><p>يرتدي Black Manta بدلة معركة مدرعة تخدم أغراضًا متعددة، مما يسمح له بمنافسة Aquaman وغيره من الأطلنطيين. تزوده البدلة بإمدادات جوية غير محدودة، وقدرات اتصال، وقوة معززة، والقدرة على تحمل الضغوط الشديدة للمحيط. تم تجهيز عدسات الخوذة بأشعة ليزر متقدمة قادرة على قطع الفولاذ الكربوني، بالإضافة إلى الرؤية بالأشعة تحت الحمراء. البدلة معزولة ولونها الداكن يوفر فوائد تمويهية، مما يسمح له حتى بتبني تنكرات أخرى.</p></section>
+<section class="part"><p>حصل بلاك مانتا على قطع أثرية قوية، بما في ذلك اللؤلؤة السوداء، التي تمنحه السيطرة على المحيطات لفترة وجيزة حتى استعادها أكوالاد منه. كما امتلك لفترة وجيزة التاج العظمي، مما سمح له بالتحكم في Death Kraken على الرغم من أن سيد إله البحر الأصلي لا يمكنه سوى التحكم فيه. علاوة على ذلك، كان يستخدم في السابق جزءًا من دمعة الانقراض الخاصة بأريون، مما مكنه من قتل الكائنات الإلهية. قام Black Manta لاحقًا بدمج Orichalcum، وهو معدن غامض مرتبط بالعديد من قبائل أتلانتس، في تقنيته. والجدير بالذكر أنه تعاون مع Devil Ray لإنشاء رمح ثلاثي الشعب السحري بقدرات صوفية مختلفة.</p></section>
+<section class="part"><h2>عدالة</h2></section>
+<section class="part"><p>ظهر بلاك مانتا كواحد من الأشرار الرئيسيين في مسلسل العدالة 2005-2006 من تأليف أليكس روس وجيم كروجر كجزء من فيلق الموت. يبدو أن هذا الإصدار يعتمد على الفترة الزمنية التي حارب فيها بلاك مانتا من أجل الأمريكيين من أصل أفريقي كما يتضح من كون جميع أتباعه من السود وأن مدينته مأهولة بالكامل بالأمريكيين الأفارقة. شوهد لأول مرة وهو يستدرج Aquaman في كمين ويتحكم في أسماك قرش Aquaman لمهاجمته قبل أن يأخذ Aquaman إلى Brainiac. عندما يلقي ليكس لوثر خطابه إلى العالم لينضم إليه في إنقاذه، يكون بلاك مانتا أحد الأشرار بجانبه.</p></section>
+<section class="part"><p>عندما يبدأ الفيلق في اختطاف الأشخاص المقربين من الأبطال، يسيطر بلاك مانتا على جارث ويجبره على مهاجمة ميرا واختطاف ابن أكوامان. أثناء هجوم Justice League على Hall of Doom، يواجه Black Manta ضد Aquaman طوال المعركة. Black Manta هو أحد الأشرار القلائل الذين فروا من Justice League وانتقلوا فوريًا إلى مدينته مع ابن Aquaman الذي يتبعه. وجد Aquaman في النهاية مخبأ Black Manta، لكن رجال Black Manta ضربوه بوحشية أمام ابنه، وقارنوه بمعاملة شعبه. يقوم Aquaman بمواجهة Black Manta ويفعل الشيء نفسه باستخدام تقنية Doctor Sivana للتحكم في رجاله، وتحطيم حزمة بدلة Black Manta لتحرير أتباعه من سيطرة Black Manta. يدرك بلاك مانتا أن Aquaman كان على حق، لكنه يبذل جهدًا أخيرًا لقتله بسبب اليأس. سرعان ما صدمه Aquaman قائلاً إن Black Manta لم تتح له الفرصة أبدًا للبدء بها.</p></section>
+<section class="part"><h2>جيش تحرير كوسوفو / المنتقمون</h2></section>
+<section class="part"><p>يظهر Black Manta في JLA/Avengers #4 حيث يظهر محاصرًا بواسطة رجل بلاستيكي.</p></section>
+<section class="part"><h2>نقطة الاشتعال</h2></section>
+<section class="part"><p>في الجدول الزمني البديل لحدث Flashpoint، كان Black Manta نزيلًا في سجن Doom العسكري قبل الهروب من السجن.</p></section>
+<section class="part"><h2>دي سي × سونيك القنفذ</h2></section>
+<section class="part"><p>يظهر Black Manta في DC x Sonic the Hedgehog، حيث هو عضو في Legion of Doom. يظهر أيضًا Metal Manta، وهو نسخة روبوتية مكررة أنشأها دكتور Eggman كعضو في Metal Legion.</p></section>
+<section class="part"><h2>فيلم</h2></section>
+<section class="part"><p>يظهر بلاك مانتا في أفلام تدور أحداثها في DC Extended Universe (DCEU)، ويصورها يحيى عبد المتين الثاني. هذا الإصدار هو ديفيد كين، القرصان الذي خدم جده كرجل ضفدع في البحرية الأمريكية خلال الحرب العالمية الثانية تحت الاسم الرمزي "مانتا".</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="sanji-one-piece">Sanji (One Piece)</a></div></div></div>
+
+<div class="rate" data-k="black-manta" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Black_Manta" target="_blank" rel="noopener">Wikipedia &mdash; Black Manta</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Black_Manta" target="_blank" rel="noopener">ويكيبيديا &mdash; Black Manta</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

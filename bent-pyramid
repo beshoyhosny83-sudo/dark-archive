@@ -1,0 +1,301 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Bent Pyramid" data-title-ar="Bent Pyramid"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bent Pyramid &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/bent-pyramid"><meta property="og:url" content="https://strange-history.pages.dev/bent-pyramid"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Bent Pyramid"><meta property="og:description" content="There is no trace of inscription to be seen.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/2/26/Bent_Pyramid_%E6%9B%B2%E6%8A%98%E9%87%91%E5%AD%97%E5%A1%94_-_panoramio.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Egypt" data-ar="مصر">Egypt</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Bent_Pyramid_%E6%9B%B2%E6%8A%98%E9%87%91%E5%AD%97%E5%A1%94_-_panoramio.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Egypt" data-ar="مصر">Egypt</div><h1 data-en="Bent Pyramid" data-ar="Bent Pyramid">Bent Pyramid</h1>
+<p class="hook" data-en="The Bent Pyramid is an ancient Egyptian pyramid located at the royal necropolis of Dahshur, approximately 40 kilometres (25 mi) south of Cairo, built under the Old Kingdom Pharaoh Sneferu." data-ar="">The Bent Pyramid is an ancient Egyptian pyramid located at the royal necropolis of Dahshur, approximately 40 kilometres (25 mi) south of Cairo, built under the Old Kingdom Pharaoh Sneferu.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>12 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,704 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Bent Pyramid is an ancient Egyptian pyramid located at the royal necropolis of Dahshur, approximately 40 kilometres (25 mi) south of Cairo, built under the Old Kingdom Pharaoh Sneferu. A unique example of early pyramid development in Egypt, this was the second of three pyramids built by Sneferu.</p></section>
+<section class="part"><p>The Bent Pyramid rises from the desert at a 54-degree inclination, but the top section (above 47 metres [154 ft]) is built at the shallower angle of 43 degrees, lending the pyramid a visibly &quot;bent&quot; appearance.</p></section>
+<section class="part"><h2>Overview</h2></section>
+<section class="part"><p>The Bent Pyramid represents a change from the step-sided pyramids of before to smooth-sided pyramids. It has been suggested that due to the steepness of the original angle of inclination the structure may have begun to show signs of instability during construction, forcing the builders to adopt a shallower angle to avert the structure&#x27;s collapse. This theory appears to be borne out by the fact that the adjacent Red Pyramid, built immediately afterwards by Sneferu, was constructed at an angle of 43 degrees from its base. This fact also contradicts the theory that at the initial angle the construction would take too long because Sneferu&#x27;s death was nearing, so the builders changed the angle to complete the construction in time. In 1974, Kurt Mendelssohn suggested the change of the angle to have been made as a stability precaution in reaction to a catastrophic collapse of the Meidum Pyramid while it was still under construction.</p></section>
+<section class="part"><p>Since Mendelsohn, authors urged stability problems the reason for the unusual bent shape, supported by the obviously damaged stones in the interior and the fact parts of the interior remained unfinished. This hypothesis contradicts the fact that there are no signs for deformations at this pyramid, even the curved flanks of the Cheops Pyramid have not been observed here. As the idea of a sloped pyramid was totally new, it is possible that the iconic design of later pyramids only emerged after a process in which the Dahshur pyramids are steps towards the perfect result. The sun temples of Abu Sir and the obelisks of the New Kingdom also had the shape of a bent pyramid. Another explanation for the reduction of the slope is the building process with the utilization of ramps. The most challenging part of ramp construction was the top, becausing maneuvering space became tight there.</p></section>
+<section class="part"><p>The Bent Pyramid was the second pyramid project by king Sneferu who constructed three pyramids in his long reign, all of them of changed shape and the result of lessons learnt from the previous building in the continuous search for the perfect symbol and tomb which only his son Cheops was determined to achieve. The three buildings reflect an experimental stadium of the pyramid program that made its eventual climax possible. Whether the building decisions coincide with changes in religious concepts is hypothetical. For example, the shift from the step pyramid to the slant pyramid can be interpreted as the royal tomb was no longer considered as a staircase to the stars; instead, it was served as a symbol of the solar cult and of the primeval mound from which all life sprang. It is also unique among the approximately 118 pyramids to be found in Egypt, in that its original polished limestone outer casing remains largely intact. The fact this is the steepest of the classical pyramids made stone robbery too dangerous. British structural engineer Peter James attributes this to larger clearances between the parts of the casing than used in later pyramids; these imperfections would work as expansion joints and prevent the successive destruction of the outer casing by thermal expansion.</p></section>
+<section class="part"><p>The ancient formal name of the Bent Pyramid is generally translated as (The)-Southern-Shining-Pyramid, or Sneferu-(is)-Shining-in-the-South. In July 2019, Egypt decided to open the Bent Pyramid for tourism for the first time since 1965. Tourists are able to reach two 4,600-year-old chambers through a 79-metre (259 ft) narrow tunnel built from the northern entrance of the pyramid. The 18-metre-high (59 ft) &quot;side pyramid&quot;, which is assumed to have been built for Sneferu&#x27;s wife Hetepheres will also be accessible. It is the first time this adjacent pyramid has been opened to the public since its excavation in 1956.</p></section>
+<section class="part"><h2>Construction phases</h2></section>
+<section class="part"><p>The Pyramid underwent three construction phases. In the first construction phase, a steep pyramid with a base length of 157 meters and an inclination angle of approximately 58° (possibly even 60°) was planned. If the pyramid had been completed in this form, it would have reached a height of around 125 meters, but given the knowledge of ancient techniques and the comparison with completed pyramids, such a steep pyramid was probably not a realistic option and did not exceed only few stone layers. If it was clear to the builders that this was unrealistic, the bent shape was intended from the beginning. Due to the good overall degree of preservation of the pyramid, this phase can only be proven indirectly through offset points around 12.70 m from the entrance in the lower descending corridor and at around 11.60 meters in the upper descending corridor.</p></section>
+<section class="part"><p>The second phase was an extension in volume with a reduced angle of inclination of 54°. The base length was increased to 188 m. Here, too, inclined wall layers were used as it was practice at the step pyramids, because masons were not able to produce trapezoid stones at this phase and turned to this technique at the Bent Pyramid for the first time. While step pyramids were built in ring-shaped shells of slant layers, the turn to undivided masonry made horizontal layers more practicable. If the inclination of 54° until the top was ever intended, the building would have reached a height of 129.4 m and a volume of around 1,524,000 cubic meters. The Bent Pyramid would therefore be the third highest pyramid in the world. However, this inclination was not continued beyond a height of 49 m. The masonry of this phase is faced with fine Tura limestone.</p></section>
+<section class="part"><p>In the third construction phase, the angle was reduced to 43° and, like in the Red Pyramid and all successive pyramids, the masonry was laid in horizontal layers. The slope reduction created the unique kink that is not found in any other pyramid. Due to the lower inclination angle of the upper part, the total height was reduced to 105 m. The total volume was 1,440,808 cubic meters. The upper area also has a cladding of fine Tura limestone. Going back to Mendelsohn&#x27;s theory, some authors argue the reduced angle was intended to reduce the building weight as a reaction to stability concerns the builders observed. In such a case, one should expect supporting structures in the interiors would be strengthened, while the upper building would be stopped, but the contrary happened: the interior was left unfinished while the building continued. Another tens of thousands of tons of stone were still added to the construction, only roughly a third less than without the inclination of the slope. Another study explains the reduction of the slope on geometric concerns in regard to ramp building. The maneuvering space for ramps was extremely limited at the top of pyramids with a slope of 52° (as at Meidum and Giza), whereas it became geometrically impossible at a steeper incline, and the experiments with different gradients at the Dahshur pyramids document the process to deal with this problem.</p></section>
+<section class="part"><h2>Interior passages and chambers</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Bent_Pyramid_substructure_2.png/250px-Bent_Pyramid_substructure_2.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Showing the two entrances into the bent pyramid - Bent_Pyramid_substructure.png: *derivative work: GDK (talk) Rhomboidal, CC BY 2.5 &middot; <a href="https://commons.wikimedia.org/wiki/File:Bent_Pyramid_substructure_2.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The Bent Pyramid has two entrances connected with two separate chamber systems. One entrance passage starts fairly low down on the north side, to which a substantial wooden stairway has been built for the convenience of tourists. The second entrance is high on the west face of the pyramid.</p></section>
+<section class="part"><p>The entrance to the lower chamber system is located at 11.80 m above ground today. A 74 m long passage with a slope of 25°, 1.05 m high and 1.10 m wide, is leading downward to a partly subterranean antechamber of 12.60 m height and 5.40 length, with the width of the corridor. It is covered by a corbelled roof of fine limestone. In the height of 6.50 m, accessible by a modern wooden staircase, a short corridor leads to the burial chamber of 4.96 by 4.30 m, covered by a corbelled roof of 17.20. There are no signs of a burial procedure. A short corridor leads to a shaft, mostly called &quot;chimney&quot;, right at the pyramid axis; both corridor and shaft are covered by another corbelled roof. A hole in the roof of the northern chamber (accessed today by a high and rickety ladder 15 m (50 ft) long) leads via a rough connecting passage to the passage from the western entrance.</p></section>
+<section class="part"><p>The entrance to the upper chamber systems begins at 33.32 m height at the west side. A passage of 67.66 m leads down ending in a horizontal section blocked by two stone blocks which were not lowered vertically, as in other pyramids, but slid down 45° ramps to block the passage. One of these was lowered in antiquity and a hole has been cut through it, the other remains propped up by a piece of ancient cedar wood. The connecting passage referenced above enters the passage between the two portcullises. The upper burial chamber of 7.97 m by 5.26 m has a four-sided corbelled roof of 16.50 m height. It was obviously near finished, the stones are left rough, cracks were covered by gypsum. One block in this chamber is inscribed by the hieroglyphs of Sneferu which allowed to link the building to him. A sarcophagus was not found. A particular feature in the chambers are a row of original cedar beams that were interpreted by many as a reaction on structural problems. In contradiction to that, Edwards argues the cedar beams rather had been part of the funerary support structure and, some of them bedded in mortar, could not have any structural function.</p></section>
+<section class="part"><h2>Causeway</h2></section>
+<section class="part"><p>A causeway leads from the Bent Pyramid&#x27;s northeast toward the pyramid with the valley temple. The causeway was paved with limestone blocks that went 700 meters into the pyramid&#x27;s court and had a low limestone wall on each side. For this reason of the causeway having low walls it made it so that sand would drift up it and would make it hard to enter or impossible to reenter without clearing out the sand, so there was a small bar wall that was placed with a staircase that led up into the Bent Pyramid. This led later for builders of the causeways to change how they were built and no longer leave the causeways open to the elements and to cover the causeways. The exit from the causeway leads into the pyramids court and was 2.80 meters wide. In fact, there may have been a second causeway that led down to a dock or landing stage, but there is no excavation that can prove this assumption yet.</p></section>
+<section class="part"><h2>Valley Temple</h2></section>
+<section class="part"><p>The valley temple of the Bent Pyramid was very different from the other known valley temples. The reason for that was it had beveled edges, with structures that had pillars where they had decorated reliefs with exception to the front row of the temples structure that faced toward the chapel. The Valley temple is 26.20 meters wide and 47.16 meters long (50 by 90 cubits). The Valley temple front faces south and helps to form the northern boundary of the court. The Valley temple is divided into three sections the first and last section has a cover over it and the section between them is an open court.</p></section>
+<section class="part"><h2>Pyramid temple</h2></section>
+<section class="part"><p>On the east side of the Bent Pyramid, there are the fragmentary remains of the pyramid temple. Like the pyramid temple of the Meidum Pyramid, there are two stelae behind the temple, though of these only stumps remain. There is no trace of inscription to be seen. The temple remains are fragmentary, but it is presumed to be similar to that of the Meidum temple.</p></section>
+<section class="part"><h2>Satellite pyramid</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Rhomboidale-satellite.jpg/250px-Rhomboidale-satellite.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An axonometric projection of the inside of the satellite pyramid - MONNIER Franck (monnierfranck@hotmail.com), CC BY 2.5 &middot; <a href="https://commons.wikimedia.org/wiki/File:Rhomboidale-satellite.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>A satellite pyramid, suggested by some Egyptologists to have been built to house the pharaoh&#x27;s ka, is located 55 metres (180 ft) south of the Bent Pyramid. The satellite pyramid originally measured 26 metres (85 ft) in height and 52.80 metres (173.2 ft) in length, with faces inclining 44°30&#x27;. The structure is made of limestone blocks, relatively thick, arranged in horizontal rows and covered with a layer of fine limestone from Tura. The burial chamber is accessible from a descending corridor with its entrance located 1.10 metres (3 ft 7 in) above the ground in the middle of the north face. The corridor, inclined at 34°, originally measured 11.60 metres (38.1 ft) in length. A short horizontal passage connects the corridor with an ascending corridor, inclined at 32° 30&#x27;, leading up to the chamber.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Bent_pyramid_with_its_Satellite_pyramid.jpg/250px-Bent_pyramid_with_its_Satellite_pyramid.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Bent pyramid with its satellite pyramid, 2021 - BrendonJH, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Bent_pyramid_with_its_Satellite_pyramid.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The design of the corridors is similar to the one found in the Great Pyramid of Giza, where the Grand Gallery takes up the place of the ascending corridor. The corridor leads up to the burial chamber (called this despite that it most probably never contained any sarcophagus). The chamber, located in the center of the pyramid, has a corbel vault ceiling and contains a four metres deep shaft, probably dug by treasure hunters, in the southeast part of the chamber.</p></section>
+<section class="part"><p>Like the main pyramid, the satellite had its own altar with two stelae located at the eastern side.</p></section>
+<section class="part"><h2>Man-made landscape</h2></section>
+<section class="part"><p>As the first geometrically &quot;true&quot; pyramid in the world, the Bent Pyramid is also connected to the surrounding landscape. Nicole Alexanian and Felix Arnold, two distinguished German archeologists, provided a new insight to the meaning and function of the Bent Pyramid in their book The complex of the Bent Pyramid as a landscape design project. They noticed that the Bent Pyramid sits aside in a pristine desert area, rather than in a fertile area near the Nile River like all the other pyramids, and conclude that the landscape surrounding the Bent Pyramid must be man-made. When the archaeologists studied the landscape closely, the plateau of the pyramid seemed to be leveled artificially, with a nearby escarpment and trenches all being human-made. Moreover, a few traces of build-up were found, indicating an ancient garden enclosure. The impact of humans on the landscape is also present in a wadi channel connecting the Bent Pyramid to a harbor, which showed a distinct difference in level between the southern and northern sides of the channel. The southern slope also seemed to have been altered when the archaeologists compared it to the natural and twisting northern side. Arne Ramisch supported this idea by providing evidence that shows a low correlation of fraternal patterns of channel and natural topography on the southern side of the wadi channel.</p></section>
+<section class="part"><p>The purpose of this man-made construction might have held mythical meaning and ritual function. Based on available evidence, the garden enclosure and water basins are both counterparts of funeral rites, which indicates a regular practice of rituals at Dahshur. However, there is also the implication that the garden enclosure helped to create a satisfactory living environment in the desert. In addition to that, the leveled plateau, quarried trenches on the western and southern sides of the pyramid, and nearby smaller tombs all come together to heighten the presence of the Bent Pyramid, aided by its long distance to the surrounding structures. These features imprinted the social hierarchy in the landscape and represented the power of the Egyptian King. Alexanian and Arnold describe the construction concisely: &quot;an artificial mountain erected within an artificial landscape.&quot;</p></section>
+<section class="part"><h2>Origin of the casing stones</h2></section>
+<section class="part"><p>A multi-author study has shed light on the question where the material of the casing of the Bent Pyramid originated from, and whether it is dressed stone or an early form of concrete. By examining NMR spectra it was shown that these stones consist of limestone from the Tura quarries, brought across from the opposite bank of the Nile and cemented with an artificial calcium-silicate binder, probably using diatomaceous earth from Fayium. This supports the latter theory.</p></section>
+<section class="part"><h2>Graffiti</h2></section>
+<section class="part"><p>The graffiti found in the Bent Pyramid&#x27;s temple was red in color, especially in the corners of the inner parts of the Bent Pyramid temple. Some being located on the pyramids enclosure and the offering temple. This graffiti is important to the tomb&#x27;s history because it shows that the engravings and quarry marks were from the time period of Sneferu.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>الهرم المنحني هو هرم مصري قديم يقع في مقبرة دهشور الملكية، على بعد حوالي 40 كيلومترًا (25 ميلًا) جنوب القاهرة، وتم بناؤه في عهد فرعون المملكة القديمة سنفرو. مثال فريد لتطور الهرم المبكر في مصر، كان هذا هو الهرم الثاني من بين ثلاثة أهرامات بناها سنفرو.</p></section>
+<section class="part"><p>يرتفع الهرم المنحني من الصحراء بميل قدره 54 درجة، لكن القسم العلوي (فوق 47 مترًا [154 قدمًا]) مبني بزاوية أقل من 43 درجة، مما يضفي على الهرم مظهرًا "منحنيًا" بشكل واضح.</p></section>
+<section class="part"><h2>نظرة عامة</h2></section>
+<section class="part"><p>يمثل الهرم المنحني تغييراً من الأهرامات ذات الجوانب المتدرجة التي كانت موجودة من قبل إلى الأهرامات الناعمة الجوانب. لقد تم اقتراح أنه بسبب انحدار زاوية الميل الأصلية، ربما بدأ الهيكل في إظهار علامات عدم الاستقرار أثناء البناء، مما أجبر البناة على اعتماد زاوية أقل عمقًا لتجنب انهيار الهيكل. ويبدو أن هذه النظرية تدعمها حقيقة أن الهرم الأحمر المجاور، الذي بناه سنفرو بعد ذلك مباشرة، قد تم بناؤه بزاوية 43 درجة من قاعدته. وتتناقض هذه الحقيقة أيضًا مع النظرية القائلة بأن البناء في الزاوية الأولية سيستغرق وقتًا طويلاً جدًا لأن وفاة سنفرو كانت تقترب، لذلك قام البناؤون بتغيير الزاوية لإكمال البناء في الوقت المناسب. في عام 1974، اقترح كيرت مندلسون تغيير الزاوية كإجراء احترازي للاستقرار كرد فعل على الانهيار الكارثي لهرم ميدوم بينما كان لا يزال قيد الإنشاء.</p></section>
+<section class="part"><p>منذ مندلسون، رجح المؤلفون أن مشاكل الاستقرار هي سبب الشكل المنحني غير المعتاد، مدعومًا بالحجارة المتضررة بشكل واضح في الداخل وحقيقة أن أجزاء من الداخل ظلت غير مكتملة. تتناقض هذه الفرضية مع حقيقة أنه لا توجد علامات على وجود تشوهات في هذا الهرم، وحتى الجوانب المنحنية لهرم خوفو لم يتم ملاحظتها هنا. وبما أن فكرة الهرم المائل كانت جديدة تمامًا، فمن الممكن أن التصميم الأيقوني للأهرامات اللاحقة لم يظهر إلا بعد عملية تكون فيها أهرامات دهشور خطوات نحو النتيجة المثالية. كما كان لمعابد الشمس لأبي صير ومسلات الدولة الحديثة شكل هرم منحني. تفسير آخر لتقليل المنحدر هو عملية البناء باستخدام المنحدرات. كان الجزء الأكثر صعوبة في بناء المنحدر هو الجزء العلوي، لأن مساحة المناورة أصبحت ضيقة هناك.</p></section>
+<section class="part"><p>كان الهرم المنحني هو مشروع الهرم الثاني للملك سنفرو الذي بنى ثلاثة أهرامات في فترة حكمه الطويلة، وكلها متغيرة الشكل ونتيجة للدروس المستفادة من البناء السابق في البحث المستمر عن الرمز والمقبرة المثالية التي كان ابنه خوفو فقط مصمماً على تحقيقها. تعكس المباني الثلاثة ملعبًا تجريبيًا لبرنامج الهرم الذي جعل ذروته النهائية ممكنة. ما إذا كانت قرارات البناء تتزامن مع التغيرات في المفاهيم الدينية هو أمر افتراضي. على سبيل المثال، يمكن تفسير التحول من الهرم المدرج إلى الهرم المائل على أن المقبرة الملكية لم تعد تعتبر درجًا يؤدي إلى النجوم؛ وبدلاً من ذلك، كان بمثابة رمز لعبادة الشمس وللتلة البدائية التي انبثقت منها كل أشكال الحياة. كما أنها فريدة من نوعها من بين ما يقرب من 118 هرما يمكن العثور عليها في مصر، حيث أن غلافها الخارجي الأصلي المصنوع من الحجر الجيري المصقول لا يزال سليما إلى حد كبير. حقيقة أن هذا هو الأهرامات الكلاسيكية الأكثر انحدارًا تجعل سرقة الحجارة خطيرة للغاية. يعزو المهندس الإنشائي البريطاني بيتر جيمس ذلك إلى الخلوصات الأكبر بين أجزاء الغلاف مقارنة بالمستخدمة في الأهرامات اللاحقة؛ ستعمل هذه العيوب كمفاصل تمدد وتمنع التدمير المتتالي للغلاف الخارجي عن طريق التمدد الحراري.</p></section>
+<section class="part"><p>يُترجم الاسم الرسمي القديم للهرم المنحني بشكل عام إلى (الهرم الجنوبي اللامع) أو (سنفرو) الذي يضيء في الجنوب. وفي يوليو 2019، قررت مصر فتح الهرم المنحني للسياحة لأول مرة منذ عام 1965. ويتمكن السائحون من الوصول إلى غرفتين يبلغ عمرهما 4600 عام من خلال نفق ضيق يبلغ طوله 79 مترًا (259 قدمًا) تم بناؤه من المدخل الشمالي للهرم. كما يمكن الوصول إلى "الهرم الجانبي" الذي يبلغ ارتفاعه 18 مترًا (59 قدمًا)، والذي من المفترض أنه تم بناؤه لزوجة سنفرو "حتب حرس". وهذه هي المرة الأولى التي يتم فيها فتح هذا الهرم المجاور للجمهور منذ التنقيب عنه عام 1956.</p></section>
+<section class="part"><h2>مراحل البناء</h2></section>
+<section class="part"><p>مر الهرم بثلاث مراحل بناء. في مرحلة البناء الأولى، تم التخطيط لهرم شديد الانحدار يبلغ طول قاعدته 157 مترًا وزاوية ميل تبلغ حوالي 58 درجة (وربما حتى 60 درجة). لو تم الانتهاء من الهرم بهذا الشكل، لكان قد وصل إلى ارتفاع حوالي 125 مترًا، ولكن بالنظر إلى معرفة التقنيات القديمة والمقارنة مع الأهرامات المكتملة، ربما لم يكن مثل هذا الهرم شديد الانحدار خيارًا واقعيًا ولم يتجاوز سوى طبقات حجرية قليلة. إذا كان من الواضح للبناة أن هذا غير واقعي، فإن الشكل المنحني كان مقصودًا منذ البداية. ونظرًا لدرجة الحفاظ العامة الجيدة على الهرم، فلا يمكن إثبات هذه المرحلة إلا بشكل غير مباشر من خلال نقاط الإزاحة حوالي 12.70 مترًا من المدخل في الممر النازل السفلي وعند حوالي 11.60 مترًا في الممر النازل العلوي.</p></section>
+<section class="part"><p>كانت المرحلة الثانية عبارة عن امتداد في الحجم بزاوية ميل منخفضة قدرها 54 درجة. تم زيادة طول القاعدة إلى 188 م. وهنا أيضًا تم استخدام طبقات الجدران المائلة كما جرت العادة في الأهرامات المدرجة، لأن البنائين لم يتمكنوا من إنتاج أحجار شبه منحرفة في هذه المرحلة وتحولوا إلى هذه التقنية في الهرم المنحني لأول مرة. في حين تم بناء الأهرامات المتدرجة في أصداف على شكل حلقة من طبقات مائلة، فإن التحول إلى البناء غير المقسم جعل الطبقات الأفقية أكثر عملية. إذا كان الميل 54 درجة حتى القمة مقصودًا، لكان المبنى قد وصل إلى ارتفاع 129.4 مترًا وحجمه حوالي 1.524.000 متر مكعب. وبالتالي فإن الهرم المنحني سيكون ثالث أعلى هرم في العالم. ومع ذلك، لم يستمر هذا الميل إلى ما بعد ارتفاع 49 مترًا. البناء في هذه المرحلة مكسو بالحجر الجيري الناعم من طره.</p></section>
+<section class="part"><p>في مرحلة البناء الثالثة، تم تقليل الزاوية إلى 43 درجة، وكما هو الحال في الهرم الأحمر وجميع الأهرامات المتعاقبة، تم وضع البناء في طبقات أفقية. أدى تقليل المنحدر إلى إنشاء شبكة فريدة غير موجودة في أي هرم آخر. نظرًا لزاوية الميل السفلية للجزء العلوي، تم تقليل الارتفاع الإجمالي إلى 105 مترًا. وبلغ الحجم الإجمالي 1,440,808 متر مكعب. تحتوي المنطقة العلوية أيضًا على كسوة من الحجر الجيري الناعم من طرة. بالعودة إلى نظرية مندلسون، يرى بعض المؤلفين أن الزاوية المخفضة كانت تهدف إلى تقليل وزن المبنى كرد فعل على مخاوف الاستقرار التي لاحظها البناة. في مثل هذه الحالة، ينبغي للمرء أن يتوقع تعزيز الهياكل الداعمة في المناطق الداخلية، في حين سيتم إيقاف المبنى العلوي، ولكن حدث العكس: ترك الجزء الداخلي غير مكتمل بينما استمر البناء. وأضيفت عشرات الآلاف من الأطنان الأخرى من الحجارة إلى البناء، أي أقل بحوالي الثلث فقط من دون ميل المنحدر. تشرح دراسة أخرى انخفاض المنحدر بناءً على مخاوف هندسية فيما يتعلق ببناء المنحدر. كانت مساحة المناورة للمنحدرات محدودة للغاية عند قمة الأهرامات بميل قدره 52 درجة (كما هو الحال في ميدوم والجيزة)، بينما أصبحت مستحيلة هندسيًا عند المنحدرات الأكثر انحدارًا، وتوثق التجارب ذات التدرجات المختلفة في أهرامات دهشور عملية التعامل مع هذه المشكلة.</p></section>
+<section class="part"><h2>الممرات والغرف الداخلية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Bent_Pyramid_substructure_2.png/250px-Bent_Pyramid_substructure_2.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Showing the two entrances into the bent pyramid - Bent_Pyramid_substructure.png: *derivative work: GDK (talk) Rhomboidal, CC BY 2.5 &middot; <a href="https://commons.wikimedia.org/wiki/File:Bent_Pyramid_substructure_2.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يحتوي الهرم المنحني على مدخلين متصلين بنظامين منفصلين للغرف. يبدأ أحد ممرات الدخول على مستوى منخفض إلى حد ما على الجانب الشمالي، حيث تم بناء درج خشبي كبير لراحة السياح. والمدخل الثاني مرتفع على الوجه الغربي للهرم.</p></section>
+<section class="part"><p>يقع مدخل نظام الغرفة السفلية اليوم على ارتفاع 11.80 مترًا فوق سطح الأرض. يؤدي الممر الذي يبلغ طوله 74 مترًا وميله 25 درجة وارتفاعه 1.05 مترًا وعرضه 1.10 مترًا إلى أسفل إلى غرفة انتظار تحت الأرض جزئيًا يبلغ ارتفاعها 12.60 مترًا وطولها 5.40 مترًا، مع عرض الممر. وهي مغطاة بسقف مزخرف من الحجر الجيري الناعم. على ارتفاع 6.50 مترًا، يمكن الوصول إليه عن طريق درج خشبي حديث، ويؤدي ممر قصير إلى حجرة الدفن التي تبلغ مساحتها 4.96 × 4.30 مترًا، والمغطاة بسقف مزخرف يبلغ 17.20 مترًا. لا توجد علامات على إجراء الدفن. يؤدي ممر قصير إلى عمود يسمى في الغالب "المدخنة" عند محور الهرم مباشرة. يتم تغطية كل من الممر والعمود بسقف مقوس آخر. تؤدي فتحة في سقف الغرفة الشمالية (يتم الوصول إليها اليوم عن طريق سلم مرتفع ومتهالك يبلغ طوله 15 مترًا (50 قدمًا)) عبر ممر خشن متصل بالممر من المدخل الغربي.</p></section>
+<section class="part"><p>يبدأ مدخل أنظمة الغرفة العلوية من ارتفاع 33.32 مترًا في الجانب الغربي. يؤدي ممر بطول 67.66 مترًا إلى الأسفل وينتهي بمقطع أفقي مسدود بكتلتين حجريتين لم يتم إنزالهما رأسيًا كما هو الحال في الأهرامات الأخرى، ولكنهما انزلقتا إلى أسفل منحدرات بزاوية 45 درجة لسد الممر. تم إنزال أحدهما في العصور القديمة وتم إحداث ثقب فيه، بينما بقي الآخر مدعومًا بقطعة من خشب الأرز القديم. يدخل الممر المتصل المشار إليه أعلاه في الممر بين المنفذين. تبلغ مساحة غرفة الدفن العلوية 7.97 م في 5.26 م، ولها سقف مقوس من أربعة جوانب بارتفاع 16.50 م. من الواضح أنه كان على وشك الانتهاء، حيث تركت الحجارة خشنة، وتم تغطية الشقوق بالجبس. إحدى الكتل في هذه الغرفة منقوشة بالكتابة الهيروغليفية لسنفرو مما سمح بربط المبنى به. لم يتم العثور على التابوت. الميزة الخاصة في الغرف هي صف من عوارض الأرز الأصلية التي فسرها الكثيرون على أنها رد فعل على المشاكل الهيكلية. في تناقض مع ذلك، يرى إدواردز أن عوارض الأرز كانت بالأحرى جزءًا من هيكل الدعم الجنائزي، وبعضها مغطى بالملاط، ولا يمكن أن يكون لها أي وظيفة هيكلية.</p></section>
+<section class="part"><h2>جسر</h2></section>
+<section class="part"><p>يوجد جسر يؤدي من شمال شرق الهرم المنحني نحو الهرم الذي يضم معبد الوادي. كان الجسر مرصوفًا بكتل من الحجر الجيري يصل طولها إلى 700 متر داخل فناء الهرم، وكان له جدار منخفض من الحجر الجيري على كل جانب. ولهذا السبب، فإن الجسر ذو جدران منخفضة، فقد تم إنشاؤه بحيث تنجرف الرمال إليه ويجعل من الصعب الدخول إليه أو من المستحيل الدخول مرة أخرى دون إزالة الرمال، لذلك كان هناك جدار بار صغير تم وضعه مع درج يؤدي إلى الهرم المنحني. أدى ذلك لاحقًا إلى قيام بناة الجسور بتغيير طريقة بنائها وعدم ترك الجسور مفتوحة أمام العناصر ولتغطية الجسور. ويؤدي المخرج من الجسر إلى ساحة الأهرامات وكان عرضه 2.80 متراً. في الواقع، ربما كان هناك جسر ثانٍ يؤدي إلى الرصيف أو مرحلة الهبوط، لكن لا توجد أعمال تنقيب يمكن أن تثبت هذا الافتراض حتى الآن.</p></section>
+<section class="part"><h2>معبد الوادي</h2></section>
+<section class="part"><p>كان معبد الوادي الخاص بالهرم المنحني مختلفًا تمامًا عن معابد الوادي المعروفة الأخرى. والسبب في ذلك هو أنها كانت ذات حواف مشطوفة، ولها هياكل لها أعمدة نقوشها مزخرفة باستثناء الصف الأمامي من هيكل المعبد المواجه للمصلى. ويبلغ عرض معبد الوادي 26.20 مترًا، وطوله 47.16 مترًا (50 في 90 ذراعًا). واجهة معبد الوادي تواجه الجنوب وتساعد على تشكيل الحدود الشمالية للفناء. وينقسم معبد الوادي إلى ثلاثة أقسام القسم الأول والأخير يعلوه غطاء والقسم بينهما فناء مفتوح.</p></section>
+<section class="part"><h2>معبد الهرم</h2></section>
+<section class="part"><p>وعلى الجانب الشرقي من الهرم المنحني توجد بقايا المعبد الهرمي المجزأ. مثل المعبد الهرمي لهرم ميدوم، هناك لوحتان خلف المعبد، على الرغم من بقاء هذه الجذوع فقط. لا يوجد أي أثر للنقش يمكن رؤيته. بقايا المعبد مجزأة، ولكن من المفترض أنها مشابهة لمعبد ميدوم.</p></section>
+<section class="part"><h2>الهرم الفضائي</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Rhomboidale-satellite.jpg/250px-Rhomboidale-satellite.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An axonometric projection of the inside of the satellite pyramid - MONNIER Franck (monnierfranck@hotmail.com), CC BY 2.5 &middot; <a href="https://commons.wikimedia.org/wiki/File:Rhomboidale-satellite.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يقع الهرم التابع، الذي اقترح بعض علماء المصريات أنه تم بناؤه لإيواء كا الفرعون، على بعد 55 مترًا (180 قدمًا) جنوب الهرم المنحني. يبلغ ارتفاع الهرم التابع في الأصل 26 مترًا (85 قدمًا) وطوله 52.80 مترًا (173.2 قدمًا)، مع ميل الجوانب بمقدار 44 درجة 30 قدمًا. يتكون الهيكل من كتل من الحجر الجيري، سميكة نسبياً، ومرتبة في صفوف أفقية ومغطاة بطبقة من الحجر الجيري الناعم من طرة. يمكن الوصول إلى غرفة الدفن من ممر هابط حيث يقع مدخلها على ارتفاع 1.10 متر (3 قدم 7 بوصات) فوق سطح الأرض في منتصف الوجه الشمالي. يبلغ طول الممر المائل بزاوية 34 درجة في الأصل 11.60 مترًا (38.1 قدمًا). يربط ممر أفقي قصير الممر بممر صاعد يميل بزاوية 32° 30'، ويؤدي إلى الغرفة.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Bent_pyramid_with_its_Satellite_pyramid.jpg/250px-Bent_pyramid_with_its_Satellite_pyramid.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Bent pyramid with its satellite pyramid, 2021 - BrendonJH, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Bent_pyramid_with_its_Satellite_pyramid.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>ويشبه تصميم الممرات ذلك الموجود في الهرم الأكبر بالجيزة، حيث يأخذ المعرض الكبير مكان الممر الصاعد. يؤدي الممر المؤدي إلى حجرة الدفن (التي تسمى بهذا الاسم على الرغم من أنها على الأرجح لم تحتوي على أي تابوت على الإطلاق). تقع الغرفة في وسط الهرم، ولها سقف مقبب مزخرف وتحتوي على عمود بعمق أربعة أمتار، ربما حفره صائدو الكنوز، في الجزء الجنوبي الشرقي من الغرفة.</p></section>
+<section class="part"><p>مثل الهرم الرئيسي، كان للقمر الصناعي مذبح خاص به مع لوحتين تقعان في الجانب الشرقي.</p></section>
+<section class="part"><h2>المناظر الطبيعية من صنع الإنسان</h2></section>
+<section class="part"><p>باعتباره أول هرم "حقيقي" هندسيًا في العالم، يرتبط الهرم المنحني أيضًا بالمناظر الطبيعية المحيطة به. قدم نيكول ألكسانيان وفيليكس أرنولد، وهما عالما آثار ألمانيان متميزان، رؤية جديدة لمعنى ووظيفة الهرم المنحني في كتابهما مجمع الهرم المنحني كمشروع لتصميم المناظر الطبيعية. ولاحظوا أن الهرم المنحني يقع جانبًا في منطقة صحراوية نقية، وليس في منطقة خصبة بالقرب من نهر النيل مثل جميع الأهرامات الأخرى، وخلصوا إلى أن المناظر الطبيعية المحيطة بالهرم المنحني يجب أن تكون من صنع الإنسان. عندما درس علماء الآثار المناظر الطبيعية عن كثب، بدت هضبة الهرم وكأنها مستوية بشكل مصطنع، مع وجود جرف وخنادق قريبة كلها من صنع الإنسان. علاوة على ذلك، تم العثور على آثار قليلة للبناء، مما يشير إلى وجود حديقة قديمة مسيجة. كما أن تأثير الإنسان على المناظر الطبيعية موجود أيضًا في قناة الوادي التي تربط الهرم المنحني بالميناء، مما أظهر اختلافًا واضحًا في المستوى بين الجانبين الجنوبي والشمالي للقناة. كما يبدو أن المنحدر الجنوبي قد تغير عندما قارنه علماء الآثار بالجانب الشمالي الطبيعي والملتوي. أيد آرني راميش هذه الفكرة من خلال تقديم أدلة تظهر وجود علاقة منخفضة بين الأنماط الأخوية للقناة والتضاريس الطبيعية على الجانب الجنوبي من قناة الوادي.</p></section>
+<section class="part"><p>ربما كان الغرض من هذا البناء من صنع الإنسان يحمل معنى أسطوريًا ووظيفة طقسية. واستنادًا إلى الأدلة المتاحة، فإن سياج الحديقة وأحواض المياه يعدان نظيرين للطقوس الجنائزية، مما يشير إلى ممارسة منتظمة للطقوس في دهشور. ومع ذلك، هناك أيضًا إشارة ضمنية إلى أن سياج الحديقة ساعد في خلق بيئة معيشية مُرضية في الصحراء. بالإضافة إلى ذلك، فإن الهضبة المستوية، والخنادق المحفورة على الجانبين الغربي والجنوبي للهرم، والمقابر الصغيرة القريبة، كلها تجتمع معًا لتزيد من حضور الهرم المنحني، مدعومًا ببعده الطويل عن الهياكل المحيطة. طبعت هذه السمات التسلسل الهرمي الاجتماعي في المشهد ومثلت قوة الملك المصري. يصف ألكسانيان وأرنولد البناء بإيجاز: "جبل اصطناعي أقيم داخل منظر طبيعي اصطناعي".</p></section>
+<section class="part"><h2>أصل الحجارة الغلاف</h2></section>
+<section class="part"><p>سلطت دراسة متعددة المؤلفين الضوء على مسألة مصدر مادة غلاف الهرم المنحني، وما إذا كانت من الحجر أو شكل مبكر من الخرسانة. من خلال فحص أطياف الرنين المغناطيسي النووي، تبين أن هذه الحجارة تتكون من الحجر الجيري من محاجر طرة، الذي تم جلبه من الضفة المقابلة لنهر النيل وتم تثبيته بمادة رابطة صناعية من سيليكات الكالسيوم، ربما باستخدام التراب الدياتومي من الفيوم. وهذا يدعم النظرية الأخيرة.</p></section>
+<section class="part"><h2>الكتابة على الجدران</h2></section>
+<section class="part"><p>وكانت الكتابة على الجدران الموجودة في معبد الهرم المنحني حمراء اللون، خاصة في زوايا الأجزاء الداخلية لمعبد الهرم المنحني. يقع بعضها في منطقة الأهرامات ومعبد القرابين. تعتبر هذه الكتابة على الجدران مهمة لتاريخ المقبرة لأنها تظهر أن النقوش وعلامات المحاجر كانت من فترة سنفرو الزمنية.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="red-pyramid">Red Pyramid</a></div></div></div>
+
+<div class="rate" data-k="bent-pyramid" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=29.7903,31.2092" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Bent_Pyramid" target="_blank" rel="noopener">Wikipedia &mdash; Bent Pyramid</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: lienyuan lee, CC BY 3.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Bent_Pyramid" target="_blank" rel="noopener">ويكيبيديا &mdash; Bent Pyramid</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: lienyuan lee, CC BY 3.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

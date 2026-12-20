@@ -1,0 +1,579 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="COVID-19 pandemic in Asia" data-title-ar="فيروس كIVD-19 في آسيا"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COVID-19 pandemic in Asia &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/covid-19-pandemic-in-asia"><meta property="og:url" content="https://strange-history.pages.dev/covid-19-pandemic-in-asia"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="COVID-19 pandemic in Asia"><meta property="og:description" content="The COVID-19 pandemic first originated in Wuhan, Hubei in which it manifested itself as cluster of mysterious suspected pneumonia cases.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/9/94/Coronavirus._SARS-CoV-2.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Disasters" data-ar="الكوارث">Disasters</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/9/94/Coronavirus._SARS-CoV-2.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Disasters" data-ar="الكوارث">Disasters</div><h1 data-en="COVID-19 pandemic in Asia" data-ar="فيروس كIVD-19 في آسيا">COVID-19 pandemic in Asia</h1>
+<p class="hook" data-en="The COVID-19 pandemic began in Asia in Wuhan, Hubei, China, and has spread widely through the continent." data-ar="بدأ وباء COVID-19 في آسيا في ووهان، هوبي، الصين، وانتشر على نطاق واسع عبر القارة.">The COVID-19 pandemic began in Asia in Wuhan, Hubei, China, and has spread widely through the continent.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 3/5</span><span>28 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>6,258 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The COVID-19 pandemic began in Asia in Wuhan, Hubei, China, and has spread widely through the continent. As of 5 December 2026, at least one case of COVID-19 had been reported in every country in Asia except Turkmenistan.</p></section>
+<section class="part"><p>The Asian countries with the highest numbers of confirmed coronavirus cases are India, South Korea, Turkey, Vietnam, and Iran. Despite being the first area of the world hit by the outbreak, the early wide-scale response of some Asian states, particularly Bhutan, Singapore, Taiwan, and Vietnam has allowed them to fare comparatively well. China was criticised for initially minimising the severity of the outbreak, but its wide-scale response has largely contained the disease since March 2020.</p></section>
+<section class="part"><p>As of July 2021, the highest numbers of deaths are recorded in India, Indonesia, Iran, and Turkey, each with more than 90,000 deaths and more than 900,000 deaths combined. However, the death toll in Iran and Indonesia are claimed to be much higher than the official figures. Per capita, the highest deaths have been disproportionally in several Western Asian states, with Georgia having the highest figure closely followed by Armenia, and Iran in third, whereas China had the lowest.</p></section>
+<section class="part"><h2>Afghanistan</h2></section>
+<section class="part"><p>On 23 February 2020, at least three citizens of Herat who had recently returned from Qom were suspected of COVID-19 infection. Blood samples were sent to Kabul for further testing. Afghanistan later closed its border with Iran.</p></section>
+<section class="part"><p>On 24 February, Afghanistan confirmed the first COVID-19 case involving one of the three people from Herat, a 35-year-old man who tested positive for SARS-CoV-2. On 7 March, three new cases were confirmed in Herat Province. On 10 March, the first case reported outside of Herat province, was in Samangan Province, bringing to the total to five cases.</p></section>
+<section class="part"><h2>Armenia</h2></section>
+<section class="part"><p>Armenia confirmed the first case of coronavirus during the late night of 29 February/early morning of 1 March, announcing a 29-year-old Armenian citizen had returned from Iran and was confirmed positive for the virus. His wife was tested and results came in negative. Prime Minister Nikol Pashinyan declared that he is &quot;now in good condition&quot;. About 30 people who came in contact with him are being tested and will be quarantined. Armenia had earlier closed its border with Iran. As of 15 March there are 23 confirmed cases with over 300 being in quarantine. On 23 March, it confirmed 23 cases.</p></section>
+<section class="part"><h2>Azerbaijan</h2></section>
+<section class="part"><p>On 28 February, Azerbaijan confirmed the first case from a Russian national, who was travelling from Iran. On 12 March, a woman died from multiorgan failure who had been diagnosed with COVID-19 a day earlier. This marked the first death of coronavirus in Azerbaijan. On 22 March, the first domestic human to human transmission was confirmed. On 31 March, Azerbaijan declared nationwide quarantine. People are required to stay in private houses and apartments, permanent or temporary places of residence until 20 April.</p></section>
+<section class="part"><h2>Bahrain</h2></section>
+<section class="part"><p>The first case in the country was confirmed on 21 February. The index case was a school bus driver who had travelled to Iran. Bahrain has recorded a total of 2,009 COVID-19 cases including 7 deaths and 1,026 recoveries. The Bahraini government has unveiled a stimulus packages of 4.3 billion Bahraini Dinars that include exempting consumers from bills of electricity and water for three months.</p></section>
+<section class="part"><h2>Bangladesh</h2></section>
+<section class="part"><p>The first three COVID-19 cases of the country were found on 7 March 2020 that was officially confirmed on 8 March 2020 by Professor Dr Meerjady Sabrina Flora, former director, Institute of Epidemiology, Disease Control and Research (IEDCR), then. Two of those affected returned to Bangladesh from Italy and one was a family member of one of those two. On 18 March, the first known coronavirus death in the country was reported.</p></section>
+<section class="part"><p>On 22 March, Bangladesh declared a 10-day shutdown effective from 26 March to 4 April to fight the spread of coronavirus. Bangladesh on Wednesday reported the fifth death from the coronavirus though no new case of the infection came out in the last 24 hours as the country suspended all domestic flights, trains and public transport to fight the pandemic.</p></section>
+<section class="part"><p>The Institute of Epidemiology, Disease Control and Research (IEDCR) has confirmed that one more person has died of coronavirus (COVID-19) infection in Bangladesh, taking the number of deaths from the disease in the country to five, the Dhaka Tribune reported.</p></section>
+<section class="part"><p>Bangladesh on Wednesday confirmed another death taking the death toll in the country to six while number of positive cases rose to 54.The nationwide lockdown has been extended till 9 April to curb the spread, however Prime Minister Sheikh Hasina on Tuesday said that offices and industries could resume work. Health minister Zahid Malik said &quot;another 300 ventilators are being imported. There are about 700 ventilators across private hospitals&quot;.</p></section>
+<section class="part"><h2>Bhutan</h2></section>
+<section class="part"><p>On 6 March, the first case in the country was confirmed, a 76-year-old US male who travelled to the country.</p></section>
+<section class="part"><h2>Brunei</h2></section>
+<section class="part"><p>On 9 March, the Ministry of Health confirmed that a preliminary coronavirus test had returned positive for a 53-year-old male who had returned from Kuala Lumpur, Malaysia on 3 March. The patient was moved to the National Isolation Centre in Tutong for treatment.</p></section>
+<section class="part"><h2>Cambodia</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Empty_hand_sanitizer_shelf_in_Cambodia.jpg/250px-Empty_hand_sanitizer_shelf_in_Cambodia.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The hand sanitizer shelf at a pharmacy in Kep, Cambodia, was emptied the day after the first COVID-19 case was confirmed in the country. - Mx. Granger, CC0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Empty_hand_sanitizer_shelf_in_Cambodia.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>On 27 January, Cambodia confirmed the first COVID-19 case in Sihanoukville, a 60-year-old Chinese man, travelling to the coastal city from Wuhan with his family on 23 January. Three other members of his family were placed under quarantine as they did not appear to have symptoms, while he was placed in a separate room at the Preah Sihanouk Referral Hospital. By 10 February, after two weeks of being treated and kept under observation, he had fully recovered, Health Ministry stated on account of testing negative for the third time by Pasteur Institute of Cambodia. The family were finally discharged and flew back to their home country on the next day as of the 80 Chinese nationals who arrived in Sihanoukville on the same flight as the patient, most had since returned to China, although the city of Wuhan remained under quarantine at that time.</p></section>
+<section class="part"><h2>China</h2></section>
+<section class="part"><p>The COVID-19 pandemic first originated in Wuhan, Hubei in which it manifested itself as cluster of mysterious suspected pneumonia cases. Sophisticated modelling of the outbreak suggests that the number of cases in mainland China would have been many times higher without interventions such as early detection, and isolation of the infected.</p></section>
+<section class="part"><p>Analyses have found that southern China had COVID-19 cases per capita than northern China, except in the early days of the pandemic. Some researchers have argued that could be because southern China has a history of rice farming, which required more coordination to manage shared irrigation networks. Thus, rice-farming cultures have stronger social norms, which were linked to stronger COVID pre-cautions, such as mask-wearing.</p></section>
+<section class="part"><p>Following the initial outbreak, China opted for containment, inflicting strict lockdowns to eliminate spread. The vaccines distributed in China included the BIBP, WIBP, and CoronaVac. It was reported on 11 December 2021, that China had vaccinated 1.162 billion of its citizens, or 82.5% of the total population of the country against COVID-19. China&#x27;s large-scale adoption of zero-COVID had largely contained the first waves of infections of the disease. When the waves of infections due to the Omicron variant followed, China was almost alone in pursuing the strategy of zero-Covid to combat the spread of the virus in 2022. Lockdown continued to be employed in November to combat a new wave of cases; however, protests erupted in cities across China over the country&#x27;s stringent measures, and in December that year, the country relaxed its zero-COVID policy. On 20 December 2022, the Chinese State Council narrowed its definition of what would be counted as a COVID-19 death to include solely respiratory failure, which led to skepticism by health experts of the government&#x27;s total death count at a time when hospitals reported being overwhelmed with cases following the abrupt discontinuation of zero-COVID.</p></section>
+<section class="part"><p>On 29 December 2022, the U.S. joined Italy, Japan, Taiwan and India in requiring negative COVID-19 test results from all people traveling from China due to the new surge in cases. The European Union initially refused similar measures, stating that the BF7 omicron variant had already spread throughout Europe without becoming dominant, but changed its stance following an emergency meeting of EU diplomats on 4 January 2023.</p></section>
+<section class="part"><h2>Christmas Island</h2></section>
+<section class="part"><p>On 8 March, the Australian external territory of Christmas Island reported its first case of COVID-19.</p></section>
+<section class="part"><h2>Cyprus</h2></section>
+<section class="part"><p>On 9 March, Cyprus confirmed its first 2 cases, one in Nicosia and one in Limassol.[non-primary source needed][non-primary source needed]</p></section>
+<section class="part"><h2>Georgia</h2></section>
+<section class="part"><p>All flights from China and Wuhan to Tbilisi International Airport were cancelled until 27 January.[needs update] The Health Ministry announced that all arriving passengers from China would be screened. Georgia also temporarily shut down all flights to Iran.</p></section>
+<section class="part"><p>On 26 February, Georgia confirmed its first COVID-19 case. A 50-year-old man, who returned to Georgia from Iran, was admitted to Infectious Diseases Hospital in Tbilisi. He came back to the Georgian border via Azerbaijan by taxi.</p></section>
+<section class="part"><p>On 28 February, Georgia confirmed that a 31-year-old Georgia woman who had travelled to Italy tested positive and was admitted to Infectious Diseases Hospital in Tbilisi.</p></section>
+<section class="part"><p>29 more are being kept in isolation in a Tbilisi hospital, with Head of the Georgian National Centre for Disease Control, Amiran Gamkrelidze stating there was a &quot;high probability&quot; that some of them have the virus.</p></section>
+<section class="part"><p>On 5 March, five people have tested positive for the new coronavirus COVID-19 in Georgia increasing the total number of people infected in the country to nine. Head of the Georgian National Centre for Disease Control Amiran Gamkrelidze made the announcement at the recent news briefing following today. He said, all of the five people belong to the same cluster who travelled together to Italy and returned to Georgia on Sunday.</p></section>
+<section class="part"><p>On 7 March, three people have tested positive for the new coronavirus in Georgia increasing the total number of people infected individuals in the country to twelve. Head of the Georgian National Centre for Disease Control Amiran Gamkrelidze said at a news briefing the following day that there is still no reason to panic. One of the infected individuals is Gamkrelidze&#x27;s son Nikoloz. Gamkrelidze wrote on his Facebook page that he contracted the illness from a coworker, who has been tested positive for COVID-19 on Wednesday. Georgia has suspended direct flights with Italy to prevent the spread of coronavirus in the country. Coronavirus in Georgia has mostly been detected in passengers who have travelled in Italy recently.</p></section>
+<section class="part"><h2>Hong Kong</h2></section>
+<section class="part"><p>As of 1 March, Hong Kong&#x27;s Centre for Health Protection had identified 100 cases (Including 2 Suspected Recovered Cases) in Hong Kong, with 36 patients since recovered and 2 died. By 2 April, the number of confirmed or probable cases in Hong Kong has risen to 767 after an influx of returning overseas students. 467, or 60.89% of cases were imported cases.</p></section>
+<section class="part"><h2>India</h2></section>
+<section class="part"><p>The COVID-19 pandemic in India is a part of the COVID-19 pandemic. COVID-19 is caused by SARS-CoV-2. As of 5 December 2026, according to Indian government figures, India has the second-highest number of confirmed cases in the world (after the United States) with 45,056,221 reported cases of COVID-19 infection and the third-highest number of COVID-19 deaths (after the United States and Brazil) at 533,849 deaths. In October 2021, the World Health Organization estimated 4.7 million excess deaths, both directly and indirectly related to COVID-19 to have taken place in India. Multiple studies, using several different sources of data and methods, have found similarly large estimates of excess deaths in India. These deaths were distributed unequally - marginalized social groups and women were more likely to have been impacted compared to privileged social groups and men.</p></section>
+<section class="part"><p>The first cases of COVID-19 in India were reported on 30 January 2020 in three towns of Kerala, among three Indian medical students who had returned from Wuhan, the epicenter of the pandemic. Lockdowns were announced in Kerala on 23 March, and in the rest of the country on 25 March. Infection rates started to drop in September. Daily cases peaked mid-September with over 90,000 cases reported per-day, dropping to below 15,000 in January 2021. A second wave beginning in March 2021 was much more devastating than the first, with shortages of vaccines, hospital beds, oxygen cylinders and other medical supplies in parts of the country. By late April, India led the world in new and active cases. On 30 April 2021, it became the first country to report over 400,000 new cases in a 24-hour period. Experts stated that the virus may reach an endemic stage in India rather than completely disappear; in late August 2021, Soumya Swaminathan said India may be in some stage of endemicity where the country learns to live with the virus.</p></section>
+<section class="part"><p>India began its vaccination programme on 16 January 2021 with AstraZeneca vaccine (Covishield) and the indigenous Covaxin. Later, Sputnik V and the Moderna vaccine was approved for emergency use too. On 30 January 2022, India announced that it administered about 1.7 billion doses of vaccines and more than 720 million people were fully vaccinated.</p></section>
+<section class="part"><h2>Indonesia</h2></section>
+<section class="part"><p>COVID-19 was confirmed to have spread to Indonesia on 2 March 2020, after a dance instructor and her mother tested positive for the virus. Both were infected from a Japanese national.</p></section>
+<section class="part"><p>By 9 April 2020, the pandemic had spread to all 34 provinces in the country at that time. Jakarta, West Java, and Central Java are the worst-hit provinces, together accounting more than half of the national total cases. On 13 July 2020, the recoveries exceeded active cases for the first time.</p></section>
+<section class="part"><p>As of, Indonesia has reported cases, the second highest in Southeast Asia, behind Vietnam. With deaths, Indonesia ranks second in Asia and ninth in the world. Review of data, however, indicated that the number of deaths may be much higher than what has been reported as those who died with acute COVID-19 symptoms but had not been confirmed or tested were not counted in the official death figure.</p></section>
+<section class="part"><p>Instead of implementing a nationwide lockdown, the government applied &quot;Large-Scale Social Restrictions&quot; (Indonesian: Pembatasan Sosial Berskala Besar, abbreviated as PSBB), which was later modified into the &quot;Community Activities Restrictions Enforcement&quot; (Indonesian: Pemberlakuan Pembatasan Kegiatan Masyarakat, abbreviated as PPKM). On 30 December 2022, the restrictions were lifted for all regions in Indonesia since satisfied population immunity exceeded the expectation, although it did not lift the pandemic status.</p></section>
+<section class="part"><p>On 13 January 2021, President Joko Widodo was vaccinated at the presidential palace, officially kicking off Indonesia&#x27;s vaccination program. As of 5 February 2023 at 18:00 WIB (UTC+7), 204,266,655 people had received the first dose of the vaccine and 175,131,893 people had been fully vaccinated; 69,597,474 of them had been inoculated with the booster or the third dose.</p></section>
+<section class="part"><h2>Iran</h2></section>
+<section class="part"><p>Iran reported its first confirmed cases of SARS-CoV-2 infections on 19 February 2020 in Qom. Later that day, the Ministry of Health and Medical Education stated that both had died.</p></section>
+<section class="part"><p>By 21 February, a total of 18 people had been confirmed to have SARS-CoV-2 infections and four COVID-19 deaths had occurred. On 24 February, according to the Ministry of Health and Medical Education, twelve COVID-19 deaths had occurred in Iran, out of a total of 64 SARS-CoV-2 confirmed infections.</p></section>
+<section class="part"><p>On 25 February, Iran&#x27;s Deputy Health Minister, Iraj Harirchi tested positive for COVID-19, having shown some signs of infection during the press conference. On 3 March, the official number of deaths in Iran rose to 77, the second highest deaths recorded outside China after Italy which has surpassed Iran, although the number of deaths is believed to be higher, up to 1,200 deaths due to Iranian Government&#x27;s censorship and its eventual mishandling of virus outbreak. Iran currently has the most cases in Western Asia as well as the fourth most cases worldwide, with China, South Korea, and Italy surpassing Iran.</p></section>
+<section class="part"><p>Iran&#x27;s death toll goes to 2,234 on 26 March as 29,000 cases are reported. Public gatherings are banned as is transportation between cities; public parks are closed.</p></section>
+<section class="part"><h2>Israel</h2></section>
+<section class="part"><p>On 21 February, Israel confirmed the first case of COVID-19.</p></section>
+<section class="part"><p>On 20 March, the first confirmed death in Israel was reported.</p></section>
+<section class="part"><p>As of 9 August, there are a total of 82,324 confirmed cases, with 57,071 recovered and 593 deaths.</p></section>
+<section class="part"><h2>Japan</h2></section>
+<section class="part"><p>16 January 2020, the first case was confirmed in a 30-year-old Chinese national who had previously travelled to Wuhan, developed a fever on 3 January, and returned to Japan on 6 January. He was a resident of the Kanagawa prefecture The first mass infection was confirmed on a cruise ship returning to Japan, with 713 cases and 13 deaths. The cruise ship left Yokohama on 20 January 2020 and called at Kagoshima, Hong Kong, Vietnam, Taiwan and Okinawa before returning to Yokohama on 3 February.</p></section>
+<section class="part"><p>Since then, there have been 6 peaks of infection and death in Japan by February 2022, with the fifth being caused by the Delta variant and the sixth by the Omicron variant. As of February 2022, the total number of infected persons was about 4.16 million and the total number of deaths was about 21,000.</p></section>
+<section class="part"><p>The 2020 Tokyo Olympics was postponed from July 2020 to July 2021 due to COVID-19. Around the same time as the Olympics began, the delta variant began to spread in Japan, marking the fifth peak in COVID-19 infections since the Games ended.</p></section>
+<section class="part"><h2>Jordan</h2></section>
+<section class="part"><p>On 2 March, the first case in the country was confirmed.[non-primary source needed][non-primary source needed] Jordan has 212 confirmed infections on 26 March. Anyone who disobeys nightly curfew will be fined up to 500 dinars (around $700). The government placed Irbid under quarantine after it recorded 26 cases in the area.</p></section>
+<section class="part"><h2>Kazakhstan</h2></section>
+<section class="part"><p>On 13 March, the first two cases in the country were confirmed.</p></section>
+<section class="part"><p>As of 10 June, there are 13,319 confirmed cases with 62 deaths.</p></section>
+<section class="part"><h2>Kuwait</h2></section>
+<section class="part"><p>The Kuwaiti prime minister stressed that the State of Kuwait greatly values the contribution of the large Indian community there and would continue to ensure their safety and welfare in the present situation, a statement issued by the Prime Minister&#x27;s Office said.</p></section>
+<section class="part"><p>Modi expressed his thanks and appreciation for the reassurance.</p></section>
+<section class="part"><p>Both leaders discussed the domestic and international aspects of the ongoing COVID-19 pandemic, the statement said.</p></section>
+<section class="part"><h2>Kyrgyzstan</h2></section>
+<section class="part"><p>On 18 March, the first three cases in the country were confirmed. Kyrgyzstan had confirmed its first three coronavirus cases, Healthcare Minister Kosmosbek Cholponbayev said on Wednesday.</p></section>
+<section class="part"><p>Three Kyrgyz nationals tested positive after arriving from Saudi Arabia.</p></section>
+<section class="part"><h2>Laos</h2></section>
+<section class="part"><p>As of 23 April, there are 19 confirmed cases in Laos.</p></section>
+<section class="part"><h2>Lebanon</h2></section>
+<section class="part"><p>On 21 February 2020, Lebanon confirmed the first case of COVID-19, a 45-year-old woman travelling from Qom, Iran tested positive for SARS-CoV-2 and was transferred to a hospital in Beirut. Lebanon had 386 cases and nine deaths through 25 March, when it instituted a lockdown through 12 April. Essential services, such as drugstores and supermarkets, must close at nightfall.</p></section>
+<section class="part"><p>The number of COVID-19 infections remained unchanged at 333, NNA said.</p></section>
+<section class="part"><p>Meanwhile, the cabinet decided to extend the curfew to 13 April, citing the increasing number of coronavirus infections.</p></section>
+<section class="part"><h2>Macau</h2></section>
+<section class="part"><p>The first case in Macau was confirmed on 22 January. As of 9 August, Macau has confirmed 46 cases, with all cases discharged.</p></section>
+<section class="part"><h2>Malaysia</h2></section>
+<section class="part"><p>Eight Chinese nationals were quarantined at a hotel in Johor Bahru on 24 January after coming into contact with an infected person in neighbouring Singapore. Despite early reports of them testing negative for the virus, three of them were confirmed to be infected on 25 January.</p></section>
+<section class="part"><p>On 16 February, the 15th infected patient involving a Chinese female national had fully recovered, becoming the 8th patient cured from the virus in Malaysia. The following day, the first infected Malaysian also reportedly recovered, becoming the 9th cured.</p></section>
+<section class="part"><p>In March 2020, several Southeast Asian countries experienced a significant rise in cases following an event held by Tablighi Jamaat at Jamek Mosque in Sri Petaling, Kuala Lumpur, where many people are believed to have been infected. By 17 March, almost two-thirds of the 673 cases confirmed in Malaysia were related to the event. More than 620 people, including those from other countries, who attended the event have tested positive, making it the largest-known centre of transmission in South East Asia. In response to the rapid spread of cases, the Government introduced Movement Control Order lockdown restrictions on 18 March 2020, which helped to lower the infection and death rates.</p></section>
+<section class="part"><p>The number of active cases peaked in April and slowly declined, leading to a relaxation of Movement Control Order lockdown restrictions over the next several months. Since mid-September, an outbreak of cases in Sabah, Selangor, Negeri Sembilan, Johor, Penang and Kedah led to a resurgence of COVID-19 cases throughout the country. By 18 November 2020, the total number of cases in Malaysia had exceeded the 50,000 mark. A Sin Chew Daily editorial has attributed the rapid surge of cases to the failure of the public, businesses and their employees including migrant workers to practise health and social distancing procedures during the relaxation of Movement Control Order restrictions throughout 2020.</p></section>
+<section class="part"><p>By 24 December 2020, the total number of cases in Malaysia had exceeded the 100,000 mark. By 6 January 2021, the number of recovered had exceeded 100,000. On the same day, the Director General reported there were 252 active clusters in Malaysia. In late February 2021, the Malaysian government launched a twelve-month immunization program, with Prime Minister Muhyiddin Yassin being the first individual to receive the COVID-19 vaccine.</p></section>
+<section class="part"><p>By 22 May, the total number of cases had reached the 500,000 mark, reaching 505,115. By 2 June 2021, the total number of recoveries had exceeded the 500,000 mark, reaching 501,898. By 4 July, eight percent of the Malaysian population (roughly 2,618,316 people) had completed two doses of COVID-19 vaccination.</p></section>
+<section class="part"><p>On 26 July, the total number of cases exceeded the one million mark, reaching 1,013,438. By 5 August, the death toll had reached the 10,000 mark, reaching 10,019. By 7 August, the total number of recoveries had reached the 1 million mark, reaching 1,009,343.</p></section>
+<section class="part"><h2>Maldives</h2></section>
+<section class="part"><p>On 7 March, the first two cases in the country were confirmed. By 21 July there are 3,252 confirmed cases in Maldives.</p></section>
+<section class="part"><h2>Mongolia</h2></section>
+<section class="part"><p>On 10 March, the first case have been confirmed, a 57-year-old French citizen came from Moscow-Ulaanbaatar flight on 2 March and symptoms were shown on 7 March.</p></section>
+<section class="part"><h2>Myanmar</h2></section>
+<section class="part"><p>On 23 March, Myanmar confirmed its first and second COVID-19 cases. Myanmar reported its first coronavirus death on 31 March, a 69-year-old man who also had cancer and died in a hospital in the commercial capital of Yangon, a government spokeswoman said.</p></section>
+<section class="part"><p>He had sought medical treatment in Australia and stopped in Singapore on his way home, according to the health ministry.</p></section>
+<section class="part"><p>After the coup d&#x27;état on 1 February 2021, testing collapsed and the medical response to COVID-19 in the country became severely hampered.</p></section>
+<section class="part"><h2>Nepal</h2></section>
+<section class="part"><p>A Nepali student who had returned to Kathmandu from Wuhan became the first case of the country and South Asia on 23 January 2020. The first case of local transmission inside the country was confirmed on 4 April, while the first COVID-19 death came on 14 May. The country observed an almost four-month-long nationwide lockdown between 24 March and 21 July. As of 26 July 2022, the country has a total of 984,475 cases, 968,802 recoveries, and 11,959 deaths.</p></section>
+<section class="part"><h2>North Korea</h2></section>
+<section class="part"><p>North Korea was one of the first countries to close borders due to COVID-19. In February 2020, wearing face masks was obligatory and visiting public places such as restaurants was forbidden. Ski resorts and spas were closed and military parades, marathons, and other public events were cancelled.</p></section>
+<section class="part"><p>On 31 March 2020, the Asia Times reported that North Korea&#x27;s measures against the pandemic seemed largely successful. Edwin Salvador, WHO&#x27;s representative in North Korea, reported that as of 2 April 709 people had been tested, with no confirmed cases, and 509 people were in quarantine. On 23 April, US analyst website 38 North reported that North Korea&#x27;s early and extensive response appeared to be successful in containing the virus.</p></section>
+<section class="part"><p>Some anonymous reports claimed that North Korea was ineffective in curbing the disease, and that an order was enacted to &#x27;spot and shoot&#x27;, so as to hide the cases being reported nationwide. Rumours also spread that first cases were reported when three soldiers were found infected, and that they were shot to death.</p></section>
+<section class="part"><p>On 8 May 2022, samples collected from a group of people experiencing fevers were tested positive for the Omicron variant.</p></section>
+<section class="part"><p>On 12 May 2022, North Korea confirmed its first official COVID-19 outbreak and imposed a nationwide lockdown.</p></section>
+<section class="part"><h2>Oman</h2></section>
+<section class="part"><p>On 24 February, the first two cases in the country were confirmed.[non-primary source needed][non-primary source needed] As of 22 July, there are a total of 69,887 confirmed cases, with 46,608 discharged and 337 deaths.</p></section>
+<section class="part"><h2>Pakistan</h2></section>
+<section class="part"><p>Pakistan reported its first two cases of COVID-19 on 26 February 2020. By early September 2020, Pakistan had the 10th-highest number of confirmed cases in Asia.</p></section>
+<section class="part"><h2>Palestine</h2></section>
+<section class="part"><p>The first seven cases were confirmed in the State of Palestine on 5 March.</p></section>
+<section class="part"><h2>Philippines</h2></section>
+<section class="part"><p>The COVID-19 pandemic in the Philippines was a part of the coronavirus disease 2019 (COVID-19) worldwide pandemic caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2). As of November 28, 2026, there have been 4,173,631 reported cases and 66,864 reported deaths, the fifth highest in Southeast Asia, behind Vietnam, Indonesia, Malaysia, and Thailand.</p></section>
+<section class="part"><p>The first case in the Philippines was identified on January 30, 2020, involving a 38-year-old Chinese woman at San Lazaro Hospital in Metro Manila. On February 1, 2020, a posthumous test result from a 44-year-old Chinese man returned positive for the virus, making the Philippines the first country outside China to record a confirmed death from the disease.</p></section>
+<section class="part"><p>After over a month without recording any cases, the Philippines confirmed its first local transmission on March 7, 2020. The virus subsequently spread to every province in the country. National and local governments imposed community quarantines after March 15, 2020, to limit the spread of the virus, including the Luzon-wide enhanced community quarantine (ECQ) from March to May 2020. On March 24, President Rodrigo Duterte signed the Bayanihan to Heal as One Act, granting him additional powers to handle the pandemic. This was repealed by the Bayanihan to Recover as One Act, which he signed on September 11.</p></section>
+<section class="part"><p>The Philippines had a slightly lower testing capacity than its Southeast Asian neighbors during the first months of the pandemic. By the end of January 2020, the Research Institute for Tropical Medicine (RITM) in Muntinlupa, Metro Manila became the country&#x27;s first COVID-19 testing laboratory; before this, samples had to be sent to Australia for testing. The Philippines&#x27; Department of Health (DOH) has since accredited 279 laboratories as capable of detecting the SARS-CoV-2 virus. As of September 10, 2021, 277 of these laboratories conducted 19,742,325 tests from over 18,551,810 unique individuals.</p></section>
+<section class="part"><p>In February 2022, COVID-19 cases throughout the country started to decline, and by May 2022 the DOH noted that the country was at &quot;minimal-risk case classification,&quot; with an average of only 159 cases per day recorded from May 3 to 9. As of early June 2022, 69.4 million Filipinos had been fully vaccinated, while 14.3 million individuals received their booster shots. In August 2022, Filipino public schools reopened for in-person learning for the first time in two years. As of February 23, 2023, a total of 170,545,638 vaccine doses were administered. On July 22, 2023, President Bongbong Marcos lifted the COVID-19 pandemic as a state of public health emergency.</p></section>
+<section class="part"><p>On June 14, 2024, a Reuters exposé revealed the United States had launched a clandestine campaign in the Philippines at the height of the pandemic to undermine China&#x27;s inoculation, vaccine, face masks, and testing kits. Its purpose was to counter China&#x27;s growing sphere of influence in the country under the Duterte administration. The Philippines&#x27; DOH expressed the need for further investigations into the matter. A subsequent Reuters report found that the Embassy of China in Manila hired a local marketing firm to conduct a covert astroturfing social media campaign which included promoting CoronaVac in the country.</p></section>
+<section class="part"><h2>Qatar</h2></section>
+<section class="part"><p>Qatar confirmed its first case on 29 February, in a person who had returned from Iran. The first death in Qatar was recorded in on 28 March 2020, a 57-year-old Bangladeshi national who was already suffering from chronic disease.</p></section>
+<section class="part"><h2>Russia</h2></section>
+<section class="part"><p>Russia implemented preventive measures to curb the spread of COVID-19 in the country by imposing quarantines, carrying raids on potential virus carriers and using facial recognition to impose quarantine measures.</p></section>
+<section class="part"><p>On 31 January, two cases were confirmed, one in Tyumen Oblast, another in Zabaykalsky Krai. Both were Chinese nationals, who have since recovered. By 17 April, first case was confirmed in the Altai Republic, thus all 27 federal subjects of Asian Russia had confirmed cases.</p></section>
+<section class="part"><h2>Saudi Arabia</h2></section>
+<section class="part"><p>On 27 February, Saudi Arabia announced temporary suspension of entry for individuals wanting to perform Umrah pilgrimage in Mecca or to visit the Prophet&#x27;s Mosque in Medina, as well as tourists. The rule was also extended to visitors traveling from countries where SARS-CoV-2 posed a risk.</p></section>
+<section class="part"><p>On 28 February, the Foreign Minister of Saudi Arabia announced a temporary suspension of entry for Gulf Cooperation Council (GCC) citizens to Mecca and Medina. Citizens of the GCC who had been in Saudi Arabia for more than 14 continuous days and didn&#x27;t show any symptoms of COVID-19 would be excluded from this rule.</p></section>
+<section class="part"><p>Saudi Arabia confirmed the first case on 2 March, a Saudi national returning from Iran via Bahrain.</p></section>
+<section class="part"><p>On Thursday, 19 March Saudi Arabia suspended the holding of daily prayers and the weekly Friday prayers inside and outside the walls of the two mosques in Mecca and Medina to limit the spread of coronavirus. As of Thursday, 334 confirmed cases have been reported in Saudi Arabia with eight cases been recovered. No deaths have been reported.</p></section>
+<section class="part"><p>On Friday, 20 March, Saudi Arabia announced it is going to suspend all domestic flights, buses, taxis and trains for 14 days amid the COVID-19 pandemic.</p></section>
+<section class="part"><p>At the virtual G20 meeting, chaired by King Salman on 25 March, collective pledges were made to inject $4.8 trillion into the global economy to counteract the social and financial impacts of the pandemic.</p></section>
+<section class="part"><p>On 26 March, authorities announced a total lockdown of Riyadh, Mecca and Medina, plus a nationwide curfew. 1,012 cases and four deaths are reported.</p></section>
+<section class="part"><h2>Singapore</h2></section>
+<section class="part"><p>The first case in Singapore was confirmed on 23 January 2020. Early cases were primarily imported until local transmission began to develop in February and March. In late March and April, COVID-19 clusters were detected at multiple migrant worker dormitories, which soon contributed to an overwhelming proportion of new cases in the country.</p></section>
+<section class="part"><p>To stem the tide of infections, strict &quot;circuit breaker&quot; lockdown measures were implemented from 7 April to 1 June 2020, after which restrictions have been gradually lifted as conditions permitted. A mass vaccination campaign was launched, and has been successful in achieving a very high vaccination rate, with more than 96% of the eligible populace having completed their vaccination regimen as of June 2022. Various measures have been taken to mass test the population for the virus and isolate infected people. Contact tracing measures SafeEntry and TraceTogether were implemented to identify and quarantine close contacts of positive cases.</p></section>
+<section class="part"><p>The last record of COVID-19 cases was on 4 June 2023, which was at 2,481,404 confirmed cases, 2,456,295 recoveries and 1,727 deaths, with a case fatality rate of 0.08%, one of the lowest in the world. It introduced what was considered one of the world&#x27;s largest and best-organised epidemic control programmes.</p></section>
+<section class="part"><h2>South Korea</h2></section>
+<section class="part"><p>The first confirmed case in South Korea was announced 20 January 2020. The number of confirmed cases increased on 19 February by 20, and on 20 February by 58, giving a total of 346 confirmed cases on 21 February 2020, according to the Centers for Disease Control and Prevention Korea (KCDC), with the sudden jump mostly attributed to &quot;Patient No. 31&quot; who attended a gathering at a Shincheonji Church of Jesus the Temple of the Tabernacle of the Testimony church in Daegu. As of 20 February 2020[update], the number of confirmed cases in South Korea was the third largest after China and the infections on the Diamond Princess. By 24 February, the number of confirmed cases in South Korea was the second largest; as of 14 March 2020[update], the number was the fourth largest. A reason for the high number of confirmed cases is the high number of tests conducted. In South Korea more than 66,650 people were tested within a week of its first case of community transmission, and South Korea quickly became able to test 10,000 people a day.</p></section>
+<section class="part"><h2>Sri Lanka</h2></section>
+<section class="part"><p>The first case in the country was confirmed on 27 January 2020. The country has 135,796 cases with 892 deaths as of 13 May 2021. As of 10 October 2020, Sri Lankan authorities have tracked down over 1,430,864 people who had contacted the identified patients and had ordered self quarantine for such people. Near tested 3 million PCR tested on 5 May 2021.</p></section>
+<section class="part"><h2>Syria</h2></section>
+<section class="part"><p>Due to Syria already coping with the rampant civil war, fearing that Syria will be the most affected country is raising concerns, following a number of cases found in neighboring Iraq, Lebanon and Jordan, and collapsed healthcare system as the result of the civil war. The Government of Iraqi Kurdistan, in a rare collaboration with its Syrian counterpart on 2 March, ordered complete closure of Syrian–Iraqi border to halt the spread.</p></section>
+<section class="part"><h2>Taiwan</h2></section>
+<section class="part"><p>The pandemic has had a smaller impact in Taiwan than in most other industrialized countries, with a total of eleven deaths out of a population of 23 million as of 11 April 2021, a rate of 0.042 deaths per 100,000 people. The number of active cases peaked on 6 April 2020 at 307 cases. Out of approximately 1,000 cases total, only 77 (along with one additional case of unknown origin) were infected within Taiwan due to strict border control and quarantine measures of incoming travelers and thorough contact tracing of all confirmed cases, allowing for minimal disruption of society, education, and industry. No lockdowns have been imposed in Taiwan. All the other cases have been imported from abroad.</p></section>
+<section class="part"><h2>Tajikistan</h2></section>
+<section class="part"><p>On 30 April 2020, the first 15 cases of COVID-19 were reported in Tajikistan.</p></section>
+<section class="part"><h2>Thailand</h2></section>
+<section class="part"><p>On 13 January, Thailand had its first case, also the first outside China.</p></section>
+<section class="part"><p>On 1 March, the first confirmed death in Thailand was reported.</p></section>
+<section class="part"><p>As of 19 July, there were a total of 3,246 confirmed cases with 58 deaths and 3,096 recoveries.</p></section>
+<section class="part"><h2>Timor-Leste</h2></section>
+<section class="part"><p>On 20 March, Timor-Leste confirmed its first COVID-19 case.</p></section>
+<section class="part"><h2>Turkey</h2></section>
+<section class="part"><p>The COVID-19 pandemic in Turkey is part of the ongoing pandemic of coronavirus disease 2019 (COVID-19) caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2).</p></section>
+<section class="part"><p>The first case in Turkey was recorded on 11 March, when a local returned home from a trip to Europe. The first death due to COVID-19 in the country occurred on 15 March. Turkey stood out from the rest of Europe by not ordering a legal lockdown until April 2021, when the country enacted its first nationwide restrictions. The government kept many businesses open, and allowed companies to set their own guidelines for workers.</p></section>
+<section class="part"><p>The Turkish health system has the highest number of intensive care units in the world at 46.5 beds per 100,000 people (compared to 9.6 in Greece, 11.6 in France, and 12.6 in Italy). As of 3 May 2021[update], Turkey&#x27;s observed case-fatality rate stood at 0.84%, the 148th highest rate globally. This low case-fatality rate has generated various explanations, including the relative rarity of nursing homes, favorable demographics, a long legacy of contact tracing, the high number of intensive care units, universal health care, and a lockdown regime that led to a higher proportion of positive cases among working-age adults. But according to an August 2020 academic study by The International Journal of Health Planning and Management, the government of Turkey has been underreporting COVID-19 statistics.</p></section>
+<section class="part"><p>On 30 September 2020, Turkish Minister of Health Fahrettin Koca acknowledged that since 29 July, the reported number of cases was limited to symptomatic cases that required monitoring, which was met with rebuke by the Turkish Medical Association. This practice ended on 25 November, when the ministry started to report asymptomatic and mildly symptomatic cases alongside symptomatic ones.</p></section>
+<section class="part"><h2>United Arab Emirates</h2></section>
+<section class="part"><p>The first case in the United Arab Emirates was confirmed on 29 January 2020. It was the first country in the Middle East to report a confirmed case.</p></section>
+<section class="part"><p>The first death due to COVID-19 was reported on 20 March 2020.</p></section>
+<section class="part"><h2>Uzbekistan</h2></section>
+<section class="part"><p>On 15 March, the first case in the country was confirmed.</p></section>
+<section class="part"><h2>Vietnam</h2></section>
+<section class="part"><p>The first two confirmed cases in Vietnam were admitted to Cho Ray Hospital, Ho Chi Minh City on 23 January 2020: a 66-year-old Chinese man traveling from Wuhan to Hanoi to visit his son, and his son who believed to have contracted the virus from his father when they met in Nha Trang.</p></section>
+<section class="part"><p>On 21 March, Vietnam suspended entry for all foreigners from midnight of 22 March, and concentrated isolation for 14 days in all cases of entry for Vietnamese citizens. From 1 April, Vietnam implemented nationwide isolation for 15 days.</p></section>
+<section class="part"><h2>Yemen</h2></section>
+<section class="part"><p>The pandemic was confirmed to have spread to Yemen when its first confirmed case in Hadhramaut was reported on 10 April.[non-primary source needed][non-primary source needed]</p></section>
+<section class="part"><p>The country is seen to be extremely vulnerable to the outbreak, given the dire humanitarian situation due to the civil war, exacerbated by the famine, cholera outbreaks, and military blockade by Saudi Arabia and allies.</p></section>
+<section class="part"><h2>Turkmenistan</h2></section>
+<section class="part"><p>As of May 2020[update], there are no confirmed COVID-19 cases in Turkmenistan. The government has censored use of the word &quot;coronavirus&quot; to control information about the virus, and experts suspect that it may be spreading in the country unreported.</p></section>
+<section class="part"><p>Turkmenistan is a notoriously opaque state, purposefully isolated by an authoritarian regime led by former president Gurbanguly Berdimuhamedow, who has also been described as totalitarian. Independent media in the country is virtually nonexistent so reporting about the current situation is difficult due to the inability to access and confirm reliable information from the country.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>بدأ وباء COVID-19 في آسيا في ووهان، هوبي، الصين، وانتشر على نطاق واسع عبر القارة. وحتى 5 كانون الأول/ديسمبر 2026، تم الإبلاغ عن حالة واحدة على الأقل من حالات COVID-19 في كل بلد في آسيا باستثناء تركمانستان.</p></section>
+<section class="part"><p>والبلدان الآسيوية التي لديها أعلى عدد من حالات الإصابة المؤكدة بفيروسات الأكرونة هي الهند، وكوريا الجنوبية، وتركيا، وفييت نام، وإيران. ورغم أن أول منطقة في العالم تتعرض للوباء من تفشي المرض، فإن الاستجابة المبكرة الواسعة النطاق من جانب بعض الدول الآسيوية، وخاصة بوتان وسنغافورة وتايوان وفييت نام، سمحت لها بأن تحقق أداءً جيداً نسبياً. كانت الصين تنتقد لأنها في البداية تقلل من خطورة التفشي، ولكن استجابتها الواسعة النطاق احتوت المرض إلى حد كبير منذ مارس 2020.</p></section>
+<section class="part"><p>وفي تموز/يوليه 2021، سجلت أعلى أعداد الوفيات في الهند وإندونيسيا وإيران وتركيا، حيث سجل كل منها أكثر من 000 90 حالة وفاة وأكثر من 000 900 حالة وفاة مجتمعة. غير أن عدد القتلى في إيران وإندونيسيا يُزعم أنه أعلى بكثير من الأرقام الرسمية. أما بالنسبة للفرد، فإن أعلى معدلات الوفيات كانت غير متناسبة في العديد من ولايات غرب آسيا، حيث كانت أعلى نسبة في جورجيا تليها أرمينيا، وايران في المرتبة الثالثة، بينما كانت الصين هي الأقل.</p></section>
+<section class="part"><h2>أفغانستان</h2></section>
+<section class="part"><p>وفي 23 شباط/فبراير 2020، اشتبه في إصابة ما لا يقل عن ثلاثة مواطنين من هيرات كانوا قد عادوا مؤخرا من قمم بالعدوى من COVID-19. وأرسلت عينات الدم إلى كابل لإجراء مزيد من الاختبارات. وأغلقت أفغانستان حدودها مع إيران في وقت لاحق.</p></section>
+<section class="part"><p>وفي 24 شباط/فبراير، أكدت أفغانستان أول حالة من حالات COVID-19 تتعلق بأحد الأشخاص الثلاثة من هرات، وهو رجل يبلغ من العمر 35 عاما، وفحص فحصه بإيجابية في حالة سارس - كوفي - 2. وفي 7 آذار/مارس، تم تأكيد ثلاث حالات جديدة في مقاطعة هيرات. وفي 10 آذار/مارس، كانت أول حالة أُبلغ عنها خارج مقاطعة هيرات، في مقاطعة سمانغان، ليصل مجموع الحالات إلى خمس حالات.</p></section>
+<section class="part"><h2>أرمينيا</h2></section>
+<section class="part"><p>وأكدت أرمينيا أول حالة من حالات فيروس الأرونة خلال أواخر ليلة 29 شباط/فبراير/صباح أول يوم 1 آذار/مارس، وأعلنت أن مواطناً أرمينياً يبلغ من العمر 29 عاماً قد عاد من إيران وأكد أنه إيجابي بالنسبة للفيروس. وقد تم فحص زوجته وظهرت النتائج سلبية. أعلن رئيس الوزراء نيكول باشينيان أنه &quot;حالته جيدة الآن&quot;. ويجري اختبار نحو 30 شخصا كانوا على اتصال به، وسيتم الحجر عليهم. وكانت أرمينيا قد أغلقت في وقت سابق حدودها مع إيران. وفي 15 آذار/مارس، كانت هناك 23 حالة مؤكدة، منها أكثر من 300 حالة في الحجر الصحي. وفي 23 آذار/مارس، أكدت المحكمة وجود 23 حالة.</p></section>
+<section class="part"><h2>أذربيجان</h2></section>
+<section class="part"><p>وفي 28 شباط/فبراير، أكدت أذربيجان الحالة الأولى من مواطن روسي كان مسافرا من إيران. وفي 12 آذار/مارس، توفيت امرأة من جراء فشل متعدد الأجهزة كان قد تم تشخيصها بـ &quot; COVID-19 &quot; قبل ذلك بيوم. وكان ذلك أول وفاة لفيروس الكورونا في أذربيجان. وفي 22 آذار/مارس، تأكد انتقال العدوى من أول شخص إلى آخر. وفي 31 آذار/مارس، أعلنت أذربيجان عن الحجر الصحي على نطاق البلد. ويُطلب من الناس البقاء في منازل وشقق خاصة، وأماكن إقامة دائمة أو مؤقتة حتى 20 نيسان/أبريل.</p></section>
+<section class="part"><h2>البحرين</h2></section>
+<section class="part"><p>وقد تأكدت الحالة الأولى في البلد في 21 شباط/فبراير. وكانت حالة المؤشر سائق حافلة مدرسة كان قد سافر إلى إيران. وسجلت البحرين ما مجموعه 009 2 حالات من حالات COVID-19، منها 7 حالات وفاة و 026 1 حالة استرداد. كشفت الحكومة البحرينية عن مجموعة من الحوافز بلغت 4.3 مليار دينار بحريني تشمل إعفاء المستهلكين من فواتير الكهرباء والمياه لمدة ثلاثة أشهر.</p></section>
+<section class="part"><h2>بنغلاديش</h2></section>
+<section class="part"><p>وعثر على أول ثلاث حالات في البلد من حالات COVID-19 في 7 آذار/مارس 2020، وأكدها رسمياً في 8 آذار/مارس 2020 البروفيسور الدكتور ميرجادي سابرينا فلورا، المدير السابق لمعهد علم الأوبئة ومراقبة الأمراض والبحوث، ثم. وعاد اثنان من المتضررين إلى بنغلاديش من إيطاليا، وكان أحدهما أحد أفراد أسرة أحدهما. وفي 18 آذار/مارس، أُبلغ عن أول حالة معروفة من حالات الوفاة بالفيروس القشري في البلد.</p></section>
+<section class="part"><p>وفي 22 آذار/مارس، أعلنت بنغلاديش إغلاقا لمدة 10 أيام اعتبارا من 26 آذار/مارس إلى 4 نيسان/أبريل لمكافحة انتشار فيروس الكورونا. وأبلغت بنغلاديش يوم الأربعاء عن الوفاة الخامسة من فيروس الأكرونا، رغم عدم ظهور أي حالة جديدة من الإصابة في الساعات الأربع والعشرين الأخيرة، حيث علق البلد جميع الرحلات الجوية المحلية والقطارات والنقل العام لمكافحة الوباء.</p></section>
+<section class="part"><p>وأكد معهد علم الأوبئة ومراقبة الأمراض والبحوث أن شخصا آخر توفي بسبب الإصابة بفيروس الكورونا (COVID-19) في بنغلاديش، فبلغ عدد الوفيات من المرض في البلد خمسة أشخاص، كما أفادت منظمة دكا تريبيون.</p></section>
+<section class="part"><p>وأكدت بنغلاديش يوم الأربعاء وفاة أخرى، مما أدى إلى سقوط عدد القتلى في البلد إلى ستة قتلى، بينما ارتفع عدد الحالات الإيجابية إلى 54 حالة. وقد تم تمديد فترة الإغلاق على نطاق البلد حتى 9 نيسان/أبريل لكبح الانتشار، غير أن رئيسة الوزراء الشيخة حسينة قالت يوم الثلاثاء إن المكاتب والصناعات يمكن أن تستأنف العمل. وقال وزير الصحة زاهد مالك &quot; يجري استيراد 300 جهاز آخر للتهوية. هناك حوالي 700 جهاز تهوية عبر المستشفيات الخاصة</p></section>
+<section class="part"><h2>بوتان</h2></section>
+<section class="part"><p>وفي 6 آذار/مارس، تأكد أول حالة في البلد، وهو رجل أمريكي يبلغ من العمر 76 عاما سافر إلى البلد.</p></section>
+<section class="part"><h2>بروني بروني بروني بروني بروني بروني بروني بروني بروني بروني</h2></section>
+<section class="part"><p>وفي 9 آذار/مارس، أكدت وزارة الصحة أن فحصا أوليا لفيروس الكورونا قد عاد إيجابيا بالنسبة لرجل يبلغ من العمر 53 عاما عاد من كوالالمبور، ماليزيا، في 3 آذار/مارس. ونقل المريض إلى المركز الوطني للعزلة في توتونغ للعلاج.</p></section>
+<section class="part"><h2>كمبوديا</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Empty_hand_sanitizer_shelf_in_Cambodia.jpg/250px-Empty_hand_sanitizer_shelf_in_Cambodia.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The hand sanitizer shelf at a pharmacy in Kep, Cambodia, was emptied the day after the first COVID-19 case was confirmed in the country. - Mx. Granger, CC0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Empty_hand_sanitizer_shelf_in_Cambodia.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وفي 27 كانون الثاني/يناير، أكدت كمبوديا أول حالة من حالات COVID-19 في سيهانوكفيل، وهو صيني يبلغ من العمر 60 عاما، كان يسافر إلى المدينة الساحلية من ووهان مع أسرته في 23 كانون الثاني/يناير. ووضع ثلاثة أفراد آخرين من أسرته تحت الحجر الصحي لأنهم لم يبدوا أن لديهم أعراضاً، بينما وضع في غرفة منفصلة في مستشفى برياه سيهانوك للاحالة. وبحلول 10 شباط/فبراير، وبعد أسبوعين من معالجته وإبقاءه تحت المراقبة، كان قد استرد كامل عافيته، ذكرت وزارة الصحة أنه بسبب الاختبار السلبي للمرة الثالثة من معهد باستور في كمبوديا. وأخيراً، أُخلي سبيل الأسرة وعادت إلى بلدها الأصلي في اليوم التالي بالنسبة إلى 80 مواطناً صينياً وصلوا إلى سيهانوكفيل في نفس الرحلة التي كانت على متنها المريض، وعاد معظمهم منذ ذلك الحين إلى الصين، رغم أن مدينة ووهان ظلت تحت الحجر الصحي في ذلك الوقت.</p></section>
+<section class="part"><h2>الصين</h2></section>
+<section class="part"><p>وكان أول منشأ لوباء COVID-19 هو هو هوهان، وهوبي، الذي ظهر فيه كمجموعة من الحالات الغامضة المشتبه فيها للالتهاب الرئوي. وتشير النماذج المتماثلة للتفشي إلى أن عدد الحالات في الصين القارية كان سيرتفع مرات عديدة بدون تدخلات مثل الكشف المبكر، وعزل المصابين.</p></section>
+<section class="part"><p>وقد تبين من التحليلات أن حالات الإصابة بالوباء من نوع COVID-19 في جنوب الصين كانت للفرد الواحد منها في شمال الصين، باستثناء الأيام الأولى للوباء. وقد جادل بعض الباحثين بأن ذلك يمكن أن يكون لأن جنوب الصين له تاريخ في زراعة الأرز، وهو ما يتطلب مزيداً من التنسيق لإدارة شبكات الري المشتركة. وهكذا، فإن ثقافات زراعة الأرز لها معايير اجتماعية أقوى، ترتبط بقوالب سابقة أقوى للكافوردات، مثل ارتداء القناع.</p></section>
+<section class="part"><p>بعد التفشي الأولي، اختارت الصين الاحتواء، وفرضت إغلاقات صارمة للقضاء على الانتشار. وشملت اللقاحات الموزعة في الصين BIBP و WIPP و CoronaVac. وقد أبلغ في 11 كانون الأول/ديسمبر 2021، أن الصين قامت بتطعيم 1.162 بليون من مواطنيها، أو 82.5 في المائة من مجموع سكان البلد ضد COVID-19. وقد احتوى اعتماد الصين على نطاق واسع لـ صفر من COVID إلى حد كبير على الموجات الأولى من إصابات المرض. عندما تلت ذلك موجات من العدوى بسبب متغير أوميكرون، كانت الصين تقريبا وحدها في متابعة استراتيجية الصفر-الكوفيد لمكافحة انتشار الفيروس في عام 2022. واستمر استخدام عمليات الإغلاق في تشرين الثاني/نوفمبر لمكافحة موجة جديدة من الحالات؛ غير أن الاحتجاجات اندلعت في مدن عبر الصين بسبب التدابير الصارمة التي اتخذها البلد، وفي كانون الأول/ديسمبر من ذلك العام، خففت البلاد من سياستها المتمثلة في إلغاء استخدام الكوفيد. في 20 ديسمبر 2022، ضيق مجلس الدولة الصيني تعريفه لما يمكن أن يعتبر وفاة COVID-19 بحيث يشمل فشل الجهاز التنفسي فقط، الذي أدى إلى شكك من قبل خبراء الصحة في العدد الإجمالي للوفاة في الحكومة في وقت عندما أبلغت المستشفيات عن أنها مغمورة بحالات بعد التوقف المفاجئ لصفر من COVID.</p></section>
+<section class="part"><p>في 29 ديسمبر 2022، الولايات المتحدة الأمريكية. انضم إلى إيطاليا واليابان وتايوان والهند في طلب نتائج سلبية من نتائج اختبار COVID-19 من جميع الناس المسافرين من الصين بسبب الزيادة الجديدة في الحالات. ورفض الاتحاد الأوروبي في البداية تدابير مماثلة، مشيرا إلى أن متغير الـ BF7 omicron قد انتشر بالفعل في جميع أنحاء أوروبا دون أن يصبح مهيمنا، ولكنه غير موقفه بعد اجتماع طارئ لدبلوماسيي الاتحاد الأوروبي في 4 كانون الثاني/يناير 2023.</p></section>
+<section class="part"><h2>آي آي آي آي آي آي آي آي آي آي</h2></section>
+<section class="part"><p>وفي 8 آذار/مارس، أبلغت الأراضي الخارجية الأسترالية لجزيرة كريسماس عن أول حالة لها في COVID-19.</p></section>
+<section class="part"><h2>قبرص</h2></section>
+<section class="part"><p>وفي 9 آذار/مارس، أكدت قبرص أول حالتين، واحدة في نيقوسيا والأخرى في ليماسول. [[احتاج المصدر غير الابتدائي إلى [احتاج إلى مصدر غير أولي]]</p></section>
+<section class="part"><h2>جورجيا</h2></section>
+<section class="part"><p>وألغيت جميع الرحلات الجوية من الصين ووهان إلى مطار تبليسي الدولي حتى 27 كانون الثاني/يناير. (استكملت الاحتياجات) وأعلنت وزارة الصحة أنه سيتم فحص جميع المسافرين القادمين من الصين. كما أغلقت جورجيا مؤقتا جميع الرحلات الجوية إلى إيران.</p></section>
+<section class="part"><p>وفي 26 شباط/فبراير، أكدت جورجيا أول قضية لها في إطار قضية COVID-19. وأُدخل رجل عمره 50 عاما، عاد من إيران إلى جورجيا، إلى مستشفى الأمراض المعدية في تبليسي. وعاد إلى الحدود الجورجية عبر أذربيجان بسيارة أجرة.</p></section>
+<section class="part"><p>وفي 28 شباط/فبراير، أكدت جورجيا أن امرأة من جورجيا تبلغ من العمر 31 عاما كانت قد سافرت إلى إيطاليا كانت مصابة باختبارات إيجابية، وأُدخلت مستشفى الأمراض المعدية في تبليسي.</p></section>
+<section class="part"><p>29 آخرون يعيشون في عزلة في مستشفى تبليسي، مع رئيس المركز الوطني الجورجي لمكافحة الأمراض، أميران غامكرليدز قائلاً إن هناك &quot;احتمال كبير&quot; أن يكون بعضهم مصاباً بالفيروس.</p></section>
+<section class="part"><p>وفي 5 آذار/مارس، أجرى خمسة أشخاص فحصا إيجابيا لفيروس الكورونا الجديد كوفيد-19 في جورجيا، مما زاد العدد الإجمالي للمصابين في البلد إلى تسعة أشخاص. وقد أعلن رئيس المركز الوطني الجورجي لمكافحة الأمراض أميران غامكرليدزي هذا الإعلان في الإحاطة الإخبارية الأخيرة التي تلت اليوم. وقال إن جميع الأشخاص الخمسة ينتمون إلى نفس المجموعة الذين سافروا معا إلى إيطاليا وعادوا إلى جورجيا يوم الأحد.</p></section>
+<section class="part"><p>وفي 7 آذار/مارس، أجرى ثلاثة أشخاص فحصا إيجابيا لفيروس الأرونة الجديد في جورجيا، مما زاد العدد الإجمالي للمصابين في البلد إلى اثني عشر شخصا. وقال رئيس المركز الوطني الجورجي لمكافحة الأمراض، أميران غامكرليدزه، في إحاطة إخبارية في اليوم التالي، إنه لا يوجد سبب للذعر حتى الآن. أحد الأشخاص المصابين هو ابن (غامكرليدزي) (نيكولاز) كتب غامكرليدز على صفحته على فيسبوك أنه أصيب بالمرض من زميل عمل، الذي تم اختباره بشكل إيجابي لـ COVID-19 يوم الأربعاء. وعلقت جورجيا رحلات جوية مباشرة مع إيطاليا لمنع انتشار فيروس الأرونا في البلد. وقد اكتشف فيروس كورونا في جورجيا في الغالب في المسافرين الذين سافروا إلى إيطاليا مؤخرا.</p></section>
+<section class="part"><h2>هونغ كونغ</h2></section>
+<section class="part"><p>وحتى 1 آذار/مارس، حدد مركز هونغ كونغ لحماية الصحة 100 حالة (بما في ذلك حالتان مشتبه فيهما تم استردادهما) في هونغ كونغ، حيث تم استعادة 36 مريضاً منذ ذلك الحين وتوفي مريضان. وبحلول 2 نيسان/أبريل، ارتفع عدد الحالات المؤكدة أو المحتملة في هونغ كونغ إلى 767 حالة بعد تدفق الطلاب العائدين إلى الخارج. وكانت 46.7 أو 60.89 في المائة من الحالات حالات مستوردة.</p></section>
+<section class="part"><h2>الهند</h2></section>
+<section class="part"><p>إن وباء COVID-19 في الهند جزء من وباء COVID-19. سبب هذا هو (سارس-كوف-2) وفي 5 كانون الأول/ديسمبر 2026، ووفقاً لأرقام الحكومة الهندية، كان لدى الهند ثاني أعلى عدد من الحالات المؤكدة في العالم (بعد الولايات المتحدة) حيث أبلغ عن 221 056 45 حالة إصابة من نوع COVID-19 وثالث أعلى عدد من حالات الوفاة من نوع COVID-19 (بعد الولايات المتحدة والبرازيل) حيث بلغ 849 533 حالة وفاة. وفي تشرين الأول/أكتوبر 2021، قدرت منظمة الصحة العالمية حدوث 4.7 ملايين حالة وفاة زائدة، بصورة مباشرة وغير مباشرة على السواء، تتصل بحادثة COVID-19 في الهند. وقد وجدت دراسات متعددة، باستخدام عدة مصادر مختلفة للبيانات والأساليب، تقديرات كبيرة مماثلة للوفيات الزائدة في الهند. وكانت هذه الوفيات موزعة توزيعاً غير متكافئ - ففئات اجتماعية مهمشة، وكان من الأرجح أن تتأثر النساء مقارنة بالفئات الاجتماعية المتميزة والرجال.</p></section>
+<section class="part"><p>وقد أُبلغ عن أول حالات لحادثة COVID-19 في الهند في 30 كانون الثاني/يناير 2020 في ثلاث مدن في كيرالا، من بين ثلاثة طلاب طب هنديين عادوا من ووهان، مركز الوباء. وأُعلن عن عمليات إغلاق في كيرالا في 23 آذار/مارس، وفي بقية أنحاء البلد في 25 آذار/مارس. وبدأت معدلات الإصابة بالعدوى في الانخفاض في أيلول/سبتمبر. وبلغت الحالات اليومية ذروتها في منتصف أيلول/سبتمبر، حيث أبلغ عن أكثر من 000 90 حالة يوميا، وانخفض عددها إلى أقل من 000 15 حالة في كانون الثاني/يناير 2021. وكانت الموجة الثانية التي بدأت في آذار/مارس 2021 أكثر تدميرا بكثير من الموجة الأولى، حيث كانت هناك حالات نقص في اللقاحات، والأسرّة في المستشفيات، وأسطوانات الأكسجين، وغيرها من اللوازم الطبية في أجزاء من البلد. وفي أواخر نيسان/أبريل، قادت الهند العالم في حالات جديدة ونشطة. وفي 30 نيسان/أبريل 2021، أصبح أول بلد يبلغ عن أكثر من 000 400 حالة جديدة في فترة 24 ساعة. وذكر الخبراء أن الفيروس قد يصل إلى مرحلة متوطنة في الهند بدلاً من أن يختفي تماماً؛ وفي أواخر آب/أغسطس 2021، قالت سوميا سواميناثان إن الهند قد تكون في مرحلة ما من التوطن حيث يتعلم البلد التعايش مع الفيروس.</p></section>
+<section class="part"><p>بدأت الهند برنامجها للتطعيم في 16 كانون الثاني/يناير 2021 بلقاح أسترا زينيكا (كوفيشيلد) ولقاح كوفاكسين الأصلي. وفي وقت لاحق ، تمت الموافقة على استخدام سبوتنيك V ولقاح العصر الحديث في حالات الطوارئ ايضا. وفي 30 كانون الثاني/يناير 2022، أعلنت الهند أنها قامت بمعالجة حوالي 1.7 بليون جرعة من اللقاحات وتم تحصين أكثر من 720 مليون شخص بشكل كامل.</p></section>
+<section class="part"><h2>إندونيسيا</h2></section>
+<section class="part"><p>وقد تأكد أن COVID-19 قد انتشرت إلى إندونيسيا في 2 آذار/مارس 2020، بعد أن كان مدرب رقص ووالدتها قد أُصيبا بالفيروس. كلاهما مصابان من مواطن ياباني</p></section>
+<section class="part"><p>وبحلول 9 نيسان/أبريل 2020، كان الوباء قد انتشر في جميع مقاطعات البلد الـ 34 في ذلك الوقت. جاكرتا، جاوة الغربية، وجاوة الوسطى، وجاوا الوسطى هي أسوأ المقاطعات تضررا، و معا تمثل أكثر من نصف مجموع الحالات الوطنية. وفي 13 تموز/يوليه 2020، تجاوزت المبالغ المستردة الحالات الفعلية للمرة الأولى.</p></section>
+<section class="part"><p>وحتى تاريخه، أبلغت إندونيسيا عن حالات، وهي ثاني أعلى نسبة في جنوب شرق آسيا، خلف فييت نام. ومع الوفيات، تحتل إندونيسيا المرتبة الثانية في آسيا، وتشغل المرتبة التاسعة في العالم. بيد أن استعراض البيانات أشار إلى أن عدد الوفيات قد يكون أعلى بكثير مما أبلغ عنه، حيث أن الأشخاص الذين توفوا مع أعراض حادة من أعراض COVID-19 ولكنهم لم يؤكدوا أو يختبروا لم يُحسبوا في الرقم الرسمي للوفاة.</p></section>
+<section class="part"><p>وبدلاً من تنفيذ تأمين وطني، طبقت الحكومة &quot;تقييدات اجتماعية كبيرة النطاق&quot; (إندونيسيا: بيمباتان سوسيال بيرسكالا بيسار، مُختصر باسم PSBB)، الذي تم تعديله لاحقاً إلى &quot;إنفاذ قيود الأنشطة المجتمعية&quot; (إندونيسيا: بيمبرلاكوان بيمباتان كيغياتان ماسياراكات، مُختصر باسم PPKM). وفي 30 كانون الأول/ديسمبر 2022، رفعت القيود المفروضة على جميع المناطق في إندونيسيا لأن الحصانة السكانية المقنعة تجاوزت التوقعات، رغم أنها لم ترفع حالة الوباء.</p></section>
+<section class="part"><p>في 13 يناير 2021 تم تحصين الرئيس جوكو ويدودو في القصر الرئاسي رسمياً وحتى 5 شباط/فبراير 2023، تلقى 655 266 204 شخصاً الجرعة الأولى من اللقاح في الساعة 18:00 من الساعة 00/20 (UTC+7)، وتم تحصين 893 131 175 شخصاً تحصيناً كاملاً؛ وتم تلقيح 474 597 69 شخصاً منهم بالأداة المعززة أو بالجرعة الثالثة.</p></section>
+<section class="part"><h2>إيران</h2></section>
+<section class="part"><p>وأبلغت إيران عن أول حالات مؤكدة لها في 19 شباط/فبراير 2020 في قمم، من إصابات المتلازمة التنفسية الحادة الوخيمة - COV-2. وفي وقت لاحق من ذلك اليوم، ذكرت وزارة الصحة والتعليم الطبي أن كليهما توفيا.</p></section>
+<section class="part"><p>وبحلول 21 شباط/فبراير، تأكد أن ما مجموعه 18 شخصا أصيبوا بإصابة بالتهابات من نوع سارس - كوف - 2، وأن أربع وفيات من نوع COVID-19 قد حدثت. وفي 24 شباط/فبراير، ووفقا لوزارة الصحة والتعليم الطبي، حدثت 12 حالة وفاة من الفئة &quot; COVID-19 &quot; في إيران، من أصل ما مجموعه 64 حالة إصابة مؤكدة من الفئة &quot; SARS-COV-2 &quot;.</p></section>
+<section class="part"><p>وفي 25 شباط/فبراير، كان فحص نائب وزير الصحة الإيراني، أيراج هاريرشي، إيجابيا بالنسبة لحادثة COVID-19، بعد أن أظهر بعض علامات الإصابة أثناء المؤتمر الصحفي. وفي 3 آذار/مارس، ارتفع العدد الرسمي للوفيات في إيران إلى 77 حالة، وهي ثاني أعلى نسبة وفاة تسجل خارج الصين بعد إيطاليا التي تجاوزت إيران، على الرغم من الاعتقاد بأن عدد الوفيات أعلى، حيث بلغ 200 1 حالة وفاة بسبب رقابة الحكومة الإيرانية وإساءة معالجتها في نهاية المطاف لتفشي الفيروس. إيران لديها حالياً أكبر الحالات في غرب آسيا وكذلك رابع أكبر الحالات في العالم، مع الصين، كوريا الجنوبية، وإيطاليا التي تفوق إيران.</p></section>
+<section class="part"><p>وتصل وفيات إيران إلى 234 2 حالة في 26 آذار/مارس، حيث أُبلغ عن 000 29 حالة. وتُحظر التجمعات العامة وكذلك النقل بين المدن؛ وتُغلق المتنزهات العامة.</p></section>
+<section class="part"><h2>إسرائيل إسرائيل</h2></section>
+<section class="part"><p>وفي ٢١ شباط/فبراير، أكدت اسرائيل الحالة الأولى من حالة COVID-19.</p></section>
+<section class="part"><p>وفي 20 آذار/مارس، أُبلغ عن الوفاة الأولى المؤكدة في إسرائيل.</p></section>
+<section class="part"><p>وفي 9 آب/أغسطس، بلغ مجموع الحالات المؤكدة 324 82 حالة، منها 071 57 حالة تم استردادها و 593 حالة وفاة.</p></section>
+<section class="part"><h2>اليابان</h2></section>
+<section class="part"><p>16 كانون الثاني/يناير 2020، تم تأكيد الحالة الأولى في مواطن صيني عمره 30 عاما كان قد سافر سابقا إلى ووهان، واصابته بالحمى في 3 كانون الثاني/يناير، وعاد إلى اليابان في 6 كانون الثاني/يناير. وكان مقيماً في مقاطعة كاناغاوا. وقد تأكد أول إصابة جماعية على متن سفينة سياحية عائدة إلى اليابان، حيث حدثت 713 حالة وفاة و 13 حالة وفاة. غادرت السفينة الرحلة يوكوهاما في 20 كانون الثاني/يناير 2020 واتصلت بكاغوشيما وهونغ كونغ وفيتنام وتايوان وأوكيناوا قبل أن تعود إلى يوكوهاما في 3 شباط/فبراير.</p></section>
+<section class="part"><p>ومنذ ذلك الحين، كانت هناك 6 أُقدام من العدوى والوفيات في اليابان بحلول شباط/فبراير 2022، وكانت خامسها ناجمة عن متغير دلتا، وسادسها بسبب متغير أوميكرون. وفي شباط/فبراير 2022، بلغ العدد الإجمالي للمصابين 4.16 مليون شخص تقريباً، وبلغ العدد الإجمالي للوفيات نحو 000 21 شخص.</p></section>
+<section class="part"><p>تم تأجيل دورة الألعاب الأولمبية طوكيو 2020 من يوليو 2020 إلى يوليو 2021 بسبب COVID-19. في نفس الوقت الذي بدأت فيه الألعاب الأولمبية، بدأ متغير دلتا في الانتشار في اليابان، مما يمثل الذروة الخامسة في إصابات COVID-19 منذ نهاية الألعاب.</p></section>
+<section class="part"><h2>الأردن الأردن</h2></section>
+<section class="part"><p>وفي 2 آذار/مارس، تأكد أول حالة في البلد. [[أصيب في الأردن في 26 آذار/مارس 212 إصابة مؤكدة بـ [المصدر غير الابتدائي المطلوب] [المصدر غير الابتدائي المطلوب]]. كل من يُعصِب حظر التجول ليلاً سيُغرَّم بـ500 دينار (حوالي 700 دولار). وضعت الحكومة إربد تحت الحجر الصحي بعد تسجيل 26 حالة في المنطقة.</p></section>
+<section class="part"><h2>كازاخستان</h2></section>
+<section class="part"><p>وفي 13 آذار/مارس، تم تأكيد أول حالتين في البلد.</p></section>
+<section class="part"><p>وفي 10 حزيران/يونيه، كانت هناك 319 13 حالة مؤكدة، منها 62 حالة وفاة.</p></section>
+<section class="part"><h2>الكويت الكويت الكويت</h2></section>
+<section class="part"><p>وأكد رئيس الوزراء الكويتي أن دولة الكويت تقدر تقديرا كبيرا مساهمة المجموعة الهندية الكبيرة هناك وستواصل ضمان أمنها ورفاهها في ظل الوضع الراهن، وهو ما جاء في بيان صادر عن مكتب رئيس الوزراء.</p></section>
+<section class="part"><p>وأعرب مودي عن شكره وتقديره لطمأنة الآخرين.</p></section>
+<section class="part"><p>وقال إن كلا الزعيمين ناقشا الجوانب المحلية والدولية لوباء COVID-19 الجاري حاليا.</p></section>
+<section class="part"><h2>قيرغيزستان</h2></section>
+<section class="part"><p>وفي 18 آذار/مارس، تأكدت الحالات الثلاث الأولى في البلد. وقد أكدت قيرغيزستان أول ثلاث حالات إصابة بفيروسات الأكرون، قال وزير الرعاية الصحية كوسموسبيك تشولبونباييف يوم الأربعاء.</p></section>
+<section class="part"><p>وقد تم فحص ثلاثة من رعايا قيرغيزستان باختبار إيجابي بعد وصولهم من المملكة العربية السعودية.</p></section>
+<section class="part"><h2>لا يوجد</h2></section>
+<section class="part"><p>وحتى 23 نيسان/أبريل، كانت هناك 19 حالة مؤكدة في لاو.</p></section>
+<section class="part"><h2>لبنان لبنان</h2></section>
+<section class="part"><p>وفي 21 شباط/فبراير 2020، أكد لبنان أول حالة من حالات COVID-19، وهي امرأة عمرها 45 عاماً كانت مسافرة من قم، إيران، كانت نتيجة فحصها إيجابية بالنسبة لسارس - كو في 2، ونُقلت إلى مستشفى في بيروت. وكان لبنان قد بلغ 386 حالة و 9 حالات وفاة حتى 25 آذار/مارس، عندما فرض إغلاقا حتى 12 نيسان/أبريل. ويجب أن تغلق الخدمات الأساسية، مثل الأدوية والمتاجر الكبرى، عند حلول الليل.</p></section>
+<section class="part"><p>وقال إن عدد الإصابات التي حدثت في عام 19 كفيد - 19 ظل دون تغيير عند 333 إصابة.</p></section>
+<section class="part"><p>وفي غضون ذلك، قرر مجلس الوزراء تمديد حظر التجول إلى 13 نيسان/أبريل، مشيرا إلى تزايد عدد الإصابات بفيروسات الفصيلة.</p></section>
+<section class="part"><h2>ما</h2></section>
+<section class="part"><p>وقد تم تأكيد الحالة الأولى في ماكاو في 22 كانون الثاني/يناير. وحتى 9 آب/أغسطس، أكدت ماكاو 46 حالة، مع البت في جميع الحالات.</p></section>
+<section class="part"><h2>ماليزيا</h2></section>
+<section class="part"><p>وقد تم وضع ثمانية مواطنين صينيين في الحجر الصحي في فندق في جوهور هورو في 24 كانون الثاني/يناير بعد أن كانوا على اتصال بشخص مصاب في سنغافورة المجاورة. وعلى الرغم من التقارير المبكرة التي تفيد بأن هؤلاء الأشخاص قد خضعوا لاختبارات سلبية عن الفيروس، فقد تأكد أن ثلاثة منهم أصيبوا بالفيروس في 25 كانون الثاني/يناير.</p></section>
+<section class="part"><p>في 16 فبراير، المريضة المصابة الخامسة عشرة التي تضم مواطنة صينية قد تعافى تماما، وأصبح المريض الثامن شفي من الفيروس في ماليزيا. وفي اليوم التالي، أفيد أيضاً أن أول ما أصابه المرض من الماليزيين قد تعافى، وأصبح التاسع من شفائه.</p></section>
+<section class="part"><p>وفي آذار/مارس 2020، شهدت عدة بلدان في جنوب شرق آسيا زيادة كبيرة في عدد الحالات عقب حدث نظمته جمعية التابلغي جامع في الحرم الجامق في سري بتالينغ، كوالالمبور، حيث يعتقد أن العديد من الناس قد أصيبوا. وبحلول 17 آذار/مارس، كان قرابة ثلثي الحالات الـ 673 التي تم تأكيدها في ماليزيا تتعلق بالحدث. وقد كان أكثر من 620 شخصا، بمن فيهم من بلدان أخرى، حضروا الحدث، قد أُحرزت نتائج إيجابية، مما جعله أكبر مركز معروف لنقل العدوى في جنوب شرق آسيا. واستجابة للانتشار السريع للحالات، فرضت الحكومة في 18 آذار/مارس 2020 قيودا على إغلاق أوامر مراقبة الحركة، مما ساعد على خفض معدلات الإصابة والوفيات.</p></section>
+<section class="part"><p>وبلغ عدد الحالات الفعلية ذروته في نيسان/أبريل وانخفض ببطء، مما أدى إلى تخفيف القيود المفروضة على إغلاق أوامر مراقبة الحركة خلال الأشهر القليلة المقبلة. ومنذ منتصف أيلول/سبتمبر، أدى اندلاع حالات في صباح وسيلانغور ونجيري سيمبلان وجوهور وبينانغ وكيداه إلى عودة ظهور حالات من مؤتمر عام 19 في جميع أنحاء البلد. وبحلول 18 تشرين الثاني/نوفمبر 2020، كان العدد الإجمالي للقضايا في ماليزيا قد تجاوز الـ 000 50 حالة. وعزت صحيفة تحريرية &quot; سين شيو ديلي &quot; الزيادة السريعة في عدد الحالات إلى عدم ممارسة الجمهور والشركات التجارية وموظفيها، بمن فيهم العمال المهاجرون، إجراءات التفريق الصحي والاجتماعي خلال تخفيف القيود المفروضة على أمر مراقبة الحركة طوال عام 2020.</p></section>
+<section class="part"><p>وبحلول 24 كانون الأول/ديسمبر 2020، كان العدد الإجمالي للحالات في ماليزيا قد تجاوز الرقم المحدد بـ 000 100 حالة. وبحلول 6 كانون الثاني/يناير 2021، كان عدد المبالغ المستردة قد تجاوز 000 100. وفي اليوم نفسه، أفاد المدير العام بوجود 252 مجموعة نشطة في ماليزيا. في أواخر فبراير 2021، بدأت الحكومة الماليزية برنامج تحصين لمدة اثني عشر شهرا، مع رئيس الوزراء مجيد الدين ياسين هو أول فرد يتلقى لقاح COVID-19.</p></section>
+<section class="part"><p>وبحلول 22 أيار/مايو، بلغ مجموع عدد القضايا 000 500 حالة، ليصل إلى 115 505 حالة. وبحلول 2 حزيران/يونيه 2021، كان مجموع عدد المبالغ المستردة قد تجاوز الـ 000 500 دولار، ليصل إلى 898 501. وبحلول 4 تموز/يوليه، كان ثمانية في المائة من سكان ماليزيا (حوالي 316 618 2 نسمة) قد أكملوا الجرعات من تحصين COVID-19.</p></section>
+<section class="part"><p>وفي 26 تموز/يوليه، تجاوز العدد الإجمالي للحالات الرقم المحدد بمليون حالة، حيث بلغ 438 013 1 حالة. وبحلول 5 آب/أغسطس، كان عدد القتلى قد بلغ 10 آلاف، وبلغ 019 10 شخصاً. وبحلول 7 آب/أغسطس، كان مجموع عدد المبالغ المستردة قد بلغ الرقم المحدد بمليون، ليصل إلى 343 009 1.</p></section>
+<section class="part"><h2>ملديف</h2></section>
+<section class="part"><p>وفي 7 آذار/مارس، تأكدت أول حالتين في البلد. وبحلول 21 تموز/يوليه، كانت هناك 252 3 حالة مؤكدة في ملديف.</p></section>
+<section class="part"><h2>منغوليا</h2></section>
+<section class="part"><p>وفي 10 آذار/مارس، تأكد صحة الحالة الأولى، وجاء مواطن فرنسي عمره 57 عاما من رحلة موسكو - أولانباتار في 2 آذار/مارس، وأُظهرت أعراضه في 7 آذار/مارس.</p></section>
+<section class="part"><h2>ميانمار</h2></section>
+<section class="part"><p>وفي 23 آذار/مارس، أكدت ميانمار قضيتيها الأولى والثانية من قضية كوفد 19. وأفادت ميانمار عن أول وفاة لها بالفيروس القشري في 31 آذار/مارس، وهو رجل يبلغ من العمر 69 عاما مصاب أيضا بالسرطان ومات في مستشفى في العاصمة التجارية يانغون، وهي متحدثة حكومية، قالت ذلك.</p></section>
+<section class="part"><p>وقد التمس العلاج الطبي في أستراليا وتوقف في سنغافورة في طريقه إلى المنزل، وفقا لوزارة الصحة.</p></section>
+<section class="part"><p>وبعد الانقلاب الذي وقع في 1 شباط/فبراير 2021، انهارت الاختبارات وتعرقل بشدة الرد الطبي على حادث COVID-19 في البلد.</p></section>
+<section class="part"><h2>نيبال</h2></section>
+<section class="part"><p>وأصبح الطالب النيبالي الذي عاد من ووهان إلى كاتماندو أول حالة في البلد وجنوب آسيا في 23 كانون الثاني/يناير 2020. وقد تأكد أول حالة من حالات الانتقال المحلي داخل البلد في ٤ نيسان/أبريل، في حين حدثت أول حالة وفاة من جراء حادث COVID-19 في ١٤ أيار/مايو. وقد شهد البلد إغلاقاً على نطاق البلد لمدة أربعة أشهر تقريباً في الفترة بين 24 آذار/مارس و21 تموز/يوليه. وفي 26 تموز/يوليه 2022، بلغ مجموع حالات البلد 475 984 حالة، و 802 968 حالة مستردة، و 959 11 حالة وفاة.</p></section>
+<section class="part"><h2>الشمالية</h2></section>
+<section class="part"><p>كانت كوريا الشمالية من أوائل البلدان التي أغلقت الحدود بسبب COVID-19. وفي شباط/فبراير 2020، كان ارتداء أقنعة الوجه إلزامياً ومنع زيارة الأماكن العامة مثل المطاعم. وأغلقت منتجعات التزلج والمنتجعات وألغيت المسيرات العسكرية والمباريات والمناسبات وغيرها من المناسبات العامة.</p></section>
+<section class="part"><p>وفي 31 آذار/مارس 2020، أفادت صحيفة Asia Times أن التدابير التي اتخذتها كوريا الشمالية ضد الوباء تبدو ناجحة إلى حد كبير. وأفادت شركة Edwin Edwalvara، ممثلة منظمة الصحة العالمية في كوريا الشمالية، أنه حتى 2 نيسان/أبريل كان 709 أشخاص قد خضعوا للاختبار، دون وجود حالات مؤكدة، وأن 509 أشخاص كانوا في الحجر الصحي. في 23 أبريل، أفاد موقع محلل الولايات المتحدة على الإنترنت 38 شمالاً أن الاستجابة المبكرة والواسعة النطاق من كوريا الشمالية يبدو أنها نجحت في احتواء الفيروس.</p></section>
+<section class="part"><p>وادعت بعض التقارير المجهولة المصدر أن كوريا الشمالية لم تكن فعالة في كبح المرض، وأن أمرا صدر بـ &quot;الوضع وإطلاق النار&quot;، وذلك لإخفاء الحالات المبلغ عنها على نطاق البلد. كما نشرت شائعات أن حالات أولى أبلغ عنها عندما عثر على ثلاثة جنود مصابين، وأنهم أصيبوا بالرصاص.</p></section>
+<section class="part"><p>وفي 8 أيار/مايو 2022، تم فحص العينات التي جمعت من مجموعة من الأشخاص الذين يعانون من الحمى فحصت بطريقة إيجابية بالنسبة لمتغير أوميكرون.</p></section>
+<section class="part"><p>في 12 مايو 2022، أكدت كوريا الشمالية أول حالة رسمية لها من تفشي COVID-19 وفرضت تأميناً على نطاق الدولة.</p></section>
+<section class="part"><h2>عُمان عُمان</h2></section>
+<section class="part"><p>وفي 24 شباط/فبراير، تم تأكيد أول حالتين في البلد. [[والمصدر غير الابتدائي ضروري] [والمصدر غير الابتدائي مطلوب] وفي 22 تموز/يوليه، بلغ مجموع الحالات المؤكدة 887 69 حالة، حيث تم تسريح 608 46 حالات ووفاة 337 حالة.</p></section>
+<section class="part"><h2>باكستان</h2></section>
+<section class="part"><p>وأبلغت باكستان عن أول حالتين لها من حالات COVID-19 في 26 شباط/فبراير 2020. وبحلول أوائل أيلول/سبتمبر 2020، كان عدد الحالات المؤكدة في آسيا أعلى 10 حالات في باكستان.</p></section>
+<section class="part"><h2>فلسطين</h2></section>
+<section class="part"><p>وقد تأكدت الحالات السبع الأولى في دولة فلسطين في 5 آذار/مارس.</p></section>
+<section class="part"><h2>الفلبين</h2></section>
+<section class="part"><p>كان وباء COVID-19 في الفلبين جزءا من وباء فيروس الكورونا 2019 (COVID-19) على نطاق العالم بسبب فيروس الكورونا 2 (سارس-كوف-2). وحتى 28 تشرين الثاني/نوفمبر 2026، بلغ عدد الحالات المبلغ عنها 631 173 4 حالة و 864 66 حالة وفاة، وهي خامس أعلى نسبة في جنوب شرق آسيا، خلفاً لإندونيسيا وتايلند وفييت نام وماليزيا.</p></section>
+<section class="part"><p>وقد تم تحديد أول حالة في الفلبين في 30 كانون الثاني/يناير 2020، شملت امرأة صينية تبلغ من العمر 38 عاما في مستشفى سان لازارو في مانيلا. في 1 فبراير 2020، نتيجة اختبار ما بعد الوفاة من رجل صيني عمره 44 عاما عاد إيجابية للفيروس، مما جعل الفلبين أول بلد خارج الصين يسجل وفاة مؤكدة من المرض.</p></section>
+<section class="part"><p>وبعد أكثر من شهر دون تسجيل أي حالة، أكدت الفلبين أول إرسال محلي لها في 7 آذار/مارس 2020. وامتد الفيروس بعد ذلك إلى كل مقاطعة في البلد. فرضت الحكومات الوطنية والمحلية الحجر الصحي المجتمعي بعد 15 مارس 2020 للحد من انتشار الفيروس، بما في ذلك الحجر الصحي المجتمعي المعزز على نطاق لوزون من آذار إلى مايو 2020. وفي 24 آذار/مارس، وقّع الرئيس رودريغو دوتي على البيانيهان لمعالجة هذا الوباء كقانون موحد، ومنحه سلطات إضافية للتعامل مع الوباء. وقد ألغى هذا القانون البيانيهان للتعافي منه كقانون موحد، الذي وقع عليه في 11 أيلول/سبتمبر.</p></section>
+<section class="part"><p>وكانت قدرة الاختبار في الفلبين أقل قليلا من قدرة جيرانها في جنوب شرق آسيا خلال الأشهر الأولى من الوباء. وبحلول نهاية كانون الثاني/يناير 2020، أصبح معهد بحوث الطب الاستوائي في مونتينلوبا، مانيلا، أول مختبر اختباري في البلد من نوع COVID-19؛ وقبل ذلك، كان يتعين إرسال عينات إلى أستراليا لإجراء الاختبارات. ومنذ ذلك الحين اعتمدت وزارة الصحة الفلبينية 279 مختبراً قادرة على كشف فيروس سارس - كوف - 2. وحتى 10 أيلول/سبتمبر 2021، أجرى 277 مختبراً من هذه المختبرات 325 742 19 اختباراً لأكثر من 810 551 18 من الأفراد الفريدين.</p></section>
+<section class="part"><p>وفي شباط/فبراير 2022، بدأت حالات COVID-19 في الانخفاض في جميع أنحاء البلد، وبحلول أيار/مايو 2022، لاحظت وزارة الصحة أن البلد كان في &quot;تصنيف الحد الأدنى من المخاطر في الحالات&quot;، حيث لم يسجل في المتوسط سوى 159 حالة في اليوم في الفترة من 3 إلى 9 أيار/مايو. وفي أوائل حزيران/يونيه 2022، تم تحصين 69.4 مليون فلبيني بالكامل، في حين تلقى 14.3 مليون شخص طلقاتهم المعززة. وفي آب/أغسطس 2022، أعادت المدارس العامة الفلبينية فتح أبوابها للتعلم الشخصي لأول مرة منذ سنتين. وفي 23 شباط/فبراير، كان قد تم تناول ما مجموعه 638 545 170 جرعة لقاح. وفي 22 تموز/يوليه، رفع الرئيس بونغ بونغونغ ماركوس وباء كوفد 19 كحالة طوارئ صحية عامة.</p></section>
+<section class="part"><p>في 14 يونيو 2024، كشف معرض رويترز عن أن الولايات المتحدة شنت حملة سرية في الفلبين في ذروة الوباء لتقويض التطعيم واللقاح والوجه والأقنعة ومجموعات أدوات الاختبار في الصين. وكان الغرض منه هو التصدي لتزايد نطاق نفوذ الصين في البلد تحت إدارة دويتي. وأعربت وزارة الصحة الفلبينية عن الحاجة إلى إجراء مزيد من التحقيقات في هذه المسألة. وخلص تقرير لاحق لوكالة رويترز إلى أن سفارة الصين في مانيلا استأجرت شركة تسويق محلية للقيام بحملة سرية لوسائط الإعلام الاجتماعية التي تثير الدهشة وشملت الترويج لكورونا فاك في البلد.</p></section>
+<section class="part"><h2>قطر قطر</h2></section>
+<section class="part"><p>وأكدت قطر أول حالة لها في 29 شباط/فبراير، في شخص عاد من إيران. وقد سُجلت أول وفاة في قطر في 28 آذار/مارس 2020، وهو مواطن بنغلاديشي يبلغ من العمر 57 عاما يعاني بالفعل من مرض مزمن.</p></section>
+<section class="part"><h2>روسيا</h2></section>
+<section class="part"><p>ونفذت روسيا تدابير وقائية للحد من انتشار COVID-19 في البلد بفرض الحجر الصحي، وشن غارات على حاملي الفيروسات المحتملين، واستخدام التعرف على الوجه لفرض تدابير الحجر الصحي.</p></section>
+<section class="part"><p>وفي 31 كانون الثاني/يناير، تأكد وقوع حالتين، إحداهما في مقاطعة تايومين، والأخرى في زابيكالسكي كراي. كلاهما من المواطنين الصينيين الذين تعافى منذ ذلك الحين وبحلول 17 نيسان/أبريل، تأكد أول حالة في جمهورية ألتاي، وبذلك يكون جميع الأشخاص الاتحاديين الـ 27 في روسيا الآسيوية قد أكدوا حالات.</p></section>
+<section class="part"><h2>المملكة العربية السعودية</h2></section>
+<section class="part"><p>وفي 27 شباط/فبراير، أعلنت المملكة العربية السعودية عن تعليق مؤقت لدخول الأشخاص الراغبين في أداء دور الحج في مكة أو زيارة المسجد النبي في المدينة، وكذلك السياح. ووسع نطاق القاعدة أيضا ليشمل الزوار المسافرين من بلدان تشكل فيها سارس - كوڤ - ٢ خطرا.</p></section>
+<section class="part"><p>وفي 28 شباط/فبراير، أعلن وزير خارجية المملكة العربية السعودية تعليقا مؤقتا لدخول مواطني مجلس التعاون لدول الخليج العربية إلى مكة والمدينة. مواطنو مجلس التعاون الذين كانوا في المملكة العربية السعودية لأكثر من 14 يوم مستمر ولم يظهروا أي أعراض من COVID-19 سيستبعدون من هذه القاعدة.</p></section>
+<section class="part"><p>وأكدت المملكة العربية السعودية الحالة الأولى في 2 آذار/مارس، وهو مواطن سعودي عائد من إيران عن طريق البحرين.</p></section>
+<section class="part"><p>يوم الخميس 19 آذار/مارس، علقت المملكة العربية السعودية إقامة الصلوات اليومية وحفلات الجمعة الأسبوعية داخل وخارج أسوار المسجدين في مكة والمدينة للحد من انتشار فيروس الكورونة. وحتى يوم الخميس، تم الإبلاغ عن 334 حالة مؤكدة في المملكة العربية السعودية، وتم استرداد ثماني حالات. ولم يبلغ عن أي وفيات.</p></section>
+<section class="part"><p>وفي يوم الجمعة 20 آذار/مارس، أعلنت المملكة العربية السعودية أنها ستعلق جميع الرحلات الجوية المحلية والحافلات والأجرة والقطارات لمدة 14 يوما في خضم وباء COVID-19.</p></section>
+<section class="part"><p>وفي الاجتماع الافتراضي لمجموعة العشرين، الذي ترأسه الملك سلمان في 25 آذار/مارس، تم التعهد بتبرعات جماعية لضخ 4.8 تريليون دولار في الاقتصاد العالمي لمواجهة الآثار الاجتماعية والمالية للوباء.</p></section>
+<section class="part"><p>وفي 26 آذار/مارس، أعلنت السلطات عن إغلاق كامل للرياض والمكة والمدينة، بالإضافة إلى حظر التجول على نطاق البلد. وأبلغ عن 012 1 حالة و 4 حالات وفاة.</p></section>
+<section class="part"><h2>سنغافورة</h2></section>
+<section class="part"><p>وقد تم تأكيد أول حالة في سنغافورة في 23 كانون الثاني/يناير 2020. وكانت الحالات المبكرة تستورد أساساً إلى أن بدأ النقل المحلي في الظهور في شباط/فبراير وآذار/مارس. وفي أواخر آذار/مارس ونيسان/أبريل، اكتشفت مجموعات من المركز الدولي لعمالة المهاجرين (19) في مهاجع متعددة للعمال المهاجرين، مما أسهم قريبا في نسبة هائلة من الحالات الجديدة في البلد.</p></section>
+<section class="part"><p>ولوقف موجة العدوى، نفذت تدابير صارمة لإغلاق &quot;مكسرات الدوائر&quot; في الفترة من 7 نيسان/أبريل إلى 1 حزيران/يونيه 2020، وبعد ذلك رفعت القيود تدريجياً كلما سمحت الظروف بذلك. وقد شُنت حملة تحصين واسعة النطاق، ونجحت في تحقيق معدل تحصين عال جداً، حيث أكمل أكثر من 96 في المائة من السكان المؤهلين نظام التلقيح في حزيران/يونيه 2022. وقد اتخذت تدابير مختلفة لاختبار عدد السكان على الفيروس وعزل المصابين به. وقد نُفذت تدابير تتبع الاتصال لضمان سلامة الدخول والتعقب لتحديد الحالات الإيجابية والروابط الوثيقة بينها وبين الحجر الصحي.</p></section>
+<section class="part"><p>وكان آخر سجل لحالات COVID-19 في 4 حزيران/يونيه 2023، حيث بلغ عدد الحالات المؤكدة 404 481 2 حالة، و295 456 2 حالة استرداد، و727 1 حالة وفاة، مع معدل وفيات في حالة وفاة يبلغ 0.8 في المائة، وهو من أدنى المعدلات في العالم. وعرض ما يعتبر واحدا من أكبر برامج مكافحة الأوبئة وأفضلها تنظيما في العالم.</p></section>
+<section class="part"><h2>جنوب</h2></section>
+<section class="part"><p>وأعلن عن أول حالة مؤكدة في كوريا الجنوبية في 20 كانون الثاني/يناير 2020. وارتفع عدد الحالات المؤكدة في 19 شباط/فبراير بمقدار 20 حالة، وفي 20 شباط/فبراير بمقدار 58 حالة، مما أسفر عن ما مجموعه 346 حالة مؤكدة في 21 شباط/فبراير 2020، وفقاً لمركزي مكافحة الأمراض والوقاية في كوريا، مع عزو القفزة المفاجئة في معظمها إلى &quot;المرض رقم 8/2001&quot;. 31&quot; الذي حضر تجمعاً في كنيسة شينشيونجي يسوع معبد معبد كنيسة الشهادة في دايغو. وحتى 20 شباط/فبراير 2020 [تحديث]، كان عدد الحالات المؤكدة في كوريا الجنوبية ثالث أكبر عدد من الحالات بعد الصين، والإصابة بالعدوى على الأميرة الماسية. وبحلول 24 شباط/فبراير، كان عدد الحالات المؤكدة في كوريا الجنوبية هو ثاني أكبر عدد من الحالات؛ وفي 14 آذار/مارس 2020 [المستكملة]، كان العدد هو رابع أكبر عدد. والسبب في ارتفاع عدد الحالات المؤكدة هو ارتفاع عدد الاختبارات التي أجريت. في كوريا الجنوبية أكثر من 650 66 شخصا تم اختبارهم في غضون أسبوع من أول حالة لها من انتقال العدوى المجتمعي، وكوريا الجنوبية سرعان ما أصبحت قادرة على اختبار 10000 شخص يوميا.</p></section>
+<section class="part"><h2>سري لانكا</h2></section>
+<section class="part"><p>وقد تأكدت الحالة الأولى في البلد في 27 كانون الثاني/يناير 2020. وبلغ عدد الحالات في البلد 796 135 حالة، منها 892 حالة وفاة في 13 أيار/مايو 2021. وحتى 10 تشرين الأول/أكتوبر 2020، تعقبت السلطات السريلانكية أكثر من 864 430 1 شخصاً اتصلوا بالمرضى الذين تم التعرف عليهم وأمروا بحجرهم الذاتي لهؤلاء الأشخاص. اختبرت 3 ملايين من أجهزة الكشف عن الألغام في 5 أيار/مايو 2021.</p></section>
+<section class="part"><h2>سوريا</h2></section>
+<section class="part"><p>وبسبب تعامل سوريا بالفعل مع الحرب الأهلية المستفحلة، فإن الخوف من أن تكون سوريا أكثر البلدان تضرراً يثير القلق، بعد عدد من الحالات التي وجدت في جارات العراق ولبنان والأردن، وانهيار نظام الرعاية الصحية نتيجة للحرب الأهلية. وأمرت حكومة كردستان العراقية، في تعاون نادر مع نظيرها السوري في 2 آذار/مارس، بإغلاق الحدود السورية العراقية إغلاقا كاملا لوقف الانتشار.</p></section>
+<section class="part"><h2>تايوان</h2></section>
+<section class="part"><p>وكان تأثير الوباء في تايوان أقل منه في معظم البلدان الصناعية الأخرى، حيث بلغ مجموع الوفيات 11 حالة وفاة من بين سكان بلغ عددهم 23 مليون نسمة في 11 نيسان/أبريل 2021، أي بمعدل 0.042 حالة وفاة لكل 000 100 نسمة. وبلغ عدد القضايا التي لم يبت فيها ذروته في 6 نيسان/أبريل 2020 عند 307 قضايا. ومن بين ما مجموعه 000 1 حالة تقريبا، لم يُصاب سوى 77 شخصا (إلى جانب حالة أخرى واحدة غير معروفة المصدر) داخل تايوان بسبب الرقابة الصارمة على الحدود وتدابير الحجر الصحي التي يفرضها المسافرون القادمون والتعقب الشامل لجميع الحالات المؤكدة، مما يسمح بالحد الأدنى من اضطراب المجتمع والتعليم والصناعة. ولم تفرض أي عمليات إغلاق في تايوان. أما الحالات الأخرى فقد تم استيرادها من الخارج.</p></section>
+<section class="part"><h2>طاجيكستان</h2></section>
+<section class="part"><p>وفي 30 نيسان/أبريل 2020، أُبلغ عن أول 15 حالة من حالات COVID-19 في طاجيكستان.</p></section>
+<section class="part"><h2>تايلند</h2></section>
+<section class="part"><p>وفي 13 كانون الثاني/يناير، كانت تايلند أول قضية لها، وهي أيضا الأولى خارج الصين.</p></section>
+<section class="part"><p>وفي 1 آذار/مارس، أُبلغ عن الوفاة الأولى المؤكدة في تايلند.</p></section>
+<section class="part"><p>وفي 19 تموز/يوليه، كان هناك ما مجموعه 246 3 حالة مؤكدة، منها 58 حالة وفاة و 096 3 حالة استرداد.</p></section>
+<section class="part"><h2>تيمور - ليشتي</h2></section>
+<section class="part"><p>وفي 20 آذار/مارس، أكدت تيمور - ليشتي أول قضية لها في إطار قضية كوفيد 19.</p></section>
+<section class="part"><h2>تركيا</h2></section>
+<section class="part"><p>وباء COVID-19 في تركيا جزء من وباء مرض الكُرونا الفيروسي المستمر 2019 (COVID-19) الناجم عن فيروس الأُكُرونا 2 (سارس - كوڤ-2).</p></section>
+<section class="part"><p>وسجلت الحالة الأولى في تركيا في 11 آذار/مارس، عندما عاد أحد السكان المحليين إلى بلده من رحلة إلى أوروبا. وقد حدثت أول وفاة بسبب وفاة COVID-19 في البلد في 15 آذار/مارس. وبرزت تركيا عن بقية أوروبا بعدم إصدار أمر بالإغلاق القانوني حتى نيسان/أبريل 2021، عندما سن البلد أول قيوده على نطاق البلد. واحتفظت الحكومة بالكثير من الأعمال التجارية مفتوحة، وسمحت للشركات بوضع مبادئ توجيهية خاصة بها للعمال.</p></section>
+<section class="part"><p>ويوجد في النظام الصحي التركي أعلى عدد من وحدات الرعاية المركزة في العالم حيث يبلغ 46.5 سرير لكل 000 100 نسمة (مقارنة ب9.6 في اليونان، و11.6 في فرنسا، و12.6 في إيطاليا). وفي 3 أيار/مايو 2021 [تحديث]، بلغ معدل الوفيات الملحوظ في حالة تركيا 0.84 في المائة، وهو أعلى معدل على الصعيد العالمي وهو 148. وقد أدى انخفاض معدل سوء الحالة هذا إلى تفسيرات مختلفة، بما في ذلك الندرة النسبية لدور التمريض، والديمغرافيات المواتية، وتركة طويلة من تعقب الاتصالات، وارتفاع عدد وحدات الرعاية المكثفة، والرعاية الصحية الشاملة، ونظام الإغلاق الذي أدى إلى ارتفاع نسبة الحالات الإيجابية بين البالغين في سن العمل. ولكن وفقا لدراسة أكاديمية أجريت في آب/أغسطس 2020 من قبل المجلة الدولية للتخطيط والإدارة في مجال الصحة، فإن حكومة تركيا لم تقدم سوى تقارير ناقصة عن إحصاءات COVID-19.</p></section>
+<section class="part"><p>وفي 30 أيلول/سبتمبر 2020، أقر وزير الصحة التركي فهريتتين كوكا بأن عدد الحالات المبلغ عنها يقتصر منذ 29 تموز/يوليه على الحالات التي تتطلب رصداً، وهو أمر قوبل بتوبيخ من جانب الجمعية الطبية التركية. انتهت هذه الممارسة في 25 تشرين الثاني ( نوفمبر ) ، عندما بدأت الوزارة في الإبلاغ عن حالات غير أعراضية و أعراض طفيفة إلى جانب أعراض أعراض.</p></section>
+<section class="part"><h2>الإمارات العربية العربية المتحدة</h2></section>
+<section class="part"><p>وقد تم تأكيد أول حالة في الإمارات العربية المتحدة في 29 كانون الثاني/يناير 2020. وكان أول بلد في الشرق الأوسط يبلغ عن حالة مؤكدة.</p></section>
+<section class="part"><p>وقد أُبلغ عن الوفاة الأولى بسبب وفاة COVID-19 في 20 آذار/مارس 2020.</p></section>
+<section class="part"><h2>أوزبكستان أوزبكستان</h2></section>
+<section class="part"><p>وفي 15 آذار/مارس، تم تأكيد الحالة الأولى في البلد.</p></section>
+<section class="part"><h2>في W W</h2></section>
+<section class="part"><p>تم قبول أول حالتين مؤكدتين في فيتنام في مستشفى تشو راي، مدينة هو شي مينه في 23 يناير 2020: رجل صيني عمره 66 عاماً سافر من ووهان إلى هانوي لزيارة ابنه، وابنه الذي يعتقد أنه أصيب بالفيروس من والده عندما اجتمعا في نها ترانغ.</p></section>
+<section class="part"><p>وفي 21 آذار/مارس، علقت فييت نام دخول جميع الأجانب اعتبارا من منتصف يوم 22 آذار/مارس، وركّزت العزلة لمدة 14 يوما في جميع حالات دخول المواطنين الفييتناميين. واعتبارا من 1 نيسان/أبريل، نفذت فييت نام العزلة على نطاق البلد لمدة 15 يوما.</p></section>
+<section class="part"><h2>اليمن اليمن</h2></section>
+<section class="part"><p>وقد تأكد أن الوباء قد انتشر إلى اليمن عندما أُبلغ عن أول حالة مؤكدة له في حضرموت في 10 نيسان/أبريل. [[والمصدر غير الابتدائي ضروري] [والمصدر غير الابتدائي مطلوب]</p></section>
+<section class="part"><p>ويبدو أن البلد معرض بشدة لتفشي هذه الآفة، نظرا للحالة الإنسانية المتردية الناجمة عن الحرب الأهلية، التي تفاقمت بسبب المجاعة، وتفشي الكوليرا، والحصار العسكري الذي تفرضه المملكة العربية السعودية والحلفاء.</p></section>
+<section class="part"><h2>تركمانستان تركمانستان تركمانستان</h2></section>
+<section class="part"><p>وحتى أيار/مايو 2020، لم تكن هناك حالات مؤكدة من لجنة مكافحة الإرهاب في تركمانستان. الحكومة فرضت رقابة على استخدام كلمة &quot;كورونافيروس&quot; للتحكم بالمعلومات عن الفيروس، ويشتبه الخبراء في أن هذا الفيروس قد ينتشر في البلاد غير المبلغ عنها.</p></section>
+<section class="part"><p>وتركمانستان دولة يشيع عنها الغموض، وعزلها عمدا نظام حكم استبدادي بقيادة الرئيس السابق غوربانغولي بيردي محمدو، الذي وصف أيضا بأنه استبدادي. ووسائط الإعلام المستقلة في البلد تكاد تكون منعدمة، ولذلك فإن الإبلاغ عن الحالة الراهنة أمر صعب بسبب عدم القدرة على الوصول إلى المعلومات الموثوقة من البلد وتأكيدها.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="covid-19-pandemic-in-taiwan">COVID-19 pandemic in Taiwan</a></div></div></div>
+
+<div class="rate" data-k="covid-19-pandemic-in-asia" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Asia" target="_blank" rel="noopener">Wikipedia &mdash; COVID-19 pandemic in Asia</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Alexey Solodovnikov (Idea, Producer, CG, Editor), Valeria Arkhipova (S, CC BY-SA 4.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Asia" target="_blank" rel="noopener">ويكيبيديا &mdash; COVID-19 pandemic in Asia</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Alexey Solodovnikov (Idea, Producer, CG, Editor), Valeria Arkhipova (S, CC BY-SA 4.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

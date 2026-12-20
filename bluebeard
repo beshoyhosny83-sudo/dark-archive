@@ -1,0 +1,339 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Bluebeard" data-title-ar="Bluebeard"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bluebeard &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/bluebeard"><meta property="og:url" content="https://strange-history.pages.dev/bluebeard"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Bluebeard"><meta property="og:description" content="In one version of the story, Bluebeard is a wealthy and powerful nobleman who has been married six times to beautiful women who have all mysteriously vanished.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/6/6d/Blue_Beard_in_Tales_of_Mother_Goose_%28Welsh%29.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Serial killers" data-ar="القتلة المتسلسلون">Serial killers</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Blue_Beard_in_Tales_of_Mother_Goose_%28Welsh%29.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Serial killers" data-ar="القتلة المتسلسلون">Serial killers</div><h1 data-en="Bluebeard" data-ar="Bluebeard">Bluebeard</h1>
+<p class="hook" data-en="&quot;Bluebeard&quot; (French: Barbe bleue [baʁb(ə) blø]) is a French folktale, the most famous surviving version of which was written by Charles Perrault and first published by Claude Barbin [fr] in Paris in 1697 in…" data-ar="">&quot;Bluebeard&quot; (French: Barbe bleue [baʁb(ə) blø]) is a French folktale, the most famous surviving version of which was written by Charles Perrault and first published by Claude Barbin [fr] in Paris in 1697 in…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 3/5</span><span>13 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,906 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>&quot;Bluebeard&quot; (French: Barbe bleue [baʁb(ə) blø]) is a French folktale, the most famous surviving version of which was written by Charles Perrault and first published by Claude Barbin [fr] in Paris in 1697 in Histoires ou contes du temps passé. The tale is about a wealthy man in the habit of murdering his wives and the attempts of the present one to avoid the fate of her predecessors. &quot;The White Dove&quot;, &quot;The Robber Bridegroom&quot;, and &quot;Fitcher&#x27;s Bird&quot; (also called &quot;Fowler&#x27;s Fowl&quot;) are tales similar to &quot;Bluebeard&quot;. The notoriety of the tale is such that Merriam-Webster gives the word Bluebeard the definition of &quot;a man who marries and kills one wife after another&quot;. The verb bluebearding has even appeared as a way to describe the crime of either killing a series of women, or seducing and abandoning a series of women.</p></section>
+<section class="part"><h2>Plot</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Plate_facing_page_099_of_Old_time_stories_%28Perrault%2C_Robinson%29.jpg/250px-Plate_facing_page_099_of_Old_time_stories_%28Perrault%2C_Robinson%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bluebeard, his wife, and the key in a 1921 illustration by W. Heath Robinson - William Heath Robinson, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Plate_facing_page_099_of_Old_time_stories_%28Perrault%2C_Robinson%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In one version of the story, Bluebeard is a wealthy and powerful nobleman who has been married six times to beautiful women who have all mysteriously vanished. When he visits his neighbor and asks to marry one of his daughters, they are terrified. After hosting a wonderful banquet, the youngest decides to be his wife and goes to live with him in his rich and luxurious palace in the countryside, away from her family.</p></section>
+<section class="part"><p>Bluebeard announces that he must leave for the country and gives the palace keys to his wife. She is able to open any room with them, each of which contains some of his riches, except for an underground chamber that he strictly forbids her to enter lest she suffer his wrath. He then goes away, leaving the palace and the keys in her hands. She invites her sister, Anne, and her friends and cousins over for a party. However, she is eventually overcome with the desire to see what the secret room holds, and she sneaks away from the party and ventures into it.</p></section>
+<section class="part"><p>She immediately discovers that the room is flooded with blood and the murdered corpses of Bluebeard&#x27;s previous six wives hanging on hooks from the walls. Horrified, she drops the key in the blood and flees the room. She tries to wipe the blood stain off the key, but the key is magic and the stain cannot be removed from it.</p></section>
+<section class="part"><p>Bluebeard unexpectedly returns and finds the bloody key. In a blind rage, he threatens to kill his wife on the spot, but she asks for one last prayer with Anne. Then, as Bluebeard is about to deliver the fatal blow, Anne and her brothers arrive and kill him. The wife inherits his fortune and castle, and has his six dead wives laid to rest. She uses the fortune to have her siblings married then remarries herself, finally moving on from the horror of her time with Bluebeard.</p></section>
+<section class="part"><h2>Sources</h2></section>
+<section class="part"><p>Although best known as a folktale, the character of Bluebeard may have originated in legends related to historical figures from Brittany, according to some researchers.</p></section>
+<section class="part"><p>Gilles de Rais, a 15th-century nobleman who fought alongside Joan of Arc and became Marshal of France, was hanged and burned for multiple murders and heresy. He did not kill his wife, and the crimes for which he was convicted involved the sexually driven, brutal murder of children rather than women. It has nevertheless been suggested that Gilles de Rais may have inspired Charles Perrault&#x27;s literary folktale in the late 17th century. However, there is no evidence that Perrault was familiar with Gilles de Rais&#x27;s life, nor that it had a decisive influence on the writing of &quot;Bluebeard&quot;. A popular confusion between the mythical Bluebeard and the historical Baron de Rais has been documented since the early 19th century.</p></section>
+<section class="part"><p>Another possible source stems from the story of the early Breton king Conomor the Accursed and his wife Tryphine. This is recorded in a biography of St. Gildas, written five centuries after his death in the sixth century. It describes how after Conomor married Tryphine, she was warned by the ghosts of his previous wives that he murders them when they become pregnant. Pregnant, she flees; he catches and beheads her, but St. Gildas miraculously restores her to life, and when he brings her to Conomor, the walls of his castle collapse and kill him. Conomor is a historical figure, known locally as a werewolf, and various local churches are dedicated to Saint Tryphine and her son, Saint Tremeur.</p></section>
+<section class="part"><h2>Commentaries</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/The_sleeping_beauty_picture_book_-_containing_The_sleeping_beauty%2C_Bluebeard%2C_The_baby%27s_own_alphabet_%281911%29_%2814592970659%29.jpg/250px-The_sleeping_beauty_picture_book_-_containing_The_sleeping_beauty%2C_Bluebeard%2C_The_baby%27s_own_alphabet_%281911%29_%2814592970659%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Wife is given the keys of the house. Illustration by Walter Crane - Internet Archive Book Images, No restrictions &middot; <a href="https://commons.wikimedia.org/wiki/File:The_sleeping_beauty_picture_book_-_containing_The_sleeping_beauty%2C_Bluebeard%2C_The_baby%27s_own_alphabet_%281911%29_%2814592970659%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Walter_Crane06.jpg/250px-Walter_Crane06.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bluebeard is slain in a woodcut by Walter Crane - Walter Crane, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Walter_Crane06.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The fatal effects of female curiosity have long been the subject of story and legend. Pandora and Psyche are examples of women in mythic stories whose curiosity has dire consequences. In giving his wife the keys to his castle, Bluebeard is acting the part of the Serpent of Eden, and therefore of the devil, and his wife the part of the victim held by the serpent&#x27;s gaze.</p></section>
+<section class="part"><p>While some scholars interpret the Bluebeard story as a fable preaching obedience to wives (as Perrault&#x27;s moral suggests), folklorist Maria Tatar has suggested that the tale encourages women not to unquestioningly follow patriarchal rules. Women breaking men&#x27;s rules in the fairy-tale can be seen as a metaphor for women breaking society&#x27;s rules and being punished for their transgression. The key can be seen as a sign of disobedience or transgression; it can also be seen as a sign that one should not trust their husband.</p></section>
+<section class="part"><p>Tatar, however, does go on to speak of Bluebeard as something of a &quot;Beauty and the Beast&quot; narrative. The original Beauty and the Beast tale by Jeanne-Marie Leprince de Beaumont is said to be a story created to condition young women into the possibility of not only marriage, but marrying young, and to placate their fears of the implications of an older husband. It shows the beast as secretly compassionate, and someone meant to curb the intense sexual fear that young women have of marriage. Though &quot;Beauty and the Beast&quot; holds several similarities in Gothic imagery to &quot;Bluebeard&quot; (such as is shared with Cupid and Psyche as well, in the case of a mysterious captor, a looming castle, and a young, beautiful heroine), Tatar goes on to state that the latter tale lives on the entire opposite side of the spectrum: one in which, instead of female placation, the tale simply aggravates women&#x27;s apprehension, confirming one&#x27;s &quot;worst fears about sex&quot;.</p></section>
+<section class="part"><p>Jungian psychoanalyst Clarissa Pinkola Estés in Women Who Run with the Wolves refers to the key as &quot;the key of knowing&quot; which gives the wife consciousness. She can choose not to open the door and live as a naive young woman. Instead, she has chosen to open the door of truth.</p></section>
+<section class="part"><p>For psychologist Bruno Bettelheim, Bluebeard can only be considered a fairy-tale because of the magical bleeding key; otherwise, it would just be a monstrous horror story. Bettelheim sees the key as associated with the male sexual organ, &quot;particularly the first intercourse when the hymen is broken and blood gets on it&quot;. For Bettelheim, the blood on the key is a symbol of the wife&#x27;s indiscretion.</p></section>
+<section class="part"><p>For scholar Philip Lewis, the key offered to the wife by Bluebeard represents his superiority, since he knows something she does not. The blood on the key indicates that she now has knowledge. She has erased the difference between them, and in order to return her to her previous state, he must kill her.</p></section>
+<section class="part"><h2>Aarne–Thompson classification</h2></section>
+<section class="part"><p>According to the Aarne–Thompson system of classifying folktale plots, the tale of Bluebeard is type 312. Another such tale is The White Dove, an oral French variant. The type is closely related to Aarne–Thompson type 311 in which the heroine rescues herself and her sisters, in such tales as Fitcher&#x27;s Bird, The Old Dame and Her Hen, and How the Devil Married Three Sisters. The tales where the youngest daughter rescues herself and the other sisters from the villain are in fact far more common in oral traditions than this type, where the heroine&#x27;s brother rescues her. Other such tales do exist, however; the brother is sometimes aided in the rescue by marvelous dogs or wild animals.</p></section>
+<section class="part"><p>Some European variants of the ballad Lady Isabel and the Elf Knight, Child ballad 4, closely resemble this tale. This is particularly noteworthy among some German variants, where the heroine calls for help much like Sister Anne calls for help to her brothers in Perrault&#x27;s Bluebeard.</p></section>
+<section class="part"><h2>Bluebeard&#x27;s wives</h2></section>
+<section class="part"><p>It is not explained why Bluebeard murdered his first bride; she could not have entered the forbidden room and found a dead wife. Some scholars have theorized that he was testing his wife&#x27;s obedience, and that she was killed not for what she discovered there, but because she disobeyed his orders.</p></section>
+<section class="part"><p>In the 1812 version published in Grimm&#x27;s Fairy-Tales, Wilhelm Grimm, on p. XLI of the annotations, makes the following handwritten comment: &quot;It seems in all Märchen [fairy-tales] of Bluebeard, wherein his Blutrunst [lust for blood] has not rightly explained, the idea to be the basis of himself through bathing in blood to cure of the blue beard; as the lepers. That is also why it is written that the blood is collected in basins.&quot;</p></section>
+<section class="part"><p>Maurice Maeterlinck wrote extensively on Bluebeard and his plays name at least six former wives: Sélysette from Aglavaine et Sélysette (1896), Alladine from Alladine et Palomides (1894), both Ygraine and Bellangère from La mort de Tintagiles (1894), Mélisande from Pelléas et Mélisande, and Ariane from Ariane et Barbe-bleue (1907).</p></section>
+<section class="part"><p>In Jacques Offenbach&#x27;s opera Barbe-bleue (1866), the five previous wives are Héloïse, Eléonore, Isaure, Rosalinde and Blanche, with the sixth and final wife being a peasant girl, Boulotte, who finally reveals his secret when he attempts to have her killed so that he can marry Princess Hermia.</p></section>
+<section class="part"><p>Béla Bartók&#x27;s opera Bluebeard&#x27;s Castle (1911), with a libretto by Béla Balázs, names &quot;Judith&quot; as wife number four.</p></section>
+<section class="part"><p>Anatole France&#x27;s short story &quot;The Seven Wives of Bluebeard&quot; names Jeanne de Lespoisse as the last wife before Bluebeard&#x27;s death. The other wives were Collette Passage, Jeanne de la Cloche, Gigonne, Blanche de Gibeaumex, Angèle de la Garandine, and Alix de Pontalcin.</p></section>
+<section class="part"><p>In Edward Dmytryk&#x27;s film Bluebeard (1972), Baron von Sepper (Richard J. Burton) is an Austrian aristocrat known as Bluebeard for his blue-toned beard and his appetite for beautiful wives, and his wife is an American named Anne.</p></section>
+<section class="part"><p>In Alex Garland&#x27;s film Ex Machina (2014), Nathan is an internet mogul who designs robots with humanoid female bodies inside his home. Each time he starts a new iteration of the robot, he eliminates the AI of the previous one and puts the robot body inside a cupboard in his vault. Nathan&#x27;s company is called Blue Book and a key plays a central role in the movie.</p></section>
+<section class="part"><h2>&quot;Bluebeard&quot; and Orientalism in illustration and text</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Bluebeard_dulac.jpg/250px-Bluebeard_dulac.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Edmund Dulac illustration, 1910 - Edmund Dulac, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bluebeard_dulac.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Bluebeard_rackham.jpg/250px-Bluebeard_rackham.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Arthur Rackham illustration, 1933 - Arthur Rackham, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bluebeard_rackham.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Several scholars have noted the presence of Orientalism in illustrations of the tale, particularly those from the late 19th and early 20th centuries, although the trend has been dated as far back as 1805. Artists such as Arthur Rackham, Edmund Dulac, Harry Clarke, Jennie Harbour, and others portrayed Bluebeard with an Oriental appearance, wearing clothing such as a turban, a vibrantly colored silk robe, and pointed slippers, carrying a scimitar. These motifs often extended to depictions of his castle (which has been likened to &quot;a harem&quot;) and the attire of the wife, who usually retained her &quot;European features&quot;. Dulac in particular was known for incorporating such themes into his work, and his lavish illustrations of the tale are often cited as prime examples of the trend, with Anna Guiterrez calling them &quot;[an] Oriental [fantasy]&quot;. Dulac also notably illustrated a version of &quot;Beauty and the Beast&quot; with similar overtones.</p></section>
+<section class="part"><p>Folklorist Maria Tatar has claimed the popularity of Sir Richard Francis Burton&#x27;s 1888 ten-volume translation of the Middle eastern story collection One Thousand and One Nights influenced such depictions, with Victorian and Edwardian artists perhaps seeing a link between Bluebeard and the frame story&#x27;s Persian king Shahryār, who similarly had a succession of wives whom he killed before the current one, when the story begins. Another recognized influence is the 1798 opera The Grand Dramatic Romance Blue-Beard, or Female Curiosity by George Colman the Younger, composed by Michael Kelly. Pantomime versions of the tale were staged at the Theatre Royal, Drury Lane in London as early as 1798, and continued until at least 1901. Often, these productions set the story in the Ottoman Empire or Persia with elaborate Eastern-inspired costumes and sets. On a psychological level, Marina Warner has noted the similarities between the French words for &quot;beard&quot; and &quot;barbarian&quot; (barbe and barbare, respectively), which she theorized lead to artists such as Rackham portraying the king as &quot;a Turk in pantaloons and turban, who rides an elephant, and grasps his wife by the hair when he prepares to behead her with his scimitar.&quot;</p></section>
+<section class="part"><p>Tatar further theorized in a later article that the apparent mismatch between Orientalist illustrations and the story&#x27;s European origin stemmed from the violent plot clashing with the prim morals of society at the time, writing &quot;After all, it&#x27;s much more comforting for the French reader to think of such marital discord and violence as having taken place long ago and far away, rather than at home in today&#x27;s France.&quot; Kelly Faircloth also noted this discrepancy, citing the illustrations as &quot;pushing the whole disquieting tale into the geographic and cultural distance&quot;.</p></section>
+<section class="part"><p>Less commonly, Orientalist themes could extended to the text itself, with rewrites moving the setting from the French countryside to a Middle Eastern city such as Baghdad and giving the wife the Arabic name &quot;Fatima&quot;, though Bluebeard and the wife&#x27;s sister Anne often contradictorily retained their European names. New retellings of the story contained Orientalist themes as late as 1933.</p></section>
+<section class="part"><p>Though criticism of this phenomenon did not widely come about until the 21st century, an early detractor was Scottish folklorist Andrew Lang, selector and editor of the popular children&#x27;s series Lang&#x27;s Fairy Books. Lang was displeased with the Orientalist themes in then-current illustration, seeing it as a deliberate masking of the story&#x27;s European origins, and commented in the introduction to the first volume of the series, 1889&#x27;s The Blue Fairy Book: &quot;Monsieur de la Barbe Bleue was not a Turk!.They were all French folk and Christians; had he been a Turk, Blue Beard need not have wedded to but one wife at a time.&quot; Despite Lang&#x27;s grievances, the illustrations for the tale in the volume by G.P. Jacomb-Hood portray Bluebeard, his wife, and the castle with a Middle Eastern motif.</p></section>
+<section class="part"><p>Orientalist themes gradually disappeared from retellings in the latter half of the 20th century and beyond, which were increasingly aimed at recontextualizing the morals and themes of the tale (such as Angela Carter&#x27;s 1979 short story &quot;The Bloody Chamber&quot;, which explicitly sets the tale back in its native France).</p></section>
+<section class="part"><h2>Real life accounts</h2></section>
+<section class="part"><p>Henri Désiré Landru was a French serial killer during the First World War and nicknamed the &quot;Bluebeard of Gambais&quot;. His story was lampooned in the Charlie Chaplin black comedy film Monsieur Verdoux (1947). An eponymous dramatic film, Landru, was released in France in 1963.</p></section>
+<section class="part"><h2>Literature</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Page_35_illustration_from_Fairy_tales_of_Charles_Perrault_%28Clarke%2C_1922%29.png/250px-Page_35_illustration_from_Fairy_tales_of_Charles_Perrault_%28Clarke%2C_1922%29.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>&quot;Blue Beard&quot; by Harry Clarke. - Harry Clarke, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Page_35_illustration_from_Fairy_tales_of_Charles_Perrault_%28Clarke%2C_1922%29.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In Charles Dickens&#x27; short story &quot;Captain Murderer&quot; (1860), the title character is described as &quot;an offshoot of the Bluebeard family&quot;. The twist of this story is that he cannibalises each wife shortly after marriage, baking her flesh in a huge meat pie. He meets his demise after his sister-in-law, in revenge for the death of her sister (his next-to-last wife), marries him and consumes a deadly poison just before he kills and eats her.</p></section>
+<section class="part"><p>In Anatole France&#x27;s The Seven Wives of Bluebeard, Bluebeard is the victim of the tale, and his wives the perpetrators. Bluebeard is a generous, kind-hearted, wealthy nobleman called Bertrand de Montragoux who marries a succession of grotesque, adulterous, difficult, or simple-minded wives. His first six wives all die, flee, or are sent away under unfortunate circumstances, none of which are his fault. His seventh wife deceives him with another lover and murders him for his wealth.</p></section>
+<section class="part"><p>In Angela Carter&#x27;s &quot;The Bloody Chamber&quot;, Bluebeard is a 1920s decadent with a collection of erotic drawings, and Bluebeard&#x27;s wife is rescued by her mother, who rides in on a horse and shoots Bluebeard between the eyes, rather than by her brothers as in the original fairy-tale.</p></section>
+<section class="part"><p>In Joyce Carol Oates&#x27; short story, &quot;Blue-Bearded Lover&quot;, the most recent wife is well aware of Bluebeard&#x27;s murdered wives: she does not unlock the door to the forbidden room, and therefore avoids death herself. She remains with Bluebeard despite knowing he is a murderer, and gives birth to Bluebeard&#x27;s children. The book has been interpreted as a feminist struggle for sexual power.</p></section>
+<section class="part"><p>In Helen Oyeyemi&#x27;s Mr. Fox, Mr. Fox is a writer of slasher novels, with a muse named Mary. Mary questions Mr. Fox about why he writes about killing women who have transgressed patriarchal laws, making him aware of how his words normalize domestic violence. One of the stories in the book is about a girl named Mary who has a fear of serial killers because her father raised her on stories about men who killed women who did not obey them and then killed her mother.</p></section>
+<section class="part"><p>Kurt Vonnegut&#x27;s Bluebeard features a painter who calls himself Bluebeard, and who considers his art studio to be a forbidden chamber where his girlfriend Circe Berman is not allowed to go.</p></section>
+<section class="part"><p>In Donald Barthelme&#x27;s Bluebeard, the wife believes that the carcasses of Bluebeard&#x27;s previous six wives are behind the door. She loses the key and her lover hides the three duplicates. One afternoon Bluebeard insists that she open the door, so she borrows his key. Inside, she finds the decaying carcasses of six zebras dressed in Coco Chanel gowns.</p></section>
+<section class="part"><h2>In film</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Laurence_Olivier_Joan_Fontaine_Rebecca.JPG/250px-Laurence_Olivier_Joan_Fontaine_Rebecca.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Laurence Olivier and Joan Fontaine in Rebecca (1940) - Screenland Magazine, publisher, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Laurence_Olivier_Joan_Fontaine_Rebecca.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>"بلوبيرد" (الفرنسية: Barbe bleue [baʁb(ə) blø]) هي حكاية شعبية فرنسية، أشهر نسخة باقية منها كتبها تشارلز بيرولت ونشرها لأول مرة كلود باربين [الاب] في باريس عام 1697 في Histoires ou contes du temps passé. تدور الحكاية حول رجل ثري معتاد على قتل زوجاته، ومحاولات الحاضرة الهروب من مصير أسلافها. "الحمامة البيضاء" و"العريس السارق" و"طائر فيتشر" (وتسمى أيضًا "طير فاولر") هي حكايات مشابهة لـ "بلوبيرد". سمعة الحكاية سيئة لدرجة أن ميريام وبستر تعطي كلمة بلوبيرد تعريف "الرجل الذي يتزوج ويقتل زوجة تلو الأخرى". حتى أن الفعل "اللحية الزرقاء" ظهر كوسيلة لوصف جريمة قتل سلسلة من النساء، أو إغواء سلسلة من النساء والتخلي عنهن.</p></section>
+<section class="part"><h2>مؤامرة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Plate_facing_page_099_of_Old_time_stories_%28Perrault%2C_Robinson%29.jpg/250px-Plate_facing_page_099_of_Old_time_stories_%28Perrault%2C_Robinson%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bluebeard, his wife, and the key in a 1921 illustration by W. Heath Robinson - William Heath Robinson, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Plate_facing_page_099_of_Old_time_stories_%28Perrault%2C_Robinson%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في إحدى روايات القصة، بلوبيرد هو رجل نبيل ثري وقوي تزوج ست مرات من نساء جميلات اختفين جميعًا في ظروف غامضة. عندما يزور جاره ويطلب الزواج من إحدى بناته، يشعرون بالرعب. بعد إقامة مأدبة رائعة، تقرر الصغرى أن تكون زوجته وتذهب لتعيش معه في قصره الغني والفخم في الريف، بعيدًا عن عائلتها.</p></section>
+<section class="part"><p>يعلن بلوبيرد أنه يجب عليه المغادرة إلى البلاد ويعطي مفاتيح القصر لزوجته. إنها قادرة على فتح أي غرفة معهم، تحتوي كل منها على بعض من ثروته، باستثناء غرفة تحت الأرض يمنعها بشدة من دخولها خشية أن تتعرض لغضبه. ثم يذهب بعيدًا تاركًا القصر والمفاتيح في يديها. قامت بدعوة أختها آن وأصدقائها وأبناء عمومتها لحضور حفلة. ومع ذلك، فقد تغلبت عليها في النهاية الرغبة في رؤية ما تخبئه الغرفة السرية، وتتسلل بعيدًا عن الحفلة وتغامر بالدخول إليها.</p></section>
+<section class="part"><p>تكتشف على الفور أن الغرفة مليئة بالدماء وأن الجثث المقتولة لزوجات بلوبيرد الست السابقة معلقة على خطافات من الجدران. مذعورة، أسقطت المفتاح في الدم وهربت من الغرفة. تحاول مسح بقعة الدم عن المفتاح، لكن المفتاح سحري ولا يمكن إزالة البقعة منه.</p></section>
+<section class="part"><p>يعود بلوبيرد بشكل غير متوقع ويجد المفتاح الدموي. في حالة من الغضب الأعمى، يهدد بقتل زوجته على الفور، لكنها تطلب صلاة أخيرة مع آن. بعد ذلك، بينما كان بلوبيرد على وشك توجيه الضربة القاتلة، وصلت آن وإخوتها وقتلوه. ترث الزوجة ثروته وقلعته، وتدفن زوجاته الست المتوفيات. إنها تستخدم الثروة لتزويج إخوتها ثم تتزوج بنفسها مرة أخرى، وتنتقل أخيرًا من رعب الوقت الذي قضته مع بلوبيرد.</p></section>
+<section class="part"><h2>المصادر</h2></section>
+<section class="part"><p>على الرغم من أنها معروفة على أنها حكاية شعبية، إلا أن شخصية بلوبيرد ربما نشأت في الأساطير المتعلقة بشخصيات تاريخية من بريتاني، وفقًا لبعض الباحثين.</p></section>
+<section class="part"><p>تم شنق وحرق جيل دي رايس، وهو نبيل من القرن الخامس عشر قاتل إلى جانب جان دارك وأصبح مارشال فرنسا، لارتكابه جرائم قتل متعددة وهرطقة. فهو لم يقتل زوجته، وكانت الجرائم التي أدين بها تشمل القتل الوحشي للأطفال وليس النساء بدوافع جنسية. ومع ذلك فقد اقترح أن جيل دي رايس ربما يكون مصدر إلهام للحكاية الشعبية الأدبية لتشارلز بيرولت في أواخر القرن السابع عشر. ومع ذلك، لا يوجد دليل على أن بيرولت كان على دراية بحياة جيل دي رايس، ولا أنه كان لها تأثير حاسم على كتابة "اللحية الزرقاء". تم توثيق الخلط الشائع بين الأسطوري بلوبيرد والبارون دي رايس التاريخي منذ أوائل القرن التاسع عشر.</p></section>
+<section class="part"><p>مصدر آخر محتمل ينبع من قصة ملك بريتون المبكر كونومور الملعون وزوجته تريفين. وهذا ما ورد في سيرة القديس جيلداس التي كتبت بعد وفاته بخمسة قرون في القرن السادس. يصف كيف بعد أن تزوج كونومور من تريفين، حذرتها أشباح زوجاته السابقات من أنه سيقتلهن عندما يحملن. وهي حامل تهرب. أمسكها وقطع رأسها، لكن القديس جيلداس أعادها إلى الحياة بأعجوبة، وعندما أحضرها إلى كونومور، انهارت جدران قلعته وقتلته. كونومور هي شخصية تاريخية، تُعرف محليًا باسم المستذئب، والعديد من الكنائس المحلية مخصصة للقديسة تريفين وابنها القديس تريمور.</p></section>
+<section class="part"><h2>التعليقات</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/The_sleeping_beauty_picture_book_-_containing_The_sleeping_beauty%2C_Bluebeard%2C_The_baby%27s_own_alphabet_%281911%29_%2814592970659%29.jpg/250px-The_sleeping_beauty_picture_book_-_containing_The_sleeping_beauty%2C_Bluebeard%2C_The_baby%27s_own_alphabet_%281911%29_%2814592970659%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Wife is given the keys of the house. Illustration by Walter Crane - Internet Archive Book Images, No restrictions &middot; <a href="https://commons.wikimedia.org/wiki/File:The_sleeping_beauty_picture_book_-_containing_The_sleeping_beauty%2C_Bluebeard%2C_The_baby%27s_own_alphabet_%281911%29_%2814592970659%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Walter_Crane06.jpg/250px-Walter_Crane06.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bluebeard is slain in a woodcut by Walter Crane - Walter Crane, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Walter_Crane06.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>لطالما كانت الآثار القاتلة لفضول الأنثى موضوع القصة والأسطورة. تعتبر Pandora وPsyche من الأمثلة على النساء في القصص الأسطورية التي يؤدي فضولهن إلى عواقب وخيمة. من خلال إعطاء زوجته مفاتيح قلعته، يلعب بلوبيرد دور ثعبان عدن، وبالتالي دور الشيطان، وزوجته دور الضحية التي تحملها نظرة الثعبان.</p></section>
+<section class="part"><p>بينما يفسر بعض العلماء قصة بلوبيرد على أنها خرافة تبشر بطاعة الزوجات (كما يوحي بيرو الأخلاقي)، اقترحت عالمة الفولكلور ماريا تاتار أن الحكاية تشجع النساء على عدم اتباع القواعد الأبوية دون أدنى شك. يمكن اعتبار كسر النساء لقواعد الرجال في الحكاية الخيالية بمثابة استعارة لكسر النساء لقواعد المجتمع ومعاقبتهن على تجاوزهن. يمكن اعتبار المفتاح علامة على العصيان أو التعدي؛ ويمكن أيضًا اعتبارها علامة على أنه لا ينبغي للمرأة أن تثق بزوجها.</p></section>
+<section class="part"><p>ومع ذلك، يستمر التتار في الحديث عن بلوبيرد باعتباره شيئًا من قصة "الجميلة والوحش". يُقال إن حكاية الجميلة والوحش الأصلية التي كتبتها جين ماري ليبرينس دي بومونت هي قصة تم إنشاؤها لتهيئة الشابات ليس فقط لإمكانية الزواج، بل الزواج في سن مبكرة، ولتهدئة مخاوفهن من الآثار المترتبة على الزوج الأكبر سنًا. إنه يُظهر الوحش على أنه رحيم في الخفاء، وشخص يهدف إلى كبح الخوف الجنسي الشديد لدى الشابات من الزواج. على الرغم من أن "الجميلة والوحش" تحمل العديد من أوجه التشابه في الصور القوطية مع "اللحية الزرقاء" (مثل تلك التي تمت مشاركتها مع كيوبيد وسايكي أيضًا، في حالة الآسر الغامض، والقلعة التي تلوح في الأفق، وبطلة شابة جميلة)، يستمر تتار في القول بأن الحكاية الأخيرة تعيش على الجانب الآخر تمامًا من الطيف: حيث، بدلاً من استرضاء الإناث، تؤدي الحكاية ببساطة إلى تفاقم مخاوف النساء، مما يؤكد شكوك المرء. "أسوأ المخاوف بشأن الجنس".</p></section>
+<section class="part"><p>تشير المحللة النفسية اليونغية كلاريسا بينكولا إستيس في كتابها "نساء يركضن مع الذئاب" إلى المفتاح بأنه "مفتاح المعرفة" الذي يمنح الزوجة الوعي. يمكنها أن تختار عدم فتح الباب والعيش كامرأة شابة ساذجة. وبدلاً من ذلك، اختارت أن تفتح باب الحقيقة.</p></section>
+<section class="part"><p>بالنسبة لعالم النفس برونو بيتلهيم، لا يمكن اعتبار بلوبيرد إلا قصة خيالية بسبب مفتاح النزيف السحري؛ وإلا فإنها ستكون مجرد قصة رعب وحشية. يرى بيتلهيم أن المفتاح مرتبط بالعضو الجنسي الذكري، "خاصة الجماع الأول عندما ينفتح غشاء البكارة ويتسرب الدم إليه". بالنسبة لبيتلهايم، الدم الموجود على المفتاح هو رمز طيش الزوجة.</p></section>
+<section class="part"><p>بالنسبة للباحث فيليب لويس، فإن المفتاح الذي قدمه بلوبيرد للزوجة يمثل تفوقه، لأنه يعرف شيئًا لا تعرفه. يشير الدم الموجود على المفتاح إلى أن لديها الآن المعرفة. لقد محت الفرق بينهما، ولكي يعيدها إلى حالتها السابقة عليه أن يقتلها.</p></section>
+<section class="part"><h2>تصنيف آرني طومسون</h2></section>
+<section class="part"><p>وفقًا لنظام Aarne-Thompson لتصنيف مؤامرات الحكايات الشعبية، فإن حكاية بلوبيرد هي النوع 312. حكاية أخرى من هذا القبيل هي الحمامة البيضاء، وهي نسخة فرنسية شفهية. يرتبط هذا النوع ارتباطًا وثيقًا بنوع آرني طومسون 311 الذي تنقذ فيه البطلة نفسها وأخواتها، في حكايات مثل طائر فيتشر، والسيدة العجوز ودجاجتها، وكيف تزوج الشيطان من ثلاث أخوات. الحكايات التي تنقذ فيها الابنة الصغرى نفسها والأخوات الأخريات من الشرير هي في الواقع أكثر شيوعًا في التقاليد الشفهية من هذا النوع، حيث ينقذها شقيق البطلة. ومع ذلك، توجد حكايات أخرى من هذا القبيل؛ يتم مساعدة الأخ أحيانًا في عملية الإنقاذ بواسطة كلاب رائعة أو حيوانات برية.</p></section>
+<section class="part"><p>بعض المتغيرات الأوروبية من قصيدة السيدة إيزابيل وفارس العفريت، أغنية الطفل 4، تشبه إلى حد كبير هذه الحكاية. وهذا جدير بالملاحظة بشكل خاص بين بعض المتغيرات الألمانية، حيث تطلب البطلة المساعدة مثلما تطلب الأخت آن المساعدة من إخوتها في بيرولت بلوبيرد.</p></section>
+<section class="part"><h2>زوجات بلوبيرد</h2></section>
+<section class="part"><p>لم يتم توضيح سبب قتل بلوبيرد عروسه الأولى؛ لم يكن من الممكن أن تدخل الغرفة المحرمة وتجد زوجة ميتة. وذهب بعض العلماء إلى أنه كان يختبر طاعة زوجته، وأنها قتلت ليس بسبب ما اكتشفته هناك، بل لأنها عصيت أوامره.</p></section>
+<section class="part"><p>في نسخة 1812 المنشورة في حكايات جريم الخيالية، فيلهلم جريم، ص. يقدم الحادي والأربعون من الشروح التعليق المكتوب بخط اليد التالي: "يبدو في جميع حكايات بلوبيرد الخرافية Märchen، التي لم يشرح فيها Blutrunst [شهوته للدم] بشكل صحيح، فكرة أن يكون أساسًا لنفسه من خلال الاستحمام في الدم لعلاج اللحية الزرقاء؛ مثل البرص. ولهذا السبب أيضًا مكتوب أن الدم يتم جمعه في أحواض."</p></section>
+<section class="part"><p>كتب موريس ميترلينك على نطاق واسع عن بلوبيرد ومسرحياته تذكر ما لا يقل عن ست زوجات سابقات: سيليسيت من ألافين وسيليسيت (1896)، ألادين من ألادين وبالوميدس (1894)، كل من يغرين وبيلانجير من لا مورت دي تينتاجيلز (1894)، ميليساند من بيلياس وميليساند، وأريان من أريان وباربي بلو. (1907).</p></section>
+<section class="part"><p>في أوبرا جاك أوفنباخ باربي بلو (1866)، الزوجات الخمس السابقات هن هيلويز، إليونور، إيسور، روزاليند وبلانش، والزوجة السادسة والأخيرة هي فتاة فلاحية، بولوت، التي كشفت أخيرًا سره عندما حاول قتلها حتى يتمكن من الزواج من الأميرة هيرميا.</p></section>
+<section class="part"><p>أوبرا بيلا بارتوك قلعة بلوبيرد (1911)، مع النص المكتوب لبيلا بالاز، تسمي "جوديث" بالزوجة رقم أربعة.</p></section>
+<section class="part"><p>قصة أناتول فرانس القصيرة "زوجات بلوبيرد السبع" تسمي جين دي ليسبويس هي الزوجة الأخيرة قبل وفاة بلوبيرد. أما الزوجات الأخريات فهم كوليت باساج، وجين دي لا كلوش، وجيجون، وبلانش دي جيبومكس، وأنجيل دي لا جاراندين، وأليكس دي بونتالسين.</p></section>
+<section class="part"><p>في فيلم إدوارد دميتريك بلوبيرد (1972)، بارون فون سيبر (ريتشارد بيرتون) هو أرستقراطي نمساوي معروف باسم بلوبيرد لحيته ذات اللون الأزرق وشهيته للزوجات الجميلات، وزوجته أمريكية تدعى آن.</p></section>
+<section class="part"><p>في فيلم Alex Garland Ex Machina (2014)، ناثان هو قطب الإنترنت الذي يصمم الروبوتات بأجساد أنثوية تشبه البشر داخل منزله. في كل مرة يبدأ نسخة جديدة للروبوت، فإنه يزيل الذكاء الاصطناعي للنسخة السابقة ويضع جسم الروبوت داخل خزانة في قبوه. تُسمى شركة ناثان بالكتاب الأزرق ويلعب المفتاح دورًا مركزيًا في الفيلم.</p></section>
+<section class="part"><h2>"اللحية الزرقاء" والاستشراق في الرسم والنص</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Bluebeard_dulac.jpg/250px-Bluebeard_dulac.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Edmund Dulac illustration, 1910 - Edmund Dulac, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bluebeard_dulac.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Bluebeard_rackham.jpg/250px-Bluebeard_rackham.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Arthur Rackham illustration, 1933 - Arthur Rackham, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bluebeard_rackham.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>لاحظ العديد من العلماء وجود الاستشراق في الرسوم التوضيحية للحكاية، لا سيما تلك التي تعود إلى أواخر القرن التاسع عشر وأوائل القرن العشرين، على الرغم من أن هذا الاتجاه يعود تاريخه إلى عام 1805. وقد صور فنانون مثل آرثر راكهام، وإدموند دولاك، وهاري كلارك، وجيني هاربور، وآخرون بلوبيرد بمظهر شرقي، يرتدي ملابس مثل عمامة، ورداء حريري ملون بشكل نابض بالحياة، ونعال مدببة، ويحمل سيفًا. غالبًا ما امتدت هذه الزخارف إلى صور قلعته (التي تم تشبيهها بـ "الحريم") وملابس الزوجة، التي احتفظت عادةً بـ "ملامحها الأوروبية". كان دولاك على وجه الخصوص معروفًا بدمج مثل هذه المواضيع في عمله، وغالبًا ما يُستشهد برسومه التوضيحية الفخمة للحكاية كأمثلة رئيسية على هذا الاتجاه، حيث وصفتها آنا جيتيريز بأنها "[خيال] شرقي". قام دولاك أيضًا بتوضيح نسخة من "الجميلة والوحش" بإيحاءات مماثلة.</p></section>
+<section class="part"><p>ادعت عالمة الفولكلور ماريا تاتار أن شعبية ترجمة السير ريتشارد فرانسيس بيرتون المكونة من عشرة مجلدات لمجموعة قصص الشرق الأوسط ألف ليلة وليلة عام 1888 أثرت على مثل هذه الصور، حيث ربما رأى الفنانون الفيكتوريون والإدوارديون صلة بين بلوبيرد والملك الفارسي شهريار، الذي كان لديه أيضًا سلسلة من الزوجات اللاتي قتلهن قبل الزوجة الحالية، عندما تبدأ القصة. تأثير آخر معروف هو أوبرا 1798 الرومانسية الدرامية الكبرى ذات اللحية الزرقاء أو فضول الأنثى بقلم جورج كولمان الأصغر، ألحان مايكل كيلي. عُرضت نسخ التمثيل الإيمائي للحكاية في المسرح الملكي، دروري لين في لندن منذ عام 1798، واستمرت حتى عام 1901 على الأقل. غالبًا ما تحدد هذه العروض القصة في الإمبراطورية العثمانية أو بلاد فارس بأزياء ومجموعات متقنة مستوحاة من الشرق. على المستوى النفسي، لاحظت مارينا وارنر أوجه التشابه بين الكلمات الفرنسية التي تعني "لحية" و"بربري" (barbe وbarbare، على التوالي)، والتي افترضت أنها تؤدي إلى فنانين مثل راكهام الذين يصورون الملك على أنه "تركي يرتدي بنطالًا وعمامة، يركب فيلًا، ويمسك زوجته من شعرها عندما يستعد لقطع رأسها باستخدام سيفه".</p></section>
+<section class="part"><p>كما افترض تتار في مقال لاحق أن عدم التطابق الواضح بين الرسوم الاستشراقية والأصل الأوروبي للقصة ينبع من اصطدام الحبكة العنيفة مع الأخلاق الأساسية للمجتمع في ذلك الوقت، فكتب "في نهاية المطاف، من المريح جدًا للقارئ الفرنسي أن يفكر في مثل هذا الخلاف الزوجي والعنف على أنه حدث منذ فترة طويلة وبعيدًا، وليس في وطنه في فرنسا اليوم". لاحظت كيلي فيركلوث أيضًا هذا التناقض، مستشهدة بالرسوم التوضيحية على أنها "تدفع الحكاية المقلقة بأكملها إلى المسافة الجغرافية والثقافية".</p></section>
+<section class="part"><p>بشكل أقل شيوعًا، يمكن أن تمتد الموضوعات الاستشراقية إلى النص نفسه، مع إعادة كتابة المكان من الريف الفرنسي إلى مدينة شرق أوسطية مثل بغداد وإعطاء الزوجة الاسم العربي "فاطمة"، على الرغم من أن بلوبيرد وأخت الزوجة آن غالبًا ما احتفظوا بأسمائهم الأوروبية بشكل متناقض. احتوت الروايات الجديدة للقصة على موضوعات استشراقية في أواخر عام 1933.</p></section>
+<section class="part"><p>على الرغم من أن انتقادات هذه الظاهرة لم تظهر على نطاق واسع حتى القرن الحادي والعشرين، إلا أن أحد المنتقدين الأوائل كان عالم الفولكلور الاسكتلندي أندرو لانج، وهو منتقي ومحرر سلسلة الأطفال الشهيرة كتب لانج الخيالية. كان لانغ مستاءً من الموضوعات الاستشراقية في الرسوم التوضيحية الحالية آنذاك، حيث رأى أنها إخفاء متعمد لأصول القصة الأوروبية، وعلق في مقدمة المجلد الأول من السلسلة، كتاب الجنية الزرقاء لعام 1889: "لم يكن السيد دي لا بارب بلو تركيًا!. كانوا جميعًا فرنسيين ومسيحيين؛ ولو كان تركيًا، لم يكن من الضروري أن تتزوج اللحية الزرقاء إلا من زوجة واحدة في كل مرة". على الرغم من شكاوى لانغ، فإن الرسوم التوضيحية للحكاية الموجودة في المجلد من تأليف ج.ب. يصور جاكومب هود بلوبيرد وزوجته والقلعة بزخارف شرق أوسطية.</p></section>
+<section class="part"><p>اختفت المواضيع الاستشراقية تدريجيًا من عمليات إعادة السرد في النصف الأخير من القرن العشرين وما بعده، والتي كانت تهدف بشكل متزايد إلى إعادة صياغة سياق أخلاقيات وموضوعات الحكاية (مثل القصة القصيرة لأنجيلا كارتر عام 1979 بعنوان "الغرفة الدموية"، والتي تعيد الحكاية بوضوح إلى موطنها الأصلي فرنسا).</p></section>
+<section class="part"><h2>حسابات الحياة الحقيقية</h2></section>
+<section class="part"><p>كان هنري ديزيريه لاندرو قاتلًا متسلسلًا فرنسيًا خلال الحرب العالمية الأولى وكان يُلقب بـ "اللحية الزرقاء في غامبيس". كانت قصته محل سخرية في فيلم الكوميديا ​​السوداء لتشارلي شابلن السيد فيردو (1947). تم إصدار فيلم درامي يحمل اسمه Landru في فرنسا عام 1963.</p></section>
+<section class="part"><h2>الأدب</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Page_35_illustration_from_Fairy_tales_of_Charles_Perrault_%28Clarke%2C_1922%29.png/250px-Page_35_illustration_from_Fairy_tales_of_Charles_Perrault_%28Clarke%2C_1922%29.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>&quot;Blue Beard&quot; by Harry Clarke. - Harry Clarke, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Page_35_illustration_from_Fairy_tales_of_Charles_Perrault_%28Clarke%2C_1922%29.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في قصة تشارلز ديكنز القصيرة "الكابتن القاتل" (1860)، تم وصف شخصية العنوان بأنها "فرع من عائلة بلوبيرد". تطور هذه القصة هو أنه يلتهم كل زوجة بعد وقت قصير من الزواج، ويخبز لحمها في فطيرة لحم ضخمة. يلقى حتفه بعد زوجة أخيه، انتقاما لمقتل أختها (زوجته التالية)، فتزوجه وتناول سما قاتلا قبل أن يقتلها ويأكلها.</p></section>
+<section class="part"><p>في رواية أناتول فرانس زوجات بلوبيرد السبع، كان بلوبيرد ضحية الحكاية، وزوجاته الجناة. بلوبيرد هو نبيل كريم وطيب القلب وثري يُدعى برتراند دي مونتراغو الذي يتزوج سلسلة متعاقبة من الزوجات البشعات أو الزانيات أو الصعبات أو ذوات التفكير البسيط. ماتت زوجاته الستة الأوائل، أو هربن، أو تم إرسالهن بعيدًا في ظل ظروف مؤسفة، ولم يكن أي منها خطأه. زوجته السابعة تخدعه مع عشيق آخر وتقتله من أجل ثروته.</p></section>
+<section class="part"><p>في رواية "الغرفة الدموية" لأنجيلا كارتر، كانت بلوبيرد منحلة في العشرينيات من القرن الماضي ولديها مجموعة من الرسومات المثيرة، وأنقذت والدتها زوجة بلوبيرد، التي ركبت حصانًا وأطلقت النار على بلوبيرد بين عينيها، وليس من قبل إخوتها كما في الحكاية الخيالية الأصلية.</p></section>
+<section class="part"><p>في القصة القصيرة لجويس كارول أوتس، "العاشق ذو اللحية الزرقاء"، تعرف الزوجة الأخيرة جيدًا زوجات بلوبيرد المقتولات: فهي لا تفتح باب الغرفة المحرمة، وبالتالي تتجنب الموت بنفسها. بقيت مع بلوبيرد على الرغم من علمها بأنه قاتل، وأنجبت أطفال بلوبيرد. تم تفسير الكتاب على أنه صراع نسوي من أجل السلطة الجنسية.</p></section>
+<section class="part"><p>في رواية السيد فوكس لهيلين أوييمي، السيد فوكس هو كاتب روايات مشرحة، وله ملهمة تدعى ماري. تسأل ماري السيد فوكس عن سبب كتابته عن قتل النساء اللاتي انتهكين القوانين الأبوية، مما يجعله على دراية بكيفية تطبيع كلماته للعنف المنزلي. إحدى القصص الموجودة في الكتاب تدور حول فتاة اسمها ماري تخاف من القتلة المتسلسلين لأن والدها ربّاها على قصص عن رجال قتلوا النساء اللاتي لم يطيعنهن ثم قتلوا والدتها.</p></section>
+<section class="part"><p>يتميز فيلم Bluebeard للمخرج Kurt Vonnegut برسام يطلق على نفسه اسم Bluebeard، والذي يعتبر الاستوديو الفني الخاص به عبارة عن غرفة محظورة حيث لا يُسمح لصديقته Circe Berman بالذهاب إليها.</p></section>
+<section class="part"><p>في فيلم بلوبيرد للمخرج دونالد بارثيلمي، تعتقد الزوجة أن جثث زوجات بلوبيرد الست السابقات موجودة خلف الباب. تفقد المفتاح ويخفي عشيقها النسخ الثلاث. بعد ظهر أحد الأيام، أصرت بلوبيرد على أن تفتح الباب، فتستعير مفتاحه. في الداخل، وجدت جثثًا متحللة لستة حمير وحشية ترتدي فساتين كوكو شانيل.</p></section>
+<section class="part"><h2>في الفيلم</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Laurence_Olivier_Joan_Fontaine_Rebecca.JPG/250px-Laurence_Olivier_Joan_Fontaine_Rebecca.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Laurence Olivier and Joan Fontaine in Rebecca (1940) - Screenland Magazine, publisher, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Laurence_Olivier_Joan_Fontaine_Rebecca.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="professor-pyg">Professor Pyg</a></div></div></div>
+
+<div class="rate" data-k="bluebeard" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Bluebeard" target="_blank" rel="noopener">Wikipedia &mdash; Bluebeard</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: D J Munro, after Gustave Doré, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Bluebeard" target="_blank" rel="noopener">ويكيبيديا &mdash; Bluebeard</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: D J Munro, after Gustave Doré, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

@@ -1,0 +1,297 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Battle of Marash" data-title-ar="Battle of Marash"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Battle of Marash &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/battle-of-marash"><meta property="og:url" content="https://strange-history.pages.dev/battle-of-marash"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Battle of Marash"><meta property="og:description" content="The decision for the retreat remains a mystery.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Sieges" data-ar="الحصارات">Sieges</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Sieges" data-ar="الحصارات">Sieges</div><h1 data-en="Battle of Marash" data-ar="Battle of Marash">Battle of Marash</h1>
+<p class="hook" data-en="Henri Gouraud General Louis Albert Quérette Lieutenant Colonel Robert Normand Major Jean-François-Henri Corneloup" data-ar="">Henri Gouraud General Louis Albert Quérette Lieutenant Colonel Robert Normand Major Jean-François-Henri Corneloup</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>10 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,256 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Henri Gouraud General Louis Albert Quérette Lieutenant Colonel Robert Normand Major Jean-François-Henri Corneloup</p></section>
+<section class="part"><p>Turkish claim:3,000 French2,000 Armenian volunteers (non-French Armenians were mostly unarmed civilians)4 armored cars</p></section>
+<section class="part"><p>The Battle of Marash (Turkish: Maraş Muharebesi), also called the Marash Affair, took place in the early winter of 1920 between the French forces occupying the city of Maraş in the Ottoman Empire and the Turkish National Forces linked to Mustafa Kemal Atatürk. It was the first major battle of the Turkish War of Independence, and the three-week-long engagement in the city ultimately forced the French to abandon and retreat from Marash and resulted in the Massacre of Marash, a Turkish massacre of Armenian refugees who had just been repatriated to the city following the Armenian Genocide.</p></section>
+<section class="part"><h2>Background</h2></section>
+<section class="part"><p>After the surrender of the Ottoman Empire to the Allies in October 1918, the city of Marash had come under the joint-occupation of the British and French armies (the latter largely composed of Armenians from the French Armenian Legion). In February 1919, Field Marshal Edmund Allenby appointed a number of French officers to oversee the administration of the region of Cilicia and the repatriation of tens of thousands of Armenians who had been deported during the war in the course of the Genocide. Within a few months, approximately 150,000 Armenians had been repatriated, including 20,000 natives from Marash.</p></section>
+<section class="part"><p>In the months following the end of the war, Cilicia had also become a source of dispute between the British and French, who both aspired to establish influence in the region. The British government, however, was under strong domestic pressure to withdraw and demobilize its forces in the Middle East and on 15 September 1919, Prime Minister David Lloyd George begrudgingly accepted a proposal by Prime Minister Georges Clemenceau to have the French formally assume control of Cilicia. The transfer of command took place on 4 November, but Field Marshal Ferdinand Foch&#x27;s promise to reinforce the existing forces in the area with at least 32 infantry battalions, 20 cavalry squadrons and 14 artillery batteries went unfulfilled. The French units were thus deprived of armoured cars and air support and lacked automatic weapons, heavy artillery and even wireless transmitters and carrier pigeons.</p></section>
+<section class="part"><p>The Sütçü İmam incident also contributed to sparking of public unrest.</p></section>
+<section class="part"><h2>Turkish Nationalist movements</h2></section>
+<section class="part"><p>The Anglo-French rivalry had led to the coalescence and strengthening of the Turkish National Movement under the leadership of Mustafa Kemal Pasha. Atatürk had denounced the Allied occupation of Cilicia in November 1919 and the forces loyal to him were tenaciously preparing to launch a major insurrection against the thinly spread French units garrisoned in Marash, Antep and Urfa. Experienced officers, including the captain Ali Kılıç, were sent by Mustafa Kemal to organize the tribal units and bands of chete (irregular fighters) in the region. The Turkish nationalist movement was able to gain the support of local Muslims in Cilicia who had benefited from stolen Armenian properties and did not want to return them to the original owners.</p></section>
+<section class="part"><p>The Turkish forces in Marash numbered 2,500. Some of them were armed with old hunting rifles and others with melee weapons. Before the battle, they obtained 850 rifles, two machine guns and two cannons (not used during the fighting), from the gendarmerie building in Marash. Those without firearms armed themselves with rifles acquired from dead French soldiers.</p></section>
+<section class="part"><p>By January 1920, French supply convoys and communication lines were regularly coming under attack by the partisans and those Armenians who had been repatriated were being harassed and pressured to leave their homes once more. The French attempted to mollify the minority Muslim elements (Circassians, Alevis, Kurds) in Marash by creating gendarmerie units but this only emboldened the Turkish Nationalists to hoist the Turkish flag over Marash&#x27;s abandoned citadel and to intimidate those Muslims who cooperated with the French. The French troops in Marash included many Algerians, and also Armenians who had been recently enlisted, and it was stated that &quot;it was possible that these latter had annoyed the mixed population of Marash by a somewhat arrogant attitude as they strolled about the streets in French uniform.&quot;[relevant?]</p></section>
+<section class="part"><p>Seeing all this, Captain Pierre-Jean Daniel André, the head of the Marash detachment, requested additional reinforcements but, due to the indecisiveness of his superior, Lt. Colonel Jean Flye-Sainte-Marie, he was ordered to go to Adana to apprise the division commander, Brigadier General Julien Dufieux, of the situation. Dufieux agreed to send extra men under the command of General Quérette to Marash but by 17 January when the reinforcements arrived, the French had already lost the initiative: supply convoys in Bel Punar and El-Oghlu had come under attack and a relief column led by battalion commander Major Corneloup had been ambushed. On 21 January, General Quérette summoned the Muslim notables of Marash to his headquarters at a barracks in the north of the city and presented them with evidence pointing to their complicity in the attacks and demanded that they put an end to the hostilities. As the leaders departed, Turkish police chief Arslan Toğuz drew out his pistol and fired five rounds into the air, signalling the beginning of the uprising.</p></section>
+<section class="part"><h2>Battle and siege</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Armenian_legion.png/250px-Armenian_legion.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The bulk of the French garrison at Marash was made up of Armenians (such as those from the French Armenian Legion seen above), Algerians and Senegalese. - en:User:Neurobio, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Armenian_legion.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The first French units to come under attack were those officers accompanying the local gendarmerie, or standing guard. The contingents of the French garrison at Marash, numbering only 2,000 men, were separated from one another in the citywide siege. Direct communications did not exist between Marash and division headquarters and General Dufieux was only informed of the insurrection on 31 January, after several Armenians from the French Armenian Legion managed to disguise themselves as Muslims and cross the battle lines. He immediately appointed Lieutenant Colonel Robert Normand to lead a relief expedition to Marash, composed of three infantry battalions and half a squadron of cavalry, and dispatched aerial recon flights, giving hope to the besieged French, Armenians and American relief workers who were assisting the local population.</p></section>
+<section class="part"><p>Colonel Robert Normand related the account of his campaign in Cilicia, including the campaign of Marash, in his book Colonnes dans le Levant. He led a brilliant career in the French army when he returned to France. He was promoted to General de brigade, the youngest in the army to reach the grade. He ultimately became Directeur du Génie, the highest responsibility in the engineering Corps. As such, he was responsible of the construction of the Ligne Maginot in France. He died, as General de Division, in a train accident in 1932.</p></section>
+<section class="part"><p>On 7 February, Normand&#x27;s unit fought its way into the city and began to bombard the Turkish positions with heavy artillery. The following day, he relieved Cornelope&#x27;s column, which had held its position for two weeks, and broke through to reach General Quérette&#x27;s headquarters. To Quérette&#x27;s astonishment, Normand told that he had come with orders from General Dufieux to begin the full evacuation of the French garrison of Marash, followed by the Christian and loyal Muslim population. Quérette was reluctant to carry out such a command but Normand claimed that no more reinforcements or supplies would be sent. With this in mind Quérette agreed to the evacuation. The order to evacuate ironically came at precisely the same moment that the Turkish Nationalists were seeking a ceasefire: no sooner had General Quérette begun negotiations with the Turkish representative, Dr. Mustafa, when he was told by Normand to prepare to evacuate.</p></section>
+<section class="part"><p>By 3:00 in the morning of 11 February, Quérette had destroyed the remaining ammunition dumps and was preparing to slip out under the cover of darkness. They were, however, unable to do so and 3,000 Armenians managed to flee with the French troops in a three-day, 75-mile (121 km) long march to İslahiye. A thousand of the Armenian refugees had died from exhaustion and from the bitter cold by the time they reached İslahiye on 13 February.</p></section>
+<section class="part"><p>The French casualties of the battle included 160 killed, 280 wounded, 170 missing and 300 severely frostbitten.</p></section>
+<section class="part"><h2>Massacre of Armenians</h2></section>
+<section class="part"><p>The French and their troops left &quot;under the cover of darkness&quot;. They tied felts to their horses&#x27; hoofs to avoid making noise as they slipped away. Maurice Hankey wrote how &quot;the present French garrison had, unfortunately, been unable to protect the Armenians against the recent massacre&quot;.</p></section>
+<section class="part"><p>The three-week siege of Marash was also accompanied by the massacre of the Armenian repatriates. Early reports put the number of Armenian dead at no less than 16,000, although this was later revised down to 5,000–12,000, which were considered far more likely figures. A surgeon at the German hospital reported that around 3,000 Armenians in the area around the Church of Saint Stephen had been killed by Turkish, Kurdish and Cherkess villagers.</p></section>
+<section class="part"><p>The Armenians, as they had in previous times of trouble, sought refuge in their churches and schools. There were six Armenian Apostolic, three Armenian Evangelical churches and one Catholic cathedral. Some, who had fled St. Stephen&#x27;s before it was put to the torch, sought shelter in the Franciscan monastery, while others still hid in a soap factory, subsisting on stores of dried fruits, tarhana and olive oil for several days before the Turks reached them. The American relief hospital under Dr. Mabel E. Elliott came under fire on 22 January. The Armenian legionnaires attempted to put up a defense but were ultimately overwhelmed. All the churches and eventually the entire Armenian districts were put to flames. The plight of the Armenians was only exacerbated when the French decided to pull out on 10 February. When the 2,000 Armenians who had taken shelter in the Catholic cathedral attempted to follow the retreat, they were cut down by Turkish rifle and machine gun fire.</p></section>
+<section class="part"><h2>Reactions</h2></section>
+<section class="part"><p>At the London Conference in February 1920 the Allied Supreme Council, which at the time was working out the details to a peace treaty that it would present to the Ottoman government, were amazed by news of the defeat of the French army and the massacre of the Armenians at Marash. The French High Command however did not publicly indicate that anything serious had taken place. Internally, however, they were astonished by this move launched by the Turkish Nationalists. The battle and the massacre were discussed fervently in the European and American press, as well as the Parliament of England. Lloyd George was concerned that Atatürk&#x27;s army of regulars existed, blaming poor military intelligence. Colonel Normand&#x27;s role in ordering the evacuation, in particular, stirred controversy as members of General Dufieux&#x27;s staff maintained that no evacuation order had ever been given. Dufieux, however, was inexplicably told by senior commander and General of the Army of the Levant Henri Gouraud that he should let the matter drop. French Colonel Édouard Brémond, the chief administrator of the occupation zone, reflected on the decision in his memoirs:</p></section>
+<section class="part"><p>The decision for the retreat remains a mystery. It was not made in Beirut, nor in Adana, but at Marash. There seems to be no doubt that the order to leave would not have been given if a wireless outfit had been available in Marash permitting unbroken communication with Adana.</p></section>
+<section class="part"><p>A few years later, he stated frankly, &quot;Colonel Normand did not bring an order for the evacuation; he gave it [emphasis in the original].&quot; In his own analysis of the conflict, the American relief worker Stanley E. Kerr attributes the withdrawal inter alia to the untenable position the French military itself had assumed, its failure to provide adequate supplies to its men, and its inability to carry out intelligence work.</p></section>
+<section class="part"><p>In May 1920, Mustafa Kemal &quot;rewrote&quot; the history of the massacre, reversing its perpetrators and its victims. Historian Fatma Ülgen wrote:</p></section>
+<section class="part"><p>Kemal reframed the notorious Maras massacres of the early 1920, during which thousands of Christians were massacred, and called the Armenians and the Greek army the &#x27;old murderers&#x27; let loose by the imperialists on the Muslims in Anatolia, &#x27;the home of Islam since the time of the Seljuk Turks&#x27;. While he depicted the Muslims as &#x27;an oppressed people wandering in the Anatolian territory in misery&#x27;, he associated the Armenians, one of the oldest autochthonous peoples of Anatolia until their destruction during the Great War, with &#x27;opportunistic barbarity&#x27; and innate &#x27;hostility&#x27;.</p></section>
+<section class="part"><h2>Aftermath</h2></section>
+<section class="part"><p>The British mistakenly believed that such massacres were a &quot;thing of the past&quot;, so the massacre deeply angered them. It was also pivotal from a diplomatic perspective, as it led David Lloyd George to formally push for the Allies to militarily occupy Constantinople, dissolve the elected Ottoman Parliament (Lord Curzon believed that Mustafa Kemal and his troops committed the massacre with the Parliament&#x27;s approval) and impose harsh peace terms on Turkey.</p></section>
+<section class="part"><p>Indeed, in Constantinople, Allied military representatives pushed to threaten the Ottoman government for the affair, while the French simultaneously explored the possibility of reaching a modus vivendi with Atatürk. The Allied Supreme Council deliberated on how best to respond; some of the delegates present, including Lloyd-George, insisted that strong pressure should be brought to bear against the Ottoman government to prevent new atrocities. Other diplomats were sceptical of the idea. The officials also agreed that the Ottoman government should dismiss Atatürk from office, although they admitted that such a move was impractical, since the Ottoman government held no control over Atatürk, who was leading a counter Turkish government in Anatolia. Despite objections made by the British War Office, a decision was finally reached on 10 March. British, French, Italian and Greek leaders agreed to authorize the formal occupation of Constantinople, which was carried out by the forces under General George F. Milne&#x27;s command on the morning of 16 March.</p></section>
+<section class="part"><p>On 7 April 1925, Marash became one of two cities in Turkey to receive a Turkish Medal of Independence (the other city being İnebolu).</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>هنري غورو الجنرال لويس ألبرت كيريت اللفتنانت كولونيل روبرت نورمان الرائد جان فرانسوا هنري كورنيلوب</p></section>
+<section class="part"><p>المطالبة التركية: 3000 فرنسي، 2000 متطوع أرمني (كان معظم الأرمن غير الفرنسيين مدنيين غير مسلحين) 4 سيارات مدرعة</p></section>
+<section class="part"><p>معركة مرعش (بالتركية: Maraş Muharebesi)، وتسمى أيضًا قضية مرعش، وقعت في أوائل شتاء عام 1920 بين القوات الفرنسية التي كانت تحتل مدينة مرعش في الدولة العثمانية والقوات الوطنية التركية المرتبطة بمصطفى كمال أتاتورك. كانت هذه أول معركة كبرى في حرب الاستقلال التركية، وأجبر الاشتباك الذي استمر ثلاثة أسابيع في المدينة الفرنسيين في نهاية المطاف على التخلي عن مرعش والانسحاب منه وأدى إلى مذبحة مرعش، وهي مذبحة تركية للاجئين الأرمن الذين تم إعادتهم للتو إلى المدينة بعد الإبادة الجماعية للأرمن.</p></section>
+<section class="part"><h2>الخلفية</h2></section>
+<section class="part"><p>بعد استسلام الإمبراطورية العثمانية للحلفاء في أكتوبر 1918، أصبحت مدينة مرعش تحت الاحتلال المشترك من قبل الجيشين البريطاني والفرنسي (الأخير يتكون إلى حد كبير من الأرمن من الفيلق الأرمني الفرنسي). في فبراير 1919، عين المشير إدموند اللنبي عددًا من الضباط الفرنسيين للإشراف على إدارة منطقة كيليكيا وإعادة عشرات الآلاف من الأرمن الذين تم ترحيلهم خلال الحرب أثناء الإبادة الجماعية. وفي غضون بضعة أشهر، تمت إعادة ما يقرب من 150.000 أرمني إلى وطنهم، بما في ذلك 20.000 من السكان الأصليين من مرعش.</p></section>
+<section class="part"><p>وفي الأشهر التي تلت نهاية الحرب، أصبحت قيليقية أيضًا مصدرًا للخلاف بين البريطانيين والفرنسيين، اللذين كانا يطمحان إلى ترسيخ نفوذهما في المنطقة. ومع ذلك، كانت الحكومة البريطانية تحت ضغط داخلي قوي لسحب وتسريح قواتها في الشرق الأوسط، وفي 15 سبتمبر 1919، قبل رئيس الوزراء ديفيد لويد جورج على مضض اقتراحًا قدمه رئيس الوزراء جورج كليمنصو بأن يتولى الفرنسيون رسميًا السيطرة على قيليقية. تم نقل القيادة في 4 نوفمبر، لكن وعد المشير فرديناند فوش بتعزيز القوات الموجودة في المنطقة بما لا يقل عن 32 كتيبة مشاة و20 سربًا من سلاح الفرسان و14 بطارية مدفعية لم يتم الوفاء به. وهكذا حُرمت الوحدات الفرنسية من السيارات المدرعة والدعم الجوي وافتقرت إلى الأسلحة الآلية والمدفعية الثقيلة وحتى أجهزة الإرسال اللاسلكية والحمام الزاجل.</p></section>
+<section class="part"><p>كما ساهم حادث Sütçü Imam في إثارة الاضطرابات العامة.</p></section>
+<section class="part"><h2>الحركات القومية التركية</h2></section>
+<section class="part"><p>أدى التنافس الأنجلو-فرنسي إلى اندماج وتقوية الحركة الوطنية التركية بقيادة مصطفى كمال باشا. كان أتاتورك قد ندد باحتلال الحلفاء لقيليقية في نوفمبر 1919 وكانت القوات الموالية له تستعد بقوة لشن تمرد كبير ضد الوحدات الفرنسية المنتشرة بشكل ضئيل والمتمركزة في مرعش وعنتاب وأورفا. أرسل مصطفى كمال ضباطًا ذوي خبرة، بما في ذلك النقيب علي كيليتش، لتنظيم الوحدات القبلية وعصابات شيتي (المقاتلين غير النظاميين) في المنطقة. تمكنت الحركة القومية التركية من الحصول على دعم المسلمين المحليين في قيليقية الذين استفادوا من الممتلكات الأرمنية المسروقة ولم يرغبوا في إعادتها إلى أصحابها الأصليين.</p></section>
+<section class="part"><p>وبلغ عدد القوات التركية في مرعش 2500 جندي. وكان بعضهم مسلحاً ببنادق صيد قديمة، والبعض الآخر بأسلحة مشاجرة. وقبل المعركة حصلوا على 850 بندقية ورشاشين ومدفعين (لم تستخدم أثناء القتال)، من مبنى الدرك في مرعش. أما أولئك الذين لم يكن لديهم أسلحة نارية فقد سلحوا أنفسهم ببنادق حصلوا عليها من الجنود الفرنسيين القتلى.</p></section>
+<section class="part"><p>بحلول يناير 1920، كانت قوافل الإمداد وخطوط الاتصال الفرنسية تتعرض بانتظام لهجوم من قبل الثوار، وتعرض الأرمن الذين أعيدوا إلى وطنهم للمضايقة والضغط لمغادرة منازلهم مرة أخرى. حاول الفرنسيون تهدئة عناصر الأقلية المسلمة (الشركس والعلويين والأكراد) في مرعش من خلال إنشاء وحدات درك، لكن هذا شجع القوميين الأتراك على رفع العلم التركي فوق قلعة مرعش المهجورة وترهيب المسلمين الذين تعاونوا مع الفرنسيين. ضمت القوات الفرنسية في مرعش العديد من الجزائريين، وكذلك الأرمن الذين تم تجنيدهم مؤخرًا، وذُكر أنه "من الممكن أن يكون هؤلاء الأخيرون قد أزعجوا سكان مرعش المختلطين بموقف متعجرف إلى حد ما أثناء تجولهم في الشوارع بالزي الفرنسي".</p></section>
+<section class="part"><p>عند رؤية كل هذا، طلب الكابتن بيير جان دانييل أندريه، رئيس مفرزة مرعش، تعزيزات إضافية، ولكن بسبب تردد رئيسه المقدم جان فلاي سانت ماري، أُمر بالذهاب إلى أضنة لإطلاع قائد الفرقة، العميد جوليان دوفيو، على الوضع. وافق دوفيو على إرسال رجال إضافيين تحت قيادة الجنرال كيريت إلى ماراش، ولكن بحلول 17 يناير عندما وصلت التعزيزات، كان الفرنسيون قد فقدوا زمام المبادرة بالفعل: تعرضت قوافل الإمدادات في بيل بونار والأغلو للهجوم، وتعرض عمود إغاثة بقيادة قائد الكتيبة الرائد كورنيلوب لكمين. في 21 يناير، استدعى الجنرال كيريت وجهاء مرعش المسلمين إلى مقره في ثكنة شمال المدينة وقدم لهم أدلة تشير إلى تواطئهم في الهجمات وطالبهم بوضع حد للأعمال العدائية. ومع مغادرة القادة، أخرج قائد الشرطة التركية أرسلان توغوز مسدسه وأطلق خمس طلقات في الهواء، في إشارة إلى بداية الانتفاضة.</p></section>
+<section class="part"><h2>المعركة والحصار</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Armenian_legion.png/250px-Armenian_legion.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The bulk of the French garrison at Marash was made up of Armenians (such as those from the French Armenian Legion seen above), Algerians and Senegalese. - en:User:Neurobio, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Armenian_legion.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>كانت الوحدات الفرنسية الأولى التي تعرضت للهجوم هي الضباط المرافقين لقوات الدرك المحلية أو الحراسة الدائمة. تم فصل وحدات الحامية الفرنسية في مرعش، والتي يبلغ عددها 2000 رجل فقط، عن بعضها البعض في الحصار على مستوى المدينة. لم تكن هناك اتصالات مباشرة بين ماراش ومقر الفرقة ولم يتم إبلاغ الجنرال دوفيو بالتمرد إلا في 31 يناير، بعد أن تمكن العديد من الأرمن من الفيلق الأرمني الفرنسي من التنكر كمسلمين وعبور خطوط المعركة. قام على الفور بتعيين المقدم روبرت نورماند لقيادة رحلة إغاثة إلى ماراش، مؤلفة من ثلاث كتائب مشاة ونصف سرب من سلاح الفرسان، وأرسل رحلات استطلاع جوية، مما أعطى الأمل لعمال الإغاثة الفرنسيين والأرمن والأمريكيين المحاصرين الذين كانوا يساعدون السكان المحليين.</p></section>
+<section class="part"><p>روى العقيد روبرت نورمان رواية حملته في قيليقية، بما في ذلك حملة مرعش، في كتابه Colonnes dans le Levant. لقد قاد مسيرة مهنية رائعة في الجيش الفرنسي عندما عاد إلى فرنسا. تمت ترقيته إلى رتبة جنرال دي لواء، أصغر من يصل إلى هذه الدرجة في الجيش. أصبح في نهاية المطاف مدير دو جيني، وهو المسؤول الأعلى في سلاح الهندسة. على هذا النحو، كان مسؤولاً عن بناء Ligne Maginot في فرنسا. توفي بصفته جنرال دي ديفيجن في حادث قطار عام 1932.</p></section>
+<section class="part"><p>في 7 فبراير، شقت وحدة نورماند طريقها إلى داخل المدينة وبدأت في قصف المواقع التركية بالمدفعية الثقيلة. في اليوم التالي، أعفى عمود كورنيلوب، الذي ظل في موقعه لمدة أسبوعين، واخترقه للوصول إلى مقر الجنرال كيريت. ولدهشة كيريت، أخبر نورمان أنه جاء بأوامر من الجنرال دوفيو لبدء الإخلاء الكامل للحامية الفرنسية في مرعش، يليها السكان المسيحيون والمسلمون المخلصون. كانت كيريت مترددًا في تنفيذ مثل هذا الأمر، لكن نورماند ادعى أنه لن يتم إرسال المزيد من التعزيزات أو الإمدادات. مع أخذ هذا في الاعتبار، وافقت كيريت على الإخلاء. ومن المفارقات أن أمر الإخلاء جاء في نفس اللحظة التي كان القوميون الأتراك يسعون فيها إلى وقف إطلاق النار: لم يكد الجنرال كيريت يبدأ المفاوضات مع الممثل التركي الدكتور مصطفى، عندما طلب منه نورمان الاستعداد للإخلاء.</p></section>
+<section class="part"><p>بحلول الساعة 3:00 صباح يوم 11 فبراير، كانت كويريت قد دمرت مستودعات الذخيرة المتبقية وكانت تستعد للهروب تحت جنح الظلام. لكنهم لم يتمكنوا من القيام بذلك وتمكن 3000 أرمني من الفرار مع القوات الفرنسية في مسيرة طويلة استمرت ثلاثة أيام لمسافة 75 ميلاً (121 كم) إلى الإصلاحية. وكان ألف من اللاجئين الأرمن قد ماتوا بسبب الإرهاق والبرد القارس عندما وصلوا إلى الإصلاحية في 13 فبراير.</p></section>
+<section class="part"><p>وشملت الخسائر الفرنسية في المعركة 160 قتيلاً و280 جريحًا و170 مفقودًا و300 مصابين بقضمة صقيع شديدة.</p></section>
+<section class="part"><h2>مذبحة الأرمن</h2></section>
+<section class="part"><p>وغادر الفرنسيون وقواتهم "تحت جنح الظلام". لقد ربطوا اللباد بحوافر خيولهم لتجنب إحداث ضجيج أثناء انزلاقهم بعيدًا. كتب موريس هانكي كيف أن "الحامية الفرنسية الحالية، للأسف، لم تكن قادرة على حماية الأرمن من المذبحة الأخيرة".</p></section>
+<section class="part"><p>كما رافق حصار مرعش الذي دام ثلاثة أسابيع مذبحة بحق الأرمن العائدين. قدرت التقارير المبكرة عدد القتلى الأرمن بما لا يقل عن 16,000، على الرغم من تعديل هذا الرقم لاحقًا إلى 5,000-12,000، والتي كانت تعتبر أرقامًا أكثر ترجيحًا بكثير. أفاد جراح في المستشفى الألماني أن حوالي 3000 أرمني في المنطقة المحيطة بكنيسة القديس ستيفن قتلوا على يد القرويين الأتراك والأكراد والشركسيين.</p></section>
+<section class="part"><p>كما فعل الأرمن في أوقات الاضطرابات السابقة، لجأوا إلى كنائسهم ومدارسهم. كانت هناك ست كنائس رسولية أرمنية وثلاث كنائس إنجيلية أرمنية وكاتدرائية كاثوليكية واحدة. البعض ممن فروا من كنيسة سانت ستيفن قبل إشعال النار فيها، لجأوا إلى دير الفرنسيسكان، بينما ظل آخرون مختبئين في مصنع للصابون، ويعيشون على مخازن الفواكه المجففة، والترهانة وزيت الزيتون لعدة أيام قبل أن يصل إليهم الأتراك. تعرض مستشفى الإغاثة الأمريكي بقيادة الدكتور مابيل إليوت لإطلاق النار في 22 يناير. حاول الفيلق الأرمني تقديم دفاع لكن تم التغلب عليهم في النهاية. تم إحراق جميع الكنائس وفي النهاية المناطق الأرمنية بأكملها. تفاقمت محنة الأرمن عندما قرر الفرنسيون الانسحاب في 10 فبراير. عندما حاول الألفي أرمني الذين لجأوا إلى الكاتدرائية الكاثوليكية متابعة الانسحاب، تم قطعهم بنيران البنادق التركية والمدافع الرشاشة.</p></section>
+<section class="part"><h2>ردود الفعل</h2></section>
+<section class="part"><p>في مؤتمر لندن في فبراير 1920، اندهش المجلس الأعلى للحلفاء، الذي كان في ذلك الوقت يضع تفاصيل معاهدة السلام التي سيقدمها للحكومة العثمانية، من أنباء هزيمة الجيش الفرنسي ومذبحة الأرمن في مرعش. لكن القيادة العليا الفرنسية لم تشر علناً إلى حدوث أي شيء خطير. لكنهم في الداخل اندهشوا من هذه الخطوة التي أطلقها القوميون الأتراك. تمت مناقشة المعركة والمذبحة بحماس في الصحافة الأوروبية والأمريكية، وكذلك في برلمان إنجلترا. كان لويد جورج يشعر بالقلق من وجود جيش أتاتورك النظامي، وألقى باللوم على ضعف الاستخبارات العسكرية. أثار دور العقيد نورماند في الأمر بالإخلاء، على وجه الخصوص، الجدل حيث أكد أعضاء طاقم الجنرال دوفيو أنه لم يتم إصدار أي أمر إخلاء على الإطلاق. ومع ذلك، فقد أخبر دوفيو لسبب غير مفهوم من قبل القائد الأعلى والجنرال في جيش المشرق هنري غورو أنه يجب عليه ترك الأمر جانباً. وقد تأمل العقيد الفرنسي إدوارد بريموند، المدير الرئيسي لمنطقة الاحتلال، في القرار في مذكراته:</p></section>
+<section class="part"><p>ويظل قرار الانسحاب لغزا. لم يصنع في بيروت ولا في أضنة، بل في مرعش. يبدو أنه ليس هناك شك في أن أمر المغادرة لم يكن ليُصدر لو كان هناك جهاز لاسلكي متاح في مرعش يسمح بالاتصال المستمر مع أضنة.</p></section>
+<section class="part"><p>وبعد سنوات قليلة، صرح بصراحة أن "العقيد نورماند لم يأت بأمر الإخلاء، بل أصدره [التأكيد في النص الأصلي]". في تحليله الخاص للصراع، يعزو عامل الإغاثة الأمريكي ستانلي كير الانسحاب، من بين أمور أخرى، إلى الموقف غير القابل للدفاع الذي اتخذه الجيش الفرنسي نفسه، وفشله في توفير الإمدادات الكافية لرجاله، وعدم قدرته على القيام بأعمال استخباراتية.</p></section>
+<section class="part"><p>وفي مايو/أيار 1920، "أعاد" مصطفى كمال كتابة تاريخ المذبحة، وقلب مرتكبيها وضحاياها. كتبت المؤرخة فاطمة أولجن:</p></section>
+<section class="part"><p>أعاد كمال صياغة مذابح ماراس سيئة السمعة في أوائل عام 1920، والتي قُتل خلالها آلاف المسيحيين، ووصف الأرمن والجيش اليوناني بـ "القتلة القدامى" الذين أطلقهم الإمبرياليون على المسلمين في الأناضول، "موطن الإسلام منذ زمن الأتراك السلاجقة". فبينما صور المسلمين على أنهم "شعب مضطهد يتجول في منطقة الأناضول في بؤس"، ربط الأرمن، وهم أحد أقدم الشعوب الأصلية في الأناضول حتى تدميرهم خلال الحرب العظمى، بـ "الهمجية الانتهازية" و"العداء" الفطري.</p></section>
+<section class="part"><h2>العواقب</h2></section>
+<section class="part"><p>لقد اعتقد البريطانيون خطأً أن مثل هذه المجازر كانت "شيء من الماضي"، فأثارت المذبحة غضبهم بشدة. كما أنها كانت محورية من منظور دبلوماسي، حيث قادت ديفيد لويد جورج إلى الضغط رسميًا على الحلفاء لاحتلال القسطنطينية عسكريًا، وحل البرلمان العثماني المنتخب (اعتقد اللورد كرزون أن مصطفى كمال وقواته ارتكبوا المذبحة بموافقة البرلمان) وفرض شروط سلام قاسية على تركيا.</p></section>
+<section class="part"><p>وفي الواقع، في القسطنطينية، دفع الممثلون العسكريون للحلفاء إلى تهديد الحكومة العثمانية بسبب هذه القضية، في حين استكشف الفرنسيون في الوقت نفسه إمكانية التوصل إلى تسوية مؤقتة مع أتاتورك. وناقش المجلس الأعلى للحلفاء أفضل السبل للرد؛ أصر بعض المندوبين الحاضرين، بما في ذلك لويد جورج، على ضرورة ممارسة ضغط قوي ضد الحكومة العثمانية لمنع ارتكاب فظائع جديدة. وشكك دبلوماسيون آخرون في الفكرة. واتفق المسؤولون أيضًا على أنه يجب على الحكومة العثمانية إقالة أتاتورك من منصبه، على الرغم من اعترافهم بأن مثل هذه الخطوة كانت غير عملية، لأن الحكومة العثمانية لم يكن لها أي سيطرة على أتاتورك، الذي كان يقود حكومة مضادة لتركيا في الأناضول. على الرغم من الاعتراضات التي قدمها مكتب الحرب البريطاني، تم التوصل إلى قرار أخيرًا في 10 مارس. وافق القادة البريطانيون والفرنسيون والإيطاليون واليونانيون على التفويض بالاحتلال الرسمي للقسطنطينية، والذي نفذته القوات تحت قيادة الجنرال جورج إف ميلن في صباح يوم 16 مارس.</p></section>
+<section class="part"><p>في 7 أبريل 1925، أصبحت مرعش واحدة من مدينتين في تركيا تحصلان على وسام الاستقلال التركي (المدينة الأخرى هي إنيبولو).</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="siege-of-viborg-1710">Siege of Viborg (1710)</a></div></div></div>
+
+<div class="rate" data-k="battle-of-marash" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Battle_of_Marash" target="_blank" rel="noopener">Wikipedia &mdash; Battle of Marash</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Battle_of_Marash" target="_blank" rel="noopener">ويكيبيديا &mdash; Battle of Marash</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

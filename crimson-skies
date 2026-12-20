@@ -1,0 +1,319 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Crimson Skies" data-title-ar="Crimson Skies"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crimson Skies &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/crimson-skies"><meta property="og:url" content="https://strange-history.pages.dev/crimson-skies"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Crimson Skies"><meta property="og:description" content="Crimson Skies is a tabletop and a video game media franchise created by Jordan Weisman and Dave McCoy, first released as a board game in 1998 and then">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Pirates" data-ar="القراصنة">Pirates</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Pirates" data-ar="القراصنة">Pirates</div><h1 data-en="Crimson Skies" data-ar="Crimson Skies">Crimson Skies</h1>
+<p class="hook" data-en="Crimson Skies is a tabletop and a video game media franchise created by Jordan Weisman and Dave McCoy, first released as a board game in 1998 and then as a PC game in 2000." data-ar="">Crimson Skies is a tabletop and a video game media franchise created by Jordan Weisman and Dave McCoy, first released as a board game in 1998 and then as a PC game in 2000.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>13 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,948 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Crimson Skies is a tabletop and a video game media franchise created by Jordan Weisman and Dave McCoy, first released as a board game in 1998 and then as a PC game in 2000.</p></section>
+<section class="part"><p>The series&#x27; intellectual property is currently owned by Microsoft Corporation through its Xbox Game Studios division. Weisman&#x27;s former company, Smith &amp; Tinker Inc., had announced in 2007 that it had licensed the electronic entertainment rights to the franchise, but no new titles were developed. The Crimson Skies trademark was renewed in 2013 by Microsoft for video games, although the trademark for other related media has been abandoned.</p></section>
+<section class="part"><p>The series is set within an alternate history of the 1930s invented by Weisman and McCoy. Within this divergent timeline, the United States has collapsed, and air travel has become the most popular mode of transportation in North America; as a result, air pirates thrive in the world of Crimson Skies. In describing the concept of Crimson Skies, Jordan Weisman stated he wanted to &quot;take the idea of 16th century Caribbean piracy and translate into a 1930s American setting&quot;.</p></section>
+<section class="part"><p>Crimson Skies was first conceived as a PC game known as Corsairs!, but was released first as a board game from FASA. The franchise has since expanded to include a collectible miniatures game from Wizkids, a miniature wargame from Ral Partha, as well as a series of books. The series also includes two arcade flight-based video games published by Microsoft Game Studios – Crimson Skies for the PC and Crimson Skies: High Road to Revenge for the Xbox. Both games were well received by critics, though only the second was commercially successful.</p></section>
+<section class="part"><p>Crimson Skies is an example of the dieselpunk genre, though it predated the genre name.</p></section>
+<section class="part"><h2>Development history</h2></section>
+<section class="part"><p>According to series creator Jordan Weisman, the original idea for Crimson Skies came after he had completed research on the early years of aviation; the era and historical characters inspired him to create a game about the period. For their game, Weisman and Dave McCoy settled on a post WWI European setting revolving around the &quot;knights of the air&quot;. However, a game with a similar idea came out then; Weisman and McCoy subsequently moved the setting to the U.S. and changed the concept to placing air pirates in a modern setting. From there, they crafted an alternate history to simulate the conditions that gave rise to piracy in the Caribbean in a 1930s setting. Weisman later said about the development of the universe:</p></section>
+<section class="part"><p>Whenever I create different universes—MechWarrior, Shadowrun, Crimson Skies—to me, it&#x27;s all about looking at &#x27;What are the fantasies that excited us when we were 5?&#x27; And if we can find a new and more sophisticated way to tap into that fantasy [.] Crimson Skies is just combining two classic male fantasies: You get to be a pirate; you get to be a pilot.</p></section>
+<section class="part"><p>Work on Crimson Skies began under the name Corsairs!. Development started for Virtual World Entertainment, and was later moved to a PC game when Virtual World merged with FASA Corporation. Although the Corsairs! project was shelved, Weisman and a group of FASA employees worked outside of business hours to create the Crimson Skies board game. According to Weisman: &quot;The board game was borne purely out of the fact that I needed to get this universe out of our heads and into the world, and it was the best venue to do so quickly&quot;. Developer John Howard has stated that the board game was built to &quot;showcase the Crimson Skies property, with an eye towards expanding on it in other ways&quot;.</p></section>
+<section class="part"><p>When FASA Interactive became a part of Microsoft, Weisman and his team were able to start a new game, and work on the PC version of Crimson Skies began; the game was developed by Zipper Interactive. The game utilizes arcade flight mechanics, focusing on action, as opposed to a realistic portrayal of the physics of flight. The game&#x27;s relaxed physics as well as its focus on barnstorming led GameSpot to comment that &quot;Crimson Skies is very much based on a &#x27;movie reality&#x27; where if it&#x27;s fun and looks good, it works&quot;.</p></section>
+<section class="part"><p>The Xbox game Crimson Skies: High Road to Revenge was later developed as a first-party title for Microsoft Game Studios by FASA Studio. Like the previous game, arcade flight elements were incorporated in order to focus gameplay on action instead of flight mechanics. Early in the game&#x27;s production, developers decided upon a &quot;playable movie&quot; concept, but found that gameplay would be restricted by this approach. Consequently, the game&#x27;s release date was pushed back by approximately one year to allow the development team time to retool the game. The results of this extra development period include more open-ended gameplay features and Xbox Live support.</p></section>
+<section class="part"><p>After development concluded on High Road to Revenge, the developers moved to work on another Crimson Skies title for Microsoft; development, however, was cancelled shortly into the project. When FASA Studio was later shut down, Microsoft retained the video game rights to Crimson Skies, although it had no immediate plans for the IP. Weisman&#x27;s latest company, Smith &amp; Tinker, later &quot;licensed from Microsoft the electronic entertainment rights&quot; to Crimson Skies. Although the company has made no formal announcement as to its plans with the franchise, Weisman has assured fans that there will be a new entry in the series.</p></section>
+<section class="part"><h2>Backstory</h2></section>
+<section class="part"><p>The Crimson Skies series takes place in an alternate 1930s in which the U.S. has broken apart into a number of independent nation states. According to series creator Jordan Weisman:</p></section>
+<section class="part"><p>I needed to create a geo-political situation that would result in air-pirates, so I looked at the real political situation that gave rise to the pirates of the Caribbean in the 16th and 17th centuries. We needed a balkanized era so that pirates could escape quickly into another country&#x27;s territory, we needed things of value to be moved by air, and we needed a constantly churning political environment so that things did not settle down quickly. [.] It took only three little changes in the history of the United States to get us the dynamic world of Crimson Skies.</p></section>
+<section class="part"><p>This alternate timeline incorporates both fictional and actual historic events. According to the series&#x27; official backstory, the divergent timeline begins after World War I, when a &quot;Regionalist movement&quot; gains popularity in America following the Spanish influenza pandemic, rallying behind an isolationist platform. Meanwhile, President Wilson&#x27;s authority was undercut when Prohibition failed as a constitutional amendment leaving the matter to be decided on the state level. The nation soon became polarized between &quot;wet&quot; and &quot;dry&quot; states and checkpoints became a common sight on state borders to stop the flow of alcohol into &quot;dry&quot; states. As the decade progressed, state governments seized more authority, encroaching into areas formerly the responsibility of the federal government, and formed regional power blocs.</p></section>
+<section class="part"><p>The optimism of the Roaring Twenties was upset in 1927 when an outbreak of a deadly strain of influenza in America prompted states to close their borders, further dividing the Union. Though not as deadly as the 1918 pandemic, the epidemic had immense political fallout, bolstering regionalist &quot;strong state&quot; views and decreasing voter turnout in the 1928 election. Shortly after the Wall Street crash of 1929, Texas seceded from the United States, reforming the Republic of Texas on January 1, 1930. New York was the next state to secede, and persuaded Pennsylvania and New Jersey to merge with it to form the Empire State. California followed suit, creating the Nation of Hollywood, as did Utah, which had already come in conflict with the federal government after the establishment of the Smith Law in 1928 that made Mormonism the state religion. Washington, D.C., essentially powerless, was unable to stop the country from falling apart. The federal government made its last stand against the &quot;People&#x27;s Revolt&quot; of the bread basket states. When the US Army was defeated by the People&#x27;s Collective (formerly the Midwest) forces in 1931, the fate of the United States was sealed, and the rest of the country dissolved into independent nations by the end of 1932 with the last legal remnant of the US being the neutral nation of Columbia in what used to be whatever area around Washington could be seized.</p></section>
+<section class="part"><p>Though not directly affected by the Texas Secession, Canada found itself dragged down by the collapse of the U.S., with Quebec seceding in 1930 and the rest of the provinces siding with their nascent southern neighbors: New Brunswick and parts of Quebec joined the Maritime Provinces of Maine, New Hampshire, and Vermont; Newfoundland joined Quebec; Manitoba joined the People&#x27;s Collective as did parts of Saskatchewan, with the Lakota nation laying claim to the rest; British Columbia merged with Oregon and Washington in the Pacific Northwest; and Alaska claimed the Yukon territories. The core of the former Canadian government established the Protectorate of Ontario. While Ottawa&#x27;s authority technically extends to Alberta and the Northwest Territories, these areas are mostly no-man&#x27;s land, while Nova Scotia and Prince Edward Island comprise a self-governing body, commonly referred to as the Northumberland Association.</p></section>
+<section class="part"><p>In 1931, the Territorial Government of Hawaii was left defenseless in the wake of the fragmenting country and was overthrown in favor of reestablishing the Hawaiian monarchy with Jonah Kūhiō as its king. Likewise, America&#x27;s territorial holdings overseas were surrendered following the nation&#x27;s formal collapse and the formation of the Federal Republic of Columbia on March 1, 1932.</p></section>
+<section class="part"><p>The resulting nation states that formed were no longer unified—distrust between them strained diplomatic relations to the point that several small-scale wars broke out.</p></section>
+<section class="part"><p>After the dissolution of the United States, the country&#x27;s interstate railroad and highway systems fell into disrepair or were sabotaged as they crossed hostile borders. Consequently, ground-based vehicles such as the locomotive and automobile were replaced by aircraft such as the airplane and the zeppelin as the leading mode of transportation in North America. Europe soon followed this fascination with aviation to make its own strides into the new, aerially-dominated market. Gangs of air pirates formed in turn to plunder airborne commerce. Although air militias formed to counter the threat, rivalries between the nations of North America reduced their capacity to effectively address this issue, and even encouraged the countries to sponsor pirates as privateers so as to direct their illegal operations against opposing nations. In Europe, privateers and other mercenary groups were widely adopted by nations who wished to avoid another world war, especially in the case of the Spanish Civil War.</p></section>
+<section class="part"><p>By the end of 1937, North America was a &quot;hotbed of conflict&quot;, with multiple pirate gangs and air militias battling for control of the skies. Europe was no better, as Germany jockeyed for power while France and Britain looked the other way. The Russian States continued to fight their civil war, which threatened to spill over into the Eastern European nations and Alaska. Asia, too, was on the brink, with Japan&#x27;s recent invasion of China and the continuation of the bloody civil war in Australia.</p></section>
+<section class="part"><h2>Aircraft and technology</h2></section>
+<section class="part"><p>The planes of Crimson Skies are fictional designs created to fit within the Crimson Skies universe. Although some planes were modeled after actual 1930s era experimental aircraft and other &quot;bizarre and outlandish designs&quot; from the early years of aviation, they still take significant departures from conventional aviation design. Jordan Weisman has stated that the planes in Crimson Skies are designed to be the &quot;hot rods of the air&quot;. According to IGN, &quot;the planes in CS are built for style and not function with their redundant wing positions and rear propellers&quot;. For example, the Devastator aircraft features a pusher propeller and a biplane design.</p></section>
+<section class="part"><p>Because of the history of the world of Crimson Skies, especially given that the nation states of North America are constantly at war with one another and that air travel is the primary means of transportation, advancements in both aircraft and weaponry technology would have proceeded at a faster pace than had actually happened in the same time period. Zeppelins with hangar launch bays that can accommodate escort fighters are featured prominently in Crimson Skies; in actuality, only a few zeppelin-based airborne aircraft carriers saw service. Zeppelins in Crimson Skies are also armed with broadside cannons and are also heavily armored. Radio-controlled rockets are also available in the Crimson Skies universe, which can be controlled remotely after launch.</p></section>
+<section class="part"><p>Other technologies are exclusive to the world of Crimson Skies. Magnetic rockets have the ability to track planes or weapon emplacements over a short distance. Aerial torpedoes are similar to sea-based torpedoes, but are specifically designed to take out airships. Beeper/seeker rockets are designed to work in tandem. The &quot;beeper&quot; rocket attaches to a target and emits a homing signal; the &quot;seeker&quot; rocket follows the homing signal, destroying the target. The Choker rocket disables the target&#x27;s engine by bursting into a fireball that burns all oxygen around it. The Tesla cannon is a tesla coil-style weapon that fires a bolt of electricity at a target, disabling it. Also featured in Crimson Skies is the wind turbine, a weather control mechanism designed to generate storms.</p></section>
+<section class="part"><h2>FASA board game</h2></section>
+<section class="part"><p>The Crimson Skies board game was released by FASA in 1998. The base game came with card stock, assemble-yourself airplanes included, but later metal miniature planes were offered separately. While the focus was on fantasy over fact, many of the planes in Crimson Skies were modeled after real experimental aircraft of the era.</p></section>
+<section class="part"><p>The complex universe of Crimson Skies earned many devoted fans, as dozens of different weapons, planes, nations, air forces, bands of pirates, and characters were all given detailed pasts, and several additional supplemental campaigns were published.</p></section>
+<section class="part"><h2>Microsoft PC game</h2></section>
+<section class="part"><p>The PC game Crimson Skies was developed by Zipper Interactive and released in 2000. The game&#x27;s storyline is framed around a radio drama that chronicles the adventures of Nathan Zachary and the Fortune Hunters pirate gang during their rise to fame and fortune. Gameplay centers on the control of one of the game&#x27;s playable aircraft, which the player can customize with different parts to alter performance. The game&#x27;s flight mechanics were designed to be a compromise between realistic and arcade flight.</p></section>
+<section class="part"><p>One of Crimson Skies&#x27; unique gameplay features was the inclusion of &quot;danger zones&quot;—challenging areas through which the player can fly for various effects. The game&#x27;s focus on barnstorming and relaxed flight physics led GameSpot to comment that &quot;Crimson Skies is very much based on a &#x27;movie reality&#x27; where if it&#x27;s fun and looks good, it works&quot;. However, the game&#x27;s original release was plagued with numerous technical problems, most notably the unreliability of the player&#x27;s saved game files. Though a patch was released to remedy this issue, the game still retains many technical issues such as long loading times and sluggish menu screens.</p></section>
+<section class="part"><h2>Crimson Skies: High Road to Revenge</h2></section>
+<section class="part"><p>Crimson Skies: High Road to Revenge is an Xbox game developed by FASA Studio and released in 2003. The game centers on Nathan Zachary and the Fortune Hunters, in their crusade to avenge the death of a close friend, Dr. Fassenbiender, at the hands of the Die Spinne organization. Developers decided early on in the game&#x27;s production cycle that the game would not simply be a port of the PC title, and by the end of the development cycle, many of the story elements that linked the game to the PC game had been excised.</p></section>
+<section class="part"><p>Although the game is similar to the PC game in that gameplay centers on controlling an aircraft, a new feature is the ability for the player to switch aircraft or man fixed weapon emplacements during a mission. The game&#x27;s mission structure also features a number of other open-ended elements that have led to comparisons with the sandbox gameplay of the Grand Theft Auto games. The game additionally boasted a number of online gameplay modes over Xbox Live.</p></section>
+<section class="part"><h2>WizKids collectible miniatures game</h2></section>
+<section class="part"><p>In 2003, Wizkids released the Crimson Skies collectible miniatures game. The game utilizes collectible figures featuring both planes and pilots from the Crimson Skies universe. These miniatures use WizKids&#x27; Clix system, by which a character&#x27;s or plane&#x27;s statistics and abilities can be altered during gameplay by way of an adjustable dial located on the base of the figure.</p></section>
+<section class="part"><p>The Crimson Skies miniatures game comprises two separate games, each with its own set of rules. The gameplay in Crimson Skies: Aces revolves around pilots battling each other on the ground, while the gameplay in Crimson Skies: Air Action focuses on dogfighting between squadrons of aircraft. Figures were sold in &quot;squadron packs&quot; and &quot;ace packs&quot;, which were formatted in blisterpacks as opposed to the random packaging format used in other Wizkids games.</p></section>
+<section class="part"><h2>Books</h2></section>
+<section class="part"><p>In addition to the tabletop and video games, the Crimson Skies series also features a number of tie-in books and short stories.</p></section>
+<section class="part"><p>Spicy Air Tales was published by FASA in 1999. The two-volume series featured short stories that originally appeared on the Crimson Skies website and supplemental material for using characters and planes from the stories with the boardgame.</p></section>
+<section class="part"><p>Wings of Fortune: Pirate&#x27;s Gold, by Stephen Kenson, was published by FASA in November 2000. It introduced Nathan Zachary and his famous band of air pirates, the Fortune Hunters. It follows Zachary&#x27;s air exploits and daring escapes during his early days as a war pilot, and recounts a climactic confrontation with his nemesis.</p></section>
+<section class="part"><p>Wings of Justice: Rogue Flyer, by Loren L. Coleman, was published by FASA in December 2000. It follows the transformation of Trevor Girard from a law-abiding security agent to a pirate with a heart of gold.</p></section>
+<section class="part"><p>Crimson Skies was published by Del Rey in October 2002 to promote the future release of the Xbox game. It features three novellas, two originally published on the Crimson Skies website, one previously unpublished. Each story is preceded by a brief history lesson about the Crimson Skies universe that acts as the prelude to the following story.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>Crimson Skies هي لعبة منضدية ووسائط لألعاب الفيديو أنشأها جوردان وايزمان وديف مكوي، وتم إصدارها لأول مرة كلعبة لوحية في عام 1998 ثم كلعبة كمبيوتر شخصي في عام 2000.</p></section>
+<section class="part"><p>الملكية الفكرية للسلسلة مملوكة حاليًا لشركة Microsoft Corporation من خلال قسم Xbox Game Studios التابع لها. أعلنت شركة سميث آند تينكر السابقة لشركة وايزمان، في عام 2007 أنها رخصت حقوق الترفيه الإلكترونية للامتياز، ولكن لم يتم تطوير عناوين جديدة. تم تجديد العلامة التجارية Crimson Skies في عام 2013 بواسطة Microsoft لألعاب الفيديو، على الرغم من التخلي عن العلامة التجارية للوسائط الأخرى ذات الصلة.</p></section>
+<section class="part"><p>تدور أحداث المسلسل ضمن تاريخ بديل في الثلاثينيات من القرن الماضي اخترعه وايزمان ومكوي. ضمن هذا الجدول الزمني المتباين، انهارت الولايات المتحدة، وأصبح السفر الجوي وسيلة النقل الأكثر شعبية في أمريكا الشمالية؛ ونتيجة لذلك، يزدهر قراصنة الهواء في عالم السماء القرمزية. في وصف مفهوم السماء القرمزية، صرح جوردان وايزمان أنه يريد "أخذ فكرة القرصنة الكاريبية في القرن السادس عشر وترجمتها إلى بيئة أمريكية في الثلاثينيات".</p></section>
+<section class="part"><p>تم تصميم Crimson Skies لأول مرة على أنها لعبة كمبيوتر شخصي تُعرف باسم Corsairs!، ولكن تم إصدارها أولاً كلعبة لوحية من FASA. توسع الامتياز منذ ذلك الحين ليشمل لعبة منمنمات قابلة للتحصيل من Wizkids، ولعبة مناورات مصغرة من Ral Partha، بالإضافة إلى سلسلة من الكتب. تتضمن السلسلة أيضًا لعبتي فيديو آركيد قائمتين على الطيران تم نشرهما بواسطة Microsoft Game Studios - Crimson Skies للكمبيوتر الشخصي وCrimson Skies: High Road to Revenge لأجهزة Xbox. لاقت كلتا اللعبتين استحسان النقاد، على الرغم من أن الثانية فقط كانت ناجحة تجاريًا.</p></section>
+<section class="part"><p>يعد Crimson Skies مثالًا على النوع Dieselpunk، على الرغم من أنه سبق اسم النوع.</p></section>
+<section class="part"><h2>تاريخ التنمية</h2></section>
+<section class="part"><p>وفقًا لمبدع السلسلة جوردان وايزمان، جاءت الفكرة الأصلية لـ Crimson Skies بعد أن أكمل بحثًا عن السنوات الأولى للطيران؛ ألهمه العصر والشخصيات التاريخية لإنشاء لعبة عن تلك الفترة. بالنسبة للعبتهم، استقر وايزمان وديف مكوي على بيئة أوروبية ما بعد الحرب العالمية الأولى تدور حول "فرسان الهواء". ومع ذلك، ظهرت لعبة ذات فكرة مماثلة؛ قام وايزمان ومكوي بعد ذلك بنقل الإعداد إلى الولايات المتحدة وغيرا ​​المفهوم إلى وضع القراصنة الجويين في بيئة حديثة. ومن هناك، قاموا بصياغة تاريخ بديل لمحاكاة الظروف التي أدت إلى ظهور القرصنة في منطقة البحر الكاريبي في ثلاثينيات القرن العشرين. قال وايزمان فيما بعد عن تطور الكون:</p></section>
+<section class="part"><p>عندما أقوم بإنشاء أكوان مختلفة - MechWarrior، وShadowrun، وCrimson Skies - بالنسبة لي، فإن الأمر كله يتعلق بالنظر إلى "ما هي الأوهام التي أثارتنا عندما كنا في الخامسة من عمرنا؟" وإذا تمكنا من إيجاد طريقة جديدة وأكثر تطورًا للاستفادة من هذا الخيال [.] Crimson Skies هي مجرد دمج بين خيالين كلاسيكيين للذكور: عليك أن تصبح قرصانًا؛ عليك أن تصبح طيارا.</p></section>
+<section class="part"><p>بدأ العمل على Crimson Skies تحت اسم Corsairs!. بدأ التطوير لـ Virtual World Entertainment، وتم نقله لاحقًا إلى لعبة كمبيوتر عندما اندمجت Virtual World مع شركة FASA. على الرغم من القراصنة! تم تأجيل المشروع، وعمل وايزمان ومجموعة من موظفي FASA خارج ساعات العمل لإنشاء لعبة اللوحة Crimson Skies. وفقًا لوايزمان: "لقد نشأت لعبة اللوحة من حقيقة أنني بحاجة لإخراج هذا الكون من رؤوسنا إلى العالم، وكان أفضل مكان للقيام بذلك بسرعة". صرح المطور John Howard أن اللعبة اللوحية تم تصميمها "لعرض خاصية Crimson Skies، مع التركيز على التوسع فيها بطرق أخرى".</p></section>
+<section class="part"><p>عندما أصبحت FASA Interactive جزءًا من Microsoft، تمكن وايزمان وفريقه من بدء لعبة جديدة، وبدأ العمل على إصدار الكمبيوتر الشخصي من Crimson Skies؛ تم تطوير اللعبة بواسطة زيبر التفاعلية. تستخدم اللعبة آليات الطيران، مع التركيز على الحركة، بدلاً من التصوير الواقعي لفيزياء الطيران. أدت فيزياء اللعبة المريحة بالإضافة إلى تركيزها على العصف الذهني إلى تعليق GameSpot بأن "Crimson Skies يعتمد إلى حد كبير على" واقع الفيلم "حيث إذا كان ممتعًا ويبدو جيدًا، فإنه يعمل".</p></section>
+<section class="part"><p>تم تطوير لعبة Xbox Crimson Skies: High Road to Revenge لاحقًا باعتبارها عنوان الطرف الأول لـ Microsoft Game Studios بواسطة FASA Studio. مثل اللعبة السابقة، تم دمج عناصر طيران الآركيد لتركيز اللعب على الحركة بدلاً من ميكانيكا الطيران. في وقت مبكر من إنتاج اللعبة، قرر المطورون مفهوم "فيلم قابل للتشغيل"، لكنهم وجدوا أن طريقة اللعب ستكون مقيدة بهذا النهج. وبالتالي، تم تأجيل تاريخ إصدار اللعبة لمدة عام تقريبًا لإتاحة الوقت لفريق التطوير لإعادة تجهيز اللعبة. تتضمن نتائج فترة التطوير الإضافية هذه المزيد من ميزات اللعب المفتوحة ودعم Xbox Live.</p></section>
+<section class="part"><p>بعد انتهاء التطوير على High Road to Revenge، انتقل المطورون للعمل على عنوان Crimson Skies آخر لشركة Microsoft؛ ومع ذلك، تم إلغاء التطوير بعد وقت قصير من المشروع. عندما تم إغلاق FASA Studio لاحقًا، احتفظت Microsoft بحقوق لعبة الفيديو الخاصة بـ Crimson Skies، على الرغم من عدم وجود خطط فورية لملكية الفكرية. أحدث شركة وايزمان، سميث آند تينكر، قامت لاحقًا "بترخيص حقوق الترفيه الإلكتروني من Microsoft لشركة Crimson Skies. على الرغم من أن الشركة لم تصدر أي إعلان رسمي عن خططها مع الامتياز، إلا أن وايزمان أكد للجماهير أنه سيكون هناك إدخال جديد في السلسلة.</p></section>
+<section class="part"><h2>قصة درامية</h2></section>
+<section class="part"><p>تدور أحداث سلسلة Crimson Skies في ثلاثينيات القرن العشرين حيث انقسمت الولايات المتحدة إلى عدد من الدول القومية المستقلة. وفقًا لمبدع السلسلة جوردان وايزمان:</p></section>
+<section class="part"><p>كنت بحاجة إلى خلق وضع جغرافي سياسي من شأنه أن يؤدي إلى ظهور قراصنة الجو، لذلك نظرت إلى الوضع السياسي الحقيقي الذي أدى إلى ظهور قراصنة الكاريبي في القرنين السادس عشر والسابع عشر. كنا في حاجة إلى عصر البلقنة حتى يتمكن القراصنة من الفرار بسرعة إلى أراضي دولة أخرى، وكنا في حاجة إلى نقل الأشياء ذات القيمة جواً، وكنا في حاجة إلى بيئة سياسية مضطربة باستمرار حتى لا تستقر الأمور بسرعة. [.] لم يتطلب الأمر سوى ثلاثة تغييرات صغيرة في تاريخ الولايات المتحدة لنحصل على عالم السماء القرمزية الديناميكي.</p></section>
+<section class="part"><p>يشتمل هذا الجدول الزمني البديل على أحداث تاريخية خيالية وفعلية. وفقًا للخلفية الدرامية الرسمية للمسلسل، يبدأ الجدول الزمني المتباين بعد الحرب العالمية الأولى، عندما اكتسبت "الحركة الإقليمية" شعبية في أمريكا في أعقاب جائحة الأنفلونزا الإسبانية، واحتشدت خلف منصة انعزالية. وفي الوقت نفسه، تم تقويض سلطة الرئيس ويلسون عندما فشل الحظر كتعديل دستوري وترك الأمر ليتقرر على مستوى الولاية. وسرعان ما أصبحت الأمة مستقطبة بين الولايات "الرطبة" و"الجافة"، وأصبحت نقاط التفتيش مشهدًا شائعًا على حدود الولايات لوقف تدفق الكحول إلى الولايات "الجافة". ومع تقدم العقد، استولت حكومات الولايات على المزيد من السلطة، وتعديت على المناطق التي كانت في السابق من مسؤولية الحكومة الفيدرالية، وشكلت كتل السلطة الإقليمية.</p></section>
+<section class="part"><p>انقلب التفاؤل الذي سادت فترة العشرينيات الصاخبة في عام 1927 عندما أدى تفشي سلالة قاتلة من الأنفلونزا في أمريكا إلى دفع الدول إلى إغلاق حدودها، مما أدى إلى مزيد من تقسيم الاتحاد. على الرغم من أنه لم يكن مميتًا مثل جائحة عام 1918، إلا أن الوباء كان له تداعيات سياسية هائلة، مما أدى إلى تعزيز وجهات النظر الإقليمية حول "الدولة القوية" وانخفاض إقبال الناخبين في انتخابات عام 1928. بعد وقت قصير من انهيار وول ستريت عام 1929، انفصلت تكساس عن الولايات المتحدة، وأقامت جمهورية تكساس في 1 يناير 1930. وكانت نيويورك الولاية التالية التي انفصلت، وأقنعت بنسلفانيا ونيوجيرسي بالاندماج معها لتشكيل إمباير ستيت. وحذت كاليفورنيا حذوها، وأنشأت "أمة هوليوود"، كما فعلت ولاية يوتا، التي كانت قد دخلت بالفعل في صراع مع الحكومة الفيدرالية بعد إنشاء قانون سميث في عام 1928 الذي جعل المورمونية دين الولاية. ولم تكن واشنطن العاصمة، العاجزة أساسًا، قادرة على منع البلاد من الانهيار. اتخذت الحكومة الفيدرالية موقفها الأخير ضد "الثورة الشعبية" في ولايات سلة الخبز. عندما هُزم الجيش الأمريكي على يد قوات التجمع الشعبي (الغرب الأوسط سابقًا) في عام 1931، حُسم مصير الولايات المتحدة، وانقسمت بقية البلاد إلى دول مستقلة بحلول نهاية عام 1932، وكانت آخر بقايا قانونية للولايات المتحدة هي دولة كولومبيا المحايدة في ما كان يمكن الاستيلاء عليه في أي منطقة حول واشنطن.</p></section>
+<section class="part"><p>على الرغم من أنها لم تتأثر بشكل مباشر بانفصال تكساس، إلا أن كندا وجدت نفسها متأثرة بانهيار الولايات المتحدة، حيث انفصلت كيبيك في عام 1930 وانحازت بقية المقاطعات إلى جيرانها الجنوبيين الناشئين: انضمت نيو برونزويك وأجزاء من كيبيك إلى المقاطعات البحرية في ماين ونيو هامبشاير وفيرمونت؛ انضمت نيوفاوندلاند إلى كيبيك. انضمت مانيتوبا إلى التجمع الشعبي كما فعلت أجزاء من ساسكاتشوان، مع مطالبة أمة لاكوتا بالباقي؛ اندمجت كولومبيا البريطانية مع أوريغون وواشنطن في شمال غرب المحيط الهادئ؛ وطالبت ألاسكا بأراضي يوكون. أنشأ قلب الحكومة الكندية السابقة محمية أونتاريو. في حين تمتد سلطة أوتاوا من الناحية الفنية إلى ألبرتا والأقاليم الشمالية الغربية، فإن هذه المناطق هي في الغالب أرض محظورة، في حين تضم نوفا سكوتيا وجزيرة الأمير إدوارد هيئة ذاتية الحكم، يشار إليها عادة باسم جمعية نورثمبرلاند.</p></section>
+<section class="part"><p>في عام 1931، تُركت الحكومة الإقليمية في هاواي بلا دفاع في أعقاب تفكك الدولة وتمت الإطاحة بها لصالح إعادة تأسيس الملكية في هاواي مع جونا كوهيو كملك لها. وبالمثل، تم التنازل عن الممتلكات الإقليمية الأمريكية في الخارج في أعقاب الانهيار الرسمي للدولة وتشكيل جمهورية كولومبيا الفيدرالية في الأول من مارس عام 1932.</p></section>
+<section class="part"><p>ولم تعد الدول القومية التي تشكلت موحدة، حيث أدى انعدام الثقة بينها إلى توتر العلاقات الدبلوماسية إلى درجة اندلاع عدة حروب صغيرة النطاق.</p></section>
+<section class="part"><p>بعد تفكك الولايات المتحدة، أصبحت أنظمة السكك الحديدية والطرق السريعة بين الولايات في حالة سيئة أو تعرضت للتخريب أثناء عبورها الحدود المعادية. ونتيجة لذلك، تم استبدال المركبات الأرضية مثل القاطرة والسيارات بطائرات مثل الطائرة ومنطاد زيبلين باعتبارها وسيلة النقل الرائدة في أمريكا الشمالية. وسرعان ما اتبعت أوروبا هذا الانبهار بالطيران لتخطو خطواتها الخاصة في السوق الجديدة التي يهيمن عليها الطيران. وتشكلت عصابات من قراصنة الجو بدورهم لنهب التجارة المحمولة جوا. على الرغم من تشكيل الميليشيات الجوية لمواجهة التهديد، إلا أن المنافسات بين دول أمريكا الشمالية قللت من قدرتها على معالجة هذه المشكلة بشكل فعال، بل وشجعت الدول على رعاية القراصنة كقراصنة لتوجيه عملياتهم غير القانونية ضد الدول المتعارضة. في أوروبا، تم اعتماد القراصنة ومجموعات المرتزقة الأخرى على نطاق واسع من قبل الدول التي ترغب في تجنب حرب عالمية أخرى، خاصة في حالة الحرب الأهلية الإسبانية.</p></section>
+<section class="part"><p>بحلول نهاية عام 1937، كانت أمريكا الشمالية "مرتعًا للصراع"، حيث كانت عصابات القراصنة والميليشيات الجوية تتقاتل من أجل السيطرة على السماء. ولم تكن أوروبا أفضل حالا، حيث كانت ألمانيا تتنافس على السلطة في حين نظرت فرنسا وبريطانيا إلى الاتجاه الآخر. واصلت الولايات الروسية خوض حربها الأهلية، والتي هددت بالامتداد إلى دول أوروبا الشرقية وألاسكا. وكانت آسيا أيضاً على حافة الهاوية، مع غزو اليابان الأخير للصين واستمرار الحرب الأهلية الدموية في أستراليا.</p></section>
+<section class="part"><h2>الطائرات والتكنولوجيا</h2></section>
+<section class="part"><p>طائرات Crimson Skies هي تصميمات خيالية تم إنشاؤها لتناسب عالم Crimson Skies. على الرغم من أن بعض الطائرات تم تصميمها على غرار الطائرات التجريبية الفعلية في حقبة الثلاثينيات وغيرها من "التصميمات الغريبة والعجيبة" من السنوات الأولى للطيران، إلا أنها لا تزال تختلف كثيرًا عن تصميم الطيران التقليدي. صرح جوردان وايزمان أن الطائرات في Crimson Skies مصممة لتكون "قضبان الهواء الساخنة". بالنسبة الى IGN، "الطائرات في CS مصممة للأسلوب ولا تعمل مع مواضع أجنحتها الزائدة والمراوح الخلفية". على سبيل المثال، تتميز طائرة Devastator بمروحة دافعة وتصميم ذو سطحين.</p></section>
+<section class="part"><p>نظرًا لتاريخ عالم السماء القرمزية، خاصة وأن الدول القومية في أمريكا الشمالية في حالة حرب مستمرة مع بعضها البعض وأن السفر الجوي هو وسيلة النقل الأساسية، فإن التقدم في كل من تكنولوجيا الطائرات والأسلحة كان سيتقدم بوتيرة أسرع مما حدث بالفعل في نفس الفترة الزمنية. تظهر مناطيد زيبلين مع منصات إطلاق حظائر الطائرات التي يمكنها استيعاب المقاتلين المرافقين بشكل بارز في Crimson Skies؛ في الواقع، لم يشارك في الخدمة سوى عدد قليل من حاملات الطائرات المحمولة جواً المتمركزة في زيبلين. تم تجهيز زيبلين في Crimson Skies أيضًا بمدافع عريضة ومدرعة بشكل كبير. تتوفر أيضًا الصواريخ التي يتم التحكم فيها عن بعد في عالم Crimson Skies، والتي يمكن التحكم فيها عن بعد بعد الإطلاق.</p></section>
+<section class="part"><p>التقنيات الأخرى حصرية لعالم Crimson Skies. تتمتع الصواريخ المغناطيسية بالقدرة على تتبع الطائرات أو مواقع الأسلحة على مسافة قصيرة. الطوربيدات الجوية تشبه الطوربيدات البحرية، ولكنها مصممة خصيصًا لضرب المناطيد. تم تصميم صواريخ الصافرة/الباحثة للعمل جنبًا إلى جنب. يلتصق الصاروخ "الصافرة" بالهدف ويصدر إشارة توجيه؛ يتبع الصاروخ "الباحث" إشارة التوجيه ويدمر الهدف. يقوم صاروخ Choker بتعطيل محرك الهدف من خلال انفجار كرة نارية تحرق كل الأكسجين المحيط به. مدفع تسلا هو سلاح على شكل ملف تسلا يطلق صاعقة من الكهرباء على الهدف، مما يؤدي إلى تعطيله. ظهرت أيضًا في Crimson Skies توربينات الرياح، وهي آلية للتحكم في الطقس مصممة لتوليد العواصف.</p></section>
+<section class="part"><h2>لعبة لوحة فاسا</h2></section>
+<section class="part"><p>تم إصدار لعبة اللوحة Crimson Skies بواسطة FASA في عام 1998. جاءت اللعبة الأساسية مزودة بمخزون من البطاقات، بما في ذلك الطائرات التي يمكنك تجميعها بنفسك، ولكن تم تقديم طائرات معدنية مصغرة لاحقًا بشكل منفصل. بينما كان التركيز على الخيال أكثر من الواقع، فإن العديد من الطائرات في Crimson Skies تم تصميمها على غرار الطائرات التجريبية الحقيقية في ذلك العصر.</p></section>
+<section class="part"><p>اكتسب عالم Crimson Skies المعقد العديد من المعجبين المخلصين، حيث تم منح العشرات من الأسلحة المختلفة والطائرات والأمم والقوات الجوية وعصابات القراصنة والشخصيات ماضيًا مفصلاً، وتم نشر العديد من الحملات التكميلية.</p></section>
+<section class="part"><h2>لعبة مايكروسوفت للكمبيوتر</h2></section>
+<section class="part"><p>تم تطوير لعبة الكمبيوتر Crimson Skies بواسطة شركة Zipper Interactive وتم إصدارها في عام 2000. تدور قصة اللعبة حول دراما إذاعية تؤرخ مغامرات Nathan Zachary وعصابة القراصنة Fortune Hunters أثناء صعودهم إلى الشهرة والثروة. تركز طريقة اللعب على التحكم في إحدى طائرات اللعبة القابلة للعب، والتي يمكن للاعب تخصيصها بأجزاء مختلفة لتغيير الأداء. تم تصميم آليات الطيران في اللعبة لتكون بمثابة حل وسط بين الطيران الواقعي ورحلات الأركيد.</p></section>
+<section class="part"><p>كانت إحدى ميزات اللعب الفريدة في Crimson Skies هي تضمين "مناطق الخطر" - وهي مناطق صعبة يمكن للاعب الطيران من خلالها للحصول على تأثيرات مختلفة. أدى تركيز اللعبة على العصف الذهني وفيزياء الطيران المريحة إلى قيام GameSpot بالتعليق بأن "Crimson Skies يعتمد إلى حد كبير على" واقع الفيلم "حيث إذا كان ممتعًا ويبدو جيدًا، فإنه يعمل". ومع ذلك، كان الإصدار الأصلي للعبة يعاني من العديد من المشكلات الفنية، أبرزها عدم موثوقية ملفات اللعبة المحفوظة للاعب. على الرغم من إصدار تصحيح لمعالجة هذه المشكلة، إلا أن اللعبة لا تزال تحتفظ بالعديد من المشكلات الفنية مثل أوقات التحميل الطويلة وشاشات القائمة البطيئة.</p></section>
+<section class="part"><h2>السماء القرمزية: الطريق السريع للانتقام</h2></section>
+<section class="part"><p>Crimson Skies: High Road to Revenge هي لعبة Xbox تم تطويرها بواسطة FASA Studio وتم إصدارها في عام 2003. تركز اللعبة على Nathan Zachary وFortune Hunters، في حملتهم الصليبية للانتقام لمقتل صديقهم المقرب، Dr. Fassenbiender، على يد منظمة Die Spinne. قرر المطورون في وقت مبكر من دورة إنتاج اللعبة أن اللعبة لن تكون مجرد منفذ لعنوان الكمبيوتر الشخصي، وبحلول نهاية دورة التطوير، تم حذف العديد من عناصر القصة التي ربطت اللعبة بلعبة الكمبيوتر الشخصي.</p></section>
+<section class="part"><p>على الرغم من أن اللعبة تشبه لعبة الكمبيوتر الشخصي من حيث أن طريقة اللعب تركز على التحكم في الطائرة، إلا أن الميزة الجديدة هي قدرة اللاعب على تبديل الطائرات أو إدارة مواقع الأسلحة الثابتة أثناء المهمة. يتميز هيكل مهمة اللعبة أيضًا بعدد من العناصر المفتوحة الأخرى التي أدت إلى مقارنات مع طريقة اللعب في وضع الحماية لألعاب Grand Theft Auto. تتميز اللعبة أيضًا بعدد من أوضاع اللعب عبر الإنترنت عبر Xbox Live.</p></section>
+<section class="part"><h2>لعبة المنمنمات القابلة للتحصيل من WizKids</h2></section>
+<section class="part"><p>في عام 2003، أصدرت Wizkids لعبة المنمنمات القابلة للتحصيل Crimson Skies. تستخدم اللعبة شخصيات قابلة للتحصيل تضم طائرات وطيارين من عالم Crimson Skies. تستخدم هذه المنمنمات نظام Clix الخاص بـ WizKids، والذي من خلاله يمكن تغيير إحصائيات وقدرات الشخصية أو الطائرة أثناء اللعب عن طريق قرص قابل للتعديل موجود في قاعدة الشكل.</p></section>
+<section class="part"><p>تتكون لعبة Crimson Skies المصغرة من لعبتين منفصلتين، لكل منهما مجموعة القواعد الخاصة بها. طريقة اللعب في Crimson Skies: Aces تدور حول الطيارين الذين يقاتلون بعضهم البعض على الأرض، بينما تركز طريقة اللعب في Crimson Skies: Air Action على القتال بين أسراب الطائرات. تم بيع الأشكال في "حزم سرب" و"حزم آيس"، والتي تم تنسيقها في عبوات نفطة بدلاً من تنسيق التغليف العشوائي المستخدم في ألعاب Wizkids الأخرى.</p></section>
+<section class="part"><h2>كتب</h2></section>
+<section class="part"><p>بالإضافة إلى ألعاب الطاولة وألعاب الفيديو، تتميز سلسلة Crimson Skies أيضًا بعدد من الكتب والقصص القصيرة.</p></section>
+<section class="part"><p>تم نشر Spicy Air Tales بواسطة FASA في عام 1999. وتضمنت السلسلة المكونة من مجلدين قصصًا قصيرة ظهرت في الأصل على موقع Crimson Skies الإلكتروني ومواد تكميلية لاستخدام الشخصيات والطائرات من القصص مع لعبة اللوحة.</p></section>
+<section class="part"><p>أجنحة الحظ: ذهب القراصنة، بقلم ستيفن كينسون، تم نشره بواسطة FASA في نوفمبر 2000. وقد قدم الكتاب ناثان زاكاري وفرقته الشهيرة من قراصنة الهواء، صائدي الثروات. إنه يتبع مآثر زاكاري الجوية وهروبه الجريء خلال أيامه الأولى كطيار حربي، ويروي مواجهة حاسمة مع خصمه.</p></section>
+<section class="part"><p>أجنحة العدالة: طيارة مارقة، بقلم لورين إل كولمان، تم نشره بواسطة FASA في ديسمبر 2000. وهو يتبع تحول تريفور جيرارد من عميل أمني ملتزم بالقانون إلى قرصان بقلب من ذهب.</p></section>
+<section class="part"><p>تم نشر Crimson Skies بواسطة Del Rey في أكتوبر 2002 للترويج للإصدار المستقبلي للعبة Xbox. يضم ثلاث روايات، اثنتان منها منشورتان في الأصل على موقع Crimson Skies الإلكتروني، وواحدة لم تُنشر من قبل. يسبق كل قصة درس تاريخي موجز عن عالم Crimson Skies والذي يكون بمثابة مقدمة للقصة التالية.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="edward-kenway">Edward Kenway</a></div></div></div>
+
+<div class="rate" data-k="crimson-skies" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Crimson_Skies" target="_blank" rel="noopener">Wikipedia &mdash; Crimson Skies</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Crimson_Skies" target="_blank" rel="noopener">ويكيبيديا &mdash; Crimson Skies</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

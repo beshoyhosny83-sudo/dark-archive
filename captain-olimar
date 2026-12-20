@@ -1,0 +1,265 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Captain Olimar" data-title-ar="Captain Olimar"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Captain Olimar &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/captain-olimar"><meta property="og:url" content="https://strange-history.pages.dev/captain-olimar"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Captain Olimar"><meta property="og:description" content="Dolphin, collides with a meteor and crash-lands onto the surface of an unknown planet.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Survival" data-ar="البقاء">Survival</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Survival" data-ar="البقاء">Survival</div><h1 data-en="Captain Olimar" data-ar="Captain Olimar">Captain Olimar</h1>
+<p class="hook" data-en="Captain Olimar (キャプテン・オリマー, Kyaputen Orimā) is the main character of Nintendo&#x27;s Pikmin video game series created by Shigeru Miyamoto." data-ar="">Captain Olimar (キャプテン・オリマー, Kyaputen Orimā) is the main character of Nintendo&#x27;s Pikmin video game series created by Shigeru Miyamoto.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 3/5</span><span>6 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,476 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Captain Olimar (キャプテン・オリマー, Kyaputen Orimā) is the main character of Nintendo&#x27;s Pikmin video game series created by Shigeru Miyamoto. He is the main playable character in Pikmin (2001), Pikmin 2 (2004), and Hey! Pikmin (2017), and is a major character in Pikmin 3 (2013) and Pikmin 4 (2023).</p></section>
+<section class="part"><p>In many of these games, Olimar explores the surface of a distant planet resembling Earth with the goals of either repairing his damaged spaceship or locating treasures by means of leading and commanding the native Pikmin creatures. Olimar is married to an unnamed wife, and has an unnamed son and daughter.</p></section>
+<section class="part"><p>Olimar also appears in other Nintendo games, notably as a playable character in the Super Smash Bros. series since Brawl.</p></section>
+<section class="part"><h2>Pikmin series</h2></section>
+<section class="part"><p>Captain Olimar was introduced in the first installment of the series, Pikmin, where he is a pilot who works for Hocotate Freight. While on vacation, his cargo transport spacecraft, the S.S. Dolphin, collides with a meteor and crash-lands onto the surface of an unknown planet. In order to escape and go home, he directs the native species of anthropomorphic plants, the titular Pikmin, to help him find the 30 parts of his ship in the 30 days his life support system has left to function. His fate depends on the player&#x27;s actions. If the required 25 ship parts are collected, the S.S. Dolphin is able to successfully take off, and he returns to Hocotate. If they are not, the S.S. Dolphin crashes while attempting to take-off, and he dies upon impact, causing the Pikmin to bring his corpse to their home, the Onion, which revives him and transforms him into a Pikmin-like creature; marking the game&#x27;s non-canon &quot;bad ending&quot;.</p></section>
+<section class="part"><p>In Pikmin 2, he returns to his home planet to learn that Hocotate Freight is in severe debt. His own ship then gets sold off, to his dismay. After discovering that something he brought back from the unknown planet is extremely valuable, his boss sends him and a co-worker, Louie, back to the planet to find more. After repaying the debt and returning to Hocotate, Olimar notices that Louie is not in the ship, and thus returns to the planet alongside his boss, to rescue him. They find Louie seemingly unconscious on top of a dangerous creature Olimar later names the &quot;Titan Dweevil&quot;, which they defeat, and then rescue Louie; Olimar later suspects that Louie was controlling the Dweevil.</p></section>
+<section class="part"><p>Olimar is not the main character in Pikmin 3, but he appears in the game through his journal entries that instruct the player how to use the Pikmin as well as the game mechanics, and in the multiplayer mode &quot;Bingo Battle&quot;. Player characters Alph, Brittany, and Charlie, who crash-landed on the planet shortly after Olimar, seek to locate him in order to retrieve a crucial piece of their ship, which he took mistaking it for treasure. The final level has the player characters attempt to rescue Olimar from the game&#x27;s final boss, the Plasm Wraith. In the game&#x27;s Nintendo Switch port, Pikmin 3 Deluxe, Olimar appears as a playable character alongside Louie in an additional story campaign.</p></section>
+<section class="part"><p>Olimar reappears as the only playable character in the spin-off game Hey! Pikmin, where he crash-lands on an unknown planet in his new ship, the S.S. Dolphin II. He learns that in order to bring his ship back in working order, he must collect 30,000 of a substance known as sparklium. He soon encounters the Pikmin, which he figures out can be used to collect sparklium, through making them obtain sparklium-dense treasures and seeds.</p></section>
+<section class="part"><p>Olimar once again is not the main character in Pikmin 4. In the game, Olimar has once again crashed onto a mysterious planet, and a group of characters comprising the Rescue Corps are sent to find him. He is found throughout the game in a &quot;leafified&quot; state, where he transforms castaways into a similar state, is obsessed with &quot;dandori&quot;, and often challenges the player character and Oatchi to &quot;Dandori Battles&quot;, where he uses a &quot;space-dog&quot; of his own, Moss. After his fourth defeat, he collapses, and is cured by the Rescue Corps by using &quot;glow sap&quot;. He then resides at the home base for the rest of the game. An optional side campaign, &quot;Olimar&#x27;s Shipwreck Tale&quot;, explains that Olimar&#x27;s &quot;leafified&quot; state was caused by him crashing onto the planet for a second time, as when he attempted to take off after repairing his ship, Moss snuck inside it. She was unable to breathe outside of the planet&#x27;s atmosphere, so Olimar attempted to re-land on the planet, but he fatally crashed, leading to an event similar to Pikmin&#x27;s bad ending, where the Pikmin revive him by bringing him to the Onion, causing him to become a &quot;leafling&quot;.</p></section>
+<section class="part"><h2>Other appearances</h2></section>
+<section class="part"><p>Olimar has been featured in four Super Smash Bros. games; he appears in Melee as a trophy, and in Brawl as a playable character, commanding his Pikmin to fight. He reappears as a playable character in both Super Smash Bros. for Nintendo 3DS and Wii U and Super Smash Bros. Ultimate. An Olimar amiibo, compatible with the games, was released on September 11, 2014. Although not a playable character, five Miis can reenact Olimar and four Pikmin (blue, red, yellow, and white, in that order of players) in Pikmin Adventure, a minigame in Nintendo Land.</p></section>
+<section class="part"><h2>Concept and creation</h2></section>
+<section class="part"><p>Olimar is an extremely small humanoid alien &quot;Hocotatian&quot; with a large nose, wearing a spacesuit and a circular space helmet with an antenna. Standing 19 mm (0.75 in) tall, Olimar was named after Mario; in Japanese, the name &quot;Olimar&quot; (オリマー, Orimā) is an anagram of &quot;Mario&quot; (マリオ) Captain Olimar was a late addition in Pikmin; Miyamoto said that since during the initial development of the game, the Pikmin would be utilized as weapons to be shot by the player themselves, &quot;it wouldn&#x27;t be interesting enough&quot; to have a player character. Although Olimar was a late addition to Pikmin, his role as the leader of the Pikmin was included since the original conception of the game. Miyamoto stated that he &quot;started thinking about a game about lots of small people carrying things in a line, following a leader, with everyone going in the same direction&quot;, in an interview with The Telegraph.</p></section>
+<section class="part"><p>In an interview with 4Gamer, Miyamoto revealed that he aimed to make Olimar simple to control, like a cursor. He also revealed that while the decision to include more than two main characters in Pikmin 3 was partially his, the decision for them to be new characters, instead of old ones such as Olimar, was an &quot;on the spot&quot; choice by the team, without his input. Despite this, he assumed that Olimar would appear around halfway through the game.</p></section>
+<section class="part"><h2>Critical reception</h2></section>
+<section class="part"><p>Writing for The Observer, Tom Chatfield listed Olimar as one of his top ten video game characters, due to him uniquely being a standard &quot;salaried employee. [who is] married with a wife and children&quot;. Writing for Nintendo World Report, Steven Rodriguez praised his characterization in Pikmin, enjoying the way his journal entries &quot;[cause] his sense of isolation, discovery, and beauty to become ours – all without long cinemas or dialog.&quot; Robin Wilde, writing for Nintendojo, compared Olimar to Charles Marlow from the 1899 novella Heart of Darkness, as they both use others to &quot;do their bidding&quot;. Wilde notes, however, that unlike Marlow, who treats his workers cruelly, Olimar is much more compassionate, is saddened if Pikmin perish, and is the one who &quot;brings [them] life and purpose&quot;. He also argues that once Olimar helps &quot;create a society capable of sustaining [them,]&quot; they no longer need him. Kotaku writer Peter Tieryas offered a darker interpretation, describing Olimar as a &quot;villainous alien intruder&quot; in Pikmin, since his crash-landing disrupts the planet&#x27;s natural order, he kills and harvests the corpses of species such as Bulborbs—which he describes as &quot;minding their own business&quot;—and he &quot;greedily&quot; decides to kill the &quot;innocent&quot; Emperor Bulblax to retrieve his safe. Tieryas notes that while he does show doubts about his actions, he also tries to justify them.</p></section>
+<section class="part"><p>Fellow Kotaku writer Ian Walker argued that Olimar was one of the most powerful characters in the Super Smash Bros. series, noting community reactions, and comparing him to Brawl&#x27;s Meta Knight. Walker later discussed a nerf to Olimar in Ultimate, criticizing the changes to his shield, stating &quot;Olimar&#x27;s shield issues. fly directly in the face of basic game mechanics.&quot; Eurogamer writer Tom Bramwell praised his Brawl appearance, calling his fighting style &quot;particularly eye-catching&quot;, since he &quot;[uses] an army of Pikmin&quot;. His Final Smash was also his favorite in the game. IGN ranked him as the 17th best Super Smash Bros. character, describing him as being a character not suited for beginners, but also one that &quot;[rewards] those who learn the abilities of each [Pikmin type].&quot; They also considered him to be a &quot;wonderful example of how even the most unlikely of characters can make for a great Smash fighter.&quot;</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>الكابتن أوليمار (キ ャ プ テ ン ・ オ リ マ ، كيابوتن أوريما) هي الشخصية الرئيسية في سلسلة ألعاب الفيديو بيكمين من نينتندو التي أنشأها شيجيرو مياموتو. إنه الشخصية الرئيسية التي يمكن اللعب بها في بيكمين (2001)، بيكمين 2 (2004) و مهلا! بيكمين (2017)، وهو شخصية رئيسية في بيكمين 3 (2013) وبيكمين 4 (2023).</p></section>
+<section class="part"><p>في العديد من هذه الألعاب، يستكشف أوليمار سطح كوكب بعيد يشبه الأرض بهدف إصلاح سفينته الفضائية المتضررة أو تحديد موقع الكنوز عن طريق قيادة وقيادة مخلوقات بيكمين الأصلية. أوليمار متزوج من زوجة لم يُذكر اسمها، وله ابن وابنة لم يُذكر اسمهما.</p></section>
+<section class="part"><p>يظهر Olimar أيضًا في ألعاب Nintendo الأخرى، ولا سيما كشخصية قابلة للعب في سلسلة Super Smash Bros. منذ Brawl.</p></section>
+<section class="part"><h2>سلسلة بيكمين</h2></section>
+<section class="part"><p>تم تقديم الكابتن أوليمار في الجزء الأول من المسلسل، بيكمين، حيث كان طيارًا يعمل لدى شركة Hocotate Freight. أثناء إجازته، اصطدمت مركبته الفضائية لنقل البضائع، إس إس دولفين، بنيزك وهبطت على سطح كوكب مجهول. من أجل الهروب والعودة إلى المنزل، يقوم بتوجيه الأنواع المحلية من النباتات المجسمة، Pikmin الفخري، لمساعدته في العثور على الأجزاء الثلاثين من سفينته في الثلاثين يومًا المتبقية لنظام دعم حياته ليعمل. مصيره يعتمد على تصرفات اللاعب. إذا تم جمع أجزاء السفينة الـ 25 المطلوبة، فإن سفينة S. S. Dolphin قادرة على الإقلاع بنجاح، ويعود إلى Hocotate. إذا لم يكونوا كذلك، فإن سفينة S. S. Dolphin تتحطم أثناء محاولتها الإقلاع، ويموت عند الاصطدام، مما يجعل Pikmin يحضر جثته إلى منزلهم، البصل، الذي ينعشه ويحوله إلى مخلوق يشبه Pikmin؛ بمناسبة "النهاية السيئة" غير القانونية للعبة.</p></section>
+<section class="part"><p>في بيكمين 2، يعود إلى كوكب موطنه ليعلم أن شركة Hocotate Freight تعاني من ديون شديدة. ثم تم بيع سفينته الخاصة، مما أثار استياءه. بعد اكتشاف أن شيئًا أحضره من الكوكب المجهول له قيمة كبيرة، أرسله رئيسه وزميله لوي إلى الكوكب للعثور على المزيد. بعد سداد الدين والعودة إلى هوكوتات، لاحظ أوليمار أن لوي ليس موجودًا في السفينة، وبالتالي عاد إلى الكوكب جنبًا إلى جنب مع رئيسه لإنقاذه. وجدوا لوي فاقدًا للوعي على ما يبدو فوق مخلوق خطير أطلق عليه أوليمار لاحقًا اسم "Titan Dweevil" ، والذي هزموه ثم أنقذوا Louie ؛ اشتبه أوليمار لاحقًا في أن Louie كان يتحكم في Dweevil.</p></section>
+<section class="part"><p>Olimar ليس الشخصية الرئيسية في Pikmin 3، لكنه يظهر في اللعبة من خلال إدخالات يومياته التي ترشد اللاعب إلى كيفية استخدام Pikmin بالإضافة إلى آليات اللعبة، وفي وضع اللعب المتعدد "Bingo Battle". تسعى شخصيات اللاعب ألف وبريتاني وتشارلي، الذين هبطوا على الكوكب بعد وقت قصير من أوليمار، إلى تحديد موقعه من أجل استعادة قطعة مهمة من سفينتهم، والتي ظن أنها كنز. المستوى الأخير يحاول فيه شخصيات اللاعب إنقاذ أوليمار من زعيم اللعبة الأخير، Plasm Wraith. في منفذ Nintendo Switch الخاص باللعبة، Pikmin 3 Deluxe، يظهر Olimar كشخصية قابلة للعب إلى جانب Louie في حملة قصة إضافية.</p></section>
+<section class="part"><p>يظهر Olimar مرة أخرى باعتباره الشخصية الوحيدة التي يمكن اللعب بها في اللعبة العرضية Hey! بيكمين، حيث هبط على كوكب مجهول في سفينته الجديدة، إس إس دولفين الثاني. يتعلم أنه من أجل إعادة سفينته إلى العمل مرة أخرى، يجب عليه جمع 30 ألفًا من مادة تعرف باسم السباركليوم. سرعان ما واجه Pikmin، الذي اكتشف أنه يمكن استخدامه لجمع السباركليوم، من خلال جعلهم يحصلون على كنوز وبذور كثيفة السباركليوم.</p></section>
+<section class="part"><p>مرة أخرى، لم يعد Olimar هو الشخصية الرئيسية في Pikmin 4. في اللعبة، اصطدم Olimar مرة أخرى بكوكب غامض، وتم إرسال مجموعة من الشخصيات المكونة لـ Rescue Corps للعثور عليه. تم العثور عليه طوال اللعبة في حالة "مورقة"، حيث يحول المنبوذين إلى حالة مماثلة، وهو مهووس بـ "dandori"، وغالبًا ما يتحدى شخصية اللاعب وOatchi في "Dandori Battles"، حيث يستخدم "كلب الفضاء" الخاص به، Moss. بعد هزيمته الرابعة، انهار وتم علاجه من قبل فيلق الإنقاذ باستخدام "Glow Sap". ثم يقيم في قاعدة المنزل لبقية اللعبة. توضح حملة جانبية اختيارية، بعنوان "حكاية حطام سفينة أوليمار"، أن حالة أوليمار "المورقة" كانت بسبب اصطدامه بالكوكب للمرة الثانية، فعندما حاول الإقلاع بعد إصلاح سفينته، ​​تسلل موس إلى داخلها. لم تكن قادرة على التنفس خارج الغلاف الجوي للكوكب، لذلك حاول أوليمار الهبوط على الكوكب مرة أخرى، لكنه تحطم بشكل مميت، مما أدى إلى حدث مشابه لنهاية بيكمين السيئة، حيث أحياه بيكمين بإحضاره إلى البصل، مما جعله يصبح "ورقة".</p></section>
+<section class="part"><h2>مظاهر أخرى</h2></section>
+<section class="part"><p>لقد ظهر Olimar في أربع ألعاب Super Smash Bros. يظهر في Melee ككأس، وفي Brawl كشخصية قابلة للعب، ويأمر Pikmin بالقتال. يظهر مرة أخرى كشخصية قابلة للعب في كل من Super Smash Bros. لـ Nintendo 3DS و Wii U و Super Smash Bros. Ultimate. تم إصدار Olimar amiibo، المتوافق مع الألعاب، في 11 سبتمبر 2014. على الرغم من أنها ليست شخصية قابلة للعب، يمكن لخمسة Miis إعادة تمثيل Olimar وأربعة Pikmin (الأزرق والأحمر والأصفر والأبيض، بهذا ترتيب اللاعبين) في Pikmin Adventure، لعبة صغيرة في Nintendo Land.</p></section>
+<section class="part"><h2>المفهوم والإبداع</h2></section>
+<section class="part"><p>أوليمار هو كائن فضائي صغير للغاية يشبه الإنسان "هوكوتاتيان" وله أنف كبير ويرتدي بدلة فضائية وخوذة فضائية دائرية بهوائي. يبلغ ارتفاع أوليمار 19 ملم (0.75 بوصة)، وقد سمي على اسم ماريو؛ في اليابانية، اسم "Olimar" (オリマー، Orimā) هو الجناس الناقص لكلمة "Mario" (マリオ) كان الكابتن Olimar إضافة متأخرة في Pikmin؛ قال مياموتو إنه أثناء التطوير الأولي للعبة، سيتم استخدام بيكمين كأسلحة يطلقها اللاعب نفسه، "لن يكون من المثير للاهتمام بما فيه الكفاية" أن يكون لديك شخصية لاعب. على الرغم من أن Olimar كان إضافة متأخرة إلى Pikmin، إلا أن دوره كقائد لـ Pikmin تم تضمينه منذ المفهوم الأصلي للعبة. صرح مياموتو أنه "بدأ بالتفكير في لعبة تدور حول الكثير من الأشخاص الصغار الذين يحملون الأشياء في طابور، ويتبعون القائد، ويسير الجميع في نفس الاتجاه"، في مقابلة مع التلغراف.</p></section>
+<section class="part"><p>في مقابلة مع 4Gamer، كشف مياموتو أنه يهدف إلى جعل التحكم في Olimar سهلاً، مثل المؤشر. وكشف أيضًا أنه في حين أن قرار تضمين أكثر من شخصيتين رئيسيتين في Pikmin 3 كان قراره جزئيًا، إلا أن القرار بأن تكون شخصيات جديدة، بدلاً من الشخصيات القديمة مثل Olimar، كان اختيارًا "على الفور" من قبل الفريق، دون مدخلاته. على الرغم من ذلك، فقد افترض أن أوليمار سيظهر في منتصف اللعبة تقريبًا.</p></section>
+<section class="part"><h2>استقبال نقدي</h2></section>
+<section class="part"><p>الكتابة ل المراقب، أدرج توم تشاتفيلد Olimar كواحد من أفضل عشر شخصيات في ألعاب الفيديو، نظرًا لكونه "موظفًا يتقاضى راتبًا. [وهو] متزوج وله زوجة وأطفال". الكتابة لـ Nintendo World Report، أشاد ستيفن رودريغيز بتوصيفه في Pikmin، مستمتعًا بالطريقة التي تدون بها يومياته "[تسبب] في أن يصبح إحساسه بالعزلة والاكتشاف والجمال إحساسنا - كل ذلك بدون دور سينما أو حوارات طويلة." روبن وايلد، يكتب ل نينتندوجو، قارن Olimar بـ تشارلز مارلو من رواية 1899 قلب الظلام، حيث يستخدم كلاهما الآخرين "لتنفيذ أوامرهم". ومع ذلك، يشير وايلد إلى أنه على عكس مارلو، الذي يعامل عماله بقسوة، فإن أوليمار أكثر تعاطفًا، ويحزن إذا هلك بيكمين، وهو الشخص الذي "يجلب لهم الحياة والهدف". ويجادل أيضًا بأنه بمجرد أن يساعد أوليمار في "إنشاء مجتمع قادر على دعمهم،" فإنهم لم يعودوا بحاجة إليه. قدم كاتب كوتاكو بيتر تيرياس تفسيرًا أكثر قتامة، واصفًا أوليمار بأنه "دخيل فضائي شرير" في بيكمين، نظرًا لأن هبوطه المفاجئ يعطل النظام الطبيعي للكوكب، فهو يقتل ويحصد جثث الأنواع مثل بولبوربس - التي يصفها بأنها "تهتم بشؤونها الخاصة" - ويقرر "بجشع" قتل الإمبراطور بولبلاكس "البريء" لاستعادة خزنته. ويشير تيرياس إلى أنه بينما يُظهر شكوكًا حول أفعاله، فإنه يحاول أيضًا تبريرها.</p></section>
+<section class="part"><p>جادل زميل Kotaku الكاتب إيان ووكر بأن Olimar كان أحد أقوى الشخصيات في سلسلة Super Smash Bros.، مشيرًا إلى ردود أفعال المجتمع، ومقارنته بـ Brawl's Meta Knight. ناقش ووكر لاحقًا إنقاص قوة Olimar في Ultimate، منتقدًا التغييرات التي تم إجراؤها على درعه، قائلاً "مشكلات درع Olimar. تطير مباشرة في مواجهة آليات اللعبة الأساسية." Eurogamer أشاد الكاتب توم برامويل بمظهره في Brawl، واصفًا أسلوبه القتالي بأنه "ملفت للنظر بشكل خاص"، لأنه "[يستخدم] جيشًا من Pikmin". كان لعبة Final Smash هي المفضلة لديه أيضًا في اللعبة. IGN صنفه في المرتبة 17 كأفضل شخصية في Super Smash Bros.، واصفًا إياه بأنه شخصية غير مناسبة للمبتدئين، ولكنها أيضًا شخصية "[تكافئ] أولئك الذين يتعلمون قدرات كل [نوع Pikmin]." لقد اعتبروه أيضًا "مثالًا رائعًا لكيفية صنع حتى الشخصيات غير المتوقعة لمقاتل سماش عظيم."</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="cube-life-island-survival">Cube Life: Island Survival</a></div></div></div>
+
+<div class="rate" data-k="captain-olimar" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Captain_Olimar" target="_blank" rel="noopener">Wikipedia &mdash; Captain Olimar</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Captain_Olimar" target="_blank" rel="noopener">ويكيبيديا &mdash; Captain Olimar</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

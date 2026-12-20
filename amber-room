@@ -1,0 +1,315 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Amber Room" data-title-ar="Amber Room"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amber Room &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/amber-room"><meta property="og:url" content="https://strange-history.pages.dev/amber-room"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Amber Room"><meta property="og:description" content="Constructed in the 18th century in Prussia, the room was dismantled and eventually disappeared during World War II.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/5/54/Catherine_Palace_interior_-_Amber_Room_%281%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Buried treasure" data-ar="الكنوز المدفونة">Buried treasure</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/5/54/Catherine_Palace_interior_-_Amber_Room_%281%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Buried treasure" data-ar="الكنوز المدفونة">Buried treasure</div><h1 data-en="Amber Room" data-ar="Amber Room">Amber Room</h1>
+<p class="hook" data-en="The Amber Room (German: Bernsteinzimmer; Russian: Янтарная комната, romanized: Yantarnaya Komnata) was a chamber decorated in baltic amber panels backed with gold leaf and mirrors, located in the Catherine Palace…" data-ar="">The Amber Room (German: Bernsteinzimmer; Russian: Янтарная комната, romanized: Yantarnaya Komnata) was a chamber decorated in baltic amber panels backed with gold leaf and mirrors, located in the Catherine Palace…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 3/5</span><span>9 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,055 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Reconstructed_Amber_Room_02.JPG/330px-Reconstructed_Amber_Room_02.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Reconstructed Amber Room, 2003 - Chatsam, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Reconstructed_Amber_Room_02.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>The Amber Room (German: Bernsteinzimmer; Russian: Янтарная комната, romanized: Yantarnaya Komnata) was a chamber decorated in baltic amber panels backed with gold leaf and mirrors, located in the Catherine Palace of Tsarskoye Selo near Saint Petersburg.</p></section>
+<section class="part"><p>Constructed in the 18th century in Prussia, the room was dismantled and eventually disappeared during World War II. Before its loss, it was considered an &quot;Eighth Wonder of the World&quot;. A reconstruction was made, starting in 1979 and completed and installed in the Catherine Palace in 2003.</p></section>
+<section class="part"><p>The Amber Room was intended in 1701 for the Charlottenburg Palace, in Berlin, Prussia, but was eventually installed at the Berlin City Palace. It was designed by German baroque sculptor Andreas Schlüter and Danish amber craftsman Gottfried Wolfram. Schlüter and Wolfram worked on the room until 1707, when work was continued by amber masters Gottfried Turau and Ernst Schacht from Danzig (Gdańsk).</p></section>
+<section class="part"><p>It remained in Berlin until 1716, when it was given by the Prussian King Frederick William I to his ally Tsar Peter the Great of the Russian Empire. In Russia, the room was installed in the Catherine Palace. After expansion and several renovations, it covered more than 55 square metres (590 ft2) and contained over 6 tonnes (13,000 lb) of amber.</p></section>
+<section class="part"><p>The Amber Room was looted during World War II by the Army Group North of Nazi Germany, and taken to Königsberg for reconstruction and display. Some time in early 1944, with Allied forces closing in on Germany, the room was disassembled and crated for storage in the Castle basement. Königsberg was destroyed by Allied bombers in August 1944 and documentation of the room location ends there. Its eventual fate and current whereabouts, if it survived, remain a mystery. In 1979, the decision was taken to create a reconstructed Amber Room at the Catherine Palace in Pushkin. After decades of work by Russian craftsmen and donations from Germany, it was completed and inaugurated in 2003.</p></section>
+<section class="part"><h2>Architecture</h2></section>
+<section class="part"><p>The Amber Room is a priceless piece of art, with extraordinary architectural features, such as gilding, carvings, 450 kg (990 lb) of amber panels, gold leaf, gemstones, and mirrors, all highlighted with candlelight. Additional architectural and design features include statues of angels and children.</p></section>
+<section class="part"><p>Because of its unique features and singular beauty, the original Amber Room was sometimes dubbed the &quot;Eighth Wonder of the World&quot;. Modern estimates of the room&#x27;s value range from $142 million (2007) to over $500 million (2016).</p></section>
+<section class="part"><h2>Creation</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Bernsteinzimmer01.jpg/250px-Bernsteinzimmer01.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Corner section of the reconstructed Amber Room - jeanyfan, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bernsteinzimmer01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The Amber Room had begun in 1701 with the purpose of being installed at Charlottenburg Palace, the residence of Frederick, the first King in Prussia, at the urging of his second wife, Sophia Charlotte. The concept and design of the room was drafted by Andreas Schlüter. It was fabricated by Gottfried Wolfram, master craftsman to the Danish court of King Frederick IV of Denmark, with help from the amber masters Ernst Schacht and Gottfried Turau from Danzig, now Gdańsk in Poland.</p></section>
+<section class="part"><p>Although originally intended for installation at Charlottenburg Palace, the complete panels were eventually installed at Berlin City Palace. The Amber Room did not, however, remain at Berlin City Palace for long. Peter the Great of Russia admired it during a visit, and in 1716, King Frederick I&#x27;s son Frederick William I presented the room to Peter as a gift, which forged a Russo-Prussian alliance against Sweden.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Andrey_Zeest_-_Amber_Room_%28autochrome%29_%28cropped%29.jpg/250px-Andrey_Zeest_-_Amber_Room_%28autochrome%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Equestrian statue of Frederick the Great in the Amber Chamber, Autochrome Lumière in 1917 - Андрей Андреевич Зеест Andrei Andreyevich Zeest, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Andrey_Zeest_-_Amber_Room_%28autochrome%29_%28cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The original Berlin design of the Amber Room was reworked in Russia in a joint effort by German and Russian craftsmen. It was Peter&#x27;s daughter Empress Elizabeth who decided the amber treasure should be installed at Catherine Palace, where the Russian imperial family typically spent their summers. After several other 18th-century renovations, the room covered more than 55 square metres (590 ft2) and contained over 6 tonnes (13,000 lb) of amber. The room took over ten years to construct.</p></section>
+<section class="part"><p>In order to fit the Amber Room into a roughly six times larger hall for the Catherine Palace, the Italian architect Bartolomeo Francesco Rastrelli, in the service of the Russian court, had to enlarge it with gold and mirror elements. King Frederick II of Prussia presented the empress with additional amber elements that had not been used in its earlier installation in the Berlin Palace. As a sign of gratitude and admiration for the Prussian king, a silver miniature of the Berlin equestrian statue of Frederick the Great was placed in the Amber Room in the 19th century.</p></section>
+<section class="part"><h2>Theft during World War II</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Bernsteinzimmer05.jpg/250px-Bernsteinzimmer05.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An angel statue featured on the wall of the Amber Room - jeanyfan, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bernsteinzimmer05.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Shortly after the beginning of the Nazi invasion of the Soviet Union in World War II, the curators responsible for removing the art treasures in Leningrad tried to disassemble and remove the Amber Room. However, over the years the amber had dried out and become brittle, making it impossible to move the room without the amber crumbling. The Amber Room was therefore hidden behind mundane wallpaper, in an attempt to keep German forces from seizing it, but the attempt to hide such a well-known piece of art failed.</p></section>
+<section class="part"><p>German soldiers of Army Group North disassembled the Amber Room within 36 hours under the supervision of two experts. On 14 October 1941, the priceless room reached Königsberg in East Prussia, for storage and display in the town&#x27;s castle.</p></section>
+<section class="part"><h2>Last days in Königsberg</h2></section>
+<section class="part"><p>On 21 and 24 January 1945, Hitler ordered the movement of looted possessions from Königsberg. This allowed Albert Speer, Reichsminister of Armaments, and his administration team to transport cultural goods of priority. However, before the Amber Room could be moved, Erich Koch, who was in charge of civil administration in Königsberg during the final months of the war, abandoned his post and fled the city, leaving General Otto Lasch in command.</p></section>
+<section class="part"><p>In August 1944, Königsberg was heavily fire-bombed by the Royal Air Force. It suffered further extensive damage from the artillery of the advancing Red Army before the final occupation on 9 April 1945.</p></section>
+<section class="part"><h2>Disappearance and mysteries</h2></section>
+<section class="part"><p>After the war, the Amber Room was never seen in public again, though reports have occasionally surfaced stating that pieces of the Amber Room survived the war. Several eyewitnesses claimed to have spotted the famous room being loaded on board the Wilhelm Gustloff, which left Gdynia (at the time Gotenhafen) on 30 January 1945, and was then promptly torpedoed and sunk by a Soviet submarine.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Original_Amber_Room%27s_remains_-_panno_Feel_and_Touch_%281751%2C_Hermitage%29_01_by_shakko.JPG/250px-Original_Amber_Room%27s_remains_-_panno_Feel_and_Touch_%281751%2C_Hermitage%29_01_by_shakko.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Feel and Touch mosaic (part of the cycle of mosaics donated to Elizabeth Petrovna by Empress Maria Theresa) - Shakko, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Original_Amber_Room%27s_remains_-_panno_Feel_and_Touch_%281751%2C_Hermitage%29_01_by_shakko.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In 1997, an Italian stone mosaic &quot;Feel and Touch&quot; that was part of a set of four stones which had decorated the Amber Room was found in Germany, in the possession of the family of a soldier who claimed to have helped pack up the amber chamber. The mosaic came into the hands of the Russian authorities and was used in the reconstruction.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/00/K%C3%B6nigsberg_%28Luftaufnahme%29.JPG/250px-K%C3%B6nigsberg_%28Luftaufnahme%29.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Königsberg Castle, 1925 - Unknown authorUnknown author, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:K%C3%B6nigsberg_%28Luftaufnahme%29.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In 1998, two separate teams, one German and one Lithuanian, announced they had located the Amber Room. The German team pointed to a silver mine while the Lithuanian team believed the amber treasure was buried in a lagoon; neither of the two locations turned out to hold the Amber Room.</p></section>
+<section class="part"><p>In 2004, a lengthy investigation by British investigative journalists Catherine Scott-Clark and Adrian Levy concluded that the Amber Room was most likely destroyed when Königsberg Castle was damaged, first during the bombing of Königsberg by the Royal Air Force in 1944 and then by the Soviets&#x27; burning of the castle followed by shelling of the remaining walls. Official assessments, set out in documents from the Russian National Archives written by Alexander Brusov, head of the Soviet team charged with locating the Amber Room following the war, agreed with this theory. The official report stated: &quot;Summarizing all the facts, we can say that the Amber Room was destroyed between 9 and 11 April 1945.&quot;</p></section>
+<section class="part"><p>These dates correspond with the end of the Battle of Königsberg, which on 9 April ended with the surrender of the German garrison. A few years later, Brusov publicly voiced a contrary opinion; this is believed to have been done due to pressure from Soviet authorities, who did not want to be seen as responsible for the loss of the Amber Room.</p></section>
+<section class="part"><p>Among other information retrieved from the archives was the revelation that the remaining Italian stone mosaics were found in the burned debris of the castle. Scott-Clark and Levy concluded in their report that the reason the Soviets conducted extensive searches for the Amber Room, even though their own experts had concluded that it was destroyed, was because they wanted to know if any of their own soldiers had been responsible for the destruction. Scott-Clark and Levy also assessed that others in the Soviet government found the theft of the Amber Room a useful Cold War propaganda tool. Russian government officials have since denied these conclusions. Adelaida Yolkina, senior researcher at the Pavlovsk Palace, reportedly stated: &quot;It is impossible to see the Red Army being so careless that they let the Amber Room be destroyed&quot;.</p></section>
+<section class="part"><p>After the report was made public, Leonid Arinshtein, who was a lieutenant in the Red Army in charge of a rifle platoon during the Battle of Königsberg, said: &quot;I probably was one of the last people who saw the Amber Room&quot;. At the same time, he explained that the whole city was burning due to artillery bombardments, but also denied allegations that the Red Army burned the city on purpose, saying: &quot;What soldiers would burn the city where they will have to stay?&quot;</p></section>
+<section class="part"><p>A variation of this theory by some present-day residents of Kaliningrad (formerly Königsberg), is that at least parts of the room were found in the Königsberg Castle cellars after World War II by the Red Army. The Amber Room was allegedly still in good condition; this was not admitted at the time so the blame could fall upon the Nazis. To preserve this story, access to the ruins of the castle, which was allowed after World War II, was suddenly restricted to all, including historical and archaeological surveys, but the room is said to be in a storehouse near Königsberg Castle.</p></section>
+<section class="part"><p>Then in 1968, despite academic protests worldwide, Soviet general secretary Leonid Brezhnev ordered the destruction of Königsberg Castle, thus making any onsite research of the last known resting place of the Amber Room all but impossible. Later the search for the Amber Room continued in different locations, including near Wuppertal, Germany.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bernsteinzimmer06.jpg/250px-Bernsteinzimmer06.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Immense sums were spent on both the original and reconstructed Amber Room. - jeanyfan, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bernsteinzimmer06.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Another hypothesis involves a bunker in Mamerki in northeastern Poland, or that Stalin ordered the Amber Room replaced with a replica prior to its looting, hiding the original. The main problem with finding the Amber Room is that the Nazi regime hid many items in many difficult-to-reach places, usually without documentation, leaving a wide search area. The Germans also moved items to destinations far from Europe in some cases. The search for the Amber Room has also been halted by authorities. In the case of Frýdlant castle it was halted because of the historic value of the castle.</p></section>
+<section class="part"><p>In October 2020 Polish divers from the Baltictech group found the wreck of the SS Karlsruhe, a ship which took part in Operation Hannibal, a sea evacuation which allowed more than a million German troops and civilians from East Prussia to escape advancing Soviet forces. The ship was attacked off the coast of Poland by Soviet aircraft after it sailed from Königsberg in 1945. The wreck holds many crates with unknown contents. An online news website, Live Science, reported that some of the crates might contain parts of the Amber Room, but divers subsequently discovered that they contained military equipment and personal belongings.</p></section>
+<section class="part"><h2>Reconstruction</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Vladimir_Putin_in_Saint_Petersburg-42.jpg/250px-Vladimir_Putin_in_Saint_Petersburg-42.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>President of Russia Vladimir Putin with Italian prime minister Romano Prodi, Greek prime minister Konstantinos Simitis and German chancellor Gerhard Schröder in the Amber Room (2003) - Presidential Press and Information Office, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Vladimir_Putin_in_Saint_Petersburg-42.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In 1979, the Soviet government decided to construct a replica of the Amber Room at Tsarskoye Selo, a process that was to take 24 years and require 40 Russian and German experts in amber craftsmanship. Using original drawings and old black-and-white photographs, every attempt was made to duplicate the original Amber Room. This included the 350 shades of amber in the original panels and fixtures that adorned the room. A major problem was the lack of skilled workers, since amber carving was a nearly lost art form.</p></section>
+<section class="part"><p>The financial difficulties that plagued the reconstruction project from the start were solved with the donation of US$3.5 million from the German company E.ON. By 2003, the work of the Russian craftsmen was mostly completed. The new room was dedicated by Russian president Vladimir Putin and German chancellor Gerhard Schröder at the 300th anniversary of the city of Saint Petersburg. In Kleinmachnow, near Berlin, there is a miniature Amber Room, fabricated after the original. The Berlin miniature collector Ulla Klingbeil had this copy made of original East Prussian amber.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Reconstructed_Amber_Room_02.JPG/330px-Reconstructed_Amber_Room_02.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Reconstructed Amber Room, 2003 - Chatsam, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Reconstructed_Amber_Room_02.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>غرفة العنبر (الألمانية: Bernsteinzimmer؛ الروسية: Янтарная комната، بالحروف اللاتينية: Yantarnaya Komnata) كانت غرفة مزينة بألواح من كهرمان البلطيق مدعومة بأوراق الذهب والمرايا، وتقع في قصر كاثرين في تسارسكوي سيلو بالقرب من سانت بطرسبرغ.</p></section>
+<section class="part"><p>تم تشييد الغرفة في القرن الثامن عشر في بروسيا، وتم تفكيكها واختفت في النهاية خلال الحرب العالمية الثانية. قبل خسارتها، كانت تعتبر "الأعجوبة الثامنة في العالم". تمت إعادة الإعمار ابتداءً من عام 1979 وتم الانتهاء منها وتركيبها في قصر كاترين في عام 2003.</p></section>
+<section class="part"><p>تم تصميم غرفة العنبر في عام 1701 لقصر شارلوتنبورغ، في برلين، بروسيا، ولكن تم تركيبها في النهاية في قصر مدينة برلين. تم تصميمه من قبل النحات الباروكي الألماني أندرياس شلوتر والحرفي الدنماركي العنبر جوتفريد ولفرام. عمل شلوتر وولفرام في الغرفة حتى عام 1707، عندما استمر العمل من قبل أساتذة الكهرمان غوتفريد توراو وإرنست شاخت من دانزيغ (غدانسك).</p></section>
+<section class="part"><p>وبقيت في برلين حتى عام 1716، عندما أعطاها الملك البروسي فريدريك ويليام الأول لحليفه القيصر بطرس الأكبر ملك الإمبراطورية الروسية. وفي روسيا، تم تركيب الغرفة في قصر كاترين. بعد التوسعة والعديد من التجديدات، غطت أكثر من 55 مترًا مربعًا (590 قدمًا مربعة) واحتوت على أكثر من 6 أطنان (13000 رطل) من العنبر.</p></section>
+<section class="part"><p>تم نهب غرفة العنبر خلال الحرب العالمية الثانية من قبل مجموعة الجيوش شمال ألمانيا النازية، وتم نقلها إلى كونيغسبيرغ لإعادة بنائها وعرضها. في وقت ما في أوائل عام 1944، مع اقتراب قوات الحلفاء من ألمانيا، تم تفكيك الغرفة ووضعها في صندوق للتخزين في قبو القلعة. تم تدمير كونيغسبيرغ من قبل قاذفات الحلفاء في أغسطس 1944 وينتهي توثيق موقع الغرفة عند هذا الحد. ويظل مصيره النهائي ومكان وجوده الحالي، إذا نجا، لغزا. في عام 1979، تم اتخاذ القرار بإنشاء غرفة العنبر المعاد بناؤها في قصر كاترين في بوشكين. وبعد عقود من العمل من قبل الحرفيين الروس والتبرعات من ألمانيا، تم الانتهاء منه وافتتاحه في عام 2003.</p></section>
+<section class="part"><h2>الهندسة المعمارية</h2></section>
+<section class="part"><p>تعد غرفة العنبر قطعة فنية لا تقدر بثمن، وتتميز بسمات معمارية غير عادية، مثل التذهيب والمنحوتات و450 كجم (990 رطلاً) من ألواح الكهرمان وأوراق الذهب والأحجار الكريمة والمرايا، وكلها مظللة بضوء الشموع. تشمل الميزات المعمارية والتصميمية الإضافية تماثيل الملائكة والأطفال.</p></section>
+<section class="part"><p>نظرًا لميزاتها الفريدة وجمالها الفريد، أُطلق على غرفة العنبر الأصلية أحيانًا لقب "الأعجوبة الثامنة في العالم". تتراوح التقديرات الحديثة لقيمة الغرفة من 142 مليون دولار (2007) إلى أكثر من 500 مليون دولار (2016).</p></section>
+<section class="part"><h2>الخلق</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Bernsteinzimmer01.jpg/250px-Bernsteinzimmer01.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Corner section of the reconstructed Amber Room - jeanyfan, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bernsteinzimmer01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>بدأت غرفة العنبر في عام 1701 بهدف تركيبها في قصر شارلوتنبورغ، مقر إقامة فريدريك، أول ملك في بروسيا، بناءً على طلب من زوجته الثانية، صوفيا شارلوت. تمت صياغة مفهوم وتصميم الغرفة بواسطة أندرياس شلوتر. تم تصنيعه بواسطة جوتفريد ولفرام، الحرفي الرئيسي في البلاط الدنماركي للملك فريدريك الرابع ملك الدنمارك، بمساعدة أساتذة الكهرمان إرنست شاخت وجوتفريد توراو من دانزيج، الآن غدانسك في بولندا.</p></section>
+<section class="part"><p>على الرغم من أنه كان من المقرر في الأصل تركيبها في قصر شارلوتنبورغ، فقد تم تركيب الألواح الكاملة في نهاية المطاف في قصر مدينة برلين. ومع ذلك، لم تبقى غرفة العنبر في قصر مدينة برلين لفترة طويلة. أعجب بطرس الأكبر ملك روسيا بها خلال الزيارة، وفي عام 1716، قدم فريدريك ويليام الأول، نجل الملك فريدريك الأول، الغرفة لبطرس كهدية، مما أدى إلى تشكيل تحالف روسي بروسي ضد السويد.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Andrey_Zeest_-_Amber_Room_%28autochrome%29_%28cropped%29.jpg/250px-Andrey_Zeest_-_Amber_Room_%28autochrome%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Equestrian statue of Frederick the Great in the Amber Chamber, Autochrome Lumière in 1917 - Андрей Андреевич Зеест Andrei Andreyevich Zeest, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Andrey_Zeest_-_Amber_Room_%28autochrome%29_%28cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تمت إعادة صياغة التصميم الأصلي لغرفة العنبر في برلين في روسيا بجهد مشترك بين الحرفيين الألمان والروس. وكانت الإمبراطورة إليزابيث ابنة بطرس هي التي قررت تثبيت كنز الكهرمان في قصر كاثرين، حيث تقضي العائلة الإمبراطورية الروسية عادة فصل الصيف. بعد العديد من التجديدات الأخرى في القرن الثامن عشر، غطت الغرفة أكثر من 55 مترًا مربعًا (590 قدمًا مربعًا) وتحتوي على أكثر من 6 أطنان (13000 رطل) من العنبر. استغرق بناء الغرفة أكثر من عشر سنوات.</p></section>
+<section class="part"><p>من أجل ملاءمة غرفة العنبر في قاعة أكبر بستة أضعاف تقريبًا لقصر كاترين، اضطر المهندس المعماري الإيطالي بارتولوميو فرانشيسكو راستريللي، في خدمة البلاط الروسي، إلى توسيعها بعناصر ذهبية ومرآة. قدم الملك فريدريك الثاني ملك بروسيا للإمبراطورة عناصر إضافية من الكهرمان لم يتم استخدامها في تركيبها السابق في قصر برلين. كدليل على الامتنان والإعجاب بالملك البروسي، تم وضع نسخة فضية مصغرة من تمثال فروسية برلين لفريدريك الكبير في غرفة العنبر في القرن التاسع عشر.</p></section>
+<section class="part"><h2>السرقة خلال الحرب العالمية الثانية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Bernsteinzimmer05.jpg/250px-Bernsteinzimmer05.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An angel statue featured on the wall of the Amber Room - jeanyfan, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bernsteinzimmer05.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>بعد وقت قصير من بداية الغزو النازي للاتحاد السوفيتي في الحرب العالمية الثانية، حاول القيمون المسؤولون عن إزالة الكنوز الفنية في لينينغراد تفكيك وإزالة غرفة العنبر. ومع ذلك، مع مرور السنين، جف الكهرمان وأصبح هشًا، مما يجعل من المستحيل تحريك الغرفة دون أن يتفتت الكهرمان. لذلك تم إخفاء غرفة العنبر خلف ورق حائط عادي، في محاولة لمنع القوات الألمانية من الاستيلاء عليها، لكن محاولة إخفاء مثل هذه القطعة الفنية الشهيرة باءت بالفشل.</p></section>
+<section class="part"><p>قام الجنود الألمان من مجموعة الجيوش الشمالية بتفكيك غرفة العنبر خلال 36 ساعة تحت إشراف اثنين من الخبراء. في 14 أكتوبر 1941، وصلت الغرفة التي لا تقدر بثمن إلى كونيغسبيرغ في شرق بروسيا، للتخزين والعرض في قلعة المدينة.</p></section>
+<section class="part"><h2>الأيام الأخيرة في كونيغسبيرغ</h2></section>
+<section class="part"><p>وفي 21 و24 يناير 1945، أمر هتلر بنقل الممتلكات المنهوبة من كونيجسبيرج. سمح هذا لألبرت سبير، وزير التسلح في الرايخ، وفريق إدارته بنقل السلع الثقافية ذات الأولوية. ومع ذلك، قبل أن يتم نقل غرفة العنبر، تخلى إريك كوخ، الذي كان مسؤولاً عن الإدارة المدنية في كونيغسبيرغ خلال الأشهر الأخيرة من الحرب، عن منصبه وهرب من المدينة، تاركًا الجنرال أوتو لاش في القيادة.</p></section>
+<section class="part"><p>في أغسطس 1944، تعرضت كونيغسبيرغ لقصف شديد بالنيران من قبل سلاح الجو الملكي. وقد تعرضت لمزيد من الأضرار الجسيمة من مدفعية الجيش الأحمر المتقدم قبل الاحتلال النهائي في 9 أبريل 1945.</p></section>
+<section class="part"><h2>اختفاء وأسرار</h2></section>
+<section class="part"><p>بعد الحرب، لم تظهر غرفة العنبر للعامة مرة أخرى، على الرغم من ظهور تقارير من حين لآخر تفيد بأن أجزاء من غرفة العنبر نجت من الحرب. ادعى العديد من شهود العيان أنهم رصدوا الغرفة الشهيرة التي يتم تحميلها على متن السفينة فيلهلم جوستلوف، التي غادرت غدينيا (في ذلك الوقت غوتنهافن) في 30 يناير 1945، ثم تم نسفها وإغراقها على الفور من قبل غواصة سوفيتية.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Original_Amber_Room%27s_remains_-_panno_Feel_and_Touch_%281751%2C_Hermitage%29_01_by_shakko.JPG/250px-Original_Amber_Room%27s_remains_-_panno_Feel_and_Touch_%281751%2C_Hermitage%29_01_by_shakko.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Feel and Touch mosaic (part of the cycle of mosaics donated to Elizabeth Petrovna by Empress Maria Theresa) - Shakko, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Original_Amber_Room%27s_remains_-_panno_Feel_and_Touch_%281751%2C_Hermitage%29_01_by_shakko.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في عام 1997، تم العثور في ألمانيا على فسيفساء حجرية إيطالية بعنوان "اشعر والمس" كانت جزءًا من مجموعة من أربعة أحجار كانت تزين غرفة الكهرمان، بحوزة عائلة جندي ادعى أنه ساعد في تعبئة غرفة الكهرمان. وصلت الفسيفساء إلى أيدي السلطات الروسية وتم استخدامها في إعادة الإعمار.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/00/K%C3%B6nigsberg_%28Luftaufnahme%29.JPG/250px-K%C3%B6nigsberg_%28Luftaufnahme%29.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Königsberg Castle, 1925 - Unknown authorUnknown author, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:K%C3%B6nigsberg_%28Luftaufnahme%29.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في عام 1998، أعلن فريقان منفصلان، أحدهما ألماني والآخر ليتواني، عن تحديد موقع غرفة العنبر. وأشار الفريق الألماني إلى منجم للفضة بينما اعتقد الفريق الليتواني أن كنز الكهرمان مدفون في بحيرة. لم يكن أي من الموقعين يحتوي على غرفة العنبر.</p></section>
+<section class="part"><p>في عام 2004، خلص تحقيق مطول أجراه الصحفيان الاستقصائيان البريطانيان كاثرين سكوت كلارك وأدريان ليفي إلى أن غرفة آمبر دُمرت على الأرجح عندما تضررت قلعة كونيغسبيرغ، أولاً أثناء قصف القوات الجوية الملكية لكونيغسبرغ في عام 1944 ثم بعد حرق السوفييت للقلعة يليه قصف الجدران المتبقية. التقييمات الرسمية، الواردة في وثائق من الأرشيف الوطني الروسي كتبها ألكسندر بروسوف، رئيس الفريق السوفييتي المكلف بتحديد موقع غرفة العنبر بعد الحرب، اتفقت مع هذه النظرية. وجاء في التقرير الرسمي: "بتلخيص كل الحقائق، يمكننا القول أن غرفة العنبر دمرت في الفترة ما بين 9 و11 أبريل 1945".</p></section>
+<section class="part"><p>تتوافق هذه التواريخ مع نهاية معركة كونيجسبيرج، والتي انتهت في 9 أبريل باستسلام الحامية الألمانية. بعد بضع سنوات، أعرب بروسوف علانية عن رأي مخالف؛ ويُعتقد أن هذا قد تم بسبب ضغوط من السلطات السوفيتية، التي لم ترغب في أن يُنظر إليها على أنها مسؤولة عن خسارة غرفة العنبر.</p></section>
+<section class="part"><p>ومن بين المعلومات الأخرى التي تم الحصول عليها من الأرشيف الكشف عن العثور على الفسيفساء الحجرية الإيطالية المتبقية في حطام القلعة المحروقة. وخلص سكوت كلارك وليفي في تقريرهما إلى أن السبب وراء قيام السوفييت بإجراء عمليات بحث مكثفة عن غرفة العنبر، على الرغم من أن خبرائهم قد خلصوا إلى أنها دمرت، هو أنهم أرادوا معرفة ما إذا كان أي من جنودهم مسؤولاً عن التدمير. كما قيم سكوت كلارك وليفي أن آخرين في الحكومة السوفيتية وجدوا أن سرقة غرفة العنبر أداة دعاية مفيدة للحرب الباردة. وقد نفى مسؤولو الحكومة الروسية منذ ذلك الحين هذه الاستنتاجات. وبحسب ما ورد صرحت أديليدا يوركينا، كبيرة الباحثين في قصر بافلوفسك: "من المستحيل رؤية الجيش الأحمر مهملًا لدرجة أنه سمح بتدمير غرفة العنبر".</p></section>
+<section class="part"><p>بعد نشر التقرير، قال ليونيد أرنشتاين، الذي كان ملازمًا في الجيش الأحمر مسؤولاً عن فصيلة بنادق خلال معركة كونيغسبيرغ: "ربما كنت من آخر الأشخاص الذين رأوا غرفة العنبر". وأوضح في الوقت نفسه أن المدينة بأكملها تحترق بسبب القصف المدفعي، لكنه نفى أيضًا مزاعم بأن الجيش الأحمر أحرق المدينة عمدًا، قائلًا: "من هم الجنود الذين سيحرقون المدينة التي سيتعين عليهم البقاء فيها؟"</p></section>
+<section class="part"><p>أحد الاختلافات في هذه النظرية من قبل بعض سكان كالينينجراد الحاليين (كونيجسبيرج سابقًا)، هو أنه تم العثور على أجزاء من الغرفة على الأقل في أقبية قلعة كونيجسبيرج بعد الحرب العالمية الثانية من قبل الجيش الأحمر. يُزعم أن غرفة العنبر كانت لا تزال في حالة جيدة؛ لم يتم الاعتراف بهذا في ذلك الوقت لذا فقد يقع اللوم على النازيين. وللحفاظ على هذه القصة، أصبح الوصول إلى أنقاض القلعة، الذي سمح به بعد الحرب العالمية الثانية، مقتصرا فجأة على الجميع، بما في ذلك المسوحات التاريخية والأثرية، ولكن يقال إن الغرفة كانت في مخزن بالقرب من قلعة كونيغسبيرغ.</p></section>
+<section class="part"><p>ثم في عام 1968، على الرغم من الاحتجاجات الأكاديمية في جميع أنحاء العالم، أمر الأمين العام السوفييتي ليونيد بريجنيف بتدمير قلعة كونيجسبيرج، مما جعل أي بحث في الموقع عن آخر مكان معروف لاستراحة غرفة العنبر مستحيلًا. في وقت لاحق، استمر البحث عن غرفة العنبر في مواقع مختلفة، بما في ذلك بالقرب من فوبرتال، ألمانيا.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bernsteinzimmer06.jpg/250px-Bernsteinzimmer06.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Immense sums were spent on both the original and reconstructed Amber Room. - jeanyfan, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bernsteinzimmer06.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>هناك فرضية أخرى تتعلق بمخبأ في ماميركي في شمال شرق بولندا، أو أن ستالين أمر باستبدال غرفة العنبر بنسخة طبق الأصل قبل نهبها، لإخفاء النسخة الأصلية. المشكلة الرئيسية في العثور على غرفة العنبر هي أن النظام النازي قام بإخفاء العديد من العناصر في العديد من الأماكن التي يصعب الوصول إليها، وعادةً بدون وثائق، مما يترك منطقة بحث واسعة. قام الألمان أيضًا بنقل العناصر إلى وجهات بعيدة عن أوروبا في بعض الحالات. كما أوقفت السلطات البحث عن غرفة العنبر. وفي حالة قلعة فريدلان، تم إيقافها بسبب القيمة التاريخية للقلعة.</p></section>
+<section class="part"><p>في أكتوبر 2020، عثر الغواصون البولنديون من مجموعة Baltictech على حطام سفينة SS Karlsruhe، وهي سفينة شاركت في عملية حنبعل، وهي عملية إخلاء بحري سمحت لأكثر من مليون جندي ومدني ألماني من شرق بروسيا بالهروب من القوات السوفيتية المتقدمة. تعرضت السفينة لهجوم قبالة سواحل بولندا من قبل الطائرات السوفيتية بعد أن أبحرت من كونيغسبيرغ في عام 1945. ويحمل الحطام العديد من الصناديق ذات المحتويات غير المعروفة. أفاد موقع إخباري على الإنترنت، Live Science، أن بعض الصناديق قد تحتوي على أجزاء من غرفة العنبر، لكن الغواصين اكتشفوا لاحقًا أنها تحتوي على معدات عسكرية وممتلكات شخصية.</p></section>
+<section class="part"><h2>إعادة الإعمار</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Vladimir_Putin_in_Saint_Petersburg-42.jpg/250px-Vladimir_Putin_in_Saint_Petersburg-42.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>President of Russia Vladimir Putin with Italian prime minister Romano Prodi, Greek prime minister Konstantinos Simitis and German chancellor Gerhard Schröder in the Amber Room (2003) - Presidential Press and Information Office, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Vladimir_Putin_in_Saint_Petersburg-42.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في عام 1979، قررت الحكومة السوفيتية بناء نسخة طبق الأصل من غرفة العنبر في تسارسكوي سيلو، وهي عملية استغرقت 24 عامًا وتتطلب 40 خبيرًا روسيًا وألمانيًا في صناعة الكهرمان. باستخدام الرسومات الأصلية والصور الفوتوغرافية القديمة بالأبيض والأسود، تم بذل كل المحاولات لتكرار غرفة العنبر الأصلية. وشمل ذلك 350 درجة من اللون الكهرماني في اللوحات والتركيبات الأصلية التي تزين الغرفة. وكانت المشكلة الرئيسية هي نقص العمال المهرة، حيث أن نحت الكهرمان كان شكلاً من أشكال الفن المفقود تقريبًا.</p></section>
+<section class="part"><p>تم حل الصعوبات المالية التي عانى منها مشروع إعادة الإعمار منذ البداية من خلال التبرع بمبلغ 3.5 مليون دولار أمريكي من شركة E.ON الألمانية. بحلول عام 2003، تم الانتهاء من عمل الحرفيين الروس في الغالب. تم تخصيص الغرفة الجديدة من قبل الرئيس الروسي فلاديمير بوتين والمستشار الألماني جيرهارد شرودر في الذكرى 300 لمدينة سانت بطرسبرغ. في كلينماشناو، بالقرب من برلين، توجد غرفة آمبر مصغرة، تم تصنيعها على غرار الغرفة الأصلية. كان لدى جامع المنمنمات أولا كلينجبيل في برلين هذه النسخة المصنوعة من الكهرمان الأصلي من شرق بروسيا.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="nazi-gold">Nazi gold</a></div></div></div>
+
+<div class="rate" data-k="amber-room" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=59.7158,30.3956" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Amber_Room" target="_blank" rel="noopener">Wikipedia &mdash; Amber Room</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Branson DeCou, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Amber_Room" target="_blank" rel="noopener">ويكيبيديا &mdash; Amber Room</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Branson DeCou, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

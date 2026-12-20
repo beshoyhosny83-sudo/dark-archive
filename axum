@@ -1,0 +1,343 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Axum" data-title-ar="Axum"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Axum &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/axum"><meta property="og:url" content="https://strange-history.pages.dev/axum"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Axum"><meta property="og:description" content="It is the site of the historic capital of the Aksumite Empire.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/4/44/Aksum-107529.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Lost cities" data-ar="المدن المفقودة">Lost cities</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Aksum-107529.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Lost cities" data-ar="المدن المفقودة">Lost cities</div><h1 data-en="Axum" data-ar="Axum">Axum</h1>
+<p class="hook" data-en="Axum, also spelled Aksum (/ˈɑːksuːm/ ⓘ), is a town in the Tigray Region of Ethiopia with a population of 66,900 residents (as of 2015)." data-ar="">Axum, also spelled Aksum (/ˈɑːksuːm/ ⓘ), is a town in the Tigray Region of Ethiopia with a population of 66,900 residents (as of 2015).</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>14 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,148 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Axum, also spelled Aksum (/ˈɑːksuːm/ ⓘ), is a town in the Tigray Region of Ethiopia with a population of 66,900 residents (as of 2015). It is the site of the historic capital of the Aksumite Empire.</p></section>
+<section class="part"><p>Axum is located in the Central Zone of the Tigray Region, near the base of the Adwa mountains. It has an elevation of 2,131 metres (6,991 feet) and is surrounded by La&#x27;ilay Maychew, a separately administered woreda of the Tigray region.</p></section>
+<section class="part"><p>In 1980, UNESCO added Axum&#x27;s archaeological sites to its list of World Heritage Sites due to their historic value. Prior to the beginning of the Tigray War in 2020, Axum was a leading tourist destination for foreign visitors.</p></section>
+<section class="part"><h2>Ancient</h2></section>
+<section class="part"><p>Little information is available regarding the early centuries of Aksum&#x27;s presumed evolution from a humble regional hub to a dominant power. Archeological findings at Gobadra (Gobo Dara) and the Anqar Baahti rock-shelters suggest Stone Age remnants in close proximity. R. Fattovich&#x27;s excavations at amba &#x27;Beta Giyorgis above Aksum validate the pre-Aksumite roots of a settlement in Aksum dating back to approximately 7th to 4th centuries B.C. Excavations in the Stele Park at the heart of Aksum substantiate ongoing activity in that area since the beginning of the common era. By the 1st century AD, Aksum was described as a &quot;metropolis&quot; in the Periplus of the Erythraean Sea.</p></section>
+<section class="part"><p>Several archaeological expeditions have conducted excavations in various parts of Aksum. The early utilization of stelae, or obelisks as grave markers, is documented, evolving over time to encompass some of the world&#x27;s largest monuments. Initially, the granite stelae in the primary cemetery, housing the Aksumite royal tombs, and in other cemeteries around the town were plain and rough. Subsequently, they became plain but carefully dressed in granite, eventually carved to emulate multi-storey towers in a distinctive architectural style. The Aksumite architecture is characterized by massive dressed granite blocks, smaller uncut stones for walling, mud mortar to fix them, bricks for vaulting and arches, and an external wooden framework resembling &quot;monkey-heads&quot; or square corner extrusions. The walls tend to incline inwards as they ascend, often featuring several recessed bays for added strength. A comparable architectural style is evident in substantial &quot;palace&quot; structures not only in Axum but also in other cities like Adulis and Matara. The presence of a large reservoir, now known as May Sum, below the hill called May Oho, may trace back to Aksumite times, indicating the city&#x27;s reliable water supply. Axum likely had a prosperous agricultural vicinity, evident from wheat depicted on Aksumite coins, abundant livestock, local forests supplying firewood for centuries, and various industries such as metalworking, glassware, and pottery. The Aksumites&#x27; achievements in architecture and stone-working, along with evidence of ivory and leather-working, are found in Aksumite tombs.</p></section>
+<section class="part"><p>Cosmas Indicopleustes, who visited Aksum in the second decade of the 6th century, described the four-towered palace of the king of Ethiopia, adorned with bronze statues of unicorns. Aksum also housed rows of monumental granite thrones, likely bearing metal statues dedicated to pre-Christian deities such as Astar, Baher, Madr, and Mahram. These thrones incorporated large panels with inscriptions, some attributed to Ousanas, Ezana, Kaleb, and his son Wazeba, chronicling their wars and serving as victory monuments. One inscription mentions Ezana setting up a throne &quot;here in Sado,&quot; presumably a place in Aksum. Libraries in Aksum housed essential Christian documents, and Coptic monks translated many of these books in the 5th and 6th century. The Bible was translated into Ge&#x27;ez language, and the sole, complete surviving copy of the Book of Enoch is in the Ge&#x27;ez language.</p></section>
+<section class="part"><p>Contact with the Byzantine Empire ceased after its eastern provinces were seized by the Arabs and as a consequence, Aksum grew poorer and more isolated. It ceased to be the political capital of the Kingdom of Aksum sometime after the 8th century, which was relocated to the south. An inscription, crafted by a certain Hasani &#x27;Dano&#x27;el, mentions his success in subjugating the king of Aksum and reducing the city to the status of a tributary to his own kingdom in the 9th century. It is conceivable that the ecological damage extended to the surrounding area of Aksum due to increasing demands for foodstuffs and firewood. The region around the town might have eventually become incapable of sustaining the population of a major political center. By the end of the 9th century, Aksum was largely abandoned and lay in ruins.</p></section>
+<section class="part"><h2>Medieval</h2></section>
+<section class="part"><p>The city rose to prominence again after the rise of the Solomonic Dynasty, and became the spiritual capital of the Ethiopian Empire. A collection of Ge&#x27;ez documents, encompassing a concise legendary history of Aksum, land charters, and other related material, known as the Book of Axum, is occasionally discovered bound within manuscript books alongside the Kebra Nagast and other works. This compilation provides numerous insights into the church&#x27;s possessions and the subsequent history of the town. The city also had its own governor known as the Nebure Id, who was also a high dignitary of the church. The Kebra Nagast was written by Nebure Id Yishaq of Aksum, but Aksum is never mentioned by name in the book. Instead, the &quot;city of the kingdom&quot; is called Dabra Makadda.</p></section>
+<section class="part"><p>The Aksum Seyon was restored by Dawit I in 1406. It has been rumored to house the Biblical Ark of the Covenant, in which lie the Tablets of Stone upon which the Ten Commandments are inscribed. Zara Yaqob underwent his coronation there in 1436 and continued to reside in Aksum for three years. Subsequently, a few other monarchs also chose Aksum as the site for their coronation ceremonies. This unique ritual involved cutting a cord held by the &quot;daughters of Aksum,&quot; symbolizing the king&#x27;s ascent to &quot;king of Zion.&quot; The ancient Aksumite stone thrones served as coronation chairs, although the &quot;coronation&quot; itself comprised an anointing and tonsuring ritual, followed by a mass in the church.</p></section>
+<section class="part"><p>Francisco Alvares, a Portuguese missionary and explorer who spent eight months in Aksum in the 1520s described it as &quot;a large town with very good houses and very good wells of water of very beautiful worked masonry, and also in most of the houses ancient figures of lions and dogs and birds, all well made in very hard, fine stone&quot; He also described Church of Our Lady Mary of Zion, the stelae, the thrones and other structures. Describing the church, he wrote: &quot;A very noble church, the first there was in Ethiopia: it is named Mary of Syon. They say that it is so named because its altar stone came from Sion. In this country (as they say) they have the custom always to name the churches by the altar stone, because on it is written the name of the patron saint. This stone which they have in this church, they say that the apostles sent it from Mount Sion. This church is very large; it has five aisles of good width and of great length, vaulted above, and all the vaults closed, the ceiling and sides all painted. Below, the body of the church is well worked with handsome cut stone; it has seven chapels, all with their backs to the east, and their altars well ornamented. It has a choir after our fashion, except that it is low, and they reach the vaulted roof with their heads; and the choir is also over the vault, and they do not use it. This church has a very large circuit, paved with flagstones like the lids of tombs. This consists of a very high wall, and it is not covered over like those of the other churches, but is left open. This church has a large enclosure, and it is also surrounded with another larger enclosure, like the enclosing wall of a large town or city. Within this enclosure are handsome groups of one storey buildings, and all spout out their water by strong figures of lions and dogs of stone [of different colours]. Inside this large enclosure there are two mansions, one on the right hand and the other on the left, which belong to the two rectors of the church; and the other houses are of canons and monks.&quot;</p></section>
+<section class="part"><p>Adal leader Ahmed ibn Ibrahim al-Ghazi led the conquest of Axum in the sixteenth century. Aksum was sacked and burned in 1535 by the troops of Ahmad ibn Ibrahim al-Ghazi who destroyed the church that Alvares had described. Before the city was sacked, a document in the Book of Aksum lists 1,705 golden objects as well as many other items from Aksum that Lebna Dengel distributed to various governors to save them from destruction, and it is recorded by Ahmad&#x27;s chronicler that a large stone object was removed at this time for safety to &quot;Tabr&quot;.</p></section>
+<section class="part"><p>Manuel de Almeida who visited after the convulsions of Ahmed ibn Ibrahim al-Ghazi confirmed the extent of the ruin that befell Aksum in the 16th century commenting that it then had only about 100 inhabitants where everywhere there are ruins to be seen.</p></section>
+<section class="part"><p>The city was rebuilt in 1580 by Emperor Sarsa Dengel who restored the church and held his coronation there.</p></section>
+<section class="part"><h2>17th century</h2></section>
+<section class="part"><p>In 1604/05 the city was visited by the Jesuit Fernao Guerreiro, he reported that the church had a nave, two aisles, and a thatched roof. It is possible that some elements of the internal architecture from the former church endured, including the outer walls, within which the smaller new church was situated. In 1608, during the coronation of Susenyos I in Aksum, Mass was conducted at this location. However in 1611, Aksum was sacked by Oromo, who set fire to the church. Pedro Páez who visited Aksum in around 1620 saw only about 150-200 mud houses, and Manoel Barradas wrote that Aksum was no more than a small village.</p></section>
+<section class="part"><p>In 1655, Fasilides had the church restored. Its dedication was celebrated by his daughter, Princess Yodit, who gave &quot;an incalculable quantity of money&quot;, so that the church became &quot;marvellous and magnificent&quot;. In 1678, rebels under Ras &#x27;Faris, governor of Salawa, burned Aksum, but the church survived to serve at the coronation of Iyasu I in 1693.</p></section>
+<section class="part"><h2>18th century</h2></section>
+<section class="part"><p>The French traveller Charles-Jacques Poncet [fr] visited Aksum (which he called &quot;Heleni&quot;) in 1700, describing the stelae and the church. James Bruce also left descriptions of the old town, which in his time consisted, he estimated, of about 600 houses. He believed Aksum to have been mainly the work of the Ptolemies, crediting most of the monuments to Ptolemy III Euergetes.</p></section>
+<section class="part"><p>After the decline of imperial authority in the period of the Zemene Mesafint, Aksum fell under the control of the rulers of Tigray. One of whom, Wolde Selassie, would grant the church of St. Mary a land grant in 1794.</p></section>
+<section class="part"><h2>19th century</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Salt_and_Havell_%281809%29_The_Obelisk_at_Axum.png/250px-Salt_and_Havell_%281809%29_The_Obelisk_at_Axum.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Sketch of the Obelisk of Axum by Henry Salt, 1809 - Daniel Havell / After Henry Salt, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Salt_and_Havell_%281809%29_The_Obelisk_at_Axum.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>According to the missionary Samuel Gobat, in the early 19th century Aksum was economically well off, as it was situated in a &quot;vast fertile plain&quot; which was &quot;richly cultivated&quot;. Apart from the ruins, the settlement was made up almost entirely of round huts with thatched roofs.</p></section>
+<section class="part"><p>The warlord Wube Haile Maryam, gave a land grant to the Church of St. Mary in an undated charter.</p></section>
+<section class="part"><p>On 12 January 1872, Yohannes IV was crowned Emperor of Ethiopia in the city of Aksum.</p></section>
+<section class="part"><p>In February 1893 the British explorers, James Theodore Bent and his wife Mabel Bent, travelled by boat to Massawa on the west coast of the Red Sea. They then made their way overland to excavate at Axum and Yeha, in the hope of researching possible links between early trading networks and cultures on both sides of the Red Sea. They reached Axum by 24 February 1893, but their work was curtailed by the tensions between the Italian occupiers and local warlords, together with the continuing ramifications of the First Italo-Ethiopian War and they had to make a hasty retreat by the end of March to Zula for passage back to England.</p></section>
+<section class="part"><p>The British journalist Augustus B. Wylde wrote after visiting Aksum in 1897: &quot;after every heavy downpour of rain, old coins are washed out of the soil, the local boys were delighted to accompany a stranger about the place. They were intelligent, sharp-eyed little urchins who took a great interest in the search for curiosities, though unless someone is there to reward them for finding the old coins they do not trouble to pick them up, as they are of no value to them.&quot;</p></section>
+<section class="part"><h2>20th century</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Littmann_gruppenfoto.JPG/250px-Littmann_gruppenfoto.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>German &quot;Aksum Expedition&quot;, February 1906. From left: Theodor von Lüpke, Dr. Erich Kaschke, Dejazmach Gebreselassie Bariagaber (Governor of Tigray), Enno Littmann and Daniel Krencker - FU-Berlin, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Littmann_gruppenfoto.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Aksumite remains were investigated in 1906 by an important German archaeological mission led by the renowned scholar Enno Littmann.</p></section>
+<section class="part"><p>Early in the Second Italo-Ethiopian War, Italian troops seized Aksum in October 1935. In 1937, a 24 m (79 ft) tall, 1,700-year-old Obelisk of Axum, was broken into five parts by the Italians and shipped to Rome to be erected. The obelisk is widely regarded as one of the finest examples of engineering from the height of the Axumite empire. Despite a 1947 United Nations agreement that the obelisk would be shipped back, Italy balked, resulting in a long-standing diplomatic dispute with the Ethiopian government, which views the obelisk as a symbol of national identity.</p></section>
+<section class="part"><p>During the Ethiopian Civil War, on 30 March 1989, Axum was bombed from the air by the Ethiopian Air Force and three people were killed.</p></section>
+<section class="part"><h2>21st century</h2></section>
+<section class="part"><p>In April 2005, Italy finally returned the obelisk pieces to Axum amidst much official and public rejoicing; Italy also covered the US$4 million costs of the transfer. UNESCO assumed responsibility for the re-installation of this stele in Axum, and by the end of July 2008 the obelisk had been reinstalled. It was unveiled on 4 September 2008.</p></section>
+<section class="part"><p>During the Tigray War, around 100–800 civilians were massacred by the Eritrean Army[dubious – discuss] between 28 November and 15 December 2020.</p></section>
+<section class="part"><h2>Main sites of Axum</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Stela_aksum.jpg/250px-Stela_aksum.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>King Ezana&#x27;s Stele, in Axum, Ethiopia - CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Stela_aksum.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The major Aksumite monuments in the town are steles. These obelisks are around 1,700 years old and have become a symbol of the Ethiopian people&#x27;s identity. The largest number are in the Northern Stelae Park, ranging up to the 33-metre-long (108 ft)[a 1] Great Stele, believed to have fallen and broken during construction. The Obelisk of Axum[a 2] was removed by the Italian army in 1937, and returned to Ethiopia in 2005 and reinstalled 31 July 2008. The next tallest is the 24 m (79 ft)[a 3] King Ezana&#x27;s Stele. Three more stelae measure 18.2 m (60 ft) high,[a 4] 15.8 m (52 ft) high,[a 5] 15.3 m (50 ft) high.[a 6] The stelae are believed to mark graves and would have had cast metal discs affixed to their sides, which are also carved with architectural designs. The Gudit Stelae to the west of town, unlike the northern area, are interspersed with mostly 4th century tombs.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ark_of_the_Covenant_church_in_Axum_Ethiopia.jpg/250px-Ark_of_the_Covenant_church_in_Axum_Ethiopia.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Chapel of the Tablet - Adam Cohn, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Ark_of_the_Covenant_church_in_Axum_Ethiopia.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The other major features of the town are the old and new churches of Our Lady Mary of Zion. The Church of Our Lady Mary of Zion was built in 1665 by Emperor Fasilides and said to have previously housed the Ark of the Covenant. The original cathedral, said to have been built by Ezana and augmented several times afterwards, was believed to have been massive with an estimated 12 naves. It was burned to the ground by Gudit, rebuilt, and then destroyed again during the Abyssinian–Adal war of the 1500s. It was again rebuilt by Emperor Gelawdewos (completed by his brother and successor Emperor Minas) and Emperor Fasilides replaced that structure with the present one. Only men are permitted entry into the Old St. Mary&#x27;s Cathedral (some say as a result of the destruction of the original church by Gudit). The New Cathedral of St. Mary of Zion stands next to the old one, and was built to fulfil a pledge by Emperor Haile Selassie to Our Lady of Zion for the liberation of Ethiopia from the Fascist occupation. Built in a neo-Byzantine style, work on the new cathedral began in 1955, and allows entry to women. Emperor Haile Selassie interrupted the state visit of Queen Elizabeth II to travel to Axum to attend the dedication of the new cathedral and pay personal homage, showing the importance of this church in the Ethiopian Empire. Queen Elizabeth visited the Cathedral a few days later. Between the two cathedrals is a small chapel known as The Chapel of the Tablet built at the same time as the new cathedral, and which is believed to house the Ark of the Covenant. Emperor Haile Selassie&#x27;s consort, Empress Menen Asfaw, paid for its construction from her private funds. Admittance to the chapel is closed to all but the guardian monk who resides there. Entrance is even forbidden to the Patriarch of the Orthodox Church, and to the Emperor of Ethiopia during the monarchy. The two cathedrals and the chapel of the Ark are the focus of pilgrimage and considered the holiest sites in Ethiopia to members of its Orthodox Church.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Aksum%2C_iscrizione_di_re_ezana%2C_in_greco%2C_sabeo_e_ge%27ez%2C_330-350_dc_ca._10.jpg/250px-Aksum%2C_iscrizione_di_re_ezana%2C_in_greco%2C_sabeo_e_ge%27ez%2C_330-350_dc_ca._10.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Ezana Stone, engraved from AD 330 to 356, is written in ancient Ge&#x27;ez, Sabaean and Greek. - Sailko, CC BY 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Aksum%2C_iscrizione_di_re_ezana%2C_in_greco%2C_sabeo_e_ge%27ez%2C_330-350_dc_ca._10.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Other attractions in Axum include archaeological and ethnographic museums, the Ezana Stone written in Sabaean, Geʽez and Ancient Greek in a similar manner to the Rosetta Stone, King Bazen&#x27;s Tomb (a megalith considered to be one of the earliest structures), the so-called Queen of Sheba&#x27;s Bath (actually a reservoir), the 4th-century Ta&#x27;akha Maryam and 6th-century Dungur palaces, Pentalewon Monastery and Abba Liqanos and about 2 km (1.2 mi) west is the rock art called the Lioness of Gobedra.</p></section>
+<section class="part"><h2>Climate</h2></section>
+<section class="part"><p>The Köppen-Geiger climate classification system classifies Axum&#x27;s climate as subtropical highland (Cwb), although it is very close to being a semi-arid climate (BSh/BSk).</p></section>
+<section class="part"><h2>Demographics</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Aksum%2C_Tigray.jpg/250px-Aksum%2C_Tigray.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Axum in February 2022 - Rod Waddington, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Aksum%2C_Tigray.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>According to the Central Statistical Agency of Ethiopia (CSA), as of 1 July 2012[update] the town of Axum&#x27;s estimated population was 56,576. The census indicated that 30,293 of the population were females and 26,283 were males.</p></section>
+<section class="part"><p>The 2007 national census showed that the town population was 44,647, of whom 20,741 were males and 23,906 females). The majority of the inhabitants said they practiced Ethiopian Orthodox Christianity, with 88.03% reporting that as their religion, while 10.89% of the population were Muslim.</p></section>
+<section class="part"><p>In a 1969 book about her trek across Ethiopia on foot, the Irish travel writer Dervla Murphy states that the population of Axum was “about 20,000” of whom 500 were clergy.</p></section>
+<section class="part"><p>The 1994 national census reported the population for the city as 27,148, of whom 12,536 were men and 14,612 were women. The largest ethnic group reported was Tigrayans with 98.54% and Tigrinya was spoken as a first language by 98.68%. The majority of the population practised Ethiopian Orthodox Christianity with 85.08% reported as embracing that religion, while 14.81% were Muslim.</p></section>
+<section class="part"><h2>Transport</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Axum_Airport_Stehmann-1.jpg/250px-Axum_Airport_Stehmann-1.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Axum Airport terminal building. - Raimund Stehmann, GFDL &middot; <a href="https://commons.wikimedia.org/wiki/File:Axum_Airport_Stehmann-1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Axum Airport, also known as Emperor Yohannes IV Airport, is located just 5.5 km (3.4 miles) to the east of the city.</p></section>
+<section class="part"><h2>Education</h2></section>
+<section class="part"><p>Aksum University was established in May 2006 on a greenfield site, 4 km (2.5 mi) from Axum&#x27;s central area. The inauguration ceremony was held on 16 February 2007 and the current area of the campus is 107 ha (260 acres), with ample room for expansion. The establishment of a university in Axum is expected to contribute much to the ongoing development of the country in general and of the region in particular.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>أكسوم، مكتوبة أيضًا أكسوم (/ˈɑːكسوːم/ ⓘ)، هي مدينة في منطقة تيغراي في إثيوبيا ويبلغ عدد سكانها 66900 نسمة (اعتبارًا من عام 2015). إنه موقع العاصمة التاريخية لإمبراطورية أكسوميت.</p></section>
+<section class="part"><p>تقع أكسوم في المنطقة الوسطى من منطقة تيغراي، بالقرب من قاعدة جبال عدوة. يبلغ ارتفاعها 2131 مترًا (6991 قدمًا) وتحيط بها La'ilay Maychew، وهي منطقة تدار بشكل منفصل في منطقة تيغراي.</p></section>
+<section class="part"><p>في عام 1980، أضافت منظمة اليونسكو مواقع أكسوم الأثرية إلى قائمتها لمواقع التراث العالمي نظرًا لقيمتها التاريخية. قبل بداية حرب تيغراي في عام 2020، كانت أكسوم وجهة سياحية رائدة للزوار الأجانب.</p></section>
+<section class="part"><h2>القديمة</h2></section>
+<section class="part"><p>يتوفر القليل من المعلومات فيما يتعلق بالقرون الأولى لتطور أكسوم المفترض من مركز إقليمي متواضع إلى قوة مهيمنة. تشير الاكتشافات الأثرية في جوبادرا (جوبو دارا) وملاجئ أنقر باهتي الصخرية إلى بقايا العصر الحجري على مقربة. تؤكد حفريات ر. فاتوفيتش في أمبا بيتا جيورجيس فوق أكسوم صحة جذور ما قبل أكسوم لمستوطنة في أكسوم يعود تاريخها إلى القرن السابع إلى القرن الرابع قبل الميلاد تقريبًا. تثبت الحفريات في Stele Park في قلب أكسوم النشاط المستمر في تلك المنطقة منذ بداية العصر المشترك. بحلول القرن الأول الميلادي، وُصفت أكسوم بأنها "عاصمة" في محيط البحر الأحمر.</p></section>
+<section class="part"><p>أجرت العديد من البعثات الأثرية حفريات في أجزاء مختلفة من أكسوم. تم توثيق الاستخدام المبكر للمسلات أو المسلات كعلامات خطيرة، وتطور مع مرور الوقت ليشمل بعضًا من أكبر المعالم الأثرية في العالم. في البداية، كانت اللوحات الجرانيتية في المقبرة الرئيسية، التي تضم مقابر ملكية أكسوميت، وفي المقابر الأخرى حول المدينة، بسيطة وخشنة. وبعد ذلك، أصبحت بسيطة ولكن تم تلبيسها بعناية بالجرانيت، وتم نحتها في النهاية لمحاكاة الأبراج متعددة الطوابق بأسلوب معماري مميز. تتميز الهندسة المعمارية الأكسومية بكتل ضخمة من الجرانيت، وحجارة أصغر حجمًا غير مقطوعة للجدران، وملاط طيني لتثبيتها، وطوب للقبو والأقواس، وإطار خشبي خارجي يشبه "رؤوس القرود" أو بثق الزوايا المربعة. تميل الجدران إلى الانحدار إلى الداخل أثناء صعودها، وغالبًا ما تتميز بوجود عدة فتحات غائرة لمزيد من القوة. يتجلى الطراز المعماري المماثل في هياكل "القصور" الكبيرة ليس فقط في أكسوم ولكن أيضًا في مدن أخرى مثل أدوليس وماتارا. قد يعود وجود خزان كبير، يُعرف الآن باسم ماي سوم، أسفل التل المسمى ماي أوهو، إلى العصر الأكسومي، مما يشير إلى إمدادات المياه الموثوقة في المدينة. من المحتمل أن أكسوم كانت تتمتع بمنطقة زراعية مزدهرة، وهو ما يتضح من القمح المرسوم على عملات أكسوميت، والماشية الوفيرة، والغابات المحلية التي كانت تزود الحطب لعدة قرون، والصناعات المختلفة مثل تشغيل المعادن والأواني الزجاجية والفخار. تم العثور على إنجازات الأكسوميين في الهندسة المعمارية وصناعة الحجر، بالإضافة إلى أدلة على العاج وصناعة الجلود، في مقابر أكسوميت.</p></section>
+<section class="part"><p>وصف كوزماس إنديكوبليستس، الذي زار أكسوم في العقد الثاني من القرن السادس، القصر المكون من أربعة أبراج لملك إثيوبيا، والمزين بتماثيل برونزية لوحيد القرن. كما ضمت أكسوم صفوفًا من العروش الجرانيتية الضخمة، والتي من المحتمل أن تحمل تماثيل معدنية مخصصة لآلهة ما قبل المسيحية مثل أستار، وباهر، ومدر، ومحرم. تضمنت هذه العروش ألواحًا كبيرة تحمل نقوشًا، يُنسب بعضها إلى أوساناس وإيزانا وكالب وابنه وازيبا، تؤرخ حروبهم وتكون بمثابة نصب تذكارية للنصر. يذكر أحد النقوش أن إيزانا أقام عرشًا "هنا في سادو"، ومن المفترض أنه مكان في أكسوم. ضمت المكتبات في أكسوم وثائق مسيحية أساسية، وقام الرهبان الأقباط بترجمة العديد من هذه الكتب في القرنين الخامس والسادس. تمت ترجمة الكتاب المقدس إلى اللغة الجعزية، والنسخة الوحيدة الكاملة الباقية من كتاب أخنوخ موجودة باللغة الجعزية.</p></section>
+<section class="part"><p>توقف الاتصال مع الإمبراطورية البيزنطية بعد أن استولى العرب على مقاطعاتها الشرقية، ونتيجة لذلك، أصبحت أكسوم أكثر فقراً وأكثر عزلة. لم تعد العاصمة السياسية لمملكة أكسوم في وقت ما بعد القرن الثامن، وتم نقلها إلى الجنوب. هناك نقش، وضعه شخص يدعى حسني دانوئيل، يذكر نجاحه في إخضاع ملك أكسوم وتحويل المدينة إلى رافد لمملكته في القرن التاسع. ومن المتصور أن الضرر البيئي امتد إلى المنطقة المحيطة بأكسوم بسبب الطلب المتزايد على المواد الغذائية والحطب. ربما أصبحت المنطقة المحيطة بالمدينة في نهاية المطاف غير قادرة على دعم سكان مركز سياسي كبير. بحلول نهاية القرن التاسع، كانت أكسوم مهجورة إلى حد كبير وتحولت إلى أنقاض.</p></section>
+<section class="part"><h2>العصور الوسطى</h2></section>
+<section class="part"><p>برزت المدينة مرة أخرى بعد صعود السلالة السليمانية، وأصبحت العاصمة الروحية للإمبراطورية الإثيوبية. يتم أحيانًا اكتشاف مجموعة من وثائق الجعز، التي تشمل تاريخًا أسطوريًا موجزًا ​​لأكسوم، ومواثيق الأراضي، والمواد الأخرى ذات الصلة، والمعروفة باسم كتاب أكسوم، ضمن كتب مخطوطة جنبًا إلى جنب مع كتاب كيبرا ناجاست وأعمال أخرى. يوفر هذا التجميع العديد من الأفكار حول ممتلكات الكنيسة والتاريخ اللاحق للمدينة. كان للمدينة أيضًا حاكمها الخاص المعروف باسم نيبور عيد، والذي كان أيضًا من كبار الشخصيات في الكنيسة. كتب "كبرى ناجاست" نيبور عيد يسحق من أكسوم، ولكن لم يتم ذكر أكسوم بالاسم في الكتاب. وبدلا من ذلك، تسمى "مدينة المملكة" دبرة مكادة.</p></section>
+<section class="part"><p>تم ترميم أكسوم سيون على يد داويت الأول في عام 1406. ويُشاع أنه يضم تابوت العهد الكتابي، الذي توجد فيه الألواح الحجرية التي كُتبت عليها الوصايا العشر. وخضع زارا يعقوب لتتويجه هناك عام 1436 واستمر في الإقامة في أكسوم لمدة ثلاث سنوات. وفي وقت لاحق، اختار عدد قليل من الملوك الآخرين أيضًا أكسوم كموقع لحفلات تتويجهم. تضمنت هذه الطقوس الفريدة قطع الحبل الذي كانت تحمله "بنات أكسوم"، رمزًا لصعود الملك إلى "ملك صهيون". كانت العروش الحجرية القديمة في أكسوميت بمثابة كراسي تتويج، على الرغم من أن "التتويج" نفسه كان يشتمل على طقوس مسحة وتنغيم، يتبعها قداس في الكنيسة.</p></section>
+<section class="part"><p>وصفها فرانسيسكو ألفاريس، وهو مبشر ومستكشف برتغالي قضى ثمانية أشهر في أكسوم في عشرينيات القرن السادس عشر، بأنها "مدينة كبيرة بها منازل جيدة جدًا وآبار مياه جيدة جدًا وأعمال بناء جميلة جدًا، وأيضًا في معظم المنازل تماثيل قديمة لأسود وكلاب وطيور، وكلها مصنوعة بشكل جيد من الحجر الصلب والناعم للغاية". كما وصف كنيسة سيدة صهيون والمسلات والعروش وغيرها من الهياكل. كتب في وصف الكنيسة: "كنيسة نبيلة جدًا، أول كنيسة كانت في إثيوبيا: اسمها مريم سيون. يقولون إنها سميت بهذا الاسم لأن حجر مذبحها جاء من صهيون. في هذا البلد (كما يقولون) لديهم عادة تسمية الكنائس دائمًا بحجر المذبح، لأنه مكتوب عليه اسم القديس الشفيع. هذا الحجر الذي لديهم في هذه الكنيسة، يقولون إن الرسل أرسلوه من جبل صهيون. هذه الكنيسة كبيرة جدًا، بها خمسة ممرات ذات عرض جيد وطول كبير، مقببة من الأعلى، وجميع الأقبية مغلقة، والسقف والجوانب كلها مطلية، وفي الأسفل، جسد الكنيسة مصنوع بشكل جيد من الحجر المقطوع، ولها سبعة مصليات، جميعها ظهورها إلى الشرق، ومذابحها مزخرفة بشكل جيد، ولها جوقة على طرازنا، إلا أنها منخفضة، ويصلون إلى السقف المقبب برؤوسهم وللكنيسة دائرة كبيرة جدًا، مرصوفة بالحجارة مثل أغطية المقابر، وتتكون من سور مرتفع جدًا، وهو غير مغطى مثل الكنائس الأخرى، ولكنه يترك مفتوحًا. وهذه الكنيسة لها سور كبير، وهي أيضًا محاطة بسياج آخر أكبر، مثل السور المحيط ببلدة أو مدينة كبيرة، وداخل هذا السياج مجموعات جميلة من المباني من طابق واحد، وكلها تتدفق مياهها بواسطة تماثيل قوية من الأسود والكلاب الحجرية. الألوان]. يوجد داخل هذا السور الكبير قصران، أحدهما على اليمين والآخر على اليسار، ينتميان إلى عميدي الكنيسة، والبيوت الأخرى للشرائع والرهبان.</p></section>
+<section class="part"><p>قاد زعيم عدل أحمد بن إبراهيم الغازي غزو أكسوم في القرن السادس عشر. تم نهب أكسوم وإحراقها عام 1535 على يد قوات أحمد بن إبراهيم الغازي الذي دمّر الكنيسة التي وصفها ألفاريس. قبل نهب المدينة، تسرد وثيقة في كتاب أكسوم 1705 قطعة ذهبية بالإضافة إلى العديد من العناصر الأخرى من أكسوم التي وزعتها لبنا دينغل على مختلف الحكام لإنقاذهم من الدمار، ويسجل مؤرخ أحمد أنه تمت إزالة قطعة حجرية كبيرة في هذا الوقت من أجل الأمان إلى "طبر".</p></section>
+<section class="part"><p>أكد مانويل دي ألميدا الذي زارها بعد تشنجات أحمد بن إبراهيم الغازي مدى الخراب الذي حل بأكسوم في القرن السادس عشر، وعلق قائلاً إنه كان عدد سكانها في ذلك الوقت حوالي 100 نسمة فقط حيث توجد آثار في كل مكان يمكن رؤيتها.</p></section>
+<section class="part"><p>أعيد بناء المدينة في عام 1580 على يد الإمبراطور سارسا دينجل الذي قام بترميم الكنيسة وتتويجه هناك.</p></section>
+<section class="part"><h2>القرن السابع عشر</h2></section>
+<section class="part"><p>في 1604/05 زار المدينة اليسوعي فيرناو غيريرو، وذكر أن الكنيسة بها صحن وممران وسقف من القش. من الممكن أن تكون بعض عناصر الهندسة المعمارية الداخلية للكنيسة السابقة قد استمرت، بما في ذلك الجدران الخارجية التي تقع داخلها الكنيسة الجديدة الأصغر حجمًا. في عام 1608، أثناء تتويج سوسينيوس الأول في أكسوم، أقيم القداس في هذا الموقع. ولكن في عام 1611، تم نهب أكسوم من قبل الأورومو، الذين أشعلوا النار في الكنيسة. بيدرو بايز الذي زار أكسوم في حوالي عام 1620 رأى فقط حوالي 150-200 منزلًا من الطين، وكتب مانويل باراداس أن أكسوم لم تكن أكثر من قرية صغيرة.</p></section>
+<section class="part"><p>في عام 1655، قام فاسيليدس بترميم الكنيسة. وقد احتفلت ابنته الأميرة يوديت بتكريسها، حيث قدمت "كمية لا حصر لها من المال"، حتى أصبحت الكنيسة "رائعة ورائعة". في عام 1678، قام المتمردون بقيادة رأس فارس، حاكم سالاوا، بإحراق أكسوم، لكن الكنيسة نجت لتخدم في تتويج إياسو الأول في عام 1693.</p></section>
+<section class="part"><h2>القرن الثامن عشر</h2></section>
+<section class="part"><p>المسافر الفرنسي تشارلز جاك بونسيت [الاب] زار أكسوم (التي أطلق عليها اسم "هيليني") في عام 1700، واصفًا اللوحات والكنيسة. ترك جيمس بروس أيضًا أوصافًا للبلدة القديمة، التي كانت تتكون في عصره، حسب تقديره، من حوالي 600 منزل. كان يعتقد أن أكسوم كانت في الأساس من أعمال البطالمة، ونسب الفضل في معظم الآثار إلى بطليموس الثالث يورجيتيس.</p></section>
+<section class="part"><p>بعد تراجع السلطة الإمبراطورية في فترة زميني مصافنت، سقطت أكسوم تحت سيطرة حكام تيغراي. أحدهم، وولد سيلاسي، سيمنح كنيسة القديسة مريم منحة أرض في عام 1794.</p></section>
+<section class="part"><h2>القرن التاسع عشر</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Salt_and_Havell_%281809%29_The_Obelisk_at_Axum.png/250px-Salt_and_Havell_%281809%29_The_Obelisk_at_Axum.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Sketch of the Obelisk of Axum by Henry Salt, 1809 - Daniel Havell / After Henry Salt, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Salt_and_Havell_%281809%29_The_Obelisk_at_Axum.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وفقًا للمبشر صموئيل جوبات، كانت أكسوم في أوائل القرن التاسع عشر في وضع اقتصادي جيد، حيث كانت تقع في "سهل خصب واسع" كان "مزروعًا بشكل غني". وبصرف النظر عن الآثار، كانت المستوطنة مكونة بالكامل تقريبًا من أكواخ مستديرة ذات أسقف من القش.</p></section>
+<section class="part"><p>أعطى أمير الحرب ووبي هيلا مريم منحة أرض لكنيسة القديسة مريم في ميثاق غير مؤرخ.</p></section>
+<section class="part"><p>في 12 يناير 1872، توج يوهانس الرابع إمبراطورًا على إثيوبيا في مدينة أكسوم.</p></section>
+<section class="part"><p>في فبراير 1893، سافر المستكشفان البريطانيان جيمس ثيودور بنت وزوجته مابيل بنت بالقارب إلى مصوع على الساحل الغربي للبحر الأحمر. ثم شقوا طريقهم برًا للتنقيب في أكسوم ويها، على أمل البحث في الروابط المحتملة بين شبكات التجارة المبكرة والثقافات على جانبي البحر الأحمر. وصلوا إلى أكسوم بحلول 24 فبراير 1893، لكن عملهم تقلص بسبب التوترات بين المحتلين الإيطاليين وأمراء الحرب المحليين، جنبًا إلى جنب مع التداعيات المستمرة للحرب الإيطالية الإثيوبية الأولى، وكان عليهم التراجع سريعًا بحلول نهاية مارس إلى زولا للعودة إلى إنجلترا.</p></section>
+<section class="part"><p>كتب الصحفي البريطاني أوغسطس بي وايلد بعد زيارة أكسوم في عام 1897: "بعد كل هطول أمطار غزيرة، تُغسل العملات القديمة من التربة، وكان الأولاد المحليون سعداء بمرافقة شخص غريب في المكان. لقد كانوا قنافذ صغيرة ذكية وحادة العينين اهتموا كثيرًا بالبحث عن الأشياء الغريبة، على الرغم من أنه ما لم يكن هناك شخص لمكافأتهم على العثور على العملات القديمة، فلن يكلفوا أنفسهم عناء التقاطها، لأنها لا قيمة لها بالنسبة لهم".</p></section>
+<section class="part"><h2>القرن العشرين</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Littmann_gruppenfoto.JPG/250px-Littmann_gruppenfoto.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>German &quot;Aksum Expedition&quot;, February 1906. From left: Theodor von Lüpke, Dr. Erich Kaschke, Dejazmach Gebreselassie Bariagaber (Governor of Tigray), Enno Littmann and Daniel Krencker - FU-Berlin, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Littmann_gruppenfoto.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تم التحقيق في بقايا أكسوميت في عام 1906 من قبل بعثة أثرية ألمانية مهمة بقيادة العالم الشهير إينو ليتمان.</p></section>
+<section class="part"><p>في وقت مبكر من الحرب الإيطالية الإثيوبية الثانية، استولت القوات الإيطالية على أكسوم في أكتوبر 1935. في عام 1937، تم كسر مسلة أكسوم التي يبلغ ارتفاعها 24 مترًا (79 قدمًا) وعمرها 1700 عام، إلى خمسة أجزاء من قبل الإيطاليين وشحنها إلى روما ليتم تشييدها. تعتبر المسلة على نطاق واسع واحدة من أفضل الأمثلة الهندسية من ذروة إمبراطورية أكسوميت. وعلى الرغم من اتفاق الأمم المتحدة عام 1947 على إعادة المسلة، إلا أن إيطاليا رفضت، مما أدى إلى نزاع دبلوماسي طويل الأمد مع الحكومة الإثيوبية، التي تعتبر المسلة رمزا للهوية الوطنية.</p></section>
+<section class="part"><p>خلال الحرب الأهلية الإثيوبية، في 30 مارس 1989، قصفت القوات الجوية الإثيوبية أكسوم من الجو وقتل ثلاثة أشخاص.</p></section>
+<section class="part"><h2>القرن الحادي والعشرين</h2></section>
+<section class="part"><p>في أبريل 2005، أعادت إيطاليا أخيرًا قطع المسلة إلى أكسوم وسط ابتهاج رسمي وعام كبير؛ كما غطت إيطاليا تكاليف التحويل البالغة 4 ملايين دولار أمريكي. تولت اليونسكو مسؤولية إعادة تركيب هذه المسلة في أكسوم، وبحلول نهاية يوليو 2008، تم إعادة تركيب المسلة. تم الكشف عنه في 4 سبتمبر 2008.</p></section>
+<section class="part"><p>خلال حرب تيغراي، قُتل ما بين 100 و800 مدني على يد الجيش الإريتري [مشكوك فيه – ناقش] في الفترة ما بين 28 نوفمبر و15 ديسمبر 2020.</p></section>
+<section class="part"><h2>المواقع الرئيسية في أكسوم</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Stela_aksum.jpg/250px-Stela_aksum.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>King Ezana&#x27;s Stele, in Axum, Ethiopia - CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Stela_aksum.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>الآثار الأكسوميتية الرئيسية في المدينة هي شواهد. يبلغ عمر هذه المسلات حوالي 1700 عام وأصبحت رمزًا لهوية الشعب الإثيوبي. أكبر عدد موجود في منتزه Northern Stelae Park، ويصل طوله إلى 33 مترًا (108 قدمًا) [أ 1] المسلة العظيمة، التي يُعتقد أنها سقطت وتكسرت أثناء البناء. تمت إزالة مسلة أكسوم [أ 2] من قبل الجيش الإيطالي في عام 1937، وعادت إلى إثيوبيا في عام 2005 وأعيد تركيبها في 31 يوليو 2008. والمسلة التالية الأطول هي مسلة الملك إيزانا التي يبلغ ارتفاعها 24 مترًا (79 قدمًا). ثلاثة لوحات أخرى يبلغ ارتفاعها 18.2 مترًا (60 قدمًا)، [أ 4] ارتفاعها 15.8 مترًا (52 قدمًا)، [5] ارتفاعها 15.3 مترًا (50 قدمًا). يُعتقد أن اللوحات تشير إلى القبور، وكان من الممكن أن تحتوي على أقراص معدنية مثبتة على جوانبها، والتي تم نحتها أيضًا بتصميمات معمارية. تتخلل لوحات جوديت الواقعة إلى الغرب من المدينة، على عكس المنطقة الشمالية، مقابر تعود إلى القرن الرابع في الغالب.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ark_of_the_Covenant_church_in_Axum_Ethiopia.jpg/250px-Ark_of_the_Covenant_church_in_Axum_Ethiopia.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Chapel of the Tablet - Adam Cohn, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Ark_of_the_Covenant_church_in_Axum_Ethiopia.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>ومن المعالم الرئيسية الأخرى للمدينة كنائس السيدة مريم العذراء القديمة والجديدة. تم بناء كنيسة السيدة مريم العذراء في صهيون عام 1665 على يد الإمبراطور فاسيليدس ويقال إنها كانت تضم في السابق تابوت العهد. يُعتقد أن الكاتدرائية الأصلية، التي قيل إن إيزانا بناها وتمت زيادتها عدة مرات بعد ذلك، كانت ضخمة وتضم ما يقدر بنحو 12 بلاطة. وقد أحرقها جوديت وسويها بالأرض، ثم أعيد بناؤها ثم دمرت مرة أخرى خلال الحرب الحبشية-العدالية في القرن السادس عشر. أعيد بناؤها مرة أخرى من قبل الإمبراطور جيلاوديوس (أكملها شقيقه وخليفته الإمبراطور ميناس) واستبدل الإمبراطور فاسيليدس هذا الهيكل بالهيكل الحالي. يُسمح للرجال فقط بالدخول إلى كاتدرائية القديسة مريم القديمة (يقول البعض نتيجة تدمير الكنيسة الأصلية على يد جوديت). تقع كاتدرائية القديسة مريم صهيون الجديدة بجوار الكاتدرائية القديمة، وقد تم بناؤها للوفاء بتعهد الإمبراطور هيلا سيلاسي لسيدة صهيون بتحرير إثيوبيا من الاحتلال الفاشي. بنيت على الطراز البيزنطي الجديد، وبدأ العمل في الكاتدرائية الجديدة في عام 1955، ويسمح بدخولها للنساء. قطع الإمبراطور هيلا سيلاسي زيارة الدولة للملكة إليزابيث الثانية للسفر إلى أكسوم لحضور تدشين الكاتدرائية الجديدة وتقديم إجلال شخصي، مما يوضح أهمية هذه الكنيسة في الإمبراطورية الإثيوبية. زارت الملكة إليزابيث الكاتدرائية بعد أيام قليلة. يوجد بين الكاتدرائيتين كنيسة صغيرة تُعرف باسم كنيسة اللوح، تم بناؤها في نفس وقت بناء الكاتدرائية الجديدة، ويُعتقد أنها تضم ​​تابوت العهد. وقد دفعت زوجة الإمبراطور هيلا سيلاسي، الإمبراطورة منين أصفاو، تكاليف بنائه من أموالها الخاصة. الدخول إلى الكنيسة مغلق أمام الجميع باستثناء الراهب الحارس الذي يقيم هناك. حتى أن الدخول ممنوع على بطريرك الكنيسة الأرثوذكسية وإمبراطور إثيوبيا أثناء الحكم الملكي. تعد الكاتدرائيتان ومصلى الفلك محور الحج ويعتبران أقدس المواقع في إثيوبيا لأعضاء كنيستها الأرثوذكسية.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Aksum%2C_iscrizione_di_re_ezana%2C_in_greco%2C_sabeo_e_ge%27ez%2C_330-350_dc_ca._10.jpg/250px-Aksum%2C_iscrizione_di_re_ezana%2C_in_greco%2C_sabeo_e_ge%27ez%2C_330-350_dc_ca._10.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Ezana Stone, engraved from AD 330 to 356, is written in ancient Ge&#x27;ez, Sabaean and Greek. - Sailko, CC BY 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Aksum%2C_iscrizione_di_re_ezana%2C_in_greco%2C_sabeo_e_ge%27ez%2C_330-350_dc_ca._10.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تشمل عوامل الجذب الأخرى في أكسوم المتاحف الأثرية والإثنوغرافية، وحجر إزانا المكتوب باللغات السبئية والجعزية واليونانية القديمة بطريقة مشابهة لحجر رشيد، وقبر الملك بازن (مغليث يعتبر أحد أقدم الهياكل)، وما يسمى بحمام ملكة سبأ (في الواقع خزان)، وتاخا مريم من القرن الرابع وقصور دونجور من القرن السادس، ودير بنتاليون و أبا ليقانوس وعلى بعد حوالي 2 كم (1.2 ميل) غربًا يوجد الفن الصخري المسمى لبؤة جوبيدرا.</p></section>
+<section class="part"><h2>المناخ</h2></section>
+<section class="part"><p>يصنف نظام تصنيف مناخ كوبن-جيجر مناخ أكسوم على أنه مرتفعات شبه استوائية (Cwb)، على الرغم من أنه قريب جدًا من كونه مناخًا شبه جاف (BSh/BSk).</p></section>
+<section class="part"><h2>التركيبة السكانية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Aksum%2C_Tigray.jpg/250px-Aksum%2C_Tigray.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Axum in February 2022 - Rod Waddington, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Aksum%2C_Tigray.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وفقًا للوكالة المركزية للإحصاء في إثيوبيا (CSA)، اعتبارًا من 1 يوليو 2012، كان عدد سكان مدينة أكسوم يقدر بـ 56,576 نسمة. وأشار التعداد إلى أن 30293 من السكان من الإناث و 26283 من الذكور.</p></section>
+<section class="part"><p>وأظهر التعداد الوطني لعام 2007 أن عدد سكان البلدة كان 44,647 نسمة، منهم 20,741 ذكراً و23,906 أنثى). قال غالبية السكان إنهم يمارسون المسيحية الأرثوذكسية الإثيوبية، حيث ذكر 88.03% أن ذلك هو دينهم، بينما كان 10.89% من السكان مسلمين.</p></section>
+<section class="part"><p>في كتاب صدر عام 1969 عن رحلتها عبر إثيوبيا سيرًا على الأقدام، ذكرت كاتبة الرحلات الأيرلندية ديرفلا ميرفي أن عدد سكان أكسوم كان "حوالي 20000" منهم 500 من رجال الدين.</p></section>
+<section class="part"><p>أفاد التعداد الوطني لعام 1994 أن عدد سكان المدينة يبلغ 27,148 نسمة، منهم 12,536 رجلاً و14,612 امرأة. أكبر مجموعة عرقية تم الإبلاغ عنها هي التيغرايون بنسبة 98.54%، وتم التحدث بالتغرينية كلغة أولى بنسبة 98.68%. يمارس غالبية السكان المسيحية الأرثوذكسية الإثيوبية، حيث أفاد 85.08% منهم بأنهم يعتنقون هذا الدين، بينما كان 14.81% مسلمين.</p></section>
+<section class="part"><h2>النقل</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Axum_Airport_Stehmann-1.jpg/250px-Axum_Airport_Stehmann-1.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Axum Airport terminal building. - Raimund Stehmann, GFDL &middot; <a href="https://commons.wikimedia.org/wiki/File:Axum_Airport_Stehmann-1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يقع مطار أكسوم، المعروف أيضًا باسم مطار الإمبراطور يوهانس الرابع، على بعد 5.5 كيلومتر (3.4 ميل) شرق المدينة.</p></section>
+<section class="part"><h2>التعليم</h2></section>
+<section class="part"><p>تأسست جامعة أكسوم في مايو 2006 على موقع أخضر، على بعد 4 كم (2.5 ميل) من المنطقة المركزية في أكسوم. أقيم حفل الافتتاح في 16 فبراير 2007 وتبلغ المساحة الحالية للحرم الجامعي 107 هكتارًا (260 فدانًا)، مع وجود مساحة واسعة للتوسع. من المتوقع أن يساهم إنشاء جامعة في أكسوم كثيرًا في التنمية المستمرة للبلاد بشكل عام والمنطقة بشكل خاص.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="mero">Meroë</a></div></div></div>
+
+<div class="rate" data-k="axum" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=14.1208,38.7278" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Axum" target="_blank" rel="noopener">Wikipedia &mdash; Axum</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Jim Williams, CC BY-SA 3.0 igo.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Axum" target="_blank" rel="noopener">ويكيبيديا &mdash; Axum</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Jim Williams, CC BY-SA 3.0 igo.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

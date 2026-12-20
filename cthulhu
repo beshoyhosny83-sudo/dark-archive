@@ -1,0 +1,281 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Cthulhu" data-title-ar="Cthulhu"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cthulhu &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/cthulhu"><meta property="og:url" content="https://strange-history.pages.dev/cthulhu"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Cthulhu"><meta property="og:description" content="Its head is depicted as similar to the entirety of a gigantic octopus, with an unknown number of tentacles surrounding its supposed mouth.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/f/fc/Cthulhu3.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Sea mysteries" data-ar="أسرار البحار">Sea mysteries</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Cthulhu3.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Sea mysteries" data-ar="أسرار البحار">Sea mysteries</div><h1 data-en="Cthulhu" data-ar="Cthulhu">Cthulhu</h1>
+<p class="hook" data-en="Cthulhu is a fictional cosmic entity created by writer H." data-ar="">Cthulhu is a fictional cosmic entity created by writer H.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>7 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,551 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Cthulhu is a fictional cosmic entity created by writer H. P. Lovecraft. The character was introduced in his short story &quot;The Call of Cthulhu&quot;, published by the American pulp magazine Weird Tales in 1928. Considered a Great Old One within the pantheon of Lovecraftian cosmic entities, he is depicted as a gigantic entity worshipped by cultists, in a green humanoid form incorporating visual elements similar to an octopus and a dragon. As the namesake of the Lovecraft-inspired Cthulhu Mythos, Cthulhu has since been featured in numerous pop culture references.</p></section>
+<section class="part"><h2>Etymology, spelling, and pronunciation</h2></section>
+<section class="part"><p>Invented by Lovecraft in 1926, the name Cthulhu was probably chosen to echo the word chthonic (Ancient Greek &quot;of the earth&quot;), as apparently suggested by Lovecraft himself at the end of his 1923 tale &quot;The Rats in the Walls&quot;. The chthonic, or earth-dwelling, spirit has precedents in numerous ancient and medieval mythologies, often guarding mines and precious underground treasures, notably in the Germanic dwarfs and the Greek Chalybes, Telchines, or Dactyls.</p></section>
+<section class="part"><p>Lovecraft transcribed the pronunciation of Cthulhu as Khlûl′-hloo, and said, &quot;the first syllable pronounced gutturally and very thickly. The &#x27;u&#x27; is about like that in &#x27;full&#x27;, and the first syllable is not unlike &#x27;klul&#x27; in sound, hence the &#x27;h&#x27; represents the guttural thickness&quot; yielding something akin to /qlʊlʕluː/. According to Lovecraft, this is merely the closest that the human vocal apparatus can come to reproducing the syllables of an alien language. S. T. Joshi points out, however, that Lovecraft gave different pronunciations on different occasions. Cthulhu has also been spelled in many other ways, including Tulu, Katulu, and Kutulu.</p></section>
+<section class="part"><p>After Lovecraft&#x27;s death, Chaosium stated in the Call of Cthulhu role-playing game: &quot;we say it kuh-THOOL-hu&quot; (/kəˈθuːluː/), while noting that Lovecraft pronounced it differently. The pronunciation /kəˈtuːluː/ is also used.</p></section>
+<section class="part"><h2>Description</h2></section>
+<section class="part"><p>In &quot;The Call of Cthulhu&quot;, H. P. Lovecraft describes a statue of Cthulhu as: &quot;A monster of vaguely anthropoid outline, but with an octopus-like head whose face was a mass of feelers, a scaly, rubbery-looking body, prodigious claws on hind and fore feet, and long, narrow wings behind.&quot; A carving of Cthulhu is described thus: &quot;It seemed to be a sort of monster, or symbol representing a monster, of a form which only a diseased fancy could conceive. If I say that my somewhat extravagant imagination yielded simultaneous pictures of an octopus, a dragon, and a human caricature, I shall not be unfaithful to the spirit of the thing. A pulpy, tentacled head surmounted a grotesque and scaly body with rudimentary wings.&quot;</p></section>
+<section class="part"><p>Johansen in &quot;The Call of Cthulhu&quot; states that &quot;The Thing cannot be described—there is no language for such abysms of shrieking and immemorial lunacy, such eldritch contradictions of all matter, force, and cosmic order. A mountain walked or stumbled.&quot; Cthulhu is described again shortly thereafter as a &quot;mountainous monstrosity&quot;. His age is described to be at least &quot;vigintillions of years&quot;. He is also said to have cast spells which preserved the Great Old Ones until their reawakening.</p></section>
+<section class="part"><p>Cthulhu is said to be hundreds of meters tall, with webbed, human-looking arms and legs. Its head is depicted as similar to the entirety of a gigantic octopus, with an unknown number of tentacles surrounding its supposed mouth.</p></section>
+<section class="part"><h2>Publication history</h2></section>
+<section class="part"><p>The short story that first mentions Cthulhu, &quot;The Call of Cthulhu&quot;, was published in Weird Tales in 1928, and established the character as a malevolent entity, hibernating within R&#x27;lyeh, an underwater city in the South Pacific. The imprisoned Cthulhu is apparently the source of constant subconscious anxiety for all mankind, and is also the object of worship, both by many human cults (including some within New Zealand, Greenland, Louisiana, and the Chinese mountains) and by other Lovecraftian monsters (called Deep Ones and Mi-Go). The short story asserts the premise that, while currently trapped, Cthulhu will eventually return. His worshippers chant &quot;Ph&#x27;nglui mglw&#x27;nafh Cthulhu R&#x27;lyeh wgah&#x27;nagl fhtagn&quot; (&quot;In his house at R&#x27;lyeh, dead Cthulhu waits dreaming&quot;).</p></section>
+<section class="part"><p>Lovecraft conceived a detailed genealogy for Cthulhu (published as &quot;Letter 617&quot; in Selected Letters) and made the character a central reference in his works. The short story &quot;The Dunwich Horror&quot; (1928) refers to Cthulhu, while The Whisperer in Darkness (1930) hints that one of his characters knows the creature&#x27;s origins (&quot;I learned whence Cthulhu first came, and why half the great temporary stars of history had flared forth.&quot;) The 1931 novella At the Mountains of Madness refers to the &quot;star-spawn of Cthulhu&quot;, who warred with another race called the Elder Things before the dawn of man.</p></section>
+<section class="part"><p>August Derleth, a correspondent of Lovecraft&#x27;s, used the creature&#x27;s name to identify the system of lore employed by Lovecraft and his literary successors, the Cthulhu Mythos. From 1932-33, Derleth wrote the short story &quot;The Return of Hastur&quot;, and proposed two groups of opposed cosmic entities:</p></section>
+<section class="part"><p>the Old or Ancient Ones, the Elder Gods, of cosmic good, and those of cosmic evil, bearing many names, and themselves of different groups, as if associated with the elements and yet transcending them: for there are the Water Beings, hidden in the depths; those of Air that are the primal lurkers beyond time; those of Earth, horrible animate survivors of distant eons.: 256</p></section>
+<section class="part"><p>According to Derleth&#x27;s scheme, &quot;Great Cthulhu is one of the Water Elementals&quot; and was engaged in an age-old arch-rivalry with a designated air elemental, Hastur the Unspeakable, described as Cthulhu&#x27;s &quot;half-brother.&quot;: 256, 266 Based on this framework, Derleth wrote a series of short stories published in Weird Tales (1944–1952) and collected as The Trail of Cthulhu, depicting the struggle of a Dr. Laban Shrewsbury and his associates against Cthulhu and his minions. In addition, Cthulhu is referenced in Derleth&#x27;s 1945 novel The Lurker at the Threshold published by Arkham House. The novel can also be found in The Watchers Out of Time and Others, a collection of stories from Derleth&#x27;s interpretations of Lovecraftian Mythos published by Arkham House in 1974.</p></section>
+<section class="part"><p>Derleth&#x27;s interpretations have been criticized by Lovecraft enthusiast Michel Houellebecq, among others. Houellebecq&#x27;s H. P. Lovecraft: Against the World, Against Life (2005) decries Derleth for attempting to reshape Lovecraft&#x27;s strictly amoral continuity into a stereotypical conflict between forces of objective good and evil.</p></section>
+<section class="part"><p>In Brian Lumley&#x27;s Titus Crow series, Cthulhu is depicted as the king of the Great Old Ones—with the exception of Azathoth—a departure from the traditional canon. In this series, Cthulhu is depicted as a deity of higher rank than Yog-Sothoth and Nyarlathotep; he forms the Cthulhu Cycle Deities, centered around himself, and is in conflict with his blood relative, the Elder God Kthanid. It is also suggested that the entity Johansen encountered was not Cthulhu himself, but merely one of his Star-Spawn.</p></section>
+<section class="part"><p>In John Glasby&#x27;s &quot;A Shadow from the Aeons&quot;, Cthulhu is seen by the narrator roaming the riverbank near Dominic Waldron&#x27;s castle, and roaring.</p></section>
+<section class="part"><p>The character&#x27;s influence also extended into gaming literature; games company TSR included an entire chapter on the Cthulhu mythos (including character statistics) in the first printing of Dungeons &amp; Dragons sourcebook Deities &amp; Demigods (1980). TSR, however, were unaware that Arkham House, which asserted copyright on almost all Lovecraft literature, had already licensed the Cthulhu property to game company Chaosium. Although Chaosium stipulated that TSR could continue to use the material if each future edition featured a published credit to Chaosium, TSR refused and the material was removed from all subsequent editions. Cthulhu returned to the setting in the 2026 sourcebook Ravenloft: The Horrors Within.</p></section>
+<section class="part"><h2>Politics</h2></section>
+<section class="part"><p>Cthulhu has appeared as a parody candidate in several elections, including the 2010 Polish presidential election and the 2012 and 2016 US presidential elections. The faux campaigns usually satirize voters who claim to vote for the &quot;lesser evil&quot;. &quot;Cthulhu for America&quot; ran during the 2016 American presidential election, drawing comparisons with other satirical presidential candidates such as Vermin Supreme. The organization had a platform that included the legalization of human sacrifice, driving all Americans insane, and an end to peace.</p></section>
+<section class="part"><h2>Science</h2></section>
+<section class="part"><p>Several organisms have been named after Cthulhu, including the California spider Pimoa cthulhu, the New Guinea moth Speiredonia cthulhui, and Sollasina cthulhu, a fossil echinoderm. Two microorganisms that assist in the digestion of wood by termites have been named after Cthulhu and Cthulhu&#x27;s &quot;daughter&quot; Cthylla: Cthulhu macrofasciculumque and Cthylla microfasciculumque.</p></section>
+<section class="part"><p>In 2014, science and technology scholar Donna Haraway gave a talk, &quot;Anthropocene, Capitalocene, Chthulucene: Staying with the Trouble&quot;, in which she proposed the term Chthulucene as an alternative for the concept of the Anthropocene era, due to the entangling interconnectedness of all supposedly individual beings. Haraway has denied any indebtedness to Lovecraft&#x27;s Cthulhu, claiming that her chthulu is derived from Greek khthonios, &quot;of the earth&quot;. However, the Lovecraft character is much closer to her coined term than the Greek root, and her description of its meaning coincides with Lovecraft&#x27;s idea of the apocalyptic, multitentacled threat of Cthulhu to collapse civilization into an endless dark horror: &quot;Chthulucene does not close in on itself; it does not round off; its contact zones are ubiquitous and continuously spin out loopy tendrils.&quot;</p></section>
+<section class="part"><p>In July 2015, an elongated, dark region along the equator of Pluto, initially referred to as &quot;the Whale&quot;, was proposed to be named &quot;Cthulhu Regio&quot;, by the NASA team responsible for the New Horizons mission. The team changed the informal name to &quot;Cthulhu Macula&quot; later that year, as they considered it to be a macula. The International Astronomical Union did not follow the proposal, and the feature was officially named &quot;Belton Regio&quot; in 2023.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>Cthulhu هو كيان كوني خيالي أنشأه الكاتب H. P. Lovecraft. تم تقديم الشخصية في قصته القصيرة "نداء كثولو"، التي نشرتها مجلة اللب الأمريكية حكايات غريبة في عام 1928. يعتبر شخصية قديمة عظيمة ضمن مجمع الكيانات الكونية لوفكرافت، وقد تم تصويره على أنه كيان عملاق يعبده الطوائف، في شكل بشري أخضر يتضمن عناصر بصرية مشابهة للأخطبوط والتنين. كاسم لـ Cthulhu Mythos المستوحى من Lovecraft، ظهر Cthulhu منذ ذلك الحين في العديد من مراجع الثقافة الشعبية.</p></section>
+<section class="part"><h2>علم أصول الكلمات والتهجئة والنطق</h2></section>
+<section class="part"><p>اخترعه Lovecraft في عام 1926، وربما تم اختيار اسم Cthulhu لتكرار الكلمة chthonic (اليونانية القديمة "الأرض")، كما اقترحه Lovecraft نفسه على ما يبدو في نهاية قصته عام 1923 "الفئران في الجدران". الروح الكاثونية، أو التي تسكن الأرض، لها سوابق في العديد من الأساطير القديمة والعصور الوسطى، وغالبًا ما تحرس المناجم والكنوز الثمينة تحت الأرض، لا سيما في الأقزام الجرمانية والتشاليبس اليونانية، أو التيلكينات، أو الدكتيلات.</p></section>
+<section class="part"><p>قام Lovecraft بنسخ نطق Cthulhu كـ Khlûl′-hloo، وقال: "يتم نطق المقطع الأول حلقيًا وبكثافة شديدة. و"u" يشبه ذلك في "كامل"، والمقطع الأول لا يختلف عن "klul" في الصوت، ومن ثم يمثل الحرف "h" سمك الحلق" مما يؤدي إلى شيء مشابه لـ /qlʊlʕluː/. وفقًا للوفركرافت، هذا هو أقرب ما يمكن للجهاز الصوتي البشري أن يصل إليه لإعادة إنتاج مقاطع لغة غريبة. ومع ذلك، يشير S. T. Joshi إلى أن Lovecraft أعطى نطقًا مختلفًا في مناسبات مختلفة. تمت كتابة Cthulhu أيضًا بعدة طرق أخرى، بما في ذلك Tulu وKatulu وKutulu.</p></section>
+<section class="part"><p>بعد وفاة Lovecraft، صرح Chaosium في لعبة لعب الأدوار Call of Cthulhu: "نقولها kuh-THOOL-hu" (/kəˈθuːluː/)، مع الإشارة إلى أن Lovecraft نطقها بشكل مختلف. النطق /kəˈtuːluː/ يستخدم أيضا.</p></section>
+<section class="part"><h2>الوصف</h2></section>
+<section class="part"><p>في "نداء كثولو"، يصف H. P. Lovecraft تمثال كثولو بأنه: "وحش ذو مخطط بشري غامض، ولكن برأس يشبه الأخطبوط ووجهه عبارة عن كتلة من أجهزة الاستشعار، وجسم متقشر ومطاطي المظهر، ومخالب مذهلة على القدمين الخلفية والأمامية، وأجنحة طويلة وضيقة في الخلف." يوصف نحت كثولو على النحو التالي: "يبدو أنه نوع من الوحش، أو رمز يمثل وحشًا، ذو شكل لا يمكن أن يتصوره إلا خيال مريض. إذا قلت إن مخيلتي الباهظة إلى حد ما أنتجت صورًا متزامنة لأخطبوط، وتنين، وصورة كاريكاتورية بشرية، فلن أكون غير مخلص لروح الشيء. كان هناك رأس كثيف ذو مجسات يعلو جسدًا بشعًا ومتقشرًا". بأجنحة بدائية."</p></section>
+<section class="part"><p>يذكر يوهانسن في "نداء كثولو" أن "الشيء لا يمكن وصفه - لا توجد لغة لمثل هذه الهاوية من الصراخ والجنون السحيق، مثل هذه التناقضات الصارخة لكل المادة والقوة والنظام الكوني. جبل مشى أو تعثر." تم وصف Cthulhu مرة أخرى بعد ذلك بوقت قصير بأنه "المسخ الجبلي". يوصف عمره بأنه على الأقل "ملايين السنين". ويقال أيضًا أنه ألقى تعاويذ حافظت على القدامى العظماء حتى استيقاظهم من جديد.</p></section>
+<section class="part"><p>يقال إن كثولو يبلغ طوله مئات الأمتار، وله أذرع وأرجل مكففة تشبه الإنسان. تم تصوير رأسه على أنه مشابه لكامل الأخطبوط العملاق، مع عدد غير معروف من المخالب المحيطة بفمه المفترض.</p></section>
+<section class="part"><h2>تاريخ النشر</h2></section>
+<section class="part"><p>القصة القصيرة التي ذكرت Cthulhu لأول مرة، "The Call of Cthulhu"، نُشرت في Weird Tales في عام 1928، وثبتت الشخصية ككيان خبيث، يسبت داخل R'lyeh، وهي مدينة تحت الماء في جنوب المحيط الهادئ. يبدو أن Cthulhu المسجون هو مصدر القلق اللاوعي المستمر للبشرية جمعاء، وهو أيضًا موضوع العبادة، سواء من قبل العديد من الطوائف البشرية (بما في ذلك بعض داخل نيوزيلندا، وغرينلاند، ولويزيانا، والجبال الصينية) ومن قبل وحوش Lovecraftian الأخرى (تسمى Deep Ones و Mi-Go). تؤكد القصة القصيرة الفرضية القائلة بأن Cthulhu سيعود في النهاية، رغم أنه محاصر حاليًا. عباده يهتفون "Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn" ("في منزله في R'lyeh، Cthulhu الميت ينتظر الحلم").</p></section>
+<section class="part"><p>ابتكر لافكرافت سلسلة نسب مفصلة لـ Cthulhu (نُشرت باسم "الرسالة 617" في رسائل مختارة) وجعل الشخصية مرجعًا مركزيًا في أعماله. تشير القصة القصيرة "رعب دونويتش" (1928) إلى كثولو، في حين تشير رواية "الهمس في الظلام" (1930) إلى أن أحد شخصياته يعرف أصول المخلوق ("لقد تعلمت من أين جاء كثولو لأول مرة، ولماذا توهجت نصف النجوم المؤقتة العظيمة في التاريخ.") تشير الرواية القصيرة لعام 1931 في جبال الجنون إلى "تفرخ نجم كثولو"، الذي حارب مع عرق آخر يسمى كثولو. الأشياء القديمة قبل فجر الإنسان.</p></section>
+<section class="part"><p>استخدم أغسطس ديرليث، مراسل Lovecraft، اسم المخلوق لتحديد نظام المعرفة الذي استخدمه Lovecraft وخلفائه الأدبيين، Cthulhu Mythos. من عام 1932 إلى عام 1933، كتب ديرليث القصة القصيرة "عودة هاستور"، واقترح مجموعتين من الكيانات الكونية المتعارضة:</p></section>
+<section class="part"><p>القدامى أو القدماء، آلهة الخير الكوني، وآلهة الشر الكوني، يحملون أسماء كثيرة، وهم أنفسهم من مجموعات مختلفة، كما لو كانوا مرتبطين بالعناصر ومع ذلك يتجاوزونها: لأن هناك كائنات مائية، مختبئة في الأعماق؛ تلك الموجودة في الهواء والتي هي الكامنة وراء الزمن؛ تلك الموجودة على الأرض، الناجون من الرسوم المتحركة الرهيبة في العصور البعيدة.: 256</p></section>
+<section class="part"><p>وفقًا لمخطط ديرليث، فإن "كثولو العظيم هو أحد عناصر الماء" وكان منخرطًا في منافسة قديمة مع عنصر هوائي محدد، هاستور الذي لا يوصف، والذي يوصف بأنه "الأخ غير الشقيق لـ كثولو". كثولو، يصور كفاح الدكتور لابان شروزبري ورفاقه ضد كثولو وأتباعه. بالإضافة إلى ذلك، تمت الإشارة إلى Cthulhu في رواية Derleth لعام 1945 The Lurker at the Threshold التي نشرتها Arkham House. يمكن العثور على الرواية أيضًا في المراقبون خارج الزمن وآخرون، وهي مجموعة قصص من تفسيرات ديرليث لأساطير لافكرافتيان التي نشرتها دار أركام في عام 1974.</p></section>
+<section class="part"><p>تم انتقاد تفسيرات ديرليث من قبل متحمس لافكرافت ميشيل ويلبيك، من بين آخرين. H. P. Lovecraft: ضد العالم، ضد الحياة (2005) ينتقد ديرليث لمحاولته إعادة تشكيل استمرارية Lovecraft غير الأخلاقية تمامًا إلى صراع نمطي بين قوى الخير الموضوعي والشر.</p></section>
+<section class="part"><p>في سلسلة تيتوس كرو لبريان لوملي، تم تصوير كثولو على أنه ملك العظماء القدامى - باستثناء أزاثوث - وهو خروج عن الشريعة التقليدية. في هذه السلسلة، تم تصوير Cthulhu على أنه إله ذو رتبة أعلى من Yog-Sothoth وNyarlathotep؛ إنه يشكل آلهة دورة Cthulhu، التي تتمحور حول نفسه، وهو في صراع مع قريبه بالدم، الإله الأكبر كثانيد. يُقترح أيضًا أن الكيان الذي واجهه يوهانسن لم يكن Cthulhu نفسه، بل مجرد واحد من Star-Spawn.</p></section>
+<section class="part"><p>في رواية "ظل من الدهر" لجون جلاسبي، رأى الراوي كثولو وهو يتجول على ضفة النهر بالقرب من قلعة دومينيك والدرون، وهو يزأر.</p></section>
+<section class="part"><p>امتد تأثير الشخصية أيضًا إلى أدب الألعاب؛ قامت شركة الألعاب TSR بتضمين فصل كامل عن أساطير Cthulhu (بما في ذلك إحصائيات الشخصية) في الطبعة الأولى من كتاب Dungeons &amp; Dragons المرجعي Deities &amp; Demigods (1980). ومع ذلك، لم تكن TSR على علم بأن Arkham House، التي أكدت حقوق الطبع والنشر لجميع أدبيات Lovecraft تقريبًا، قد قامت بالفعل بترخيص ملكية Cthulhu لشركة الألعاب Chaosium. على الرغم من أن Chaosium نصت على أن TSR يمكنها الاستمرار في استخدام المادة إذا كانت كل طبعة مستقبلية تحتوي على رصيد منشور لـ Chaosium، إلا أن TSR رفضت وتمت إزالة المادة من جميع الإصدارات اللاحقة. عاد Cthulhu إلى المكان في الكتاب المرجعي لعام 2026 Ravenloft: The Horrors Inside.</p></section>
+<section class="part"><h2>سياسة</h2></section>
+<section class="part"><p>ظهر كثولو كمرشح محاكاة ساخرة في عدة انتخابات، بما في ذلك الانتخابات الرئاسية البولندية 2010 والانتخابات الرئاسية الأمريكية 2012 و2016. عادة ما تسخر الحملات الزائفة من الناخبين الذين يدعون أنهم يصوتون لصالح "أهون الشرين". تم عرض فيلم "Cthulhu for America" ​​خلال الانتخابات الرئاسية الأمريكية لعام 2016، وأجرى مقارنات مع مرشحين رئاسيين ساخرين آخرين مثل فيرمين سوبريم. كان لدى المنظمة برنامج يتضمن تشريع التضحية البشرية، ودفع جميع الأمريكيين إلى الجنون، وإنهاء السلام.</p></section>
+<section class="part"><h2>العلوم</h2></section>
+<section class="part"><p>تمت تسمية العديد من الكائنات الحية على اسم كثولو، بما في ذلك عنكبوت كاليفورنيا Pimoa cthulhu، وعثة غينيا الجديدة Speiredonia cthulhui، و Sollasina cthulhu، وهي أحفورة من شوكيات الجلد. تم تسمية اثنين من الكائنات الحية الدقيقة التي تساعد في هضم الخشب عن طريق النمل الأبيض على اسم "ابنة" Cthulhu و Cthulhu: Cthulhu Macrofasciculumque و Cthylla microfasciculumque.</p></section>
+<section class="part"><p>في عام 2014، ألقت باحثة العلوم والتكنولوجيا دونا هارواي محاضرة بعنوان "الأنثروبوسين، والكابيتالوسين، والكثولوسين: البقاء مع المتاعب"، حيث اقترحت مصطلح الكثولوسين كبديل لمفهوم عصر الأنثروبوسين، بسبب الترابط المتشابك بين جميع الكائنات الفردية المفترضة. أنكرت Haraway أي مديونية لشركة Lovecraft's Cthulhu، مدعية أن chthulu الخاص بها مشتق من اليونانية khthonios، "الأرض". ومع ذلك، فإن شخصية لافكرافت هي أقرب بكثير إلى المصطلح الذي صاغته من الجذر اليوناني، ويتزامن وصفها لمعناه مع فكرة لافكرافت عن التهديد المروع متعدد المجسات لكثولهو بانهيار الحضارة إلى رعب مظلم لا نهاية له: "لا ينغلق الكثولوسين على نفسه، ولا يلتف؛ ومناطق الاتصال الخاصة به منتشرة في كل مكان وتدور بشكل مستمر محلاق متعرج."</p></section>
+<section class="part"><p>في يوليو 2015، تم اقتراح تسمية المنطقة المظلمة المطولة على طول خط استواء بلوتو، والتي يشار إليها في البداية باسم "الحوت"، باسم "Cthulhu Regio"، من قبل فريق ناسا المسؤول عن مهمة نيو هورايزنز. قام الفريق بتغيير الاسم غير الرسمي إلى "Cthulhu Macula" في وقت لاحق من ذلك العام، حيث اعتبروه بقعة. ولم يتبع الاتحاد الفلكي الدولي الاقتراح، وتم تسمية الميزة رسميًا باسم "بيلتون ريجيو" في عام 2023.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="gambo-cryptid">Gambo (cryptid)</a></div></div></div>
+
+<div class="rate" data-k="cthulhu" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Cthulhu" target="_blank" rel="noopener">Wikipedia &mdash; Cthulhu</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Cthulhu" target="_blank" rel="noopener">ويكيبيديا &mdash; Cthulhu</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

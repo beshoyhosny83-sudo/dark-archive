@@ -1,0 +1,295 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Covert operation" data-title-ar="تشغيل"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Covert operation &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/covert-operation"><meta property="og:url" content="https://strange-history.pages.dev/covert-operation"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Covert operation"><meta property="og:description" content="A covert operation, or undercover operation is a military or police operation involving a covert agent or troops acting under an assumed cover to conc">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Spies" data-ar="الجواسيس">Spies</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Spies" data-ar="الجواسيس">Spies</div><h1 data-en="Covert operation" data-ar="تشغيل">Covert operation</h1>
+<p class="hook" data-en="A covert operation, or undercover operation is a military or police operation involving a covert agent or troops acting under an assumed cover to conceal the identity of the party responsible.: 5–6" data-ar="العملية السرية، أو العملية السرية هي عملية عسكرية أو عملية للشرطة تشمل وكيلا سريا أو قوات تعمل تحت غطاء مفترض لإخفاء هوية الطرف المسؤول.">A covert operation, or undercover operation is a military or police operation involving a covert agent or troops acting under an assumed cover to conceal the identity of the party responsible.: 5–6</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>8 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,822 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>A covert operation, or undercover operation is a military or police operation involving a covert agent or troops acting under an assumed cover to conceal the identity of the party responsible.: 5–6</p></section>
+<section class="part"><p>Covert actions come with both benefits and risks. In terms of benefits, covert action might have operational advantages, such as precise targeting, while also enabling escalation control, and reduced political backlash. In terms of risks, covert action might have logistical constraints, undermine messaging, create exposure risks, and lead to long-term blowback.</p></section>
+<section class="part"><h2>US law</h2></section>
+<section class="part"><p>Under US law, the Central Intelligence Agency (CIA) must lead covert operations unless the president finds that another agency should do so and informs Congress. The CIA&#x27;s authority to conduct covert action comes from the National Security Act of 1947. President Ronald Reagan issued Executive Order 12333 titled United States Intelligence Activities in 1984. This order defined covert action as &quot;special activities&quot;, both political and military, that the US government could legally deny. The CIA was also designated as the sole authority under the 1991 Intelligence Authorization Act and in Title 50 of the United States Code Section 413(e). The CIA must have a &quot;Presidential Finding&quot; issued by the president in order to conduct these activities under the Hughes–Ryan Amendment to the 1991 Intelligence Authorization Act. These findings are then monitored by the oversight committees in both the US Senate and House of Representatives. As a result of this framework, the CIA &quot;receives more oversight from the Congress than any other agency in the federal government&quot;, according to one author. The Special Activities Center (SAC) is a division of the CIA&#x27;s Directorate of Operations, responsible for Covert Action and &quot;Special Activities&quot;. These special activities include covert political influence and paramilitary operations.</p></section>
+<section class="part"><h2>Impact</h2></section>
+<section class="part"><p>According to a 2018 study by University of Chicago political scientist Austin Carson, covert operations may have the beneficial effect of preventing escalation of disputes into full-blown wars. He argues that keeping military operations secret can limit escalation dynamics, as well as insulate leaders from domestic pressures while simultaneously allowing them communicating their interest to the adversary in keeping a war contained. He finds that covert operations are frequently detected by other major powers.</p></section>
+<section class="part"><p>A 2024 study found that state denials of covert actions, even when the covert actions were obvious, could have a de-escalatory effect (compared to making the covert action public).</p></section>
+<section class="part"><h2>Domestic settings</h2></section>
+<section class="part"><p>To go &quot;undercover&quot; (that is, to go on an undercover operation) is to avoid detection by the object of one&#x27;s observation, and especially to disguise one&#x27;s own identity (or use an assumed identity) for the purposes of gaining the trust of an individual or organization in order to learn or confirm confidential information, or to gain the trust of targeted individuals to gather information or evidence. Undercover operations are traditionally employed by law enforcement agencies and private investigators; those in such roles are commonly referred to as undercover agents.</p></section>
+<section class="part"><h2>Black operations</h2></section>
+<section class="part"><p>A black operation or &quot;black op&quot; is a covert operation by a government agency, a military unit or a paramilitary organization in which the operation itself is at least partially hidden from the organization or government&#x27;s own scrutiny. For example, in the United States, some activities by military and intelligence agencies are funded by a classified &quot;black budget&quot;, of which the details, and sometimes even the total, are hidden from the public and from most congressional oversight.</p></section>
+<section class="part"><p>A single such activity may be called a black bag operation; that term is primarily used for surreptitious entries into structures to obtain information for human intelligence operations. Such operations have been carried out by the FBI, CIA, and the intelligence services of other states.</p></section>
+<section class="part"><h2>History</h2></section>
+<section class="part"><p>Law enforcement has carried out undercover work in a variety of ways throughout the course of history, but Eugène François Vidocq (1775–1857) developed the first organized (though informal) undercover program in France in the early 19th century, from the late First Empire through most of the Bourbon Restoration period of 1814 to 1830. At the end of 1811, Vidocq set up an informal plainclothes unit, the Brigade de la Sûreté (&quot;Security Brigade&quot;), which was later converted to a security police unit under the Prefecture of Police. The Sûreté initially had eight, then twelve, and, in 1823, twenty employees. One year later, it expanded again, to 28 secret agents. In addition, there were eight people who worked secretly for the Sûreté, but instead of a salary, they received licences for gambling halls. A major portion of Vidocq&#x27;s subordinates comprised ex-criminals like himself.</p></section>
+<section class="part"><p>Vidocq personally trained his agents, for example, in selecting the correct disguise based on the kind of job. He himself went out hunting for criminals too. His memoirs are full of stories about how he outsmarted crooks by pretending to be a beggar or an old cuckold. At one point, he even simulated his own death.</p></section>
+<section class="part"><p>In England, the first modern police force was established in 1829 by Sir Robert Peel as the Metropolitan Police of London. From the start, the force occasionally employed plainclothes undercover detectives, but there was much public anxiety that its powers were being used for the purpose of political repression. In part due to these concerns, the 1845 official Police Orders required all undercover operations to be specifically authorized by the superintendent. It was only in 1869 that Police commissioner Edmund Henderson established a formal plainclothes detective division.</p></section>
+<section class="part"><p>The first Special Branch of police was the Special Irish Branch, formed as a section of the Criminal Investigation Department of the MPS in London in 1883, initially to combat the bombing campaign that the Irish Republican Brotherhood had begun a few years earlier. This pioneering branch became the first to receive training in counter-terrorism techniques.</p></section>
+<section class="part"><p>Its name was changed to Special Branch as it had its remit gradually expanded to incorporate a general role in counter terrorism, combating foreign subversion and infiltrating organized crime. Law enforcement agencies elsewhere established similar branches.</p></section>
+<section class="part"><p>In the United States, a similar route was taken when the New York City Police Department under police commissioner William McAdoo established the Italian Squad in 1906 to combat rampant crime and intimidation in the poor Italian neighborhoods.[self-published source] Various federal agencies began their own undercover programs shortly afterwards – Charles Joseph Bonaparte founded the Bureau of Investigation, the forerunner of the Federal Bureau of Investigation, in 1908.</p></section>
+<section class="part"><p>Secret police forces in the Eastern Bloc also used undercover operatives.</p></section>
+<section class="part"><h2>Participation in criminal activities</h2></section>
+<section class="part"><p>Undercover agents may engage in criminal activities as part of their investigation. Joh defined the term authorized criminality to describe this phenomenon, which she restricts primarily to undercover law enforcement officers, excluding confidential informants. These criminal activities are primarily used to &quot;provide opportunities for the suspect to engage in the target crime&quot; and to maintain or bolster their cover identity. However, these crimes must be necessary to advance the investigation otherwise they may be prosecutable like any other crime. The FBI requires that such activities must be sanctioned and necessary for the investigation; they also stipulate that agents may not instigate criminal activity (to avoid entrapment) or participate in violence except for self-defense or the defense of others. Most other legislation surrounding authorized criminality is not uniform and is a patchwork of federal and state laws.</p></section>
+<section class="part"><h2>Risks</h2></section>
+<section class="part"><p>There are two principal problems that can affect agents working in undercover roles. The first is the maintenance of identity and the second is the reintegration back into normal duty.</p></section>
+<section class="part"><p>Living a double life in a new environment presents many problems. Undercover work is one of the most stressful jobs a special agent can undertake. The largest cause of stress identified is the separation of an undercover officer from friends, family and his normal environment. This simple isolation can lead to depression and anxiety. There is no data on the divorce rates of agents, but strain on relationships does occur. This can be a result of a need for secrecy and an inability to share work problems, and the unpredictable work schedule, personality and lifestyle changes and the length of separation can all result in problems for relationships.</p></section>
+<section class="part"><p>Stress can also result from an apparent lack of direction of the investigation or not knowing when it will end. The amount of elaborate planning, risk, and expenditure can pressure an agent to succeed, which can cause considerable stress. The stress that an undercover agent faces is considerably different from his counterparts on regular duties, whose main source of stress is the administration and bureaucracy. As undercover agents are removed from the bureaucracy, it may result in another problem. The lack of the usual controls of a uniform, badge, constant supervision, a fixed place of work, or (often) a set assignment could, combined with their continual contact with the organized crime, increase the likelihood for corruption.</p></section>
+<section class="part"><p>This stress may be instrumental in the development of drug or alcohol abuse in some agents. They are more prone to the development of an addiction as they suffer greater stress than other police, they are isolated, and drugs are often very accessible. Police, in general, have very high alcoholism rates compared to most occupational groups, and stress is cited as a likely factor. The environment that agents work in often involves a very liberal exposure to the consumption of alcohol, which in conjunction with the stress and isolation could result in alcoholism.</p></section>
+<section class="part"><p>There can be some guilt associated with going undercover due to betraying those who have come to trust the officer. This can cause anxiety or even, in very rare cases, sympathy with those being targeted. This is especially true with the infiltration of political groups, as often the agent will share similar characteristics with those they are infiltrating like class, age, ethnicity or religion. This could even result in the conversion of some agents.</p></section>
+<section class="part"><p>The lifestyle led by undercover agents is very different compared to other areas in law enforcement, and it can be quite difficult to reintegrate back into normal duties. Agents work their own hours, they are removed from direct supervisory monitoring, and they can ignore dress and etiquette rules. Resettling into the normal police role requires the shedding of old habits, language and dress. After working such free lifestyles, agents may have discipline problems or exhibit neurotic responses. They may feel uncomfortable and take a cynical, suspicious or even paranoid world view and feel continually on guard.</p></section>
+<section class="part"><h2>Plainclothes law enforcement</h2></section>
+<section class="part"><p>Undercover agents should not be confused with law enforcement officers who wear plainclothes—that is, to wear civilian clothing, instead of wearing a uniform, to avoid detection or identification as a law enforcement officer. However, plainclothes police officers typically carry normal police equipment and normal identification. Police detectives are assigned to wear plainclothes by not wearing the uniform typically worn by their peers. Police officers in plainclothes must identify themselves when using their police powers; however, they are not always required to identify themselves on demand and may lie about their status as a police officer in some situations (see sting operation).</p></section>
+<section class="part"><p>Sometimes, police might drive an unmarked vehicle or a vehicle which looks like a taxi.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>العملية السرية، أو العملية السرية هي عملية عسكرية أو عملية للشرطة تشمل وكيلا سريا أو قوات تعمل تحت غطاء مفترض لإخفاء هوية الطرف المسؤول.</p></section>
+<section class="part"><p>وتنطوي الإجراءات المشمولة على فوائد ومخاطر على حد سواء. ومن حيث الفوائد، قد يكون للإجراءات السرية مزايا تشغيلية، مثل الاستهداف الدقيق، مع التمكين أيضا من السيطرة على التصعيد، والحد من ردود الفعل السياسية. ومن حيث المخاطر، قد تكون للإجراءات السرية قيود لوجستية، وتقوض الرسائل، وتخلق مخاطر التعرض، وتؤدي إلى رد فعل عكسي طويل الأجل.</p></section>
+<section class="part"><h2>قانون الولايات المتحدة</h2></section>
+<section class="part"><p>وبموجب قانون الولايات المتحدة، يجب على وكالة الاستخبارات المركزية أن تقود عمليات سرية ما لم يجد الرئيس أن وكالة أخرى ينبغي أن تفعل ذلك وأن تبلغ الكونغرس. سلطة وكالة المخابرات المركزية للقيام بعمل سري تأتي من قانون الأمن القومي لعام 1947 أصدر الرئيس رونالد ريغان الأمر التنفيذي 12333 المعنون أنشطة الاستخبارات الأمريكية في عام 1984. هذا الأمر عرّف العمل السري بأنه &quot;أنشطة خاصة&quot;، سياسية وعسكرية على حد سواء، والتي يمكن للحكومة الأمريكية أن تنكرها قانونياً. كما عُينت وكالة المخابرات المركزية بوصفها السلطة الوحيدة بموجب قانون الترخيص بالاستخبارات لعام 1991 وفي الباب 50 من قانون الولايات المتحدة، المادة 413 (هـ). يجب أن يكون لوكالة المخابرات المركزية &quot;نتيجة رئاسية&quot; أصدرها الرئيس من أجل القيام بهذه الأنشطة بموجب تعديل هيوز ريان لقانون ترخيص الاستخبارات لعام 1991. ثم تقوم لجان الرقابة في مجلس الشيوخ ومجلس النواب في الولايات المتحدة برصد هذه النتائج. ونتيجة لهذا الإطار، وكالة المخابرات المركزية &quot;تتلقى إشرافاً من الكونغرس أكثر من أي وكالة أخرى في الحكومة الاتحادية&quot; وفقاً لأحد المؤلفين. مركز الأنشطة الخاصة هو شعبة تابعة لمديرية العمليات في وكالة المخابرات المركزية، وهي مسؤولة عن الأعمال السرية و &quot;الأنشطة الخاصة&quot;. وتشمل هذه الأنشطة الخاصة التأثير السياسي السري والعمليات شبه العسكرية.</p></section>
+<section class="part"><h2>باء - التعاون التقني</h2></section>
+<section class="part"><p>ووفقا لدراسة أجرتها جامعة شيكاغو عالمة سياسية أوستن كارسون في عام 2018، قد يكون للعمليات السرية أثر مفيد يتمثل في منع تصعيد المنازعات إلى حروب كاملة. وهو يقول إن الحفاظ على سرية العمليات العسكرية يمكن أن يحد من ديناميات التصعيد، فضلاً عن عزل القادة عن الضغوط المحلية، مع السماح لهم في الوقت نفسه بإبلاغ الخصم باهتمامهم باحتواء الحرب. ويرى أن العمليات السرية كثيراً ما تكتشفها قوى كبرى أخرى.</p></section>
+<section class="part"><p>وخلصت دراسة أُجريت في عام 2024 إلى أن رفض الدولة للإجراءات السرية، حتى عندما تكون الإجراءات السرية واضحة، يمكن أن يكون له أثر مخفف (مقارنة بإعلان الدعوى السرية علناً).</p></section>
+<section class="part"><h2>&amp; حد</h2></section>
+<section class="part"><p>2- أما &quot;التخفي&quot; (أي الشروع في عملية سرية) فهو تجنب الكشف عن الهوية بواسطة الشخص الذي يُلاحظه، وخاصة لإخفاء هويته (أو استخدام هوية افتراضية) لأغراض اكتساب ثقة فرد أو منظمة من أجل تعلم أو تأكيد المعلومات السرية، أو كسب ثقة الأفراد المستهدفين في جمع المعلومات أو الأدلة. وعادة ما تستخدم العمليات السرية من قبل وكالات إنفاذ القانون والمحققين الخاصين؛ ويشار إلى تلك التي تؤدي هذه الأدوار عادة بأنها أعمال سرية.</p></section>
+<section class="part"><h2>سود</h2></section>
+<section class="part"><p>العملية السوداء أو &quot;العملية السوداء&quot; هي عملية سرية تقوم بها وكالة حكومية أو وحدة عسكرية أو منظمة شبه عسكرية تكون العملية نفسها فيها مخفاة جزئياً على الأقل عن المنظمة أو التدقيق الذي تجريه الحكومة نفسها. ففي الولايات المتحدة، على سبيل المثال، تمول بعض أنشطة الوكالات العسكرية والاستخباراتية من &quot;ميزانية سوداء&quot; مصنفة، تُخفي تفاصيلها، بل حتى مجموعها أحياناً، عن الجمهور وعن معظم الرقابة في الكونغرس.</p></section>
+<section class="part"><p>ويمكن أن يسمى هذا النشاط بعملية كيس أسود؛ ويستخدم هذا المصطلح أساساً للدخول خلسة في هياكل للحصول على معلومات لعمليات الاستخبارات البشرية. وقد قامت بهذه العمليات مكتب التحقيقات الاتحادي ووكالة المخابرات المركزية وأجهزة الاستخبارات في ولايات أخرى.</p></section>
+<section class="part"><h2>تاريخ التاريخ</h2></section>
+<section class="part"><p>وقد اضطلع إنفاذ القانون بأعمال سرية بطرق مختلفة طوال التاريخ، ولكن يوجين فرانسوا فيدوك (1775-1857) طور أول برنامج سري منظم (وإن كان غير رسمي) في فرنسا في أوائل القرن 19th، من أواخر الإمبراطورية الأولى إلى معظم فترة إصلاح بوربون من 1814 إلى 1830. وفي نهاية عام 1811، أنشأ فيدوكق وحدة غير رسمية بملابس مدنية، هي لواء الأمن، الذي تم تحويله فيما بعد إلى وحدة شرطة أمنية تابعة لمقاطعة الشرطة. وكان لدى SSSSURETE في البداية ثمانية، ثم اثني عشر، وفي عام 1823، 20 موظفا. وبعد سنة من ذلك، توسعت مرة أخرى لتشمل 28 عميلا سريا. وبالإضافة إلى ذلك، كان هناك ثمانية أشخاص يعملون سراً لحساب مجلس الشيوخ، ولكن بدلاً من الحصول على مرتب، يحصلون على تراخيص لقاعات القمار. جزء كبير من مرؤوسي فيدوكك مكون من مجرمين سابقين مثله</p></section>
+<section class="part"><p>قام فيدوكِك شخصيا بتدريب عملائه ، مثلا ، في اختيار التنكر الصحيح بناء على نوع العمل. لقد خرج هو نفسه للمجرمين أيضاً مذكراته مليئة بقصص عن كيف أنه تفوق المحتالين على الماهرة بالتظاهر بأنه متسول أو عجوز عجوز في مرحلة ما، حتى أنه محاكي موته.</p></section>
+<section class="part"><p>في إنجلترا، أول قوة شرطة حديثة أنشئت في 1829 من قبل السير روبرت بيل كشرطة لندن. ومنذ البداية، كانت القوة تستخدم أحياناً محققين سريين يرتدون زياً مدنياً، ولكن كان هناك قلق عام من استخدام سلطاتها لأغراض القمع السياسي. وبالنظر إلى هذه الشواغل جزئيا، فإن أوامر الشرطة الرسمية الصادرة في عام 1845 تشترط أن يأذن المشرف تحديدا بجميع العمليات السرية. في عام 1869 فقط قام مفوض الشرطة إدموند هندرسون بإنشاء قسم رسمي للمحققين يرتدون ملابس مدنية.</p></section>
+<section class="part"><p>كان الفرع الخاص الأول للشرطة هو الفرع الأيرلندي الخاص، الذي شُكِّل كقسم من قسم التحقيقات الجنائية في دائرة الشرطة العسكرية في لندن في عام 1883، وذلك في البداية لمكافحة حملة القصف التي بدأتها الأخوية الجمهورية الأيرلندية قبل بضع سنوات. وأصبح هذا الفرع الرائد أول من تلقى التدريب على تقنيات مكافحة الإرهاب.</p></section>
+<section class="part"><p>وقد تغير اسمها إلى فرع خاص حيث توسعت ولايته تدريجيا لتشمل دورا عاما في مكافحة الإرهاب ومكافحة التخريب الأجنبي وتسلل الجريمة المنظمة. وأنشأت وكالات إنفاذ القانون في أماكن أخرى فروعا مماثلة.</p></section>
+<section class="part"><p>في الولايات المتحدة، تم اتخاذ مسار مماثل عندما أنشأت إدارة شرطة مدينة نيويورك تحت إشراف مفوض الشرطة ويليام ماكادو الفرقة الإيطالية في عام 1906 لمكافحة تفشي الجريمة والتخويف في الأحياء الإيطالية الفقيرة. بدأت وكالات اتحادية مختلفة برامجها السرية الخاصة بها بعد فترة وجيزة ــ أسس تشارلز جوزيف بونابرت مكتب التحقيقات، وهو رئيس مكتب التحقيقات الفيدرالي، في عام 1908.</p></section>
+<section class="part"><p>قوات الشرطة السرية في الكتلة الشرقية أيضاً استخدمت عملاء سريين</p></section>
+<section class="part"><h2>المشاركة في أنشطة إجرامية</h2></section>
+<section class="part"><p>وقد يشارك الوكلاء المتخفين في أنشطة إجرامية كجزء من تحقيقاتهم. وعرّفت منظمة جوه مصطلح الإجرام المسموح به لوصف هذه الظاهرة، التي تقتصر في المقام الأول على موظفي إنفاذ القانون السريين، باستثناء المخبرين السريين. وتستخدم هذه الأنشطة الإجرامية أساسا في &quot;توفير الفرص للمشتبه فيه للمشاركة في الجريمة المستهدفة&quot; والحفاظ على هويتها الغطاءية أو تعزيزها. بيد أن هذه الجرائم يجب أن تكون ضرورية للمضي قدما في التحقيق وإلا فقد تكون قابلة للمقاضاة مثل أي جريمة أخرى. ويشترط مكتب التحقيقات الاتحادي وجوب الموافقة على هذه الأنشطة وضرورتها للتحقيق؛ كما ينص على أنه لا يجوز للوكلاء التحريض على نشاط إجرامي (لتجنب الإيقاع) أو المشاركة في العنف إلا للدفاع عن النفس أو الدفاع عن الآخرين. ومعظم التشريعات الأخرى المحيطة بالإجرام المأذون به ليست موحدة وهي مجموعة من القوانين الاتحادية وقوانين الولايات.</p></section>
+<section class="part"><h2>المخاطر</h2></section>
+<section class="part"><p>وهناك مشكلتان رئيسيتان يمكن أن تؤثرا على الوكلاء الذين يعملون في أدوار سرية. الأول هو الحفاظ على الهوية والثاني هو إعادة الإدماج في الواجب العادي.</p></section>
+<section class="part"><p>فعيش حياة مزدوجة في بيئة جديدة يطرح مشاكل كثيرة. العمل تحت الغطاء هو واحد من أكثر الوظائف إجهاداً التي يمكن أن يقوم بها العميل الخاص وأكبر سبب للتوتر هو فصل ضابط متخفي عن أصدقائه وأسرته وبيئته الطبيعية. ويمكن أن تؤدي هذه العزلة البسيطة إلى الكآبة والقلق. ولا توجد بيانات عن معدلات طلاق الوكلاء، ولكن الضغط على العلاقات يحدث بالفعل. ويمكن أن يكون ذلك نتيجة للحاجة إلى السرية وعدم القدرة على تقاسم مشاكل العمل، كما أن عدم القدرة على التنبؤ بجدول العمل، وتغير الشخصية وأسلوب الحياة، وطول مدة الانفصال، يمكن أن تؤدي جميعها إلى مشاكل في العلاقات.</p></section>
+<section class="part"><p>ويمكن أن ينجم الإجهاد أيضا عن عدم وجود توجيه واضح للتحقيق أو عدم معرفة متى سينتهي. ويمكن أن يؤدي مقدار التخطيط المدروس والمخاطر والنفقات إلى الضغط على عامل ما لكي ينجح، مما يمكن أن يسبب إجهادا كبيرا. والضغط الذي يواجهه عميل سري يختلف اختلافا كبيرا عن ما يواجهه نظراؤه في المهام العادية، التي تشكل الإدارة والبيروقراطية المصدر الرئيسي لضغطها. وبما ان عملاء السرية يُبعدون من البيروقراطية ، فقد يؤدي ذلك الى مشكلة اخرى. فعدم وجود الضوابط المعتادة على الزي الرسمي أو شارة أو إشراف دائم أو مكان ثابت للعمل أو (غالبا) تكليف محدد يمكن أن يؤدي، بالاقتران مع تواصلهم المستمر مع الجريمة المنظمة، إلى زيادة احتمال حدوث الفساد.</p></section>
+<section class="part"><p>وقد يكون هذا الإجهاد عاملاً مساعداً في تطور تعاطي المخدرات أو الكحول في بعض الوكلاء. فهم أكثر عرضة لتطور الإدمان لأنهم يعانون من إجهاد أكبر من غيرهم من أفراد الشرطة، وهم معزولون، وكثيرا ما تكون العقاقير متاحة جدا. وتسجل الشرطة عموما معدلات عالية جدا لتعاطي الكحول مقارنة بمعظم الفئات المهنية، ويشار إلى الإجهاد بوصفه عاملا محتملا. وكثيرا ما تنطوي البيئة التي يعمل فيها الوكلاء على تعرض حر جدا لاستهلاك الكحول، وهو ما قد يؤدي، بالاقتران مع الإجهاد والعزلة، إلى إدمان الكحول.</p></section>
+<section class="part"><p>قد يكون هناك بعض الذنب المرتبط بالتخفي بسبب خيانة أولئك الذين أتوا ليثقوا بالضابط وهذا يمكن أن يسبب القلق أو حتى التعاطف مع المستهدفين في حالات نادرة جدا. ويصدق هذا بوجه خاص على تسلل المجموعات السياسية، حيث أن الوكيل كثيراً ما يتقاسم خصائص مماثلة لخصائص تلك التي يتسللون إليها مثل الطبقة أو السن أو الإثنية أو الدين. بل قد يؤدي ذلك إلى تحويل بعض العوامل.</p></section>
+<section class="part"><p>وأسلوب الحياة الذي يقوده العملاء السريون يختلف اختلافاً كبيراً عن غيره من مجالات إنفاذ القانون، وقد يكون من الصعب إعادة الاندماج في الواجبات العادية. الوكلاء يعملون ساعات عملهم الخاصة، يتم إزالتهم من المراقبة الإشرافية المباشرة، ويمكنهم تجاهل قواعد اللباس والآداب. ويتطلب الانتقال إلى دور الشرطة العادي التخلي عن العادات القديمة واللغة واللباس. وبعد ان يعمل الوكلاء في هذه الحياة الحرة ، قد يعانون مشاكل انضباطية او يُظهرون ردود فعل عصبية. وقد يشعرون بعدم الارتياح ويتلقون نظرة ساخرة أو مشبوهة أو حتى مذعورة إلى العالم ويشعرون باستمرار بالحراسة.</p></section>
+<section class="part"><h2>إنفاذ القانون بملابس الملابس</h2></section>
+<section class="part"><p>وينبغي عدم الخلط بين أفراد الخفاء وموظفي إنفاذ القانون الذين يرتدون ملابس مدنية - أي ارتداء ملابس مدنية، بدلاً من ارتداء زي رسمي، لتجنب الكشف عن هوية الموظفين المكلفين بإنفاذ القانون أو التعرف عليهم. غير أن ضباط الشرطة الذين يرتدون الزي المدني عادة ما يحملون معدات الشرطة العادية وتحديد الهوية العادية. ويُعيَّن محققو الشرطة لارتداء ملابس مدنية دون ارتداء الزي الذي يرتديه أقرانهم عادة. ويجب على ضباط الشرطة الذين يرتدون الزي المدني أن يحددوا هويتهم عند استخدام سلطات الشرطة الخاصة بهم؛ بيد أنهم لا يُطلب منهم دائماً أن يحددوا هويتهم بناء على الطلب وقد يكذبون بشأن وضعهم كضابط شرطة في بعض الحالات (انظر عملية التلألؤ).</p></section>
+<section class="part"><p>وفي بعض الأحيان، قد تقود الشرطة سيارة غير مميزة أو مركبة تشبه سيارة الأجرة.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="surveillance">Surveillance</a></div></div></div>
+
+<div class="rate" data-k="covert-operation" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Covert_operation" target="_blank" rel="noopener">Wikipedia &mdash; Covert operation</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Covert_operation" target="_blank" rel="noopener">ويكيبيديا &mdash; Covert operation</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

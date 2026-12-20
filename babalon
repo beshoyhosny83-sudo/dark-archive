@@ -1,0 +1,335 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Babalon" data-title-ar="Babalon"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Babalon &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/babalon"><meta property="og:url" content="https://strange-history.pages.dev/babalon"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Babalon"><meta property="og:description" content="And I believe in one Earth, the Mother of us all, and in one Womb wherein all men are begotten, and wherein they shall rest, Mystery of Mystery, in Her name BABALON.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/7/76/Babalon_seal.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Occult" data-ar="السحر والتنجيم">Occult</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Babalon_seal.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Occult" data-ar="السحر والتنجيم">Occult</div><h1 data-en="Babalon" data-ar="Babalon">Babalon</h1>
+<p class="hook" data-en="Babalon /ˈbæbælən/ (also known as the Scarlet Woman, Great Mother or Mother of Abominations) is a goddess found in the occult system of Thelema, which was established in 1904 with the writing of The Book of the Law…" data-ar="">Babalon /ˈbæbælən/ (also known as the Scarlet Woman, Great Mother or Mother of Abominations) is a goddess found in the occult system of Thelema, which was established in 1904 with the writing of The Book of the Law…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 4/5</span><span>12 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,777 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Babalon /ˈbæbælən/ (also known as the Scarlet Woman, Great Mother or Mother of Abominations) is a goddess found in the occult system of Thelema, which was established in 1904 with the writing of The Book of the Law by English author and occultist Aleister Crowley. The spelling of the name as &quot;Babalon&quot; was revealed to Crowley in The Vision and the Voice. Her name and imagery feature prominently in Crowley&#x27;s &quot;Liber Cheth vel Vallum Abiegni&quot;.</p></section>
+<section class="part"><p>In her most abstract form, Babalon represents the female sexual impulse and the liberated woman. In the creed of the Gnostic Mass she is also identified with Mother Earth, in her most fertile sense. Along with her status as an archetype or goddess, Crowley believed that Babalon had an earthly aspect or avatar; a living woman who occupied the spiritual office of the &quot;Scarlet Woman&quot;. This office, first identified in The Book of the Law, is usually described as a counterpart to his own identification as &quot;To Mega Therion&quot; (The Great Beast). The role of the Scarlet Woman was to help manifest the energies of the Aeon of Horus. Crowley believed that several women in his life occupied the office of Scarlet Woman (see: § Individual scarlet women below).</p></section>
+<section class="part"><p>Babalon&#x27;s consort is Chaos, called the &quot;Father of Life&quot; in the Gnostic Mass, being the male form of the creative principle. Chaos appears in The Vision and the Voice and later in Liber Cheth vel Vallum Abiegni. Separate from her relationship with her consort, Babalon is usually depicted as riding the Beast. She is often referred to as a sacred whore, and her primary symbol is the chalice or graal.</p></section>
+<section class="part"><p>As Crowley wrote in his The Book of Thoth, &quot;she rides astride the Beast; in her left hand she holds the reins, representing the passion which unites them. In her right she holds aloft the cup, the Holy Grail aflame with love and death. In this cup are mingled the elements of the sacrament of the Aeon&quot;.</p></section>
+<section class="part"><h2>Whore of Babylon</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Whore-of-babylon-blake-1809.jpg/250px-Whore-of-babylon-blake-1809.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Whore of Babylon. Painted by Gnostic Saint William Blake in 1809. - William Blake, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Whore-of-babylon-blake-1809.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The Whore of Babylon is referred to in several places in the Book of Revelation, a book which may have had an influence on Thelema, as Aleister Crowley says he read it as a child and imagined himself as the Beast. She is described in Chapter 17:3-6:</p></section>
+<section class="part"><p>So he carried me away in the spirit into the wilderness: and I saw a woman sit upon a scarlet coloured beast, full of names of blasphemy, having seven heads and ten horns. And the woman was arrayed in purple and scarlet colour, and decked with gold and precious stones and pearls, having a golden cup in her hand full of abominations and filthiness of her fornication: And upon her forehead was a name written, MYSTERY, BABYLON THE GREAT, THE MOTHER OF HARLOTS AND ABOMINATIONS OF THE EARTH. And I saw the woman drunken with the blood of the saints, and with the blood of the martyrs of Jesus: and when I saw her, I wondered with great admiration.</p></section>
+<section class="part"><p>Aleister Crowley recorded his view of the Book of Revelation in The Vision and the Voice.</p></section>
+<section class="part"><p>All I get is that the Apocalypse was the recension of a dozen or so totally disconnected allegories, that were pieced together, and ruthlessly planed down to make them into a connected account; and that recension was re-written and edited in the interests of Christianity, because people were complaining that Christianity could show no true spiritual knowledge, or any food for the best minds: nothing but miracles, which only deceived the most ignorant, and Theology, which only suited pedants.</p></section>
+<section class="part"><p>So a man got hold of this recension, and turned it Christian, and imitated the style of John. And this explains why the end of the world does not happen every few years, as advertised.</p></section>
+<section class="part"><h2>Great Mother</h2></section>
+<section class="part"><p>Within the Gnostic Mass, Babalon is mentioned in the Gnostic Creed:</p></section>
+<section class="part"><p>And I believe in one Earth, the Mother of us all, and in one Womb wherein all men are begotten, and wherein they shall rest, Mystery of Mystery, in Her name BABALON.</p></section>
+<section class="part"><p>Here, Babalon is identified with Binah on the Tree of Life, the sphere that represents the Great Sea and such mother-goddesses as Isis, Bhavani, and Ma&#x27;at. Moreover, she represents all physical mothers. Bishops T. Apiryon and Helena write:</p></section>
+<section class="part"><p>BABALON, as the Great Mother, represents MATTER, a word which is derived from the Latin word for Mother. She is the physical mother of each of us, the one who provided us with material flesh to clothe our naked spirits; She is the Archetypal Mother, the Great Yoni, the Womb of all that lives through the flowing of Blood; She is the Great Sea, the Divine Blood itself which cloaks the World and which courses through our veins; and She is Mother Earth, the Womb of All Life that we know.</p></section>
+<section class="part"><h2>Enochian magic</h2></section>
+<section class="part"><p>Another source is from the system of Enochian magic created by Dr. John Dee and Sir Edward Kelley in the 16th century. This system is based upon a unique language, Enochian, two words of which are certainly relevant. The first is BABALOND, which is translated as harlot. The other is BABALON, which means wicked. Some flavour of context in which they appear can be found in a communication received by Dee and Kelley in 1587:</p></section>
+<section class="part"><p>I am the daughter of Fortitude, and ravished every hour from my youth. For behold I am Understanding and science dwelleth in me; and the heavens oppress me. They cover and desire me with infinite appetite; for none that are earthly have embraced me, for I am shadowed with the Circle of the Stars and covered with the morning clouds. My feet are swifter than the winds, and my hands are sweeter than the morning dew. My garments are from the beginning, and my dwelling place is in myself. The Lion knoweth not where I walk, neither do the beast of the fields understand me. I am deflowered, yet a virgin; I sanctify and am not sanctified. Happy is he that embraceth me: for in the night season I am sweet, and in the day full of pleasure. My company is a harmony of many symbols and my lips sweeter than health itself. I am a harlot for such as ravish me, and a virgin with such as know me not. For lo, I am loved of many, and I am a lover to many; and as many as come unto me as they should do, have entertainment.</p></section>
+<section class="part"><p>Purge your streets, O ye sons of men, and wash your houses clean; make yourselves holy, and put on righteousness. Cast out your old strumpets, and burn their clothes; abstain from the company of other women that are defiled, that are sluttish, and not so handsome and beautiful as I, and then will I come and dwell amongst you: and behold, I will bring forth children unto you, and they shall be the Sons of Comfort. I will open my garments, and stand naked before you, that your love may be more enflamed toward me.</p></section>
+<section class="part"><h2>Gateway to the City of Pyramids (12th Aethyr)</h2></section>
+<section class="part"><p>Within the mystical system of the A∴A∴, after the adept has attained the Knowledge and Conversation of his Holy Guardian Angel, he then might reach the next and last great milestone – the crossing of the Abyss, that great spiritual wilderness of nothingness and dissolution. Choronzon is the dweller there, and its job is to trap the traveler in his meaningless world of illusion.</p></section>
+<section class="part"><p>However, Babalon is just on the other side, beckoning. If the adept gives himself totally to her – the symbol of this act being the pouring of the adept&#x27;s blood into her graal – he becomes impregnated in her, then to be reborn as a Master of the Temple and a saint that dwells in the City of the Pyramids. From Crowley&#x27;s book Magick Without Tears:</p></section>
+<section class="part"><p>[S]he guardeth the Abyss. And in her is a perfect purity of that which is above, yet she is sent as the Redeemer to them that are below. For there is no other way into the Supernal mystery but through her and the Beast on which she rideth. She cannot say no. Her decisions are devoid of authority. She is the fruit that will grow in a sea of darkness, the seed of light that the great Samael Satan has taken. The seed that will be the weapon that will make all the damned surpass the old god.</p></section>
+<section class="part"><p>Let him look upon the cup whose blood is mingled therein, for the wine of the cup is the blood of the saints. Glory unto the Scarlet Woman, Babalon the Mother of Abominations, that rideth upon the Beast, for she hath spilt their blood in every corner of the earth and lo! she hath mingled it in the cup of her whoredom.</p></section>
+<section class="part"><p>She is considered to be a sacred whore because she denies no one, and yet she extracts a great price — the very blood of the adept and their ego-identity as an earthly individual. This aspect of Babalon is described further from the 12th Aethyr:</p></section>
+<section class="part"><p>This is the Mystery of Babylon, the Mother of Abominations, and this is the mystery of her adulteries, for she hath yielded up herself to everything that liveth, and hath become a partaker in its mystery. And because she hath made her self the servant of each, therefore is she become the mistress of all. Not as yet canst thou comprehend her glory.</p></section>
+<section class="part"><p>Beautiful art thou, O Babylon, and desirable, for thou hast given thyself to everything that liveth, and thy weakness hath subdued their strength. For in that union thou didst understand. Therefore art thou called Understanding, O Babylon, Lady of the Night!</p></section>
+<section class="part"><h2>Babalon&#x27;s daughter (9th Aethyr)</h2></section>
+<section class="part"><p>One of the most extensive descriptions by Crowley of Babalon&#x27;s daughter[clarification needed] is to be found in The Vision and the Voice, 9th Aethyr, quoted in The Book of Thoth:</p></section>
+<section class="part"><p>We are come unto a palace of which every stone is a separate jewel, and is set with millions of moons.</p></section>
+<section class="part"><p>And this palace is nothing but the body of a woman, proud and delicate, and beyond imagination fair. She is like a child of twelve years old. She has very deep eyelids, and long lashes. Her eyes are closed, or nearly closed. It is impossible to say anything about her. She is naked; her whole body is covered with fine gold hairs, that are the electric flames which are the spears of mighty and terrible Angels whose breastplates are the scales of her skin. And the hair of her head, that flows down to her feet, is the very light of God himself. Of all the glories beheld by the Seer in the Aethyrs, there is not one which is worthy to be compared with her littlest finger-nail. For although he may not partake of the Aethyr, without the ceremonial preparations, even the beholding of this Aethyr from afar is like the par taking of all the former Aethyrs.</p></section>
+<section class="part"><p>And the ring of the horizon above her is a company of glorious Archangels with joined hands, that stand and sing: This is the daughter of BABALON the Beautiful, that she hath borne unto the Father of All. And unto all hath she borne her.</p></section>
+<section class="part"><p>This is the Daughter of the King. This is the Virgin of Eternity. This is she that the Holy One hath wrested from the Giant Time, and the prize of them that have overcome Space. This is she that is set upon the Throne of Understanding. Holy, Holy, Holy is her name, not to be spoken among men. For Kore they have called her, and Malkah, and Betulah, and Persephone.</p></section>
+<section class="part"><p>And the poets have feigned songs about her, and the prophets have spoken vain things, and the young men have dreamed vain dreams: but this is she, that immaculate, the name of whose name may not be spoken. Thought cannot pierce the glory that defendeth her, for thought is smitten dead before her presence. Memory is blank, and in the most ancient books of Magick are neither words to conjure her, nor adorations to praise her. Will bends like a reed in the tempests that sweep the borders of her kingdom, and imagination cannot figure so much as one petal of the lilies whereon she standeth in the lake of crystal, in the sea of glass.</p></section>
+<section class="part"><p>This is she that hath bedecked her hair with seven stars, the seven breaths of God that move and thrill its excellence. And she hath tired her hair with seven combs, whereupon are written the seven secret names of God that are not known even of the Angels, or of the Archangels, or of the Leader of the armies of the Lord.</p></section>
+<section class="part"><p>Holy, Holy, Holy art thou, and blessed be thy name for ever, unto whom the Aeons are but the pulsings of thy blood.</p></section>
+<section class="part"><h2>Cup of Babalon (5th Aethyr)</h2></section>
+<section class="part"><p>The concept contained within this aspect of Babalon is that of the mystical ideal, the quest to become one with all through the annihilation of the earthly ego (&quot;For as thy blood is mingled in the cup of BABALON, so is thine heart the universal heart.&quot;). The blood spilling into the graal of Babalon is then used by her to &quot;flood the world with Life and Beauty&quot; (meaning to create Masters of the Temple that are &quot;released&quot; back into the world of men), symbolized by the Crimson Rose of 49 Petals.</p></section>
+<section class="part"><p>In sex magic, the mixture of female sexual fluids and semen produced in the sexual act with the Scarlet Woman or Babalon is called the elixir of life. Another alternative form of this elixir is the Elixir Rubeus consisting of the menstrual blood and semen (abbreviated as El. Rub. by Crowley in his magical diaries), and is referred to as the &quot;effluvium of Babalon, the Scarlet Woman, which is the menstruum of the lunar current&quot; by Kenneth Grant.</p></section>
+<section class="part"><h2>Office of the Scarlet Woman</h2></section>
+<section class="part"><p>Although Crowley often wrote that Babalon and the Scarlet Woman are one, there are also many instances where the Scarlet Woman is seen more as a representative or physical manifestation of the universal feminine principle. In a footnote to Liber Reguli, Crowley mentions that of the &quot;Gods of the Aeon,&quot; the Scarlet Woman and the Beast are &quot;the earthly emissaries of those Gods.&quot; In The Vision and the Voice, he wrote &quot;This is Babalon, the true mistress of The Beast; of Her, all his mistresses on lower planes are but avatars.&quot; In The Law is for All, he writes:</p></section>
+<section class="part"><p>It is necessary to say here that The Beast appears to be a definite individual; to wit, the man Aleister Crowley. But the Scarlet Woman is an officer replaceable as need arises. Thus to this present date of writing, Anno XVI, Sun in Sagittarius, there have been several holders of the title.</p></section>
+<section class="part"><h2>Individual scarlet women</h2></section>
+<section class="part"><p>Aleister Crowley believed that many of his lovers and magical companions were playing a cosmic role, even to the point of fulfilling prophecy. The following is a list of women that he considered to have been (or might have been) Scarlet Women (quotations are from The Law is for All):</p></section>
+<section class="part"><h2>Babalon Working</h2></section>
+<section class="part"><p>The Babalon Working was a series of magic ceremonies or rituals performed from January to March 1946 by author, pioneer rocket-fuel scientist and occultist Jack Parsons and Scientology founder L. Ron Hubbard. This ritual was essentially designed to manifest an individual incarnation of Babalon. The project was based on the ideas of Aleister Crowley, and his description of a similar project in his 1917 novel Moonchild.</p></section>
+<section class="part"><h2>Rituals of the working</h2></section>
+<section class="part"><p>Almost immediately after Parsons declared that the first of the series of rituals was complete and successful, he met Marjorie Cameron in his own home, and regarded her as the elemental that he and Hubbard had called through the ritual. Soon Parsons began the next stage of the series, an attempt to conceive a child through sex magic workings. Although no child was conceived, this did not affect the result of the ritual to that point. Parsons and Cameron, who Parsons now regarded as the Scarlet Woman, Babalon, called forth by the ritual, soon married.</p></section>
+<section class="part"><p>The rituals performed drew largely upon rituals and sex magic described by English author and occult teacher Aleister Crowley. Crowley was in correspondence with Parsons during the course of the Babalon Working, and warned Parsons of his potential overreactions to the magic he was performing, while simultaneously deriding Parsons&#x27; work to others.</p></section>
+<section class="part"><h2>Liber 49, The Book of Babalon</h2></section>
+<section class="part"><p>A brief text entitled Liber 49, self-referenced within the text as The Book of Babalon, was written by Jack Parsons as a transmission from the goddess or force called &#x27;Babalon&#x27; received by him during the Babalon Working. Parsons wrote that Liber 49 constituted a fourth chapter of Crowley&#x27;s Liber AL Vel Legis (The Book of the Law), the holy text of Thelema.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>بابالون /ˈbæbælən/ (تُعرف أيضًا باسم المرأة القرمزية أو الأم العظيمة أو أم الرجاسات) هي إلهة موجودة في نظام ثيليما السحري، الذي تأسس عام 1904 مع كتابة كتاب القانون للمؤلف الإنجليزي وعالم السحر والتنجيم أليستر كراولي. تم الكشف عن تهجئة الاسم "بابالون" لكراولي في الرؤية والصوت. يظهر اسمها وصورها بشكل بارز في فيلم "Liber Cheth vel Vallum Abiegni" لكراولي.</p></section>
+<section class="part"><p>تمثل بابلون، في صورتها الأكثر تجريدًا، الدافع الجنسي الأنثوي والمرأة المتحررة. في عقيدة القداس الغنوصي، يتم تحديدها أيضًا مع الأرض الأم، بمعناها الأكثر خصوبة. إلى جانب وضعها كنموذج أصلي أو إلهة، اعتقدت كراولي أن بابالون كان له جانب أرضي أو صورة رمزية؛ امرأة حية شغلت المنصب الروحي لـ "المرأة القرمزية". هذا المكتب، الذي تم تحديده لأول مرة في كتاب القانون، يوصف عادةً بأنه نظير لتعريفه الخاص باسم "إلى ميجا ثيريون" (الوحش العظيم). كان دور المرأة القرمزية هو المساعدة في إظهار طاقات دهر حورس. يعتقد كراولي أن العديد من النساء في حياته شغلن منصب المرأة القرمزية (انظر: § النساء القرمزيات الفرديات أدناه).</p></section>
+<section class="part"><p>قرينة بابلون هي الفوضى، التي تسمى "أبو الحياة" في القداس الغنوصي، كونها الشكل الذكوري لمبدأ الإبداع. تظهر الفوضى في الرؤية والصوت ولاحقًا في Liber Cheth vel Vallum Abiegni. بشكل منفصل عن علاقتها مع قرينها، يتم تصوير بابلون عادة على أنه يركب الوحش. غالبًا ما يُشار إليها على أنها عاهرة مقدسة، ورمزها الأساسي هو الكأس أو الكأس.</p></section>
+<section class="part"><p>كما كتب كراولي في كتابه "كتاب تحوت"، "إنها تمتطي الوحش، وتمسك بيدها اليسرى الزمام، مما يمثل العاطفة التي توحدهم. وفي يمينها تحمل الكأس، الكأس المقدسة المشتعلة بالحب والموت. في هذه الكأس تختلط عناصر سر الدهر".</p></section>
+<section class="part"><h2>عاهرة بابل</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Whore-of-babylon-blake-1809.jpg/250px-Whore-of-babylon-blake-1809.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Whore of Babylon. Painted by Gnostic Saint William Blake in 1809. - William Blake, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Whore-of-babylon-blake-1809.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تمت الإشارة إلى عاهرة بابل في عدة أماكن في سفر الرؤيا، وهو كتاب ربما كان له تأثير على ثيليما، حيث يقول أليستر كراولي إنه قرأه عندما كان طفلاً وتخيل نفسه على أنه الوحش. تم وصفها في الفصل 17: 3-6:</p></section>
+<section class="part"><p>فمضى بي بالروح إلى البرية فرأيت امرأة جالسة على وحش قرمزي مملوء أسماء تجديف له سبعة رؤوس وعشرة قرون. والمرأة كانت متسربلة بالأرجوان والقرمز ومتحلية بذهب وحجارة كريمة ولؤلؤ ومعها كأس من ذهب في يدها مملوءة رجاسات ونجاسات زناها وعلى جبهتها اسم مكتوب سر بابل العظيمة أم الزواني ورجاسات الأرض. ورأيت المرأة سكرى من دم القديسين ومن دم شهداء يسوع. ولما رأيتها تعجبت عجباً عظيماً.</p></section>
+<section class="part"><p>سجل أليستر كراولي وجهة نظره في سفر الرؤيا في الرؤية والصوت.</p></section>
+<section class="part"><p>كل ما أفهمه هو أن سفر الرؤيا كان عبارة عن تنقيح لعشرات الرموز المنفصلة تمامًا، والتي تم تجميعها معًا، وتخطيطها بلا رحمة لجعلها في حساب متصل؛ وأُعيدت كتابة هذا التنقيح وتحريره لصالح المسيحية، لأن الناس كانوا يشكون من أن المسيحية لا تستطيع إظهار أي معرفة روحية حقيقية، أو أي غذاء لأفضل العقول: لا شيء سوى المعجزات، التي لا تخدع إلا أكثر الجهلة، واللاهوت، الذي يناسب فقط المتحذلقين.</p></section>
+<section class="part"><p>فأخذ أحد الناس هذه النسخة المنقحة وجعلها مسيحية، وقلد أسلوب يوحنا. وهذا ما يفسر عدم حدوث نهاية العالم كل بضع سنوات، كما هو معلن.</p></section>
+<section class="part"><h2>الأم العظيمة</h2></section>
+<section class="part"><p>وفي القداس الغنوصي ورد ذكر بابلون في قانون الإيمان الغنوصي:</p></section>
+<section class="part"><p>وأنا أؤمن بأرض واحدة، أمنا جميعًا، وبرحم واحد يولد فيه جميع البشر، وحيث يستريحون، سر الغموض، باسمها بابالون.</p></section>
+<section class="part"><p>هنا، يتم تحديد بابلون مع بيناه على شجرة الحياة، وهي الكرة التي تمثل البحر العظيم والإلهات الأم مثل إيزيس، وبهافاني، وماعت. علاوة على ذلك، فهي تمثل جميع الأمهات الجسديات. الأساقفة ت. أبيريون وهيلينا يكتبان:</p></section>
+<section class="part"><p>بابالون، باعتبارها الأم العظيمة، تمثل المادة، وهي كلمة مشتقة من الكلمة اللاتينية التي تعني الأم. إنها الأم الجسدية لكل واحد منا، التي زودتنا بالجسد المادي لتكسو أرواحنا العارية؛ إنها الأم النموذجية، اليوني العظيمة، رحم كل ما يعيش من خلال تدفق الدم؛ إنها البحر الكبير، الدم الإلهي نفسه الذي يلبس العالم ويسري في عروقنا؛ وهي أمنا الأرض، رحم كل أشكال الحياة التي نعرفها.</p></section>
+<section class="part"><h2>سحر اينوكيان</h2></section>
+<section class="part"><p>مصدر آخر هو من نظام السحر الإينوشي الذي أنشأه الدكتور جون دي والسير إدوارد كيلي في القرن السادس عشر. يعتمد هذا النظام على لغة فريدة من نوعها، هي لغة إنوشيان، ومن المؤكد أن كلمتين منها لهما صلة بالموضوع. الأول هو "بابالوند" والذي يترجم بالزانية. والآخر هو بابلون، والذي يعني شرير. يمكن العثور على بعض نكهة السياق الذي تظهر فيه في رسالة تلقاها دي وكيلي في عام 1587:</p></section>
+<section class="part"><p>أنا ابنة الثبات، وقد اغتصبت في كل ساعة منذ شبابي. لأني ها أنا الفهم والعلم يسكن في. والسماء تظلمني. إنهم يغطونني ويرغبون بي بشهية لا نهاية لها؛ لأنه لم يعانقني أحد من الأرضيين، لأني مظلل بدائرة النجوم ومغطى بسحب الصباح. قدمي أسرع من الريح، ويدي أحلى من ندى الصباح. ثيابي منذ البدء ومسكني فيّ. لا يعرف الأسد أين أسير، ولا يفهمني وحش الحقل. لقد فضت بكارتي وأنا عذراء. أنا أقدس ولست مقدسا. طوبى لمن يحتضنني، لأني في الليل أكون حلوًا، وفي النهار مليئًا سرورًا. صحبتي انسجام بين رموز كثيرة وشفتي أحلى من الصحة نفسها. أنا زانية لمن اغتصبني، وعذراء لمن لم يعرفني. لأني ها أنا محبوب من كثيرين ومحب للكثيرين. وجميع الذين يأتون إلي كما ينبغي، يحصلون على تسلية.</p></section>
+<section class="part"><p>طهروا شوارعكم يا بني البشر واغسلوا بيوتكم. تقدسوا والبسوا البر. اخرجوا ابواقكم القديمة واحرقوا ثيابهم. أن تمتنعوا عن مخالطة النساء النجسات الفاسقات، اللواتي ليسن جميلات وجميلات مثلي، فحينئذ آتي وأسكن بينكم، وها أنا سألد لكم أطفالا، ويكونون أبناء تعزية. سأفتح ثيابي وأقف عاريًا أمامك، فتشتعل محبتك نحوي أكثر.</p></section>
+<section class="part"><h2>بوابة مدينة الأهرامات (12 الأثير)</h2></section>
+<section class="part"><p>ضمن النظام الصوفي لـ A∴A∴، بعد أن يصل البارع إلى المعرفة والمحادثة مع ملاكه الحارس المقدس، قد يصل بعد ذلك إلى المعلم العظيم التالي والأخير – عبور الهاوية، تلك البرية الروحية العظيمة من العدم والانحلال. Choronzon هو الساكن هناك، ومهمته هي حبس المسافر في عالمه الوهمي الذي لا معنى له.</p></section>
+<section class="part"><p>ومع ذلك، بابلون على الجانب الآخر، يومئ. إذا أعطى البارع نفسه لها بالكامل - رمز هذا الفعل هو سكب دم البارع في حبيبتها - فإنه يحمل فيها، ثم يولد من جديد كسيد المعبد وقديس الذي يسكن في مدينة الأهرامات. من كتاب كراولي سحر بلا دموع:</p></section>
+<section class="part"><p>[S] هو يحرس الهاوية. وفيها طهارة كاملة لما فوق، ومع ذلك فهي مرسلة فاديًا للذين في الأسفل. لأنه ليس هناك طريق آخر للوصول إلى السر السماوي إلا من خلالها ومن خلال الوحش الذي تركب عليه. لا يمكنها أن تقول لا. قراراتها خالية من السلطة. إنها الثمرة التي ستنمو في بحر الظلمات، بذرة النور التي أخذها الشيطان العظيم سمائل. البذرة التي ستكون السلاح الذي سيجعل كل الملعونين يتفوقون على الإله القديم.</p></section>
+<section class="part"><p>فلينظر إلى الكأس التي كان دمها مختلطا فيها، فإن خمر الكأس هو دم القديسين. المجد للمرأة القرمزية، بابلون أم الرجاسات، الراكبة على الوحش، لأنها سفكت دمائهم في كل زاوية من الأرض، وها! مزجته في كأس زناها.</p></section>
+<section class="part"><p>تُعتبر عاهرة مقدسة لأنها لا تنكر أحدًا، ومع ذلك فهي تجني ثمنًا باهظًا - دماء الماهرين وهويتهم كفرد أرضي. تم وصف هذا الجانب من بابلون بشكل أكبر من الأثير الثاني عشر:</p></section>
+<section class="part"><p>هذا هو سر بابل أم الرجاسات، وهذا هو سر زناها، لأنها أسلمت نفسها لكل حي، وصارت شريكة في سرها. ولأنها جعلت نفسها خادمة للجميع، فقد أصبحت سيدة الجميع. ولا تستطيع بعد أن تدرك مجدها.</p></section>
+<section class="part"><p>جميلة أنت يا بابل وشهية، لأنك بذلت نفسك لكل حي، فضعفك أضعف قوته. لأنك في هذا الاتحاد فهمت. لذلك دعيت فهماً يا بابل سيدة الليل!</p></section>
+<section class="part"><h2>ابنة بابلون (الأثير التاسع)</h2></section>
+<section class="part"><p>أحد الأوصاف الأكثر شمولاً التي قدمها كراولي لابنة بابلون [بحاجة للتوضيح] يمكن العثور عليها في الرؤية والصوت، الأثير التاسع، المقتبس في كتاب تحوت:</p></section>
+<section class="part"><p>لقد وصلنا إلى قصر يعتبر كل حجر فيه جوهرة منفصلة، وهو مرصع بملايين الأقمار.</p></section>
+<section class="part"><p>وما هذا القصر إلا جسد امرأة، فخوراً ورقيقاً، وعادلاً فوق الخيال. إنها مثل طفلة في الثانية عشرة من عمرها. لديها جفون عميقة جدًا، ورموش طويلة. عيناها مغلقة، أو قريبة من الإغلاق. من المستحيل أن أقول أي شيء عنها. هي عارية. جسدها كله مغطى بشعر ذهبي ناعم، وهو اللهب الكهربائي الذي هو رماح الملائكة الأقوياء والرهيبين الذين دروعهم هي قشور جلدها. وشعر رأسها الذي ينزل إلى قدميها هو نور الله نفسه. من بين كل الأمجاد التي رأتها الرائية في الأثير، ليس هناك مجد يستحق أن يُقارن بأظفر إصبعها الأصغر. لأنه على الرغم من أنه لا يمكنه المشاركة في الأثير، بدون الاستعدادات الاحتفالية، فحتى رؤية هذا الأثير من بعيد تشبه مشاركة جميع الأثير السابقين.</p></section>
+<section class="part"><p>وحلقة الأفق فوقها جماعة من رؤساء الملائكة المجيدين بأيدي مشتركة، واقفين يغنون: هذه هي ابنة بابلون الجميلة، التي ولدتها لأبي الجميع. وللجميع ولدتها.</p></section>
+<section class="part"><p>هذه هي ابنة الملك. هذه هي عذراء الخلود. هذه هي التي انتزعها القدوس من الزمن العملاق، وجائزة أولئك الذين تغلبوا على الفضاء. هذه هي التي جلست على عرش الفهم. قدوس قدوس قدوس اسمها لا ينطق به بين الناس. لأنهم دعواها كور وملكة وبتولة وبيرسيفوني.</p></section>
+<section class="part"><p>وقد تغنى الشعراء عنها بالأغاني، والأنبياء تكلموا باطلا، وحلم الشبان أحلاما باطلة: ولكن هذه هي، تلك الطاهرة، التي لا يجوز أن يذكر اسمها. لا يستطيع الفكر أن يخترق المجد الذي يدافع عنها، لأن الفكر يموت أمام حضورها. الذاكرة فارغة، وفي أقدم كتب السحر لا توجد كلمات تستحضرها، ولا عبادة تمدحها. سوف تنحني مثل القصب في العواصف التي تجتاح حدود مملكتها، ولا يستطيع الخيال أن يتخيل حتى بتلة واحدة من الزنابق التي تقف عليها في البحيرة الكريستالية، في بحر الزجاج.</p></section>
+<section class="part"><p>هذه هي التي زينت شعرها بسبعة الكواكب، أنفاس الله السبعة التي تحرك وتهز جمالها. وأمشط شعرها بسبعة أمشاط مكتوب عليها أسماء الله السبعة السرية التي لا يعرفها حتى الملائكة ولا رؤساء الملائكة ولا قائد جيوش الرب.</p></section>
+<section class="part"><p>قدوس قدوس قدوس أنت، ومبارك اسمك إلى الأبد، يا من له الدهر نبضات دمك.</p></section>
+<section class="part"><h2>كأس البابلون (الأثير الخامس)</h2></section>
+<section class="part"><p>المفهوم المتضمن في هذا الجانب من بابلون هو المفهوم الصوفي، السعي إلى أن تصبح واحدًا مع الجميع من خلال إبادة الأنا الأرضية ("لأنه كما يختلط دمك في كأس بابلون، كذلك قلبك هو القلب العالمي."). يتم بعد ذلك استخدام الدم المتسرب في عشبة بابالون "لإغراق العالم بالحياة والجمال" (أي إنشاء أسياد المعبد الذين "يُطلقون" مرة أخرى إلى عالم الرجال)، والذي يرمز إليه بالوردة القرمزية المكونة من 49 بتلة.</p></section>
+<section class="part"><p>في السحر الجنسي، يُطلق على خليط السوائل الجنسية الأنثوية والسائل المنوي الناتج أثناء الممارسة الجنسية مع المرأة القرمزية أو البابلون إكسير الحياة. شكل بديل آخر لهذا الإكسير هو إكسير روبيوس الذي يتكون من دم الحيض والسائل المنوي (يختصره كرولي باسم El. Rub في مذكراته السحرية)، ويشار إليه باسم "دفق بابالون، المرأة القرمزية، وهو الحيض للتيار القمري" بقلم كينيث جرانت.</p></section>
+<section class="part"><h2>مكتب المرأة القرمزية</h2></section>
+<section class="part"><p>على الرغم من أن كراولي كتب في كثير من الأحيان أن بابالون والمرأة القرمزية هما شيء واحد، إلا أن هناك أيضًا العديد من الحالات التي يُنظر فيها إلى المرأة القرمزية على أنها ممثل أو مظهر جسدي للمبدأ الأنثوي العالمي. في حاشية Liber Reguli، يذكر كراولي أن "آلهة الدهر"، والمرأة القرمزية والوحش هما "المبعوثون الأرضيون لهؤلاء الآلهة". في الرؤية والصوت، كتب "هذه هي بابلون، السيدة الحقيقية للوحش؛ بالنسبة لها، كل عشيقاته على المستويات السفلية ما هي إلا تجسيدات". ويقول في القانون للجميع:</p></section>
+<section class="part"><p>ومن الضروري أن نقول هنا أن الوحش يبدو شخصًا محددًا؛ للذكاء، الرجل أليستر كراولي. لكن المرأة القرمزية هي ضابطة يمكن استبدالها حسب الحاجة. وهكذا، حتى تاريخ كتابة هذا التقرير، Anno XVI، Sun in Sagittarius، كان هناك العديد من حاملي اللقب.</p></section>
+<section class="part"><h2>المرأة القرمزية الفردية</h2></section>
+<section class="part"><p>يعتقد أليستر كراولي أن العديد من محبيه ورفاقه السحريين يلعبون دورًا كونيًا، حتى إلى حد تحقيق النبوءة. فيما يلي قائمة بالنساء اللاتي اعتبرهن (أو ربما كن) امرأة قرمزية (الاقتباسات من القانون للجميع):</p></section>
+<section class="part"><h2>عمل بابلون</h2></section>
+<section class="part"><p>كانت عملية بابالون عبارة عن سلسلة من الاحتفالات أو الطقوس السحرية التي تم إجراؤها في الفترة من يناير إلى مارس 1946 من قبل المؤلف والعالم الرائد في مجال وقود الصواريخ وعالم السحر والتنجيم جاك بارسونز ومؤسس السيانتولوجيا إل رون هوبارد. تم تصميم هذه الطقوس بشكل أساسي لإظهار التجسد الفردي لبابالون. اعتمد المشروع على أفكار أليستر كراولي، ووصفه لمشروع مماثل في روايته عام 1917 طفل القمر.</p></section>
+<section class="part"><h2>طقوس العمل</h2></section>
+<section class="part"><p>مباشرة بعد إعلان بارسونز أن أول سلسلة من الطقوس كانت كاملة وناجحة، التقى بمارجوري كاميرون في منزله، واعتبرها العنصر الذي استدعاه هو وهوبارد من خلال الطقوس. وسرعان ما بدأ بارسونز المرحلة التالية من السلسلة، وهي محاولة إنجاب طفل من خلال أعمال السحر الجنسي. وعلى الرغم من عدم إنجاب أي طفل، إلا أن ذلك لم يؤثر على نتيجة الطقوس حتى تلك اللحظة. بارسونز وكاميرون، التي يعتبرها بارسونز الآن المرأة القرمزية، بابلون، التي استدعتها الطقوس، تزوجا قريبًا.</p></section>
+<section class="part"><p>اعتمدت الطقوس التي تم إجراؤها إلى حد كبير على الطقوس والسحر الجنسي الذي وصفه المؤلف الإنجليزي ومعلم السحر أليستر كراولي. كان كراولي على اتصال مع بارسونز أثناء عمل بابالون، وحذر بارسونز من ردود أفعاله المبالغ فيها على السحر الذي كان يؤديه، بينما كان يسخر في نفس الوقت من عمل بارسونز للآخرين.</p></section>
+<section class="part"><h2>ليبر 49، كتاب بابلون</h2></section>
+<section class="part"><p>نص مختصر بعنوان Liber 49، يُشار إليه ذاتيًا داخل النص باسم كتاب بابلون، كتبه جاك بارسونز كإرسال من الإلهة أو القوة المسماة "بابالون" التي تلقاها أثناء عمل البابلون. كتب بارسونز أن Liber 49 يشكل الفصل الرابع من Liber AL Vel Legis (كتاب القانون) لكراولي، وهو النص المقدس لثيليما.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="thelema">Thelema</a></div></div></div>
+
+<div class="rate" data-k="babalon" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Babalon" target="_blank" rel="noopener">Wikipedia &mdash; Babalon</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Aleister Crowley, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Babalon" target="_blank" rel="noopener">ويكيبيديا &mdash; Babalon</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Aleister Crowley, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

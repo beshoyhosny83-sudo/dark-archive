@@ -1,0 +1,325 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Bunyip" data-title-ar="Bunyip"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bunyip &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/bunyip"><meta property="og:url" content="https://strange-history.pages.dev/bunyip"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Bunyip"><meta property="og:description" content="During the early settlement of Australia by Europeans, the notion became commonly held that the bunyip was an unknown animal that awaited discovery.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/a/a8/Bunyip_1890.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Folklore" data-ar="الفولكلور">Folklore</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a8/Bunyip_1890.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Folklore" data-ar="الفولكلور">Folklore</div><h1 data-en="Bunyip" data-ar="Bunyip">Bunyip</h1>
+<p class="hook" data-en="The bunyip is a legendary creature from the aboriginal mythology of southeastern Australia, said to lurk in swamps, billabongs, creeks, riverbeds and waterholes." data-ar="">The bunyip is a legendary creature from the aboriginal mythology of southeastern Australia, said to lurk in swamps, billabongs, creeks, riverbeds and waterholes.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 4/5</span><span>12 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,738 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The bunyip is a legendary creature from the aboriginal mythology of southeastern Australia, said to lurk in swamps, billabongs, creeks, riverbeds and waterholes.</p></section>
+<section class="part"><h2>Etymology</h2></section>
+<section class="part"><p>The origin of the word bunyip has been traced to the Wemba-Wemba or Wergaia language of the Aboriginal people of Victoria, in South-Eastern Australia.</p></section>
+<section class="part"><p>The word bunyip is usually translated by Aboriginal Australians today as devil or evil spirit. This modern translation may not accurately represent the role of the bunyip in pre-contact Aboriginal mythology or its possible origins before written accounts were made. Some modern sources allude to a linguistic connection between the bunyip and Bunjil, &quot;a mythic &#x27;Great Man&#x27; who made the mountains, rivers, man, and all the animals&quot;.</p></section>
+<section class="part"><p>The word bahnyip first appeared in the Sydney Gazette in 1812. It was used by James Ives to describe &quot;a large black animal like a seal, with a terrible voice which creates terror among the blacks&quot;.</p></section>
+<section class="part"><h2>Distribution</h2></section>
+<section class="part"><p>The bunyip is part of traditional Aboriginal beliefs and stories throughout Australia, while its name varies according to tribal nomenclature. In his 2001 book Robert Holden identified at least nine regional variations of the creature known as the bunyip across Aboriginal Australia.</p></section>
+<section class="part"><h2>Characteristics</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bunyip_%281935%29.jpg/330px-Bunyip_%281935%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bunyip (1935), by Gerald Markham Lewis, from the National Library of Australia digital collections, demonstrates the variety in descriptions of the legendary creature. - Gerald Markham Lewis, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bunyip_%281935%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The bunyip has been described as amphibious, almost entirely aquatic (there are no reports of the creature being sighted on land), inhabiting lakes, rivers, swamps, lagoons, billabongs, creeks, waterholes, sometimes &quot;particular waterholes in the riverbeds&quot;.</p></section>
+<section class="part"><p>Physical descriptions of bunyips vary widely. George French Angus may have collected a description of a bunyip in his account of a &quot;water spirit&quot; from the Moorundi people of the Murray River before 1847, stating it is &quot;much dreaded by them. It inhabits the Murray; but. they have some difficulty describing it. Its most usual form. is said to be that of an enormous starfish.&quot; The Challicum bunyip, an outline image of a bunyip carved by Aboriginal people into the bank of Fiery Creek, near Ararat, Victoria, was first recorded by The Australasian newspaper in 1851. According to the report, the bunyip had been speared after killing an Aboriginal man. Antiquarian Reynell Johns claimed that until the mid-1850s, Aboriginal people made a &quot;habit of visiting the place annually and retracing the outlines of the figure [of the bunyip] which is about 11 paces long and 4 paces in extreme breadth&quot;. The outline image no longer exists. Robert Brough Smyth&#x27;s Aborigines of Victoria (1878) devoted ten pages to the bunyip, but concluded &quot;in truth little is known among the blacks respecting its form, covering or habits; they appear to have been in such dread of it as to have been unable to take note of its characteristics.&quot; Eugénie Louise McNeil recalled from her childhood memory in the 1890s that the bunyip supposedly had a snout like an owl (&quot;a Mopoke&quot;), and was probably a nocturnal creature by her estimation.</p></section>
+<section class="part"><p>The bunyips presumably seen by witnesses, according to their descriptions, most commonly fit one of two categories: 60% of sightings resemble seals or swimming dogs and 20% of sightings are of long-necked creatures with small heads; the remaining descriptions are ambiguous beyond categorisation. The seal-dog variety is most often described as being between 4 and 6 feet long with a shaggy black or brown coat. According to reports, these bunyips have round heads resembling a bulldog, prominent ears, no tail, and whiskers like a seal or otter. The long-necked variety is allegedly between 5 and 15 feet long and is said to have black or brown fur, large ears, small tusks, a head like a horse or emu, an elongated, maned neck about three feet long and with many folds of skin, and a horse-like tail. The bunyip has been described by natives as amphibious, nocturnal, reclusive and inhabiting lakes, rivers and swamps. Bunyips, according to Aboriginal mythology, can swim swiftly with fins or flippers, have a loud, roaring call and feed on crayfish, though some legends portray them as bloodthirsty predators of humans, particularly women and children. As a result Aboriginal People purposely avoided unfamiliar bodies of water lest there were bunyips lurking in the depths. Bunyip eggs are allegedly laid in platypus nests, making them brood parasites.</p></section>
+<section class="part"><p>The bunyip appears in Ngarrindjeri dreaming as a water spirit called the Mulyawonk, which would get anyone who took more than their fair share of fish from the waterways, or take children if they got too close to the water. The stories taught practical means of ensuring long-term survival for the Ngarrindjeri, embodying care for country and its people.</p></section>
+<section class="part"><h2>Debate over origins</h2></section>
+<section class="part"><p>There have been various attempts to understand and explain the origins of the bunyip as a physical entity over the past 150 years. Writing in 1933, Charles Fenner suggested that it was likely that the &quot;actual origin of the bunyip myth lies in the fact that from time to time seals have made their way up the Murray and Darling (Rivers)&quot;. He provided examples of seals found as far inland as Overland Corner, Loxton, and Conargo and reminded readers that &quot;the smooth fur, prominent &#x27;apricot&#x27; eyes, and the bellowing cry are characteristic of the seal&quot;, especially southern elephant seals and leopard seals.</p></section>
+<section class="part"><p>Another suggestion is that the bunyip may be a folk memory of extinct Australian marsupials such as the Diprotodon, Zygomaturus, Nototherium, Palorchestes or Thylacoleo. This connection was first formally made by Dr George Bennett of the Australian Museum in 1871. In the early 1990s, palaeontologist Pat Vickers-Rich and geologist Neil Archbold also cautiously suggested that Aboriginal legends &quot;perhaps had stemmed from an acquaintance with prehistoric bones or even living prehistoric animals themselves. When confronted with the remains of some of the now extinct Australian marsupials, Aborigines would often identify them as the bunyip.&quot; They also note that &quot;legends about the mihirung paringmal of western Victorian Aborigines. may allude to the. extinct giant birds the Dromornithidae&quot;.</p></section>
+<section class="part"><p>In a 2017 Australian Birdlife article, Karl Brandt suggested Aboriginal encounters with the southern cassowary inspired the myth. According to the first written description of the bunyip from 1845, the creature laid pale blue eggs of immense size, possessed deadly claws, powerful hind legs, a brightly coloured chest, and an emu-like head, characteristics shared with the Australian cassowary. As the creature&#x27;s bill was described as having serrated projections, each &quot;like the bone of the stingray&quot;, this bunyip was associated with the indigenous people of Far North Queensland, renowned for their spears tipped with stingray barbs and their proximity to the cassowary&#x27;s Australian range.</p></section>
+<section class="part"><p>Another association to the bunyip is the shy Australasian bittern (Botaurus poiciloptilus). During the breeding season, the male call of this marsh-dwelling bird is a &quot;low pitched boom&quot;; hence, it is occasionally called the &quot;bunyip bird&quot;.</p></section>
+<section class="part"><h2>Early accounts of European settlers</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Aborigines_of_Victoria%2C_Figure_245.png/250px-Aborigines_of_Victoria%2C_Figure_245.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An 1878 illustration of the bunyip from &quot;Aborigines in Victoria&quot;. - Richard Shepherd and F. Grosse, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Aborigines_of_Victoria%2C_Figure_245.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Story_of_the_bunyip_1882.jpg/250px-Story_of_the_bunyip_1882.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An 1882 illustration of an Aboriginal man telling the story of the bunyip to two white children - Troedel &amp; Co, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Story_of_the_bunyip_1882.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>During the early settlement of Australia by Europeans, the notion became commonly held that the bunyip was an unknown animal that awaited discovery. Unfamiliar with the sights and sounds of the island continent&#x27;s peculiar fauna, early Europeans believed that the bunyip described to them was one more strange Australian animal and they sometimes attributed unfamiliar animal calls or cries to it. Scholars suggest also that 19th-century bunyip lore was reinforced by imported European folklore, such as that of the Irish Púca.</p></section>
+<section class="part"><p>A large number of bunyip sightings occurred during the 1840s and 1850s, particularly in the southeastern colonies of Victoria, New South Wales and South Australia, as European settlers extended their reach. The following is not an exhaustive list of accounts:</p></section>
+<section class="part"><h2>First written use of the word bunyip, 1845</h2></section>
+<section class="part"><p>In July 1845, The Geelong Advertiser announced the discovery of fossils found near Geelong, under the headline &quot;Wonderful Discovery of a new Animal&quot;. This was a continuation of a story on &#x27;fossil remains&#x27; from the previous issue. The newspaper continued, &quot;On the bone being shown to an intelligent black, he at once recognised it as belonging to the bunyip, which he declared he had seen. On being requested to make a drawing of it, he did so without hesitation.&quot; The account noted a story of an Aboriginal woman being killed by a bunyip and the &quot;most direct evidence of all&quot; – that of a man named Mumbowran &quot;who showed several deep wounds on his breast made by the claws of the animal&quot;.</p></section>
+<section class="part"><p>The Bunyip, then, is represented as uniting the characteristics of a bird and of an alligator. It has a head resembling an emu, with a long bill, at the extremity of which is a transverse projection on each side, with serrated edges like the bone of the stingray. Its body and legs partake of the nature of the alligator. The hind legs are remarkably thick and strong, and the fore legs are much longer, but still of great strength. The extremities are furnished with long claws, but the blacks say its usual method of killing its prey is by hugging it to death. When in the water it swims like a frog, and when on shore it walks on its hind legs with its head erect, in which position it measures twelve or thirteen feet in height.</p></section>
+<section class="part"><p>Shortly after this account appeared, it was repeated in other Australian newspapers. This appears to be the first use of the word bunyip in a written publication.</p></section>
+<section class="part"><h2>Australian Museum&#x27;s bunyip of 1847</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Bunyip_skull.jpg/250px-Bunyip_skull.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The purported bunyip skull - Henry Dowling, John Murray, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bunyip_skull.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In January 1846, a peculiar skull was taken by a settler from the banks of Murrumbidgee River near Balranald, New South Wales. Initial reports suggested that it was the skull of something unknown to science. The squatter who found it remarked, &quot;all the natives to whom it was shown called [it] a bunyip&quot;. By July 1847, several experts, including W. S. Macleay and Professor Owen, had identified the skull as the deformed foetal skull of a foal or calf. At the same time, the purported bunyip skull was put on display in the Australian Museum (Sydney) for two days. Visitors flocked to see it, and The Sydney Morning Herald reported that many people spoke out about their &quot;bunyip sightings&quot;. Reports of this discovery used the phrase &#x27;Kine Pratie&#x27; as well as Bunyip. Explorer William Hovell, who examined the skull, also called it a &#x27;katen-pai&#x27;.</p></section>
+<section class="part"><p>In March of that year, &quot;a bunyip or an immense Platibus&quot; (Platypus) was sighted &quot;sunning himself on the placid bosom of the Yarra, just opposite the Custom House&quot; in Melbourne. &quot;Immediately a crowd gathered&quot; and three men set off by boat &quot;to secure the stranger&quot; which &quot;disappeared&quot; when they were &quot;about a yard from him&quot;.</p></section>
+<section class="part"><h2>William Buckley&#x27;s account of bunyips, 1852</h2></section>
+<section class="part"><p>Another early written account is attributed to escaped convict William Buckley in his 1852 biography of thirty years living with the Wathaurong people. His 1852 account records &quot;in. Lake Moodewarri [now Lake Modewarre] as well as in most of the others inland. is a. very extraordinary amphibious animal, which the natives call Bunyip.&quot; Buckley&#x27;s account suggests he saw such a creature on several occasions. He adds, &quot;I could never see any part, except the back, which appeared to be covered with feathers of a dusky grey colour. It seemed to be about the size of a full grown calf. I could never learn from any of the natives that they had seen either the head or tail.&quot; Buckley also claimed the creature was common in the Barwon River and cites an example he heard of an Aboriginal woman being killed by one. He emphasized the bunyip was believed to have supernatural powers.</p></section>
+<section class="part"><h2>Stocqueler&#x27;s sightings and drawings, 1857</h2></section>
+<section class="part"><p>In an article titled, &#x27;The Bunyip&#x27;, a newspaper reported on the drawings made by Edwin Stocqueler as he travelled on the Murray and Goulburn rivers: &#x27;Amongst the latter drawings we noticed a likeness of the Bunyip, or rather a view of the neck and shoulders of the animal. Mr. Stocqueler informs us that the Bunyip is a large freshwater seal, having two small padules or fins attached to the shoulders, a long swan like neck, a head like a dog, and a curious bag hanging under the jaw, resembling the pouch of the pelican. The animal is covered with hair, like the platypus, and the colour is a glossy black. Mr. Stocqueler saw no less than six of these curious animals at different times; his boat was within thirty feet of one near McGuire&#x27;s punt on the Goulburn, and he fired at the Bunyip, but did not succeed in capturing him. The smallest appeared to be about five feet in length, and the largest exceeded fifteen feet. The head of the largest was the size of a bullock&#x27;s head, and three feet out of water. After taking a sketch of the animal, Mr. Stocqueler showed it to several blacks of the Goulburn tribe, who declared that the picture was &quot;Bunyip&#x27;s brother,&quot; meaning a duplicate or likeness of the bunyip. The animals moved against the current, at the rate of about seven miles an hour, and Mr. Stockqueler states that he could have approached close to the specimens he observed, had he not been deterred by the stories of the natives concerning the power and fury of the bunyip, and by the fact that his gun had only a single barrel, and his boat was of a very frail description.&#x27;</p></section>
+<section class="part"><p>The description varied across newspaper accounts: &#x27;The great Bunyip question seems likely to be brought to a close, as a Mr. Stocqueler, an artist and gentleman, who has come up the Murray in a small boat, states that he saw one, and was enabled to take a drawing of this &quot;vexed question,&quot; but could not succeed in catching him. We have seen the sketch, and it puts us in mind of an hybrid between the water mole and the great sea serpent.&#x27; &#x27;Mr. Stocqueler, an artist, and his mother are on an expedition down the Murray, for the purpose of making some faithful sketches of the views on this fine stream, as well as of the creatures frequenting it. I have seen some of their productions, and as they pourtray localities with which I am well acquainted, can pronounce the drawings faithful representations. Mother and son go down the stream in a canoe. The lady paints flowers, &amp;c.; the son devotes himself to choice views on the river&#x27;s side. One of the drawings represents a singular creature, which the artist is unable to classify. It has the appearance in miniature of the famous sea-serpent, as that animal is described by navigators. Mr. Stocqueler was about twenty-five yards distant from it at first sight as it lay placidly on the water. On being observed, the stranger set-off, working his paddles briskly, and rapidly disappeared. Captain Cadell has tried to solve the mystery, but is not yet satisfied as to what the animal really is. Mr. Stocqueler states that there were about two feet of it above water when he first saw it, and he estimated its length at from five to six feet. The worthy Captain says, that unless the creature is the &quot;Musk Drake&quot; (so called from giving off a very strong odour of musk), he cannot account for the novelty.&#x27;</p></section>
+<section class="part"><p>Stocqueler disputed the newspaper descriptions in a letter; stating that he never called the animal a bunyip, it did not have a swan like neck, and he never said anything about the size of the animal as he never saw the whole body. He went on to write that all would be revealed in his diorama as an &#x27;almost life size portrait of the beast&#x27; would be included. The diorama took him four years to paint and was reputed to be a mile (1.6 km) long and made of 70 individual pictures. The diorama has long since disappeared and may no longer exist.</p></section>
+<section class="part"><h2>Figure of speech and eponymy</h2></section>
+<section class="part"><p>By the 1850s, bunyip was also used as a &quot;synonym for impostor, pretender, humbug and the like&quot;, although this use of the word is now obsolete in Australian English. The term bunyip aristocracy was first coined in 1853 to describe Australians aspiring to be aristocrats. In the early 1990s, Prime Minister Paul Keating used this term to describe members of the conservative Liberal Party of Australia opposition.</p></section>
+<section class="part"><p>The word bunyip can still be found in a number of Australian contexts, including place names such as the Bunyip River (which flows into Westernport Bay in southern Victoria) and the town of Bunyip, Victoria.</p></section>
+<section class="part"><h2>In popular culture and fiction</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/db/The_bunyip_-_brown_fairy_book.png/250px-The_bunyip_-_brown_fairy_book.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Illustration by H. J. Ford accompanying the tale &quot;The Bunyip&quot; in the Brown Fairy Book - Henry Justice Ford, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:The_bunyip_-_brown_fairy_book.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Numerous tales of the bunyip in written literature appeared in the 19th and early 20th centuries. One of the earliest known is a story in Andrew Lang&#x27;s The Brown Fairy Book (1904), adapted from a tale collected and published in the Journal of the Anthropological Institute in 1899.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Bunyip_State_Library_of_Victoria_2021.jpg/250px-Bunyip_State_Library_of_Victoria_2021.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bronze statue of The Bunyip by Ron Brooks (born 1947), illustrator and sculptor. From The Bunyip of Berkeley&#x27;s Creek, by Jenny Wagner (born 1939). Forecourt of the State Library of Victoria. - Nickm57, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Bunyip_State_Library_of_Victoria_2021.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The Australian tourism boom of the 1970s brought a renewed interest in bunyip mythology.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Chander_Pahar_Page-0.jpg/250px-Chander_Pahar_Page-0.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bunyip as presented in Bibhutibhushan Bandyopadhyay&#x27;s Chander Pahar. Art by Jukto Binir Basu. - Bibhutibhushan Bandopadhyay বিভূতিভূষণ বন্দ্যোপাধ্যায় (১৮৯৪–১৯৫০), Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Chander_Pahar_Page-0.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In the 21st century, the bunyip has been featured in works around the world.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>بونييب هو مخلوق أسطوري من أساطير السكان الأصليين في جنوب شرق أستراليا، ويقال إنه يكمن في المستنقعات، والبيلابونج، والجداول، ومجاري الأنهار، وحفر المياه.</p></section>
+<section class="part"><h2>أصل الكلمة</h2></section>
+<section class="part"><p>يعود أصل كلمة بونييب إلى لغة ويمبا-ويمبا أو لغة ويرجايا التي يتحدث بها السكان الأصليون في فيكتوريا، في جنوب شرق أستراليا.</p></section>
+<section class="part"><p>عادة ما تتم ترجمة كلمة بونييب من قبل السكان الأصليين الأستراليين اليوم على أنها شيطان أو روح شريرة. قد لا تمثل هذه الترجمة الحديثة بدقة دور البونييب في أساطير السكان الأصليين قبل الاتصال أو أصوله المحتملة قبل كتابة الروايات. تشير بعض المصادر الحديثة إلى وجود صلة لغوية بين بونييب وبونجيل، "الرجل العظيم الأسطوري الذي صنع الجبال والأنهار والإنسان وجميع الحيوانات".</p></section>
+<section class="part"><p>ظهرت كلمة "باهنيب" لأول مرة في صحيفة "سيدني جازيت" عام 1812. وقد استخدمها جيمس آيفز لوصف "حيوان أسود كبير مثل الفقمة، بصوت رهيب يثير الرعب بين السود".</p></section>
+<section class="part"><h2>التوزيع</h2></section>
+<section class="part"><p>يعد البونييب جزءًا من معتقدات وقصص السكان الأصليين التقليدية في جميع أنحاء أستراليا، بينما يختلف اسمها وفقًا للتسميات القبلية. حدد روبرت هولدن في كتابه الصادر عام 2001 ما لا يقل عن تسعة اختلافات إقليمية للمخلوق المعروف باسم بونييب عبر السكان الأصليين في أستراليا.</p></section>
+<section class="part"><h2>الخصائص</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bunyip_%281935%29.jpg/330px-Bunyip_%281935%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bunyip (1935), by Gerald Markham Lewis, from the National Library of Australia digital collections, demonstrates the variety in descriptions of the legendary creature. - Gerald Markham Lewis, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bunyip_%281935%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تم وصف البونييب على أنه حيوان برمائي، ومائي بالكامل تقريبًا (لا توجد تقارير عن رؤية المخلوق على الأرض)، ويسكن البحيرات والأنهار والمستنقعات والبحيرات الشاطئية والجداول والجداول وآبار المياه، وأحيانًا "آبار مياه خاصة في مجاري الأنهار".</p></section>
+<section class="part"><p>الأوصاف المادية للبونييبس تختلف على نطاق واسع. ربما يكون جورج فرينش أنجوس قد جمع وصفًا لبونييب في روايته عن "الروح المائية" من شعب موروندي الذي يعيش في نهر موراي قبل عام 1847، مشيرًا إلى أنه "يخيفهم كثيرًا. إنه يسكن موراي، لكن.. يجدون بعض الصعوبة في وصفه. ويقال إن شكله الأكثر شيوعًا هو شكل نجم البحر الضخم." تم تسجيل تشاليكوم بونييب، وهي صورة مخططة لبونييب منحوتة من قبل السكان الأصليين على ضفة فايري كريك، بالقرب من أرارات، فيكتوريا، لأول مرة من قبل صحيفة أسترالاسيان في عام 1851. ووفقًا للتقرير، فقد تم طعن البونييب بالرمح بعد قتل رجل من السكان الأصليين. ادعى الأثري رينيل جونز أنه حتى منتصف خمسينيات القرن التاسع عشر، اعتاد السكان الأصليون "زيارة المكان سنويًا وتتبع الخطوط العريضة لشخصية [البونييب] التي يبلغ طولها حوالي 11 خطوة وأربع خطوات في العرض الشديد". لم تعد صورة المخطط التفصيلي موجودة. خصص روبرت بروف سميث في كتابه السكان الأصليون في فيكتوريا (1878) عشر صفحات للبونييب، لكنه خلص إلى أنه "في الحقيقة لا يُعرف سوى القليل بين السود فيما يتعلق بشكله أو غطاءه أو عاداته؛ ويبدو أنهم كانوا في حالة من الرهبة منه لدرجة أنهم لم يتمكنوا من ملاحظة خصائصه". تذكرت أوجيني لويز ماكنيل من ذاكرة طفولتها في تسعينيات القرن التاسع عشر أنه من المفترض أن يكون للبونييب خطم مثل البومة ("موبوك")، وربما كان مخلوقًا ليليًا حسب تقديرها.</p></section>
+<section class="part"><p>من المفترض أن البونييبس التي شاهدها الشهود، وفقًا لأوصافهم، تنتمي في الغالب إلى إحدى فئتين: 60% من المشاهدات تشبه الفقمات أو كلاب السباحة و20% من المشاهدات هي مخلوقات طويلة العنق ورؤوس صغيرة؛ الأوصاف المتبقية غامضة بما يتجاوز التصنيف. غالبًا ما يوصف صنف كلاب الفقمة بأنه يتراوح طوله بين 4 و 6 أقدام مع معطف أشعث أسود أو بني. وفقًا للتقارير، فإن هذه البونييب لها رؤوس مستديرة تشبه كلب البلدغ، وآذان بارزة، بدون ذيل، وشوارب مثل الفقمة أو قضاعة الماء. يُزعم أن طول الصنف طويل العنق يتراوح بين 5 و 15 قدمًا ويقال إنه يحتوي على فراء أسود أو بني، وآذان كبيرة، وأنياب صغيرة، ورأس مثل الحصان أو الاتحاد الاقتصادي والنقدي، ورقبة طويلة بطول حوالي ثلاثة أقدام وبها طيات عديدة من الجلد، وذيل يشبه الحصان. تم وصف البونييب من قبل السكان الأصليين بأنه حيوان برمائي، ليلي، منعزل ويسكن البحيرات والأنهار والمستنقعات. وفقًا لأساطير السكان الأصليين، يستطيع البونييبس السباحة بسرعة باستخدام الزعانف أو الزعانف، وله صوت صاخب صاخب ويتغذى على جراد البحر، على الرغم من أن بعض الأساطير تصوره على أنه مفترس متعطش للدماء للبشر، وخاصة النساء والأطفال. ونتيجة لذلك، تجنب السكان الأصليون عمدًا المسطحات المائية غير المألوفة خشية وجود حيوانات بونييب كامنة في الأعماق. يُزعم أن بيض البونييب يوضع في أعشاش خلد الماء، مما يجعله طفيليات حاضنة.</p></section>
+<section class="part"><p>يظهر البونييب في حلم نغارينجيري كروح مائية تسمى مولياونك، والتي من شأنها أن تجلب أي شخص يأخذ أكثر من نصيبه العادل من الأسماك من المجاري المائية، أو تأخذ الأطفال إذا اقتربوا كثيرًا من الماء. علمتنا القصص وسائل عملية لضمان البقاء على المدى الطويل لقبيلة نغارينجيري، وتجسد رعاية البلد وشعبه.</p></section>
+<section class="part"><h2>الجدل حول الأصول</h2></section>
+<section class="part"><p>كانت هناك محاولات مختلفة لفهم وشرح أصول البونييب ككيان مادي على مدار الـ 150 عامًا الماضية. كتب تشارلز فينر في عام 1933 أنه من المحتمل أن "الأصل الفعلي لأسطورة بونييب يكمن في حقيقة أن الفقمات تشق طريقها من وقت لآخر عبر نهري موراي ودارلينج". وقدم أمثلة على الأختام التي تم العثور عليها في مناطق داخلية مثل أوفرلاند كورنر، ولوكستون، وكونارجو، وذكّر القراء بأن "الفراء الناعم، والعيون المشمشية البارزة، والصراخ الخوار هي من سمات الفقمة"، وخاصة فقمة الفيل الجنوبية وفقمة النمر.</p></section>
+<section class="part"><p>اقتراح آخر هو أن البونييب قد يكون ذكرى شعبية للجرابيات الأسترالية المنقرضة مثل ديبروتودون، زيجوماتوروس، نوتوثيريوم، بالورتشيستس أو ثيلاكوليو. تم إجراء هذا الارتباط رسميًا لأول مرة من قبل الدكتور جورج بينيت من المتحف الأسترالي في عام 1871. في أوائل التسعينيات، اقترح عالم الحفريات بات فيكرز ريتش والجيولوجي نيل أرشبولد بحذر أيضًا أن أساطير السكان الأصليين "ربما نشأت من التعرف على عظام ما قبل التاريخ أو حتى حيوانات ما قبل التاريخ الحية نفسها. وعندما واجهت بقايا بعض الجرابيات الأسترالية المنقرضة الآن، غالبًا ما يعرّفهم السكان الأصليون على أنهم بونييب." وأشاروا أيضًا إلى أن "الأساطير حول mihirung paringmal من السكان الأصليين في غرب العصر الفيكتوري. قد تشير إلى ... الطيور العملاقة المنقرضة Dromornithidae".</p></section>
+<section class="part"><p>في مقال عن حياة الطيور الأسترالية لعام 2017، اقترح كارل براندت أن لقاءات السكان الأصليين مع طائر الشبنم الجنوبي ألهمت الأسطورة. وفقًا لأول وصف مكتوب للبونييب من عام 1845، وضع هذا المخلوق بيضًا أزرق شاحبًا بحجم هائل، ويمتلك مخالب قاتلة، وأرجل خلفية قوية، وصدر ذو ألوان زاهية، ورأس يشبه الإيمو، وهي خصائص مشتركة مع طائر الشبنم الأسترالي. نظرًا لأن منقار هذا المخلوق قد وُصِف بأنه يحتوي على نتوءات مسننة، كل منها "مثل عظم الراي اللساع"، فقد ارتبط هذا البونييب بالسكان الأصليين في أقصى شمال كوينزلاند، المشهورين برماحهم المائلة بأشواك الراي اللساع وقربهم من النطاق الأسترالي لطائر الشبنم.</p></section>
+<section class="part"><p>هناك ارتباط آخر بالبونييب وهو المر الأسترالي الخجول (Botaurus poiciloptilus). خلال موسم التكاثر، يكون نداء الذكر لهذا الطائر الذي يعيش في المستنقعات هو "طفرة منخفضة النبرة". ومن ثم يطلق عليه أحيانًا اسم "طائر البونييب".</p></section>
+<section class="part"><h2>الحسابات المبكرة للمستوطنين الأوروبيين</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Aborigines_of_Victoria%2C_Figure_245.png/250px-Aborigines_of_Victoria%2C_Figure_245.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An 1878 illustration of the bunyip from &quot;Aborigines in Victoria&quot;. - Richard Shepherd and F. Grosse, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Aborigines_of_Victoria%2C_Figure_245.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Story_of_the_bunyip_1882.jpg/250px-Story_of_the_bunyip_1882.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>An 1882 illustration of an Aboriginal man telling the story of the bunyip to two white children - Troedel &amp; Co, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Story_of_the_bunyip_1882.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>خلال الاستيطان المبكر لأستراليا من قبل الأوروبيين، أصبحت فكرة شائعة مفادها أن البونييب حيوان غير معروف وينتظر اكتشافه. نظرًا لعدم إلمامهم بمشاهد وأصوات الحيوانات الغريبة في القارة الجزيرة، اعتقد الأوروبيون الأوائل أن البونييب الذي وصفه لهم كان حيوانًا أستراليًا غريبًا آخر، وكانوا ينسبون إليه أحيانًا نداءات أو صرخات حيوانات غير مألوفة. يشير العلماء أيضًا إلى أن تقاليد بونييب في القرن التاسع عشر تم تعزيزها من خلال الفولكلور الأوروبي المستورد، مثل الفولكلور الأيرلندي بوكا.</p></section>
+<section class="part"><p>حدث عدد كبير من مشاهدات بونييب خلال أربعينيات وخمسينيات القرن التاسع عشر، خاصة في المستعمرات الجنوبية الشرقية في فيكتوريا ونيو ساوث ويلز وجنوب أستراليا، حيث وسع المستوطنون الأوروبيون نطاق وصولهم. ما يلي ليس قائمة شاملة للحسابات:</p></section>
+<section class="part"><h2>أول استخدام مكتوب لكلمة بونييب، 1845</h2></section>
+<section class="part"><p>في يوليو 1845، أعلنت صحيفة جيلونج المعلنة عن اكتشاف حفريات بالقرب من جيلونج، تحت عنوان "اكتشاف رائع لحيوان جديد". كان هذا استمرارًا لقصة "البقايا الأحفورية" من العدد السابق. وتابعت الصحيفة: "عند عرض العظمة على أسود ذكي، تعرف على الفور على أنها تنتمي إلى البونييب، الذي أعلن أنه رآه. وعندما طُلب منه رسمها، فعل ذلك دون تردد". أشارت الرواية إلى قصة امرأة من السكان الأصليين قُتلت على يد بونييب و"الدليل الأكثر مباشرة على الإطلاق" - قصة رجل يُدعى مومبوران "الذي أظهر عدة جروح عميقة على صدره أحدثتها مخالب الحيوان".</p></section>
+<section class="part"><p>ومن ثم، يتم تمثيل البونييب على أنه يجمع بين خصائص الطائر والتمساح. له رأس يشبه طائر الإيمو، وله منقار طويل، في طرفه نتوء عرضي من كل جانب، له حواف مسننة مثل عظم الراي اللاسع. جسدها وأرجلها تشترك في طبيعة التمساح. الأرجل الخلفية سميكة وقوية بشكل ملحوظ، والأرجل الأمامية أطول بكثير، لكنها لا تزال تتمتع بقوة كبيرة. الأطراف مزودة بمخالب طويلة، لكن السود يقولون إن طريقتهم المعتادة لقتل فريستهم هي احتضانها حتى الموت. عندما يكون في الماء يسبح مثل الضفدع، وعندما يكون على الشاطئ فإنه يمشي على رجليه الخلفيتين ورأسه منتصب، وفي هذا الوضع يبلغ ارتفاعه اثني عشر أو ثلاثة عشر قدمًا.</p></section>
+<section class="part"><p>وبعد وقت قصير من ظهور هذه الرواية، تكررت في صحف أسترالية أخرى. يبدو أن هذا هو أول استخدام لكلمة بونييب في منشور مكتوب.</p></section>
+<section class="part"><h2>بونييب بالمتحف الأسترالي عام 1847</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Bunyip_skull.jpg/250px-Bunyip_skull.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The purported bunyip skull - Henry Dowling, John Murray, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bunyip_skull.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في يناير 1846، أخذ مستوطن جمجمة غريبة من ضفاف نهر مورومبيدجي بالقرب من بالرانالد، نيو ساوث ويلز. أشارت التقارير الأولية إلى أنها جمجمة شيء غير معروف للعلم. لاحظ واضع اليد الذي وجدها أن "جميع السكان الأصليين الذين عُرضت عليهم أطلقوا عليها اسم بونييب". بحلول يوليو 1847، حدد العديد من الخبراء، بما في ذلك دبليو إس ماكلي والبروفيسور أوين، الجمجمة على أنها جمجمة جنينية مشوهة لمهر أو عجل. وفي الوقت نفسه، تم عرض جمجمة بونييب المزعومة في المتحف الأسترالي (سيدني) لمدة يومين. توافد الزوار لرؤيته، وذكرت صحيفة سيدني مورنينج هيرالد أن الكثير من الناس تحدثوا عن "مشاهدة البونييب". استخدمت تقارير هذا الاكتشاف عبارة "Kine Pratie" بالإضافة إلى كلمة Bunyip. المستكشف ويليام هوفيل، الذي فحص الجمجمة، أطلق عليها أيضًا اسم "كاتن باي".</p></section>
+<section class="part"><p>في مارس من ذلك العام، شوهد "بونييب أو بلاتيبوس الضخم" (خلد الماء) "يتشمس على حضن يارا الهادئ، مقابل Custom House" في ملبورن. "على الفور تجمع حشد من الناس" وانطلق ثلاثة رجال بالقارب "لتأمين الغريب" الذي "اختفى" عندما كانوا "على بعد ياردة منه".</p></section>
+<section class="part"><h2>رواية ويليام باكلي عن بونييبس، 1852</h2></section>
+<section class="part"><p>تُنسب رواية أخرى مكتوبة مبكرة إلى المدان الهارب ويليام باكلي في سيرته الذاتية التي كتبها عام 1852 عن ثلاثين عامًا من العيش مع شعب واثورونج. يسجل حسابه لعام 1852 "في بحيرة موديواري [الآن بحيرة مودواري] وكذلك في معظم المناطق الداخلية الأخرى. وهو حيوان برمائي غير عادي للغاية، والذي يسميه السكان الأصليون بونييب." تشير رواية باكلي إلى أنه رأى مثل هذا المخلوق في عدة مناسبات. ويضيف: "لم أتمكن أبدًا من رؤية أي جزء، باستثناء الجزء الخلفي، الذي بدا وكأنه مغطى بريش ذو لون رمادي داكن. وبدا أنه بحجم عجل كامل النمو. ولم أتمكن أبدًا من معرفة من أي من السكان الأصليين أنهم رأوا الرأس أو الذيل". ادعى باكلي أيضًا أن المخلوق كان شائعًا في نهر بارون ويستشهد بمثال سمعه عن مقتل امرأة من السكان الأصليين على يد أحدهم. وأكد أن البونييب يعتقد أنه يتمتع بقوى خارقة للطبيعة.</p></section>
+<section class="part"><h2>مشاهدات ورسومات ستوكيلر، 1857</h2></section>
+<section class="part"><p>في مقال بعنوان "البونييب"، ذكرت إحدى الصحف عن الرسومات التي رسمها إدوين ستوكلير أثناء سفره على نهري موراي وجولبورن: "من بين الرسومات الأخيرة لاحظنا شبهًا للبونييب، أو بالأحرى منظر لرقبة الحيوان وأكتافه". يخبرنا السيد ستوكيلر أن بونييب عبارة عن فقمة كبيرة للمياه العذبة، لها زعانف صغيرة أو زعانف متصلة بالكتفين، وبجعة طويلة مثل الرقبة، ورأس مثل الكلب، وحقيبة غريبة معلقة تحت الفك، تشبه كيس البجع. الحيوان مغطى بالشعر مثل خلد الماء، ولونه أسود لامع. رأى السيد ستوكيلر ما لا يقل عن ستة من هذه الحيوانات الفضولية في أوقات مختلفة؛ كان قاربه على بعد ثلاثين قدمًا من قارب بالقرب من قارب ماكغواير في جولبرن، وأطلق النار على بونييب، لكنه لم ينجح في القبض عليه. يبدو أن أصغرها يبلغ طوله حوالي خمسة أقدام، وأكبرها يتجاوز خمسة عشر قدمًا. وكان رأس أكبرها بحجم رأس الثور، وكان على بعد ثلاثة أقدام من الماء. وبعد أخذ رسم تخطيطي للحيوان، عرضه السيد ستوكلير على العديد من السود من قبيلة جولبرن، الذين أعلنوا أن الصورة هي "شقيق بونييب"، أي نسخة طبق الأصل أو شبيه للبونييب. تحركت الحيوانات عكس التيار، بمعدل حوالي سبعة أميال في الساعة، وذكر السيد ستوكيلر أنه كان بإمكانه الاقتراب من العينات التي لاحظها، لو لم تردعه قصص السكان الأصليين المتعلقة بقوة وغضب البونييب، وحقيقة أن بندقيته كانت تحتوي على ماسورة واحدة فقط، وكان قاربه ضعيفًا للغاية.</p></section>
+<section class="part"><p>تباين الوصف عبر روايات الصحف: "يبدو أن مسألة بونييب العظيمة ستنتهي على الأرجح، حيث ذكر السيد ستوكيلر، وهو فنان ورجل نبيل، الذي صعد إلى موراي في قارب صغير، أنه رأى واحدًا، وتمكن من رسم هذا "السؤال المحير"، لكنه لم ينجح في الإمساك به." لقد رأينا الرسم التخطيطي، وهو يضعنا في أذهاننا هجينًا بين خلد الماء وثعبان البحر الكبير. 'السيد. يقوم الفنان ستوكلر ووالدته برحلة استكشافية أسفل نهر موراي، بغرض رسم بعض الرسومات التخطيطية الدقيقة للمناظر المطلة على هذا النهر الجميل، وكذلك للمخلوقات التي ترتاده. لقد رأيت بعضًا من إنتاجاتهم، وبما أنهم يصورون المناطق التي أعرفها جيدًا، فيمكنهم نطق الرسومات بتمثيلات صادقة. الأم والابن ينزلان في زورق في النهر. السيدة ترسم الزهور، وما إلى ذلك؛ يكرس الابن نفسه لاختيار المناظر على جانب النهر. تمثل إحدى الرسومات مخلوقًا فريدًا، لا يستطيع الفنان تصنيفه. وله مظهر مصغر لثعبان البحر الشهير، كما يصفه الملاحون. كان السيد ستوكلير على بعد حوالي خمسة وعشرين ياردة منه للوهلة الأولى وهو مستلقي بهدوء على الماء. وبعد أن تمت ملاحظته، انطلق الغريب وهو يعمل بمجاديفه بخفة، ثم اختفى بسرعة. حاول الكابتن كاديل حل اللغز، لكنه لم يكن راضيًا بعد عن حقيقة الحيوان. يذكر السيد ستوكلر أنه كان هناك حوالي قدمين فوق الماء عندما رآه لأول مرة، وقدّر طوله بما يتراوح بين خمسة وستة أقدام. يقول القبطان المحترم، إنه ما لم يكن المخلوق هو "مسك الدريك" (يُطلق عليه هذا الاسم لأنه ينبعث منه رائحة مسك قوية جدًا)، فلا يمكنه تفسير الحداثة.'</p></section>
+<section class="part"><p>اعترض ستوكيلر على أوصاف الصحيفة في رسالة. وذكر أنه لم يطلق على الحيوان مطلقًا اسم بونييب، ولم يكن له رقبة مثل البجعة، ولم يقل أبدًا أي شيء عن حجم الحيوان لأنه لم ير الجسم بالكامل مطلقًا. ومضى في الكتابة أنه سيتم الكشف عن كل شيء في الديوراما الخاصة به حيث سيتم تضمين "صورة بالحجم الطبيعي للوحش". استغرق رسم الديوراما أربع سنوات واشتهر بطول ميل (1.6 كم) ومكون من 70 صورة فردية. لقد اختفت الديوراما منذ فترة طويلة وربما لم تعد موجودة.</p></section>
+<section class="part"><h2>شخصية الكلام و eponymy</h2></section>
+<section class="part"><p>بحلول خمسينيات القرن التاسع عشر، تم استخدام بونييب أيضًا باعتباره "مرادفًا للمحتال والمدعي والهراء وما شابه ذلك"، على الرغم من أن هذا الاستخدام للكلمة أصبح الآن قديمًا في اللغة الإنجليزية الأسترالية. تمت صياغة مصطلح أرستقراطية بونييب لأول مرة في عام 1853 لوصف الأستراليين الذين يطمحون إلى أن يصبحوا أرستقراطيين. في أوائل التسعينيات، استخدم رئيس الوزراء بول كيتنغ هذا المصطلح لوصف أعضاء المعارضة في الحزب الليبرالي الأسترالي المحافظ.</p></section>
+<section class="part"><p>لا يزال من الممكن العثور على كلمة بونييب في عدد من السياقات الأسترالية، بما في ذلك أسماء الأماكن مثل نهر بونييب (الذي يتدفق إلى خليج ويسترنبورت في جنوب فيكتوريا) ومدينة بونييب، فيكتوريا.</p></section>
+<section class="part"><h2>في الثقافة الشعبية والخيال</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/db/The_bunyip_-_brown_fairy_book.png/250px-The_bunyip_-_brown_fairy_book.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Illustration by H. J. Ford accompanying the tale &quot;The Bunyip&quot; in the Brown Fairy Book - Henry Justice Ford, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:The_bunyip_-_brown_fairy_book.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>ظهرت العديد من حكايات البونييب في الأدب المكتوب في القرن التاسع عشر وأوائل القرن العشرين. واحدة من أقدم القصص المعروفة هي قصة في كتاب أندرو لانغ The Brown Fairy Book (1904)، مقتبسة من قصة تم جمعها ونشرها في مجلة معهد الأنثروبولوجيا في عام 1899.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Bunyip_State_Library_of_Victoria_2021.jpg/250px-Bunyip_State_Library_of_Victoria_2021.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bronze statue of The Bunyip by Ron Brooks (born 1947), illustrator and sculptor. From The Bunyip of Berkeley&#x27;s Creek, by Jenny Wagner (born 1939). Forecourt of the State Library of Victoria. - Nickm57, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Bunyip_State_Library_of_Victoria_2021.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>أدى ازدهار السياحة الأسترالية في السبعينيات إلى تجديد الاهتمام بأساطير بونييب.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Chander_Pahar_Page-0.jpg/250px-Chander_Pahar_Page-0.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bunyip as presented in Bibhutibhushan Bandyopadhyay&#x27;s Chander Pahar. Art by Jukto Binir Basu. - Bibhutibhushan Bandopadhyay বিভূতিভূষণ বন্দ্যোপাধ্যায় (১৮৯৪–১৯৫০), Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Chander_Pahar_Page-0.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في القرن الحادي والعشرين، ظهر البونييب في الأعمال حول العالم.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="kelpie">Kelpie</a></div></div></div>
+
+<div class="rate" data-k="bunyip" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Bunyip" target="_blank" rel="noopener">Wikipedia &mdash; Bunyip</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Macfarlane, J., Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Bunyip" target="_blank" rel="noopener">ويكيبيديا &mdash; Bunyip</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Macfarlane, J., Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>
