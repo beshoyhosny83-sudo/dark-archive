@@ -1,0 +1,271 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Lifespring" data-title-ar="Lifespring"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lifespring &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/lifespring"><meta property="og:url" content="https://strange-history.pages.dev/lifespring"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Lifespring"><meta property="og:description" content="The organization encountered significant controversy in the 1970s and &#x27;80s, with various academic articles characterizing Lifespring&#x27;s training methods as &quot;deceptive and indirect techniques of persuasion and control&quot;, and allegations that Lifespring was a cult that used coercive methods to prevent members from leaving.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Cults" data-ar="الطوائف الدينية">Cults</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Cults" data-ar="الطوائف الدينية">Cults</div><h1 data-en="Lifespring" data-ar="Lifespring">Lifespring</h1>
+<p class="hook" data-en="Lifespring was an American for-profit human potential organization founded in 1974 by John Hanley Sr., Robert White, Randy Revell, and Charlene Afremow." data-ar="">Lifespring was an American for-profit human potential organization founded in 1974 by John Hanley Sr., Robert White, Randy Revell, and Charlene Afremow.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>5 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,204 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Lifespring was an American for-profit human potential organization founded in 1974 by John Hanley Sr., Robert White, Randy Revell, and Charlene Afremow. The organization encountered significant controversy in the 1970s and &#x27;80s, with various academic articles characterizing Lifespring&#x27;s training methods as &quot;deceptive and indirect techniques of persuasion and control&quot;, and allegations that Lifespring was a cult that used coercive methods to prevent members from leaving. These allegations were highlighted in a 1987 article in The Washington Post as well as local television reporting in communities where Lifespring had a significant presence.</p></section>
+<section class="part"><p>Before becoming defunct in the mid-1990s, Lifespring claimed that it had trained more than 400,000 people through its ten centers across the United States.</p></section>
+<section class="part"><h2>Key people</h2></section>
+<section class="part"><p>Lifespring was founded by John Hanley Sr. along with Robert White, Randy Revell, and Charlene Afremow. By October 1987, Hanley owned 92.7 percent of the company. Prior to Lifespring, Hanley had worked for the multi-level marketing organization Holiday Magic. He and the other founders had also worked for Mind Dynamics with Werner Erhard, the founder of est, which became the basis for Landmark Education. Holiday Magic was founded by William Penn Patrick, co-owner and board member for Mind Dynamics. Holiday Magic later folded amidst investigations by authorities and accusations of being a pyramid scheme.</p></section>
+<section class="part"><p>The Director for Corporate Affairs of Lifespring, Charles &quot;Raz&quot; Ingrasci, had also worked at est to promote a mission to the USSR and the Hunger Project. Ingrasci later became President of the Hoffman Institute, an organization founded in 1967 that is also part of the human potential movement and offers programs similar to those of Lifespring.</p></section>
+<section class="part"><h2>Course overview</h2></section>
+<section class="part"><p>The Lifespring training generally involved a three-level program starting with a &quot;basic&quot; training, an &quot;advanced&quot; breakthrough course, and a three-month &quot;leadership program&quot; which taught the students how to implement what they learned from the training into their lives. &quot;There is no hope&quot; is a fundamental tenet in the course. The fundamental purpose of the leadership program was enrollment; the participants in the Leadership Program were essentially an unpaid salesforce with the sole mission of enrollment by any means. The trainers used high pressure and humiliation to force participants to achieve enrollment goals. This included yelling at the group as a whole at meetings, and singling individuals out and humiliating them in front of the whole group. Participants were told the city and the world were at stake and the only solution was enrolling as many people into the trainings as possible. Less than two percent found them to be &quot;of no value&quot;. Graduates were often eager to share their own experiences in the training with family, friends, and co-workers, although they were precluded from sharing fellow trainees&#x27; experiences. There was never any compensation for assisting in enrolling others into the workshops. However, another, independent study found, &quot;The merging, grandiosity, and identity confusion that has been encouraged and then exploited in the training in order to control participants is now used to tie them to Vitality (Lifespring) in the future by enrolling them in new trainings and enlisting them as recruiters.&quot;</p></section>
+<section class="part"><p>The basic training was composed of successive sessions on Wednesday night, Thursday night, Friday night, Saturday day and night, Sunday day and night, a Tuesday night post-training session ten days after graduation, and a post-training interview. Evening sessions began at 6:30 pm and lasted until 11:30 or 12 or later. Saturday sessions started at 10 am and sometimes lasted until midnight. Sunday sessions started at 9 am and lasted until approximately 6 pm. The trainings were usually held in the convention facilities of large, easily accessible, moderate priced hotels (i.e., mid-town New York). A basic training was usually composed of 150–200 participants, while an advanced training was composed of 75-100 participants. Approximately 50 percent of advanced training graduates participated in the leadership program. Training also included alumni volunteers who served as small group leaders, several official staff, an assistant trainer, and a head trainer.</p></section>
+<section class="part"><p>The training consisted of a series of lectures and experiential processes designed to show the participants a new manner of contending with life situations and concerns and how other possible explanations and interpretations may lead to different results. Some individuals complained that they felt harangued, embarrassed, or humiliated by the trainer during the training. A few individuals chose not to complete the training. Additionally, the trainer used many English words in a manner different from their usual meaning. &quot;Commitment&quot;, for instance, was defined as &quot;the willingness to do whatever it takes&quot;. &quot;Conclusion&quot; was defined as a belief. Also, words such as &quot;responsibility&quot;, &quot;space&quot;, &quot;surrender&quot;, &quot;experience&quot;, &quot;trust&quot;, &quot;consideration&quot;, &quot;unreasonable&quot;, &quot;righteous&quot;, &quot;totally participate&quot;, &quot;from your head&quot;, &quot;openness&quot;, &quot;letting go&quot; were redefined or used so as to assign them a more specific meaning. &quot;Stretch&quot; was an activity that was outside the participant&#x27;s comfort zone. During the advanced course the participants were sometimes sent out to perform certain tasks. If any participant did not complete their task the group was considered in &quot;breakdown &quot;.</p></section>
+<section class="part"><p>The book Evaluating a Large Group Awareness Training made comparisons between Lifespring and Erhard Seminars Training (est).</p></section>
+<section class="part"><p>Lifespring has been characterized as a form of &quot;Large Group Awareness Training&quot; in several sources.</p></section>
+<section class="part"><h2>Lawsuits</h2></section>
+<section class="part"><p>In one case, an asthmatic was allegedly told that her asthma exacerbation was psychological and later died from the exacerbation. The lawsuit was settled for $450,000, and Lifespring admitted no wrongdoing. In another case, a man who could not swim was made to jump into a river and drowned. This case was also settled out of court. Many suits said the trainings placed participants under extreme psychological stress.</p></section>
+<section class="part"><p>The Washington Post published an article about the company in 1987. It quotes Hanley as saying, &quot;If a thousand people get benefit from the training, and one person is harmed, I&#x27;d can it. I have an absolute commitment for having this training work for every person who takes it.&quot; However, according to the Post, by 1987 Hanley and other Lifespring executives had known for more than a decade that some people were not suited for this level of personal inquiry. As evidence, the Post cited:</p></section>
+<section class="part"><p>Over time, the training company began qualifying students and required doctors&#x27; signatures for people who might require therapy rather than coaching.</p></section>
+<section class="part"><h2>Criticism</h2></section>
+<section class="part"><p>The Post also reported in the same article that Hanley had been convicted of six counts of felony mail fraud in 1969, and was given a five-year suspended sentence.</p></section>
+<section class="part"><p>In 1980, a federal judge rejected Hanley&#x27;s request to have the felony conviction removed from his record. His request for a presidential pardon was also denied.</p></section>
+<section class="part"><p>In 1990 KARE-TV (Channel 11, Minneapolis-St. Paul) ran a segment called &quot;Mind Games?&quot; that Lifespring said was deceptive and sensationalized.</p></section>
+<section class="part"><p>One prominent critic of Lifespring is Ginni Thomas, wife of Supreme Court Justice Clarence Thomas. A congressional aide when she took the course, Mrs. Thomas said in an interview with the Post that she was troubled by exercises that involved stripping, sexual questions, and body shaming. After talking with a cult deprogrammer, she decided she needed to stop participating, but it took several months of work to overcome the &quot;high-pressure tactics&quot; to fully break with Lifespring. Afterwards, she received &quot;constant phone calls&quot; to pressure her to stay with the group, and ended up relocating to another part of the country to escape the calls.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>Lifespring هي منظمة أمريكية تهدف إلى الربح تهدف إلى تحقيق الإمكانات البشرية، تأسست في عام 1974 على يد جون هانلي الأب، وروبرت وايت، وراندي ريفيل، وتشارلين أفريمو. واجهت المنظمة جدلًا كبيرًا في السبعينيات والثمانينيات من القرن الماضي، مع العديد من المقالات الأكاديمية التي تصف أساليب التدريب في Lifespring بأنها "تقنيات خادعة وغير مباشرة للإقناع والسيطرة"، والادعاءات بأن Lifespring كانت طائفة تستخدم أساليب قسرية لمنع الأعضاء من المغادرة. تم تسليط الضوء على هذه الادعاءات في مقال نُشر عام 1987 في صحيفة واشنطن بوست بالإضافة إلى تقارير تلفزيونية محلية في المجتمعات التي كان لـ Lifespring حضور كبير فيها.</p></section>
+<section class="part"><p>قبل أن تتوقف عن العمل في منتصف التسعينيات، ادعت Lifespring أنها قامت بتدريب أكثر من 400000 شخص من خلال مراكزها العشرة في جميع أنحاء الولايات المتحدة.</p></section>
+<section class="part"><h2>الأشخاص الرئيسيين</h2></section>
+<section class="part"><p>تأسست Lifespring على يد جون هانلي الأب مع روبرت وايت وراندي ريفيل وتشارلين أفريمو. بحلول أكتوبر 1987، امتلكت هانلي 92.7 بالمائة من الشركة. قبل انضمامه إلى Lifespring، عمل هانلي في منظمة التسويق متعددة المستويات Holiday Magic. وقد عمل هو والمؤسسون الآخرون أيضًا في شركة Mind Dynamics مع Werner Erhard، مؤسس مؤسسة est، والتي أصبحت الأساس لشركة Landmark Education. تأسست شركة Holiday Magic على يد ويليام بن باتريك، المالك المشارك وعضو مجلس إدارة شركة Mind Dynamics. تم طي Holiday Magic لاحقًا وسط تحقيقات أجرتها السلطات واتهامات بأنها مخطط هرمي.</p></section>
+<section class="part"><p>مدير شؤون الشركة في Lifespring، تشارلز "راز" إنجراسكي، عمل أيضًا في est للترويج لمهمة إلى اتحاد الجمهوريات الاشتراكية السوفياتية ومشروع الجوع. أصبح إنجراسكي فيما بعد رئيسًا لمعهد هوفمان، وهي منظمة تأسست عام 1967 وهي أيضًا جزء من حركة الإمكانات البشرية وتقدم برامج مشابهة لتلك التي يقدمها برنامج Lifespring.</p></section>
+<section class="part"><h2>نظرة عامة على الدورة</h2></section>
+<section class="part"><p>يتضمن تدريب Lifespring عمومًا برنامجًا من ثلاثة مستويات يبدأ بتدريب "أساسي"، ودورة تدريبية "متقدمة"، و"برنامج قيادي" مدته ثلاثة أشهر يعلم الطلاب كيفية تنفيذ ما تعلموه من التدريب في حياتهم. "ليس هناك أمل" هو مبدأ أساسي في الدورة. كان الغرض الأساسي من برنامج القيادة هو الالتحاق. كان المشاركون في برنامج القيادة في الأساس عبارة عن فريق مبيعات غير مدفوع الأجر وكانت مهمتهم الوحيدة هي التسجيل بأي وسيلة. استخدم المدربون الضغط العالي والإذلال لإجبار المشاركين على تحقيق أهداف الالتحاق. وشمل ذلك الصراخ على المجموعة ككل في الاجتماعات، وتمييز الأفراد وإهانتهم أمام المجموعة بأكملها. تم إخبار المشاركين بأن المدينة والعالم على المحك وأن الحل الوحيد هو تسجيل أكبر عدد ممكن من الأشخاص في التدريبات. ووجد أقل من اثنين بالمئة أنها "بلا قيمة". كان الخريجون في كثير من الأحيان حريصين على مشاركة تجاربهم الخاصة في التدريب مع العائلة والأصدقاء وزملاء العمل، على الرغم من منعهم من مشاركة تجارب زملائهم المتدربين. ولم يكن هناك أي تعويض على الإطلاق مقابل المساعدة في تسجيل الآخرين في ورش العمل. ومع ذلك، وجدت دراسة مستقلة أخرى أن "الاندماج والعظمة وارتباك الهوية الذي تم تشجيعه ثم استغلاله في التدريب من أجل السيطرة على المشاركين يستخدم الآن لربطهم بالحيوية (ربيع الحياة) في المستقبل من خلال تسجيلهم في تدريبات جديدة وتجنيدهم كمجندين".</p></section>
+<section class="part"><p>يتكون التدريب الأساسي من جلسات متتالية ليلة الأربعاء، ليلة الخميس، ليلة الجمعة، يوم السبت وليلة، يوم الأحد وليلة، جلسة ما بعد التدريب ليلة الثلاثاء بعد عشرة أيام من التخرج، ومقابلة ما بعد التدريب. بدأت الجلسات المسائية الساعة 6:30 مساءً وتستمر حتى الساعة 11:30 أو 12 أو ما بعد ذلك. تبدأ جلسات السبت في الساعة 10 صباحًا وتستمر أحيانًا حتى منتصف الليل. بدأت جلسات الأحد في الساعة 9 صباحًا واستمرت حتى الساعة 6 مساءً تقريبًا. تُعقد الدورات التدريبية عادةً في مرافق المؤتمرات في الفنادق الكبيرة التي يسهل الوصول إليها وبأسعار معتدلة (أي وسط مدينة نيويورك). يتكون التدريب الأساسي عادةً من 150 إلى 200 مشارك، بينما يتكون التدريب المتقدم من 75 إلى 100 مشارك. وقد شارك ما يقرب من 50 بالمائة من خريجي التدريب المتقدم في برنامج القيادة. وشمل التدريب أيضًا متطوعين من الخريجين الذين عملوا كقادة مجموعات صغيرة، والعديد من الموظفين الرسميين، ومدرب مساعد، ومدرب رئيسي.</p></section>
+<section class="part"><p>يتألف التدريب من سلسلة من المحاضرات والعمليات التجريبية المصممة لتظهر للمشاركين طريقة جديدة للتعامل مع مواقف الحياة واهتماماتها وكيف يمكن للتفسيرات والتفسيرات الأخرى أن تؤدي إلى نتائج مختلفة. اشتكى بعض الأفراد من أنهم شعروا بالمضايقة أو الإحراج أو الإهانة من قبل المدرب أثناء التدريب. اختار عدد قليل من الأفراد عدم إكمال التدريب. بالإضافة إلى ذلك، استخدم المدرب العديد من الكلمات الإنجليزية بطريقة مختلفة عن معناها المعتاد. على سبيل المثال، تم تعريف "الالتزام" على أنه "الاستعداد لفعل كل ما يتطلبه الأمر". تم تعريف "الاستنتاج" على أنه اعتقاد. أيضًا، تم إعادة تعريف كلمات مثل "المسؤولية"، و"الفضاء"، و"الاستسلام"، و"التجربة"، و"الثقة"، و"الاعتبار"، و"غير المعقول"، و"الصالح"، و"المشاركة الكاملة"، و"من رأسك"، و"الانفتاح"، و"التخلي عن الأمر" أو استخدامها لتخصيص معنى أكثر تحديدًا لها. كان "التمدد" نشاطًا يقع خارج منطقة راحة المشارك. أثناء الدورة المتقدمة، كان يتم أحيانًا إرسال المشاركين لأداء مهام معينة. إذا لم يكمل أي مشارك مهمته، فسيتم اعتبار المجموعة في حالة "انهيار".</p></section>
+<section class="part"><p>أجرى كتاب تقييم التدريب على التوعية الجماعية الكبيرة مقارنات بين تدريب Lifespring وErhard Seminars Training (تقديريًا).</p></section>
+<section class="part"><p>تم وصف Lifespring بأنه شكل من أشكال "التدريب على التوعية الجماعية الكبيرة" في عدة مصادر.</p></section>
+<section class="part"><h2>الدعاوى القضائية</h2></section>
+<section class="part"><p>في إحدى الحالات، زُعم أن إحدى المصابات بالربو قيل لها إن تفاقم الربو الذي تعاني منه كان نفسيًا وتوفيت لاحقًا بسبب التفاقم. تمت تسوية الدعوى القضائية بمبلغ 450 ألف دولار، ولم تعترف Lifespring بارتكاب أي مخالفات. وفي حالة أخرى، أُجبر رجل لا يستطيع السباحة على القفز في النهر وغرق. وتمت تسوية هذه القضية أيضًا خارج المحكمة. وقالت العديد من الدعاوى إن التدريبات وضعت المشاركين تحت ضغط نفسي شديد.</p></section>
+<section class="part"><p>نشرت صحيفة واشنطن بوست مقالًا عن الشركة في عام 1987. ونقلت عن هانلي قوله: "إذا استفاد ألف شخص من التدريب، وتضرر شخص واحد، فسأتمكن من ذلك. لدي التزام مطلق بجعل هذا التدريب ناجحًا لكل شخص يأخذه." ومع ذلك، وفقًا لصحيفة واشنطن بوست، بحلول عام 1987، عرف هانلي وغيره من المديرين التنفيذيين في شركة Lifespring لأكثر من عقد من الزمن أن بعض الأشخاص لم يكونوا مناسبين لهذا المستوى من الاستفسار الشخصي. وكدليل على ذلك، نقلت الصحيفة:</p></section>
+<section class="part"><p>بمرور الوقت، بدأت شركة التدريب في تأهيل الطلاب وطلبت توقيعات الأطباء للأشخاص الذين قد يحتاجون إلى العلاج بدلاً من التدريب.</p></section>
+<section class="part"><h2>انتقاد</h2></section>
+<section class="part"><p>ذكرت صحيفة The Post أيضًا في نفس المقال أن هانلي قد أُدين بستة تهم تتعلق بجناية الاحتيال عبر البريد في عام 1969، وحُكم عليه بالسجن لمدة خمس سنوات مع وقف التنفيذ.</p></section>
+<section class="part"><p>في عام 1980، رفض قاضٍ فيدرالي طلب هانلي بإزالة الإدانة بارتكاب جناية من سجله. كما تم رفض طلبه بالعفو الرئاسي.</p></section>
+<section class="part"><p>في عام 1990، قامت قناة KARE-TV (القناة 11، مينيابوليس-سانت بول) بعرض مقطع بعنوان "ألعاب العقل؟" التي قالها Lifespring كانت خادعة ومثيرة.</p></section>
+<section class="part"><p>أحد النقاد البارزين لـ Lifespring هو جيني توماس، زوجة قاضي المحكمة العليا كلارنس توماس. وقالت السيدة توماس، وهي مساعدة في الكونغرس عندما أخذت الدورة، في مقابلة مع صحيفة واشنطن بوست إنها كانت منزعجة من التمارين التي تنطوي على التعري، والأسئلة الجنسية، وفضح الجسد. بعد التحدث مع مبرمج عبادة، قررت أنها بحاجة إلى التوقف عن المشاركة، لكن الأمر استغرق عدة أشهر من العمل للتغلب على "تكتيكات الضغط العالي" للانفصال التام عن Lifespring. وبعد ذلك، تلقت "مكالمات هاتفية مستمرة" للضغط عليها للبقاء مع المجموعة، وانتهى بها الأمر بالانتقال إلى جزء آخر من البلاد هربًا من المكالمات.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="jesus-camp">Jesus Camp</a></div></div></div>
+
+<div class="rate" data-k="lifespring" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Lifespring" target="_blank" rel="noopener">Wikipedia &mdash; Lifespring</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Lifespring" target="_blank" rel="noopener">ويكيبيديا &mdash; Lifespring</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

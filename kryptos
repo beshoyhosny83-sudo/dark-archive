@@ -1,0 +1,349 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Kryptos" data-title-ar="Kryptos"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kryptos &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/kryptos"><meta property="og:url" content="https://strange-history.pages.dev/kryptos"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Kryptos"><meta property="og:description" content="Of these four messages, the first three have been solved, while the fourth message remains one of the most famous unsolved codes in the world.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/e/e0/Kryptos_sculptor.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Unexplained" data-ar="ظواهر غير مفسرة">Unexplained</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Kryptos_sculptor.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Unexplained" data-ar="ظواهر غير مفسرة">Unexplained</div><h1 data-en="Kryptos" data-ar="Kryptos">Kryptos</h1>
+<p class="hook" data-en="Kryptos is a sculpture by the American artist Jim Sanborn located on the grounds of the Central Intelligence Agency (CIA) headquarters, the George Bush Center for Intelligence in Langley, Virginia." data-ar="">Kryptos is a sculpture by the American artist Jim Sanborn located on the grounds of the Central Intelligence Agency (CIA) headquarters, the George Bush Center for Intelligence in Langley, Virginia.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 3/5</span><span>14 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,095 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Kryptos is a sculpture by the American artist Jim Sanborn located on the grounds of the Central Intelligence Agency (CIA) headquarters, the George Bush Center for Intelligence in Langley, Virginia.</p></section>
+<section class="part"><p>Since its dedication on November 3, 1990, there has been much speculation about the meaning of the four encrypted messages—most using a Vigenère cipher with a keyed alphabet that uses the keyword &quot;KRYPTOS&quot;—it bears. Of these four messages, the first three have been solved, while the fourth message remains one of the most famous unsolved codes in the world. Artist Jim Sanborn has hinted that a fifth coded message will reveal itself after the first four are solved. The sculpture continues to be of interest to cryptanalysts, both amateur and professional, attempting to decode the fourth passage. The artist has so far given four clues to this passage.</p></section>
+<section class="part"><h2>Description</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Art_made_of_%22code%22_named_Kryptos_sits_on_the_grounds_of_the_C.I.A._Headquarters_in_Virginia_LCCN2011631531.tif/lossy-page1-250px-Art_made_of_%22code%22_named_Kryptos_sits_on_the_grounds_of_the_C.I.A._Headquarters_in_Virginia_LCCN2011631531.tif.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Close-up view of part of the text - Carol M. Highsmith, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Art_made_of_%22code%22_named_Kryptos_sits_on_the_grounds_of_the_C.I.A._Headquarters_in_Virginia_LCCN2011631531.tif" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The sculpture comprises four large copper plates with other elements consisting of water, wood, plants, red and green granite, white quartz, and petrified wood. The most prominent feature of the entire piece is a large vertical S-shaped copper screen resembling a scroll or a piece of paper emerging from a computer printer, half of which consists of encrypted text, that is located in the northwest corner of the New Headquarters Building courtyard, outside of the agency&#x27;s cafeteria. The characters are all found within the 26 letters of the Latin alphabet, along with question marks, and are cut out of the copper plates. The main sculpture contains four separate enigmatic messages, three of which have been deciphered.</p></section>
+<section class="part"><p>In addition to the main part of the sculpture, Sanborn also placed other pieces of art on the CIA grounds, such as several large granite slabs with sandwiched copper sheets outside the entrance to the New Headquarters Building. Several Morse code messages are found on these copper sheets, and one of the stone slabs has an engraving of a compass rose pointing to a lodestone. The ciphers&#x27; increasing &quot;complexity&quot; through the entrance into the courtyard is intended to be as if it &quot;were a fossil&quot;. Other elements of Sanborn&#x27;s installation include a landscaped garden area, a fish pond with opposing wooden benches, a reflecting pool, and other pieces of stone, including a triangle-shaped black stone slab.</p></section>
+<section class="part"><p>The name Kryptos comes from the ancient Greek word for &quot;hidden&quot;, and the theme of the sculpture is &quot;intelligence gathering&quot;. The cost of building the sculpture in 1988 was US$250,000 (worth ~US$660,000 in 2024).</p></section>
+<section class="part"><h2>Encrypted messages</h2></section>
+<section class="part"><p>The ciphertext on the left-hand side (as seen from the courtyard) of the main sculpture contains 869 characters in total: 865 letters and 4 question marks. In April 2006, Sanborn released information stating that a letter was omitted from this side of Kryptos &quot;for aesthetic reasons, to keep the sculpture visually balanced&quot;. There are also three misspelled words in the plaintext of the deciphered first three passages, which Sanborn has claimed was intentional, and three letters (&quot;YAR&quot;) near the beginning of the bottom half of the left side are the only characters on the sculpture in superscript.</p></section>
+<section class="part"><p>The right-hand side of the sculpture comprises a keyed Vigenère encryption tableau, consisting of 867 letters. One of the lines of the Vigenère tableau has an extra character (L). Bauer, Link, and Molle suggest that this may be a reference to the Hill cipher as an encryption method for the fourth passage of the sculpture, as with that extra L, the letters HILL appear consecutively down the rightmost column. However, Sanborn omitted the extra letter from the small Kryptos models that he sold.</p></section>
+<section class="part"><p>EMUFPHZLRFAXYUSDJKZLDKRNSHGNFIVJ YQTQUXQBQVYUVLLTREVJYQTMKYRDMFD VFPJUDEEHZWETZYVGWHKKQETGFQJNCE GGWHKK?DQMCPFQZDQMMIAGPFXHQRLG TIMVMZJANQLVKQEDAGDVFRPJUNGEUNA QZGZLECGYUXUEENJTBJLBQCRTBJDFHRR YIZETKZEMVDUFKSJHKFWHKUWQLSZFTI HHDDDUVH?DWKBFUFPWNTDFIYCUQZERE EVLDKFEZMOQQJLTTUGSYQPFEUNLAVIDX FLGGTEZ?FKZBSFDQVGOGIPUFXHHDRKF FHQNTGPUAECNUVPDJMQCLQUMUNEDFQ ELZZVRRGKFFVOEEXBDMVPNFQXEZLGRE DNQFMPNZGLFLPMRJQYALMGNUVPDXVKP DQUMEBEDMHDAFMJGZNUPLGEWJLLAETG ENDYAHROHNLSRHEOCPTEOIBIDYSHNAIA CHTNREYULDSLLSLLNOHSNOSMRWXMNE TPRNGATIHNRARPESLNNELEBLPIIACAE WMTWNDITEENRAHCTENEUDRETNHAEOE TFOLSEDTIWENHAEIOYTEYQHEENCTAYCR EIFTBRSPAMHHEWENATAMATEGYEERLB TEEFOASFIOTUETUAEOTOARMAEERTNRTI BSEDDNIAAHTTMSTEWPIEROAGRIEWFEB AECTDDHILCEIHSITEGOEAOSDDRYDLORIT RKLMLEHAGTDHARDPNEOHMGFMFEUHE ECDMRIPFEIMEHNLSSTTRTVDOHW?OBKR UOXOGHULBSOLIFBBWFLRVQQPRNGKSSO TWTQSJQSSEKZZWATJKLUDIAWINFBNYP VTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR ABCDEFGHIJKLMNOPQRSTUVWXYZABCD AKRYPTOSABCDEFGHIJLMNQUVWXZKRYP BRYPTOSABCDEFGHIJLMNQUVWXZKRYPT CYPTOSABCDEFGHIJLMNQUVWXZKRYPTO DPTOSABCDEFGHIJLMNQUVWXZKRYPTOS ETOSABCDEFGHIJLMNQUVWXZKRYPTOSA FOSABCDEFGHIJLMNQUVWXZKRYPTOSAB GSABCDEFGHIJLMNQUVWXZKRYPTOSABC HABCDEFGHIJLMNQUVWXZKRYPTOSABCD IBCDEFGHIJLMNQUVWXZKRYPTOSABCDE JCDEFGHIJLMNQUVWXZKRYPTOSABCDEF KDEFGHIJLMNQUVWXZKRYPTOSABCDEFG LEFGHIJLMNQUVWXZKRYPTOSABCDEFGH MFGHIJLMNQUVWXZKRYPTOSABCDEFGHI NGHIJLMNQUVWXZKRYPTOSABCDEFGHIJL OHIJLMNQUVWXZKRYPTOSABCDEFGHIJL PIJLMNQUVWXZKRYPTOSABCDEFGHIJLM QJLMNQUVWXZKRYPTOSABCDEFGHIJLMN RLMNQUVWXZKRYPTOSABCDEFGHIJLMNQ SMNQUVWXZKRYPTOSABCDEFGHIJLMNQU TNQUVWXZKRYPTOSABCDEFGHIJLMNQUV UQUVWXZKRYPTOSABCDEFGHIJLMNQUVW VUVWXZKRYPTOSABCDEFGHIJLMNQUVWX WVWXZKRYPTOSABCDEFGHIJLMNQUVWXZ XWXZKRYPTOSABCDEFGHIJLMNQUVWXZK YXZKRYPTOSABCDEFGHIJLMNQUVWXZKR ZZKRYPTOSABCDEFGHIJLMNQUVWXZKRY ABCDEFGHIJKLMNOPQRSTUVWXYZABCD Sanborn worked with a retiring CIA employee named Edward Scheidt to come up with the cryptographic systems used on the sculpture. Edward Scheidt stated that the difficulty of the encryption was around nine out of ten. He said that his intention was for it to be solved in five to ten years. He also said that there was an intentional &quot;change in the methodology&quot; of the encryption. Sanborn also suggested in a 2005 interview that should he die before the entire sculpture is deciphered, he had put in place a method by which a correct solution could be confirmed. In 2020, Sanborn stated that he planned to put the secret to the solution up for auction once he died.</p></section>
+<section class="part"><p>In August 2025, Sanborn announced that the K4 solution as well as a prototype sculpture, encryption tables, and other related ephemera would be auctioned by the firm RR Auction later in the year.</p></section>
+<section class="part"><p>In October 2025, the Kryptos auction was formally posted by RR Auction as part of the sale titled &quot;Decoding History: Kryptos, Enigma and the Rosetta Stone&quot;, running from 16 October to 20 November 2025. As part of the same collection, a signed first-edition set of Howard Carter’s The Tomb of Tut-ankh-Amen was listed as running from 16 October to 20 November 2025.</p></section>
+<section class="part"><p>Sanborn had stated that the sculpture contains a riddle within a riddle, which will be solvable only after the four encrypted passages have been deciphered. He has given conflicting information about the sculpture&#x27;s answer, saying at one time that he gave the complete solution to the then-CIA director William Webster during the dedication ceremony, but later, he also said that he had not given Webster the entire solution. He did, however, confirm that a passage of the plaintext of the second message reads, &quot;Who knows the exact location? Only WW.&quot;</p></section>
+<section class="part"><h2>Solvers</h2></section>
+<section class="part"><p>The first person to announce publicly that he had solved the first three passages was Jim Gillogly, a computer scientist from southern California, who deciphered these passages using a computer, and revealed his solutions in 1999. After Gillogly&#x27;s announcement, the CIA revealed that their analyst David Stein had solved the same passages in 1998 using pencil and paper techniques, although at the time of his solution the information was only disseminated within the intelligence community. No public announcement was made until July 1999, although in November 1998 it was revealed that &quot;a CIA analyst working on his own time [had] solved &#x27;the lion&#x27;s share&#x27; of it&quot;.</p></section>
+<section class="part"><p>The NSA claimed that some of their employees had solved the same three passages but would not reveal names or dates until March 2000, when it was learned that an NSA team led by Ken Miller, along with Dennis McDaniels and two other unnamed individuals, had solved passages 1–3 in late 1992. In 2013, in response to a Freedom of Information Act request by Elonka Dunin, the NSA released documents that show these attempts to solve the Kryptos puzzle in 1992, following a challenge by Bill Studeman, then Deputy Director of the CIA. The documents show that by June 1993, a small group of NSA cryptanalysts had succeeded in solving the first three passages of the sculpture.</p></section>
+<section class="part"><p>All previous attempts to solve Kryptos found that passage 2 ended with &quot;WESTIDBYROWS&quot;. However, in 2005, Nicole Friedrich, a logician from Vancouver, British Columbia, Canada, determined that another possible plaintext was &quot;WESTXLAYERTWO&quot;. On April 19, 2006, Sanborn contacted an online community dedicated to the Kryptos puzzle to inform them that he made an error in the sculpture by omitting an S in the ciphertext (an X in the plaintext), and he confirmed that the last passage of the plaintext was &quot;WESTXLAYERTWO&quot;, and not &quot;WESTIDBYROWS&quot;.</p></section>
+<section class="part"><h2>Solutions</h2></section>
+<section class="part"><p>The following are the decryptions of passages 1–3 of the sculpture. Blank spaces have been added to the texts for readability, but any misspellings present in the text are included verbatim.</p></section>
+<section class="part"><h2>Morse code</h2></section>
+<section class="part"><p>The translations of the International Morse code (sometimes called K0) that are ascribed to the copper slabs when read facing the south:</p></section>
+<section class="part"><h2>Solution of passage 1</h2></section>
+<section class="part"><p>BETWEEN SUBTLE SHADING AND THE ABSENCE OF LIGHT LIES THE NUANCE OF IQLUSION</p></section>
+<section class="part"><p>The word IQLUSION was claimed to be an intentional misspelling of ILLUSION by the creator, Jim Sanborn, which is reinforced by how it appears on the original coding charts provided by Sanborn himself.</p></section>
+<section class="part"><p>On line 7, column 26 of the original coding chart, the keyword &quot;PALIMPSEST&quot; is actually misspelled with a C, whereas the word ILLUSION is correctly spelled out above it. When the KRYPTOS Vigenère tableau is used to encode the word ILLUSION into ciphertext with the keyword PALIMPCEST, the combination of the first L in ILLUSION and the C in PALIMPCEST renders a K in the ciphertext, which is how it appears on the original coding chart and is correctly transcribed onto the sculpture. If this particular instance of the keyword did not contain the spelling error, the letter K would encode to W instead. Conversely, if the plaintext word IQLUSION had been encoded with a properly spelled keyword, the resulting ciphertext letter K would accurately reflect what is seen on the sculpture. This form of &#x27;intentional&#x27; spelling error has also occurred in passage 2 with the word UNDERGROUND, but in this case the keyword and ciphertext all appear correctly on the coding chart. Whether it was intentional or not, a change occurred during the transcription phase of the ciphertext onto the sculpture.</p></section>
+<section class="part"><p>Due to the previous issue of an omitted S that was later disclosed as error, it is unknown whether these artifacts were intended to be part of the puzzle, meant to simply throw people off, or were errors in the creation process. When Sanborn was questioned about the process, his response was “You could not make any mistake with 1,800 letters. It could not be repaired.” This is compounded by Sanborn&#x27;s previous statements in 2005, claiming &quot;most of my things are rife with mistakes on purpose.&quot;</p></section>
+<section class="part"><p>The keywords PALIMPSEST and ABSCISSA can be anagrammed into &quot;P.S. It&#x27;s as simple as ABC.&quot;</p></section>
+<section class="part"><h2>Solution of passage 2</h2></section>
+<section class="part"><p>IT WAS TOTALLY INVISIBLE HOWS THAT POSSIBLE? THEY USED THE EARTHS MAGNETIC FIELD X THE INFORMATION WAS GATHERED AND TRANSMITTED UNDERGRUUND TO AN UNKNOWN LOCATION X DOES LANGLEY KNOW ABOUT THIS? THEY SHOULD ITS BURIED OUT THERE SOMEWHERE X WHO KNOWS THE EXACT LOCATION? ONLY WW THIS WAS HIS LAST MESSAGE X THIRTY EIGHT DEGREES FIFTY SEVEN MINUTES SIX POINT FIVE SECONDS NORTH SEVENTY SEVEN DEGREES EIGHT MINUTES FORTY FOUR SECONDS WEST X LAYER TWO</p></section>
+<section class="part"><p>In section 6 of the original coding charts, the plaintext word UNDERGROUND is correctly spelled, and columns 20–27 of the tableau also contain the correct spelling of the keyword &quot;ABSCISSA&quot;, with the corresponding letter E in the ciphertext directly under the O. However, when transcribed onto the sculpture, the letter E somehow became an R. When the KRYPTOS Vigenère tableau is used to decode this message, the combination of R in the ciphertext and S in the keyword renders a U in the plaintext. The coordinates mentioned in the plaintext, 38°57′6.5″N 77°8′44″W﻿ / ﻿38.951806°N 77.14556°W﻿ / 38.951806; -77.14556, have been interpreted using a modern Geodetic datum as indicating a point that is approximately 174 feet (53 meters) southeast of the sculpture.</p></section>
+<section class="part"><h2>Solution of passage 3</h2></section>
+<section class="part"><p>SLOWLY DESPARATLY SLOWLY THE REMAINS OF PASSAGE DEBRIS THAT ENCUMBERED THE LOWER PART OF THE DOORWAY WAS REMOVED WITH TREMBLING HANDS I MADE A TINY BREACH IN THE UPPER LEFT HAND CORNER AND THEN WIDENING THE HOLE A LITTLE I INSERTED THE CANDLE AND PEERED IN THE HOT AIR ESCAPING FROM THE CHAMBER CAUSED THE FLAME TO FLICKER BUT PRESENTLY DETAILS OF THE ROOM WITHIN EMERGED FROM THE MIST X CAN YOU SEE ANYTHING Q?</p></section>
+<section class="part"><p>The text is a paraphrased quotation from Howard Carter&#x27;s account of the opening of the tomb of Tutankhamun on November 26, 1922, as described in his 1923 book The Tomb of Tut-ankh-Amun. Lord Carnarvon anxiously asks him &quot;Can you see anything?&quot; and Carter responds, &quot;Yes, wonderful things.&quot; Carter&#x27;s own account is adapted from his 1922 excavation journal where his response to the question is &quot;Yes, it is wonderful&quot;.</p></section>
+<section class="part"><h2>Clues given for passage 4</h2></section>
+<section class="part"><p>When commenting in 2006 about his error in passage 2, Sanborn said that the answers to the first three passages contain clues to the fourth passage. In November 2010, Sanborn released a clue, publicly stating that &quot;NYPVTT&quot;, the 64th to 69th letters in passage 4, become &quot;BERLIN&quot; after decryption.</p></section>
+<section class="part"><p>Sanborn gave The New York Times another clue in November 2014: the letters &quot;MZFPK&quot;, the 70th through 74th letters in passage 4, become &quot;CLOCK&quot; after decryption. The 74th letter is K in both the plaintext and ciphertext, meaning that it is possible for a character to encrypt to itself. Sanborn further stated that in order to solve passage 4, &quot;You&#x27;d better delve into that particular clock&quot;, but added: &quot;There are several really interesting clocks in Berlin.&quot; In 2025, Sanborn confirmed that the plaintext referred to the World Clock.</p></section>
+<section class="part"><p>In an article published on January 29, 2020, by The New York Times, Sanborn gave another clue: at positions 26 to 34, ciphertext &quot;QQPRNGKSS&quot; is the word &quot;NORTHEAST&quot;.</p></section>
+<section class="part"><p>In August 2020, Sanborn revealed that the four letters in positions 22 through 25, ciphertext &quot;FLRV&quot;, in the plaintext are &quot;EAST&quot;. Sanborn commented that he &quot;released this layout to several people as early as April&quot;.</p></section>
+<section class="part"><h2>Auction</h2></section>
+<section class="part"><p>In an August 2025 letter to The Washington Post, Sanborn announced his plan to auction off the solution for the final passage, writing that he hoped the buyer would keep the fourth passage a secret, offering the following clue: &quot;If they don&#x27;t then (CLUE) what&#x27;s the point?. Power resides with a secret not without it.&quot; He stated that he planned to auction off the solution for the fourth passage on November 20, his 80th birthday. It was auctioned by Boston-based RR Auction and had been expected to fetch a price between $300,000 and $500,000. In the same letter, Sanborn wrote that the decision to sell the solution &quot;has not been an easy one&quot; and acknowledged &quot;many in the Kryptos community will find it upsetting,&quot; but, &quot;I no longer have the physical, mental or financial resources&quot; to maintain the code and continue other projects.</p></section>
+<section class="part"><p>In October 2025, the auction was formally posted by RR Auction as part of the sale titled &quot;Decoding History: Kryptos, Enigma and the Rosetta Stone&quot;, running from 16 October to 20 November 2025. The catalogue included Sanborn’s Kryptos archive—comprising the K4 solution, a prototype, encryption tables, and related ephemera—alongside a signed first-edition set of Howard Carter’s The Tomb of Tut-ankh-Amen listed in the same catalogue. The Kryptos archive ultimately sold for $962,500 at the conclusion of the auction.</p></section>
+<section class="part"><p>In June 2026, the venture capital firm Paradigm disclosed that it had been the anonymous winning bidder for the archive, which included the unpublished solution to K4. The firm also launched a Kryptos website and a ten-puzzle &quot;capture-the-flag&quot;-style challenge inviting the public to attempt K4, with $1,000 awarded to the first solver of each puzzle.</p></section>
+<section class="part"><h2>Discovery in the Smithsonian Archives</h2></section>
+<section class="part"><p>In September 2025, journalists Jarett Kobek and Richard Byrne discovered several documents among papers donated by Jim Sanborn to Smithsonian&#x27;s Archives of American Art containing scraps of text that, when assembled together, produced what appeared likely to be the full plaintext of K4 (i.e., the &quot;solution&quot; to K4); they submitted this text to Sanborn, who confirmed its accuracy, explaining that he had mistakenly included those scraps in the donated archives while compiling documents during cancer treatment years earlier. Shortly thereafter, Sanborn asked the Smithsonian to seal the relevant files for the next 50 years (until 2075), and they complied.</p></section>
+<section class="part"><p>After consulting with the auction house, Sanborn requested Kobek and Byrne to sign NDAs, which they refused. Kobek and Byrne also allege that lawyers for the auction house contacted them and threatened the two with copyright infringement and interference with contracts, if they were to publicly release the K4 plaintext.</p></section>
+<section class="part"><p>Kobek said he has heard conflicting information about how long the documents had actually been at the Smithsonian before discovery, ranging from 2010 at the earliest to February 2024, or approximately 18 months before the K4 plaintext was discovered. The date for the donation, as currently displayed on the Finding Aid for the Smithsonian site, is 2023.</p></section>
+<section class="part"><p>Kobek and Byrne mentioned sifting through several other examples of Sanborn&#x27;s work in the Smithsonian archives before stumbling across the K4 plaintext, as during an interview with Wired News in 2005, Sanborn was asked if it was important to look at his other works, before and after Kryptos, to understand Kryptos. His response was &quot;For the student of cryptography it&#x27;s always helpful to gather as much information as possible when zeroing in on and encoding a system.&quot; Kobek claims that in March 2019, a group of select members that attended an annual &quot;Kryptos Dinner&quot; had the opportunity to ask Sanborn directly about submissions regarding K4, claiming that Sanborn at that time said he &quot;did not care&quot; what method someone used to solve it.</p></section>
+<section class="part"><p>In an open letter in August 2025, Sanborn confirmed the existence of K5, which will be revealed after K4 has been solved.</p></section>
+<section class="part"><h2>Related sculptures</h2></section>
+<section class="part"><p>After producing Kryptos, Sanborn&#x27;s first cryptographic sculpture, he went on to make several other sculptures with codes, including an &quot;Untitled Kryptos Piece&quot; and Cyrillic Projector, which contain encrypted Russian Cyrillic text that includes an extract from a classified KGB document. The cipher on one side of Sanborn&#x27;s 1997 sculpture Antipodes repeats part of the text from Kryptos with slight differences.</p></section>
+<section class="part"><h2>In popular culture</h2></section>
+<section class="part"><p>The dust jacket of the US version of Dan Brown&#x27;s 2003 novel The Da Vinci Code contains two references to Kryptos—one on the back cover (coordinates printed light red on dark red, vertically next to the blurbs) is a reference to the coordinates mentioned in the plaintext of passage 2, except the degree digit is off by one. When Brown and his publisher were asked about this, they both gave the same reply: &quot;The discrepancy is intentional&quot;. The coordinates were part of the first clue of the second The Da Vinci Code WebQuests, with the first answer being Kryptos. The other reference is hidden in the brown &quot;tear&quot; artwork—the upside-down text &quot;Only WW knows&quot; is another reference to the second message on Kryptos. Kryptos was also featured in another of Dan Brown&#x27;s novels, The Lost Symbol (2009).</p></section>
+<section class="part"><p>A small version of Kryptos appears in the season 5 episode of Alias &quot;S.O.S.&quot;. In it, Marshall Flinkman says he has cracked the code just by looking at it during a tour visit to the CIA office. The solution he describes sounds like the solution to the first two parts. It was also mentioned as &quot;Kryptos Donuts&quot; in the sixth episode of The Recruit&#x27;s Season 1, &quot;I.N.A.S.I.A.L.&quot;.</p></section>
+<section class="part"><h2>Notes</h2></section>
+<section class="part"><p>&quot;EMUFPHZLRFAXYUSDJKZLDKRNSHGNFIVJ YQTQUXQBQVYUVLLTREVJYQTMKYRDMFD&quot;</p></section>
+<section class="part"><p>K2: &quot;VFPJUDEEHZWETZYVGWHKKQETGFQJNCE GGWHKK?DQMCPFQZDQMMIAGPFXHQRLG TIMVMZJANQLVKQEDAGDVFRPJUNGEUNA QZGZLECGYUXUEENJTBJLBQCRTBJDFHRR YIZETKZEMVDUFKSJHKFWHKUWQLSZFTI HHDDDUVH?DWKBFUFPWNTDFIYCUQZERE EVLDKFEZMOQQJLTTUGSYQPFEUNLAVIDX FLGGTEZ?FKZBSFDQVGOGIPUFXHHDRKF FHQNTGPUAECNUVPDJMQCLQUMUNEDFQ ELZZVRRGKFFVOEEXBDMVPNFQXEZLGRE DNQFMPNZGLFLPMRJQYALMGNUVPDXVKP DQUMEBEDMHDAFMJGZNUPLGEWJLLAETG&quot;</p></section>
+<section class="part"><p>K3: &quot;ENDYAHROHNLSRHEOCPTEOIBIDYSHNAIA CHTNREYULDSLLSLLNOHSNOSMRWXMNE TPRNGATIHNRARPESLNNELEBLPIIACAE WMTWNDITEENRAHCTENEUDRETNHAEOE TFOLSEDTIWENHAEIOYTEYQHEENCTAYCR EIFTBRSPAMHHEWENATAMATEGYEERLB TEEFOASFIOTUETUAEOTOARMAEERTNRTI BSEDDNIAAHTTMSTEWPIEROAGRIEWFEB AECTDDHILCEIHSITEGOEAOSDDRYDLORIT RKLMLEHAGTDHARDPNEOHMGFMFEUHE ECDMRIPFEIMEHNLSSTTRTVDOHW?&quot;</p></section>
+<section class="part"><p>K4: &quot;OBKR UOXOGHULBSOLIFBBWFLRVQQPRNGKSSO TWTQSJQSSEKZZWATJKLUDIAWINFBNYP VTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR&quot;</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>كريبتوس ​​هو تمثال للفنان الأمريكي جيم سانبورن يقع على أراضي المقر الرئيسي لوكالة المخابرات المركزية (CIA)، ومركز جورج بوش للاستخبارات في لانجلي، فيرجينيا.</p></section>
+<section class="part"><p>منذ تكريسها في 3 نوفمبر 1990، كان هناك الكثير من التكهنات حول معنى الرسائل الأربع المشفرة - معظمها يستخدم تشفير Vigenère مع أبجدية ذات مفاتيح تستخدم الكلمة الرئيسية "KRYPTOS" - فهي تحمل معنى. ومن بين هذه الرسائل الأربع، تم حل الثلاث الأولى منها، بينما تظل الرسالة الرابعة واحدة من أشهر الرموز التي لم يتم حلها في العالم. ألمح الفنان جيم سانبورن إلى أن الرسالة المشفرة الخامسة ستكشف عن نفسها بعد حل الرسائل الأربع الأولى. لا يزال التمثال موضع اهتمام محللي الشفرات، سواء من الهواة أو المحترفين، الذين يحاولون فك تشفير المقطع الرابع. وقد قدم الفنان حتى الآن أربعة أدلة على هذا المقطع.</p></section>
+<section class="part"><h2>الوصف</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Art_made_of_%22code%22_named_Kryptos_sits_on_the_grounds_of_the_C.I.A._Headquarters_in_Virginia_LCCN2011631531.tif/lossy-page1-250px-Art_made_of_%22code%22_named_Kryptos_sits_on_the_grounds_of_the_C.I.A._Headquarters_in_Virginia_LCCN2011631531.tif.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Close-up view of part of the text - Carol M. Highsmith, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Art_made_of_%22code%22_named_Kryptos_sits_on_the_grounds_of_the_C.I.A._Headquarters_in_Virginia_LCCN2011631531.tif" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يتكون التمثال من أربع لوحات نحاسية كبيرة مع عناصر أخرى تتكون من الماء والخشب والنباتات والجرانيت الأحمر والأخضر والكوارتز الأبيض والخشب المتحجر. وأبرز ما يميز القطعة بأكملها هي شاشة نحاسية كبيرة عمودية على شكل حرف S تشبه لفيفة أو قطعة ورق تخرج من طابعة كمبيوتر، نصفها يتكون من نص مشفر، وتقع في الركن الشمالي الغربي من فناء مبنى المقر الجديد، خارج كافتيريا الوكالة. تم العثور على جميع الأحرف ضمن الحروف الأبجدية اللاتينية البالغ عددها 26 حرفًا، بالإضافة إلى علامات الاستفهام، وهي مقطوعة من الألواح النحاسية. يحتوي التمثال الرئيسي على أربع رسائل غامضة منفصلة، ​​تم فك رموز ثلاث منها.</p></section>
+<section class="part"><p>بالإضافة إلى الجزء الرئيسي من التمثال، وضع سانبورن أيضًا قطعًا فنية أخرى على أراضي وكالة المخابرات المركزية، مثل عدة ألواح كبيرة من الجرانيت مع صفائح نحاسية محصورة خارج مدخل مبنى المقر الجديد. تم العثور على العديد من رسائل شفرة مورس على هذه الألواح النحاسية، وتحتوي إحدى الألواح الحجرية على نقش وردة بوصلة تشير إلى حجر المغناطيس. "التعقيد" المتزايد للأصفار من خلال مدخل الفناء يهدف إلى أن يكون كما لو كان "أحفورة". تشمل العناصر الأخرى في تركيب سانبورن منطقة حديقة ذات مناظر طبيعية، وبركة أسماك بمقاعد خشبية متقابلة، وحوض سباحة عاكس، وقطع أخرى من الحجر، بما في ذلك لوح حجري أسود على شكل مثلث.</p></section>
+<section class="part"><p>يأتي اسم كريبتوس من الكلمة اليونانية القديمة التي تعني "مخفي"، وموضوع التمثال هو "جمع المعلومات الاستخبارية". بلغت تكلفة بناء التمثال في عام 1988 250 ألف دولار أمريكي (تبلغ قيمتها حوالي 660 ألف دولار أمريكي في عام 2024).</p></section>
+<section class="part"><h2>رسائل مشفرة</h2></section>
+<section class="part"><p>يحتوي النص المشفر الموجود على الجانب الأيسر (كما يُرى من الفناء) للتمثال الرئيسي على 869 حرفًا في المجمل: 865 حرفًا و4 علامات استفهام. في أبريل 2006، أصدر سانبورن معلومات تفيد بأنه تم حذف رسالة من هذا الجانب من كريبتوس ​​"لأسباب جمالية، للحفاظ على توازن التمثال بصريًا". هناك أيضًا ثلاث كلمات بها أخطاء إملائية في النص العادي للمقاطع الثلاثة الأولى التي تم فك شفرتها، والتي ادعى سانبورن أنها كانت مقصودة، وثلاثة أحرف ("YAR") بالقرب من بداية النصف السفلي من الجانب الأيسر هي الأحرف الوحيدة الموجودة على التمثال المكتوب بخط مرتفع.</p></section>
+<section class="part"><p>يتكون الجانب الأيمن من التمثال من لوحة تشفير Vigenère ذات مفاتيح، والتي تتكون من 867 حرفًا. يحتوي أحد سطور لوحة Vigenère على حرف إضافي (L). يقترح باور ولينك ومول أن هذا قد يكون إشارة إلى تشفير هيل كطريقة تشفير للمقطع الرابع من التمثال، كما هو الحال مع حرف L الإضافي، تظهر الحروف HILL على التوالي أسفل العمود الموجود في أقصى اليمين. ومع ذلك، فقد حذف سانبورن الحرف الإضافي من نماذج كريبتوس ​​الصغيرة التي باعها.</p></section>
+<section class="part"><p>EMUFPHZLRFAXYUSDJKZLDKRNSHGNFIVJ YQTQUXQBQVYUVLLTREVJYQTMKYRDMFD VFPJUDEEHZWETZYVGWHKKQETGFQJNCE GGWHKK?DQMCPFQZDQMMIAGPFXHQRLG TIMVMZJANQLVKQEDAGDVFRPJUNGEUNA QZGZLECGYUXUEENJTBJLBQCRTBJDFHRR YIZETKZEMVDUFKSJHKFWHKUWQLSZFTI HHDDDUVH?DWKBFUFPWNTDFIYCUQZERE EVLDKFEZMOQQJLTTUGSYQPFEUNLAVIDX FLGGTEZ?FKZBSFDQVGOGIPUFXHHDRKF FHQNTGPUAECNUVPDJMQCLQUMUNEDFQ ELZZVRRGKFFVOEEXBDMVPNFQXEZLGRE DNQFMPNZGLFLPMRJQYALMGNUVPDXVKP DQUMEBEDMHDAFMJGZNUPLGEWJLLAETG ENDYAHROHNLSRHEOCPTEOIBIDYSHNAIA CHTNREYULDSLLSLLNOHSNOSMRWXMNE TPRNGATIHNRARPESLNNELEBLPIIACAE WMTWNDITEENRAHCTENEUDRETNHAEOE TFOLSEDTIWENHAEIOYTEYQHEENCTAYCR EIFTBRSPAMHHEWENATAMATEGYEERLB TEEFOASFIOTUETUEOTOARMAEERTNRTI BSEDDNIAAHTTMSTEWPIEROAGRIEWFEB AECTDDHILCEIHSITEGOEAOSDDRYDLORIT RKLMLEHAGTDHARDPNEOHMGFMFEUHE ECDMRIPFEIMEHNLSSTTRTVDOHW?OBKR UOXOGULBSOLIFBBWFLRVQQPRNGKSSO TWTQSJQSSEKZZWATJKLUDIAWINFBNYP VTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR ABCDEFGHIJKLMNOPQRSTUVWXYZABCD AKRYPTOSABCDEFGHIJLMNQUVWXZKRYP BRYPTOSABCDEFGHIJLMNQUVWXZKRYPT CYPTOSABCDEFGHIJLMNQUVWXZKRYPTO DPTOSABCDEFGHIJLMNQUVWXZKRYPTOS ETOSABCDEFGHIJLMNQUVWXZKRYPTOSA FOSABCDEFGHIJLMNQUVWXZKRYPTOSAB GSABCDEFGHIJLMNQUVWXZKRYPTOSABC HABCDEFGHIJLMNQUVWXZKRYPTOSABCD IBCDEFGHIJLMNQUVWXZKRYPTOSABCDE JCDEFGHIJLMNQUVWXZKRYPTOSABCDEF KDEFGHIJLMNQUVWXZKRYPTOSABCDEFG LEFGHIJLMNQUVWXZKRYPTOSABCDEFGH MFGHIJLMNQUVWXZKRYPTOSABCDEFGHI NGHIJLMNQUVWXZKRYPTOSABCDEFGHIJL OHIJLMNQUVWXZKRYPTOSABCDEFGHIJL PIJLMNQUVWXZKRYPTOSABCDEFGHIJLM QJLMNQUVWXZKRYPTOSABCDEFGHIJLMN RLMNQUVWXZKRYPTOSABCDEFGHIJLMNQ SMNQUVWXZKRYPTOSABCDEFGHIJLMNQU TNQUVWXZKRYPTOSABCDEFGHIJLMNQUV UQUVWXZKRYPTOSABCDEFGHIJLMNQUVW VUVWXZKRYPTOSABCDEFGHIJLMNQUVWX WVWXZKRYPTOSABCDEFGHIJLMNQUVWXZ XWXZKRYPTOSABCDEFGHIJLMNQUVWXZK YXZKRYPTOSABCDEFGHIJLMNQUVWXZKR ZZKRYPTOSABCDEFGHIJLMNQUVWXZKRY ABCDEFGHIJKLMNOPQRSTUVWXYZABCD عمل سانبورن مع موظف متقاعد في وكالة المخابرات المركزية يُدعى إدوارد شيدت للتوصل إلى أنظمة التشفير المستخدمة في التمثال. صرح إدوارد شيدت أن صعوبة التشفير كانت حوالي تسعة من أصل عشرة. وقال إن نيته هي حل المشكلة خلال خمس إلى عشر سنوات. وقال أيضًا إن هناك "تغييرًا متعمدًا في منهجية" التشفير. اقترح سانبورن أيضًا في مقابلة أجريت معه عام 2005 أنه في حالة وفاته قبل فك رموز التمثال بأكمله، فقد وضع طريقة يمكن من خلالها تأكيد الحل الصحيح. في عام 2020، صرح سانبورن أنه يخطط لطرح سر الحل للبيع بالمزاد بمجرد وفاته.</p></section>
+<section class="part"><p>في أغسطس 2025، أعلنت سانبورن أن حل K4 بالإضافة إلى نموذج أولي للنحت وجداول التشفير والأشياء الزائلة الأخرى ذات الصلة سيتم بيعها بالمزاد العلني بواسطة شركة RR Auction في وقت لاحق من العام.</p></section>
+<section class="part"><p>في أكتوبر 2025، تم نشر مزاد كريبتوس رسميًا بواسطة RR Auction كجزء من المزاد بعنوان "تاريخ فك التشفير: الكريبتوس واللغز وحجر رشيد"، والذي يستمر من 16 أكتوبر إلى 20 نوفمبر 2025. وكجزء من نفس المجموعة، تم إدراج مجموعة الطبعة الأولى الموقعة من مقبرة توت عنخ آمون لهوارد كارتر على أنها ستمتد من 16 أكتوبر إلى 20 نوفمبر. 2025.</p></section>
+<section class="part"><p>وكان سانبورن قد ذكر أن التمثال يحتوي على لغز داخل لغز، ولن يكون قابلاً للحل إلا بعد فك رموز المقاطع الأربعة المشفرة. لقد قدم معلومات متضاربة حول إجابة التمثال، قائلًا في وقت ما إنه أعطى الحل الكامل لمدير وكالة المخابرات المركزية آنذاك ويليام ويبستر خلال حفل التكريس، لكنه قال لاحقًا أيضًا إنه لم يعط ويبستر الحل بأكمله. ومع ذلك، أكد أن مقطعًا من النص العادي للرسالة الثانية يقول: "من يعرف الموقع الدقيق؟ ​​فقط WW".</p></section>
+<section class="part"><h2>الحلول</h2></section>
+<section class="part"><p>أول شخص أعلن علنًا أنه قد حل المقاطع الثلاثة الأولى كان جيم جيلوجلي، عالم الكمبيوتر من جنوب كاليفورنيا، الذي فك هذه المقاطع باستخدام جهاز كمبيوتر، وكشف عن حلوله في عام 1999. بعد إعلان جيلوجلي، كشفت وكالة المخابرات المركزية أن محللها ديفيد ستاين قد حل نفس المقاطع في عام 1998 باستخدام تقنيات القلم والورق، على الرغم من أنه في وقت حله لم يتم نشر المعلومات إلا داخل مجتمع الاستخبارات. لم يتم إصدار أي إعلان عام حتى يوليو 1999، على الرغم من أنه في نوفمبر 1998 تم الكشف عن أن "محلل وكالة المخابرات المركزية الذي يعمل في وقته الخاص [قد] حل" حصة الأسد "منها".</p></section>
+<section class="part"><p>ادعت وكالة الأمن القومي أن بعض موظفيها قاموا بحل نفس المقاطع الثلاثة لكنها لم تكشف عن الأسماء أو التواريخ حتى مارس 2000، عندما علم أن فريق وكالة الأمن القومي بقيادة كين ميلر، إلى جانب دينيس ماكدانيلز وشخصين آخرين لم يذكر اسمائهم، قد حلوا المقاطع من 1 إلى 3 في أواخر عام 1992. في عام 2013، استجابة لطلب قانون حرية المعلومات من قبل إيلونكا دونين، أصدرت وكالة الأمن القومي وثائق تظهر هذه المحاولات لحل كريبتوس. لغز في عام 1992، بعد تحدي بيل ستودمان، نائب مدير وكالة المخابرات المركزية آنذاك. وتظهر الوثائق أنه بحلول يونيو 1993، نجحت مجموعة صغيرة من محللي الشفرات التابعين لوكالة الأمن القومي في حل المقاطع الثلاثة الأولى من التمثال.</p></section>
+<section class="part"><p>وجدت جميع المحاولات السابقة لحل Kryptos أن المقطع 2 انتهى بـ "WESTIDBYROWS". ومع ذلك، في عام 2005، قررت نيكول فريدريش، عالمة المنطق من فانكوفر، كولومبيا البريطانية، كندا، أن النص العادي المحتمل الآخر هو "WESTXLAYERTWO". في 19 أبريل 2006، اتصل سانبورن بمجتمع عبر الإنترنت مخصص للغز كريبتوس ​​لإبلاغهم بأنه ارتكب خطأ في التمثال عن طريق حذف حرف S في النص المشفر (علامة X في النص العادي)، وأكد أن المقطع الأخير من النص العادي كان "WESTXLAYERTWO"، وليس "WESTIDBYROWS".</p></section>
+<section class="part"><h2>الحلول</h2></section>
+<section class="part"><p>فيما يلي عمليات فك تشفير المقاطع 1-3 من التمثال. تمت إضافة مسافات فارغة إلى النصوص لسهولة القراءة، ولكن يتم تضمين أي أخطاء إملائية موجودة في النص حرفيًا.</p></section>
+<section class="part"><h2>كود مورس</h2></section>
+<section class="part"><p>ترجمات رمز مورس الدولي (يُسمى أحيانًا K0) المنسوبة إلى الألواح النحاسية عند قراءتها في مواجهة الجنوب:</p></section>
+<section class="part"><h2>حل المقطع 1</h2></section>
+<section class="part"><p>بين التظليل الخفيف وغياب الضوء يكمن الفارق الدقيق في تقنية IQLUSION</p></section>
+<section class="part"><p>يُزعم أن كلمة IQLUSION هي خطأ إملائي متعمد لـ ILLUSION من قبل المبدع جيم سانبورن، وهو ما يعززه كيفية ظهوره في مخططات التطوير الأصلية التي قدمها سانبورن نفسه.</p></section>
+<section class="part"><p>في السطر 7، العمود 26 من مخطط الترميز الأصلي، الكلمة الأساسية "PALIMPSEST" بها خطأ إملائي بالفعل بحرف C، في حين أن الكلمة ILLUSION مكتوبة بشكل صحيح فوقها. عندما يتم استخدام لوحة KRYPTOS Vigenère لتشفير كلمة ILLUSION في نص مشفر باستخدام الكلمة الأساسية PALIMPCEST، فإن الجمع بين الحرف L الأول في ILLUSION وC في PALIMPCEST يعرض حرف K في النص المشفر، وهو ما يظهر على مخطط الترميز الأصلي ويتم نسخه بشكل صحيح على التمثال. إذا لم يحتوي هذا المثيل المحدد للكلمة الأساسية على خطأ إملائي، فسيتم ترميز الحرف K إلى W بدلاً من ذلك. على العكس من ذلك، إذا تم تشفير كلمة النص العادي IQLUSION بكلمة رئيسية مكتوبة بشكل صحيح، فإن حرف النص المشفر الناتج K سيعكس بدقة ما يظهر على التمثال. لقد حدث هذا النوع من الأخطاء الإملائية "المتعمدة" أيضًا في المقطع 2 مع الكلمة UNDERGROUND، ولكن في هذه الحالة تظهر الكلمة الأساسية والنص المشفر بشكل صحيح في مخطط الترميز. سواء كان ذلك مقصودًا أم لا، فقد حدث تغيير أثناء مرحلة نسخ النص المشفر على التمثال.</p></section>
+<section class="part"><p>نظرًا للإصدار السابق لحرف S المحذوف والذي تم الكشف عنه لاحقًا على أنه خطأ، فمن غير المعروف ما إذا كان المقصود من هذه القطع الأثرية أن تكون جزءًا من اللغز، أو مجرد إبعاد الأشخاص، أو كانت أخطاء في عملية الإنشاء. وعندما سُئل سانبورن عن هذه العملية، كان رده: "لا يمكنك ارتكاب أي خطأ في 1800 حرف. ولا يمكن إصلاحها". ويتفاقم هذا الأمر بسبب تصريحات سانبورن السابقة في عام 2005، حيث زعم أن "معظم أشيائي مليئة بالأخطاء المتعمدة".</p></section>
+<section class="part"><p>يمكن ترجمة الكلمتين الرئيسيتين PALIMPSEST وABSCISSA إلى "ملاحظة: الأمر بسيط مثل ABC".</p></section>
+<section class="part"><h2>حل المقطع 2</h2></section>
+<section class="part"><p>لقد كان غير مرئي تمامًا، كيف كان ذلك ممكنًا؟ لقد استخدموا المجال المغناطيسي للأرض X. تم جمع المعلومات ونقلها تحت الأرض إلى موقع غير معروف X هل يعلم لانجلي بهذا؟ يجب أن يتم دفنها هناك في مكان ما X من يعرف الموقع الدقيق؟ WW فقط، كانت هذه رسالته الأخيرة × ثمانية وثلاثين درجة وسبعة وخمسين دقيقة وستة وخمس ثوان شمالًا وسبع وسبعين درجة وثماني دقائق وأربع وأربعين ثانية غربًا × الطبقة الثانية</p></section>
+<section class="part"><p>في القسم 6 من مخططات الترميز الأصلية، تمت كتابة كلمة النص العادي UNDERGROUND بشكل صحيح، وتحتوي الأعمدة 20-27 من اللوحة أيضًا على التهجئة الصحيحة للكلمة الرئيسية "ABSCISSA"، مع الحرف E المقابل في النص المشفر مباشرة أسفل O. ومع ذلك، عند نسخه على التمثال، أصبح الحرف E بطريقة ما حرف R. عندما يتم استخدام لوحة KRYPTOS Vigenère لفك تشفير هذه الرسالة، يتم دمج R في يعرض النص المشفر وS في الكلمة الأساسية حرف U في النص العادي. الإحداثيات المذكورة في النص العادي، 38°57′6.5″N 77°8′44″W﻿ / ﻿38.951806°N 77.14556°W﻿ / 38.951806; -77.14556، تم تفسيرها باستخدام المسند الجيوديسي الحديث على أنها تشير إلى نقطة تبعد حوالي 174 قدمًا (53 مترًا) جنوب شرق التمثال.</p></section>
+<section class="part"><h2>حل المقطع 3</h2></section>
+<section class="part"><p>ببطء، وببطء، تمت إزالة بقايا حطام الممر الذي كان يثقل كاهل الجزء السفلي من المدخل بأيد مرتعشة، وقمت بعمل ثقب صغير في الزاوية العلوية اليسرى، ثم قمت بتوسيع الحفرة قليلاً، وأدخلت الشمعة ونظرت في الهواء الساخن أدى الهروب من الغرفة إلى وميض اللهب ولكن في الوقت الحالي ظهرت تفاصيل الغرفة الموجودة بداخلها من الضباب X هل يمكنك رؤية أي شيء س؟</p></section>
+<section class="part"><p>النص عبارة عن اقتباس معاد صياغته من رواية هوارد كارتر عن افتتاح مقبرة توت عنخ آمون في 26 نوفمبر 1922، كما هو موضح في كتابه الصادر عام 1923 بعنوان قبر توت عنخ آمون. يسأله اللورد كارنارفون بفارغ الصبر "هل تستطيع رؤية أي شيء؟" فيجيب كارتر: "نعم، أشياء رائعة". رواية كارتر الخاصة مقتبسة من مجلة التنقيب الخاصة به عام 1922 حيث كان رده على السؤال "نعم، إنه رائع".</p></section>
+<section class="part"><h2>القرائن المقدمة للمقطع 4</h2></section>
+<section class="part"><p>عند تعليقه في عام 2006 على خطأه في المقطع 2، قال سانبورن إن الإجابات على المقاطع الثلاثة الأولى تحتوي على أدلة للمقطع الرابع. في نوفمبر 2010، أصدر سانبورن دليلًا، ذكر فيه علنًا أن "NYPVTT"، الحروف من 64 إلى 69 في المقطع 4، أصبحت "BERLIN" بعد فك التشفير.</p></section>
+<section class="part"><p>أعطى سانبورن لصحيفة نيويورك تايمز دليلاً آخر في نوفمبر 2014: الحروف "MZFPK"، الأحرف من 70 إلى 74 في المقطع 4، تصبح "CLOCK" بعد فك التشفير. الحرف الرابع والسبعون هو K في كل من النص العادي والنص المشفر، مما يعني أنه من الممكن أن يقوم الحرف بالتشفير لنفسه. صرح سانبورن أيضًا أنه من أجل حل المقطع 4، "من الأفضل أن تتعمق في تلك الساعة المحددة"، لكنه أضاف: "هناك العديد من الساعات المثيرة للاهتمام حقًا في برلين." وفي عام 2025، أكد سانبورن أن النص العادي يشير إلى الساعة العالمية.</p></section>
+<section class="part"><p>في مقال نشرته صحيفة نيويورك تايمز في 29 يناير 2020، أعطى سانبورن دليلًا آخر: في المواضع من 26 إلى 34، النص المشفر "QQPRNGKSS" هو كلمة "شمال شرق".</p></section>
+<section class="part"><p>في أغسطس 2020، كشف سانبورن أن الأحرف الأربعة في المواضع من 22 إلى 25، النص المشفر "FLRV"، في النص العادي هي "EAST". وعلق سانبورن بأنه "أصدر هذا التصميم للعديد من الأشخاص في وقت مبكر من أبريل".</p></section>
+<section class="part"><h2>مزاد</h2></section>
+<section class="part"><p>في رسالة بتاريخ أغسطس 2025 إلى صحيفة واشنطن بوست، أعلن سانبورن عن خطته لبيع حل المقطع الأخير بالمزاد العلني، وكتب أنه يأمل أن يحافظ المشتري على سر المقطع الرابع، مقدمًا الدليل التالي: "إذا لم يفعلوا ذلك، فما المغزى من ذلك؟ السلطة تكمن في سر لا يخلو منه." وذكر أنه يخطط لبيع مجموع المقطع الرابع بالمزاد في 20 نوفمبر، عيد ميلاده الثمانين. تم بيعها بالمزاد العلني من قبل مزاد RR ومقره بوسطن وكان من المتوقع أن يجلب سعرًا يتراوح بين 300 ألف دولار و 500 ألف دولار. في نفس الرسالة، كتب سانبورن أن قرار بيع الحل "لم يكن قرارًا سهلاً" واعترف بأن "الكثيرين في مجتمع كريبتوس ​​سيجدونه مزعجًا"، لكن "لم يعد لدي الموارد المادية أو العقلية أو المالية" للحفاظ على الكود ومواصلة المشاريع الأخرى.</p></section>
+<section class="part"><p>في أكتوبر 2025، تم نشر المزاد رسميًا بواسطة RR Auction كجزء من البيع بعنوان "تاريخ فك التشفير: الكريبتوس والإنجما وحجر رشيد"، والذي يستمر من 16 أكتوبر إلى 20 نوفمبر 2025. وتضمن الكتالوج أرشيف سانبورن كريبتوس - الذي يشتمل على حل K4، ونموذج أولي، وجداول التشفير، والأشياء الزائلة ذات الصلة - إلى جانب مجموعة الطبعة الأولى الموقعة من قبر هوارد كارتر. توت عنخ آمون مدرج في نفس الكتالوج. تم بيع أرشيف كريبتوس ​​في النهاية بمبلغ 962.500 دولار في ختام المزاد.</p></section>
+<section class="part"><p>في يونيو 2026، كشفت شركة رأس المال الاستثماري Paradigm أنها كانت صاحبة العطاء المجهول الفائز بالأرشيف، والذي تضمن الحل غير المنشور لـ K4. أطلقت الشركة أيضًا موقع Kryptos على الويب وتحديًا على طراز "التقاط العلم" مكون من عشرة ألغاز يدعو الجمهور لتجربة K4، مع منح 1000 دولار لأول من يحل كل لغز.</p></section>
+<section class="part"><h2>الاكتشاف في أرشيف سميثسونيان</h2></section>
+<section class="part"><p>في سبتمبر 2025، اكتشف الصحفيان جاريت كوبيك وريتشارد بيرن عدة وثائق بين الأوراق التي تبرع بها جيم سانبورن إلى أرشيف سميثسونيان للفن الأمريكي، والتي تحتوي على قصاصات من النص، والتي عند تجميعها معًا، أنتجت ما يبدو أنه النص العادي الكامل لـ K4 (أي "الحل" لـ K4)؛ وقد قدموا هذا النص إلى سانبورن، الذي أكد دقته، موضحًا أنه أدرج تلك القصاصات عن طريق الخطأ في الأرشيف المتبرع به أثناء تجميع المستندات أثناء علاج السرطان قبل سنوات. بعد ذلك بوقت قصير، طلبت سانبورن من مؤسسة سميثسونيان إغلاق الملفات ذات الصلة لمدة الخمسين عامًا القادمة (حتى عام 2075)، وقد امتثلت لذلك.</p></section>
+<section class="part"><p>بعد التشاور مع دار المزادات، طلب سانبورن من كوبيك وبيرن التوقيع على اتفاقيات عدم الإفشاء، لكنهما رفضا ذلك. يزعم كوبيك وبيرن أيضًا أن محاميي دار المزادات اتصلوا بهم وهددوا الاثنين بانتهاك حقوق الطبع والنشر والتدخل في العقود، إذا قاموا بنشر النص العادي لـ K4 علنًا.</p></section>
+<section class="part"><p>وقال كوبيك إنه سمع معلومات متضاربة حول المدة التي كانت فيها الوثائق بالفعل في سميثسونيان قبل اكتشافها، والتي تتراوح من عام 2010 على أقرب تقدير إلى فبراير 2024، أو ما يقرب من 18 شهرًا قبل اكتشاف النص العادي K4. تاريخ التبرع، كما هو معروض حاليًا على موقع Finding Aid الخاص بموقع سميثسونيان، هو 2023.</p></section>
+<section class="part"><p>ذكر كوبيك وبيرن فحص العديد من الأمثلة الأخرى لأعمال سانبورن في أرشيفات سميثسونيان قبل العثور على النص العادي K4، كما هو الحال خلال مقابلة مع وايرد نيوز في عام 2005، سُئل سانبورن عما إذا كان من المهم النظر إلى أعماله الأخرى، قبل وبعد كريبتوس، لفهم كريبتوس. وكان رده "بالنسبة لطالب التشفير، من المفيد دائمًا جمع أكبر قدر ممكن من المعلومات عند التركيز على النظام وترميزه." يدعي كوبيك أنه في مارس 2019، أتيحت الفرصة لمجموعة من الأعضاء المختارين الذين حضروا "عشاء كريبتوس" السنوي لسؤال سانبورن مباشرة عن الطلبات المتعلقة بـ K4، مدعيًا أن سانبورن قال في ذلك الوقت إنه "لا يهتم" بالطريقة التي استخدمها شخص ما لحل المشكلة.</p></section>
+<section class="part"><p>وفي رسالة مفتوحة في أغسطس 2025، أكد سانبورن وجود K5، والذي سيتم الكشف عنه بعد حل K4.</p></section>
+<section class="part"><h2>المنحوتات ذات الصلة</h2></section>
+<section class="part"><p>بعد إنتاج كريبتوس، أول منحوتة مشفرة لسانبورن، واصل صنع العديد من المنحوتات الأخرى باستخدام الرموز، بما في ذلك "قطعة كريبتوس ​​بدون عنوان" وجهاز عرض سيريلي، والذي يحتوي على نص سيريلي روسي مشفر يتضمن مقتطفًا من وثيقة سرية من المخابرات السوفييتية. يكرر التشفير الموجود على أحد جوانب منحوتة سانبورن Antipodes لعام 1997 جزءًا من النص من Kryptos مع اختلافات طفيفة.</p></section>
+<section class="part"><h2>في الثقافة الشعبية</h2></section>
+<section class="part"><p>تحتوي سترة الغبار للنسخة الأمريكية من رواية دان براون لعام 2003 "شفرة دافنشي" على إشارتين إلى كريبتوس - واحدة على الغلاف الخلفي (الإحداثيات المطبوعة باللون الأحمر الفاتح على الأحمر الداكن، عموديًا بجوار الدعاية المغلوطة) هي إشارة إلى الإحداثيات المذكورة في النص العادي للمقطع 2، باستثناء رقم الدرجة الذي تم حذفه بمقدار واحد. وعندما سُئل براون وناشره عن ذلك، أجابا بنفس الرد: "إن التناقض مقصود". كانت الإحداثيات جزءًا من الدليل الأول لأسئلة الويب الثانية لشفرة دافنشي، وكانت الإجابة الأولى هي الكريبتوس. المرجع الآخر مخفي في العمل الفني البني "الممزق" - النص المقلوب "فقط WW يعرف" هو إشارة أخرى إلى الرسالة الثانية على Kryptos. ظهر كريبتوس ​​أيضًا في إحدى روايات دان براون الأخرى، الرمز المفقود (2009).</p></section>
+<section class="part"><p>تظهر نسخة صغيرة من Kryptos في حلقة الموسم الخامس من الاسم المستعار "S.O.S." وفيه، يقول مارشال فلينكمان إنه تمكن من فك الشفرة بمجرد النظر إليها خلال زيارة قام بها إلى مكتب وكالة المخابرات المركزية. الحل الذي يصفه يبدو وكأنه الحل للجزأين الأولين. تم ذكره أيضًا باسم "Kryptos Donuts" في الحلقة السادسة من الموسم الأول من The Recruit's، "I.N.A.S.I.A.L."</p></section>
+<section class="part"><h2>ملاحظات</h2></section>
+<section class="part"><p>"EMUFPHZLRFAXYUSDJKZLDKRNSHGNFIVJ YQTQUXQBQVYUVLLTREVJYQTMKYRDMFD"</p></section>
+<section class="part"><p>K2: "VFPJUDEEHZWETZYVGWHKKQETGFQJNCE GGWHKK?DQMCPFQZDQMMIAGPFXHQRLG TIMVMZJANQLVKQEDAGDVFRPJUNGEUNA QZGZLECGYUXUEENJTBJLBQCRTBJDFHRR YIZETKZEMVDUFKSJHKFWHKUWQLSZFTI HHDDDUVH?DWKBFUFPWNTDFIYCUQZERE EVLDKFEZMOQJLTTUGSYQPFEUNLAVIDX FLGGTEZ?FKZBSFDQVGOGIPUFXHHDRKF FHQNTGPUAECNUVPDJMQCLQUMUNEDFQ ELZZVRRGKFFVOEEXBDMVPNFQXEZLGRE DNQFMPNZGLFLPMRJQYALMGNUVPDXVKP DQUMEBEDMHDAFMJGZNUPLGEWJLLAETG"</p></section>
+<section class="part"><p>K3: "ENDYAHROHNLSRHEOCPTEOIBIDYSHNAIA CHTNREYULDSLLSLLNOHSNOSMRWXMNE TPRNGATIHNRARPESLNNELEBLPIIACAE WMTWNDITEENRAHCTENEUDRETNHAEOE TFOLSEDTIWENHAEIOYTEYQHEENCTAYCR EIFTBRSPAMHHEWENATAMATEGYEERLB TEEFOASFIOTUETUEAEOTOARMAEERTNRTI BSEDDNIAAHTTMSTEWPIEROAGRIEWFEB AECTDDHILCEIHSITEGOEAOSDDRYDLORIT RKLMLEHAGTDHARDPNEOHMGFEUHE ECDMRIPFEIMEHNLSSTTRTVDOHW؟"</p></section>
+<section class="part"><p>K4: "OBKR UOXOGULBSOLIFBBWFLRVQQPRNGKSSO TWTQSJQSSEKZZWATJKLUDIAWINFBNYP VTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR"</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="marfa-lights">Marfa lights</a></div></div></div>
+
+<div class="rate" data-k="kryptos" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=38.9523,-77.1457" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Kryptos" target="_blank" rel="noopener">Wikipedia &mdash; Kryptos</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Jim Sanborn, CC BY-SA 3.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Kryptos" target="_blank" rel="noopener">ويكيبيديا &mdash; Kryptos</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Jim Sanborn, CC BY-SA 3.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

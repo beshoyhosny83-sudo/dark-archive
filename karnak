@@ -1,0 +1,321 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Karnak" data-title-ar="Karnak"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Karnak &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/karnak"><meta property="og:url" content="https://strange-history.pages.dev/karnak"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Karnak"><meta property="og:description" content="Thebes&#x27; exact placement was unknown in medieval Europe, though both Herodotus and Strabo give the exact location of Thebes and how long up the Nile one must travel to reach it.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/6/60/Temple_de_Louxor_68.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Egypt" data-ar="مصر">Egypt</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Temple_de_Louxor_68.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Egypt" data-ar="مصر">Egypt</div><h1 data-en="Karnak" data-ar="Karnak">Karnak</h1>
+<p class="hook" data-en="The Karnak Temple Complex, commonly known as Karnak (/ˈkɑːr.næk/), comprises a vast mix of temples, pylons, chapels, and other buildings near Luxor, Egypt." data-ar="">The Karnak Temple Complex, commonly known as Karnak (/ˈkɑːr.næk/), comprises a vast mix of temples, pylons, chapels, and other buildings near Luxor, Egypt.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 3/5</span><span>10 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,336 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Karnak Temple Complex, commonly known as Karnak (/ˈkɑːr.næk/), comprises a vast mix of temples, pylons, chapels, and other buildings near Luxor, Egypt. Construction at the complex began during the reign of Senusret I (reigned 1971–1926 BCE) in the Middle Kingdom (c. 2000–1700 BC) and continued into the Ptolemaic Kingdom (305–30 BCE), although most of the extant buildings date from the New Kingdom. The area around Karnak was the ancient Egyptian Ipet-isut (&quot;The Most Selected of Places&quot;) and the main place of worship of the 18th Dynastic Theban Triad, with the god Amun as its head.</p></section>
+<section class="part"><p>It is part of the monumental city of Thebes, and in 1979 it was added to the UNESCO World Heritage List along with the rest of the city. Karnak gets its name from the nearby, and partly surrounded, modern village of El-Karnak, 2.5 kilometres (1.6 miles) north of Luxor.</p></section>
+<section class="part"><h2>Name</h2></section>
+<section class="part"><p>The original name of the temple was Ipet-isut, meaning &quot;The Most Select of Places&quot;. The complex&#x27;s modern name &quot;Karnak&quot; comes from the nearby village of el-Karnak, which means &quot;fortified village&quot;.</p></section>
+<section class="part"><h2>Overview</h2></section>
+<section class="part"><p>The complex is a vast open site and includes the Karnak Open Air Museum. It is believed to be the second-most-visited historical site in Egypt; only the Giza pyramid complex near Cairo receives more visits. It consists of four main parts, of which only the largest is currently open to the public. The term Karnak often is understood as being the Precinct of Amun-Re only, because this is the only part most visitors see. The three other parts, the Precinct of Mut, the Precinct of Montu, and the dismantled Temple of Amenhotep IV, are closed to the public. There also are a few smaller temples and sanctuaries connecting the Precinct of Mut, the Precinct of Amun-Re, and the Luxor Temple. The Precinct of Mut is very ancient, being dedicated to an Earth and creation deity, but not yet restored. The original temple was destroyed and partially restored by Hatshepsut, although another pharaoh built around it in order to change the focus or orientation of the sacred area. Many portions of it may have been carried away for use in other buildings.</p></section>
+<section class="part"><p>The key difference between Karnak and most of the other temples and sites in Egypt is the length of time over which it was developed and used. Construction of temples started in the Middle Kingdom and continued into Ptolemaic times. Approximately thirty pharaohs contributed to the buildings, enabling it to reach a size, complexity, and diversity not seen elsewhere. Few of the individual features of Karnak are unique, but the size and number of features are vast. The deities represented range from some of the earliest worshipped to those worshipped much later in the history of the Ancient Egyptian culture. Although destroyed, it also contained an early temple built by Amenhotep IV (Akhenaten), the pharaoh who later would celebrate a nearly monotheistic religion he established that prompted him to move his court and religious center away from Thebes. It also contains evidence of adaptations, where the buildings of the ancient Egyptians were used by later cultures for their own religious purposes, such as Coptic churches.</p></section>
+<section class="part"><h2>Hypostyle Hall</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Temple_de_Louxor_53.jpg/250px-Temple_de_Louxor_53.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Open papyrus umbel capitals and architrave on the central columns of the Hypostyle Hall - René Hourdry, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Temple_de_Louxor_53.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The Great Hypostyle Hall in the Precinct of Amun-Re has an area of 5,000 m2 (1.2 acres) with 134 massive columns arranged in 16 rows. One hundred and twenty-two of these columns are 10 metres (33 ft) tall, and the other 12 are 21 metres (69 ft) tall with a diameter of over 3 metres (9.8 ft). The architraves, on top of these columns, are estimated to weigh 70 tons.</p></section>
+<section class="part"><p>These architraves may have been lifted to these heights using levers. This would be a time-consuming process and also would require great balance to get to such heights. A common alternative theory regarding how they were moved is that large ramps were constructed of sand, mud, brick or stone and that the stones were then towed up the ramps. If stone had been used for the ramps, they would have been able to use much less material. The top of the ramps presumably would have employed either wooden tracks or cobblestones for towing the megaliths.</p></section>
+<section class="part"><p>There is an unfinished pillar in an out-of-the-way location that indicates how it would have been finished. Final carving was executed after the drums were put in place so that it was not damaged while being placed. Several experiments moving megaliths with ancient technology were made at other locations – some of which are amongst the largest monoliths in the world.</p></section>
+<section class="part"><p>The sun god&#x27;s shrine was built so that it has light focused upon it during the winter solstice.</p></section>
+<section class="part"><p>In 2009, UCLA launched a website dedicated to virtual reality digital reconstructions of the Karnak complex and other resources.</p></section>
+<section class="part"><h2>History</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/80/S03_06_01_018_image_2398.jpg/250px-S03_06_01_018_image_2398.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Gate at Karnak. Brooklyn Museum Archives, Goodyear Archival Collection (before 1923) - William Henry Goodyear, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:S03_06_01_018_image_2398.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The history of the Karnak complex is largely the history of Thebes and its changing role in the culture. Religious centers varied by region, and when a new capital of the unified culture was established, the religious centers in that area gained prominence. The city of Thebes does not appear to have been of great significance before the Eleventh Dynasty and previous temple building there would have been relatively small, with shrines being dedicated to the early deities of Thebes, the Earth goddess Mut and Montu. Early building was destroyed by invaders. The earliest known artifact found in the area of the temple is a small, eight-sided column from the Eleventh Dynasty, which mentions Amun-Re. Amun (sometimes called Amen) was long the local tutelary deity of Thebes. He was identified with the ram and the goose. The Egyptian meaning of Amun is &quot;hidden&quot; or the &quot;hidden god&quot;.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Egypt%2C_Luxor%2C_Karnak_temple_complex_-_panoramio_-_Alx_R_%284%29_%28lintel%29.jpg/330px-Egypt%2C_Luxor%2C_Karnak_temple_complex_-_panoramio_-_Alx_R_%284%29_%28lintel%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Cartouches of Seti I that were usurped and overwritten by those of Ramesses II - Alx R, CC BY 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Egypt%2C_Luxor%2C_Karnak_temple_complex_-_panoramio_-_Alx_R_%284%29_%28lintel%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Major construction work in the Precinct of Amun-Re took place during the Eighteenth Dynasty, when Thebes became the capital of the unified Ancient Egypt. Almost every pharaoh of that dynasty added something to the temple site. Thutmose I erected an enclosure wall connecting the Fourth and Fifth pylons, which comprise the earliest part of the temple still standing in situ. Hatshepsut had monuments constructed and also restored the original Precinct of Mut, that had been ravaged by the foreign rulers during the Hyksos occupation. She had twin obelisks, at the time the tallest in the world, erected at the entrance to the temple. One still stands, as the second-tallest ancient obelisk still standing on Earth; the other has toppled and is broken.</p></section>
+<section class="part"><p>Another of her projects at the site, Karnak&#x27;s Red Chapel or Chapelle Rouge, was intended as a barque shrine and originally may have stood between her two obelisks. She later ordered the construction of two more obelisks to celebrate her sixteenth year as pharaoh; one of the obelisks broke during construction, and thus, a third was constructed to replace it. The broken obelisk was left at its quarrying site in Aswan, where it still remains. Known as the unfinished obelisk, it provides evidence of how obelisks were quarried.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Hall_of_columns%2C_Karnac%2C_RP-F-F25403-AG.jpg/330px-Hall_of_columns%2C_Karnac%2C_RP-F-F25403-AG.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Great Hypostyle Hall (1857, Rijksmuseum, The Netherlands) - Rijksmuseum, CC0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Hall_of_columns%2C_Karnac%2C_RP-F-F25403-AG.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Construction of the Great Hypostyle Hall also may have begun during the Eighteenth Dynasty (although most new building was undertaken under Seti I and Ramesses II in the Nineteenth). Merneptah, also of the Nineteenth Dynasty, commemorated his victories over the Sea Peoples on the walls of the Cachette Court, the start of the processional route (also known as the Avenue of Sphinxes) to the Luxor Temple. The last major change to the Precinct of Amun-Re&#x27;s layout was the addition of the First Pylon and the massive enclosure walls that surround the precinct, both constructed by Nectanebo I of the Thirtieth Dynasty.</p></section>
+<section class="part"><p>Ancient Greek and Roman writers wrote about a range of monuments in Upper Egypt and Nubia, including Karnak, Luxor temple, the Colossi of Memnon, Esna, Edfu, Kom Ombo, Philae, and others.</p></section>
+<section class="part"><p>In 323 CE, Roman emperor Constantine the Great recognized the Christian religion, and in 356 Constantius II ordered the closing of pagan temples throughout the Roman empire, into which Egypt had been annexed in 30 BCE. Karnak was by this time mostly abandoned, and Christian churches were founded among the ruins, the most famous example of this is the reuse of the Festival Hall of Thutmose III&#x27;s central hall, where painted decorations of saints and Coptic inscriptions can still be seen.</p></section>
+<section class="part"><h2>European knowledge of Karnak</h2></section>
+<section class="part"><p>Thebes&#x27; exact placement was unknown in medieval Europe, though both Herodotus and Strabo give the exact location of Thebes and how long up the Nile one must travel to reach it. Maps of Egypt, based on the 2nd century Claudius Ptolemaeus&#x27; mammoth work Geographia, had been circulating in Europe since the late 14th century, all of them showing Thebes&#x27; (Diospolis) location. Despite this, several European authors of the 15th and 16th centuries who visited only Lower Egypt and published their travel accounts, such as Joos van Ghistele and André Thévet, put Thebes in or close to Memphis.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Monumenti_dell%27Egitto_e_della_Nubia-plate-0032.jpg/330px-Monumenti_dell%27Egitto_e_della_Nubia-plate-0032.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Hieroglyphs from the great obelisk of Karnak, transcribed by Ippolito Rosellini in 1828 - Ippolito Rosellini, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Monumenti_dell%27Egitto_e_della_Nubia-plate-0032.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The first European description of the Karnak temple complex was by an unknown Venetian in 1589 and is housed in the Biblioteca Nazionale Centrale di Firenze, although his account gives no name for the complex.</p></section>
+<section class="part"><p>Karnak (&quot;Carnac&quot;) as a village name, and name of the complex, is first attested in 1668, when two capuchin missionary brothers, Protais and Charles François d&#x27;Orléans, travelled though the area. Protais&#x27; writing about their travel was published by Melchisédech Thévenot (Relations de divers voyages curieux, 1670s–1696 editions) and Johann Michael Vansleb (The Present State of Egypt, 1678).</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Temple_Complex_at_Karnak.jpg/330px-Temple_Complex_at_Karnak.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Photograph of the temple complex taken in 1914, Cornell University Library - Cornell University Library, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Temple_Complex_at_Karnak.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The first drawing of Karnak is found in Paul Lucas&#x27; travel account of 1704, (Voyage du Sieur Paul Lucas au Levant). It is rather inaccurate, and can be quite confusing to modern eyes. Lucas travelled in Egypt during 1699–1703. The drawing shows a mixture of the Precinct of Amun-Re and the Precinct of Montu, based on a complex confined by the three huge Ptolemaic gateways of Ptolemy III Euergetes / Ptolemy IV Philopator, and the massive 113 m long, 43 m high and 15 m thick, First Pylon of the Precinct of Amun-Re.</p></section>
+<section class="part"><p>Karnak was visited and described in succession by Claude Sicard and his travel companion Pierre Laurent Pincia (1718 and 1720–21), Granger (1731), Frederick Louis Norden (1737–38), Richard Pococke (1738), James Bruce (1769), Charles-Nicolas-Sigisbert Sonnini de Manoncourt (1777), William George Browne (1792–93), and finally by a number of scientists of the Napoleon expedition, including Vivant Denon, during 1798–1799. Claude-Étienne Savary describes the complex in rather great detail in his work of 1785; especially in light of the fact that it is a fictional account of a pretend journey to Upper Egypt, composed out of information from other travellers. Savary did visit Lower Egypt in 1777–78, and published a work about that too.</p></section>
+<section class="part"><h2>Main parts</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Karnak_temple_complex_2012.JPG/330px-Karnak_temple_complex_2012.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Precinct of Amun-Re as seen from the Sacred Lake - Taranis-iuppiter, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Karnak_temple_complex_2012.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Precinct of Amun-Re</h2></section>
+<section class="part"><p>This is the largest of the precincts of the temple complex, and is dedicated to Amun-Re, the chief deity of the Theban Triad. There are several colossal statues, including the figure of Pinedjem I which is 10.5 metres (34 ft) tall. The sandstone for this temple, including all of the columns, was transported from Gebel Silsila 100 miles (161 km) south on the Nile river. It also has one of the largest obelisks, weighing 328 tons and standing 29 metres (95 ft) tall.</p></section>
+<section class="part"><h2>Precinct of Mut</h2></section>
+<section class="part"><p>Located to the south of the newer Amun-Re complex, this precinct was dedicated to the mother goddess, Mut, who became identified as the wife of Amun-Re in the Eighteenth Dynasty Theban Triad. It has several smaller temples associated with it and has its own sacred lake, constructed in a crescent shape. This temple has been ravaged, many portions having been used in other structures. Following excavation and restoration works by the Johns Hopkins University team, led by Betsy Bryan (see below) the Precinct of Mut has been opened to the public. Six hundred black granite statues were found in the courtyard to her temple. It may be the oldest portion of the site.</p></section>
+<section class="part"><p>In 2006, Bryan presented her findings of a festival that included apparent intentional overindulgence in alcohol. Participation in the festival included the priestesses and the population. Historical records of tens of thousands attending the festival exist. These findings were made in the temple of Mut because when Thebes rose to greater prominence, Mut absorbed the warrior goddesses, Sekhmet and Bast, as some of her aspects. First, Mut became Mut-Wadjet-Bast, then Mut-Sekhmet-Bast (Wadjet having merged into Bast), then Mut also assimilated Menhit, another lioness goddess, and her adopted son&#x27;s wife, becoming Mut-Sekhmet-Bast-Menhit, and finally becoming Mut-Nekhbet.</p></section>
+<section class="part"><p>Temple excavations at Luxor discovered a &quot;porch of drunkenness&quot; built onto the temple by the pharaoh Hatshepsut, during the height of her twenty-year reign. In a later myth developed around the annual drunken Sekhmet festival, Ra, by then the sun god of Upper Egypt, created her from a fiery eye gained from his mother, to destroy mortals who conspired against him (Lower Egypt). In the myth, Sekhmet&#x27;s blood-lust was not quelled at the end of the battle and led to her destroying almost all of humanity, so Ra had tricked her by turning the Nile as red as blood (the Nile turns red every year when filled with silt during inundation) so that Sekhmet would drink it. The trick, however, was that the red liquid was not blood, but beer mixed with pomegranate juice so that it resembled blood, making her so drunk that she gave up slaughter and became an aspect of the gentle Hathor. The complex interweaving of deities occurred over the thousands of years of the culture.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Karnak_temple_Montou_03.JPG/250px-Karnak_temple_Montou_03.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Ruins in the Precinct of Montu - Neithsabes, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Karnak_temple_Montou_03.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Precinct of Montu</h2></section>
+<section class="part"><p>This portion of the site is dedicated to the son of Mut and Amun-Re, Montu, a war-god. It is located to the north of the Amun-Re complex and is much smaller in size. It is not open to the public.</p></section>
+<section class="part"><h2>Temple of Amenhotep IV (deliberately dismantled)</h2></section>
+<section class="part"><p>The temple that Akhenaten (Amenhotep IV) constructed on the site was located east of the main complex, outside the walls of the Amun-Re precinct. It was destroyed immediately after the death of its builder, who had attempted to overcome the powerful priesthood who had gained control over Egypt before his reign. It was so thoroughly demolished that its full extent and layout is unknown. The priesthood of that temple regained their powerful position as soon as Akhenaten died, and were instrumental in destroying many records of his existence.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>يضم مجمع معابد الكرنك، المعروف باسم الكرنك (/ˈkɑːr.næk/)، مزيجًا كبيرًا من المعابد والأبراج والمصليات والمباني الأخرى بالقرب من الأقصر بمصر. بدأ البناء في المجمع في عهد سنوسرت الأول (حكم 1971-1926 قبل الميلاد) في المملكة الوسطى (حوالي 2000-1700 قبل الميلاد) واستمر حتى المملكة البطلمية (305-30 قبل الميلاد)، على الرغم من أن معظم المباني الموجودة تعود إلى عصر الدولة الحديثة. كانت المنطقة المحيطة بالكرنك هي إبت-إيسوت المصرية القديمة ("أكثر الأماكن المختارة") والمكان الرئيسي للعبادة في ثالوث طيبة في الأسرة الثامنة عشرة، وكان رأسها الإله آمون.</p></section>
+<section class="part"><p>وهي جزء من مدينة طيبة الأثرية، وفي عام 1979 تم إضافتها إلى قائمة التراث العالمي لمنظمة اليونسكو إلى جانب بقية المدينة. حصل الكرنك على اسمه من قرية الكرنك الحديثة القريبة والمحاطة جزئيًا، على بعد 2.5 كيلومتر (1.6 ميل) شمال الأقصر.</p></section>
+<section class="part"><h2>الاسم</h2></section>
+<section class="part"><p>الاسم الأصلي للمعبد كان Ipet-isut، ويعني "أكثر الأماكن اختيارًا". الاسم الحديث للمجمع "الكرنك" يأتي من قرية الكرنك القريبة، والتي تعني "القرية المحصنة".</p></section>
+<section class="part"><h2>نظرة عامة</h2></section>
+<section class="part"><p>المجمع عبارة عن موقع مفتوح واسع ويضم متحف الكرنك المفتوح. ويُعتقد أنه الموقع التاريخي الثاني الأكثر زيارة في مصر؛ فقط مجمع أهرامات الجيزة بالقرب من القاهرة يتلقى المزيد من الزيارات. ويتكون من أربعة أجزاء رئيسية، أكبرها فقط مفتوح حاليًا للجمهور. غالبًا ما يُفهم مصطلح الكرنك على أنه منطقة آمون رع فقط، لأن هذا هو الجزء الوحيد الذي يراه معظم الزوار. أما الأجزاء الثلاثة الأخرى، وهي منطقة موت، ومنطقة مونتو، ومعبد أمنحتب الرابع المفكك، فهي مغلقة أمام الجمهور. يوجد أيضًا عدد قليل من المعابد والمقدسات الأصغر التي تربط منطقة موت ومنطقة آمون رع ومعبد الأقصر. منطقة موت قديمة جدًا، وهي مخصصة لإله الأرض والخلق، ولكن لم يتم ترميمها بعد. تم تدمير المعبد الأصلي وترميمه جزئيًا على يد حتشبسوت، على الرغم من أن فرعونًا آخر بنى حوله من أجل تغيير تركيز أو اتجاه المنطقة المقدسة. ربما تم نقل أجزاء كثيرة منه لاستخدامها في مباني أخرى.</p></section>
+<section class="part"><p>الفرق الرئيسي بين الكرنك ومعظم المعابد والمواقع الأخرى في مصر هو طول الفترة الزمنية التي تم خلالها تطويره واستخدامه. بدأ بناء المعابد في عصر الدولة الوسطى واستمر حتى العصر البطلمي. وقد ساهم في بناء المباني ما يقرب من ثلاثين فرعونًا، مما مكنها من الوصول إلى الحجم والتعقيد والتنوع الذي لم يسبق له مثيل في أي مكان آخر. قليل من الميزات الفردية للكرنك فريدة من نوعها، ولكن حجم وعدد الميزات هائل. تتراوح الآلهة الممثلة من بعض الآلهة الأولى التي تم عبادتها إلى تلك التي تم عبادتها في وقت لاحق من تاريخ الثقافة المصرية القديمة. وعلى الرغم من تدميرها، إلا أنها كانت تحتوي أيضًا على معبد مبكر بناه أمنحتب الرابع (أخناتون)، الفرعون الذي احتفل لاحقًا بدين شبه توحيدي أسسه، مما دفعه إلى نقل بلاطه ومركزه الديني بعيدًا عن طيبة. كما أنها تحتوي على أدلة على التعديلات، حيث تم استخدام مباني قدماء المصريين من قبل الثقافات اللاحقة لأغراضهم الدينية الخاصة، مثل الكنائس القبطية.</p></section>
+<section class="part"><h2>قاعة الأعمدة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Temple_de_Louxor_53.jpg/250px-Temple_de_Louxor_53.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Open papyrus umbel capitals and architrave on the central columns of the Hypostyle Hall - René Hourdry, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Temple_de_Louxor_53.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تبلغ مساحة قاعة الأعمدة الكبرى في منطقة آمون رع 5000 متر مربع (1.2 فدان) وتحتوي على 134 عمودًا ضخمًا مرتبة في 16 صفًا. يبلغ ارتفاع مائة واثنان وعشرون عمودًا من هذه الأعمدة 10 أمتار (33 قدمًا)، بينما يبلغ ارتفاع الأعمدة الـ 12 الأخرى 21 مترًا (69 قدمًا) ويبلغ قطرها أكثر من 3 أمتار (9.8 قدمًا). ويقدر وزن العتبات الموجودة أعلى هذه الأعمدة بـ 70 طنًا.</p></section>
+<section class="part"><p>ربما تم رفع هذه العتبات إلى هذه الارتفاعات باستخدام الرافعات. ستكون هذه عملية تستغرق وقتًا طويلاً وتتطلب أيضًا توازنًا كبيرًا للوصول إلى هذه الارتفاعات. هناك نظرية بديلة شائعة فيما يتعلق بكيفية نقلها وهي أن المنحدرات الكبيرة مبنية من الرمل أو الطين أو الطوب أو الحجر ثم يتم سحب الحجارة إلى أعلى المنحدرات. لو تم استخدام الحجر في المنحدرات، لكان من الممكن استخدام مواد أقل بكثير. من المفترض أن الجزء العلوي من المنحدرات كان يستخدم إما مسارات خشبية أو أحجار مرصوفة بالحصى لقطر المغليث.</p></section>
+<section class="part"><p>يوجد عمود غير مكتمل في مكان بعيد عن الطريق يشير إلى كيفية الانتهاء منه. تم تنفيذ النحت النهائي بعد وضع الطبول في مكانها بحيث لا تتضرر أثناء وضعها. تم إجراء العديد من التجارب على نقل الصخور المغليثية باستخدام التكنولوجيا القديمة في مواقع أخرى، وبعضها من بين أكبر الصخور المتراصة في العالم.</p></section>
+<section class="part"><p>تم بناء ضريح إله الشمس بحيث يتركز الضوء عليه أثناء الانقلاب الشتوي.</p></section>
+<section class="part"><p>في عام 2009، أطلقت جامعة كاليفورنيا موقعًا إلكترونيًا مخصصًا لإعادة البناء الرقمي للواقع الافتراضي لمجمع الكرنك والموارد الأخرى.</p></section>
+<section class="part"><h2>التاريخ</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/80/S03_06_01_018_image_2398.jpg/250px-S03_06_01_018_image_2398.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Gate at Karnak. Brooklyn Museum Archives, Goodyear Archival Collection (before 1923) - William Henry Goodyear, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:S03_06_01_018_image_2398.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>إن تاريخ مجمع الكرنك هو إلى حد كبير تاريخ طيبة ودورها المتغير في الثقافة. اختلفت المراكز الدينية حسب المنطقة، وعندما تم إنشاء عاصمة جديدة للثقافة الموحدة، اكتسبت المراكز الدينية في تلك المنطقة مكانة بارزة. لا يبدو أن مدينة طيبة كانت ذات أهمية كبيرة قبل الأسرة الحادية عشرة، وكان بناء المعبد السابق هناك صغيرًا نسبيًا، حيث تم تخصيص مزارات لآلهة طيبة المبكرة، إلهة الأرض موت ومونتو. تم تدمير المبنى المبكر من قبل الغزاة. أقدم قطعة أثرية معروفة تم العثور عليها في منطقة المعبد هي عمود صغير ذو ثمانية جوانب من الأسرة الحادية عشرة، والذي يذكر آمون رع. كان آمون (يُسمى أحيانًا آمين) إله الوصاية المحلي لطيبة لفترة طويلة. تم التعرف عليه مع الكبش والإوزة. والمعنى المصري لآمون هو "المخفي" أو "الإله المخفي".</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Egypt%2C_Luxor%2C_Karnak_temple_complex_-_panoramio_-_Alx_R_%284%29_%28lintel%29.jpg/330px-Egypt%2C_Luxor%2C_Karnak_temple_complex_-_panoramio_-_Alx_R_%284%29_%28lintel%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Cartouches of Seti I that were usurped and overwritten by those of Ramesses II - Alx R, CC BY 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Egypt%2C_Luxor%2C_Karnak_temple_complex_-_panoramio_-_Alx_R_%284%29_%28lintel%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تمت أعمال البناء الكبرى في منطقة آمون رع خلال الأسرة الثامنة عشرة، عندما أصبحت طيبة عاصمة مصر القديمة الموحدة. أضاف كل فرعون من تلك السلالة تقريبًا شيئًا ما إلى موقع المعبد. أقام تحتمس الأول جدارًا سياجًا يربط بين البرجين الرابع والخامس، واللذان يشكلان الجزء الأقدم من المعبد الذي لا يزال قائمًا في مكانه. شيدت حتشبسوت آثارًا وأعادت أيضًا ترميم منطقة موت الأصلية، التي دمرها الحكام الأجانب أثناء احتلال الهكسوس. كان لديها مسلتان مزدوجتان، كانتا الأطول في العالم في ذلك الوقت، وقد أقيمتا عند مدخل المعبد. لا يزال أحدها قائمًا، حيث لا تزال ثاني أطول مسلة قديمة قائمة على الأرض؛ والآخر قد أطاح وانكسر.</p></section>
+<section class="part"><p>من مشاريعها الأخرى في الموقع، مصلى الكرنك الأحمر أو شابيل روج، كان المقصود منه أن يكون مزارًا باركيًا وربما كان في الأصل يقف بين مسلتيها. وأمرت فيما بعد ببناء مسلتين أخريين للاحتفال بعامها السادس عشر كفرعون؛ تحطمت إحدى المسلات أثناء البناء، وبالتالي تم بناء ثالثة لتحل محلها. وقد تركت المسلة المكسورة في موقع محجرها بأسوان، حيث لا تزال قائمة. تُعرف باسم المسلة غير المكتملة، وهي تقدم دليلاً على كيفية استخراج المسلات.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Hall_of_columns%2C_Karnac%2C_RP-F-F25403-AG.jpg/330px-Hall_of_columns%2C_Karnac%2C_RP-F-F25403-AG.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Great Hypostyle Hall (1857, Rijksmuseum, The Netherlands) - Rijksmuseum, CC0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Hall_of_columns%2C_Karnac%2C_RP-F-F25403-AG.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>من الممكن أيضًا أن يكون بناء قاعة الأعمدة الكبرى قد بدأ خلال الأسرة الثامنة عشرة (على الرغم من أن معظم المباني الجديدة تم إجراؤها في عهد سيتي الأول ورمسيس الثاني في الأسرة التاسعة عشرة). احتفل مرنبتاح، وهو أيضًا من الأسرة التاسعة عشرة، بانتصاراته على شعوب البحر على جدران فناء الخبيئة، وهو بداية طريق الموكب (المعروف أيضًا باسم شارع أبي الهول) إلى معبد الأقصر. كان آخر تغيير كبير في تخطيط منطقة آمون رع هو إضافة الصرح الأول والجدران الضخمة التي تحيط بالمنطقة، وكلاهما شيده نخت أنبو الأول من الأسرة الثلاثين.</p></section>
+<section class="part"><p>كتب الكتاب اليونانيون والرومانيون القدماء عن مجموعة من الآثار في صعيد مصر والنوبة، بما في ذلك الكرنك ومعبد الأقصر وتمثالي ممنون وإسنا وإدفو وكوم أمبو وفيلة وغيرها.</p></section>
+<section class="part"><p>وفي عام 323 م، اعترف الإمبراطور الروماني قسطنطين الكبير بالدين المسيحي، وفي عام 356 أمر قسطنطينوس الثاني بإغلاق المعابد الوثنية في جميع أنحاء الإمبراطورية الرومانية، التي تم ضم مصر إليها في عام 30 قبل الميلاد. كان الكرنك في ذلك الوقت مهجورًا في الغالب، وتم تأسيس كنائس مسيحية بين الأنقاض، وأشهر مثال على ذلك هو إعادة استخدام قاعة المهرجانات في القاعة المركزية لتحتمس الثالث، حيث لا يزال من الممكن رؤية الزخارف المرسومة للقديسين والنقوش القبطية.</p></section>
+<section class="part"><h2>المعرفة الأوروبية بالكرنك</h2></section>
+<section class="part"><p>لم يكن الموقع الدقيق لطيبة معروفًا في أوروبا في العصور الوسطى، على الرغم من أن كلًا من هيرودوت وسترابو يحددان الموقع الدقيق لطيبة والمدة التي يجب على المرء أن يسافر فيها عبر نهر النيل للوصول إليها. خرائط مصر، المستندة إلى العمل الضخم لكلوديوس بطليموس في القرن الثاني جغرافيا، تم تداولها في أوروبا منذ أواخر القرن الرابع عشر، وجميعها تُظهر موقع طيبة (ديوسبوليس). على الرغم من ذلك، فإن العديد من المؤلفين الأوروبيين في القرنين الخامس عشر والسادس عشر الذين زاروا مصر السفلى فقط ونشروا روايات سفرهم، مثل جوس فان جيستيل وأندريه تيفيت، وضعوا طيبة في ممفيس أو بالقرب منها.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Monumenti_dell%27Egitto_e_della_Nubia-plate-0032.jpg/330px-Monumenti_dell%27Egitto_e_della_Nubia-plate-0032.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Hieroglyphs from the great obelisk of Karnak, transcribed by Ippolito Rosellini in 1828 - Ippolito Rosellini, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Monumenti_dell%27Egitto_e_della_Nubia-plate-0032.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>أول وصف أوروبي لمجمع معابد الكرنك كان من قبل أحد سكان البندقية غير معروف في عام 1589، وهو موجود في المكتبة الوطنية المركزية في فلورنسا، على الرغم من أن روايته لا تذكر اسمًا للمجمع.</p></section>
+<section class="part"><p>الكرنك ("كرناك") كاسم قرية واسم للمجمع، تم التصديق عليه لأول مرة في عام 1668، عندما سافر شقيقان من الكبوشيين التبشيريين، بروتيه وتشارلز فرانسوا دورليان، عبر المنطقة. تم نشر كتابات بروتيه عن رحلاتهم بواسطة ملكيسيديش ثيفينوت (Relations de divers voyages curieux، طبعات 1670–1696) ويوهان مايكل فانسلب (حالة مصر الحالية، 1678).</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Temple_Complex_at_Karnak.jpg/330px-Temple_Complex_at_Karnak.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Photograph of the temple complex taken in 1914, Cornell University Library - Cornell University Library, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Temple_Complex_at_Karnak.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تم العثور على أول رسم للكرنك في حساب سفر بول لوكاس عام 1704، (Voyage du Sieur Paul Lucas au Levant). إنه غير دقيق إلى حد ما، ويمكن أن يكون مربكًا جدًا للعيون الحديثة. سافر لوكاس إلى مصر خلال الفترة من 1699 إلى 1703. يُظهر الرسم مزيجًا من حرم آمون رع ومنطقة مونتو، بناءً على مجمع محصور بالبوابات البطلمية الثلاث الضخمة لبطليموس الثالث يورجيتيس / بطليموس الرابع فيلوباتور، والصرح الأول الضخم لحرم آمون رع، الذي يبلغ طوله 113 مترًا وارتفاعه 43 مترًا وسمكه 15 مترًا.</p></section>
+<section class="part"><p>تمت زيارة الكرنك ووصفه على التوالي من قبل كلود سيكار ورفيقه في السفر بيير لوران بينسيا (1718 و1720–1721)، جرانجر (1731)، فريدريك لويس نوردن (1737–38)، ريتشارد بوكوك (1738)، جيمس بروس (1769)، تشارلز نيكولا سيجيسبرت سونيني دي مانونكور (1777)، ويليام جورج براون. (1792-1793)، وأخيرًا على يد عدد من علماء بعثة نابليون، بما في ذلك فيفانت دينون، خلال الفترة 1798-1799. يصف كلود إتيان سافاري المجمع بتفصيل كبير في عمله عام 1785؛ خاصة في ضوء حقيقة أنها رواية خيالية عن رحلة وهمية إلى صعيد مصر، مؤلفة من معلومات من رحالة آخرين. قام سافاري بالفعل بزيارة مصر السفلى في الفترة من 1777 إلى 1778، ونشر عملاً عن ذلك أيضًا.</p></section>
+<section class="part"><h2>الأجزاء الرئيسية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Karnak_temple_complex_2012.JPG/330px-Karnak_temple_complex_2012.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Precinct of Amun-Re as seen from the Sacred Lake - Taranis-iuppiter, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Karnak_temple_complex_2012.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>منطقة آمون رع</h2></section>
+<section class="part"><p>هذا هو أكبر حرم مجمع المعبد، وهو مخصص لآمون رع، الإله الرئيسي للثالوث الطيبي. هناك العديد من التماثيل الضخمة، بما في ذلك تمثال بينجم الأول الذي يبلغ ارتفاعه 10.5 مترًا (34 قدمًا). تم نقل الحجر الرملي لهذا المعبد، بما في ذلك جميع الأعمدة، من جبل السلسلة على بعد 100 ميل (161 كم) جنوبًا على نهر النيل. كما أن لديها واحدة من أكبر المسلات، حيث يبلغ وزنها 328 طنًا ويبلغ ارتفاعها 29 مترًا (95 قدمًا).</p></section>
+<section class="part"><h2>منطقة موت</h2></section>
+<section class="part"><p>تقع هذه المنطقة إلى الجنوب من مجمع آمون رع الأحدث، وكانت مخصصة للإلهة الأم موت، التي تم تحديدها على أنها زوجة آمون رع في ثالوث طيبة من الأسرة الثامنة عشرة. يوجد بها العديد من المعابد الأصغر المرتبطة بها، كما تحتوي على بحيرة مقدسة خاصة بها، تم بناؤها على شكل هلال. لقد تم تدمير هذا المعبد، وتم استخدام العديد من الأجزاء في هياكل أخرى. بعد أعمال التنقيب والترميم التي قام بها فريق جامعة جونز هوبكنز، بقيادة بيتسي بريان (انظر أدناه)، تم فتح منطقة موت للجمهور. تم العثور على ستمائة تمثال من الجرانيت الأسود في باحة معبدها. قد يكون الجزء الأقدم من الموقع.</p></section>
+<section class="part"><p>في عام 2006، قدمت برايان النتائج التي توصلت إليها حول مهرجان تضمن الإفراط في تناول الكحول بشكل متعمد. وشملت المشاركة في المهرجان الكاهنات والسكان. توجد سجلات تاريخية لعشرات الآلاف الذين حضروا المهرجان. تم العثور على هذه الاكتشافات في معبد موت لأنه عندما صعدت طيبة إلى مكانة بارزة، استوعبت موت الآلهة المحاربة، سخمت وباست، كبعض من جوانبها. أولاً، أصبحت موت موت-وادجيت-باست، ثم موت-سخمت-باست (بعد أن اندمجت واجيت في باست)، ثم استوعبت موت أيضًا منهيت، وهي إلهة لبؤة أخرى، وزوجة ابنها بالتبني، لتصبح موت-سخمت-باست-منهيت، وأخيراً أصبحت موت-نخبت.</p></section>
+<section class="part"><p>اكتشفت أعمال التنقيب في معبد الأقصر "رواق السكر" الذي بناه الفرعون حتشبسوت على المعبد، في ذروة حكمها الذي دام عشرين عاما. في أسطورة لاحقة تطورت حول مهرجان سخمت السنوي للسكر، خلقها رع، إله الشمس في صعيد مصر، من عين نارية اكتسبها من والدته، لتدمير البشر الذين تآمروا ضده (مصر السفلى). في الأسطورة، لم يتم قمع شهوة سخمت للدماء في نهاية المعركة وأدى ذلك إلى تدميرها للبشرية كلها تقريبًا، لذلك خدعها رع بتحويل النيل إلى اللون الأحمر مثل الدم (يتحول النيل إلى اللون الأحمر كل عام عندما يمتلئ بالطمي أثناء الفيضان) حتى تشربه سخمت. لكن الحيلة كانت أن السائل الأحمر لم يكن دمًا، بل بيرة ممزوجة بعصير الرمان بحيث يشبه الدم، مما جعلها في حالة سكر لدرجة أنها تخلت عن الذبح وأصبحت جانبًا من جوانب حتحور اللطيفة. حدث التشابك المعقد للآلهة على مدى آلاف السنين من الثقافة.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Karnak_temple_Montou_03.JPG/250px-Karnak_temple_Montou_03.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Ruins in the Precinct of Montu - Neithsabes, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Karnak_temple_Montou_03.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>منطقة مونتو</h2></section>
+<section class="part"><p>هذا الجزء من الموقع مخصص لابن موت وآمون رع، مونتو، إله الحرب. وتقع شمال مجمع آمون رع وهي أصغر بكثير في الحجم. انها ليست مفتوحة للجمهور.</p></section>
+<section class="part"><h2>معبد أمنحتب الرابع (تم تفكيكه عمدا)</h2></section>
+<section class="part"><p>وكان المعبد الذي بناه أخناتون (أمنحتب الرابع) في الموقع يقع شرق المجمع الرئيسي، خارج أسوار منطقة آمون رع. وقد تم تدميره مباشرة بعد وفاة بانيه، الذي حاول التغلب على الكهنة الأقوياء الذين سيطروا على مصر قبل حكمه. لقد تم هدمه بالكامل لدرجة أن حجمه وتصميمه الكامل غير معروفين. استعاد كهنوت هذا المعبد مكانتهم القوية بمجرد وفاة أخناتون، وكان لهم دور فعال في تدمير العديد من سجلات وجوده.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="abu-simbel">Abu Simbel</a></div></div></div>
+
+<div class="rate" data-k="karnak" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=25.7183,32.6583" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Karnak" target="_blank" rel="noopener">Wikipedia &mdash; Karnak</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: René Hourdry, CC BY-SA 4.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Karnak" target="_blank" rel="noopener">ويكيبيديا &mdash; Karnak</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: René Hourdry, CC BY-SA 4.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

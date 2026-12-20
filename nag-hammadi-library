@@ -1,0 +1,285 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Nag Hammadi library" data-title-ar="مخطوطات نجع حمادي"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nag Hammadi library &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/nag-hammadi-library"><meta property="og:url" content="https://strange-history.pages.dev/nag-hammadi-library"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Nag Hammadi library"><meta property="og:description" content="The Nag Hammadi library (also known as the Chenoboskion Manuscripts and the Gnostic Gospels) is a collection of early Christian and Gnostic texts disc">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/4/42/El_Evangelio_de_Tom%C3%A1s-Gospel_of_Thomas-_Codex_II_Manuscritos_de_Nag_Hammadi-The_Nag_Hammadi_manuscripts.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Egypt" data-ar="مصر">Egypt</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/4/42/El_Evangelio_de_Tom%C3%A1s-Gospel_of_Thomas-_Codex_II_Manuscritos_de_Nag_Hammadi-The_Nag_Hammadi_manuscripts.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Egypt" data-ar="مصر">Egypt</div><h1 data-en="Nag Hammadi library" data-ar="مخطوطات نجع حمادي">Nag Hammadi library</h1>
+<p class="hook" data-en="The Nag Hammadi library (also known as the Chenoboskion Manuscripts and the Gnostic Gospels) is a collection of early Christian and Gnostic texts discovered near the Upper Egyptian town of Nag Hammadi in 1945." data-ar="مكتبة ناج حمادي (المعروفة أيضا باسم مخطوطات تشينوبوسكيون والانجيلات الغنودية) هي مجموعة من النصوص المسيحية والكتابية المبكرة التي اكتشفت بالقرب من مدينة ناج حمادي في مصر العليا في عام 1945.">The Nag Hammadi library (also known as the Chenoboskion Manuscripts and the Gnostic Gospels) is a collection of early Christian and Gnostic texts discovered near the Upper Egyptian town of Nag Hammadi in 1945.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>8 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,776 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Nag Hammadi library (also known as the Chenoboskion Manuscripts and the Gnostic Gospels) is a collection of early Christian and Gnostic texts discovered near the Upper Egyptian town of Nag Hammadi in 1945.</p></section>
+<section class="part"><p>Twelve leather-bound papyrus codices (and a tractate from a thirteenth) buried in a sealed jar were found by an Egyptian farmer named Muhammed al-Samman and others in late 1945. The writings in these codices comprise 52 mostly Gnostic treatises, along with three works belonging to the Corpus Hermeticum, and a partial translation/alteration of Plato&#x27;s Republic. In his introduction to The Nag Hammadi Library in English, James Robinson suggests that these codices may have belonged to a nearby Pachomian monastery and were buried after Saint Athanasius condemned the use of non-canonical books in his Festal Letter of 367 A.D. The Pachomian hypothesis has been further expanded by Lundhaug &amp; Jenott (2015, 2018) and further strengthened by Linjamaa (2024). In his 2024 book, Linjamaa argues that the Nag Hammadi library was used by a small intellectual monastic elite at a Pachomian monastery, and that they were used as a smaller part of a much wider Christian library.</p></section>
+<section class="part"><p>The contents of the codices were written in the Coptic language. The best-known of these works is probably the Gospel of Thomas, of which the Nag Hammadi codices contain the only complete text. After the discovery, scholars recognized that fragments of these sayings attributed to Jesus appeared in manuscripts discovered at Oxyrhynchus in 1898 (P. Oxy. 1), and matching quotations were recognized in other early Christian sources. Most interpreters date the writing of the Gospel of Thomas to the second century, but based on much earlier sources. The buried manuscripts date from the 3rd and 4th centuries.</p></section>
+<section class="part"><p>The Nag Hammadi codices are now housed in the Coptic Museum in Cairo, Egypt.</p></section>
+<section class="part"><h2>Discovery</h2></section>
+<section class="part"><p>Scholars first became aware of the Nag Hammadi library in 1946. Making careful inquiries from 1947 to 1950, Jean Doresse discovered that a local farmer, who was a teenager at the time, dug up the texts from a graveyard in the desert, located near tombs from the Sixth Dynasty of Egypt. In the 1970s, James Robinson sought out the local farmer in question, identifying him as Muhammad ‘Ali al-Samman. Al-Samman told Robinson a complex story involving a mission occasioned by a blood feud, digging to obtain fresh soil for agricultural use and thus finding the manuscripts in a buried jar, hesitating to break the jar due to superstitions about a jinn, and—at the mission&#x27;s culmination—engaging in cannibalism with the target&#x27;s heart. His mother claimed that she burned some of the manuscripts as tinder for the family oven; Robinson identified these with Codex XII. Robinson gave multiple accounts of this interview, with the number of people present at the discovery ranging from two to eight. Jean Doresse&#x27;s account contains none of these elements.</p></section>
+<section class="part"><p>Later scholarship has drawn attention to al-Samman&#x27;s mention of a corpse and a &quot;bed of charcoal&quot; at the site of the putative &quot;fresh soil&quot; excavation—aspects of the story that were vehemently denied by al-Samman&#x27;s brother. It has been suggested that the library was initially a simple grave robbing, and the more fanciful aspects of the story were concocted as a cover story. Burials of books were common in Egypt, in the early centuries AD; but if the library was a funerary deposit, it conflicts with Robinson&#x27;s belief that the manuscripts were purposely hidden out of fear of persecution. Instead, Lewis &amp; Blount (2014) have proposed that the Nag Hammadi codices had been privately commissioned by a wealthy non-monastic individual, and that the books had been buried with him as funerary prestige items. The &quot;blood feud&quot; story, however, has been generally accepted.</p></section>
+<section class="part"><p>Slowly, most of the tracts came into the hands of Phokion J. Tanos, a Cypriot antiques dealer in Cairo, and they were thereafter retained by the Department of Antiquities, for fear that they would be sold out of the country. After the revolution in 1952, the texts were handed to the Coptic Museum in Cairo, and declared national property. Pahor Labib, the director of the Coptic Museum at that time, was keen to keep the manuscripts in their country of origin.</p></section>
+<section class="part"><p>Meanwhile, a single codex had been sold in Cairo to a Belgian antiques dealer. After an attempt was made to sell the codex in both New York City and Paris, it was acquired by the Carl Gustav Jung Institute in Zurich in 1951, through the mediation of Gilles Quispel. It was intended as a birthday present for Jung; for this reason, this codex is typically known as the Jung Codex, being Codex I in the collection. Jung&#x27;s death in 1961 resulted in a quarrel over the ownership of the Jung Codex; the pages were not given to the Coptic Museum in Cairo until 1975, after a first edition of the text had been published. The papyri were finally brought together in Cairo: of the 1945 find, eleven complete books and fragments of two others, &#x27;amounting to well over 1000 written pages&#x27;, are preserved there.</p></section>
+<section class="part"><h2>Translation</h2></section>
+<section class="part"><p>The first edition of a text found at Nag Hammadi was from the Jung Codex, a partial translation of which appeared in Cairo in 1956, and a single extensive facsimile edition was planned. Due to the difficult political circumstances in Egypt, individual tracts followed from the Cairo and Zurich collections only slowly.</p></section>
+<section class="part"><p>This state of affairs did not change until 1966, with the holding of the Messina Congress in Italy. At this conference, intended to allow scholars to arrive at a group consensus concerning the definition of Gnosticism, James M. Robinson assembled a group of editors and translators whose express task was to publish a bilingual edition of the Nag Hammadi codices in English, in collaboration with the Institute for Antiquity and Christianity at the Claremont Graduate University in Claremont, California, where Robinson was a faculty member.</p></section>
+<section class="part"><p>Robinson was elected secretary of the International Committee for the Nag Hammadi Codices, which had been formed in 1970 by UNESCO and the Egyptian Ministry of Culture; it was in this capacity that he oversaw the project. A facsimile edition in twelve volumes was published between 1972 and 1977, with subsequent additions in 1979 and 1984 from the publisher Brill Publishers in Leiden, entitled, The Facsimile Edition of the Nag Hammadi Codices. This made all the texts available for all interested parties to study in some form.</p></section>
+<section class="part"><p>At the same time, in the German Democratic Republic, a group of scholars—including Alexander Böhlig [de], Martin Krause and New Testament scholars Gesine Schenke, Hans-Martin Schenke and Hans-Gebhard Bethge—were preparing the first German language translation of the find. The last three scholars prepared a complete scholarly translation under the auspices of the Berlin Humboldt University, which was published in 2001.</p></section>
+<section class="part"><p>The James M. Robinson translation was first published in 1977, with the name The Nag Hammadi Library in English, in collaboration between E.J. Brill and Harper &amp; Row. The single-volume publication, according to Robinson, &#x27;marked the end of one stage of Nag Hammadi scholarship and the beginning of another&#x27; (from the Preface to the third revised edition). Paperback editions followed in 1981 and 1984, from E.J. Brill and Harper, respectively. A completely revised third edition was published in 1988. This marks the final stage in the gradual dispersal of gnostic texts into the wider public arena—the full complement of codices was finally available in unadulterated form to people around the world, in a variety of languages. A cross-reference apparatus for Robinson&#x27;s translation and the Biblical canon also exists.</p></section>
+<section class="part"><p>Another English edition was published in 1987, by Yale scholar Bentley Layton, called The Gnostic Scriptures: A New Translation with Annotations (Garden City: Doubleday &amp; Co., 1987). The volume included new translations from the Nag Hammadi Library, together with extracts from the heresiological writers, and other gnostic material. It remains, along with The Nag Hammadi Library in English, one of the more accessible volumes of translations of the Nag Hammadi find. It includes extensive historical introductions to individual gnostic groups, notes on translation, annotations to the text, and the organization of tracts into clearly defined movements.</p></section>
+<section class="part"><p>Not all scholars agree that the entire library should be considered Gnostic. Paterson Brown has argued that the three Nag Hammadi Gospels of Thomas, Philip and Truth cannot be so labeled, since each, in his opinion, may explicitly affirm the basic reality and sanctity of incarnate life, which Gnosticism by definition considers illusory.</p></section>
+<section class="part"><h2>List of codices and tractates</h2></section>
+<section class="part"><p>The following table contains a list of codices and tractates in the Nag Hammadi library as given by Aleksandr Leonovich Khosroev [ru]. Abbreviations are from The Coptic Gnostic Library.</p></section>
+<section class="part"><p>The so-called &quot;Codex XIII&quot; is not a codex, but rather the text of Trimorphic Protennoia, written on &quot;eight leaves removed from a thirteenth book in late antiquity and tucked inside the front cover of the sixth.&quot; (Robinson, NHLE, p. 10) Only a few lines from the beginning of Origin of the World are discernible on the bottom of the eighth leaf.</p></section>
+<section class="part"><h2>Dating</h2></section>
+<section class="part"><p>Although the manuscripts discovered at Nag Hammadi are generally dated to the 4th century, there is some debate regarding the original composition of the texts.</p></section>
+<section class="part"><p>The Gospel of Thomas is held by most to be the earliest of the &quot;gnostic&quot; gospels composed. Scholars generally date the text to the early to mid-2nd century. The Gospel of Thomas, it is often claimed, has some gnostic elements but lacks the full gnostic cosmology. However, even the description of these elements as &quot;gnostic&quot; is based mainly upon the presupposition that the text as a whole is a &quot;gnostic&quot; gospel, and this idea itself is based upon little other than the fact that it was found along with gnostic texts at Nag Hammadi.</p></section>
+<section class="part"><p>Further, some scholars, including Nicholas Perrin, argue that Thomas is dependent on the Diatessaron, which was composed shortly after 172 by Tatian in Syria. Others contend for an earlier date, with a minority claiming a date of perhaps 50 AD, citing a relationship to the hypothetical Q document among other reasons.</p></section>
+<section class="part"><p>The Gospel of Truth and the teachings of the Pistis Sophia can be approximately dated to the early 2nd century as they were part of the original Valentinian school, though the gospel itself is 3rd century.</p></section>
+<section class="part"><p>Documents with a Sethian influence (like the Gospel of Judas, or outright Sethian like Coptic Gospel of the Egyptians) can be dated substantially later than 40 and substantially earlier than 250; most scholars giving them a 2nd-century date. More conservative scholars using the traditional dating method would argue in these cases for the early 3rd century.</p></section>
+<section class="part"><p>Some gnostic gospels (for example Trimorphic Protennoia) make use of fully developed Neoplatonism and thus need to be dated after Plotinus in the 3rd century.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>مكتبة ناج حمادي (المعروفة أيضا باسم مخطوطات تشينوبوسكيون والانجيلات الغنودية) هي مجموعة من النصوص المسيحية والكتابية المبكرة التي اكتشفت بالقرب من مدينة ناج حمادي في مصر العليا في عام 1945.</p></section>
+<section class="part"><p>وقد عثر مزارع مصري اسمه محمد السمان وآخرون في أواخر عام 1945 على 12 من رواسب الفرشورى الجلدية (وقطعة من طراز 13) مدفونة في مرطب مختوم. وتشمل الكتابات الواردة في هذه الدلالات 52 في الغالب من المعالجات المغذية بالغنوستان، إلى جانب ثلاثة أعمال تعود إلى الشركة التجارية Corpus Hermeticum، وترجمة/تعديل جزئيين لجمهورية أفلاطون. في مقدمة مكتبة ناج حمادي باللغة الإنجليزية، يقترح جيمس روبنسون أن هذه المخطوطات ربما تكون تنتمي إلى دير باشومي قريب ودفنت بعد أن أدان القديس أثاناسيوس استخدام الكتب غير الكنونية في كتابه المميت رقم 367 بعد الميلاد. وقد وسع لوندوج وجينوت من نطاق فرضية باتشومي (2015 و2018) وعززها ليناما (2024). في كتابه لعام 2024، يقول ليناما أن مكتبة ناج حمادي كانت تستخدم من قبل نخبة فكرية صغيرة في دير باشوميا، وأنها استخدمت كجزء أصغر من مكتبة مسيحية أوسع بكثير.</p></section>
+<section class="part"><p>وقد كُتبت محتويات المجلدات باللغة القبطية. ولعل أشهر هذه الأعمال هو أنجيل توماس، الذي تحتوي مخطوطات ناج حمادي على النص الكامل الوحيد. وبعد الاكتشاف، اعترف العلماء ان اجزاء من هذه الاقوال المنسوبة الى يسوع ظهرت في المخطوطات التي اكتُشفت في اوكسيرهينتشيوس سنة ١٨٩٨ ( ب. - أوكسجين. ( اُنْظُرِ ٱلصُّورَةَ فِي مُسَاعَدَةِ ٱلْمَسِيحِيِّينَ ٱلْمُبَكِّرَةِ. ومعظم المترجمين الشفويين يمضون في كتابة انجيل توماس حتى القرن الثاني، ولكن استنادا الى مصادر سابقة جدا. المخطوطات المدفونة تعود إلى القرنين الثالث والرابع.</p></section>
+<section class="part"><p>وقد أُقيمت الآن في المتحف البصري في القاهرة، مصر، مخطوطات ناغ حمادي.</p></section>
+<section class="part"><h2>مستخرج</h2></section>
+<section class="part"><p>علم العلماء أولاً بمكتبة ناج حمادي في عام 1946. وبعد ان اجرى جان دوريس تحريات دقيقة من سنة ١٩٤٧ الى ١٩٥٠، اكتشف ان مزارعا محليا كان آنذاك مراهقا، استخرج النصوص من مقبرة في الصحراء تقع قرب مقابر من السلالة السادسة لمصر. في السبعينات، سعى جيمس روبنسون إلى المزارع المحلي المعني، وعرفه بأنه محمد علي السمان. أخبر السمن روبنسون قصة معقدة تتضمن بعثة حدثت بسبب عداء دموي، حفر للحصول على تربة جديدة للاستخدام الزراعي، وبالتالي العثور على المخطوطات في جرة مدفونة، تردد في كسر الجرة بسبب الخرافات حول الجن، و-في تتويج البعثة- وادعت والدته أنها أحرقت بعض المخطوطات كأعمدة لفرن الأسرة؛ وقد تعرف روبنسون على هذه المخطوطات بالدستور الثاني عشر. وقدّم روبنسون روايات متعددة عن هذه المقابلة، حيث تراوح عدد الأشخاص الذين حضروا الاكتشاف بين اثنين وثمانية أشخاص. حساب (جان دورسي) لا يحتوي على أي من هذه العناصر</p></section>
+<section class="part"><p>بعد المنحة الدراسية لفتت الانتباه إلى ذكر السمان لجثة و &quot;غرف فحم&quot; في موقع التنقيب عن &quot;تربة طازجة&quot; - وقد أشير إلى أن المكتبة كانت في البداية سرقة بسيطة لحجرة كبيرة، وأن الجوانب الأكثر خيالاً من القصة قد تم اختلاقها كقصة تغطية. كانت دفن الكتب شائعة في مصر، في القرون الأولى بعد الميلاد؛ ولكن إذا كانت المكتبة هي إيداع في المآوى، فإنه يتعارض مع اعتقاد روبنسون أن المخطوطات كانت مخبأة عمداً خوفاً من الاضطهاد. وبدلاً من ذلك، اقترح لويس وبلومنت (2014) أن تكون إضافات ناج حمادي قد أُسندت إلى فرد غني غير مفتون بتكليف خاص، وأن الكتب دُفنت معه كأصناف هيبة في دور الحضانة. قصة &quot;العداوة الدامية&quot; مع ذلك، تم قبولها بشكل عام.</p></section>
+<section class="part"><p>ببطئ، وصلت معظم المسطرة الى يد فوكيونيون ج. وتانوس، وهو تاجر تحف قبرصية في القاهرة، واستولت عليها بعد ذلك إدارة الآثار، خشية أن تباع خارج البلد. بعد الثورة عام 1952، تم تسليم النصوص إلى متحف القبطي في القاهرة، وأعلن عن الملكية الوطنية. وكان باهور لابيب، مدير المتحف البصري آنذاك، حريصا على إبقاء المخطوطات في بلدهم الأصلي.</p></section>
+<section class="part"><p>في هذه الأثناء، تم بيع مخطوطة واحدة في القاهرة لتاجر تحف بلجيكية. بعد محاولة بيع الشفرة في كل من مدينة نيويورك وباريس، حصل عليها معهد كارل غوستاف جونغ في زيورخ في عام 1951، من خلال وساطة جيل كيسبل. كان المقصود منها أن تكون هدية عيد ميلاد لـ جونغ؛ لهذا السبب، هذا المدون هو عادة ما يعرف باسم مدونة جونغ، وهو المدون الأول في المجموعة. أدى وفاة جونغ في عام 1961 إلى خلاف حول ملكية مدونة جونغ؛ لم يتم إعطاء الصفحات إلى المتحف القبطي في القاهرة حتى عام 1975، بعد نشر الطبعة الأولى من النص. أخيراً تم جمع البيبري في القاهرة: من أصل العثور على أحد عشر كتاب كامل وأجزاء من كتابين آخرين، &quot;يصل إلى أكثر من 1000 صفحة مكتوبة&quot; تم حفظها هناك.</p></section>
+<section class="part"><h2>ما ما ما ما ما ما</h2></section>
+<section class="part"><p>وكانت الطبعة الأولى من نص عُثر عليه في ناج حمادي من مدونة جونغ، التي صدرت ترجمتها الجزئية في القاهرة في عام 1956، ومن المقرر إصدار نسخة واحدة من نسخة واسعة النطاق من الفاكس. وبسبب الظروف السياسية الصعبة في مصر، لم تتلو من مجموعات القاهرة وزيوريخ إلا ببطء.</p></section>
+<section class="part"><p>ولم تتغير هذه الحالة حتى عام 1966، مع عقد مؤتمر ميسينا في إيطاليا. في هذا المؤتمر، قصد منه السماح للعلماء ان يتوصلوا الى توافق في الآراء بين مجموعة حول تعريف الڠنوفستية، جيمس م. وقد شكل روبنسون مجموعة من المحررين والمترجمين الذين كانت مهمتهم المفرحة هي نشر طبعة ثنائية اللغة من مطبوعات ناج حمادي باللغة الإنكليزية، بالتعاون مع معهد العتيقة والمسيحية في جامعة كليرمونت للخريجين في كليرمونت، كاليفورنيا، حيث كان روبنسون عضوا في هيئة التدريس.</p></section>
+<section class="part"><p>وانتخب روبنسون أمينا للجنة الدولية للدستوريات الناق حمادي، التي شكلتها اليونسكو ووزارة الثقافة المصرية في عام 1970؛ وبهذه الصفة أشرف على المشروع. ونشرت طبعة من الفاكس في اثني عشر مجلدا بين عامي 1972 و 1977، مع إضافات لاحقة في عامي 1979 و 1984 من الناشر Brell Publishers في ليدن، بعنوان &quot; الطبعة الفاكسية من ملحقات ناج حمادي &quot;. وقد أتاح ذلك لجميع الأطراف المهتمة دراسة جميع النصوص بشكل ما.</p></section>
+<section class="part"><p>وفي الوقت نفسه، في الجمهورية الديمقراطية الألمانية، تقوم مجموعة من العلماء - من بينهم ألكسندر بوهلج (de) ومارتن كراوز وباحثون نيو استين جيسين شنيكي وهانز مارتن شينكي وهانز - غيبارد بيث - بإعداد أول ترجمة للغة الألمانية للاكتشاف. وأعد الباحثون الثلاثة الأخيرون ترجمة علمية كاملة تحت رعاية جامعة برلين همبولت، التي نشرت في عام 2001.</p></section>
+<section class="part"><p>(الـ (جيمس إم إم وقد نشرت ترجمة روبنسون لأول مرة في عام 1977، مع اسم مكتبة ناج حمادي باللغة الإنكليزية، بالتعاون بين إ. ج. &amp; رنّة و رنّة و صفّ. وقد أشار المنشور الأحادي الحجم، وفقاً لما ذكره روبنسون، إلى &#x27;أنه نهاية مرحلة من مرحلة من مرحلة منحة ناج حمادي وبداية مرحلة أخرى` (من المقدمة إلى الطبعة الثالثة المنقحة). وقد تبعت الطبعات الورقية في عامي 1981 و 1984 من إ. ج. (بريل) و(هاربر) على التوالي ونشرت طبعة ثالثة منقحة تنقيحا كاملا في عام ١٩٨٨. وهذا يمثل المرحلة النهائية في النشر التدريجي للنصوص اللاأستثنائية في الساحة العامة الأوسع - وقد أصبح المكمّل الكامل للنصوص المتاحة أخيراً في شكل غير مدوّن للناس في جميع أنحاء العالم، بطائفة متنوعة من اللغات. كما يوجد جهاز مرجعي لترجمة روبنسون وكنون الكتاب المقدس.</p></section>
+<section class="part"><p>ونشرت طبعة انجليزية أخرى في عام 1987 من قبل عالم ييل بينتلي لايتون، الذي أطلق عليه اسم الاسفار الدنيوستية: ترجمة جديدة مع الشروح (مدينة غاردن: Dinday &amp; Co.، 1987). وشمل المجلد ترجمات جديدة من مكتبة ناج حمادي، إلى جانب مقتطفات من كتبة المهرطقة، ومواد أخرى لاتينية. ولا تزال، إلى جانب مكتبة ناج حمادي باللغة الإنكليزية، واحدة من المجلدات الأكثر سهولة الاطلاع عليها لترجمة العثور على ناج حمادي. ويشمل ذلك تقديمات تاريخية واسعة النطاق لفرادى المجموعات الدونوستانية، ومذكرات عن الترجمة، وشروح للنص، وتنظيم نشرات في حركات محددة بوضوح.</p></section>
+<section class="part"><p>ليس كل العلماء متفقين على أن المكتبة بأكملها يجب أن تعتبر جنوستيك وقد دفع باترسون براون بأن أنجيلي ناغ حمادي الثلاثة توماس وفيليب والحقيقة لا يمكن أن يوصفا على هذا النحو، لأن كل واحد منهما، في رأيه، قد يؤكد صراحة الواقع الأساسي وقدسية الحياة المتأصلة، التي تعتبرها النفوسية بحكم تعريفها وهمية.</p></section>
+<section class="part"><h2>قائمة المجلدات والجر</h2></section>
+<section class="part"><p>يتضمن الجدول التالي قائمة بالجداول والمساحة في مكتبة ناج حمادي كما قدمها ألكسندر ليونوفيتش. &quot;الاختصارات من مكتبة &quot;الكوفيرتيج</p></section>
+<section class="part"><p>ما يسمى بـ &quot;Codex XIII&quot; ليس مخطوطاً، بل نص بروتينويا تريمورفيك، مكتوب على &quot;ثمانية أوراق تم حذفها من كتاب ثالث عشر في وقت متأخر من العصور القديمة و مدسوسة داخل الغلاف الأمامي للغطاء السادس.&quot; (Robenson, NHLE, p. 10) لا يمكن تمييز سوى بضعة خطوط من بداية أصل العالم في قاع الورقة الثامنة.</p></section>
+<section class="part"><h2>المواضع</h2></section>
+<section class="part"><p>ورغم ان المخطوطات التي اكتُشفت في ناج حمادي تعود عموما الى القرن الرابع، هنالك بعض الجدل حول التكوين الاصلي للنصوص.</p></section>
+<section class="part"><p>إنجيل توماس يحمله معظم الناس ليكون أول إنجيل &quot;لا أدري&quot; مكون من الاناجيل. وعادة ما يرجع تاريخ نص هذا الكتاب إلى أوائل القرن الثاني إلى منتصفه. غالبا ما يقال ان انجيل توماس يحتوي على بعض العناصر اللاأدرية لكنه يفتقر الى علم الكونيات الدنيوية الكامل. ومع ذلك، حتى وصف هذه العناصر بأنها &quot;gnostisty&quot; يستند أساساً إلى الافتراض المسبق بأن النص ككل هو إنجيل &quot;gnostic&quot;، وهذه الفكرة نفسها مبنية على القليل من الحقيقة الأخرى غير أنها وجدت جنباً إلى جنب مع النصوص الصوفية في ناج حمادي.</p></section>
+<section class="part"><p>وعلاوة على ذلك، يقول بعض العلماء، ومن بينهم نيكولاس بيرين، إن توماس يعتمد على دياتسرون، الذي تأسس بعد فترة وجيزة من قيام تاتيان في سوريا بتشكيله بعد 172 شخصا. ويجادل آخرون في تاريخ سابق، حيث تطالب أقلية بتاريخ ربما 50 بعد الميلاد، مستشهدة في ذلك بارتباطها بالوثيقة الافتراضية Q من بين أسباب أخرى.</p></section>
+<section class="part"><p>يمكن ان يكون انجيل الحق وتعاليم الپيستيز صوفيا تاريخا تقريبا في اوائل القرن الثاني من القرن لأنهم كانوا جزءا من مدرسة فالنتينيا الاصلية، رغم ان الانجيل نفسه هو القرن الثالث.</p></section>
+<section class="part"><p>الوثائق ذات التأثير السيثوي (مثل إنجيل يهوذا، أو السيثويين تماماً مثل الإنجيل القبطي للمصريين) يمكن أن تكون مؤرخة في وقت متأخر إلى حد كبير عن 40 و قبل 250 بكثير؛ معظم العلماء يعطيهم تاريخ القرن الثاني. العلماء الأكثر محافظة الذين يستخدمون طريقة المواعدة التقليدية سيجادلون في هذه الحالات في أوائل القرن الثالث.</p></section>
+<section class="part"><p>بعض الاناجيل الغنوية (مثل تريمورفيك بروتينويا) تستخدم نوبلاتونزمية متطورة تماماً وبالتالي تحتاج إلى تاريخ بعد بلوتينز في القرن الثالث.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="kingdom-of-egypt">Kingdom of Egypt</a></div></div></div>
+
+<div class="rate" data-k="nag-hammadi-library" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Nag_Hammadi_library" target="_blank" rel="noopener">Wikipedia &mdash; Nag Hammadi library</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Unknown authorUnknown author, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Nag_Hammadi_library" target="_blank" rel="noopener">ويكيبيديا &mdash; Nag Hammadi library</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Unknown authorUnknown author, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

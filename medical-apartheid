@@ -1,0 +1,297 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Medical Apartheid" data-title-ar="Medical Apartheid"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Medical Apartheid &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/medical-apartheid"><meta property="og:url" content="https://strange-history.pages.dev/medical-apartheid"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Medical Apartheid"><meta property="og:description" content="Washington.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Strange experiments" data-ar="تجارب غريبة">Strange experiments</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Strange experiments" data-ar="تجارب غريبة">Strange experiments</div><h1 data-en="Medical Apartheid" data-ar="Medical Apartheid">Medical Apartheid</h1>
+<p class="hook" data-en="Medical Apartheid: The Dark History of Medical Experimentation on Black Americans from Colonial Times to the Present was published in 2006 by Harriet A." data-ar="">Medical Apartheid: The Dark History of Medical Experimentation on Black Americans from Colonial Times to the Present was published in 2006 by Harriet A.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>10 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,330 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Medical Apartheid: The Dark History of Medical Experimentation on Black Americans from Colonial Times to the Present was published in 2006 by Harriet A. Washington. It is a history of medical experimentation on African Americans. From the era of slavery to the present day, this book presents the first detailed account of black Americans&#x27; abuse as unwitting subjects of medical experimentation.</p></section>
+<section class="part"><p>Medical Apartheid won the 2007 National Book Critics Circle Award for Non-fiction. Washington&#x27;s work helped lead to the American Medical Association&#x27;s apology to the nation&#x27;s black physicians in 2008 and the removal of the James Marion Sims statue from Central Park in 2018.</p></section>
+<section class="part"><h2>Synopsis</h2></section>
+<section class="part"><p>Medical Apartheid traces the complex history of medical experimentation on Black Americans in the United States since the middle of the eighteenth century. Harriet Washington argues that &quot;diverse forms of racial discrimination have shaped both the relationship between white physicians and black patients and the attitude of the latter towards modern medicine in general&quot;.</p></section>
+<section class="part"><p>The book is divided into three parts: the first is about the role of African Americans in early American medicine and the cultural memory of medical experimentation; the second covers the twentieth century with a focus on vulnerable research subjects, while the last examines recent cases of medical abuse and research. Some topics discussed are well-known, such as the Tuskegee syphilis experiment, but other episodes are less well known to the general public. In the epilogue, Washington mentions cases of medical experimentation in Africa and their links to African-American cases. She also provides recommendations for moving forward, including repairing the system of institutional review boards, banning exceptions to informed consent, requiring researchers to receive education in the ethics of biomedical research, and requiring researchers to follow the same research standards at home and abroad.</p></section>
+<section class="part"><h2>Part 1: A troubling tradition</h2></section>
+<section class="part"><p>In Part 1 of the book, Washington discusses scientific racism and its intersection with unethical medical testing during slavery and afterwards. She describes how enslaved and free African Americans were exploited and mistreated by doctors and used in medical experiments.</p></section>
+<section class="part"><p>One of the most infamous examples Washington describes is James Marion Sims, a doctor from South Carolina often considered the &quot;father of gynecology&quot;. Washington details the misdiagnosis of the medical conditions his patients suffered from during his medical training and the mistreatment of black enslaved women that led to his medical breakthrough.</p></section>
+<section class="part"><p>Washington describes how Sims used black infants for tetany experiments. Sims determined through his research that the cause of tetany in the babies was a result of the movement of skull bones during birth. To test his theory, he took a black baby and, using a shoemaker&#x27;s tools, opened the baby&#x27;s brain based on his belief that black babies&#x27; skulls grew faster than the skulls of white babies, preventing their brains from growing or developing. Most of the babies died and he blamed their deaths on their supposed lack of intelligence.</p></section>
+<section class="part"><p>The most infamous example of Sims&#x27; medical malpractice was his research on vesicovaginal fistulas, a complication of childbirth. Sims bought four enslaved women and used their bodies to find a cure. Sims abused the women, including by making them completely undress (despite modesty standards of the time) while he and other doctors examined them. He also put the women through painful surgeries without giving them anesthesia and Washington writes, &quot;he claimed that his procedures were &#x27;not painful enough to justify the trouble and risk of attending the administration,&#x27; but this claim rings hollow when one learns that Sims always administered anesthesia when he performed the perfected surgery to repair the vaginas of white women in Montgomery a few years later. Sims also cited the popular belief that blacks did not feel pain in the same way as whites.&quot; Despite this, he received much fame and attention for his breakthrough. Because of his experiments on black women, Sims was eventually able to help white women who experienced vesicovaginal fistulas, but black women still did not have access to these treatments and many of them died from the same disease that the enslaved women were used to cure.</p></section>
+<section class="part"><p>Washington discusses cases of Africans and African Americans exhibited in human zoos and freak shows, including famous and lesser known cases. Washington argues that &quot;round 1840, entrepreneurs realized that a market hungered for black exotica, and they took a leaf from the physicians&#x27; book by displaying blacks as medical curiosities&quot;, and that these displays were &quot;a dramatic argument for the alien inferiority of black bodies&quot;.</p></section>
+<section class="part"><p>As the number of medical schools in the United States increased and as science and medicine evolved, demand for cadavers for doctors to dissect increased. Laws in some states allowed medical schools to use the remains of those at the bottom of society&#x27;s hierarchy—the unclaimed bodies of poor persons and residents of almshouses, and those buried in potter&#x27;s fields for anatomical study. Doctors also turned to hiring men to carry out grave robberies. According to Washington, the majority of bodies used for dissection were of African Americans.</p></section>
+<section class="part"><p>Washington describes the 1989 discovery beneath the Medical College of Georgia of thousands of bones once used for dissection. Approximately 75% of the bones belonged to African Americans, despite the nearby population only being 42% African American.</p></section>
+<section class="part"><p>Also discussed is the Negroes Burial Ground (now known as the African Burial Ground National Monument), New York&#x27;s earliest known African-American cemetery; studies show an estimated 15,000 African American people were buried there. The revelation that physicians and medical students were illegally digging up bodies for dissection from the burial ground precipitated the 1788 Doctors&#x27; Riot.</p></section>
+<section class="part"><p>One of the most infamous examples of the medical mistreatment of African Americans Washington discusses is the Tuskegee Syphilis Study, which was a study conducted between 1932 and 1972 by the United States Public Health Service and the Centers for Disease Control and Prevention on a group of nearly 400 African American men with syphilis. The purpose of the study was to observe the effects of the disease when untreated, though by the end of the study medical advancements meant it was entirely treatable. The men were not informed of the nature of the experiment and by the end of the study, 28 patients had died directly from syphilis, 100 died from complications related to syphilis, 40 of the patients&#x27; wives were infected with syphilis, and 19 children were born with congenital syphilis.</p></section>
+<section class="part"><p>A public outcry ensued after newspapers broke the story in 1972, and Senator Edward Kennedy called Congressional hearings and the CDC and PHS appointed an ad hoc advisory panel to review the study. As a result of the panel&#x27;s investigation, the study was ended and new laws regulating human experimentation were passed. For Medical Apartheid Washington conducted new interviews with panel members, and members shared for the first time publicly discord behind the scenes of the investigation. Several members felt they were not given enough resources and the scope of their investigation was too limited. Panel members also shared with Washington that chairperson Dr. Broadus Butler steered the panel toward a softer version of the final report that removed references to intentional racism on the part of the study doctors, and that he convinced the panel to destroy tapes of some of their interviews.</p></section>
+<section class="part"><p>The study is often cited as a reason for African Americans&#x27; distrust of the medical system. However, Washington writes:</p></section>
+<section class="part"><p>&quot;y focusing upon the single event of the Tuskegee Syphilis Study rather than examining a centuries-old pattern of experimental abuse, recent investigations tend to distort the problem, casting African Americans&#x27; wariness as an overreaction to a single event rather than an understandable, reasonable reaction to the persistent experimental abuse that has characterized American medicine&#x27;s interaction with African Americans&quot;.</p></section>
+<section class="part"><h2>Part 2: The Usual subjects</h2></section>
+<section class="part"><p>In Part 2 of the book, Washington discusses experiments in the 20th century done on individuals who did not give informed consent and were often in vulnerable positions. Cases she discusses include experiments done on incarcerated individuals, with a focus on one of the most famous examples, Holmesburg Prison; experiments on juvenile boys with the goal of studying the XXY syndrome and identifying so-called violent genes; and human radiation experiments done on people who were seeking other medical care. In these cases, not only black people were part of the experiments, but Washington argues that they were disproportionately targeted and that they were more often selected for more dangerous experiments.</p></section>
+<section class="part"><p>Washington discusses reproductive rights, including the development of contraception and forced sterilization, and their connection to unethical medical experiments and scientific racism.</p></section>
+<section class="part"><p>Washington mentions Margaret Sanger, a birth control activist and the founder of Planned Parenthood. She has been accused of engaging in negative eugenics through the Negro Project, which was the opening of birth control clinics in black neighborhoods with the intention of reducing black social ills.</p></section>
+<section class="part"><p>Washington describes the development of contraceptive technologies including the birth control pill, Norplant, and Depo-Provera, which were initially tested on women in Mexico, Africa, Brazil, Puerto Rico, and India, and then were first administered in neighborhoods in the U.S. that were mainly African American and Hispanic. Washington writes,</p></section>
+<section class="part"><p>&quot;any serious effects emerge for the first time during this postapproval stage, when very large numbers of women begin taking the drug. Thus, the immediately postapproval use of contraceptive methods in large numbers of closely monitored poor women of color constituted a final testing arm, so that they were unwittling participating in a research study.In patterns too consistent to be accidental, reproductive drug testing makes poor women of color, at home and abroad, bear the brunt of any health risks that emerge.&quot;</p></section>
+<section class="part"><p>Additionally, Washington discusses the history of forced sterilization. The practice of sterilizing people believed to have genetic defects became increasingly common in the 1900s, and by 1941 an estimated 70,000 – 100,000 Americans had been forcibly sterilized. African Americans were disproportionately targeted. Famous cases Washington describes include the Relf sisters, who were 12 and 14 when they were sterilized without their consent in 1973, and Fannie Lou Hamer, whose receipt of a hysterectomy while unconscious was what spurred her to become a civil rights activist. So many women received the same treatment as Hamer it was called a &quot;Mississippi Appendectomy&quot;.</p></section>
+<section class="part"><h2>Part 3: Race, technology, and medicine</h2></section>
+<section class="part"><p>In Part 3 of the book, Washington turns to modern issues such as genetic testing and the harvesting of genetic material. She mentions cases such as Henrietta Lacks, whose cells, taken without her knowledge during treatment for cervical cancer, would become the HeLa cell line and the source of invaluable medical data. She also details discrimination in how punitive measures for containing infectious diseases such as containment therapy and mandatory contract tracing without privacy were applied.</p></section>
+<section class="part"><p>Washington discusses sickle cell disease, which is an abnormality in the oxygen-carrying protein haemoglobin found in red blood cells. This leads to a rigid, sickle-like shape that can lead to a number of health problems. It is most common in people from the Mediterranean, Middle Eastern, and West African regions due to its protection against specific strains of malaria. However, misconceptions in the U.S. that only people of African descent carried the gene led to the widespread belief that it was a racial condition and to the labeling of it as &quot;a black disease&quot;. In the 1960s, the federal government supported initiatives that encouraged workplaces to institute genetic screenings, with the goal of protecting employees who screened positive from environments that could trigger illness. However, in practice it led to discrimination, such as airlines grounding pilots and the U.S. Air Force Academy barring cadets. Sickle cell disease is recessive, meaning individuals must inherit two genes to develop the disease. The genetic screenings were not able to distinguish between carriers and people with the disease, which meant people who were healthy but carriers were dismissed from jobs.</p></section>
+<section class="part"><p>Washington also discusses drug testing and treatment for HIV/AIDS, a retrovirus that attacks the immune system that became a pandemic. She describes the drug trials in New York City in the 1980s through 2005, which were done on children primarily from the foster care system. She interviewed family members, who said that informed consent was not always given and that they felt pressured by doctors and city welfare officials to continue the trials. Additionally, Washington describes how researchers did not always follow protocols for approving new research and drugs. While Washington does not argue the children were chosen because of their race, she writes, &quot;research protocols with African American and Hispanic children, who constitute virtually all the American children living with HIV, have exposed an alarming willgness to jeopardize their health and rights&quot;.</p></section>
+<section class="part"><p>Washington details tests done as part of MKNAOMI on unknowing American citizens by the U.S. government in the 1950s through 1970s to develop weapons for biological warfare. She discusses tests where the government released swarms of mosquitos into predominately black neighborhoods with the intention of seeing if they could be used to spread yellow fever and other infectious diseases. Washington contrasts the &quot;egregious assaults on the health of black Floridians, Georgians, and Virgin Islanders&quot; with a report from 1969 that details how plans to test zinc cadmium sprays to determine the extent of the fallout were canceled due to concern about the possible health effects on bald eagles.</p></section>
+<section class="part"><h2>Awards and reception</h2></section>
+<section class="part"><p>Medical Apartheid won the 2007 National Book Critics Circle Award for Nonfiction. It also won a PEN/Oakland Award, BCALA Nonfiction Award, and Gustavus Myers Outstanding Book Award. It was selected as one of Publishers Weekly&#x27;s best books of 2006.</p></section>
+<section class="part"><p>Medical Apartheid received generally favorable reviews. In their starred review, Publishers Weekly wrote &quot;Washington is a great storyteller, and in addition to giving us an abundance of information on &quot;scientific racism,&quot; the book, even at its most distressing, is compulsively readable&quot;. Kirkus Review called the book &quot;sweeping and powerful&quot;. For The New York Times, Denise Grady was more mixed, writing &quot;ome of Washington&#x27;s arguments are less convincing than others&quot;, but adding, &quot;this is an important book. The disgraceful history it details is a reminder that people in power have always been capable of exploiting those they regard as &quot;other,&quot; and of finding ways to rationalize even the most atrocious abuse&quot;.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>الفصل العنصري الطبي: التاريخ المظلم للتجارب الطبية على الأمريكيين السود من العصر الاستعماري حتى الوقت الحاضر تم نشره في عام 2006 من قبل هارييت أ. واشنطن. إنه تاريخ من التجارب الطبية على الأمريكيين من أصل أفريقي. من عصر العبودية إلى يومنا هذا، يقدم هذا الكتاب أول وصف تفصيلي لإساءة معاملة الأمريكيين السود كموضوعات غير مقصودة للتجارب الطبية.</p></section>
+<section class="part"><p>فاز الفصل العنصري الطبي بجائزة دائرة نقاد الكتاب الوطنية لعام 2007 عن الأعمال غير الخيالية. ساعد عمل واشنطن في تقديم اعتذار الجمعية الطبية الأمريكية للأطباء السود في البلاد في عام 2008 وإزالة تمثال جيمس ماريون سيمز من سنترال بارك في عام 2018.</p></section>
+<section class="part"><h2>ملخص</h2></section>
+<section class="part"><p>يتتبع الفصل العنصري الطبي التاريخ المعقد للتجارب الطبية على الأمريكيين السود في الولايات المتحدة منذ منتصف القرن الثامن عشر. تقول هارييت واشنطن إن "الأشكال المتنوعة من التمييز العنصري قد شكلت العلاقة بين الأطباء البيض والمرضى السود وموقف الأخير تجاه الطب الحديث بشكل عام".</p></section>
+<section class="part"><p>ينقسم الكتاب إلى ثلاثة أجزاء: الأول يدور حول دور الأمريكيين من أصل أفريقي في الطب الأمريكي المبكر والذاكرة الثقافية للتجارب الطبية؛ يغطي الثاني القرن العشرين مع التركيز على الموضوعات البحثية الضعيفة، بينما يتناول الأخير الحالات الأخيرة من سوء الاستخدام الطبي والأبحاث. بعض المواضيع التي تمت مناقشتها معروفة جيدًا، مثل تجربة مرض الزهري في توسكيجي، ولكن هناك حلقات أخرى أقل شهرة لعامة الناس. تذكر واشنطن في الخاتمة حالات التجارب الطبية في أفريقيا وارتباطها بحالات الأمريكيين من أصل أفريقي. كما أنها تقدم توصيات للمضي قدمًا، بما في ذلك إصلاح نظام مجالس المراجعة المؤسسية، وحظر الاستثناءات للموافقة المستنيرة، ومطالبة الباحثين بتلقي التعليم في أخلاقيات البحوث الطبية الحيوية، ومطالبة الباحثين باتباع نفس معايير البحث في الداخل والخارج.</p></section>
+<section class="part"><h2>الجزء الأول: تقليد مثير للقلق</h2></section>
+<section class="part"><p>ويناقش واشنطن في الجزء الأول من الكتاب العنصرية العلمية وتقاطعها مع الاختبارات الطبية غير الأخلاقية أثناء العبودية وبعدها. وتصف كيف تم استغلال الأمريكيين من أصل أفريقي المستعبدين والأحرار وإساءة معاملتهم من قبل الأطباء واستخدامهم في التجارب الطبية.</p></section>
+<section class="part"><p>أحد الأمثلة الأكثر شهرة التي وصفتها واشنطن هو جيمس ماريون سيمز، وهو طبيب من ولاية كارولينا الجنوبية غالبًا ما يُعتبر "أبو أمراض النساء". واشنطن تفاصيل التشخيص الخاطئ للحالات الطبية التي عانى منها مرضاه أثناء تدريبه الطبي وسوء معاملة النساء السود المستعبدات التي أدت إلى اختراقه الطبي.</p></section>
+<section class="part"><p>تصف واشنطن كيف استخدم سيمز الأطفال السود لإجراء تجارب التكزز. وحدد سيمز من خلال بحثه أن سبب التكزز عند الأطفال كان نتيجة لحركة عظام الجمجمة أثناء الولادة. ولاختبار نظريته، أخذ طفلاً أسود اللون، وباستخدام أدوات صانع الأحذية، فتح دماغ الطفل بناءً على اعتقاده بأن جماجم الأطفال السود تنمو بشكل أسرع من جماجم الأطفال البيض، مما يمنع أدمغتهم من النمو أو التطور. مات معظم الأطفال وألقى باللوم في وفاتهم على افتقارهم المفترض إلى الذكاء.</p></section>
+<section class="part"><p>كان المثال الأكثر شهرة على سوء الممارسة الطبية لسيمز هو بحثه عن الناسور المثاني المهبلي، وهو أحد مضاعفات الولادة. اشترى سيمز أربع نساء مستعبدات واستخدم أجسادهن للعثور على علاج. أساء سيمز إلى النساء، بما في ذلك إجبارهن على خلع ملابسهن بالكامل (على الرغم من معايير التواضع في ذلك الوقت) أثناء فحصهن هو وأطباء آخرون. كما قام بإخضاع النساء لعمليات جراحية مؤلمة دون تخديرهن، وكتبت واشنطن: "ادعى أن إجراءاته لم تكن مؤلمة بما يكفي لتبرير المتاعب والمخاطر الناجمة عن حضور الإدارة"، لكن هذا الادعاء يبدو جوفاء عندما يعلم المرء أن سيمز كان دائمًا يستخدم التخدير عندما أجرى الجراحة المثالية لإصلاح المهبل للنساء البيض في مونتغمري بعد بضع سنوات. واستشهد سيمز أيضًا بالاعتقاد الشائع بأن السود لم يشعروا بالألم بنفس الطريقة التي يشعر بها البيض. وعلى الرغم من ذلك، فقد حصل على الكثير من الشهرة والاهتمام لإنجازه. بسبب تجاربه على النساء السود، تمكن سيمز في النهاية من مساعدة النساء البيض اللاتي عانين من الناسور المثاني المهبلي، لكن النساء السود ما زلن غير قادرات على الوصول إلى هذه العلاجات وتوفي الكثير منهن من نفس المرض الذي استخدمت النساء المستعبدات لعلاجه.</p></section>
+<section class="part"><p>تناقش واشنطن حالات الأفارقة والأميركيين الأفارقة المعروضة في حدائق الحيوان البشرية وعروض العجائب، بما في ذلك الحالات الشهيرة والأقل شهرة. يقول واشنطن إنه "في حوالي عام 1840، أدرك رجال الأعمال أن السوق متعطش للغرابة السوداء، وأخذوا ورقة من كتاب الأطباء من خلال عرض السود كفضول طبي"، وأن هذه العروض كانت "حجة دراماتيكية للدونية الغريبة للأجساد السوداء".</p></section>
+<section class="part"><p>مع زيادة عدد كليات الطب في الولايات المتحدة ومع تطور العلوم والطب، زاد الطلب على الجثث ليقوم الأطباء بتشريحها. سمحت القوانين في بعض الولايات لكليات الطب باستخدام بقايا من هم في أسفل التسلسل الهرمي للمجتمع - الجثث التي لم يطالب بها أحد من الفقراء وسكان دور رعاية الفقراء، وتلك المدفونة في حقول الفخار للدراسة التشريحية. ولجأ الأطباء أيضًا إلى توظيف الرجال لتنفيذ عمليات سطو على القبور. ووفقا لواشنطن، فإن غالبية الجثث المستخدمة في التشريح كانت لأمريكيين من أصل أفريقي.</p></section>
+<section class="part"><p>تصف واشنطن اكتشاف آلاف العظام التي تم استخدامها في التشريح أسفل كلية الطب بجورجيا عام 1989. ينتمي ما يقرب من 75% من العظام إلى أمريكيين من أصل أفريقي، على الرغم من أن السكان القريبين يمثلون 42% فقط من الأمريكيين من أصل أفريقي.</p></section>
+<section class="part"><p>تمت مناقشة أيضًا مقبرة الزنوج (المعروفة الآن باسم النصب التذكاري الوطني لأرض الدفن الأفريقية)، وهي أقدم مقبرة أمريكية أفريقية معروفة في نيويورك؛ تشير الدراسات إلى أن ما يقدر بنحو 15000 أمريكي من أصل أفريقي دفنوا هناك. أدى الكشف عن قيام الأطباء وطلاب الطب بنبش الجثث بشكل غير قانوني من المقابر لتشريحها إلى اندلاع أعمال شغب الأطباء عام 1788.</p></section>
+<section class="part"><p>أحد الأمثلة الأكثر شهرة على سوء المعاملة الطبية للأمريكيين من أصل أفريقي التي تناقشها واشنطن هي دراسة توسكيجي للزهري، وهي دراسة أجريت بين عامي 1932 و1972 من قبل خدمة الصحة العامة بالولايات المتحدة ومراكز السيطرة على الأمراض والوقاية منها على مجموعة من ما يقرب من 400 رجل أمريكي من أصل أفريقي مصابين بمرض الزهري. كان الغرض من الدراسة هو ملاحظة آثار المرض عند عدم علاجه، على الرغم من أن التقدم الطبي في نهاية الدراسة جعل المرض قابلاً للعلاج تمامًا. لم يتم إبلاغ الرجال بطبيعة التجربة، وبحلول نهاية الدراسة، توفي 28 مريضًا مباشرة بسبب مرض الزهري، وتوفي 100 بسبب مضاعفات مرتبطة بمرض الزهري، وأصيبت 40 من زوجات المرضى بمرض الزهري، وولد 19 طفلًا مصابين بمرض الزهري الخلقي.</p></section>
+<section class="part"><p>تلا ذلك احتجاج عام بعد أن نشرت الصحف القصة في عام 1972، ودعا السيناتور إدوارد كينيدي إلى جلسات استماع في الكونجرس، وقام مركز السيطرة على الأمراض وهيئة الخدمات الصحية العامة بتعيين لجنة استشارية مخصصة لمراجعة الدراسة. ونتيجة للتحقيق الذي أجرته اللجنة، انتهت الدراسة وتم إقرار قوانين جديدة تنظم التجارب على البشر. بالنسبة للفصل العنصري الطبي، أجرت واشنطن مقابلات جديدة مع أعضاء اللجنة، وشارك الأعضاء للمرة الأولى خلافًا علنيًا خلف كواليس التحقيق. شعر العديد من الأعضاء أنهم لم يحصلوا على الموارد الكافية وأن نطاق تحقيقاتهم كان محدودًا للغاية. كما أخبر أعضاء اللجنة واشنطن أن الرئيس الدكتور برودوس بتلر قاد اللجنة نحو نسخة أكثر ليونة من التقرير النهائي الذي أزال الإشارات إلى العنصرية المتعمدة من جانب الأطباء المشاركين في الدراسة، وأنه أقنع اللجنة بتدمير أشرطة بعض المقابلات التي أجروها.</p></section>
+<section class="part"><p>غالبًا ما يُستشهد بهذه الدراسة كسبب لعدم ثقة الأمريكيين من أصل أفريقي في النظام الطبي. لكن واشنطن تكتب:</p></section>
+<section class="part"><p>"بالتركيز على حدث واحد في دراسة توسكيجي لمرض الزهري بدلاً من دراسة نمط عمره قرون من سوء الاستخدام التجريبي، تميل التحقيقات الأخيرة إلى تشويه المشكلة، وتصوير حذر الأمريكيين من أصل أفريقي على أنه رد فعل مبالغ فيه تجاه حدث واحد بدلاً من رد فعل مفهوم ومعقول على سوء الاستخدام التجريبي المستمر الذي ميز تفاعل الطب الأمريكي مع الأمريكيين من أصل أفريقي".</p></section>
+<section class="part"><h2>الجزء الثاني: المواضيع المعتادة</h2></section>
+<section class="part"><p>في الجزء الثاني من الكتاب، يناقش واشنطن التجارب التي أجريت في القرن العشرين على أفراد لم يعطوا موافقة مستنيرة وكانوا في كثير من الأحيان في مواقف ضعيفة. تشمل القضايا التي ناقشتها تجارب تم إجراؤها على أفراد مسجونين، مع التركيز على أحد أشهر الأمثلة، سجن هولمزبورج؛ تجارب على الأولاد الأحداث بهدف دراسة متلازمة XXY وتحديد ما يسمى بالجينات العنيفة؛ وتجارب الإشعاع البشري التي تم إجراؤها على الأشخاص الذين كانوا يبحثون عن رعاية طبية أخرى. في هذه الحالات، لم يكن السود وحدهم جزءًا من التجارب، لكن واشنطن تقول إنهم تم استهدافهم بشكل غير متناسب وأنه تم اختيارهم في كثير من الأحيان لإجراء تجارب أكثر خطورة.</p></section>
+<section class="part"><p>تناقش واشنطن الحقوق الإنجابية، بما في ذلك تطوير وسائل منع الحمل والتعقيم القسري، وارتباطها بالتجارب الطبية غير الأخلاقية والعنصرية العلمية.</p></section>
+<section class="part"><p>وتذكر واشنطن مارغريت سانجر، الناشطة في مجال تحديد النسل ومؤسسة منظمة تنظيم الأسرة. لقد اتُهمت بالانخراط في تحسين النسل السلبي من خلال مشروع الزنجي، والذي كان عبارة عن افتتاح عيادات تحديد النسل في الأحياء السوداء بهدف الحد من الأمراض الاجتماعية السوداء.</p></section>
+<section class="part"><p>تصف واشنطن تطور تقنيات منع الحمل بما في ذلك حبوب منع الحمل، ونوربلانت، وديبو بروفيرا، والتي تم اختبارها في البداية على النساء في المكسيك، وأفريقيا، والبرازيل، وبورتوريكو، والهند، ثم تم إعطاؤها لأول مرة في أحياء في الولايات المتحدة كانت معظمها من الأمريكيين من أصل أفريقي ومن أصل إسباني. واشنطن تكتب،</p></section>
+<section class="part"><p>"تظهر أي آثار خطيرة لأول مرة خلال مرحلة ما بعد الموافقة هذه، عندما تبدأ أعداد كبيرة جدًا من النساء في تناول الدواء. وبالتالي، فإن الاستخدام الفوري لوسائل منع الحمل بعد الموافقة في أعداد كبيرة من النساء الفقيرات ذوات البشرة الملونة الخاضعات للمراقبة عن كثب يشكل ذراع اختبار نهائي، لذلك كن يشاركن عن غير قصد في دراسة بحثية. في الأنماط المتسقة جدًا بحيث لا تكون عرضية، فإن اختبار المخدرات الإنجابية يجعل النساء الفقيرات ذوات البشرة الملونة، في الداخل والخارج، يتحملن وطأة أي مخاطر صحية تظهر."</p></section>
+<section class="part"><p>بالإضافة إلى ذلك، تناقش واشنطن تاريخ التعقيم القسري. أصبحت ممارسة تعقيم الأشخاص الذين يُعتقد أنهم يعانون من عيوب وراثية شائعة بشكل متزايد في القرن العشرين، وبحلول عام 1941، تم تعقيم ما يقدر بنحو 70.000 إلى 100.000 أمريكي قسريًا. تم استهداف الأمريكيين من أصل أفريقي بشكل غير متناسب. تشمل الحالات الشهيرة التي تصفها واشنطن الأختين ريلف، اللتين كان عمرهما 12 و14 عامًا عندما تم تعقيمهما دون موافقتهما في عام 1973، وفاني لو هامر، التي دفعها خضوعها لعملية استئصال الرحم وهي فاقدة للوعي إلى أن تصبح ناشطة في مجال الحقوق المدنية. تلقت العديد من النساء نفس العلاج الذي حصل عليه هامر، وقد أطلق عليه اسم "استئصال الزائدة الدودية في المسيسيبي".</p></section>
+<section class="part"><h2>الجزء الثالث: العرق والتكنولوجيا والطب</h2></section>
+<section class="part"><p>وفي الجزء الثالث من الكتاب، يتناول واشنطن القضايا الحديثة مثل الاختبارات الجينية وجمع المادة الوراثية. وتذكر حالات مثل هنريتا لاكس، التي أصبحت خلاياها، التي تم أخذها دون علمها أثناء علاج سرطان عنق الرحم، خط خلايا هيلا ومصدرًا لبيانات طبية لا تقدر بثمن. كما أنها توضح بالتفصيل التمييز في كيفية تطبيق الإجراءات العقابية لاحتواء الأمراض المعدية مثل علاج الاحتواء والتتبع الإلزامي للعقود دون خصوصية.</p></section>
+<section class="part"><p>تناقش واشنطن مرض فقر الدم المنجلي، وهو خلل في بروتين الهيموجلوبين الذي يحمل الأكسجين والموجود في خلايا الدم الحمراء. وهذا يؤدي إلى شكل جامد يشبه المنجل، مما قد يؤدي إلى عدد من المشاكل الصحية. وهو أكثر شيوعًا بين سكان مناطق البحر الأبيض المتوسط ​​والشرق الأوسط وغرب إفريقيا بسبب حمايته من سلالات معينة من الملاريا. ومع ذلك، أدت المفاهيم الخاطئة في الولايات المتحدة بأن الأشخاص المنحدرين من أصل أفريقي فقط هم الذين يحملون الجين إلى اعتقاد واسع النطاق بأنها حالة عنصرية ووصفها بأنها "مرض أسود". في الستينيات، دعمت الحكومة الفيدرالية المبادرات التي شجعت أماكن العمل على إجراء الفحوصات الجينية، بهدف حماية الموظفين الذين ثبتت إصابتهم بالمرض في البيئات التي يمكن أن تسبب المرض. ومع ذلك، أدى ذلك من الناحية العملية إلى التمييز، مثل قيام شركات الطيران بمنع الطيارين من الطيران، وحظر أكاديمية القوات الجوية الأمريكية للطلاب العسكريين. مرض فقر الدم المنجلي هو مرض متنحي، وهذا يعني أن الأفراد يجب أن يرثوا جينتين لتطوير المرض. ولم تكن الفحوصات الجينية قادرة على التمييز بين حاملي المرض والأشخاص المصابين بالمرض، مما يعني فصل الأشخاص الذين كانوا أصحاء ولكن حاملين للمرض من وظائفهم.</p></section>
+<section class="part"><p>وتناقش واشنطن أيضًا اختبار الأدوية وعلاج فيروس نقص المناعة البشرية/الإيدز، وهو فيروس قهقري يهاجم الجهاز المناعي الذي أصبح وباءً. تصف تجارب الأدوية في مدينة نيويورك في الثمانينيات حتى عام 2005، والتي أجريت على الأطفال في المقام الأول من نظام الرعاية البديلة. وأجرت مقابلات مع أفراد الأسرة، الذين قالوا إن الموافقة المستنيرة لم تكن تُمنح دائمًا، وأنهم شعروا بالضغط من قبل الأطباء ومسؤولي الرعاية الاجتماعية في المدينة لمواصلة التجارب. بالإضافة إلى ذلك، تصف واشنطن كيف أن الباحثين لم يتبعوا دائمًا بروتوكولات الموافقة على الأبحاث والأدوية الجديدة. ورغم أن واشنطن لا تجادل بأن الأطفال قد تم اختيارهم بسبب عرقهم، إلا أنها كتبت أن "بروتوكولات البحث مع الأطفال الأمريكيين من أصل أفريقي واللاتينيين، الذين يشكلون جميع الأطفال الأمريكيين المصابين بفيروس نقص المناعة البشرية، كشفت عن رغبة مثيرة للقلق في تعريض صحتهم وحقوقهم للخطر".</p></section>
+<section class="part"><p>واشنطن تفاصيل الاختبارات التي تم إجراؤها كجزء من MKNAOMI على المواطنين الأمريكيين غير المعروفين من قبل حكومة الولايات المتحدة في الخمسينيات وحتى السبعينيات لتطوير أسلحة للحرب البيولوجية. وتناقش الاختبارات التي أطلقت فيها الحكومة أسرابًا من البعوض في الأحياء ذات الأغلبية السوداء بهدف معرفة ما إذا كان من الممكن استخدامها لنشر الحمى الصفراء والأمراض المعدية الأخرى. تقارن واشنطن بين "الاعتداءات الفظيعة على صحة سكان فلوريدا السود، والجورجيين، وسكان جزر فيرجن" مع تقرير صدر عام 1969 يوضح بالتفصيل كيف تم إلغاء خطط اختبار بخاخات الزنك والكادميوم لتحديد مدى التداعيات بسبب القلق بشأن الآثار الصحية المحتملة على النسور الصلعاء.</p></section>
+<section class="part"><h2>الجوائز والاستقبال</h2></section>
+<section class="part"><p>فاز الفصل العنصري الطبي بجائزة دائرة نقاد الكتاب الوطنية لعام 2007 عن الأعمال الواقعية. كما فازت أيضًا بجائزة PEN/Oakland، وجائزة BCALA للكتب غير الخيالية، وجائزة Gustavus Myers للكتاب المتميز. تم اختياره كواحد من أفضل كتب Publishers Weekly لعام 2006.</p></section>
+<section class="part"><p>تلقى الفصل العنصري الطبي مراجعات إيجابية بشكل عام. في مراجعتهم المميزة بنجمة، كتب Publishers Weekly "واشنطن راوي قصص عظيم، وبالإضافة إلى تزويدنا بوفرة من المعلومات حول "العنصرية العلمية"، فإن الكتاب، حتى في أكثر حالاته إثارة للقلق، يمكن قراءته بشكل قهري". مراجعة كيركوس وصف الكتاب بأنه "كاسح وقوي". بالنسبة لصحيفة نيويورك تايمز، كانت دينيس جرادي أكثر اختلاطًا، حيث كتبت "بعض حجج واشنطن أقل إقناعًا من غيرها"، لكنها أضافت: "هذا كتاب مهم. التاريخ المخزي الذي يعرضه بالتفصيل هو تذكير بأن الأشخاص في السلطة كانوا دائمًا قادرين على استغلال أولئك الذين يعتبرونهم "آخرين"، وإيجاد طرق لتبرير حتى أكثر الانتهاكات وحشية".</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="walter-e-fernald-developmental-center">Walter E. Fernald Developmental Center</a></div></div></div>
+
+<div class="rate" data-k="medical-apartheid" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Medical_Apartheid" target="_blank" rel="noopener">Wikipedia &mdash; Medical Apartheid</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Medical_Apartheid" target="_blank" rel="noopener">ويكيبيديا &mdash; Medical Apartheid</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

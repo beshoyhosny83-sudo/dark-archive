@@ -1,0 +1,313 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Jackalope" data-title-ar="Jackalope"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jackalope &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/jackalope"><meta property="og:url" content="https://strange-history.pages.dev/jackalope"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Jackalope"><meta property="og:description" content="The word jackalope is a portmanteau of jackrabbit and antelope.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/9/9e/Unlucky_Jackalope_4891624513.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Folklore" data-ar="الفولكلور">Folklore</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Unlucky_Jackalope_4891624513.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Folklore" data-ar="الفولكلور">Folklore</div><h1 data-en="Jackalope" data-ar="Jackalope">Jackalope</h1>
+<p class="hook" data-en="The jackalope is a mythical animal of North American folklore described as a jackrabbit with antelope horns." data-ar="">The jackalope is a mythical animal of North American folklore described as a jackrabbit with antelope horns.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>12 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,642 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The jackalope is a mythical animal of North American folklore described as a jackrabbit with antelope horns. The word jackalope is a portmanteau of jackrabbit and antelope. Many jackalope taxidermy mounts, including the original, are made with deer antlers.</p></section>
+<section class="part"><p>In the 1930s, Douglas Herrick and his brother, hunters with taxidermy skills, popularized the American jackalope by grafting deer antlers onto a jackrabbit carcass and selling the combination to a local hotel in Douglas, Wyoming. Thereafter, they made and sold many similar jackalopes to a retail outlet in South Dakota, and other taxidermists continue to manufacture the horned rabbits into the 21st century. Stuffed and mounted, jackalopes are found in many bars and other places in the United States; stores catering to tourists sell jackalope postcards and other paraphernalia, and commercial entities in America and elsewhere have used the word jackalope or a jackalope logo as part of their marketing strategies. The jackalope has appeared in published stories, poems, television shows, video games, and a low-budget mockumentary film. The Wyoming Legislature has considered bills to make the jackalope the state&#x27;s official mythological creature.</p></section>
+<section class="part"><p>The underlying legend of the jackalope, upon which the Wyoming taxidermists were building, may be related to similar stories in other cultures and other historical times. Researchers suggest that at least some of the tales of horned hares were inspired by sightings of rabbits infected with the Shope papilloma virus. It causes horn- and antler-like tumors to grow in various places on a rabbit&#x27;s head and body.</p></section>
+<section class="part"><p>Folklorists see the jackalope as one of a group of tall tale animals, known as fearsome critters, common to North American culture since the turn of the twentieth century. These fabulous beasts appear in tall tales and lend themselves to comic hoaxes by entrepreneurs who seek attention for their own personal or the region&#x27;s fortune.</p></section>
+<section class="part"><h2>Name</h2></section>
+<section class="part"><p>Jackrabbits are actually hares, rather than rabbits, though both are mammals in the family Leporidae. Wyoming is home to three species of hares, all in the genus Lepus. These are the black-tailed jackrabbit, the white-tailed jackrabbit, and the snowshoe hare.</p></section>
+<section class="part"><p>The nominal antelope is not any kind of true, Old World antelope, but actually the pronghorn or American antelope (Antilocapra americana), which is more closely related to the giraffe. Some of the largest herds of wild pronghorns, which are found only in western North America, are in Wyoming. The adults grow to about 3 feet (1 m) tall, weigh up to 150 pounds (68 kg), and can run at sustained speeds approaching 60 miles per hour (97 km/h).</p></section>
+<section class="part"><h2>Origins</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Animalia_Qvadrvpedia_et_Reptilia_%28Terra%29_Plate_XLVII.jpg/250px-Animalia_Qvadrvpedia_et_Reptilia_%28Terra%29_Plate_XLVII.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Plate XLVII of Animalia Qvadrvpedia et Reptilia (Terra) by Joris Hoefnagel, circa 1575, showing a &quot;horned hare&quot; - Joris Hoefnagel, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Animalia_Qvadrvpedia_et_Reptilia_%28Terra%29_Plate_XLVII.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Stories or descriptions of animal hybrids have appeared in many cultures worldwide. A 13th-century Persian work depicts a rabbit with a single horn, like a unicorn. In Europe, the horned rabbit appeared in Medieval and Renaissance folklore in Bavaria (the wolpertinger) and elsewhere. Natural history texts such as Historiae Naturalis de Quadrupetibus Libri (The History Book of Natural Quadrupeds) by Joannes Jonstonus (John Jonston) in the 17th century and illustrations such as Animalia Qvadrvpedia et Reptilia (Terra): Plate XLVII by Joris Hoefnagel (1522–1600) in the 16th century included the horned hare. These early scientific texts described and illustrated the hybrids as though they were real creatures, but by the end of the 18th century scientists generally rejected the idea of horned hares as a biological species.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Rabbit_shopes_papilloma_virus_3.jpg/250px-Rabbit_shopes_papilloma_virus_3.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Rabbit with Shope papilloma virus infection - WD45, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Rabbit_shopes_papilloma_virus_3.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>References to horned rabbits may originate in sightings of rabbits affected by the Shope papilloma virus, named for Richard E. Shope, M.D., who described it in a scientific journal in 1933. Shope initially examined wild cottontail rabbits that had been shot by hunters in Iowa and later examined wild rabbits from Kansas. They had &quot;numerous horn-like protuberances on the skin over various parts of their bodies. The animals were referred to popularly as &#x27;horned&#x27; or &#x27;warty&#x27; rabbits.&quot; Legends about horned rabbits also occur in Asia and Africa as well as Europe, and researchers suspect the changes induced by the virus might underlie at least some of those tales.</p></section>
+<section class="part"><p>In Central America, mythological references to a horned rabbit creature can be found in Huichol legends. The Huichol oral tradition has passed down tales of a horned rabbit and of the deer getting horns from the rabbit. The rabbit and deer were paired, though not combined as a hybrid, as day signs in the calendar of the Mesoamerican period of the Aztecs, as twins, brothers, even the sun and moon.</p></section>
+<section class="part"><h2>Douglas variant</h2></section>
+<section class="part"><p>The New York Times attributes the American jackalope&#x27;s origin to a 1932 hunting outing involving Douglas Herrick (1920–2003) of Douglas, Wyoming. Herrick and his brother had studied taxidermy by mail order as teenagers, and when the brothers returned from a hunting trip for jackrabbits, Herrick tossed a carcass into the taxidermy store, where it came to rest beside a pair of deer antlers. The accidental combination of animal forms sparked Herrick&#x27;s idea for a jackalope. The first jackalope the brothers put together was sold for $10 to Roy Ball, who displayed it in Douglas&#x27; La Bonte Hotel. The mounted head was stolen in 1977. The jackalope became a popular local attraction in Douglas, where the Chamber of Commerce issues Jackalope Hunting Licenses to tourists. The tags are good for hunting during official jackalope season, which occurs for only one day: June 31 (a nonexistent date as June has 30 days), from midnight to 2 a.m. The hunter must have an IQ greater than 50 but not over 72. Thousands of &quot;licenses&quot; have been issued. In Herrick&#x27;s home town of Douglas, there is an 8-foot (2.4 m) statue of a jackalope, and the town hosts an annual Jackalope Days Celebration in early June.</p></section>
+<section class="part"><p>Building on the Herrick&#x27;s success, Frank English of Rapid City, South Dakota has made and sold many thousands of jackalopes since retiring from the Air Force in 1981. He is the only supplier of the altered animal heads to Cabela&#x27;s, a major outdoor-theme retail company. His standard jackalopes and &quot;world-record&quot; jackalopes sell for about $150.</p></section>
+<section class="part"><p>In Man and Beast in American Comic Legend, folklorist Richard Dorson recounts the Douglas variant but also an alternative that will &quot;surely infuriate the residents of Douglas.&quot;. According to Dorson, in Mythical Creatures of the North Country (1969), historian Walker D. Wyman acknowledged the existence of what he called the Alkali Area Jackalope of the western United States. However, he expressed doubt that it predated the Jack-pine Jackalope of Minnesota and Wisconsin, &quot;a mythological throwback that defies even the most competent biologists of the region.&quot; Wyman claimed there were three known specimens of this primary jackalope—in Augusta in west-central Wisconsin; Cornucopia, along the south shore of Lake Superior; and in a north shore museum and lumber camp— all &quot;presumably shot by careless hunters during the deer season.&quot;</p></section>
+<section class="part"><p>In a 1978 revision and expansion of his book, which includes material on the rubberado porcupine, the snoligoster, the three-tailed bavalorus, the squonk, and many other creatures, Wyman devotes four pages to the jackalope. In a turnabout from his earlier claims of a North Country origin for the antlered hare, he says, &quot;The center of its vast range seems to be Wyoming.&quot; Evidence of wide dispersal of Lepus antilocapra wyomingensis from its original range, he claims, are labels such as &quot;Tioga, Pennsylvania,&quot; and &quot;Hongkong&quot; stamped on mounted jackalope heads in barrooms across the United States.</p></section>
+<section class="part"><h2>Tall tales</h2></section>
+<section class="part"><p>The jackalope is subject to many outlandish and largely tongue-in-cheek claims embedded in tall tales about its habits. Jackalopes are said to be so dangerous that hunters are advised to wear stovepipes on their legs to keep from being gored. Stores in Douglas sell jackalope doe milk, but The New York Times questions its authenticity on grounds that milking a jackalope is known to be fraught with risk. One of the ways to catch a jackalope is to entice it with whiskey, the jackalope&#x27;s beverage of choice.</p></section>
+<section class="part"><p>The jackalope can imitate the human voice, according to legend. During the days of the Old West, when cowboys gathered by the campfires singing at night, jackalopes could be heard mimicking their voices or singing along, usually as a tenor. It is credited with being able to &quot;throw its voice&quot;, and mimic the calls and cries of many mammals, even a chainsaw. It is said that jackalopes, the rare Lepus antilocapra, breed only during lightning flashes and that their antlers make the act difficult despite the hare&#x27;s reputation for fertility. Even the ordinary jackalope only mates during lightning storms, such breeding habits accounting for their scarcity.</p></section>
+<section class="part"><h2>Official recognition</h2></section>
+<section class="part"><p>In 2005, the legislature of Wyoming considered a bill to make the jackalope the state&#x27;s official mythological creature. It passed the House by a 45–12 margin, but the session ended before the Senate could take up the bill, which died. In 2013, following the death of the bill&#x27;s sponsor, Dave Edwards, the state legislature reintroduced the bill. It again passed the House but died in the rules committee of the Senate. In 2015, three state representatives put forth the jackalope proposal again, this time as House Bill 66, and again it passed the House but died in a Senate committee. One of the co-sponsors, Dan Zwonitzer, said, &quot;I’ll keep bringing it back until it passes.&quot;</p></section>
+<section class="part"><p>In 2014, the Wyoming Lottery adopted a jackalope logo for its lottery tickets and marketing materials. Lottery officials chose the fictitious animal, which they named YoLo, over the bucking horse and other state symbols.</p></section>
+<section class="part"><p>The United States Postal Service includes a jackalope in its 2027 Mythical Creatures stamp series.</p></section>
+<section class="part"><h2>In popular culture</h2></section>
+<section class="part"><p>Since Herrick and his brother began selling manipulated taxidermy heads in the 1930s, such trophies, as well as jackalope postcards and related gift-shop items, can be found in many places beyond Douglas. The student magazine of the Santa Fe University of Art and Design in New Mexico is called The Jackalope. On the other side of the world, The Hop Factory craft beer cafe in Newcastle, Australia, uses a leaping jackalope as its logo. In 1986, James Abdnor, a senator from South Dakota, gave U.S. president Ronald Reagan a stuffed jackalope (rabbit head with antlers) during a presidential campaign stop in Rapid City.</p></section>
+<section class="part"><p>Many books, including a large number written for children, feature the jackalope. A search for &quot;jackalope&quot; in the WorldCat listings of early 2015 produced 225 hits, including 57 for books. Among them is Juan and the Jackalope: A Children&#x27;s Book in Verse by Rudolfo Anaya. The WorldCat summary of Anaya&#x27;s book says: &quot;Competing for the hand of the lovely Rosita and her rhubarb pie, Juan rides a Jackalope in a race against Pecos Bill.&quot; A short story, &quot;Jackalope Wives&quot; by Ursula Vernon, has been nominated for a 2014 Nebula Award.</p></section>
+<section class="part"><p>The psychonaut Terence McKenna claimed to have encountered a jackalope in the gardens of the Esalen Institute.</p></section>
+<section class="part"><p>Musicians have used the jackalope in various ways. R. Carlos Nakai, a Native American flute player, formerly belonged to a group called Jackalope. In the late 1980s, it performed what Nakai called &quot;synthacousticpunkarachiNavajazz&quot;, which combined &quot;improvisation, visual art, storytelling, dance and dramatic theatrical effects.&quot; Nakai said he wanted people to dream as they listened to the music. Jakalope is a Canadian alternative pop/rock group formed in 2003 by Dave &quot;Rave&quot; Ogilvie. The band Miike Snow uses the jackalope as its logo. Band member Andrew Wyatt said during an interview in 2012 that the logo was meant to signify experiment and adventure. Of the 225 Worldcat hits resulting from a search for &quot;jackalope&quot;, 95 were related to music.</p></section>
+<section class="part"><p>Jackalopes have appeared in movies and on television. In the 1990s, a jackalope named &quot;Jack Ching Bada Bing&quot; was a recurring character in a series of sketches on the television shows America&#x27;s Funniest Home Videos and America&#x27;s Funniest People. The show&#x27;s host, Dave Coulier, voiced the rascally hybrid. In 2003, Pixar featured a jackalope in the short animation Boundin&#x27;. The jackalope gave helpful advice to a lamb who was feeling sad after being shorn. In the Star Trek universe, the &quot;bunnicorn&quot; of Planet Nepenthe resembles a jackalope, and can be briefly seen in the seventh episode of Star Trek: Picard season one, released in 2020.</p></section>
+<section class="part"><p>Jackalopes have appeared in video games. In Red Dead Redemption, the player is able to hunt and skin jackalopes. Jackalopes are part of the action in Guild Wars 2.</p></section>
+<section class="part"><p>A low-budget jackalope mockumentary, Stagbunny, aired in Casper and Douglas in 2006. The movie included interviews with the owner of a Douglas sporting goods store who claimed to harbor a live jackalope on his premises and with a paleontologist who explained the natural history of the jackalope and its place in the fossil record.</p></section>
+<section class="part"><p>Beginning in 1997, the Central Hockey League included a team called the Odessa Jackalopes. The team joined the South Division of the North American Hockey League before the 2011–12 season. An Odessa sports writer expressed concern about the team&#x27;s name, which he found insufficiently intimidating and which sounded like &quot;something you might eat for breakfast.&quot;</p></section>
+<section class="part"><p>Jackalope Brewing Company, the first commercial brewery in Tennessee founded by women, opened in Nashville in 2011. Its craft beers include Thunder Ann, Sarka, Fennario, Bearwalker, and Lovebird.</p></section>
+<section class="part"><p>The 2020 Japanese web series MILGRAM by DECO*27 and Takuya Yamanaka features a talking jackalope, simply named Jackalope, who serves as a sort of host and narrator figure parallel with the viewer insert character Es.</p></section>
+<section class="part"><h2>Scholarly interpretations</h2></section>
+<section class="part"><p>Folklorist John A. Gutowski sees in the Douglas jackalope an example of an American tall tale publicized by a local community that seeks wider recognition. Through a combination of hoax and media activity, the town or other community draws attention to itself for social or economic reasons. A common adjunct to this activity involves the creation of an annual festival to perpetuate the town&#x27;s association with the local legend.</p></section>
+<section class="part"><p>Gutowski finds evidence of what he calls the &quot;protofestival&quot; pattern throughout the United States. In addition to the jackalope, his examples include the sea serpent of Nantucket, which in 1937 led to &quot;stories of armadas hunting the monster, and footprint discoveries by local businessmen&quot;, accompanied by wide publicity. In similar fashion, Newport, Arkansas, publicized its White River Monster, and Algiers, Louisiana, claimed to be home to a flying Devil Man. Ware, Massachusetts, drew media attention to its local reputation for alligator sightings. Perry, New York, held Silver Lake Sea Serpent Festivals based on a local hoax. The Hodag Festival in Rhinelander, Wisconsin, celebrates &quot;discovery&quot; of a prehistoric creature in a nearby pit. Willow Creek, California, hosts an annual Bigfoot Festival. Since 1950, Churubusco, Indiana, has celebrated Turtle Days, based on a story, part real and part invented, about the hunt for the Beast of Busco, a 500-pound (230 kg) snapping turtle said to be living in a nearby lake.</p></section>
+<section class="part"><p>Common to these tales, Gutowski says, is the recurring motif of the quest for the mythical animal, often a monster. The same motif, he notes, appears in American novels such as Moby Dick and Old Man and the Sea and in monster movies such as King Kong and Jaws and in world literature such as Beowulf. The monster motif also appears in tales of contemporary places outside the United States, such as Scotland, with its Loch Ness Monster. What is not global, Gutowski says, is the embrace of local monster tales by American communities that put them to use through &quot;public relations hoaxes, boisterous boosterism, and carnival atmosphere. &quot;.</p></section>
+<section class="part"><p>Folklorist Richard M. Dorson also cites the &quot;booster impulse, mingled with entrepreneurial hoaxing&quot; as the way that Douglas with its jackalope, Churubusco with its giant turtle, and other towns with their own local legends rise above anonymity. He traces the impulse and the methods to the promotional literature of colonial times that depicted North America as an earthly paradise. Much later, in the 19th century, settlers transferred that optimistic vision to the American West, where it culminated in &quot;boosterism&quot;. Although other capitalist countries advertise their products, Dorson says, &quot;.the intensity of the American ethos in advertising, huckstering, attention-getting, media-manipulating to sell a product, a personality, a town is beyond compare.&quot;</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>ابن آوى هو حيوان أسطوري من الفولكلور في أمريكا الشمالية يوصف بأنه جاكرابيت مع قرون الظباء. كلمة ابن آوى هي بورتمانتو من جاكرابيت والظباء. العديد من حوامل تحنيط ابن آوى، بما في ذلك الأصلية، مصنوعة من قرون الغزلان.</p></section>
+<section class="part"><p>في ثلاثينيات القرن العشرين، قام دوغلاس هيريك وشقيقه، وهما صيادان يتمتعان بمهارات التحنيط، بترويج ابن آوى الأمريكي عن طريق تطعيم قرون الغزلان على جثة أرنب الجاكرابيت وبيع المجموعة إلى فندق محلي في دوغلاس، وايومنغ. بعد ذلك، قاموا بتصنيع وبيع العديد من ابن آوى المشابه لمنفذ بيع بالتجزئة في ولاية داكوتا الجنوبية، ويواصل المحنطون الآخرون تصنيع الأرانب ذات القرون في القرن الحادي والعشرين. تم العثور على ابن آوى المحشو والمثبت في العديد من الحانات وأماكن أخرى في الولايات المتحدة. تبيع المتاجر التي تلبي احتياجات السياح بطاقات بريدية من ابن آوى وأدوات أخرى، وقد استخدمت الكيانات التجارية في أمريكا وأماكن أخرى كلمة ابن آوى أو شعار ابن آوى كجزء من استراتيجياتها التسويقية. ظهر ابن آوى في القصص المنشورة والقصائد والبرامج التلفزيونية وألعاب الفيديو وفيلم وثائقي ساخر منخفض الميزانية. نظرت الهيئة التشريعية في ولاية وايومنغ في مشاريع قوانين لجعل ابن آوى المخلوق الأسطوري الرسمي للولاية.</p></section>
+<section class="part"><p>قد تكون الأسطورة الأساسية لابن آوى، التي كان يبني عليها علماء التحنيط في وايومنغ، مرتبطة بقصص مماثلة في ثقافات أخرى وأزمنة تاريخية أخرى. يقترح الباحثون أن بعض حكايات الأرانب ذات القرون على الأقل مستوحاة من رؤية أرانب مصابة بفيروس الورم الحليمي شوب. يتسبب في نمو أورام تشبه القرن والقرن في أماكن مختلفة على رأس وجسم الأرنب.</p></section>
+<section class="part"><p>يرى علماء الفولكلور أن ابن آوى هو واحد من مجموعة من الحيوانات الطويلة، والمعروفة باسم المخلوقات المخيفة، وهي شائعة في ثقافة أمريكا الشمالية منذ مطلع القرن العشرين. تظهر هذه الوحوش الرائعة في القصص الطويلة وتصلح للخدع الكوميدية من قبل رجال الأعمال الذين يبحثون عن الاهتمام لثرواتهم الشخصية أو ثروة المنطقة.</p></section>
+<section class="part"><h2>الاسم</h2></section>
+<section class="part"><p>الأرانب البرية هي في الواقع أرانب برية، وليست أرانب، على الرغم من أن كلاهما من الثدييات في عائلة Leporidae. وايومنغ هي موطن لثلاثة أنواع من الأرانب البرية، كلها في جنس Lepus. هذه هي الأرانب ذات الذيل الأسود، والأرنب ذو الذيل الأبيض، والأرنب ذو الحذاء الثلجي.</p></section>
+<section class="part"><p>الظبي الاسمي ليس أي نوع من ظباء العالم القديم الحقيقي، ولكنه في الواقع الظبي ذو القرون الشوكية أو الظبي الأمريكي (Antilocapra americana)، والذي يرتبط ارتباطًا وثيقًا بالزرافة. بعض أكبر قطعان القرون الشوكية البرية، والتي توجد فقط في غرب أمريكا الشمالية، موجودة في وايومنغ. يصل طول البالغين إلى حوالي 3 أقدام (1 متر)، ويصل وزنهم إلى 150 رطلاً (68 كجم)، ويمكنهم الركض بسرعات مستدامة تقترب من 60 ميلاً في الساعة (97 كم / ساعة).</p></section>
+<section class="part"><h2>أصول</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Animalia_Qvadrvpedia_et_Reptilia_%28Terra%29_Plate_XLVII.jpg/250px-Animalia_Qvadrvpedia_et_Reptilia_%28Terra%29_Plate_XLVII.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Plate XLVII of Animalia Qvadrvpedia et Reptilia (Terra) by Joris Hoefnagel, circa 1575, showing a &quot;horned hare&quot; - Joris Hoefnagel, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Animalia_Qvadrvpedia_et_Reptilia_%28Terra%29_Plate_XLVII.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>ظهرت قصص أو أوصاف الحيوانات الهجينة في العديد من الثقافات حول العالم. يصور عمل فارسي من القرن الثالث عشر أرنبًا بقرن واحد، مثل وحيد القرن. في أوروبا، ظهر الأرنب ذو القرون في الفولكلور في العصور الوسطى وعصر النهضة في بافاريا (ولبرتينغر) وأماكن أخرى. نصوص التاريخ الطبيعي مثل Historiae Naturalis de Quadrupetibus Libri (كتاب تاريخ ذوات الأقدام الطبيعية) بقلم Joannes Jonstonus (John Jonston) في القرن السابع عشر والرسوم التوضيحية مثل Animalia Qvadrvpedia et Reptilia (Terra): اللوحة XLVII التي كتبها Joris Hoefnagel (1522–1600) في القرن السادس عشر تضمنت الأرنب ذو القرون. وصفت هذه النصوص العلمية المبكرة الأرانب البرية ووضحتها كما لو كانت مخلوقات حقيقية، ولكن بحلول نهاية القرن الثامن عشر، رفض العلماء بشكل عام فكرة الأرانب ذات القرون كنوع بيولوجي.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Rabbit_shopes_papilloma_virus_3.jpg/250px-Rabbit_shopes_papilloma_virus_3.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Rabbit with Shope papilloma virus infection - WD45, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Rabbit_shopes_papilloma_virus_3.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>قد تنشأ الإشارات إلى الأرانب ذات القرون من رؤية أرانب متأثرة بفيروس الورم الحليمي شوب، المسمى على اسم الطبيب ريتشارد إي شوب، الذي وصفه في مجلة علمية في عام 1933. قام شوب في البداية بفحص الأرانب البرية ذات الذيل القطني التي أطلق عليها الصيادون النار في ولاية أيوا، ثم فحص لاحقًا الأرانب البرية من كانساس. كان لديهم "العديد من النتوءات التي تشبه القرن على الجلد في أجزاء مختلفة من أجسادهم. وكان يُشار إلى الحيوانات عمومًا باسم الأرانب ذات القرون أو الثؤلولية". توجد أيضًا أساطير حول الأرانب ذات القرون في آسيا وإفريقيا وكذلك في أوروبا، ويشتبه الباحثون في أن التغييرات التي يسببها الفيروس قد تكمن وراء بعض هذه الحكايات على الأقل.</p></section>
+<section class="part"><p>في أمريكا الوسطى، يمكن العثور على إشارات أسطورية لمخلوق أرنب ذو قرون في أساطير هويكول. لقد تناقل تقليد Huichol الشفهي حكايات عن أرنب ذو قرون وعن الغزلان الذي يحصل على قرون من الأرنب. تم اقتران الأرنب والغزلان، على الرغم من عدم دمجهما كهجين، كعلامات النهار في تقويم فترة أمريكا الوسطى للأزتيك، كتوأم، وإخوة، وحتى الشمس والقمر.</p></section>
+<section class="part"><h2>البديل دوغلاس</h2></section>
+<section class="part"><p>تعزو صحيفة نيويورك تايمز أصل ابن آوى الأمريكي إلى نزهة صيد عام 1932 شارك فيها دوغلاس هيريك (1920-2003) في دوغلاس، وايومنغ. درس هيريك وشقيقه التحنيط عن طريق البريد عندما كانا مراهقين، وعندما عاد الأخوان من رحلة صيد للأرانب، ألقى هيريك جثة في متجر التحنيط، حيث استقرت بجانب زوج من قرون الغزلان. أثار المزيج العرضي لأشكال الحيوانات فكرة هيريك عن ابن آوى. تم بيع ابن آوى الأول الذي جمعه الأخوان معًا مقابل 10 دولارات لروي بول، الذي عرضه في فندق دوغلاس لا بونتي. سُرق الرأس المُثبت في عام 1977. وأصبح ابن آوى عامل جذب محلي شهير في دوغلاس، حيث تصدر الغرفة التجارية تراخيص صيد ابن آوى للسياح. تعتبر العلامات جيدة للصيد خلال موسم ابن آوى الرسمي، والذي يحدث ليوم واحد فقط: 31 يونيو (تاريخ غير موجود لأن شهر يونيو يتكون من 30 يومًا)، من منتصف الليل حتى الساعة 2 صباحًا. يجب أن يكون معدل ذكاء الصياد أكبر من 50 ولكن ليس أكثر من 72. وقد تم إصدار آلاف "التراخيص". يوجد في مدينة دوغلاس، مسقط رأس هيريك، تمثال ابن آوى بطول 8 أقدام (2.4 م)، وتستضيف المدينة احتفالًا سنويًا بأيام جاكالوب في أوائل يونيو.</p></section>
+<section class="part"><p>بناءً على نجاح هيريك، قام فرانك إنجليش من مدينة رابيد بولاية ساوث داكوتا بتصنيع وبيع عدة آلاف من ابن آوى منذ تقاعده من القوات الجوية في عام 1981. وهو المورد الوحيد لرؤوس الحيوانات المعدلة لشركة Cabela's، وهي شركة كبرى للبيع بالتجزئة في الهواء الطلق. ويباع ابن آوى القياسي وابن آوى "الرقم القياسي العالمي" بحوالي 150 دولارًا.</p></section>
+<section class="part"><p>في الرجل والوحش في الأسطورة الكوميدية الأمريكية، يروي عالم الفولكلور ريتشارد دورسون نسخة دوغلاس ولكنه أيضًا بديل "سيثير حنق سكان دوغلاس بالتأكيد". وفقًا لدورسون، في كتابه المخلوقات الأسطورية في بلاد الشمال (1969)، اعترف المؤرخ ووكر د. وايمان بوجود ما أسماه منطقة جاكالوب القلوية في غرب الولايات المتحدة. ومع ذلك، أعرب عن شكوكه في أنه سبق وجود جاك باين جاكالوب في مينيسوتا وويسكونسن، وهو "ارتداد أسطوري يتحدى حتى علماء الأحياء الأكثر كفاءة في المنطقة". ادعى وايمان أن هناك ثلاث عينات معروفة من ابن آوى الأساسي هذا - في أوغوستا في غرب وسط ولاية ويسكونسن؛ الوفرة، على طول الشاطئ الجنوبي لبحيرة سوبيريور؛ وفي متحف الشاطئ الشمالي ومعسكر الأخشاب - يُفترض أن جميعهم "أطلق عليهم النار صيادون مهملون خلال موسم الغزلان".</p></section>
+<section class="part"><p>في مراجعة وتوسيع لكتابه عام 1978، والذي يتضمن مواد عن النيص المطاطي، والعنكبي، والبافالورو ثلاثي الذيول، والسكوانك، والعديد من المخلوقات الأخرى، خصص وايمان أربع صفحات لابن آوى. وفي تحول عن ادعاءاته السابقة حول أصل الأرنب ذي قرن الوعل من الشمال، يقول: "يبدو أن مركز نطاقه الواسع يقع في وايومنغ". ويدعي أن الأدلة على انتشار Lepus antilocapra wyomingensis على نطاق واسع من نطاقه الأصلي هي علامات مثل "تيوجا، بنسلفانيا" و"هونج كونج" مختومة على رؤوس ابن آوى المثبتة في قاعات الحانات في جميع أنحاء الولايات المتحدة.</p></section>
+<section class="part"><h2>حكايات طويلة</h2></section>
+<section class="part"><p>يخضع ابن آوى للعديد من الادعاءات الغريبة والمضحكة إلى حد كبير والمضمنة في الحكايات الطويلة حول عاداته. ويقال إن ابن آوى خطير جدًا لدرجة أن الصيادين يُنصحون بارتداء مواسير على أرجلهم لتجنب التعرض للنطح. تبيع المتاجر في دوغلاس حليب ظبية ابن آوى، لكن صحيفة نيويورك تايمز تشكك في صحته على أساس أن حلب ابن آوى معروف بأنه محفوف بالمخاطر. إحدى طرق اصطياد ابن آوى هي إغرائه بالويسكي، وهو المشروب المفضل لدى ابن آوى.</p></section>
+<section class="part"><p>وفقًا للأسطورة، يستطيع ابن آوى تقليد صوت الإنسان. خلال أيام الغرب القديم، عندما كان رعاة البقر يتجمعون بالقرب من نيران المخيمات وهم يغنون ليلاً، كان من الممكن سماع ابن آوى وهو يقلد أصواتهم أو يغني معهم، عادةً على شكل نغمة غنائية. يُنسب إليه الفضل في قدرته على "إلقاء صوته"، وتقليد نداءات وصرخات العديد من الثدييات، حتى المنشار. يقال أن ابن آوى، وهو حيوان Lepus antilocapra النادر، لا يتكاثر إلا أثناء ومضات البرق وأن قرونه تجعل هذا الفعل صعبًا على الرغم من شهرة الأرنب بالخصوبة. حتى ابن آوى العادي يتزاوج فقط أثناء العواصف الرعدية، وهذه العادات التكاثرية هي السبب في ندرتها.</p></section>
+<section class="part"><h2>الاعتراف الرسمي</h2></section>
+<section class="part"><p>في عام 2005، نظر المجلس التشريعي في وايومنغ في مشروع قانون لجعل ابن آوى المخلوق الأسطوري الرسمي للولاية. لقد مرر في مجلس النواب بأغلبية 45-12، لكن الجلسة انتهت قبل أن يتمكن مجلس الشيوخ من تناول مشروع القانون، الذي مات. في عام 2013، بعد وفاة راعي مشروع القانون، ديف إدواردز، أعاد المجلس التشريعي للولاية تقديم مشروع القانون. تم تمريره مرة أخرى في مجلس النواب لكنه مات في لجنة القواعد بمجلس الشيوخ. في عام 2015، طرح ثلاثة من ممثلي الولايات اقتراح ابن آوى مرة أخرى، هذه المرة في مشروع قانون مجلس النواب رقم 66، ومرة ​​أخرى أقره مجلس النواب لكنه مات في لجنة بمجلس الشيوخ. وقال دان زونيتزر، أحد الرعاة المشاركين: "سأستمر في إعادته حتى يمر".</p></section>
+<section class="part"><p>في عام 2014، اعتمد يانصيب وايومنغ شعار ابن آوى لتذاكر اليانصيب والمواد التسويقية الخاصة به. اختار مسؤولو اليانصيب الحيوان الوهمي، الذي أطلقوا عليه اسم YoLo، بدلاً من الحصان الجامح ورموز الدولة الأخرى.</p></section>
+<section class="part"><p>تتضمن خدمة بريد الولايات المتحدة ابن آوى في سلسلة طوابع المخلوقات الأسطورية لعام 2027.</p></section>
+<section class="part"><h2>في الثقافة الشعبية</h2></section>
+<section class="part"><p>منذ أن بدأ هيريك وشقيقه في بيع رؤوس التحنيط التي تم التلاعب بها في ثلاثينيات القرن العشرين، يمكن العثور على مثل هذه الجوائز، بالإضافة إلى بطاقات ابن آوى البريدية وعناصر متاجر الهدايا ذات الصلة، في العديد من الأماكن خارج دوغلاس. تسمى المجلة الطلابية لجامعة سانتا في للفنون والتصميم في نيو مكسيكو باسم The Jackalope. وعلى الجانب الآخر من العالم، يستخدم مقهى The Hop Factory للبيرة الحرفية في نيوكاسل، أستراليا، ابن آوى القافز كشعار له. في عام 1986، أعطى جيمس أبدنور، عضو مجلس الشيوخ عن ولاية داكوتا الجنوبية، للرئيس الأمريكي رونالد ريغان ابن آوى محشوًا (رأس أرنب بقرون) أثناء توقف الحملة الانتخابية الرئاسية في مدينة رابيد.</p></section>
+<section class="part"><p>تحتوي العديد من الكتب، بما في ذلك عدد كبير من الكتب المكتوبة للأطفال، على ابن آوى. أدى البحث عن "ابن آوى" في قوائم WorldCat في أوائل عام 2015 إلى إنتاج 225 نتيجة، بما في ذلك 57 للكتب. من بينها خوان وجاكالوبي: كتاب شعري للأطفال بقلم رودولفو أنايا. يقول ملخص WorldCat لكتاب أنايا: "يتنافس خوان على يد روزيتا الجميلة وفطيرة الراوند الخاصة بها، ويركب جاكالوب في سباق ضد بيكوس بيل". تم ترشيح قصة قصيرة بعنوان "زوجات ابن آوى" للكاتبة أورسولا فيرنون لجائزة نيبولا لعام 2014.</p></section>
+<section class="part"><p>ادعى الرائد النفسي تيرينس ماكينا أنه واجه ابن آوى في حدائق معهد Esalen.</p></section>
+<section class="part"><p>استخدم الموسيقيون ابن آوى بطرق مختلفة. آر كارلوس ناكاي، عازف فلوت أمريكي أصلي، كان ينتمي سابقًا إلى مجموعة تسمى جاكالوبي. في أواخر الثمانينيات، قدمت ما أسماه ناكاي "synthacousticpunkarachiNavajazz"، والذي جمع بين "الارتجال والفنون البصرية وسرد القصص والرقص والمؤثرات المسرحية الدرامية". وقال ناكاي إنه يريد أن يحلم الناس وهم يستمعون إلى الموسيقى. Jakalope هي مجموعة بوب/روك كندية بديلة تشكلت في عام 2003 على يد ديف "راف" أوجيلفي. تستخدم فرقة Miike Snow ابن آوى كشعار لها. قال عضو الفرقة أندرو وايت خلال مقابلة في عام 2012 إن الشعار كان للدلالة على التجربة والمغامرة. من بين 225 نتيجة لـ Worldcat الناتجة عن البحث عن "jackalope"، كانت 95 منها مرتبطة بالموسيقى.</p></section>
+<section class="part"><p>ظهرت Jackalopes في الأفلام والتلفزيون. في التسعينيات، كان ابن آوى يُدعى "جاك تشينج بادا بينج" شخصية متكررة في سلسلة من الرسومات التخطيطية في البرامج التليفزيونية "أطرف مقاطع الفيديو المنزلية في أمريكا" و"أطرف الناس في أمريكا". قام مضيف العرض، ديف كولير، بالتعبير عن الهجين النذل. في عام 2003، قامت شركة بيكسار بعرض ابن آوى في فيلم الرسوم المتحركة القصير Boundin'. أعطى ابن آوى نصيحة مفيدة للخروف الذي كان يشعر بالحزن بعد قص شعره. في عالم ستار تريك، يشبه "الأرنب" الخاص بكوكب نيبنثي ابن آوى، ويمكن رؤيته لفترة وجيزة في الحلقة السابعة من ستار تريك: بيكارد، الموسم الأول، الذي صدر في عام 2020.</p></section>
+<section class="part"><p>ظهرت Jackalopes في ألعاب الفيديو. في Red Dead Redemption، يستطيع اللاعب اصطياد ابن آوى وجلده. يعد Jackalopes جزءًا من الأحداث في Guild Wars 2.</p></section>
+<section class="part"><p>تم بث فيلم وثائقي ساخر عن ابن آوى منخفض الميزانية بعنوان "Stagbunny" في كاسبر ودوغلاس في عام 2006. وتضمن الفيلم مقابلات مع مالك متجر دوغلاس للسلع الرياضية الذي ادعى أنه يؤوي ابن آوى حيًا في مقره ومع عالم الحفريات الذي شرح التاريخ الطبيعي لابن آوى ومكانه في السجل الأحفوري.</p></section>
+<section class="part"><p>ابتداءً من عام 1997، ضم دوري الهوكي المركزي فريقًا يُدعى Odessa Jackalopes. انضم الفريق إلى القسم الجنوبي من دوري الهوكي لأمريكا الشمالية قبل موسم 2011-12. أعرب كاتب رياضي في أوديسا عن قلقه بشأن اسم الفريق، الذي وجده غير مخيف بما فيه الكفاية والذي بدا وكأنه "شيء قد تأكله على الإفطار".</p></section>
+<section class="part"><p>تم افتتاح شركة Jackalope Brewing Company، وهي أول مصنع جعة تجاري في ولاية تينيسي أسسته النساء، في ناشفيل في عام 2011. وتشمل أنواع البيرة الحرفية الخاصة بها Thunder Ann وSarka وFennario وBearwalker وLovebird.</p></section>
+<section class="part"><p>تتميز سلسلة الويب اليابانية MILGRAM لعام 2020 من إنتاج DECO*27 وTakuya Yamanaka بوجود ابن آوى ناطق، يُسمى ببساطة Jackalope، والذي يعمل كنوع من شخصية المضيف والراوي بالتوازي مع شخصية المُدخل Es.</p></section>
+<section class="part"><h2>التفسيرات العلمية</h2></section>
+<section class="part"><p>يرى عالم الفولكلور جون أ. جوتوفسكي في ابن آوى دوغلاس مثالاً على حكاية أمريكية طويلة ينشرها المجتمع المحلي الذي يسعى إلى اعتراف أوسع. من خلال مزيج من الخدعة والنشاط الإعلامي، تجذب المدينة أو أي مجتمع آخر الانتباه إلى نفسها لأسباب اجتماعية أو اقتصادية. من العناصر المساعدة الشائعة لهذا النشاط إنشاء مهرجان سنوي لإدامة ارتباط المدينة بالأسطورة المحلية.</p></section>
+<section class="part"><p>يجد جوتوفسكي دليلاً على ما يسميه نمط "المهرجان الأولي" في جميع أنحاء الولايات المتحدة. بالإضافة إلى ابن آوى، تشمل أمثلته ثعبان البحر في نانتوكيت، والذي أدى في عام 1937 إلى "قصص عن الأساطيل التي تصطاد الوحش، واكتشافات لآثار الأقدام من قبل رجال الأعمال المحليين"، مصحوبة بدعاية واسعة النطاق. وبطريقة مماثلة، أعلنت نيوبورت بولاية أركنساس عن وحش النهر الأبيض، وزعمت الجزائر العاصمة، لويزيانا، أنها موطن لرجل شيطان طائر. لفتت وير بولاية ماساتشوستس انتباه وسائل الإعلام إلى سمعتها المحلية في مشاهدة التماسيح. أقامت مدينة بيري في نيويورك مهرجانات Silver Lake Sea Serpent بناءً على خدعة محلية. يحتفل مهرجان هودج في راينلاندر بولاية ويسكونسن، بـ "اكتشاف" مخلوق من عصور ما قبل التاريخ في حفرة قريبة. تستضيف ويلو كريك، كاليفورنيا، مهرجان بيج فوت السنوي. منذ عام 1950، تحتفل تشوروبوسكو بولاية إنديانا بأيام السلاحف، استنادًا إلى قصة، جزء منها حقيقي وجزء آخر مخترع، حول مطاردة وحش بوسكو، وهو سلحفاة تزن 500 رطل (230 كجم) يقال إنها تعيش في بحيرة قريبة.</p></section>
+<section class="part"><p>يقول جوتوفسكي إن القاسم المشترك بين هذه الحكايات هو الفكرة المتكررة للبحث عن الحيوان الأسطوري، الذي غالبًا ما يكون وحشًا. ويشير إلى أن نفس الفكرة تظهر في الروايات الأمريكية مثل موبي ديك والعجوز والبحر وفي أفلام الوحوش مثل كينغ كونغ وجوز وفي الأدب العالمي مثل بيوولف. تظهر فكرة الوحش أيضًا في حكايات الأماكن المعاصرة خارج الولايات المتحدة، مثل اسكتلندا، مع وحش بحيرة لوخ نيس. يقول جوتوفسكي إن الأمر غير العالمي هو احتضان المجتمعات الأمريكية لحكايات الوحوش المحلية التي تستخدمها من خلال "خدع العلاقات العامة، والتعزيز الصاخب، وأجواء الكرنفال".</p></section>
+<section class="part"><p>يستشهد عالم الفولكلور ريتشارد إم دورسون أيضًا بـ "الدافع المعزز الممزوج بخدعة ريادة الأعمال" باعتباره الطريقة التي ترتفع بها دوغلاس مع ابن آوى، وشوروبوسكو مع سلحفاتها العملاقة، والمدن الأخرى ذات الأساطير المحلية الخاصة بها فوق عدم الكشف عن هويتها. إنه يتتبع الدافع والأساليب إلى الأدب الترويجي في العصر الاستعماري الذي صور أمريكا الشمالية على أنها جنة أرضية. وبعد ذلك بوقت طويل، في القرن التاسع عشر، نقل المستوطنون تلك الرؤية المتفائلة إلى الغرب الأمريكي، حيث بلغت ذروتها في "التعزيز". على الرغم من أن الدول الرأسمالية الأخرى تعلن عن منتجاتها، يقول دورسون، "...إن شدة الروح الأمريكية في الإعلان، والمتاجرة، وجذب الانتباه، والتلاعب الإعلامي لبيع منتج، أو شخصية، أو مدينة لا يمكن مقارنتها."</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="drop-bear">Drop bear</a></div></div></div>
+
+<div class="rate" data-k="jackalope" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Jackalope" target="_blank" rel="noopener">Wikipedia &mdash; Jackalope</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: CGP Grey, CC BY 2.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Jackalope" target="_blank" rel="noopener">ويكيبيديا &mdash; Jackalope</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: CGP Grey, CC BY 2.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

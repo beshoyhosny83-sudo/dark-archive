@@ -1,0 +1,283 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Jor-El" data-title-ar="Jor-El"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jor-El &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/jor-el"><meta property="og:url" content="https://strange-history.pages.dev/jor-el"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Jor-El"><meta property="og:description" content="Created by writer Jerry Siegel and artist Joe Shuster, Jor-El first appeared in the Superman newspaper comic strip in 1939.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Haunted places" data-ar="الأماكن المسكونة">Haunted places</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Haunted places" data-ar="الأماكن المسكونة">Haunted places</div><h1 data-en="Jor-El" data-ar="Jor-El">Jor-El</h1>
+<p class="hook" data-en="Jor-El is a character appearing in American comic books published by DC Comics." data-ar="">Jor-El is a character appearing in American comic books published by DC Comics.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>10 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,207 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Jor-El is a character appearing in American comic books published by DC Comics. Created by writer Jerry Siegel and artist Joe Shuster, Jor-El first appeared in the Superman newspaper comic strip in 1939.</p></section>
+<section class="part"><p>Jor-El is Superman&#x27;s biological father, the husband of Lara, and a leading scientist on the planet Krypton before its destruction. He foresees his planet&#x27;s fate but is unable to convince his colleagues in time to rescue most of Krypton&#x27;s inhabitants. Jor-El is able to save his infant son Kal-El (Superman) by launching him towards Earth in a homemade spaceship just moments before Krypton explodes. When Superman later constructs his headquarters, the Fortress of Solitude, he honors his biological parents with the inclusion of a statue of Jor-El and Lara holding up a globe of Krypton. The fortress also holds a holographic copy of Jor-El&#x27;s consciousnesses, letting Superman interact with his father for advice and knowledge.</p></section>
+<section class="part"><p>Jor-El was portrayed by Marlon Brando in the films Superman and Superman II. Archival footage cut from the prior films was used with the permission of Brando&#x27;s estate to insert the deceased Brando into 2006&#x27;s Superman Returns in a reprise of the role. Terence Stamp played the voice of Jor-El in the television series Smallville and was portrayed by Julian Sands. The character was then portrayed by Russell Crowe in the DC Extended Universe film Man of Steel (2013) and by Bradley Cooper in the DC Universe film Superman (2025). Angus Macfadyen portrayed the character in the first season of the television series Superman &amp; Lois.</p></section>
+<section class="part"><h2>Precursor (New Adventure Comics)</h2></section>
+<section class="part"><p>Joe Shuster and Jerry Siegel, the creators of both Superman and Jor-L, first introduced a character named Jor-L in 1936, more than a year before the first Superman story was published. The original Jor-L appeared in New Adventure Comics (released in 1936, cover-dated January 1937), a re-titled issue #12 of the previous New Comics, which would be re-titled again, starting with issue #32, as the 45-year-long Adventure Comics series.</p></section>
+<section class="part"><p>Featured in the four-page Shuster and Siegel strip Federal Men, this Jor-L is not an extraterrestrial but, instead, a far-future &quot;ace sleuth&quot; in the service of &quot;Interplanetary Federation Headquarters&quot;. The character battles &quot;Nira-Q&quot;, the outer-space-faring &quot;bandit queen&quot;, in the year 3000 A.D. The 1936 Jor-L exists as part of a story within a story, as Shuster and Siegel&#x27;s strip presents the tale as a scientist&#x27;s forecast of future crime-fighting told to the contemporary 1930s-era G-man heroes of Federal Men.</p></section>
+<section class="part"><h2>Golden Age and Silver Age versions</h2></section>
+<section class="part"><p>Jor-El was first referred to indirectly in Action Comics #1 in 1938, which only mentioned a scientist who sends his son to Earth. He made his first full-fledged appearance in the Superman newspaper comic strip on January 16, 1939, where his name was spelled as Jor-L. His name first appeared as being spelled Jor-el in the Superman novel The Adventures of Superman (1942), written by George Lowther. Later comic books capitalized the &quot;E&quot; in &quot;El.&quot; Jor-El&#x27;s first appearance in a comic book was in More Fun Comics #101.</p></section>
+<section class="part"><p>In the 1960s, now known as part of the Silver Age of Comic Books, DC Comics introduced to its superhero stories the fictional concept of different versions of characters from real-world publication history existing in separate &quot;universes&quot; that could communicate with each other. As DC developed this concept through further stories, the version of Superman&#x27;s father during the previous Golden Age of Comic Books was identified as Jor-L, matching the original spelling of the character&#x27;s name, who lived on the Krypton of the Earth-Two &quot;universe&quot; (derived from the versions of characters and stories that appeared during the earlier Golden Age period of publication history). In contrast, the concept presented Jor-El as no longer another spelling of the same name but a different character entirely: the father of the then-contemporary Silver Age version of Superman, who lived on the Krypton of Earth-One (used to describe the setting for then-current Silver Age stories and characters, some of which had been substantially changed from their Golden Age versions).</p></section>
+<section class="part"><p>A retelling of Superman&#x27;s origin story in 1948 first delved into detail about Jor-El. However, his formal and more familiar Silver Age aspects were firmly established starting in the late 1950s. Over the course of the next several decades, there was a definitive summarization in the miniseries World of Krypton in 1979 (not to be confused with the similarly-named post-Crisis on Infinite Earths late-1980s comic miniseries).</p></section>
+<section class="part"><p>As presented in the World of Krypton miniseries and other stories from the Silver Age of Comic Books, Jor-El is Krypton&#x27;s leading scientist, inventing, among other devices, a self-titled hovercar. He also discovers a parallel plane of existence which he calls the Phantom Zone and invents a device that can open portals to it. This device gets him a seat on the Science Council, Krypton&#x27;s ruling body. He lives in Krypton&#x27;s major city of Kryptonopolis.</p></section>
+<section class="part"><p>Even before Jor-El&#x27;s birth, the House of El is renowned for its contributions to Kryptonian society. Ancestors of Jor-El include Val-El, a famed explorer; Sul-El, the inventor of Krypton&#x27;s first telescope; Tala-El, the author of Krypton&#x27;s first planetary constitution; Hatu-El, the inventor of Krypton&#x27;s first electromagnet and electric motor; and Gam-El, who is credited with pioneering modern Kryptonian architecture.</p></section>
+<section class="part"><p>Jor-El has two brothers: Zor-El, who lives in Argo City and eventually becomes the father of Kara, alias Supergirl, and an identical twin brother named Nim-El, who lives in Kandor. In several stories, Jor-El&#x27;s father is established as Jor-El I, and his mother as Nimda (née An-Dor). Jor-El eventually meets and marries Lara, the daughter of Lor-Van and a young astronaut in Krypton&#x27;s fledgling space program, which is shut down after Jax-Ur destroys Krypton&#x27;s moon Wegthor.</p></section>
+<section class="part"><p>When Krypton begins experiencing a series of earthquakes, Jor-El investigates. He soon discovers, to his horror, that Krypton&#x27;s core is extremely unstable and radioactive, and will eventually reach critical mass and explode, taking the entire planet and its populace with it. Jor-El tries to convince the members of the Science Council of this impending disaster and urges re-establishing Krypton&#x27;s space program so giant spacecraft can be built to carry the populace to another habitable world. However, the Council is dismissive of Jor-El&#x27;s findings and refuses to consider evidence of his claims. Some go so far as to accuse Jor-El of plotting to overthrow the Council, as Dru-Zod had tried and failed to do so years earlier.</p></section>
+<section class="part"><p>Around the time he discovers Krypton&#x27;s impending doom, Jor-El meets his own son Kal-El without realizing it, after Kal-El accidentally travels back in time. There are a small number of Kryptonians who believe Jor-El and put together a large ark ship to evacuate Kandor&#x27;s population, but when the city is unexpectedly shrunken and stolen by Brainiac, Jor-El loses his only chance to save any of Krypton&#x27;s people from their impeding deaths.</p></section>
+<section class="part"><p>Jor-El resorts to researching a means of getting his own family to safety. This work includes launching several smaller test rockets; one of these rockets includes the family dog Krypto. However, as time runs short, Jor-El only has a craft large enough to carry his infant son Kal-El. He decides to send Kal-El to Earth, having determined through scientific analysis that he will gain superhuman powers under Earth&#x27;s yellow sun and lower gravity. As Krypton goes through its final destructive stages, Jor-El and Lara place their son in the rocket and launch him towards Earth, mere seconds before they are killed when Krypton&#x27;s core implodes and the planet is instantly destroyed. It is later revealed that Jor-El had asked Lara to leave with their son, as there was just enough room for her in his spacecraft, but his wife had refused, wanting to give their son the best chance possible to survive.</p></section>
+<section class="part"><h2>Post-Crisis</h2></section>
+<section class="part"><p>After the 1985–1986 miniseries Crisis on Infinite Earths and John Byrne&#x27;s 1986 miniseries The Man of Steel rewrote Superman&#x27;s origins, details about Jor-El&#x27;s background and character were changed. In Byrne&#x27;s version, Jor-El inhabits a cold and emotionally sterile Krypton where even bodily contact is forbidden. Indeed, Jor-El himself is considered a &quot;throwback&quot; for expressing emotions toward Lara and favoring the less sterilized days of past Kryptonian eras. Another change in this version is Jor-El genetically altering his son&#x27;s fetus (gestating in a &quot;birthing matrix&quot;) to allow him to leave Krypton (in this version of the mythos, Kryptonians are genetically &quot;bonded&quot; to the planet itself, not allowing them to leave) and attaching a warp engine to the matrix instead of constructing a ship wholesale. The result is that Kal-El is &quot;born&quot; when the birthing matrix opens on Earth.</p></section>
+<section class="part"><p>In the 1990s series Starman Jor-El meets a time-traveling Jack Knight and Mikaal Tomas, two individuals who both bear at various points the name &quot;Starman&quot;, and are accidentally sent 70 years back in time and hurled across space. Jor-El thereby first learns of Earth&#x27;s existence; in return, Jor-El helps Knight and Tomas escape from his overbearing father Seyg-El.</p></section>
+<section class="part"><p>In the 2004 miniseries Superman: Birthright, Jor-El, along with Krypton and Lara, was, more or less, reinstated to his Silver Age versions, though with such updated touches as Lara contributing equally to the effort of sending Kal-El, once again an infant while on Krypton, to Earth. In this version, Jor-El discovers Earth moments before launching his son&#x27;s spacecraft. Also, the conclusion of the miniseries has the adult Superman, on Earth, seeing his parents through Lex Luthor&#x27;s time-space communicator, and on Krypton, seconds before its destruction, Jor-El and Lara see their son alive and well on Earth and know that their efforts are successful. As with Byrne&#x27;s conflicting view of Krypton, the Birthright origins of Jor-El, Krypton, and Luthor have been retconned, and, following Infinite Crisis, they are no longer valid in comics canon.</p></section>
+<section class="part"><p>However, a more recent storyline co-written by Geoff Johns and Superman director Richard Donner presented yet another version of Jor-El and Krypton which reintroduced General Zod and the Phantom Zone criminals. With art by Adam Kubert, Jor-El is depicted for the first time with a beard and the design of Kryptonian society is distinct yet again from Birthright and Man of Steel, incorporating elements of Donner&#x27;s work on the first two Christopher Reeve films, in particular the notion of Krypton&#x27;s Council threatening Jor-El with harsh penalty of exile to the Phantom Zone if he is to make public his predictions of their planet&#x27;s imminent doom or otherwise attempt to &quot;create a climate of panic.&quot;</p></section>
+<section class="part"><p>Jor-El is shown here to have been mentored by friend and noted scientist Non, who corroborates Jor-El&#x27;s findings regarding Krypton&#x27;s impending destruction, when the two are arrested and brought to trial before the Council by Zod and Ursa. When Non defies the Council&#x27;s dire prohibitions and elects to spread the word of the coming apocalypse, he is abducted by Council agents and apparently lobotomized, thus explaining the character&#x27;s mute simple-mindedness, brutality and destructiveness in line with Jack O&#x27;Halloran&#x27;s performance as Non in the first two Reeve films. Appalled, Zod and Ursa propose to Jor-El that they band together and overthrow the Council, but Jor-El will have none of it. When their murderous insurrection fails, the Council forces Jor-El to exile them to the Phantom Zone and never speak of his findings again, lest he face the same fate. For this perceived betrayal, Zod declares that he will escape and conquer Krypton (confident that Jor-El will discover some way to save the planet) and force the scientist and his son to kneel before him one day.</p></section>
+<section class="part"><p>Having been re-built via a Kryptonian crystal during the One Year Later story arc, the current version of the Fortress of Solitude, which is also designed to essentially be visually identical to the Donner and Bryan Singer films, now contains an advanced interactive &quot;recording&quot; of Jor-El which, although visually dissimilar to Marlon Brando, is otherwise identical in function to that featured in Superman Returns.</p></section>
+<section class="part"><p>Superman/Batman #50 presents Jor-El sending a probe to Earth that makes contact with Thomas Wayne while he is on a drive with a pregnant Martha, the probe holographically transmitting Thomas&#x27; consciousness to Krypton so that Jor-El can better learn what kind of world Earth is to help him decide which of many possible candidates he should send his son to. Thomas tells Jor-El that the people of Earth are not perfect, but are essentially a good and kind race who will raise the child right, convincing Jor-El to send Kal-El there. Thomas records his encounter in a diary, which is discovered by his son Bruce Wayne in the present day.</p></section>
+<section class="part"><h2>&quot;The New 52&quot; and &quot;DC Rebirth&quot;</h2></section>
+<section class="part"><p>Following two line-wide revisions of DC superhero comic books, branded by DC Comics as &quot;The New 52&quot; and &quot;DC Rebirth&quot;, Jor-El was revised to be still alive due to being rescued by Doctor Manhattan. After being nursed back to health by locals, Jor-El sees firsthand the atrocities of man and becomes Mister Oz. Jor-El becomes dissatisfied with humanity and attempts to force his son and his family to leave in the belief that Earth cannot be saved, but when Superman forces him to acknowledge that he is attacking his own son, he withdraws. It is later established that Jor-El is a member of the Circle, a clandestine organization composed of powerful cosmic beings and intergalactic rulers including Appa Ali Apsa, Sardath, and Rogol Zaar, the being who destroyed Krypton. Jor-El is later discovered to have created Rogol Zaar and is transported back in time to die.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>Jor-El هي شخصية تظهر في الكتب المصورة الأمريكية التي تنشرها دي سي كوميكس. تم إنشاء Jor-El بواسطة الكاتب جيري سيجل والفنان جو شوستر، وظهر لأول مرة في القصص المصورة لصحيفة سوبرمان في عام 1939.</p></section>
+<section class="part"><p>Jor-El هو الأب البيولوجي لسوبرمان، وزوج لارا، وعالم رائد على كوكب كريبتون قبل تدميره. إنه يتوقع مصير كوكبه لكنه غير قادر على إقناع زملائه في الوقت المناسب لإنقاذ معظم سكان كريبتون. Jor-El قادر على إنقاذ ابنه الرضيع Kal-El (سوبرمان) من خلال إطلاقه نحو الأرض في مركبة فضائية محلية الصنع قبل لحظات من انفجار الكريبتون. عندما قام سوبرمان لاحقًا ببناء مقره الرئيسي، قلعة العزلة، قام بتكريم والديه البيولوجيين بإدراج تمثال لجور-إل ولارا يحملان كرة كروية من الكريبتون. تحتوي القلعة أيضًا على نسخة ثلاثية الأبعاد من وعي Jor-El، مما يسمح لسوبرمان بالتفاعل مع والده للحصول على المشورة والمعرفة.</p></section>
+<section class="part"><p>قام مارلون براندو بدور جور-إل في فيلمي سوبرمان وسوبرمان الثاني. تم استخدام لقطات أرشيفية مقطوعة من الأفلام السابقة بإذن من ملكية براندو لإدراج براندو المتوفى في فيلم عودة سوبرمان لعام 2006 في تكرار للدور. لعب Terence Stamp صوت Jor-El في المسلسل التلفزيوني سمولفيل وقام بدور جوليان ساندز. تم بعد ذلك تصوير الشخصية بواسطة راسل كرو في فيلم DC Extended Universe Man of Steel (2013) وبرادلي كوبر في فيلم DC Universe Superman (2025). قام أنجوس ماكفادين بتصوير الشخصية في الموسم الأول من المسلسل التلفزيوني سوبرمان ولويس.</p></section>
+<section class="part"><h2>السلائف (كاريكاتير المغامرة الجديدة)</h2></section>
+<section class="part"><p>قدم جو شوستر وجيري سيجل، مبتكرا كل من سوبرمان وجور-إل، لأول مرة شخصية تدعى جور-إل في عام 1936، أي قبل أكثر من عام من نشر أول قصة لسوبرمان. ظهر Jor-L الأصلي في New Adventure Comics (تم إصداره في عام 1936، وبتاريخ الغلاف في يناير 1937)، وهو إصدار أعيدت تسميته رقم 12 من New Comics السابقة، والذي سيتم إعادة تسميته مرة أخرى، بدءًا من الإصدار رقم 32، باعتباره سلسلة Adventure Comics التي تبلغ مدتها 45 عامًا.</p></section>
+<section class="part"><p>ظهر Jor-L هذا في شريط Shuster and Siegel الفيدرالي المكون من أربع صفحات، وهو ليس كائنًا من خارج كوكب الأرض ولكنه بدلاً من ذلك "محقق محترف" في المستقبل البعيد في خدمة "مقر اتحاد الكواكب". تقاتل الشخصية "Nira-Q"، "ملكة قطاع الطرق" التي تسافر إلى الفضاء الخارجي، في عام 3000 بعد الميلاد. توجد Jor-L عام 1936 كجزء من قصة داخل قصة، حيث يقدم شريط Shuster وSiegel الحكاية كتنبؤ عالم لمكافحة الجريمة في المستقبل رواه أبطال G-man المعاصرون في حقبة الثلاثينيات من الرجال الفيدراليين.</p></section>
+<section class="part"><h2>إصدارات العصر الذهبي والعصر الفضي</h2></section>
+<section class="part"><p>تمت الإشارة إلى Jor-El لأول مرة بشكل غير مباشر في Action Comics #1 عام 1938، والذي ذكر فقط عالمًا أرسل ابنه إلى الأرض. ظهر لأول مرة في القصص المصورة بصحيفة سوبرمان في 16 يناير 1939، حيث تمت كتابة اسمه كـ Jor-L. ظهر اسمه لأول مرة على أنه مكتوب Jor-el في رواية سوبرمان مغامرات سوبرمان (1942)، التي كتبها جورج لوثر. كتبت الكتب المصورة اللاحقة حرف "E" في "El". أول ظهور لـJor-El في كتاب فكاهي كان في More Fun Comics #101.</p></section>
+<section class="part"><p>في الستينيات، المعروفة الآن كجزء من العصر الفضي للكتب المصورة، قدمت دي سي كوميكس لقصص الأبطال الخارقين المفهوم الخيالي لإصدارات مختلفة من الشخصيات من تاريخ النشر في العالم الحقيقي الموجودة في "أكوان" منفصلة يمكنها التواصل مع بعضها البعض. عندما طورت دي سي هذا المفهوم من خلال المزيد من القصص، تم تحديد نسخة والد سوبرمان خلال العصر الذهبي السابق للكتب المصورة على أنها Jor-L، مطابقة للتهجئة الأصلية لاسم الشخصية، التي عاشت في "كون" كريبتون الأرض الثانية (مشتقة من إصدارات الشخصيات والقصص التي ظهرت خلال فترة العصر الذهبي السابقة لتاريخ النشر). في المقابل، لم يعد المفهوم يقدم Jor-El على أنه لم يعد تهجئة أخرى لنفس الاسم ولكن شخصية مختلفة تمامًا: والد نسخة العصر الفضي المعاصرة آنذاك من سوبرمان، الذي عاش في كريبتون أوف إيرث-وان (يستخدم لوصف الإعداد لقصص وشخصيات العصر الفضي الحالية، والتي تم تغيير بعضها بشكل كبير عن إصدارات العصر الذهبي).</p></section>
+<section class="part"><p>إعادة سرد قصة أصل سوبرمان في عام 1948 تناولت لأول مرة التفاصيل حول Jor-El. ومع ذلك، فإن جوانب العصر الفضي الرسمية والمألوفة له قد ترسخت بقوة بدءًا من أواخر الخمسينيات. على مدار العقود العديدة التالية، كان هناك تلخيص نهائي في المسلسل القصير عالم الكريبتون في عام 1979 (يجب عدم الخلط بينه وبين المسلسل الكوميدي القصير الذي يحمل نفس الاسم بعد أزمة الأرض اللانهائية في أواخر الثمانينيات).</p></section>
+<section class="part"><p>كما تم عرضه في مسلسلات عالم الكريبتون القصيرة وقصص أخرى من العصر الفضي للكتب المصورة، فإن جور إيل هو عالم كريبتون الرائد، حيث اخترع، من بين أجهزة أخرى، عربة حوامة تحمل عنوانًا ذاتيًا. يكتشف أيضًا مستوى وجودًا موازيًا يسميه منطقة فانتوم ويخترع جهازًا يمكنه فتح بوابات لها. هذا الجهاز يمنحه مقعدًا في مجلس العلوم، الهيئة الحاكمة لكريبتون. يعيش في مدينة كريبتونوبوليس الرئيسية في كريبتون.</p></section>
+<section class="part"><p>حتى قبل ولادة Jor-El، اشتهرت عائلة El بمساهماتها في المجتمع الكريبتوني. من بين أسلاف Jor-El Val-El، المستكشف الشهير؛ سول إيل، مخترع أول تلسكوب كريبتون؛ تالا إيل، مؤلف أول دستور كوكبي لكريبتون؛ Hatu-El، مخترع أول مغناطيس كهربائي ومحرك كهربائي من كريبتون؛ وGam-El، الذي يُنسب إليه الفضل في الهندسة المعمارية الكريبتونية الحديثة الرائدة.</p></section>
+<section class="part"><p>لدى Jor-El شقيقان: Zor-El، الذي يعيش في Argo City وأصبح في النهاية والد Kara، المعروفة باسم Supergirl، وشقيق توأم متطابق اسمه Nim-El، الذي يعيش في Kandor. في العديد من القصص، تم تعريف والد Jor-El باسم Jor-El I، ووالدته باسم Nimda (née An-Dor). يلتقي Jor-El في النهاية بـ Lara ويتزوجها، ابنة Lor-Van ورائدة الفضاء الشابة في برنامج Krypton الفضائي الناشئ، والذي تم إيقافه بعد أن دمر Jax-Ur قمر Krypton Wegthor.</p></section>
+<section class="part"><p>عندما يبدأ "كريبتون" في التعرض لسلسلة من الزلازل، يحقق "جور-إل" في الأمر. سرعان ما اكتشف، مما أثار رعبه، أن قلب الكريبتون غير مستقر للغاية ومشع، وسيصل في النهاية إلى كتلة حرجة وينفجر، ويأخذ معه الكوكب بأكمله وسكانه. يحاول Jor-El إقناع أعضاء مجلس العلوم بهذه الكارثة الوشيكة ويحث على إعادة إنشاء برنامج كريبتون الفضائي حتى يمكن بناء مركبة فضائية عملاقة لنقل السكان إلى عالم آخر صالح للسكن. ومع ذلك، يرفض المجلس النتائج التي توصل إليها جور إيل ويرفض النظر في أدلة ادعاءاته. ويذهب البعض إلى حد اتهام جور إيل بالتآمر للإطاحة بالمجلس، كما حاول درو زود القيام بذلك قبل سنوات وفشل.</p></section>
+<section class="part"><p>في الوقت الذي يكتشف فيه هلاك كريبتون الوشيك، يلتقي Jor-El بابنه Kal-El دون أن يدرك ذلك، بعد أن يسافر Kal-El عن طريق الخطأ عبر الزمن. هناك عدد قليل من الكريبتونيين الذين صدقوا Jor-El وقاموا بتكوين سفينة كبيرة لإجلاء سكان Kandor، ولكن عندما تقلصت المدينة وسرقتها بشكل غير متوقع من قبل Brainiac، يفقد Jor-El فرصته الوحيدة لإنقاذ أي من أفراد Krypton من موتهم الوشيك.</p></section>
+<section class="part"><p>يلجأ Jor-El إلى البحث عن وسيلة لإيصال عائلته إلى بر الأمان. يتضمن هذا العمل إطلاق عدة صواريخ تجريبية أصغر حجمًا؛ أحد هذه الصواريخ يشمل كلب العائلة كريبتو. ومع ذلك، مع مرور الوقت، لا يملك Jor-El سوى مركبة كبيرة بما يكفي لحمل ابنه الرضيع Kal-El. قرر إرسال Kal-El إلى الأرض، بعد أن قرر من خلال التحليل العلمي أنه سيكتسب قوى خارقة تحت شمس الأرض الصفراء والجاذبية المنخفضة. بينما يمر كريبتون بمراحله التدميرية النهائية، يضع جور إيل ولارا ابنهما في الصاروخ ويطلقانه نحو الأرض، قبل ثوانٍ فقط من مقتلهما عندما ينفجر قلب كريبتون ويدمر الكوكب على الفور. تم الكشف لاحقًا أن Jor-El طلب من لارا المغادرة مع ابنهما، حيث كان هناك مساحة كافية لها في مركبته الفضائية، لكن زوجته رفضت، لأنها أرادت منح ابنهما أفضل فرصة ممكنة للبقاء على قيد الحياة.</p></section>
+<section class="part"><h2>ما بعد الأزمة</h2></section>
+<section class="part"><p>بعد المسلسل القصير 1985-1986 أزمة على الأرض اللانهائية والمسلسل القصير لجون بيرن عام 1986 الرجل الفولاذي أعاد كتابة أصول سوبرمان، تم تغيير التفاصيل حول خلفية جور-إل وشخصيته. في نسخة بيرن، يسكن Jor-El في منطقة كريبتون الباردة والعقيمة عاطفيًا، حيث يُحظر حتى الاتصال الجسدي. في الواقع، يعتبر Jor-El نفسه "ارتدادًا" للتعبير عن المشاعر تجاه لارا وتفضيل الأيام الأقل عقمًا في العصور الكريبتونية الماضية. تغيير آخر في هذا الإصدار هو تعديل Jor-El وراثيًا لجنين ابنه (الحمل في "مصفوفة الولادة") للسماح له بمغادرة الكريبتون (في هذا الإصدار من الأساطير، الكريبتونيون "مرتبطون" وراثيًا بالكوكب نفسه، ولا يسمحون لهم بالمغادرة) وربط محرك الاعوجاج بالمصفوفة بدلاً من بناء سفينة بالجملة. والنتيجة هي أن "كال إيل" "يولد" عندما تنفتح مصفوفة الولادة على الأرض.</p></section>
+<section class="part"><p>في سلسلة التسعينيات، يلتقي Starman Jor-El بجاك نايت وميكال توماس، اللذين يسافران عبر الزمن، وهما شخصان يحملان في نقاط مختلفة اسم "Starman"، ويتم إرسالهما عن طريق الخطأ 70 عامًا إلى الوراء في الزمن ويتم إلقاؤهما عبر الفضاء. وبذلك يتعلم جور إيل أولاً عن وجود الأرض؛ في المقابل، يساعد Jor-El نايت وتوماس على الهروب من والده المتسلط Seyg-El.</p></section>
+<section class="part"><p>في المسلسل القصير لعام 2004 سوبرمان: حق الميلاد، تمت إعادة Jor-El، جنبًا إلى جنب مع Krypton وLara، بشكل أو بآخر إلى إصدارات العصر الفضي، على الرغم من اللمسات المحدثة مثل مساهمة Lara بالتساوي في جهد إرسال Kal-El، مرة أخرى رضيع أثناء وجوده على Krypton، إلى الأرض. في هذا الإصدار، يكتشف Jor-El الأرض قبل لحظات من إطلاق مركبة ابنه الفضائية. أيضًا، في ختام المسلسل القصير، يرى سوبرمان البالغ، على الأرض، والديه من خلال جهاز التواصل الزماني والمكاني الخاص بـ Lex Luthor، وفي كريبتون، قبل ثوانٍ من تدميره، يرى Jor-El وLara ابنهما على قيد الحياة وبصحة جيدة على الأرض ويعرفان أن جهودهما ناجحة. كما هو الحال مع وجهة نظر بيرن المتضاربة لكريبتون، فقد تمت إعادة صياغة أصول Jor-El وKrypton وLuthor، وبعد الأزمة اللانهائية، لم تعد صالحة في قانون القصص المصورة.</p></section>
+<section class="part"><p>ومع ذلك، فإن قصة أحدث شارك في كتابتها جيف جونز ومخرج سوبرمان ريتشارد دونر قدمت نسخة أخرى من Jor-El وKrypton والتي أعادت تقديم مجرمي General Zod ومجرمي Phantom Zone. مع فن آدم كوبرت، تم تصوير Jor-El لأول مرة بلحية، ويختلف تصميم المجتمع الكريبتوني مرة أخرى عن Birthright وMan of Steel، حيث يتضمن عناصر من عمل Donner في أول فيلمين لكريستوفر ريف، ولا سيما فكرة تهديد مجلس Krypton لـ Jor-El بعقوبة قاسية بالنفي إلى منطقة Phantom Zone إذا كان يريد الإعلان عن تنبؤاته بالهلاك الوشيك لكوكبهم أو وإلا حاول "خلق مناخ من الذعر".</p></section>
+<section class="part"><p>يظهر Jor-El هنا أنه تم إرشاده من قبل صديق وعالم مشهور Non، الذي أكد النتائج التي توصل إليها Jor-El فيما يتعلق بتدمير كريبتون الوشيك، عندما تم القبض على الاثنين وتقديمهما للمحاكمة أمام المجلس بواسطة Zod وUrsa. عندما يتحدى نون الحظر الشديد الذي فرضه المجلس ويختار نشر كلمة نهاية العالم القادمة، يتم اختطافه من قبل عملاء المجلس ويتم استئصاله على ما يبدو، مما يفسر بساطة التفكير الصامت للشخصية ووحشيتها وتدميرها بما يتماشى مع أداء جاك أوهالوران في دور Non في أول فيلمين من أفلام ريف. مذعورًا، يقترح "زود" و"أورسا" على "جور-إل" أن يتحدوا معًا ويطيحوا بالمجلس، لكن "جور-إل" لن يحصل على أي شيء من ذلك. عندما يفشل تمردهم القاتل، يجبر المجلس جور إيل على نفيهم إلى منطقة الفانتوم وعدم التحدث أبدًا عن النتائج التي توصل إليها مرة أخرى، خشية أن يواجه نفس المصير. بسبب هذه الخيانة المتصورة، يعلن Zod أنه سيهرب ويهزم كريبتون (واثقًا من أن Jor-El سيكتشف طريقة ما لإنقاذ الكوكب) ويجبر العالم وابنه على الركوع أمامه يومًا ما.</p></section>
+<section class="part"><p>بعد إعادة بنائها عبر بلورة كريبتونية خلال قصة "بعد عام واحد"، فإن الإصدار الحالي من قلعة العزلة، والذي تم تصميمه أيضًا ليكون مطابقًا بشكل أساسي لأفلام دونر وبريان سينجر، يحتوي الآن على "تسجيل" تفاعلي متقدم لجور-إل والذي، على الرغم من اختلافه بصريًا عن مارلون براندو، إلا أنه مطابق في الوظيفة لذلك الذي ظهر في عودة سوبرمان.</p></section>
+<section class="part"><p>يعرض سوبرمان/باتمان #50 جور-إل وهو يرسل مسبارًا إلى الأرض يتصل بتوماس واين بينما كان يقود سيارته مع مارثا الحامل، وينقل المسبار وعي توماس إلى كريبتون بشكل ثلاثي الأبعاد حتى يتمكن جور-إل من التعرف بشكل أفضل على نوع عالم الأرض لمساعدته في تحديد أي من المرشحين المحتملين العديدين يجب أن يرسل ابنه إليه. يخبر توماس Jor-El أن سكان الأرض ليسوا مثاليين، لكنهم في الأساس عرق جيد ولطيف سيقوم بتربية الطفل بشكل صحيح، ويقنع Jor-El بإرسال Kal-El إلى هناك. يسجل توماس لقاءه في مذكرات اكتشفها ابنه بروس واين في يومنا هذا.</p></section>
+<section class="part"><h2>"الجديد 52" و"إعادة إحياء العاصمة"</h2></section>
+<section class="part"><p>بعد تنقيحين على مستوى الخط للكتب المصورة للأبطال الخارقين من DC، التي تحمل علامة DC Comics باسم "The New 52" و"DC Rebirth"، تمت مراجعة Jor-El ليظل على قيد الحياة بسبب إنقاذه من قبل دكتور مانهاتن. بعد أن استعاد جور إيل عافيته من قبل السكان المحليين، يرى عن كثب الفظائع التي يرتكبها الإنسان ويصبح السيد أوز. يصبح Jor-El غير راضٍ عن الإنسانية ويحاول إجبار ابنه وعائلته على المغادرة معتقدًا أنه لا يمكن إنقاذ الأرض، ولكن عندما يجبره سوبرمان على الاعتراف بأنه يهاجم ابنه، ينسحب. ثبت لاحقًا أن Jor-El هو عضو في الدائرة، وهي منظمة سرية تتكون من كائنات كونية قوية وحكام بين المجرات بما في ذلك Appa Ali Apsa وSardath وRogol Zaar، الكائن الذي دمر كريبتون. تم اكتشاف أن Jor-El هو من أنشأ Rogol Zaar وتم إعادته بالزمن إلى الوراء ليموت.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="lucy-beale">Lucy Beale</a></div></div></div>
+
+<div class="rate" data-k="jor-el" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Jor-El" target="_blank" rel="noopener">Wikipedia &mdash; Jor-El</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Jor-El" target="_blank" rel="noopener">ويكيبيديا &mdash; Jor-El</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

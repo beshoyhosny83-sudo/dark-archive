@@ -1,0 +1,333 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Midtown Atlanta" data-title-ar="متوسط العمر"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Midtown Atlanta &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/midtown-atlanta"><meta property="og:url" content="https://strange-history.pages.dev/midtown-atlanta"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Midtown Atlanta"><meta property="og:description" content="The exact geographical extent of the area is ill-defined due to differing definitions used by the city, residents, and local business groups.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/3/30/AMidtownATL202511-0126.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Mass shootings" data-ar="عمليات القتل الجماعي">Mass shootings</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/3/30/AMidtownATL202511-0126.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Mass shootings" data-ar="عمليات القتل الجماعي">Mass shootings</div><h1 data-en="Midtown Atlanta" data-ar="متوسط العمر">Midtown Atlanta</h1>
+<p class="hook" data-en="Midtown Atlanta, or Midtown for short, is a high-density commercial and residential neighborhood of Atlanta, Georgia." data-ar="وسط المدينة أتلانتا، أو وسط المدينة لإختصار، هو حي تجاري ومسكن عالي الكثافة في أتلانتا، جورجيا.">Midtown Atlanta, or Midtown for short, is a high-density commercial and residential neighborhood of Atlanta, Georgia.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>10 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,364 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Midtown Atlanta, or Midtown for short, is a high-density commercial and residential neighborhood of Atlanta, Georgia. The exact geographical extent of the area is ill-defined due to differing definitions used by the city, residents, and local business groups. However, the commercial core of the area is anchored by a series of high-rise office buildings, condominiums, hotels, and high-end retail along Peachtree Street between North Avenue and 17th Street. Midtown, situated between Downtown to the south and Buckhead to the north, is the second-largest business district in Metro Atlanta. In 2011, Midtown had a resident population of 41,681 and a business population of 81,418.</p></section>
+<section class="part"><p>Midtown has the highest density of art and cultural institutions in the Southeast, notably including the Fox Theatre, Woodruff Arts Center, the High Museum of Art, the Center for Puppetry Arts, the Atlanta Symphony Orchestra, and the Museum of Design Atlanta. Midtown attracts more than six million visitors annually, mostly in connection with large annual events such as the Atlanta Dogwood Festival, Music Midtown, and Georgia Tech athletic games. Since the 1990s, Midtown has also been a primary area for high-density development due to the area&#x27;s mass transit options, urban street grid, and desirability.</p></section>
+<section class="part"><h2>Geography and nomenclature</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Midtown_at_night.jpg/500px-Midtown_at_night.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Midtown skyline at night, viewed from Piedmont Park - Chris McClanahan, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Midtown_at_night.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The definition and meaning of &quot;Midtown&quot; have varied over time, expanding from an original concept of a small neighborhood midway between Downtown and Buckhead. Boundary definitions vary by source. In many cases, Midtown is a quasi-legal entity for zoning, law enforcement, and tax purposes. It is defined by the City of Atlanta to include the business district along Peachtree Street as well as Historic Midtown, the residential area east of Piedmont Avenue and to the south of Piedmont Park.</p></section>
+<section class="part"><p>The Midtown Alliance defines a larger, &quot;Greater Midtown&quot; area of approximately four square miles. This includes the area within the city&#x27;s definition, but splitting it into the sub-areas Midtown Core and Midtown Garden District, i.e. Historic Midtown. It also includes the neighborhoods of Ansley Park, Sherwood Forest, Atlantic Station, Home Park, and Loring Heights.</p></section>
+<section class="part"><p>The area has gone by other names in the past. An 1897 source refers to the area as North Atlanta, which would later be the name of today&#x27;s city of Brookhaven. The 1897 &quot;North Atlanta&quot; encompassed (roughly) most of today&#x27;s Midtown, Georgia Tech, and English Avenue. Sources from the 1950s and early 1960s refer to the area as &quot;Uptown Atlanta,&quot; a moniker which would later be applied instead to Buckhead following its annexation.</p></section>
+<section class="part"><h2>History</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Midtown_Atlanta_1895.jpeg/250px-Midtown_Atlanta_1895.jpeg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A map of part of Midtown Atlanta, 1895 - Baylor, 1895, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Midtown_Atlanta_1895.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The southern half of Midtown between 8th Street and North Ave was originally purchased by Richard Peters in 1848 to use the pine forest there for fuel for his downtown flour mill. Over the next 40 years, Peters slowly subdivided sections of these land lots off for a gridded residential area and built his own home there on Peachtree at 4th Street. His son, Edward, built his home on the block bounded by North Avenue, Piedmont Avenue, Ponce de Leon Avenue, and Myrtle Street. The home, now called Ivy Hall, was restored by the Savannah College of Art &amp; Design in 2008 and is listed on the National Register of Historic Places.</p></section>
+<section class="part"><p>After the Civil War, Peachtree between what is now 8th and 12th streets was still about a mile beyond the city limits, which ended at Pine Street. After the American Civil War a shantytown named Tight Squeeze developed at Peachtree at what is now 10th Street. It was infamous for vagrancy, desperation, and robberies of merchants transiting the settlement. As Atlanta grew ever further outwards from its historic center, mansions were constructed along Peachtree Street and the area around 10th was known as Blooming Hill.</p></section>
+<section class="part"><p>Cross streets were built and residential development began around 1880. Piedmont Park was established with the Piedmont Exposition of 1887, followed by the Cotton States and International Exposition of 1895, lending the area new prominence. Electric streetcar lines extended along Piedmont Avenue by 1895 and along Peachtree Street (to Brookwood) by 1900.</p></section>
+<section class="part"><p>In 1904, the development of Ansley Park began. By the 1920s, Tenth and Peachtree had become the nexus of a significant shopping district for the surrounding neighborhood. The 1910 Encyclopædia Britannica listed Peachtree Street in Midtown as one of the finest residential areas of the city, along with Ponce de Leon Circle (now Ponce de Leon Avenue), Washington Street, and Inman Park.</p></section>
+<section class="part"><p>The Downtown Connector freeway opened in the 1950s, and the blocks between Williams Street and Techwood Drive were demolished to make way for it. In 1959 Lenox Square and in 1964, Ansley Mall opened, and the Tenth Street shopping district went into decline. By the late 1960s, Peachtree Street between Eighth and Fourteenth Streets had become a center of hippie culture known as The Strip</p></section>
+<section class="part"><p>Large-scale commercial development began with Colony Square, the first mixed-use development in the Southeast, which was built between 1969 and 1973. The MARTA subway line opened in 1981. In the 1980s, many older properties were demolished, some remaining vacant for decades. High-density commercial and residential development took root in the north–south corridor along Peachtree and West Peachtree. The BellSouth Center (1982), now the AT&amp;T Midtown Center, was long the landmark skyscraper in the area. However, commercial development escalated after 1987, when One Atlantic Center was completed.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Corner_of_Glendale_Terrace_and_8th_street%2C_Atlanta%2C_GA.jpg/250px-Corner_of_Glendale_Terrace_and_8th_street%2C_Atlanta%2C_GA.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bungalows in the Midtown Historic District - CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Corner_of_Glendale_Terrace_and_8th_street%2C_Atlanta%2C_GA.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The 2000s decade saw the construction of numerous high-rise condo buildings in Midtown, such as the Spire, Viewpoint, and 1010 Midtown. In 2006, then-Mayor Shirley Franklin set in motion a plan to make the 14-block stretch of Peachtree Street a street-level shopping destination. The 2004 opening of the Seventeenth Street Bridge over the Downtown Connector reconnected Midtown with the west side of the city and to the Atlantic Station mixed-use development, which was built on the former site of the Atlantic Steel company.</p></section>
+<section class="part"><p>The Midtown Alliance, a group of volunteers, employees, and business and community members, was formed in 1978 in order to work towards improving the overall quality of life in Midtown and transform it into an ideal place for people to actively live, work, and play. Activities of the Alliance include improving neighborhood safety, developing area arts and education programs, and building community leaders. The master plan from the Alliance, called Blueprint Midtown, is credited with fueling the economic resurgence that has helped the once downtrodden Midtown area transform over the past number of years into a popular neighborhood.</p></section>
+<section class="part"><p>No part of the city has evolved more dramatically over the past two decades. Impersonal office buildings, imposing parking decks and cold asphalt arteries have given way to high-rise living and an explosion of street life. Where once there was a wasteland, now there are great restaurants, groceries, specialty shops, townhouses, lofts, and. people.</p></section>
+<section class="part"><h2>Architecture and historic districts</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Fox_Theatre_Atlanta.jpg/250px-Fox_Theatre_Atlanta.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Fox Theatre, a cultural icon of Atlanta - Atlantacitizen at English Wikipedia, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Fox_Theatre_Atlanta.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In the early 1980s, Midtown Atlanta was a blighted area mainly consisting of parking lots. By 1987, One Atlantic Center was built on the corner of West Peachtree Street and 14th Street, which kick-started the redevelopment of the area. Some contemporary buildings of note are:</p></section>
+<section class="part"><p>In the area surrounding Peachtree Street, very little of the original architecture was preserved. Some of the notable exceptions listed on the National Register of Historic Places include the Margaret Mitchell House, Rhodes Hall, Edward C. Peters House, and the Academy of Medicine.</p></section>
+<section class="part"><p>Historic districts include the Fox Theatre Historic District and Historic Midtown; both are listed on the National Register of Historic Places. The Fox Theatre Historic District comprises the Fox Theatre (Oliver Vinour et al., 1929), William Lee Stoddart&#x27;s Georgian Terrace Hotel (1911), Stoddart&#x27;s Italianate Ponce de Leon Apartments (1913), and the Cox-Carlton Hotel (1925). Historic Midtown, which includes most of Midtown east of Piedmont Avenue, is noted for its bungalows and Queen Anne style houses.</p></section>
+<section class="part"><h2>Parks and recreation</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Bridge_over_lake_clara_meer.JPG/250px-Bridge_over_lake_clara_meer.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bridge over Lake Clara Meer in Midtown&#x27;s Piedmont Park - David.Cole, CC BY 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Bridge_over_lake_clara_meer.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Midtown&#x27;s focal point is the expansive greenspace of Piedmont Park, which underwent a major expansion in 2011. The park is surrounded by the Midtown business district to its west, Ansley Park to its northwest, the Beltline, Morningside, and Virginia Highland to its east, and the Midtown Historic District to its south. The Atlanta Botanical Garden adjoins the Park.</p></section>
+<section class="part"><p>The Beltline is a 22-mile-long (35 km) trail circling the older neighborhoods of central Atlanta which will be developed in stages. The Beltline Eastside Trail connects Piedmont Park (at the intersection of 10th and Monroe) to the Inman Park MARTA station at DeKalb Avenue. The &quot;Art on the Beltline&quot;[link removed] project has resulted in the installation of several contemporary art pieces on the trail.</p></section>
+<section class="part"><h2>Economy</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2008-03-13_Rave_crowd.jpg/250px-2008-03-13_Rave_crowd.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>People dancing to Paul van Dyk in one of Midtown&#x27;s clubs - Ildar Sagdejev (Specious), CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:2008-03-13_Rave_crowd.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Midtown Atlanta is a commercial district in its own right, containing 22 million square feet (2,000,000 m2) of office space, with 8.2 million square feet (760,000 m2) of office space added to the area since 1997, with up to 3.8 million square feet (350,000 m2) more planned. Furthermore, Midtown is home to many corporate headquarters, such as Equifax, EarthLink, Invesco,The Coca-Cola Company, NCR, and CNN/Warner Bros. Discovery, as well as other corporations with a sizeable presence, such as Norfolk Southern, Wells Fargo, PriceWaterhouseCoopers, and AT&amp;T Inc.</p></section>
+<section class="part"><p>Carter&#x27;s, Inc. had its headquarters in Midtown but moved to Buckhead in 2013. Regional offices for companies such as Google, Arcapita, and Jason&#x27;s Deli are located in Midtown. Major law firms such as King &amp; Spalding and Kilpatrick &amp; Stockton are also located in Midtown. In April 2019, the largest Whole Foods Market in the southeastern United States opened in Midtown.</p></section>
+<section class="part"><p>Midtown is also home to a share of Atlanta&#x27;s diplomatic missions. The Consulate-General of Canada is located at 100 Colony Square Building, as is the Netherlands Foreign Investment Agency. The Consulate-General of Switzerland in Atlanta is located in the Two Midtown Plaza building. The Taipei Economic and Cultural Office, representing the Republic of China, is located in the Atlantic Center Plaza. The Consulate-General of Israel to the Southeast is also located in Midtown. From 1995 to 2002, the Consulate-General of Japan in Atlanta was in Colony Square before moving to Buckhead.</p></section>
+<section class="part"><h2>Retail</h2></section>
+<section class="part"><p>Immediately adjacent to Midtown on the southeast side along the Beltline are the large Ponce City Market lifestyle center in the former Sears building, Midtown Promenade power center with Home Depot and other big box stores, and Midtown Place community shopping center with a Trader Joe&#x27;s and a cinema multiplex. Atlantic Station a large regional mall and lifestyle center, and the community-size Ansley Mall are adjacent to Midtown&#x27;s north end. Some retail shops are located along Peachtree Street but the area has not been a major shopping destination since the 1960s and a boulevard of upscale shops envisioned in 2006 never came to establish itself. burgeoning restaurant scene buoyed by lunch crowds from employees of the surrounding businesses.</p></section>
+<section class="part"><h2>Arts and culture</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Wandering_around_the_High.jpg/250px-Wandering_around_the_High.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The interior of the High Museum of Art - brookenovak, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Wandering_around_the_High.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Midtown is known by many residents as Atlanta&#x27;s &quot;Heart of the Arts&quot;. It is the home of the Ferst Center for Arts, Fox Theatre, the Woodruff Arts Center, the Atlanta Botanical Garden, the Richard Meier- and Renzo Piano-designed High Museum of Art, as well as the Atlanta Ballet, Atlanta Symphony Orchestra, Center for Puppetry Arts, and other arts and entertainment venues. Recently, the Woodruff Arts Center and its campus were expanded. Future additions will include a new Atlanta Symphony Center.</p></section>
+<section class="part"><p>The High Museum of Art has collaborated with major art museums to house temporary collections of masterpieces, most notably the Louvre and the Metropolitan Museum of Art. Across the street from the High is the Museum of Design Atlanta (MODA), the only museum in the Southeast devoted exclusively to the study and celebration of all things design. Midtown is the home of the Atlanta campus of Savannah College of Art and Design, which is located in historic buildings throughout the district.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Museum_oF_Design_Atlanta.jpg/250px-Museum_oF_Design_Atlanta.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Museum of Design Atlanta (MODA) is located on Peachtree Street. - John Ramspott, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Museum_oF_Design_Atlanta.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Midtown&#x27;s Piedmont Park is a popular venue for cultural festivals in Atlanta. Every spring, when the native dogwoods are in bloom in Piedmont Park, is the Atlanta Dogwood Festival, an arts and crafts fair. Piedmont Park is the finish line of the Peachtree Road Race, held annually on Independence Day. As ground zero for the Atlanta arts community, Midtown is home to the annual Atlanta Arts Festival, which brings artists from across the country to Piedmont Park. Piedmont Park is the home of the Southeast&#x27;s largest multicultural festival, Festival Peachtree Latino, which celebrates Hispanic-American culture with arts and crafts, family activities, sporting events, a parade, dance demonstrations, ethnic foods, and a live music stage featuring international performers from Mexico, Puerto Rico, Colombia, Venezuela, and the Dominican Republic.</p></section>
+<section class="part"><p>Midtown is the home of Atlanta&#x27;s major music festival, Music Midtown, which was revived in 2011 after a five-year hiatus. At the corner of 8th Street and Spring Street, near the Midtown MARTA station, Midtown hosts the Peachtree Music Festival, a one-day, two-stage music festival blending indie rock bands with electronic DJs. In the fall, the Atlanta Pride festival attracts the LGBT local and regional community while the week-long Out on Film gay film festival highlights films by, for, and about the LGBT community.</p></section>
+<section class="part"><h2>Education</h2></section>
+<section class="part"><p>Residents are zoned to schools in the Atlanta Public Schools.</p></section>
+<section class="part"><p>In addition, the campuses of Georgia Institute of Technology, John Marshall Law School, and the Atlanta division of the Savannah College of Art and Design are located in Midtown.</p></section>
+<section class="part"><h2>Transportation</h2></section>
+<section class="part"><p>Midtown Atlanta is served by Atlanta&#x27;s rail rapid transit system, MARTA, at the North Avenue, Midtown, and Arts Center MARTA Stations. MARTA operates a significant bus service in the district. There is a free shuttle between the Arts Center MARTA Station and Atlantic Station, and a free-to-the-public daytime shuttle between the Midtown MARTA station and Georgia Tech.</p></section>
+<section class="part"><h2>Midtown Ecodistrict</h2></section>
+<section class="part"><p>Ecodistricts are being implemented in leading cities around the world and Midtown has just completed a process to create Atlanta&#x27;s first ecodistrict.</p></section>
+<section class="part"><p>The Midtown Ecodistrict was created in 2012 as a platform for the community to collaborate on initiatives that results in improved environmental and economic performance. The program focuses on measurement on sustainability methods throughout the company. Green operational practices in the areas of energy, water, transportation and waste were implemented in an effort to make Midtown one of the most livable, vibrant and sustainable districts in the country.</p></section>
+<section class="part"><p>In 2014, Midtown Alliance (who created the ecodistrict) decided to highlight business and buildings in Midtown that have made a significant commitment to green practices. This district is heavily urbanized (buildings, shops, skyscraper and hotels). Midtown also serves cyclists and pedestrians with 5 miles of bike lanes. The restaurants established in Midtown are recycling and composting at least 95%. 50 recycling cans have been installed.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>وسط المدينة أتلانتا، أو وسط المدينة لإختصار، هو حي تجاري ومسكن عالي الكثافة في أتلانتا، جورجيا. ومدى المنطقة الجغرافي الدقيق غير محدد تحديداً جيداً بسبب اختلاف التعاريف التي تستخدمها المدينة والمقيمون ومجموعات الأعمال التجارية المحلية. غير أن الأساس التجاري للمنطقة ترسو في سلسلة من مباني المكاتب الكبيرة، والمقار، والفنادق، والتجزئة العالية المستوى على طول شارع بيتشتري بين شارعي الشمال وشارع 17. وسط المدينة، تقع بين وسط المدينة إلى الجنوب وبكهيد إلى الشمال، هي ثاني أكبر قطاع تجاري في أتلانتا. وفي عام 2011، كان عدد سكان وسط المدينة من السكان المقيمين 681 41 نسمة وعدد رجال الأعمال من السكان 418 81 نسمة.</p></section>
+<section class="part"><p>وتتمتع وسط المدينة بأعلى كثافة من الفنون والمؤسسات الثقافية في جنوب شرق البلاد، ولا سيما مسرح فوكس، ومركز الفنون الخشبية، والمتحف العالي للفنون، ومركز فنون الطب، والأوركسترا السيمفونية في أتلانتا، ومتحف التصميم في أتلانتا. ويجتذب وسط المدينة أكثر من ستة ملايين زائر سنويا، معظمهم في سياق أحداث سنوية كبيرة مثل مهرجان أطلانطا دوجوود، وموسيقى وسط المدينة، وألعاب جورجيا الرياضية. ومنذ التسعينات، أصبح وسط المدينة أيضاً منطقة رئيسية لتنمية الكثافة العالية بسبب خيارات النقل الجماعي للمنطقة، وشبكة الشوارع الحضرية، واستصوابها.</p></section>
+<section class="part"><h2>والمخلـص والملمع</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Midtown_at_night.jpg/500px-Midtown_at_night.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Midtown skyline at night, viewed from Piedmont Park - Chris McClanahan, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Midtown_at_night.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وقد تباين تعريف ومعنى &quot;مد تاون&quot; مع مرور الوقت، حيث توسع من مفهوم أصلي لحي صغير في منتصف الطريق بين وسط المدينة وباكهيد. وتختلف تعاريف الحدود حسب المصدر. وفي كثير من الحالات، تكون وسط المدينة كيانا شبه قانوني لأغراض تقسيم المناطق وإنفاذ القانون والأغراض الضريبية. وتعرف مدينة أطلنطا هذه المنطقة بأنها تشمل منطقة الأعمال التجارية على طول شارع بيتشتري، فضلا عن المدينة الوسطى التاريخية، والمنطقة السكنية شرق شارع بيدمونت وجنوب منتزه بيدمونت.</p></section>
+<section class="part"><p>التحالف وسط المدينة يحدد منطقة أكبر، &quot;الوسط الأوسط الأكبر&quot; من منطقة تبلغ حوالي أربعة أميال مربعة. وهذا يشمل المنطقة التي تقع ضمن تعريف المدينة، ولكن تقسيمها إلى المناطق الفرعية وسط المدينة الرئيسية ووسط المدينة، أي منطقة الحدائق. &quot;المدينة الوسطى&quot; كما تشمل حيّات انسلي بارك ، وغابة شيروود ، محطة الاطلنطي ، حديقة هوم ، ومرتفعات لورينغ.</p></section>
+<section class="part"><p>المنطقة ذهبت بأسماء أخرى في الماضي. يشير مصدر 1897 إلى المنطقة على أنها شمال أتلانتا، والتي ستكون لاحقا اسم مدينة اليوم بروكهافن. في عام 1897 &quot;شمال أتلانتا&quot; شمل (ما يقرب) معظم اليوم وسط المدينة، جورجيا التقنية، والجادة الإنجليزية. تشير مصادر من الخمسينات وأوائل الستينات إلى المنطقة على أنها &quot;أعلى أتلانتا&quot;، وهو هونيكر الذي سوف يطبق لاحقا بدلا من ذلك على باكهيد بعد ضمها.</p></section>
+<section class="part"><h2>تاريخ التاريخ</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Midtown_Atlanta_1895.jpeg/250px-Midtown_Atlanta_1895.jpeg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A map of part of Midtown Atlanta, 1895 - Baylor, 1895, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Midtown_Atlanta_1895.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>النصف الجنوبي من وسط المدينة بين شارع 8 و شمال آيف كان قد اشتراه ريتشارد بيترز في عام 1848 لاستخدام غابة الصنوبر هناك للوقود لمطحنه في وسط المدينة. خلال السنوات الـ40 التالية، قام (بيترز) بتقسيم أجزاء من هذه الأراضي ببطء إلى مناطق سكنية مُحاطة بالشبكات وبنى منزله الخاص هناك في (بيتشتري) في الشارع الرابع. بنى ابنه، إدوارد، منزله في كتلة يحدها شمال الجادة، شارع بيدمونت، بونسي دي ليون، وشارع ميرتل. وقد أعادت كلية سافانا للفنون والتصميم البيت الذي يسمى الآن قاعة آيفي في عام 2008 وهو مدرج في السجل الوطني للأماكن التاريخية.</p></section>
+<section class="part"><p>بعد الحرب الأهلية، كان بيتشتري بين ما هو الآن 8 و 12 شارع كان لا يزال على بعد ميل من حدود المدينة، التي انتهت في شارع باين. بعد الحرب الأهلية الأمريكية، مدينة الصفيح اسمها &quot;الركن الضيق&quot; تم تطويرها في بيتشتري في ما هو الآن 10 شارع. كان من المخزي أن يتشرد و يأس و يسرق التجار الذين يعبرون المستوطنة مع نمو أتلانتا أكثر من أي وقت مضى إلى الخارج من مركزها التاريخي، تم بناء القصور على طول شارع بيتشتري والمنطقة حوالي 10 كان يعرف ببلومينغ هيل.</p></section>
+<section class="part"><p>وشيدت الشوارع المتقاطعة وبدأ تطوير المساكن في حوالي عام 1880. وأُنشئت حديقة بيدمونت بمعرض بيدمونت لعام 1887، تلته معرض دول القطن والمعرض الدولي لعام 1895، مما أعطى المنطقة مكانة بارزة جديدة. خطوط عربات كهربائية ممتدة على طول شارع بيدمونت بحلول عام 1895 وعلى طول شارع بيتشتري (حتى بروكوود) بحلول عام 1900.</p></section>
+<section class="part"><p>في عام 1904، بدأ تطوير منتزه أنسلي. بحلول العشرينات، أصبح العاشر و بيتشتري رابطة منطقة تسوق مهمة للحي المحيط. أدرجت دائرة المعارف البريطانية 1910 شارع بيتشتري في وسط المدينة كأحد أفضل المناطق السكنية في المدينة، إلى جانب بونسي دي ليون سيركل (Bonce de Lon Avenue) وواشنطن ستريت، وإنمان بارك.</p></section>
+<section class="part"><p>طريق الوصلة السريع في وسط المدينة الذي افتتح في الخمسينات، و تم هدم الكتل بين شارع وليامز و شارع تيكوود درايف لإفساح المجال لذلك. في عام 1959 ميدان لينوكس وفي عام 1964، افتتح أنسلي مول، وتراجعت منطقة تسوق الشارع العاشر. بحلول أواخر الستينات، أصبح شارع بزتري بين الشارعين الثامن والرابع عشر مركز ثقافة هيبي يعرف باسم &quot;القطاع&quot;</p></section>
+<section class="part"><p>بدأت تنمية التجارة على نطاق واسع مع ميدان المستعمرة، وهو أول تطوير لمزيج من الاستخدامات المختلطة في جنوب شرق البلاد، الذي بُني بين 1969 و 1973. وقد افتتح خط مترو مترو ماترا في عام 1981. وفي الثمانينات، هدمت ممتلكات قديمة كثيرة، وظل بعضها شاغرا لعقود. وترسخت التنمية التجارية والسكنية العالية الكثافة في الممر الشمالي - الجنوبي على طول بيتشتري وغرب بيتشتري. مركز بيل ساوث (1982)، الذي أصبح الآن مركز ميد تاون AT&amp;T، كان طويل العهد ناطحة سحاب بارزة في المنطقة. غير أن التنمية التجارية تصاعدت بعد عام 1987، عندما اكتمل مركز أون أتلانتيك.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Corner_of_Glendale_Terrace_and_8th_street%2C_Atlanta%2C_GA.jpg/250px-Corner_of_Glendale_Terrace_and_8th_street%2C_Atlanta%2C_GA.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bungalows in the Midtown Historic District - CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Corner_of_Glendale_Terrace_and_8th_street%2C_Atlanta%2C_GA.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>شهد عقد 2000s بناء العديد من المباني السكنية عالية الارتفاع في وسط المدينة، مثل Spre، وViewpoint، و1010 وسط المدينة. في عام 2006، بدأ ميور شيرلي فرانكلين خطة لجعل مرحلة 14 كتلة من شارع بيتشتري مقصداً للتسوق على مستوى الشارع. وفتح جسر الشارع السابع عشر في عام 2004 فوق وصلة وسط المدينة أعيد ربط وسط المدينة بالجانب الغربي من المدينة وبتطوير الاستخدام المختلط في محطة أتلانتيك، الذي كان مبنيا على الموقع السابق لشركة أطلنطس ستيل.</p></section>
+<section class="part"><p>وفي عام 1978، تم تشكيل تحالف وسط المدينة، وهو مجموعة من المتطوعين والموظفين وأعضاء الأعمال التجارية والمجتمع المحلي، للعمل على تحسين نوعية الحياة العامة في وسط المدينة وتحويلها إلى مكان مثالي للناس ليعيشوا ويعملوا ويلعبوا بنشاط. وتشمل أنشطة التحالف تحسين سلامة الأحياء، ووضع برامج للفنون والتعليم في المناطق، وبناء قادة المجتمعات المحلية. الخطة الرئيسية للتحالف، التي تسمى &quot;مخطط منتصف المدينة&quot;، تُعزى إلى تغذية النهضة الاقتصادية التي ساعدت منطقة وسط المدينة التي كانت في وقت ما مُهوسة في التحول على مدى السنوات الماضية إلى حي شعبي.</p></section>
+<section class="part"><p>لم يتطور أي جزء من المدينة بشكل أكثر إثارة خلال العقدين الماضيين. وقد أفسحت المباني المكتبية الشخصية، وفرضت مواقف السيارات، وشرائط الإسفلت الباردة، المجال أمام العيش في أعالي الأماكن وانفجار حياة الشوارع. حيث كان هناك في وقت ما أرض قفار، الآن هناك مطاعم كبيرة، البقالة، المتاجر المتخصصة، المنازل، الشقق، و. -البشر</p></section>
+<section class="part"><h2>العم الهندسة والمقاطعات التاريخية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Fox_Theatre_Atlanta.jpg/250px-Fox_Theatre_Atlanta.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Fox Theatre, a cultural icon of Atlanta - Atlantacitizen at English Wikipedia, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Fox_Theatre_Atlanta.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في أوائل الثمانينات، كانت وسط المدينة أطلانطا منطقة مخربة تتألف أساسا من مواقف السيارات. وبحلول عام 1987، كان قد تم بناء مركز واحد للأطلسيات على زاوية شارع بيتشتري الغربي وشارع 14، مما أدى إلى بدء إعادة تنمية المنطقة. وفيما يلي بعض المباني المعاصرة:</p></section>
+<section class="part"><p>في المنطقة المحيطة شارع بيستري، القليل جدا من العمارة الأصلية تم الحفاظ عليها. ومن بين الاستثناءات البارزة المدرجة في السجل الوطني للأماكن التاريخية ما يلي: بيت مارغريت ميتشل، رودز هول، إدوارد س. بيت بيترز، وأكاديمية الطب.</p></section>
+<section class="part"><p>وتشمل المناطق التاريخية منطقة فوكس التاريخية وميد تاون التاريخية؛ وكلتاهما مدرجتان في السجل الوطني للأماكن التاريخية. وتضم الدائرة التاريخية للمسرح فوكس مسرح فوكس (Oliver Vinour وآخرون، 1929)، وفندق وليام لي ستودارت لجورجي تيراتشي (1911)، وفندق ستودارت الإيطالي لـ Ponse de Seron Socuties (1913)، وفندق كوكس كارلتون (1925). وتقع المدينة الوسطى التاريخية، التي تضم معظم وسط المدينة شرق شارع بيدمونت، تحت الإشارة إلى منازلها وبيوتها على غرار كوين آن.</p></section>
+<section class="part"><h2>المتنزهات والتنزهس والترويس</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Bridge_over_lake_clara_meer.JPG/250px-Bridge_over_lake_clara_meer.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Bridge over Lake Clara Meer in Midtown&#x27;s Piedmont Park - David.Cole, CC BY 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Bridge_over_lake_clara_meer.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>مركز وسط المدينة هو الفضاء الأخضر الموسع لمتنزه بيدمونت الذي شهد توسعا كبيرا في عام 2011. والمتنزه محاط بمقاطعة الأعمال التجارية في وسط المدينة غربا، ومنتزه أنسلي إلى الشمال الغربي، والحزام، ومورنينغسايد، وفيرجينيا هايلاند إلى الشرق، والمقاطعة التاريخية في وسط المدينة إلى الجنوب. الحدائق النباتية في أتلانتا بجانب الحديقة</p></section>
+<section class="part"><p>خط الحزام هو طريق طوله 22 ميلا (35 كيلومترا) يحيط بأحياء أقدم سناً في وسط أتلانتا والتي سيتم تطويرها على مراحل. ويربط ممر الجانب الشرقي من خط الحزام بين حديقة بيدمونت (عند تقاطع الشارعين العاشر والمونرو) ومحطة إنمان بارك MARTA في جادة دي كالب. وقد أدى مشروع &quot;الفن على الحزام&quot; [أزيلت الوصلة] إلى تركيب عدة قطع فنية معاصرة على المسار.</p></section>
+<section class="part"><h2>اقتصاد</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2008-03-13_Rave_crowd.jpg/250px-2008-03-13_Rave_crowd.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>People dancing to Paul van Dyk in one of Midtown&#x27;s clubs - Ildar Sagdejev (Specious), CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:2008-03-13_Rave_crowd.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وميد تاون أتلانتا منطقة تجارية بحد ذاتها، تضم 22 مليون قدم مربع (000 000 2 متر مربع) من حيز المكاتب، و 8.2 مليون قدم مربع (000 760 متر مربع) من حيز المكاتب الذي أضيف إلى المنطقة منذ عام 1997، مع تخطيط أكثر من ذلك بمبلغ يصل إلى 3.8 مليون قدم مربع (000 350 متر مربع). وعلاوة على ذلك، فإن وسط المدينة هو مقر للعديد من مقار الشركات، مثل Equephex، EarthLink، Invesco، The Coca-Cola Company، NCR، و CNN/Warner Bros. الاكتشاف، فضلا عن الشركات الأخرى ذات الوجود الكبير، مثل نورفولك الجنوبي، ويلز فارجو، برايس ووترهاوس كوبرز، وAT&amp;T Inc.</p></section>
+<section class="part"><p>(كارتر) ، (إن سي) كان مقره في وسط المدينة لكنه انتقل إلى &quot;باكهيد&quot; في عام 2013 وتقع المكاتب الإقليمية لشركات مثل غوغل، وآركابيتا، وجيسون ديلي في وسط المدينة. كما توجد في وسط المدينة شركات كبيرة للمحامين مثل كينغ وسبالدينغ وكيلباتريك وستوكتون. وفي نيسان/أبريل 2019، افتتحت أكبر سوق للغذاء في جنوب شرق الولايات المتحدة في وسط المدينة.</p></section>
+<section class="part"><p>وتقع أيضاً في وسط المدينة حصة من البعثات الدبلوماسية لأطلنطا. وتقع القنصلية العامة لكندا في مبنى ساحة 100 مستعمرة، وكذلك الوكالة الهولندية للاستثمار الأجنبي. القنصلية العامة لسويسرا في أتلانتا هي مبنى يقع في Two Midtaun Plaza. يقع مكتب تايبي الاقتصادي والثقافي، الذي يمثل جمهورية الصين، في ساحة مركز أتلانتيك. وتقع القنصلية العامة لإسرائيل في جنوب شرق البلاد أيضا في وسط المدينة. وفي الفترة من 1995 إلى 2002، كانت القنصلية العامة لليابان في أتلانتا في ساحة المستعمرة قبل الانتقال إلى بوكهيد.</p></section>
+<section class="part"><h2>فرق</h2></section>
+<section class="part"><p>وبالتوازي مباشرة مع وسط المدينة على الجانب الجنوبي الشرقي على طول خط الحزام يوجد مركز كبير لأنماط الحياة في سوق مدينة بونس في مبنى سيرس السابق، ومركز وسط المدينة لتوليد الطاقة مع مستودع المنزل وغيره من المتاجر الكبيرة، ومركز وسط المدينة للتسوق المجتمعي في مكان وسط مع تاجر جو و متعدد السينما. محطة الأطلسي مركز إقليمي كبير ومركز حياة، و Ansley Mall مجتمعي على مقربة من منتصف المدينة في الشمال. وتوجد بعض متاجر التجزئة على طول شارع بيتشتري، ولكن المنطقة لم تكن مقصدا رئيسيا للتسوق منذ الستينات، ولم تستقر قط في عام 2006 عماد من المتاجر الكبيرة. تم تعزيز مشهد المطعم من قبل حشود الغداء من موظفي الأعمال التجارية المحيطة.</p></section>
+<section class="part"><h2>الفنون والفنون الثقافية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Wandering_around_the_High.jpg/250px-Wandering_around_the_High.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The interior of the High Museum of Art - brookenovak, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Wandering_around_the_High.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يعرف العديد من السكان وسط المدينة باسم &quot;قلب الفنون&quot; في أتلانتا. وهو مقر مركز فيرست للفنون والمسرح ومركز فنون الخشب والحديقة النباتية في أتلانتا، ومتاحف الفنون العليا التي صممها ريتشارد ماير ورينزو بيانو، فضلا عن أوركسترا أتلانتا، وأطلنطا السيمفونية، ومركز الفنون البدائية، وغيرها من أماكن الفنون والترفيه. ومؤخرا، تم توسيع مركز الفنون الخشبية ومجمعه. وستشمل الإضافات المقبلة إنشاء مركز جديد لـ &quot; أتلانتا &quot;.</p></section>
+<section class="part"><p>وتعاون المتحف العالي للفنون مع متاحف فنية رئيسية لإيواء مجموعات مؤقتة من التحف، أبرزها متحف لوفر ومتحف الفنون في العاصمة. عبر الشارع من المرتفعات هو متحف التصميم أتلانتا (MADA)، المتحف الوحيد في جنوب شرق شرق مكرسة حصريا لدراسة والاحتفال بكل التصميمات. وسط المدينة هي موطن حرم جامعة أطلنطا في كلية سافانا للفنون والتصميم، التي تقع في مباني تاريخية في جميع أنحاء المقاطعة.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Museum_oF_Design_Atlanta.jpg/250px-Museum_oF_Design_Atlanta.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Museum of Design Atlanta (MODA) is located on Peachtree Street. - John Ramspott, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Museum_oF_Design_Atlanta.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>منتزه وسط المدينة &quot;بيدمونت&quot; هو مكان شعبي للمهرجانات الثقافية في أتلانتا. كل ربيع، عندما تكون الحطب المحلية في ازدهار في حديقة بيدمونت، هو مهرجان أطلانطا دوجوود، معرض للفنون والحرف. بيدمونت بارك هو خط النهاية لسباق طريق بيزتري، الذي يعقد سنويا في يوم الاستقلال. كنقطة انطلاق لمجتمع الفنون في أتلانتا، وسط المدينة هو موطن مهرجان الفنون السنوي في أتلانتا، الذي يجلب الفنانين من جميع أنحاء البلاد إلى حديقة بيدمونت. بيدمونت بارك هي موطن أكبر مهرجان متعدد الثقافات في جنوب شرق شرق شرق جنوب شرق آسيا، مهرجان بيتشتري لاتينو، الذي يحتفل بالثقافة الإسبانية الأمريكية بالفنون والحرف، والأنشطة الأسرية، والمناسبات الرياضية، والموكب، والمظاهرات الراقصة، والأغذية العرقية، وملعب الموسيقى الحية الذي يظهر الأداءين الدوليين من المكسيك، وبورتوريكو، وكولومبيا، وفنزويلا، والجمهورية الدومينيكية.</p></section>
+<section class="part"><p>وسط المدينة هو موطن مهرجان أطلانطا الموسيقي الرئيسي، الموسيقى وسط المدينة، الذي تم إحياءه في عام 2011 بعد خمس سنوات من التوقف. في زاوية الشارع الثامن وشارع الربيع، بالقرب من محطة وسط المدينة MARTA، تستضيف وسط المدينة مهرجان موسيقى Peztree، مهرجان موسيقي ليوم واحد، على مرحلتين وفي الخريف، يجتذب مهرجان أتلانتا للفخر المثليات والمثليين ومزدوجي الميل الجنسي ومغايري الهوية الجنسانية المحليين والإقليميين، بينما يسلط مهرجان أفلام المثليين السينمائيين الذي يستمر أسبوعاً كاملاً الضوء على الأفلام التي يقدمها مجتمع المثليات والمثليين ومغايري الهوية الجنسانية ويثيرها.</p></section>
+<section class="part"><h2>التعليم</h2></section>
+<section class="part"><p>ويُنقل المقيمون إلى المدارس في المدارس العامة في أتلانتا.</p></section>
+<section class="part"><p>وبالإضافة إلى ذلك، توجد في وسط المدينة حرم معهد جورجيا للتكنولوجيا، وكلية جون مارشال للقانون، وشعبة أطلانطا بكلية سافانا للفنون والتصميم.</p></section>
+<section class="part"><h2>نقل</h2></section>
+<section class="part"><p>في وسط المدينة، يخدم أتلانتا نظام النقل السريع بالسكك الحديدية في أتلانتا، MARTA، في شمال الجادة، وسط المدينة، ومركز الفنون MARTA محطات. ويدير المركز المذكور خدمة كبيرة للحافلات في المقاطعة. وهناك رحلة بحرية بين محطة مركز الفنون MARTA ومحطة الأطلسي، ومكوك نهاري مجاني إلى العام بين محطة MARTA الوسطى ومحطة جورجيا التقنية.</p></section>
+<section class="part"><h2>وسط العمر</h2></section>
+<section class="part"><p>ويجري تنفيذ مقاطعات إيكولوجية في المدن الرائدة في جميع أنحاء العالم، وقد أكملت مدينة وسط المدينة للتو عملية لإنشاء أول مقاطعة إيكولوجية في أطلانطا.</p></section>
+<section class="part"><p>وقد أنشئت منطقة وسط المدينة الإيكولوجية في عام 2012 لتكون منبراً للمجتمع المحلي للتعاون بشأن المبادرات التي تؤدي إلى تحسين الأداء البيئي والاقتصادي. ويركز البرنامج على القياس على أساليب الاستدامة في جميع أنحاء الشركة. ونُفذت الممارسات التشغيلية الخضراء في مجالات الطاقة والمياه والنقل والنفايات في محاولة لجعل وسط المدينة واحدا من أكثر المقاطعات قابلية للعيش وحيوية واستدامة في البلد.</p></section>
+<section class="part"><p>وفي عام 2014، قرر تحالف المدن الوسطى (الذي أنشأ المقاطعة الإيكولوجية) تسليط الضوء على الأعمال التجارية والمباني في وسط المدينة التي التزمت التزاماً كبيراً بالممارسات الخضراء. وهذه المنطقة حضرية بشكل كبير (البناءات والمتاجر وناطحة السحاب والفنادق). كما يقدم وسط المدينة خدماته إلى الدراجات والمشاة التي يبلغ طولها 5 أميال من ممرات الدراجات. المطاعم التي أنشئت في وسط المدينة هي إعادة تدوير وسموم ما لا يقل عن 95٪. وتم تركيب 50 من عُلب إعادة التدوير.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="2013-naxal-attack-in-darbha-valley">2013 Naxal attack in Darbha valley</a></div></div></div>
+
+<div class="rate" data-k="midtown-atlanta" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=33.7868,-84.3795" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Midtown_Atlanta" target="_blank" rel="noopener">Wikipedia &mdash; Midtown Atlanta</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: AtlChampion, CC BY-SA 4.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Midtown_Atlanta" target="_blank" rel="noopener">ويكيبيديا &mdash; Midtown Atlanta</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: AtlChampion, CC BY-SA 4.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

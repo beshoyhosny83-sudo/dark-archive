@@ -1,0 +1,307 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Kaz II" data-title-ar="ثانيا"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kaz II &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/kaz-ii"><meta property="og:url" content="https://strange-history.pages.dev/kaz-ii"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Kaz II"><meta property="og:description" content="The fate of its three-man crew remains unknown, and the mysterious circumstances in which they disappeared have been compared to that of Mary Celeste in 1872.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Sea mysteries" data-ar="أسرار البحار">Sea mysteries</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Sea mysteries" data-ar="أسرار البحار">Sea mysteries</div><h1 data-en="Kaz II" data-ar="ثانيا">Kaz II</h1>
+<p class="hook" data-en="Kaz II, dubbed &quot;the ghost yacht&quot;, is a 9.8-metre catamaran which was found drifting 88 nautical miles (163 kilometres) off the north-eastern coast of Australia on 20 April 2007." data-ar="كاز الثاني، المسمى &quot;يخت الشبح&quot;، هو كاتاماران يبلغ طوله 9.8 أمتار، وقد وجد أنه ينجرف على مسافة 88 ميلا بحريا (163 كيلومترا) قبالة الساحل الشمالي الشرقي لأستراليا في 20 نيسان/أبريل 2007.">Kaz II, dubbed &quot;the ghost yacht&quot;, is a 9.8-metre catamaran which was found drifting 88 nautical miles (163 kilometres) off the north-eastern coast of Australia on 20 April 2007.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 5/5</span><span>11 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,559 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Kaz II, dubbed &quot;the ghost yacht&quot;, is a 9.8-metre catamaran which was found drifting 88 nautical miles (163 kilometres) off the north-eastern coast of Australia on 20 April 2007. The fate of its three-man crew remains unknown, and the mysterious circumstances in which they disappeared have been compared to that of Mary Celeste in 1872.</p></section>
+<section class="part"><h2>Crew</h2></section>
+<section class="part"><p>Kaz II had a three-man crew, all of whom were residents of Perth, Western Australia: Derek Batten (56), Peter Tunstead (69) and James Tunstead (63). The three men were relatively inexperienced sailors, but the skipper, Batten, had undertaken a sailing course and two extended trips onboard Kaz II around the Whitsunday Islands and outer reef.</p></section>
+<section class="part"><h2>Disappearance of crew</h2></section>
+<section class="part"><p>According to the Australian Maritime Safety Authority, Kaz II departed from Airlie Beach on 15 April 2007, and was heading for Townsville, Queensland, on the first leg of a journey that was to take it around Northern Australia to Western Australia. The first indication that there was a problem came on 18 April, when a helicopter reported spotting Kaz II adrift in the vicinity of the Great Barrier Reef, and that her crew were potentially in distress. On 20 April, maritime authorities caught up with the boat and boarded her. They found the three-man crew missing in circumstances which they described as being &quot;strange&quot;.</p></section>
+<section class="part"><p>&quot;What they found was a bit strange in that everything was normal; there was just no sign of the crew.&quot; – Jon Hall, Queensland&#x27;s Emergency Management office.</p></section>
+<section class="part"><p>In a statement delivered on the day of the boarding, the Queensland Emergency Management Office officials revealed that the boat was in serviceable condition and laid out as if the crew were still on board. Food and flatware were set out on the table, a laptop computer was set up and turned on, and the engine was still running. Officials also confirmed that the boat&#x27;s emergency systems, including her radio and GPS, were fully functional, and that she still had her full complement of life jackets. There was even a small boat still hoisted on the stern of the boat, and the anchor was up. The only signs that were out of the ordinary, other than the disappearance of the crew, were that one of the boat&#x27;s sails had been badly shredded, and that there was no life raft on board (it is unknown whether there ever was one aboard).</p></section>
+<section class="part"><h2>Forensic examination</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/en/thumb/e/e6/Kaz_townsville_forensics.jpg/250px-Kaz_townsville_forensics.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Kaz II undergoing forensic examination in Townsville - Fair use &middot; <a href="https://commons.wikimedia.org/wiki/File:Kaz_townsville_forensics.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>On Friday, 20 April, Kaz II was towed into the Townsville port for forensic examination. On 21 April, Sergeants Bardell and Molloy of the Queensland Police searched the ship for signs of foul play or third-party involvement; no evidence for this was found. They found the cabin to be neat and tidy apart from some magazines, a piece of newspaper, and a wine cask which were lying on the floor. It was later determined that these items ended up on the floor while the ship was being towed to shore. In the sink were a few butter knives and, on a bench in the galley, a plastic sheath of fishing knives was found. They did not appear to have been used recently. Under Batten&#x27;s bed, in a sealed container, the investigators found a firearm and some ammunition, none of which was apparently missing. In a drawer they found an additional single bullet of the same calibre.</p></section>
+<section class="part"><p>After analyzing data about Kaz II&#x27;s course from the ship&#x27;s GPS system, police say that, on the morning of its departure from Airlie Beach, the ship was steered in northeast direction into an area where squalls and rough seas were building. On that same day, late in the afternoon, the GPS data showed it to be adrift. The investigators also recovered a video recording that showed footage taken by the crew during their trip, which revealed some clues as to the men&#x27;s last day. The last footage, recorded by James Tunstead on 15 April at 10:05 AM, shortly before the men disappeared, showed, among other things:</p></section>
+<section class="part"><h2>Search</h2></section>
+<section class="part"><p>Search and rescue efforts began on Wednesday, 18 April, and Australian search and rescue AusSAR sent a Navy aircraft to search in the vicinity of the vessel in an effort to locate the missing men. At the same time, Bowen Voluntary Marine Rescue launched a coastal and island search. At night, an aircraft with infrared capability was used to search the reefs and cays. The next day, a full scale search-and-rescue effort was launched involving Volunteer Rescue Units from several towns as well as the Townsville&#x27;s coast guard, two rescue helicopters, nine airplanes, and two commercial vessels. Data from Kaz II&#x27;s GPS system was also retrieved and analyzed in order to help narrow the search area.</p></section>
+<section class="part"><p>Dr. Paul Luckin, a survival-time expert, was consulted. He concluded it was unlikely that the men were alive if they were still in the water as they had probably gone overboard three to four days earlier. The teams still had hope that the men could have reached land and continued searching until 4:00 P.M. on 21 April, when the air and sea search for the three crew members was called off. Another coastline search was launched on Monday 23 April after some new information had come in but the search proved fruitless and was called off on 25 April.</p></section>
+<section class="part"><h2>Official investigation</h2></section>
+<section class="part"><p>On 4 August 2008, an inquest into the men&#x27;s disappearance began in the Townsville Coroner&#x27;s Court. The inquest was led by Queensland state coroner Michael Barnes and focused on whether the men were dead, the circumstances surrounding their disappearance, and if the search for the missing men was adequate. In total 27 witnesses were called to testify. Some of them had seen the ship on its fateful voyage and helped authorities to reconstruct the chain of events.</p></section>
+<section class="part"><h2>Hearings</h2></section>
+<section class="part"><p>In one of the hearings, Jennifer Batten testified that her husband Derek was well prepared and had previously taken Kaz II out on two trips with no problems.</p></section>
+<section class="part"><p>Batten&#x27;s wife also stated that the original plan was to sail Kaz II to Fremantle as a couple, but that Batten was worried that just two people aboard might not be safe. He decided to take his neighbours, brothers Peter and James Tunstead, with him instead. The trip was planned over several months and discussed daily as they plotted routes with the help of a computer. &quot;They allowed themselves six to eight weeks to get back to Fremantle, but because Des and Peter were retired, it didn&#x27;t really matter how long they took … They didn&#x27;t want to sail at night for safety [reasons]&quot;, Jennifer Batten said, and they planned to stay reasonably close to the shore. Although Batten was taking medications for high cholesterol, mild diabetes, and had suffered a heart attack at age 50, she believed that he was well enough and fit for the journey.</p></section>
+<section class="part"><p>Also heard was Graeme Douglas, the previous owner of Kaz II, who had sold the boat to Batten. He stated the boat was in good condition when it was sold and that he had met the men on the night before they set sail. He also helped the men plan part of their route and was surprised to see that, according to the police, the men had deviated from their planned route that was programmed in their GPS system.</p></section>
+<section class="part"><p>Gavin Howland, the skipper of the commercial fishing vessel Jillian, testified that on 16 April 2007, while fishing on a reef off Bowen, he and his crew saw a white yacht with a torn sail drifting sideways between the reefs through a narrow passage, at up to 3 kn (5.6 km/h), in north-northeastern direction along with the current. He came within 50 metres of the boat but was unable to spot anyone on board. This was two days before the coast guard spotted Kaz II adrift off the coast of Townsville and the day after authorities believe the men went missing. Howland found it odd that a sailboat was in an area noted for its shallow water and rocks. He did not attempt to contact the boat or the authorities. Howland told the inquest that it did not occur to him that the crew of the yacht might be in distress and went on to say: &quot;It did seem a bit strange to me but I just have this rule that no one goes near another vessel&quot;.</p></section>
+<section class="part"><p>Sergeant Paul Molloy, one of the three forensic police officers who examined Kaz II after she was towed back to shore in April 2007, told the inquest that he did not believe the men had met with foul play. He spent several hours combing the ship for signs of a struggle, but found no evidence that anyone beside the three-man crew of the vessel had been aboard. &quot;We came to the conclusion the boat itself was not a crime scene,&quot; he told the inquest. After questions by Peter Tunstead&#x27;s widow Frances as to why the police did not check for fingerprints, Sgt. Molloy said his years of experience told him it was not necessary. &quot;We were there for a long time; we pulled the boat apart and found nothing untoward. If there was any indication [of foul play] we would have taken every measure we could to examine that boat.&quot;</p></section>
+<section class="part"><p>Detective Sergeant Graham Patch said that the police found a video recorder inside the boat. On it was footage taken by the three crew members on the morning they went missing. As the video was played in the courtroom, Patch explained that land masses on the video helped officials narrow the search area for the missing crewmen.</p></section>
+<section class="part"><h2>Conclusions</h2></section>
+<section class="part"><p>State coroner Barnes admits in his official report that he &quot;cannot be so definitive about the circumstances under which the deaths occurred.&quot; However, based on the eyewitness accounts, the video found on board, and the state of the yacht in which it was found, the report proposes the following scenario:</p></section>
+<section class="part"><p>On Sunday, 15 April 2007, at 10:05 A.M., Kaz II was sailing in the vicinity of George Point; up to that moment everything was going as planned. &quot;In the next hour or so things changed dramatically.&quot;</p></section>
+<section class="part"><p>The men hauled in the white rope that was trailing behind the boat and bundled it up on the foredeck, possibly to dry, next to the locker it was normally kept in. For unknown reasons, James Tunstead then took off his T-shirt and glasses and placed them on the backseat. The report says that since the men&#x27;s fishing lure was found entangled in the ship&#x27;s port side rudder, an obvious explanation would be that one of them tried to free the lure and fell overboard while doing so. Standing on the boat&#x27;s &#x27;sugar scoop&#x27; platform (a platform at the back of the ship close to the waterline) while the boat is moving is perilous and &quot;falling in would be easy and getting back aboard nearly impossible.&quot; One of the other men then came to the rescue of his brother, while Batten, still on board, started the motor and realized he had to drop the sails before he could go back for his friends.</p></section>
+<section class="part"><p>As he left the helm to drop the sails, a deviation of the ship&#x27;s course or wind direction could have easily caused a jibe, swinging the boom across the deck and knocking Batten overboard. This could even have happened before Batten was able to untie and throw out the life ring to his friends. A blue coffee mug found near the life ring may support this. Since the boat was travelling before wind and at a speed of 15 kn (28 km/h), it would be out of reach of the men within seconds.</p></section>
+<section class="part"><p>The report goes on to state: &quot;From that point, the end would have been swift. None of them were good swimmers, the seas were choppy; the men would have quickly become exhausted and sunk beneath the waves.&quot;</p></section>
+<section class="part"><h2>Other explanations</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/en/thumb/b/b6/Kaz_towel.jpg/250px-Kaz_towel.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Interior of Kaz II showing laundry hung up to dry - Fair use &middot; <a href="https://commons.wikimedia.org/wiki/File:Kaz_towel.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Several alternative explanations have been put forward for the crew&#x27;s disappearance.</p></section>
+<section class="part"><p>According to authorities in Townsville, the weather had been windy and the sea had been rough between the time that Kaz II departed and was found drifting. This led authorities to speculate that the crew may have experienced some form of sudden difficulty during rough weather and gone overboard. However, one issue with this theory is that contents of the cabin, including a table, did not seem to have been disrupted in any way. Relatives of the missing men say that the boat&#x27;s condition make this unlikely and point to discrepancies such as the fact that the men&#x27;s fishing lines and laundry were set out, and that their life jackets were still stowed, which indicated that they were not experiencing rough weather at the time of their disappearance.</p></section>
+<section class="part"><p>Also noted was that Kaz II was found with its fenders out, leading to speculation that the boat may have docked with another as-yet-unknown vessel to which the crew might have willingly, or unwillingly, transferred.</p></section>
+<section class="part"><p>In answer to speculation, Townsville police stated that small craft commonly leave their fenders out at all times, making it impossible to draw any definitive conclusions about this feature. In addition, the Coroner&#x27;s report noted that an eyewitness and video evidence highlighted the fenders had been left out when the vessel left the marina.</p></section>
+<section class="part"><p>Batten was said to have bought Kaz II a year before and sailed it a couple of times since then. The Tunsteads were not nautical novices either, since they sailed together from the time they were 18 years old, and even worked in the radio rooms of the Volunteer Sea Rescue. The last known contact of the family members with any of the crew was made one-and-a-half hours after it left port, when one crew member was contacted by his wife.</p></section>
+<section class="part"><p>Volunteer radio operator Ivan Ormes recorded that Kaz II radioed in at 6:45 P.M. on 15 April, the evening of their departure, giving its position as George Point. This is the last known contact with Kaz II. Ms. Grey says that it should have taken them only 2⁠1/2⁠ hours to go to George Point and that it is unclear what took them so long to arrive there. One explanation is that they were just fishing the whole day. But another explanation is that they had problems with their GPS, since they already tried to set off on 14 April, but were forced to return because of the non-functional GPS. That incident was because of a user error and it was easily fixed, so Kaz II set off early the next day.</p></section>
+<section class="part"><p>Other hypotheses include that the boat became stuck on a sandbar near George Point, where the boat&#x27;s last radio message was made. When the men jumped overboard to push it free, a gust of wind blew and the boat drifted away, leaving them stranded. This would explain why towels were left out on the deck. Another hypothesis is that one crew member may have been washed over by a freak wave and that the others were lost trying to rescue him. A waterspout might also be the culprit; they can be encountered in rough seas. April is a prime month for waterspouts in that area of Australia — they occur just a bit offshore, exactly the area Kaz II was, and they have the force to rip a sail, lift and throw crew off deck, pull a life raft out activating its quick-release fittings. All this without Kaz II ever being in contact with choppy seas.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>كاز الثاني، المسمى &quot;يخت الشبح&quot;، هو كاتاماران يبلغ طوله 9.8 أمتار، وقد وجد أنه ينجرف على مسافة 88 ميلا بحريا (163 كيلومترا) قبالة الساحل الشمالي الشرقي لأستراليا في 20 نيسان/أبريل 2007. ولا يزال مصير طاقمها المؤلف من ثلاثة أفراد مجهولاً، وقد قورنت الظروف الغامضة التي اختفوا فيها بظروف ماري سيليست في عام 1872.</p></section>
+<section class="part"><h2>)</h2></section>
+<section class="part"><p>وكان لكاز الثاني طاقم من ثلاثة رجال، جميعهم من سكان بيرث، أستراليا الغربية: ديريك باتن (56)، وبيتر تونستيد (69)، وجيمس تونستيد (63). وكان الرجال الثلاثة من بحارة غير ذوي خبرة نسبيا، ولكن القبطان باتن، كان قد نظم دورة بحرية ورحلتين ممتدتين على متن السفينة كاز الثانية حول جزر وايتسونداي والشعاب المرجانية الخارجية.</p></section>
+<section class="part"><h2>اختفاء طاقم الطائرة</h2></section>
+<section class="part"><p>ووفقاً للسلطة الأسترالية للسلامة البحرية، غادرت كاز الثاني شركة إيرلي بيتش في 15 نيسان/أبريل 2007، وكانت متجهة إلى تاونسفيل، كوينزلاند، في المرحلة الأولى من رحلة كانت ستسافر بها حول شمال أستراليا إلى أستراليا الغربية. وظهرت الإشارة الأولى إلى وجود مشكلة في 18 نيسان/أبريل، عندما أفادت طائرة هليكوبتر بأنها رصدت كاز الثاني وهي تهب على الهواء بالقرب من الحاجز المرجاني العظيم، وأن طاقمها يحتمل أن يكون في حالة من الشدة. وفي 20 نيسان/أبريل، علقت السلطات البحرية مع القارب وصعدت إليها. وجدوا طاقم الثلاثة مفقودين في ظروف وصفوها بأنها &quot;مريبة&quot;.</p></section>
+<section class="part"><p>&quot;ما وجدوه كان غريباً بعض الشيء من حيث أن كل شيء كان طبيعياً؛ لم يكن هناك أي إشارة على الطاقم.&quot; – جون هول، مكتب إدارة الطوارئ في كوينزلاند.</p></section>
+<section class="part"><p>وفي بيان أدلى به موظفو مكتب إدارة الطوارئ في كوينزلاند يوم الصعود إلى السفينة، كشفوا أن المركب كان في حالة صالحة للخدمة، وظهر أنه كان على متنه. تم وضع الطعام والطعام والبرمجيات على الطاولة، تم إنشاء حاسوب محمول وتشغيله، وكان المحرك لا يزال يعمل. وأكد المسؤولون أيضا أن نظم الطوارئ الخاصة بالقارب، بما في ذلك جهازي الراديو والتعقب، تعمل بكامل طاقتها، وأنها لا تزال تملك مجموعة كاملة من سترات النجاة. وكان هناك قارب صغير لا يزال مرفوعا على راس القارب ، والمرسى كان مرفوعا. أما العلامات الوحيدة التي كانت غير عادية، بخلاف اختفاء الطاقم، فهي أن أحد أشرعة المركب قد تم تمزيقه بشكل سيئ، وأنه لم يكن هناك طوافة نجاة على متنها (من غير المعروف ما إذا كان هناك من قبل على متنها واحدة).</p></section>
+<section class="part"><h2>فحص الطب الشرعي</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/en/thumb/e/e6/Kaz_townsville_forensics.jpg/250px-Kaz_townsville_forensics.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Kaz II undergoing forensic examination in Townsville - Fair use &middot; <a href="https://commons.wikimedia.org/wiki/File:Kaz_townsville_forensics.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وفي يوم الجمعة 20 نيسان/أبريل، تم سحب كاز الثاني إلى ميناء تاونسفيل لفحصه من الطب الشرعي. وفي 21 نيسان/أبريل، قام الرقيبان بارديل ومولوي من شرطة كوينزلاند بتفتيش السفينة بحثاً عن علامات تدل على وقوع خطأ أو تورط طرف ثالث؛ ولم يعثر على أي دليل على ذلك. ووجدوا ان الكوخ انيق ومرتب بعيدا عن بعض المجلات ، صحيفة ، وقارورة نبيذ كانت مستلقية على الارض. وتقرر فيما بعد أن هذه الأصناف انتهت إلى أن تكون على الأرض بينما كانت السفينة تُسحب إلى الشاطئ. وفي المغسلة كانت بضعة سكاكين زبدة ، وعلى مقعد في المرفأ ، وجد غمد بلاستيكي من سكاكين الصيد. ولم يبدو أنها استخدمت مؤخرا. تحت سرير باتين، في حاوية مختومة، وجد المحققون سلاحا ناريا وبعض الذخيرة، لا يبدو أن أيا منها مفقود. في درج وجدوا رصاصة واحدة إضافية من نفس العيار</p></section>
+<section class="part"><p>بعد تحليل البيانات حول مسار كاز الثاني من نظام تحديد المواقع للسفينة، تقول الشرطة أنه في صباح مغادرتها لشاطيء إيرلي، تم توجيه السفينة في اتجاه الشمال الشرقي إلى منطقة حيث كانت تبنى الزواحف والبحار القاسية. وفي نفس اليوم، وفي وقت متأخر من بعد الظهر، أظهرت بيانات النظام العالمي لتحديد المواقع أنه يجب أن يكون على متن طائرة. واسترد المحققون أيضا تسجيل فيديو أظهر لقطات التقطها الطاقم أثناء رحلتهم، كشف بعض الأدلة عن آخر يوم للرجال. آخر لقطات الفيديو، التي سجلها جيمس تونستيد في 15 أبريل 10:05 صباحاً، قبل وقت قصير من اختفاء الرجال، أظهرت، في جملة أمور، ما يلي:</p></section>
+<section class="part"><h2>هذا</h2></section>
+<section class="part"><p>وبدأت جهود البحث والإنقاذ يوم الأربعاء 18 نيسان/أبريل، وأرسلت أستراليا Aussar طائرة بحرية للبحث والإنقاذ لتبحث في المنطقة المجاورة للسفينة في محاولة لتحديد مكان المفقودين. وفي الوقت نفسه، بدأت شركة بوين الطوعية للإنقاذ البحري عملية بحث ساحلية وجزيرة. وفي الليل، استخدمت طائرة ذات قدرة تحت الحمراء في تفتيش الشعاب المرجانية والمكعبات. وفي اليوم التالي، شُرع في جهد كامل النطاق للبحث والإنقاذ شمل وحدات إنقاذ متطوعين من عدة مدن، فضلا عن حرس السواحل في تاونسفيل، وطائرتي هليكوبتر للإنقاذ، وتسع طائرات، وسفينتين تجاريتين. كما استُخرجت البيانات من نظام كاز الثاني لتحديد المواقع وجرى تحليلها للمساعدة في تضييق منطقة البحث.</p></section>
+<section class="part"><p>)د( واستشير بول لوكين، وهو خبير في مجال البقاء على قيد الحياة. وخلص إلى أنه من غير المحتمل أن يكون الرجال على قيد الحياة إذا كانوا لا يزالون في الماء لأنهم ربما كانوا قد ذهبوا من فوق السفينة قبل ثلاثة إلى أربعة أيام. الفرق كانت لا تزال تأمل أن الرجال وصلوا إلى الأرض وواصلوا البحث حتى الرابعة مساءً في 21 نيسان/أبريل، عندما أُلغي البحث الجوي والبحري عن أفراد الطاقم الثلاثة. وبدأ بحث آخر في الساحل يوم الاثنين 23 نيسان/أبريل بعد أن وردت بعض المعلومات الجديدة ولكن البحث لم يجدي نفعا، وتم إلغاء البحث في 25 نيسان/أبريل.</p></section>
+<section class="part"><h2>التحقيق</h2></section>
+<section class="part"><p>وفي 4 آب/أغسطس 2008، بدأ التحقيق في اختفاء الرجلين في محكمة تاونسفيل للقاضي الجنائي. كان التحقيق تحت قيادة الطبيب الشرعي ولاية كوينزلاند مايكل بارنز وركز على ما إذا كان الرجال قد ماتوا، والظروف المحيطة بإختفائهم، وإذا كان البحث عن الرجال المفقودين كافيا. واستدعي ما مجموعه 27 شاهدا للإدلاء بشهاداتهم. وقد رأى بعضهم السفينة في رحلتها المشؤومة وساعد السلطات على إعادة بناء سلسلة الأحداث.</p></section>
+<section class="part"><h2>:</h2></section>
+<section class="part"><p>وفي إحدى الجلسات، شهدت جينيفر باتن بأن زوجها ديريك كان مستعداً إعداداً جيداً وأنه سبق له أن أخذ كاز الثاني في رحلتين دون مشاكل.</p></section>
+<section class="part"><p>وذكرت زوجة باتين أيضا أن الخطة الأصلية كانت الإبحار من كاز الثاني إلى فريمانتل كزوجين، ولكن باتين كان قلقا من أن شخصين فقط على متن السفينة قد لا يكونان آمنين. فقرر ان يأخذ معه جيرانه ، الاخوة بطرس ويعقوب تونستيد. وقد خطط للرحلة على مدى عدة أشهر ونوقشت يومياً أثناء تخطيطها الطرق بمساعدة حاسوب. &quot;سمحوا لأنفسهم من ستة إلى ثمانية أسابيع للعودة إلى فريمانتل، ولكن لأن ديس وبيتر تقاعدوا، لم يكن يهم حقا كم من الوقت استغرقوا. لم يرغبوا في الإبحار ليلا من أجل السلامة [الرياسات]&quot; ، وقال جنيفر باتن ، وأنها تخطط للبقاء بشكل معقول بالقرب من الشاطئ. ورغم أن باتين كان يتناول أدوية للكوليسترول العالي، السكري المعتدل، وعانى من أزمة قلبية في سن الخمسين، فإنها تعتقد أنه كان جيدا بما فيه الكفاية وصالحا للرحلة.</p></section>
+<section class="part"><p>كما سمع عن غريم دوغلاس، المالك السابق لكاز الثاني، الذي باع القارب إلى باتين. وقال إن القارب كان في حالة جيدة عندما بيع وأنه قابل الرجال في الليل قبل أن يبحروا. كما ساعد الرجال على تخطيط جزء من طريقهم، ودهش لرؤية أن رجال الشرطة قد انحرفوا عن مسارهم المخطط الذي كان مبرمجا في نظامهم لتحديد المواقع.</p></section>
+<section class="part"><p>وشهد غافينلاند، ربان سفينة الصيد التجارية جيليان، بأنه في 16 نيسان/أبريل 2007، عندما كان يصطاد على شعاب بحرية قبالة بوين، رأى هو وطاقمه يختا أبيضا مع تمزق في الإبحار ينجرف جنبا إلى جنب بين الشعب المرجانية عبر ممر ضيق يصل إلى 3 كيلومترات (5.6 كيلومترات/ساعة)، في الاتجاه الشمالي الشرقي إلى جانب التيار. وكان على بعد 50 متراً من القارب ولكنه لم يتمكن من رؤية أي شخص على متنه. كان هذا قبل يومين من أن يُلاحظ خفر السواحل أن (كاز الثاني) قد قذف قبالة ساحل (تاونسفيل) واليوم التالي للسلطات وجد Howland أنه من الغريب أن يكون قارب إبحار في منطقة لوحظ لمياهها وأحجارها الضحلة. ولم يحاول الاتصال بالقارب أو بالسلطات. هولاند أخبر المحقق أنه لم يخطر بباله أن طاقم اليخت قد يكون في محنة ثم تابع قائلاً: &quot;يبدو لي غريباً بعض الشيء ولكن لدي فقط هذه القاعدة التي لا تقرب أحداً من سفينة أخرى&quot;.</p></section>
+<section class="part"><p>وقال الرقيب بول مولوي، أحد ضباط شرطة الطب الشرعي الثلاثة الذين فحصوا كاز الثاني بعد أن تم سحبها إلى الشاطئ في نيسان/أبريل 2007، للضابط المحقق أنه لا يعتقد أن الرجال قد قابلوا رمية خاطئة. وقد أمضى عدة ساعات في تمشيط السفينة بحثا عن علامات صراع، ولكنه لم يجد أي دليل على أن أحدا بجانب طاقم السفينة المكون من ثلاثة أفراد كان على متن السفينة. &quot;لقد توصلنا إلى استنتاج أن القارب نفسه لم يكن مسرح جريمة&quot; أخبر التحقيق بعد أسئلة من قبل أرملة بيتر تونستيد فرانسيس حول لماذا لم تحقق الشرطة من البصمات، الرقيب. قال (مولوي) أن سنوات خبرته أخبرته أن هذا ليس ضرورياً كنا هناك لوقت طويل. سحبنا القارب بعيدا ولم نجد شيئا غير ذلك. لو كان هناك أي إشارة لـ [للعب] كنا قد اتخذنا كل التدابير التي يمكننا أن نفحص بها ذلك القارب.&quot;</p></section>
+<section class="part"><p>قال الرقيب (غراهام باتش) أن الشرطة وجدت مسجل فيديو داخل القارب كان هناك لقطات التقطها أعضاء الطاقم الثلاثة في الصباح الذي اختفوا فيه وعندما كان الفيديو يُعزف في قاعة المحكمة، أوضح باتش أن كتل الأرض على شريط الفيديو ساعدت المسؤولين على تضييق منطقة البحث عن الطاقم المفقود.</p></section>
+<section class="part"><h2>استنتاجات</h2></section>
+<section class="part"><p>يعترف الطبيب الشرعي في الدولة في تقريره الرسمي بأنه &quot;لا يمكن أن يكون محدداً للغاية بشأن الظروف التي حدثت فيها الوفيات&quot;. ولكن، استناداً إلى روايات شهود العيان، والفيديو الذي عثر عليه على متن السفينة، وحالة اليخت الذي وجد فيه، يقترح التقرير السيناريو التالي:</p></section>
+<section class="part"><p>يوم الأحد، 15 نيسان/أبريل 2007، الساعة 10:05 صباحا، كان كاز الثاني يبحر بالقرب من جورج بوينت؛ وحتى تلك اللحظة كان كل شيء يسير كما كان مخططا له. &quot;في الساعة التالية أو هكذا تغيرت الأمور بشكل كبير&quot;</p></section>
+<section class="part"><p>وحملها الرجال في الحبل الأبيض الذي كان يُسير خلف القارب وحزمها على الجانب الأيسر، ربما لتجف، بجانب الخزانة التي كانت عادة ما تكون مُحتفظة بها. ولأسباب مجهولة، خلع جيمس تونستيد قميصه ونظاراته ووضعها على المقعد الخلفي. ويقول التقرير أنه بما أن إغراء الرجال للصيد قد وجد متشابكاً في الدفة الجانبية للسفينة، فإن التفسير الواضح هو أن أحدهم حاول تحرير الإغراء وسقط من فوق السفينة أثناء القيام بذلك. يقف على منصة السفينة &quot;السبق السكري&quot; (منصة في الجزء الخلفي من السفينة بالقرب من خط الماء) بينما القارب يتحرك هو خطر و &quot;الهبوط في سوف يكون سهلا والعودة على متن قارب المستحيل&quot;. ثم جاء أحد الرجال الآخرين لإنقاذ أخيه، بينما باتين، الذي لا يزال على متن السفينة، بدأ المحرك و أدرك أنه كان عليه أن يسقط الأشرعة قبل أن يتمكن من العودة من أجل أصدقائه.</p></section>
+<section class="part"><p>وعندما ترك الدرّاسة لإسقاط الأشرعة، كان من الممكن أن يتسبب انحراف مسار السفينة أو اتجاه الرياح بسهولة في إحداث هجين، حيث يتأرجح الازدهار عبر السطح ويطرق باتن من فوق السفينة. كان يمكن أن يحدث هذا حتى قبل أن يتمكن باتين من فك قيده ورمي حلقة الحياة لأصدقائه قد يدعم هذا كوب قهوة أزرق موجود بالقرب من حلقة الحياة وبما ان القارب كان يتنقل قبل الريح وبسرعة ١٥ كيلومترا )٢٨ كيلومترا في الساعة( ، فسيكون بعيد المنال عن متناول الرجال في غضون ثوان.</p></section>
+<section class="part"><p>ويمضي التقرير إلى القول: &quot;من تلك النقطة، كانت النهاية ستكون سريعة. لم يكن من بينهم سباحة جيدة. البحار كانت تقطّع. كان الرجال سرعان ما ينهكون ويغرقون تحت الأمواج.</p></section>
+<section class="part"><h2>تفسيرات أخرى</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/en/thumb/b/b6/Kaz_towel.jpg/250px-Kaz_towel.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Interior of Kaz II showing laundry hung up to dry - Fair use &middot; <a href="https://commons.wikimedia.org/wiki/File:Kaz_towel.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وقد قدمت عدة تفسيرات بديلة لاختفاء الطاقم.</p></section>
+<section class="part"><p>ووفقا لما ذكرته السلطات في تاونسفيل، كان الطقس عاصفا وكان البحر عسيرا بين وقت رحيل كاز الثاني وعثر عليه ينجرف. وأدى ذلك إلى أن تتصور السلطات أن الطاقم ربما يكون قد واجه نوعا من الصعوبة المفاجئة أثناء الطقس القاسي وصعد إلى البحر. غير أن إحدى المسائل التي تتناولها هذه النظرية هي أن محتويات المقصورة، بما في ذلك طاولة، لم تكن تبدو وكأنها تعطلت بأي شكل من الأشكال. ويقول أقرباء المفقودين إن حالة القارب تجعل هذا الأمر غير محتمل ويشيرون إلى اختلافات مثل تحديد خطوط صيد الرجال وغسلهم، وأن سترات حياتهم لا تزال مُتَخَدَّمة، مما يدل على أنهم لم يكونوا يعانون من طقس قاس وقت اختفائهم.</p></section>
+<section class="part"><p>ولوحظ أيضا أن كاز الثاني وجدت مع مرافئها، مما أدى إلى تكهنات بأن القارب ربما يكون قد رست مع سفينة أخرى لم تكن معروفة بعد ربما يكون الطاقم قد نقلها إليها طوعا أو عن غير رغبة.</p></section>
+<section class="part"><p>ورداً على المضاربة، ذكرت شرطة تاونسفيل أن الحرف الصغيرة عادة ما تترك صداها في جميع الأوقات، مما يجعل من المستحيل استخلاص أي استنتاجات نهائية بشأن هذه السمة. وبالإضافة إلى ذلك، أشار تقرير الطبيب الشرعي إلى أن شاهد عيان وشريط فيديو أبرزا أن الأصفاد كانت قد تركت عند مغادرة السفينة للمرساة.</p></section>
+<section class="part"><p>وقيل إن باتين اشترت كاز الثاني قبل سنة من ذلك التاريخ وأبحرت به مرتين منذ ذلك الحين. ولم تكن هذه السفن أيضاً من المنافذ البحرية، لأنها أبحرت معاً منذ أن كان عمرها 18 عاماً، بل وعملت في غرف الإذاعة التابعة لمنظمة متطوعي إنقاذ البحر. وكان آخر اتصال معروف لأفراد الأسرة بأي من الطاقم قد تم بعد ساعة ونصف من مغادرته الميناء، عندما اتصلت زوجته بأحد أفراد الطاقم.</p></section>
+<section class="part"><p>وقد سجل المشغل الإذاعي الطوعي إيفان أورميس أن كاز الثاني كان يبث في الساعة 6:45 مساء. في 15 نيسان/أبريل، مساء مغادرتهم، معطيين مركزهم كجورج بوينت. هذا آخر اتصال معروف مع كاز الثاني السيدة. تقول (غراي) أنه كان يجب أن يأخذ منهم ساعتين فقط من الساعة 2. أحد التفسيرات هو أنهم كانوا فقط يصطادون طوال اليوم ولكن هناك تفسير آخر هو أن لديهم مشاكل مع نظامهم العالمي لتحديد المواقع، لأنهم حاولوا بالفعل الانطلاق في 14 نيسان/أبريل، ولكنهم اضطروا إلى العودة بسبب النظام غير النافذ. وكان ذلك الحادث بسبب خطأ في المستخدم وكان من السهل إصلاحه، لذلك بدأت كاز الثاني في وقت مبكر من اليوم التالي.</p></section>
+<section class="part"><p>ومن الفرضيات الأخرى أن القارب أصبح عالقا على ضفة الرمل بالقرب من جورج بوينت، حيث تم إرسال آخر رسالة لاسلكية للقارب. وعندما قفز الرجال من فوق السفينة لدفعها بحرية، انفجرت عاصفة من الريح وانجرفت السفينة بعيدا، تاركينهم عالقين. هذا يفسر لماذا تركت المناشف على سطح السفينة فرضية أخرى هي أن أحد أفراد الطاقم ربما تم جرفه من قبل موجة غريبة وأن الآخرين كانوا ضالين في محاولة لإنقاذه. وقد يكون من الممكن أيضاً أن يكون منبع الماء هو المذنب؛ ويمكن أن يواجه في البحار الخام. إن شهر نيسان/أبريل شهر مهيب بالنسبة لمجاري المياه في تلك المنطقة من أستراليا - فهي تحدث على بعد مسافة صغيرة من البحر، بالضبط المنطقة التي كانت عليها كاز الثاني، ولديهم القوة لشق أشرعة الإبحار ورفع ورمي الطاقم من على سطح السفينة، وسحب طوف نجاة من أجل تنشيط تجهيزاتها السريعة الإطلاق. كل هذا بدون أن تكون كاز الثاني على اتصال مع البحار المطيرة</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="uss-proteus-ac-9">USS Proteus (AC-9)</a></div></div></div>
+
+<div class="rate" data-k="kaz-ii" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Kaz_II" target="_blank" rel="noopener">Wikipedia &mdash; Kaz II</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Kaz_II" target="_blank" rel="noopener">ويكيبيديا &mdash; Kaz II</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

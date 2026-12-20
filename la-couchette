@@ -1,0 +1,277 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="La Couchette" data-title-ar="La Couchette"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Couchette &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/la-couchette"><meta property="og:url" content="https://strange-history.pages.dev/la-couchette"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="La Couchette"><meta property="og:description" content="&quot;La Couchette&quot; draws upon the literary tropes associated with stories, such as Murder on the Orient Express and Strangers on a Train, following characters unknown to one another while travelling.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Rail disasters" data-ar="كوارث القطارات">Rail disasters</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Rail disasters" data-ar="كوارث القطارات">Rail disasters</div><h1 data-en="La Couchette" data-ar="La Couchette">La Couchette</h1>
+<p class="hook" data-en="&quot;La Couchette&quot; is the first episode of the second series of British dark comedy anthology Inside No." data-ar="">&quot;La Couchette&quot; is the first episode of the second series of British dark comedy anthology Inside No.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>10 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,235 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>&quot;La Couchette&quot; is the first episode of the second series of British dark comedy anthology Inside No. 9. Written by Steve Pemberton and Reece Shearsmith and directed by Guillem Morales, the episode is set in a sleeper carriage on a French train. English doctor Maxwell, who is traveling to an important job interview, climbs into bed. He is disturbed first by drunk, flatulent German Jorg, and then by English couple Kath and Les. Later, while the others sleep, Australian backpacker Shona brings posh English backpacker Hugo back to the cabin, but the pair make a surprising discovery. The episode stars Pemberton, Shearsmith, Julie Hesmondhalgh, Mark Benton, Jessica Gunning, Jack Whitehall and George Glaves.</p></section>
+<section class="part"><p>The story was inspired by the intimacy of sleeper carriages, in which people aim to sleep in close proximity to strangers. &quot;La Couchette&quot; draws upon the literary tropes associated with stories, such as Murder on the Orient Express and Strangers on a Train, following characters unknown to one another while travelling. The various characters—played by actors somewhat typecast—correspond to British comedy archetypes, and much of the episode&#x27;s story and humour derives from the characters&#x27; unlikability. Critics responded positively to &quot;La Couchette&quot;, commending the cast and script, but noted that Inside No. 9 is something of an acquired taste. On its first showing, the episode was watched by 1.1 million viewers (6.1% of the audience).</p></section>
+<section class="part"><h2>Production and development</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Jack_Whitehall_%28cropped%29.jpg/250px-Jack_Whitehall_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>&quot;La Couchette&quot; stars Jack Whitehall (pictured, 2015), a fan of the first series of Inside No. 9, as the posh backpacker Hugo. - Walterlan Papetti, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Jack_Whitehall_%28cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The second series of Inside No. 9 was written in 2014, and then filmed from the end of 2014 into early 2015. As each episode features new characters, the writers were able to attract actors who might have been unwilling to commit to an entire series. Jack Whitehall, who was a fan of the show, says that he &quot;may or may not have nagged Reece and Steve to find a Jack Whitehall-shaped hole in the second series&quot;, and was &quot;very thankful&quot; when they did. In addition to Pemberton, Shearsmith and Whitehall, &quot;La Couchette&quot; stars Julie Hesmondhalgh, Mark Benton, Jessica Gunning and George Glaves. Hesmondhalgh commended the cast, saying that, for her, it was a &quot;no brainer&quot; to appear in the episode. For Whitehall, working with Hesmondhalgh was &quot;very exciting, but also quite weird&quot;, given the then-recent suicide of Hesmondhalgh&#x27;s Coronation Street character, Hayley Cropper. Whitehall called Benton and Hesmondhalgh &quot;an amazing little double act&quot;. The pair had previously played a husband and wife on the radio.</p></section>
+<section class="part"><p>&quot;La Couchette&quot; follows six characters on a sleeper carriage travelling from Paris to Bourg St. Maurice. Shearsmith said that the writers aimed to exploit the intimacy of the setting; the unusual situation which is created by trying to sleep in what is potentially a room full of strangers. This was, for Shearsmith, an &quot;odd frisson&quot; to play with. Discussing the filming, Whitehall said that the set was &quot;definitely the most intimate location I have ever been on. It&#x27;s all on springs so it moves around like a train carriage – and I suffer from very bad motion sickness so on the first day I threw up. I had to literally run off the set half way through a scene and throw up in the loo. So it was quite an auspicious start.&quot; Hesmondhalgh also commented on the intimacy of the filming, saying that it was the tightest location used for Inside No. 9 since &quot;Sardines&quot;, the first episode of the first series. Nonetheless, she had &quot;such a fun week&quot; filming the episode, noting that, despite the limited space on-set, it is &quot;amazing how quickly you become institutionalised&quot;. Similarly, Pemberton noted that the filming resulted in &quot;a tough week&quot;, but that it was &quot;really fun, because it&#x27;s a very fun episode&quot;.</p></section>
+<section class="part"><p>Prior to filming, director Guillem Morales worked hard on a story board. For Shearsmith, the small space added to the need to meticulously plan the production process; he explained that every shot was worked out in advance. The set, which was situated in Twickenham Studios for the filming, was shaken manually by an assistant director to create the effect of motion; something which surprised Hesmondhalgh. The production crew filmed the episode by removing walls from the &quot;carriage&quot; one at a time, and shooting from the various angles, meaning that they had to effectively dismantle and reassemble the set five times. Benton noted that the tight space created a challenge for the camera crews, but, for the actors, it was &quot;great&quot;.</p></section>
+<section class="part"><h2>Plot</h2></section>
+<section class="part"><p>Maxwell (Shearsmith), an English doctor, settles into bunk 9E while travelling from Paris to Bourg-Saint-Maurice. Maxwell is disturbed first by Jorg (Pemberton), a drunk, flatulent German who climbs into bunk 9D, then by Kath (Hesmondhalgh) and Les (Benton), a couple en route to their daughter&#x27;s wedding. Jorg is in Les&#x27;s bed, but the couple climb into 9A. Shona (Gunning), an Australian backpacker, enters; she places her bag on bunk 9C then leaves, and Maxwell closes the door. Kath and Les, laughing at Maxwell, begin to undress on the bed. Les wakes Jorg, but understanding is limited until Maxwell translates. Jorg switches to 9F and Les climbs into 9D.</p></section>
+<section class="part"><p>Hours later, Shona re-enters the room with the English trustafarian Hugo (Whitehall). The pair sit on 9C and share a can of Carling while swapping travel stories. Hugo says he would rather stay in this carriage than in first class, and the pair begin foreplay. A face appears from 9B, and a man (Glaves) falls to the floor. The carriage&#x27;s inhabitants wake. Maxwell confirms that the man is dead, then leaves to look for a guard. Jorg finds a family photo in the man&#x27;s pocket. Maxwell returns alone, and Jorg suggests they use the emergency stop button. Les prepares to smash the glass. Hugo stops him, confessing he is ticketless. Maxwell says he has an interview with the WHO in the morning, and Les, to Kath&#x27;s annoyance, confesses that he does not want to risk missing the wedding. Maxwell explains the situation to Jorg, Les and Kath argue, and Shona refuses to let Hugo back into her bunk. Maxwell gives Jorg some tablets for his constipation, after which Shona offers a eulogy. The body is placed into 9B, and Hugo climbs into the same bunk. The passengers settle, but Kath lies sleepless.</p></section>
+<section class="part"><p>After dawn, Les accidentally wakes Maxwell, but sees that Kath is absent. The train brakes, waking everyone, and Hugo and the corpse fall to the floor. Maxwell guesses that Kath has stopped the train as Jorg stands, dropping his trousers. Maxwell next guesses that Kath has jumped in front of the train, and Les repeatedly hits him with a pillow as Jorg defecates into Kath&#x27;s shoebox, which is held by Hugo. Shona sees that the train has hit a deer, and Kath re-enters.</p></section>
+<section class="part"><p>Later, Maxwell is dressed, and Hugo enters, wearing one of Shona&#x27;s T-shirts. He says that Jorg is cleaning himself. Kath and Les talk; the latter feels remorse, and Kath insists they attend the dead man&#x27;s funeral, after the wedding. Shona and Hugo leave the carriage; they intend to go &quot;exploring&quot; together. Maxwell says his goodbyes to Kath and Les, then, alone, receives a call from his driver, who is waiting for him and Dr Meyer. Maxwell turns to the body and says he is &quot;terribly sorry&quot;, but there can only be &quot;one candidate&quot;. As he says Meyer&#x27;s name, Jorg, now smartly dressed, answers. Jorg explains that he is Dr Meyer, and that he is traveling to the same interview. As Jorg leaves the carriage, Maxwell looks at the corpse in silence, horrifically realising that he has murdered the wrong man.</p></section>
+<section class="part"><h2>Analysis</h2></section>
+<section class="part"><p>&quot;La Couchette&quot;, like &quot;Sardines&quot;—the first episode of the previous series—introduces characters gradually, and explores &quot;man&#x27;s capacity to behave idiotically within a confined space to creepy and comic effect&quot;. The sleeper carriage setting is, like the wardrobe of &quot;Sardines&quot;, a claustrophobic environment into which the various characters are forced. For comedy critic Bruce Dessau, though the setup was similar, &quot;La Couchette&quot; was &quot;maybe more comic, less sinister, but the denouement is no less nightmare-inducing&quot;.</p></section>
+<section class="part"><p>The sleeper carriage setting gave Shearsmith and Pemberton a number of &quot;traumatic&quot; elements to exploit, such as claustrophobia, proximity to strangers, motion, and the various elements associated with settling down to sleep, such as flatulence and getting undressed. These characteristics led to elements typical of Pemberton and Shearsmith&#x27;s work—characteristics of what The Guardian critic Sam Wollaston calls &quot;Shearsmith&#x27;n&#x27;Pembertonism&quot;—including &quot;macabre horror, stiff-handling, cadaver spooning&quot; and multiple twists. Commentators stressed how the characters are generally not particularly likable people, and one critic observed that the actors are somewhat typecast; &quot;Hesmondhalgh was frumpy but compassionate, while Whitehall played yet another clueless, posh student&quot;. The characters are mostly archetypes of British comedy—such as &quot;the rude German traveller&quot; and &quot;the British snob&quot;—and the norms of these archetypes are used for both humour and to advance the plot. The archetypes are gradually unspun; for instance, the apparently well-meaning Les is revealed as somewhat xenophobic. The discovery of the body reveals the humanity of the various characters. For instance, Jorg is revealed to be more ill than vulgar, and Hugo is shown to be poor. Maxwell&#x27;s character, by contrast, is not subverted.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Julie%27s_Helping_Hand_-_2008_%284605397671%29.jpg/250px-Julie%27s_Helping_Hand_-_2008_%284605397671%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Julie Hesmondhalgh (pictured, 2008) was typecast as the &quot;frumpy but compassionate&quot; Kath - Harry (Howard) Potts, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Julie%27s_Helping_Hand_-_2008_%284605397671%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Maxwell, as a character, &quot;controls the action&quot;. He is the protagonist, and traps the viewer into the coach in the opening seconds of the episode by closing the curtains. This is a reversal of the way that, in the theatre, the opening of curtains brings the viewer into the story. As the translator, he acts as the only link between Jorg and the other characters; furthermore, as the episode does not have subtitles, he acts as the link between Jorg and Anglophone viewers. Revelations about the character are seeded in a different way to other characters. His profession and supply of medication bring to mind &quot;upper-class gentleman serial killers&quot; or &quot;cut-glass accented British actors brought in to play cold killers in Hollywood cinema&quot;. The revelation that Maxwell is a murderer is &quot;a satisfying payoff for those who&#x27;ve figured it out&quot;, but in the final twist—Jorg&#x27;s identity—control is taken from Maxwell and, therefore, the audience.</p></section>
+<section class="part"><p>Euan Ferguson identified Roald Dahl and Hitchcock as clear influences, and Ellen E Jones, writing in The Independent, saw a Hitchcockian element in addition to Inside No. 9&#x27;s usual gothic horror influences. Wollaston described the episode as a mix of Dahl&#x27;s Tales of the Unexpected, Agatha Christie&#x27;s Murder on the Orient Express and Chris Donald&#x27;s Viz. Dessau compared the episode&#x27;s scenario to &quot;one of those old Peter Cushing portmanteau horror yarns&quot;. Phoebe Jane-Boyd, writing for entertainment website Den of Geek, identified Murder on the Orient Express, Hitchcock&#x27;s Strangers on a Train and John Hughes&#x27;s Planes, Trains and Automobiles as plot influences. The writers, she claimed, were able to utilise and subvert viewer expectations of the &quot;strangers on a train&quot; plot tropes, including bad manners, suspense and potential murder.</p></section>
+<section class="part"><h2>Reception</h2></section>
+<section class="part"><p>&quot;La Couchette&quot; was well received by television critics, and was awarded four out of five stars by Gabriel Tate (The Daily Telegraph) and Andrew Billen (The Times). It was described as &quot;beautifully, beautifully dark, and guiltily funny&quot; by Euan Ferguson, writing in The Guardian, as &quot;a delight&quot; by Billen and as &quot;a tightly worked farce&quot; by Gerard Gilbert of The Independent. For Paddy Shennan of the Liverpool Echo, the episode was &quot;typically inventive and inspired&quot;. Boyd felt that the episode was &quot;a really clever opening to the series, and a solid start to another run of surprises from Inside No. 9&quot;.</p></section>
+<section class="part"><p>Jonathan Wright, writing in The Guardian, commended the script of &quot;La Couchette&quot;, calling it &quot;a delight, with one line delivered by Jack Whitehall quite possibly the most gloriously tasteless you&#x27;ll hear on television all year&quot;. Ferguson offered a similar view, saying that Whitehall delivered &quot;seriously undeliverable lines with entirely believable gusto&quot;. Tate said that though he found the revelation at the end of the episode fairly predictable, the &quot;writing and performances were so engaging that it hardly mattered&quot;. The episode was, for him, &quot;inventive&quot; and &quot;deliciously wicked&quot;. Similarly, though Billen considered the setting fairly unoriginal and the characters stereotypical, he said that the writers &quot;scored a laugh every few seconds and then a home run with a savage resolution&quot;. Patrick Mulkern, writing for Radio Times, described &quot;La Couchette&quot; as &quot;hilarious&quot; and &quot;sharply observed&quot;. He commended the cast, saying that Pemberton and Shearsmith &quot;give a mini-masterclass&quot; in their performances. Jones called the episode &quot;toilet humour with a twist&quot;, saying that &quot;It was Jorg&#x27;s grunting and squatting that produced the episode&#x27;s impressively grotesque climax, but it was Whitehall as Hugo who followed up with the instantly quotable line: &#x27;We&#x27;re going to need a bigger box!&#x27;&quot; Billen commended the cast, and Christine Brandel, writing for entertainment website PopMatters, described Gunning as one of the stand-out guest stars of the second series.</p></section>
+<section class="part"><p>Wollaston, who reviewed the episode for The Guardian, observed that humour generally is extremely personal, and said that he &quot;never really got Shearsmith and Pemberton&#x27;s stuff&quot;. He said he could appreciate the narrative and artistry of &quot;La Couchette&quot;, and could understand why others found it funny, but that he does not love Inside No. 9, and that, when watching, he is &quot;just not laughing&quot;. A viewer unimpressed with the episode wrote to The Times. Disagreeing with Billen&#x27;s review, the reader claimed that the episode&#x27;s &quot;puerile humour [was as] flatulent as its one-dimensional figures&quot;.</p></section>
+<section class="part"><p>&quot;La Couchette&quot; was watched by 1.1 million viewers, which was 6.1% of the audience. This was slightly higher than &quot;Sardines&quot;, the first episode of the first series, which was watched by 1.05 million (5.7% of the audience).</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>"La Couchette" هي الحلقة الأولى من السلسلة الثانية من مختارات الكوميديا ​​​​السوداء البريطانية داخل رقم 9. كتبها ستيف بيمبرتون وريس شيرسميث وأخرجها غيليم موراليس، تدور أحداث الحلقة في عربة نائمة في قطار فرنسي. يصعد الطبيب الإنجليزي ماكسويل، الذي يسافر لإجراء مقابلة عمل مهمة، إلى السرير. لقد انزعج أولاً من جورج الألماني المخمور المنتفخ ، ثم من قبل الزوجين الإنجليزيين كاث وليه. لاحقًا، بينما ينام الآخرون، تعيد الرحالة الأسترالية "شونا" الرحالة الإنجليزي الفاخر "هوغو" إلى المقصورة، لكن يكتشف الثنائي اكتشافًا مفاجئًا. الحلقة من بطولة بيمبرتون، وشيرسميث، وجولي هيزموندالغ، ومارك بينتون، وجيسيكا جانينج، وجاك وايتهول، وجورج جلافز.</p></section>
+<section class="part"><p>القصة مستوحاة من العلاقة الحميمة للعربات النائمة، حيث يهدف الناس إلى النوم على مقربة من الغرباء. تعتمد "La Couchette" على المجازات الأدبية المرتبطة بالقصص، مثل جريمة قتل في قطار الشرق السريع وغرباء في القطار، حيث تتبع شخصيات غير معروفة لبعضها البعض أثناء السفر. الشخصيات المختلفة - التي يلعبها ممثلون إلى حد ما تلبيس - تتوافق مع نماذج الكوميديا ​​​​البريطانية، والكثير من قصة الحلقة وروح الدعابة مستمدة من عدم إعجاب الشخصيات. استجاب النقاد بشكل إيجابي لـ La Couchette، وأثنوا على الممثلين والسيناريو، لكنهم أشاروا إلى أن Inside No. 9 هو شيء ذو ذوق مكتسب. في عرضها الأول، شاهد الحلقة 1.1 مليون مشاهد (6.1% من الجمهور).</p></section>
+<section class="part"><h2>الإنتاج والتطوير</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Jack_Whitehall_%28cropped%29.jpg/250px-Jack_Whitehall_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>&quot;La Couchette&quot; stars Jack Whitehall (pictured, 2015), a fan of the first series of Inside No. 9, as the posh backpacker Hugo. - Walterlan Papetti, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Jack_Whitehall_%28cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تمت كتابة السلسلة الثانية من Inside No. 9 في عام 2014، ثم تم تصويرها من نهاية عام 2014 إلى أوائل عام 2015. نظرًا لأن كل حلقة تتميز بشخصيات جديدة، تمكن الكتاب من جذب الممثلين الذين ربما لم يكونوا على استعداد للالتزام بسلسلة كاملة. يقول جاك وايتهول، الذي كان معجبًا بالعرض، إنه "ربما يكون قد أزعج ريس وستيف أو لم يعثر عليهما للعثور على ثقب على شكل جاك وايتهول في السلسلة الثانية"، وكان "ممتنًا جدًا" عندما فعلوا ذلك. بالإضافة إلى بيمبرتون وشيرسميث ووايتهول، يشارك في بطولة فيلم "La Couchette" جولي هيزموندالغ ومارك بينتون وجيسيكا جونينج وجورج جلافز. أشادت Hesmondhalgh بالممثلين قائلة إن الظهور في الحلقة بالنسبة لها كان "أمرًا لا يحتاج إلى تفكير". بالنسبة إلى Whitehall، كان العمل مع Hesmondhalgh "مثيرًا للغاية، ولكنه غريب جدًا أيضًا"، نظرًا للانتحار الأخير لشخصية Hesmondhalgh's Coronation Street، هايلي كروبر. وصف وايتهول بينتون وهيسموندالغ بأنه "عمل مزدوج صغير ومذهل". سبق أن لعب الزوجان دور الزوج والزوجة على الراديو.</p></section>
+<section class="part"><p>يتبع فيلم "La Couchette" ستة شخصيات على عربة نائمة تسافر من باريس إلى بورغ سانت موريس. قال شيرسميث إن الكتاب يهدفون إلى استغلال العلاقة الحميمة في المكان. الوضع غير العادي الذي ينشأ عن محاولة النوم في غرفة من المحتمل أن تكون مليئة بالغرباء. كان هذا بالنسبة لشيرسميث بمثابة "متعة غريبة" للعب بها. أثناء مناقشة التصوير، قال وايتهول إن موقع التصوير كان "بالتأكيد الموقع الأكثر حميمية الذي كنت فيه على الإطلاق. كل شيء يدور حول الينابيع لذا فهو يتحرك مثل عربة قطار - وأنا أعاني من دوار الحركة السيئ للغاية، لذا في اليوم الأول تقيأت. اضطررت حرفيًا إلى الهروب من موقع التصوير في منتصف الطريق خلال المشهد والتقيؤ في الحمام. لذلك كانت بداية ميمونة تمامًا." كما علق Hesmondhalgh على حميمية التصوير قائلاً إنه كان أضيق موقع مستخدم للداخل رقم 9 منذ "السردين" الحلقة الأولى من المسلسل الأول. ومع ذلك، فقد أمضت "أسبوعًا ممتعًا" في تصوير الحلقة، مشيرة إلى أنه على الرغم من المساحة المحدودة في موقع التصوير، إلا أنه "من المذهل مدى السرعة التي تصبح فيها مؤسسيًا". وبالمثل، أشار بيمبرتون إلى أن التصوير أدى إلى "أسبوع صعب"، لكنه كان "ممتعًا حقًا، لأنها حلقة ممتعة للغاية".</p></section>
+<section class="part"><p>قبل التصوير، عمل المخرج غيليم موراليس بجد على لوحة القصة. بالنسبة لشيرسميث، أضافت المساحة الصغيرة إلى الحاجة إلى التخطيط الدقيق لعملية الإنتاج؛ وأوضح أن كل طلقة تم إعدادها مسبقًا. تم اهتزاز المجموعة التي كانت موجودة في استوديوهات تويكنهام للتصوير يدويًا بواسطة مساعد مخرج لإنشاء تأثير الحركة. الشيء الذي فاجأ هسموندالغ. قام طاقم الإنتاج بتصوير الحلقة عن طريق إزالة الجدران من "العربة" واحدة تلو الأخرى، وإطلاق النار من زوايا مختلفة، مما يعني أنه كان عليهم تفكيك المجموعة وإعادة تجميعها بشكل فعال خمس مرات. وأشار بينتون إلى أن المساحة الضيقة خلقت تحديًا لطاقم التصوير، لكنها كانت "رائعة" بالنسبة للممثلين.</p></section>
+<section class="part"><h2>مؤامرة</h2></section>
+<section class="part"><p>ماكسويل (شيرسميث)، طبيب إنجليزي، يستقر في الطابق 9E أثناء سفره من باريس إلى بورغ سان موريس. ينزعج ماكسويل أولاً من يورغ (بيمبرتون)، وهو ألماني مخمور ومنتفخ البطن يتسلق إلى الطابق 9D، ثم من كاث (هيسموندالغ) وليه (بينتون)، وهما زوجان في طريقهما لحضور حفل زفاف ابنتهما. يورج في سرير ليس، لكن الزوجين صعدا إلى 9A. شونا (غاننينج)، الرحالة الأسترالي، يدخل؛ تضع حقيبتها على السرير 9C ثم تغادر، ويغلق ماكسويل الباب. بدأ كاث وليه، وهما يضحكان على ماكسويل، في خلع ملابسهما على السرير. يوقظ ليه جورج، لكن الفهم محدود حتى يترجم ماكسويل. يتحول Jorg إلى 9F ويصعد Les إلى 9D.</p></section>
+<section class="part"><p>بعد ساعات، دخلت شونا الغرفة مجددًا مع الإنجليزي هوغو (وايتههول). يجلس الزوجان على 9C ويتشاركان علبة كارلينج أثناء تبادل قصص السفر. يقول هوغو إنه يفضل البقاء في هذه العربة بدلاً من البقاء في الدرجة الأولى، ويبدأ الزوجان في المداعبة. يظهر وجه من 9B، ويسقط رجل (Glaves) على الأرض. يستيقظ سكان العربة. يؤكد ماكسويل أن الرجل مات، ثم يغادر للبحث عن حارس. يجد يورغ صورة عائلية في جيب الرجل. يعود ماكسويل بمفرده، ويقترح يورج عليهم استخدام زر التوقف في حالات الطوارئ. يستعد ليه لتحطيم الزجاج. أوقفه هوغو معترفًا بأنه بلا تذكرة. يقول ماكسويل إنه أجرى مقابلة مع منظمة الصحة العالمية في الصباح، واعترف ليه، مما أثار انزعاج كاث، بأنه لا يريد المخاطرة بتفويت حفل الزفاف. يشرح ماكسويل الموقف لـ Jorg، ويتجادل Les وKath، وترفض Shona السماح لـ Hugo بالعودة إلى سريرها. يعطي ماكسويل يورج بعض الأقراص لعلاج الإمساك، وبعد ذلك تقدم شونا تأبينًا. يتم وضع الجسم في 9B، ويصعد هوغو إلى نفس السرير. يستقر الركاب، لكن كاث ترقد بلا نوم.</p></section>
+<section class="part"><p>بعد الفجر، يوقظ ليه ماكسويل عن طريق الخطأ، لكنه يرى أن كاث غائبة. فرملة القطار، وتوقظ الجميع، ويسقط هوغو والجثة على الأرض. يخمن ماكسويل أن كاث أوقفت القطار بينما يقف جورج ويسقط سرواله. يخمن ماكسويل بعد ذلك أن كاث قد قفزت أمام القطار، وقام ليه بضربه بوسادة بشكل متكرر بينما يتبرز يورغ في صندوق أحذية كاث، الذي يحمله هوغو. ترى شونا أن القطار قد اصطدم بغزال، وتدخل كاث مرة أخرى.</p></section>
+<section class="part"><p>لاحقًا، ارتدى ماكسويل ملابسه، ودخل هوغو مرتديًا أحد قمصان شونا. يقول أن يورج ينظف نفسه. يتحدث كاث وليه. الأخير يشعر بالندم، وتصر كاث على حضور جنازة القتيل بعد الزفاف. شونا وهوغو يغادران العربة. إنهم يعتزمون الذهاب "للاستكشاف" معًا. يقول ماكسويل وداعًا لكاث وليه، ثم يتلقى وحده مكالمة من سائقه الذي ينتظره هو والدكتور ماير. يلجأ ماكسويل إلى الجسد ويقول إنه "آسف للغاية"، ولكن لا يمكن أن يكون هناك سوى "مرشح واحد". عندما يقول اسم ماير، يجيب جورج، الذي يرتدي الآن ملابس أنيقة. يوضح يورج أنه الدكتور ماير، وأنه يسافر لإجراء نفس المقابلة. بينما يغادر يورج العربة، ينظر ماكسويل إلى الجثة في صمت، مدركًا بشكل مروع أنه قتل الرجل الخطأ.</p></section>
+<section class="part"><h2>تحليل</h2></section>
+<section class="part"><p>"La Couchette"، مثل "Sardines" - الحلقة الأولى من السلسلة السابقة - تقدم الشخصيات تدريجيًا، وتستكشف "قدرة الرجل على التصرف بغباء في مكان ضيق لتأثير مخيف وكوميدي". يعد إعداد عربة النوم، مثل خزانة ملابس "السردين"، بيئة خانقة تُجبر الشخصيات المختلفة عليها. بالنسبة للناقد الكوميدي بروس ديساو، على الرغم من أن الإعداد كان مشابهًا، إلا أن "La Couchette" كان "ربما أكثر هزلية وأقل شرًا، لكن الخاتمة ليست أقل إثارة للكابوس".</p></section>
+<section class="part"><p>أعطى إعداد عربة النوم لشيرسميث وبيمبرتون عددًا من العناصر "المؤلمة" لاستغلالها، مثل رهاب الأماكن المغلقة، والقرب من الغرباء، والحركة، والعناصر المختلفة المرتبطة بالاستقرار في النوم، مثل انتفاخ البطن وخلع ملابسه. أدت هذه الخصائص إلى عناصر نموذجية لعمل بيمبرتون وشيرسميث - وهي خصائص ما يسميه الناقد في صحيفة الغارديان سام ولاستون "شيرسميث وبيمبرتونية" - بما في ذلك "الرعب المروع، والتعامل الصارم، وملعقة الجثث" والتقلبات المتعددة. أكد المعلقون على أن الشخصيات بشكل عام ليسوا أشخاصًا محبوبين بشكل خاص، ولاحظ أحد النقاد أن الممثلين إلى حد ما تلبيس؛ "كان Hesmondhalgh مزعجًا ولكنه رحيم ، بينما لعب Whitehall دور طالب فخم آخر جاهل". الشخصيات في الغالب نماذج أولية للكوميديا ​​البريطانية - مثل "المسافر الألماني الوقح" و"المتكبر البريطاني" - وتُستخدم معايير هذه النماذج في كل من الفكاهة وتعزيز الحبكة. يتم فك النماذج الأولية تدريجياً. على سبيل المثال، تم الكشف عن حسن النية على ما يبدو على أنه كاره للأجانب إلى حد ما. يكشف اكتشاف الجسد عن إنسانية الشخصيات المختلفة. على سبيل المثال، تم الكشف عن أن يورج مريض أكثر من كونه مبتذلاً، وتبين أن هوغو فقير. على النقيض من ذلك، لم يتم تخريب شخصية ماكسويل.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Julie%27s_Helping_Hand_-_2008_%284605397671%29.jpg/250px-Julie%27s_Helping_Hand_-_2008_%284605397671%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Julie Hesmondhalgh (pictured, 2008) was typecast as the &quot;frumpy but compassionate&quot; Kath - Harry (Howard) Potts, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Julie%27s_Helping_Hand_-_2008_%284605397671%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>ماكسويل، كشخصية، "يتحكم في الفعل". إنه بطل الرواية، ويحبس المشاهد داخل المدرب في الثواني الأولى من الحلقة عن طريق إغلاق الستائر. وهذا عكس الطريقة التي يؤدي بها فتح الستائر في المسرح إلى جلب المشاهد إلى القصة. بصفته المترجم، فهو بمثابة الرابط الوحيد بين يورغ والشخصيات الأخرى؛ علاوة على ذلك، نظرًا لأن الحلقة لا تحتوي على ترجمة، فهو بمثابة حلقة الوصل بين المشاهدين Jorg والناطقين باللغة الإنجليزية. يتم تصنيف الكشف عن الشخصية بطريقة مختلفة عن الشخصيات الأخرى. مهنته وإمداده بالأدوية يعيدان إلى الأذهان "القتلة المتسلسلين من الطبقة العليا" أو "الممثلين البريطانيين ذوي اللهجة المقطوعة الذين تم جلبهم للعب دور القتلة الباردين في سينما هوليود". إن الكشف عن أن ماكسويل قاتل هو "مكافأة مرضية لأولئك الذين اكتشفوا الأمر"، ولكن في المنعطف الأخير - هوية جورج - تم أخذ السيطرة من ماكسويل، وبالتالي، من الجمهور.</p></section>
+<section class="part"><p>حدد إيوان فيرغسون رولد دال وهيتشكوك كمؤثرات واضحة، ورأى إلين إي جونز، الذي يكتب في صحيفة الإندبندنت، عنصر هيتشكوكي بالإضافة إلى تأثيرات الرعب القوطي المعتادة في فيلم Inside No. وصف ولاستون الحلقة بأنها مزيج من حكايات دال غير المتوقعة، جريمة قتل أجاثا كريستي في قطار الشرق السريع وكريس دونالد بمعنى. قارن ديساو سيناريو الحلقة بـ "أحد خيوط الرعب القديمة لبيتر كوشينغ". حددت فيبي جين بويد، التي تكتب لموقع الترفيه Den of Geek، جريمة قتل في قطار الشرق السريع، وغرباء في القطار لهيتشكوك، وطائرات وقطارات وسيارات لجون هيوز كتأثيرات على الحبكة. وزعمت أن الكتاب كانوا قادرين على استغلال وتخريب توقعات المشاهدين لمجازات مؤامرة "الغرباء في القطار"، بما في ذلك الأخلاق السيئة والتشويق والقتل المحتمل.</p></section>
+<section class="part"><h2>الاستقبال</h2></section>
+<section class="part"><p>لاقى فيلم "La Couchette" استحسان نقاد التلفزيون، وحصل على أربعة من أصل خمسة نجوم من غابرييل تيت (ديلي تلغراف) وأندرو بيلين (التايمز). تم وصفها بأنها "جميلة، ومظلمة بشكل جميل، ومضحكة بشكل مذنب" من قبل إيوان فيرجسون، الذي يكتب في صحيفة الغارديان، باعتبارها "بهجة" من قبل بيلين وباعتبارها "مهزلة متقنة" من قبل جيرارد جيلبرت من الإندبندنت. بالنسبة إلى بادي شينان من ليفربول إيكو، كانت الحلقة "مبتكرة وملهمة في العادة". شعر بويد أن الحلقة كانت "افتتاحية ذكية حقًا للمسلسل، وبداية قوية لسلسلة أخرى من المفاجآت من داخل رقم 9".</p></section>
+<section class="part"><p>جوناثان رايت، يكتب في صحيفة الغارديان، أشاد بسيناريو "La Couchette"، واصفًا إياه بأنه "مبهج، مع سطر واحد ألقاه جاك وايتهول، من المحتمل جدًا أنه هو أكثر سطر رائع لا طعم له ستسمعه على شاشة التلفزيون طوال العام". قدم فيرجسون وجهة نظر مماثلة، قائلاً إن وايتهول قدمت "سطورًا غير قابلة للتسليم بشكل جدي بحماسة يمكن تصديقها تمامًا". قال تيت إنه على الرغم من أنه وجد الوحي في نهاية الحلقة متوقعًا إلى حد ما، إلا أن "الكتابة والعروض كانت جذابة للغاية لدرجة أنها لم تكن ذات أهمية". كانت الحلقة بالنسبة له "مبتكرة" و"شريرة بشكل لذيذ". وبالمثل، على الرغم من أن بيلين اعتبر أن المكان غير أصلي إلى حد ما وأن الشخصيات نمطية، إلا أنه قال إن الكتاب "يسجلون ضحكة كل بضع ثوانٍ ثم يركضون على أرضهم بدقة وحشية". باتريك مولكيرن، يكتب ل راديو تايمز، وصف "La Couchette" بأنه "مرح" و"ملحوظ بشدة". وأشاد بالممثلين قائلاً إن بيمبرتون وشيرسميث "يقدمان درسًا صغيرًا" في أدائهما. أطلق جونز على الحلقة اسم "فكاهة المرحاض مع لمسة" ، قائلًا إن "شخير يورغ وجلوس القرفصاء هو الذي أنتج ذروة الحلقة المثيرة للإعجاب ، لكن وايتهول بدور هوغو هو من تابعها بالعبارة التي يمكن الاقتباس منها على الفور:" سنحتاج إلى صندوق أكبر! سلسلة.</p></section>
+<section class="part"><p>ولاستون، الذي راجع الحلقة لـ الحارس، لاحظ أن الفكاهة بشكل عام شخصية للغاية، وقال إنه "لم يحصل أبدًا على أشياء شيرسميث وبيمبرتون". قال إنه يستطيع تقدير السرد والفن في فيلم La Couchette، ويمكنه أن يفهم لماذا وجده الآخرون مضحكًا، لكنه لا يحب Inside No. 9، وأنه عند المشاهدة "لا يضحك". كتب أحد المشاهدين غير المعجب بالحلقة إلى The Times. اختلف القارئ مع مراجعة بيلين، وادعى أن "الفكاهة الصبيانية في الحلقة [كانت] منتفخة مثل الشخصيات ذات البعد الواحد".</p></section>
+<section class="part"><p>وشاهد فيلم "La Couchette" 1.1 مليون مشاهد، أي 6.1% من الجمهور. وكان ذلك أعلى بقليل من الحلقة الأولى من مسلسل "السردين" التي شاهدها 1.05 مليون (5.7% من الجمهور).</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="wreck-of-the-old-97">Wreck of the Old 97</a></div></div></div>
+
+<div class="rate" data-k="la-couchette" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/La_Couchette" target="_blank" rel="noopener">Wikipedia &mdash; La Couchette</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/La_Couchette" target="_blank" rel="noopener">ويكيبيديا &mdash; La Couchette</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

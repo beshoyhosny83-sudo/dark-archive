@@ -1,0 +1,289 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Jorōgumo" data-title-ar="Jorōgumo"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jorōgumo &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/jor-gumo"><meta property="og:url" content="https://strange-history.pages.dev/jor-gumo"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Jorōgumo"><meta property="og:description" content="The house disappeared as he ran and he found himself back on his own porch.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/3/34/SekienJorogumo.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Folklore" data-ar="الفولكلور">Folklore</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/3/34/SekienJorogumo.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Folklore" data-ar="الفولكلور">Folklore</div><h1 data-en="Jorōgumo" data-ar="Jorōgumo">Jorōgumo</h1>
+<p class="hook" data-en="Jorōgumo (Japanese: 絡新婦 (kanji), じょろうぐも (hiragana)) is a type of yōkai, a creature of Japanese folklore." data-ar="">Jorōgumo (Japanese: 絡新婦 (kanji), じょろうぐも (hiragana)) is a type of yōkai, a creature of Japanese folklore.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 4/5</span><span>7 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,551 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Jorōgumo (Japanese: 絡新婦 (kanji), じょろうぐも (hiragana)) is a type of yōkai, a creature of Japanese folklore. It can shapeshift into a beautiful woman, so the kanji that represent its actual meaning are 女郎蜘蛛 (lit. &#x27;woman-spider&#x27;); the kanji which are used to write it instead, 絡新婦 (lit. &#x27;entangling newlywed woman&#x27;) have a jukujikun pronunciation that is related to the meaning, but not the sound of the word. In Toriyama Sekien&#x27;s Gazu Hyakki Yagyō, it is depicted as a spider woman manipulating small fire-breathing spiders.</p></section>
+<section class="part"><p>Jorōgumo can also refer to some species of spiders, such as the Nephila and Argiope spiders. Japanese-speaking entomologists use the katakana form of jorōgumo (ジョロウグモ) to refer exclusively to the spider species Trichonephila clavata, and this has been adopted into English as &quot;Joro spider&quot;.</p></section>
+<section class="part"><h2>Stories</h2></section>
+<section class="part"><p>In Edo period writings such as the Taihei-Hyakumonogatari (太平百物語) and the Tonoigusa (宿直草), there are &quot;jorogumo&quot; that shapeshift into women.</p></section>
+<section class="part"><h2>Tonoigusa</h2></section>
+<section class="part"><p>&quot;Things That Ought to be Pondered, Even in Urgent Times&quot; (&quot;Kifunaru Toki mo, Shian Aru Beki Koto&quot;, 急なるときも、思案あるべき事) relates the story of a young woman appearing to be about 19 or 20 years old who appears to a youthful warrior (bushi). She tells the child she carries &quot;That there surely is your father. Go forth, and be embraced&quot; (&quot;arenaru wa tete ni temashimasu zo. Yukite idakare yo&quot;, あれなるは父にてましますぞ。行きて抱かれよ). The warrior sees through her ploy and, realizing she is a yōkai, strikes her with his sword, making her flee to the attic. The next day, they find a dead jorōgumo one or two shaku long in the attic, along with numerous bodies of people that the jorōgumo had devoured.</p></section>
+<section class="part"><h2>Taihei Hyakumonogatari</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Taihei-Hyakumonogatari_Jorogumo.jpg/250px-Taihei-Hyakumonogatari_Jorogumo.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>&quot;Magoroku Jorōgumo ni Taburakasareshi Koto&quot; (孫六女郎蜘にたぶらかされし事) from the Taihei Hyakumonogatari - Ichinaka Sanjin Yūsa (市中散人祐佐, Japanese), Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Taihei-Hyakumonogatari_Jorogumo.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>&quot;How Magoroku Was Deceived by a Jorōgumo&quot; (&quot;Magoroku Jorōgumo ni Taburakasareshi Koto&quot;,孫六女郎蜘にたぶらかされし事) relates the story of Magoroku dozing in his veranda in Takada, Sakushu (now Okayama Prefecture). As he was about to doze off, a woman in her 50s appeared. She said that her daughter had taken a fancy to Magoroku and invited him to her estate. There, a 16- or 17-year-old girl asked him to marry her. Already married, he declined, but the girl persisted. She claimed that he had almost killed her mother two days before, and yet she still visited him, and surely he could not let her feelings come to nothing. Bewildered, Magoroku fled. The house disappeared as he ran and he found himself back on his own porch. Magoroku&#x27;s wife then assured him that he had been sleeping on the veranda the whole time. Concluding it was only a dream, Magoroku looked around and noticed a small joro spider that had made a tight web around the eaves. Relieved, he recalled how he drove away a spider two days before.</p></section>
+<section class="part"><h2>The Jōren Falls of Izu</h2></section>
+<section class="part"><p>At the Jōren Falls of Izu, Shizuoka Prefecture, allegedly lives the jorōgumo mistress of the waterfall. The local legend tells of a man who rested beside the waterfall basin when the jorōgumo tried to drag him into the waterfall by throwing webs around his leg. The man transferred the webbing around a tree stump, which was dragged into the falls instead of him.</p></section>
+<section class="part"><p>After that, people of the village dared not venture close to the falls anymore. Then one day, a visiting woodcutter who was a stranger to this all tried to cut a tree and mistakenly dropped his favorite axe into the basin. As he tried to go down to fetch his axe back, a beautiful woman appeared and returned it to him. &quot;You must never tell anyone what you saw here&quot;, she said. Initially he kept the secret, but as days went by, the need to spill the story burdened him. And finally at a banquet, while drunk, he told the whole story. Feeling unburdened and at peace, he went to sleep, but he never woke again. In another version, the woodcutter was pulled outside by an invisible string and his corpse was found floating the next day at the Jōren Falls.</p></section>
+<section class="part"><p>In yet another version, the woodcutter fell in love with a woman he met at the waterfall. He visited her every day, but grew physically weaker each time. The oshō of a nearby temple suspected that the woodcutter was &quot;taken in by the jorōgumo mistress of the waterfall&quot;, and accompanied him to chant a sutra. When a spider thread reached out to the woodcutter, the oshō let out a thunderous yell, and the thread disappeared. Now knowing that the woman was actually a jorōgumo, the woodcutter still persisted and tried to gain permission for marriage from the mountain&#x27;s tengu. When the tengu denied him the woodcutter ran towards the waterfall, where he was entangled by spider threads and disappeared into the water.</p></section>
+<section class="part"><h2>Kashikobuchi, Sendai</h2></section>
+<section class="part"><p>Various areas have a legend about people being dragged into a waterfall by a jorōgumo as well as the use of a tree stump as decoy. In the legend of Kashikobuchi, Sendai, a voice was heard saying, &quot;clever, clever&quot;, (&quot;kashikoi, kashikoi&quot;), after the tree stump was pulled into the water. The legend is thought to be the origin of the name Kashikobuchi or &quot;clever abyss&quot;. The jorōgumo of Kashikobuchi was worshipped for warding off water disasters, and even now there are monuments and torii that are engraved with &quot;Myōhō Kumo no Rei&quot; (妙法蜘蛛之霊).</p></section>
+<section class="part"><p>Once, an eel that lived in the abyss visited the man Genbe and shapeshifted into a beautiful woman. She warned him that the jorōgumo of the abyss was going to attack her the next day. The woman claimed she could never match the jorōgumo in power and she desired help from Genbe. Genbe promised to help her, but the next day he got scared and shut himself in his house. The eel lost her fight with the jorōgumo, and Genbe died of insanity.</p></section>
+<section class="part"><h2>In fiction</h2></section>
+<section class="part"><p>The main villain in Darkness Unmasked by Keri Arthur is a Jorōgumo in Melbourne. She kills female musicians, takes on their likeness, and performs in clubs to feast and mate with unsuspecting males. The dead musicians act as food for her children.</p></section>
+<section class="part"><p>A very young Jorōgumo child is the focus of a one-episode OVA made in 2012 by Toshihisa Kaiya and Daishirou Tanimura, titled Wasurenagumo (Li&#x27;l Spider-Girl). Many years ago, she was sealed away in the book by her own caretaker – the priest who defeated her monstrous mother but had no heart to kill the yōkai child. In the modern day, Li&#x27;l Spider-Girl is accidentally released from the book by a young girl named Mizuki, and then is taken in by the current owner of the book – Suzuri. Later on, Mizuki and Suzuri embark on a short adventure to help their new yōkai charge in finding her mom.</p></section>
+<section class="part"><p>In the novel Magic for Nothing by Seanan McGuire (book 6 in the InCryptid series), a Jorōgumo disguised as a human performer is traveling with a carnival, feeding on locals. The protagonist Antimony Price is sent to investigate the deaths.</p></section>
+<section class="part"><p>In Demon Slayer, Spider Demon (Mother) (蜘蛛鬼「母」, Kumo Oni (Haha)) has the design of a woman with a short, curvaceous physique and voluptuous figure, and the ability to control her victims using her threads, which are attached by small white and red spiders, pulling inspiration from the Jorōgumo.</p></section>
+<section class="part"><p>In One Piece, Black Maria, a member of the Beast Pirates, has eaten the Spider-Spider Fruit: Rosamygale Grauvogeli Model and modified it for only her lower half to change into a large spider. She is also a courtesan and musician who keeps many men captive.</p></section>
+<section class="part"><p>In two books of &quot;The Hellequin Chronicles&quot;, by Steve McHugh, Jorōgumo are mentioned. In the novella &quot;Infamous Reign&quot; Nate fights two daughters and a mother, supposedly killing all three, although the mother&#x27;s death isn&#x27;t confirmed. In &quot;Lies Ripped Open&quot; he encounters the mother again and kills her definitively that time. Jorōgumo venom is potent and can take several weeks for someone to heal, which requires constant magic use.</p></section>
+<section class="part"><p>In Monster Hunter Rise, the monster Rakna Kadaki is a giant fire-breathing spider based on the Jorogumo. It fights alongside its larvae.</p></section>
+<section class="part"><p>In Yo-kai Watch Shadowside series, Lady Arachnia is one of the primary villains. In the story, she takes a skyscraper hostage, draining all of the occupants&#x27; souls and leaving them as withered husks of themselves.</p></section>
+<section class="part"><p>In Rise of the Teenage Mutant Ninja Turtles one of the main villains is Big Mama. She first appears as a beautiful woman, but is then revealed as a yōkai, with her real form being a huge spider. She repeatedly tricks and manipulates the male protagonists.</p></section>
+<section class="part"><p>In Digimon Story: Cyber Sleuth The story mission &quot;Living Doll, Dead Person&quot; centers around people being turned into ultra-realistic dolls manufactured by Jorōgumo Co.</p></section>
+<section class="part"><p>Alma Katsu’s 2022 novel, “The Fervor”, takes place partly in a Japanese Internment Camp in Idaho where a mysterious illness is befalling prisoners. A mysterious ghostly woman haunting the neighboring area is in fact a Jorōgumo.</p></section>
+<section class="part"><p>In the crime mystery anime Case Closed and its manga, there is a three-part episode, &quot;Tottori Spider Mansion Demon&quot; (episodes 166-168) which depicts a series of supposed suicides by hanging. The incidents may be linked to the curse caused by a Jorōgumo. When the protagonists go to investigate, a man is brutally murdered, hung, and his corpse entangled in a massive spider&#x27;s web. The stakes are raised when one of the main characters finds themselves in the spider&#x27;s web. It&#x27;s now a race against the clock to stop the madman before another victim is claimed.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>Jorōgumo (اليابانية: 絡新婦 (كانجي)، じょろうぐも (هيراغانا)) هو نوع من يوكاي، مخلوق من الفولكلور الياباني. يمكن أن يتحول شكلها إلى امرأة جميلة، لذا فإن الكانجي الذي يمثل معناها الفعلي هو 女郎蜘蛛 (مضاءة "المرأة العنكبوت")؛ الكانجي الذي يستخدم لكتابته بدلاً من ذلك، 絡新婦 (مضاء "المرأة المتزوجة حديثًا") له نطق jukujikun الذي يرتبط بالمعنى، ولكن ليس بصوت الكلمة. في غازو هياكي ياغيو من تورياما سيكين، تم تصويرها على أنها امرأة عنكبوتية تتلاعب بالعناكب الصغيرة التي تنفث النار.</p></section>
+<section class="part"><p>يمكن أن يشير Jorōgumo أيضًا إلى بعض أنواع العناكب، مثل عناكب Nephila وArgiope. يستخدم علماء الحشرات الناطقون باليابانية صيغة كاتاكانا من jorōgumo (ジョロウグモ) للإشارة حصريًا إلى نوع العنكبوت Trichonephila clavata، وقد تم اعتماد هذا في اللغة الإنجليزية باسم "Joro Spider".</p></section>
+<section class="part"><h2>قصص</h2></section>
+<section class="part"><p>في كتابات فترة إيدو مثل Taihei-Hyakumonogatari (太平百物語) وTonoigusa (宿直草)، هناك "jorogumo" الذي يتحول إلى النساء.</p></section>
+<section class="part"><h2>تونويجوسا</h2></section>
+<section class="part"><p>"الأشياء التي يجب التفكير فيها، حتى في الأوقات العاجلة" ("Kifunaru Toki mo، Shian Aru Beki Koto"، 急 な る と き も 、 思 案 あ る べ き 事) تروي قصة امرأة شابة تبدو وكأنها تبلغ من العمر حوالي 19 أو 20 عامًا وتظهر لمحارب شاب (بوشي). تخبر الطفل الذي تحمله "أن والدك موجود بالتأكيد. انطلق واحتضنه" ("arenaru wa tete ni temaimasu zo. Yukite idakare yo"، あ れ な る は 父 に て ま し ま す ぞ 行 き て 抱 か れ よ). يرى المحارب من خلال حيلتها، وأدرك أنها يوكاي، يضربها بسيفه، مما يجعلها تهرب إلى العلية. في اليوم التالي، وجدوا jorōgumo ميتًا واحدًا أو اثنين من shaku طويلًا في العلية، إلى جانب العديد من جثث الأشخاص التي التهمها jorōgumo.</p></section>
+<section class="part"><h2>تايهي هياكومونوجاتاري</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Taihei-Hyakumonogatari_Jorogumo.jpg/250px-Taihei-Hyakumonogatari_Jorogumo.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>&quot;Magoroku Jorōgumo ni Taburakasareshi Koto&quot; (孫六女郎蜘にたぶらかされし事) from the Taihei Hyakumonogatari - Ichinaka Sanjin Yūsa (市中散人祐佐, Japanese), Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Taihei-Hyakumonogatari_Jorogumo.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>"كيف تم خداع Magoroku من قبل Jorōgumo" ("Magoroku Jorōgumo ni Taburakasareshi Koto"، 孫六女郎蜘にたぶらかされし事) يروي قصة ماجوروكو وهو يغفو في شرفته في تاكادا، ساكوشو (الآن محافظة أوكاياما). وبينما كان على وشك النوم، ظهرت امرأة في الخمسينيات من عمرها. قالت إن ابنتها كانت معجبة بماجوروكو ودعته إلى منزلها. وهناك طلبت منه فتاة تبلغ من العمر 16 أو 17 عامًا الزواج منها. لقد رفض الزواج بالفعل، لكن الفتاة استمرت. ادعت أنه كاد أن يقتل والدتها قبل يومين، ومع ذلك ظلت تزوره، وبالتأكيد لم يستطع أن يترك مشاعرها تضيع. في حيرة من أمره، هرب ماجوروكو. اختفى المنزل وهو يركض ووجد نفسه مرة أخرى على شرفة منزله. ثم أكدت له زوجة ماجوروكو أنه كان ينام في الشرفة طوال الوقت. استنتج ماجوروكو أن الأمر كان مجرد حلم، ونظر حوله ولاحظ عنكبوت جورو صغيرًا صنع شبكة ضيقة حول إفريز المنزل. وتذكر، وهو يشعر بالارتياح، كيف طرد عنكبوتًا قبل يومين.</p></section>
+<section class="part"><h2>شلالات جورين في إيزو</h2></section>
+<section class="part"><p>في شلالات Jōren في Izu، Shizuoka، يُزعم أن عشيقة الشلال تعيش في jorōgumo. تحكي الأسطورة المحلية عن رجل استراح بجانب حوض الشلال عندما حاول الجوروجومو جره إلى الشلال عن طريق رمي شبكات حول ساقه. قام الرجل بنقل الشريط حول جذع شجرة، وتم سحبه إلى الشلالات بدلاً منه.</p></section>
+<section class="part"><p>بعد ذلك، لم يجرؤ أهل القرية على الاقتراب من الشلالات بعد الآن. ثم في أحد الأيام، حاول حطاب زائر كان غريبًا عن كل هذا قطع شجرة وأسقط عن طريق الخطأ فأسه المفضل في الحوض. وبينما كان يحاول النزول لإحضار فأسه، ظهرت امرأة جميلة وأعادته إليه. قالت: "يجب ألا تخبر أحداً أبدًا بما رأيته هنا". في البداية احتفظ بالسر، لكن مع مرور الأيام، أثقلته الحاجة إلى إفشاء القصة. وأخيراً في مأدبة، وهو في حالة سكر، روى القصة بأكملها. شعر بالسلام والراحة، فخلد إلى النوم، لكنه لم يستيقظ مرة أخرى أبدًا. وفي نسخة أخرى، تم سحب الحطاب إلى الخارج بواسطة خيط غير مرئي وتم العثور على جثته طافية في اليوم التالي في شلالات جورين.</p></section>
+<section class="part"><p>وفي نسخة أخرى، وقع الحطاب في حب امرأة التقى بها عند الشلال. كان يزورها كل يوم، لكنه كان يضعف جسديًا في كل مرة. اشتبه أوشو في معبد قريب في أن الحطاب "استولت عليه عشيقة الشلال jorōgumo" ورافقته لترديد سوترا. عندما وصل خيط العنكبوت إلى الحطاب، أطلق الأوشو صرخة مدوية، واختفى الخيط. الآن بعد أن علم أن المرأة كانت في الواقع جوروجومو، ظل الحطاب مصرًا وحاول الحصول على إذن للزواج من تينغو الجبل. عندما منعه التنغو، ركض الحطاب نحو الشلال، حيث تشابكت خيوط العنكبوت معه واختفى في الماء.</p></section>
+<section class="part"><h2>كاشيكوبوتشي، سينداي</h2></section>
+<section class="part"><p>تحتوي مناطق مختلفة على أسطورة حول جر الأشخاص إلى الشلال بواسطة jorōgumo بالإضافة إلى استخدام جذع شجرة كشرك. في أسطورة كاشيكوبوتشي، سينداي، سُمع صوت يقول، "ذكي، ذكي"، ("كاشيكوي، كاشيكوي")، بعد سحب جذع الشجرة إلى الماء. يُعتقد أن الأسطورة هي أصل اسم Kashikobuchi أو "الهاوية الذكية". تم عبادة jorōgumo of Kashikobuchi لدرء كوارث المياه، وحتى الآن هناك آثار وتوري محفورة بـ "Myōhō Kumo no Rei" (妙法蜘蛛之霊).</p></section>
+<section class="part"><p>ذات مرة، زار ثعبان البحر الذي يعيش في الهاوية الرجل جينبي وتحول إلى امرأة جميلة. لقد حذرته من أن jorōgumo الهاوية سيهاجمها في اليوم التالي. ادعت المرأة أنها لا تستطيع أبدًا مجاراة jorōgumo في السلطة وطلبت المساعدة من Genbe. وعدها جينبي بمساعدتها، لكنه شعر بالخوف في اليوم التالي وأغلق على نفسه في منزله. خسرت ثعبان البحر معركتها مع jorōgumo، ومات جينبي بسبب الجنون.</p></section>
+<section class="part"><h2>في الخيال</h2></section>
+<section class="part"><p>الشرير الرئيسي في Darkness Unmasked بواسطة Keri Arthur هو Jorōgumo في ملبورن. إنها تقتل الموسيقيات وتأخذ صورهن وتؤدي عروضها في النوادي لتستمتع وتتزاوج مع الذكور المطمئنين. الموسيقيون الموتى يعملون كغذاء لأطفالها.</p></section>
+<section class="part"><p>طفل Jorōgumo الصغير جدًا هو محور حلقة OVA من حلقة واحدة تم إنتاجها في عام 2012 بواسطة Toshihisa Kaiya و Daishirou Tanimura، بعنوان Wasurenagumo (Li'l Spider-Girl). منذ عدة سنوات، تم ختمها في الكتاب من قبل القائم على رعايتها - الكاهن الذي هزم والدتها الوحشية ولكن لم يكن لديه قلب لقتل طفلة اليوكاي. في العصر الحديث، تم إطلاق Li'l Spider-Girl عن طريق الخطأ من الكتاب بواسطة فتاة صغيرة تدعى Mizuki، ثم تم الاستيلاء عليها من قبل المالك الحالي للكتاب - Suzuri. في وقت لاحق، تنطلق ميزوكي وسوزوري في مغامرة قصيرة لمساعدة يوكاي الجديد في العثور على والدتها.</p></section>
+<section class="part"><p>في رواية Magic for Nothing للكاتب Seanan McGuire (الكتاب السادس في سلسلة InCryptid)، يسافر Jorōgumo متنكرًا في زي ممثل بشري مع كرنفال، ويتغذى على السكان المحليين. يتم إرسال بطل الرواية سعر الأنتيمون للتحقيق في الوفيات.</p></section>
+<section class="part"><p>في قاتل الشياطين، شيطان العنكبوت (الأم) (蜘蛛鬼「母」، كومو أوني (هاها)) لديها تصميم امرأة ذات بنية قصيرة ورشيقة وشخصية حسية، والقدرة على التحكم في ضحاياها باستخدام خيوطها، التي ترتبط بها عناكب صغيرة بيضاء وحمراء، مستوحاة من Jorōgumo.</p></section>
+<section class="part"><p>في قطعة واحدة، أكلت بلاك ماريا، عضوة قراصنة الوحوش، فاكهة العنكبوت: نموذج Rosamygale Grauvogeli وعدلتها لتتحول إلى عنكبوت كبير. وهي أيضًا مومس وموسيقية تحتجز العديد من الرجال.</p></section>
+<section class="part"><p>في كتابين من "سجلات Hellequin" بقلم ستيف ماكهيو، تم ذكر Jorōgumo. في رواية "عهد سيئ السمعة" يقاتل نيت ابنتين وأم، ويفترض أنه يقتل الثلاثة، على الرغم من عدم تأكيد وفاة الأم. في "Lies Ripped Open" واجه الأم مرة أخرى وقتلها نهائيًا في ذلك الوقت. سم Jorōgumo قوي ويمكن أن يستغرق عدة أسابيع حتى يتعافى الشخص، الأمر الذي يتطلب استخدامًا سحريًا مستمرًا.</p></section>
+<section class="part"><p>في Monster Hunter Rise، الوحش Rakna Kadaki هو عنكبوت عملاق ينفث النار مستوحى من Jorogumo. يقاتل إلى جانب يرقاته.</p></section>
+<section class="part"><p>في سلسلة Yo-kai Watch Shadowside، تعد Lady Arachnia واحدة من الأشرار الأساسيين. في القصة، تأخذ ناطحة سحاب كرهينة، وتستنزف أرواح جميع شاغليها وتتركهم كقشرة ذابلة من أنفسهم.</p></section>
+<section class="part"><p>في فيلم Rise of the Teenage Mutant Ninja Turtles، أحد الأشرار الرئيسيين هو Big Mama. ظهرت لأول مرة كامرأة جميلة، ولكن تم الكشف عنها بعد ذلك على أنها يوكاي، وكان شكلها الحقيقي عنكبوتًا ضخمًا. إنها تخدع وتتلاعب بالأبطال الذكور بشكل متكرر.</p></section>
+<section class="part"><p>في Digimon Story: Cyber Sleuth، تتمحور مهمة القصة "Living Doll, Dead Person" حول تحويل الأشخاص إلى دمى واقعية للغاية من تصنيع شركة Jorōgumo Co.</p></section>
+<section class="part"><p>رواية ألما كاتسو لعام 2022، "الحماسة"، تدور أحداثها جزئيًا في معسكر اعتقال ياباني في أيداهو حيث يصيب مرض غامض السجناء. المرأة الشبحية الغامضة التي تطارد المنطقة المجاورة هي في الواقع Jorōgumo.</p></section>
+<section class="part"><p>في أنمي الجريمة الغامض القضية مغلقة ومانجاها، هناك حلقة من ثلاثة أجزاء بعنوان "Tottori Spider Mansion Demon" (الحلقات 166-168) والتي تصور سلسلة من حالات الانتحار المفترضة شنقًا. قد تكون هذه الحوادث مرتبطة باللعنة التي سببها Jorōgumo. عندما يذهب الأبطال للتحقيق، يُقتل رجل بوحشية، ويُعلق، وتتشابك جثته في شبكة عنكبوت ضخمة. تزداد المخاطر عندما يجد أحد الشخصيات الرئيسية نفسه في شبكة العنكبوت. إنه الآن سباق مع الزمن لإيقاف المجنون قبل أن تتم المطالبة بضحية أخرى.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="kuchisake-onna">Kuchisake-onna</a></div></div></div>
+
+<div class="rate" data-k="jor-gumo" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Jorōgumo" target="_blank" rel="noopener">Wikipedia &mdash; Jorōgumo</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Jorōgumo" target="_blank" rel="noopener">ويكيبيديا &mdash; Jorōgumo</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

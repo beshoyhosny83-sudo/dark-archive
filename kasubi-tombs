@@ -1,0 +1,291 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Kasubi Tombs" data-title-ar="Kasubi Tombs"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kasubi Tombs &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/kasubi-tombs"><meta property="og:url" content="https://strange-history.pages.dev/kasubi-tombs"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Kasubi Tombs"><meta property="og:description" content="The cause of the fire is as yet unknown.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/7/76/Kampala_Kasubi_Tombs.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Great fires" data-ar="الحرائق الكبرى">Great fires</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Kampala_Kasubi_Tombs.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Great fires" data-ar="الحرائق الكبرى">Great fires</div><h1 data-en="Kasubi Tombs" data-ar="Kasubi Tombs">Kasubi Tombs</h1>
+<p class="hook" data-en="The Kasubi Tombs in Kampala, Uganda, is the site of the burial grounds for four kabakas (kings of Buganda) and other members of the Baganda royal family." data-ar="">The Kasubi Tombs in Kampala, Uganda, is the site of the burial grounds for four kabakas (kings of Buganda) and other members of the Baganda royal family.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>5 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,276 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/UG_Kampala_%285%29_%2817059087027%29.jpg/250px-UG_Kampala_%285%29_%2817059087027%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Kabaka&#x27;s Gwanga Mujje Drums - Diego Tirira from Quito, Ecuador, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:UG_Kampala_%285%29_%2817059087027%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>The Kasubi Tombs in Kampala, Uganda, is the site of the burial grounds for four kabakas (kings of Buganda) and other members of the Baganda royal family. As a result, the site remains an important spiritual and political site for the Ganda people, as well as an important example of traditional architecture. It became a UNESCO World Heritage Site in December 2001, when it was described as &quot;one of the most remarkable buildings using purely vegetal materials in the entire region of sub-Saharan Africa&quot;.</p></section>
+<section class="part"><p>Some of the major buildings there were almost completely destroyed by a fire in March 2010, the cause of which is under investigation. As a result, in July 2010 it was included in the list of World Heritage Sites in Danger.</p></section>
+<section class="part"><p>The Buganda Kingdom vowed to rebuild the tombs of their kings and President Museveni said the national government of Uganda would assist in the restoration of the site. Reconstruction started in 2014, funded by/through a fundraising/crowd-sourcing campaign called (Etofaali), loosely translated as Brick [rebuilding] and the government of Japan. After restoration of the buildings in 2023, the site was removed from the &quot;in danger&quot; list.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/UG_Kampala_%2858%29_%2817264692832%29.jpg/250px-UG_Kampala_%2858%29_%2817264692832%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Kasubi Tombs - Diego Tirira from Quito, Ecuador, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:UG_Kampala_%2858%29_%2817264692832%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Tombs</h2></section>
+<section class="part"><p>The World Heritage Site comprises around 26 hectares (64 acres) on the Kasubi hill in the city of Kampala, about 5 kilometres (3.1 mi) northwest of the city centre. Most of the site is open agricultural land that is farmed using traditional techniques. One corner contains a royal palace built in 1882 by Muteesa I, the 35th Kabaka of Buganda, to replace a palace built by his father, Ssuuna II in 1820. The new palace became a royal burial ground on his death in 1884. The site is one of 31 royal tombs across the Buganda kingdom since the kingdom was founded in the 13th century. Traditionally, the body of the deceased king was buried in one place, with a separate shrine for the deceased king&#x27;s jawbone, believed to contain his soul. Unusually, in a break from tradition, the site in Kampala contains the royal tombs of four Kabakas of Buganda:</p></section>
+<section class="part"><p>Descendants of these four Kabakas are buried elsewhere on the site.</p></section>
+<section class="part"><p>The border of the ceremonial site were established in 1882 on Kasubi Hill, also known as the Ssekabaka&#x27;s Tombs. The borders are still marked with bark cloth fig trees (Ficus natalensis), which have protected it from the low-rise residential development that now surround the site on all sides. The main ceremonial area is located to the northwest of the wider site. A gatehouse (Bujjabukula) leads to a small courtyard and the drum house (Ndoga-Obukaba) which houses the royal drums, and then to a second main circular courtyard (Olugya) located on the hilltop, surrounded by a reed fence.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Tombs_of_Buganda_Kings_at_Kasubi-114327.jpg/250px-Tombs_of_Buganda_Kings_at_Kasubi-114327.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>interior of Tombs of Kasubi Tombs - Lazare Eloundou Assomo, CC BY-SA 3.0 igo &middot; <a href="https://commons.wikimedia.org/wiki/File:Tombs_of_Buganda_Kings_at_Kasubi-114327.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The main central building (Muzibu Azaala Mpanga), some 31 metres (102 ft) in circumference and 7.5 metres (25 ft) high, is located astride the border of the courtyard, on the edge opposite the entrance. Muzibu Azaala Mpanga is circular in plan with a domelike overall shape. It was originally constructed from wooden poles, reed wattle and daub, topped by a thick thatched dome, with straw resting on 52 rings of palm fronds (representing the 52 traditional clans of the Baganda people). Modern building materials were introduced in the last major renovation in 1938 by Kabaka Mutesa II of Buganda, including a steel structure, concrete columns, and bricks, largely concealed behind traditional materials. A low wide arch leads to the sacred spaces within, separated by reed partitions, with bark cloth decorations, and mementos of the kabakas. The tombs are housed in a sacred forest (Kibira) within, concealed from public view by a barkcloth curtain. The floor is covered by lemon grass and palm leaf mats.</p></section>
+<section class="part"><p>The courtyard is also bordered by several buildings of traditional construction, including several &quot;wives houses&quot; for the deceased kabaka&#x27;s widows, who tend the family graves. Their houses are traditionally constructed of wattle and daub with straw thatched roofs, although over time some were rebuilt with bricks and metal roofs added, and tombs for royal relations. It is also the home of members of the royal family, and royal officials including the Nalinya (spiritual guardian), her deputy the Lubuga (responsible for coordinating the farming on the site) and her administrative assistant the Katikkiro. It is also a centre for the traditional manufacture and decoration of bark cloth by the Ngo clan and for traditional thatching techniques of the Ngeye clan.</p></section>
+<section class="part"><p>The building was maintained and managed by the Buganda Kingdom, the largest of the four ancient kingdoms of Uganda, until it was abolished by Prime Minister (then President) Milton Obote in 1966, and again after it was reinstated by President Museveni in 1993. It became a protected site under Uganda law in 1972, and the land is registered in the name of the Kabaka behalf of the Kingdom.</p></section>
+<section class="part"><p>The site remains an important spiritual and political site for the Baganda people. In 2001, the Kasubi Tombs were declared a UNESCO World Heritage Site.</p></section>
+<section class="part"><h2>Destruction</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Kampalas_Kasubi_Tombs_%282064308892%29.jpg/250px-Kampalas_Kasubi_Tombs_%282064308892%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The interior of the Muzibu Azaala Mpanga in 2007, included relics and portraits of the buried kabakas - not not phil from SF, CA, US, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Kampalas_Kasubi_Tombs_%282064308892%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Siteviewlarge-kasubi_tombs-he.jpg/250px-Siteviewlarge-kasubi_tombs-he.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The structure containing the tombs was located at the end of a large courtyard - user:רוליג, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Siteviewlarge-kasubi_tombs-he.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Kasubi_tombs_plan_detailed_cyark.jpg/250px-Kasubi_tombs_plan_detailed_cyark.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Plan view of the Oluyga Courtyard, using data from the laser scanning project in early 2009 - CyArk, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Kasubi_tombs_plan_detailed_cyark.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>On 16 March 2010, at about 8.30 pm local time, the Kasubi tombs were destroyed by fire. The cause of the fire is as yet unknown. The Buganda kingdom promised to conduct independent investigations into the fire, alongside the national police force.</p></section>
+<section class="part"><p>John Baptist Walusimbi, Prime Minister of the Buganda kingdom, stated on 17 March:</p></section>
+<section class="part"><p>The kingdom is in mourning. There are no words to describe the loss occasioned by this most callous act.</p></section>
+<section class="part"><p>The remains of the kabakas are intact, according to Walusimbi, as the inner sanctum of the tombs was protected from total destruction.</p></section>
+<section class="part"><p>On 17 March 2010, His Majesty the Kabaka of Buganda, Ronald Muwenda Mutebi II, and the President of Uganda, Yoweri Museveni, visited the site of the tombs. Hundreds of people also travelled to the site to help salvage any remains.</p></section>
+<section class="part"><p>Riots broke out during the President&#x27;s visit. Security forces shot dead two (some reports say three) rioters and five were reportedly injured. The Ugandan soldiers and police also clashed with rioters in the capital city of Kampala. Forces used tear gas to disperse rioters of the Baganda ethnic group.</p></section>
+<section class="part"><p>The destruction occurred in the midst of an awkward relationship between the government of Uganda and the Buganda kingdom, particularly in light of the September 2009 riots. Ahead of these riots, the king of Buganda Ronald Mutebi was stopped from touring parts of his kingdom, and several journalists who were allegedly sympathetic to the kingdom and the rioters were arrested and were awaiting trial by press time.</p></section>
+<section class="part"><h2>Aftermath of the fire</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Kasubi_Tombs_20250815_1.jpg/250px-Kasubi_Tombs_20250815_1.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Main building after reconstrucion - Z thomas, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Kasubi_Tombs_20250815_1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The administration of the Buganda Kingdom vowed to rebuild the tombs through a fundraising/crowd-sourcing campaign called (Etofaali), loosely translated as Brick [rebuilding], and President Museveni said the national government would assist in the restoration.</p></section>
+<section class="part"><p>A commission was set up to determine the cause of the fire and the civilian deaths in the following days. This commission handed over a report to the Ugandan government in March 2011, but as of April 2012 it had not been released to the public. As of December 2012, a plan to restore the Kasubi tombs had been launched with the help of foreign aid. The Buganda government subsequently put emphasis on security measures during the restoration to screen and restrict entry to the tombs.</p></section>
+<section class="part"><p>In response to the incident, a mission was dispatched through the UNESCO Japanese Funds-in-Trust for the Preservation of the World Cultural Heritage to create a prevention scheme for reconstruction of the tombs. Based on the results of the mission, the Japanese government decided to provide project fund cooperation for reconstruction of the tombs, removal from the List of World Heritage in Danger, the setup of an efficient risk prevention scheme and the dispatch of experts in cultural property restoration.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/UG_Kampala_%285%29_%2817059087027%29.jpg/250px-UG_Kampala_%285%29_%2817059087027%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Kabaka&#x27;s Gwanga Mujje Drums - Diego Tirira from Quito, Ecuador, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:UG_Kampala_%285%29_%2817059087027%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part first"><p>مقابر كاسوبي في كمبالا، أوغندا، هي موقع دفن أربعة كاباكا (ملوك بوغندا) وأعضاء آخرين من العائلة المالكة في باغاندا. ونتيجة لذلك، يظل الموقع موقعًا روحيًا وسياسيًا مهمًا لشعب غاندا، فضلاً عن كونه مثالًا مهمًا للهندسة المعمارية التقليدية. وقد أصبح أحد مواقع التراث العالمي لليونسكو في ديسمبر 2001، عندما تم وصفه بأنه "واحد من أبرز المباني التي تستخدم مواد نباتية بحتة في منطقة أفريقيا جنوب الصحراء الكبرى بأكملها".</p></section>
+<section class="part"><p>وقد دمرت بعض المباني الرئيسية هناك بالكامل تقريبًا بسبب حريق في مارس 2010، ولا يزال سبب الحريق قيد التحقيق. ونتيجة لذلك، تم إدراجها في يوليو 2010 في قائمة مواقع التراث العالمي المعرضة للخطر.</p></section>
+<section class="part"><p>وتعهدت مملكة بوغندا بإعادة بناء مقابر ملوكها، وقال الرئيس موسيفيني إن الحكومة الوطنية الأوغندية ستساعد في ترميم الموقع. بدأت عملية إعادة الإعمار في عام 2014، بتمويل من/من خلال حملة لجمع التبرعات/حشد المصادر تسمى (Etofaali)، والتي تُترجم بشكل فضفاض إلى Brick [إعادة البناء] وحكومة اليابان. وبعد ترميم المباني عام 2023، تمت إزالة الموقع من قائمة "المعرضة للخطر".</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/UG_Kampala_%2858%29_%2817264692832%29.jpg/250px-UG_Kampala_%2858%29_%2817264692832%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Kasubi Tombs - Diego Tirira from Quito, Ecuador, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:UG_Kampala_%2858%29_%2817264692832%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>المقابر</h2></section>
+<section class="part"><p>يضم موقع التراث العالمي حوالي 26 هكتارًا (64 فدانًا) على تل كاسوبي في مدينة كمبالا، على بعد حوالي 5 كيلومترات (3.1 ميل) شمال غرب وسط المدينة. معظم الموقع عبارة عن أراضي زراعية مفتوحة تتم زراعتها باستخدام التقنيات التقليدية. تحتوي إحدى الزوايا على قصر ملكي بناه موتيسا الأول، كاباكا الخامس والثلاثون لبوغندا، في عام 1882، ليحل محل القصر الذي بناه والده سونا الثاني في عام 1820. أصبح القصر الجديد مقبرة ملكية عند وفاته في عام 1884. الموقع هو واحد من 31 مقبرة ملكية في جميع أنحاء مملكة بوغندا منذ تأسيس المملكة في القرن الثالث عشر. تقليديا، كان يتم دفن جثمان الملك المتوفى في مكان واحد، مع مزار منفصل لعظم فك الملك المتوفى، يعتقد أنه يحتوي على روحه. على نحو غير عادي، وفي خروج عن التقاليد، يحتوي الموقع في كمبالا على مقابر ملكية لأربعة كاباكا من بوغندا:</p></section>
+<section class="part"><p>تم دفن أحفاد هؤلاء الكاباكا الأربعة في مكان آخر بالموقع.</p></section>
+<section class="part"><p>تم إنشاء حدود الموقع الاحتفالي في عام 1882 على تل كاسوبي، المعروف أيضًا باسم مقابر سيكاباكا. لا تزال الحدود موسومة بأشجار التين المصنوعة من لحاء الشجر (Ficus natelensis)، والتي كانت تحميها من التطوير السكني المنخفض الذي يحيط بالموقع الآن من جميع الجوانب. تقع المنطقة الاحتفالية الرئيسية إلى الشمال الغربي من الموقع الأوسع. تؤدي بوابة الحراسة (بوجابوكولا) إلى فناء صغير وبيت الطبول (ندوجا-أوبوكابا) الذي يضم الطبول الملكية، ثم إلى فناء دائري رئيسي ثانٍ (أولوجيا) يقع على قمة التل، ويحيط به سياج من القصب.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Tombs_of_Buganda_Kings_at_Kasubi-114327.jpg/250px-Tombs_of_Buganda_Kings_at_Kasubi-114327.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>interior of Tombs of Kasubi Tombs - Lazare Eloundou Assomo, CC BY-SA 3.0 igo &middot; <a href="https://commons.wikimedia.org/wiki/File:Tombs_of_Buganda_Kings_at_Kasubi-114327.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يقع المبنى المركزي الرئيسي (Muzibu Azaala Mpanga)، الذي يبلغ محيطه حوالي 31 مترًا (102 قدمًا) وارتفاعه 7.5 مترًا (25 قدمًا)، على حدود الفناء، على الحافة المقابلة للمدخل. Muzibu Azaala Mpanga هو مخطط دائري ذو شكل عام يشبه القبة. تم تشييده في الأصل من أعمدة خشبية، وغصن من القصب، وجصص، وتعلوه قبة سميكة من القش، مع قش يرتكز على 52 حلقة من سعف النخيل (تمثل العشائر التقليدية الـ 52 لشعب باغاندا). تم إدخال مواد البناء الحديثة في آخر تجديد رئيسي في عام 1938 على يد كاباكا موتيسا الثاني ملك بوغندا، بما في ذلك الهيكل الفولاذي والأعمدة الخرسانية والطوب، التي كانت مخفية إلى حد كبير خلف المواد التقليدية. يؤدي قوس منخفض وعريض إلى الأماكن المقدسة بداخلها، مفصولة بفواصل من القصب، مع زخارف من قماش اللحاء، وتذكارات من الكباكات. تقع المقابر في غابة مقدسة (كيبيرا)، مخفية عن الأنظار بواسطة ستارة من قماش اللحاء. الأرضية مغطاة بعشب الليمون وأوراق النخيل.</p></section>
+<section class="part"><p>ويحد الفناء أيضًا العديد من المباني ذات البناء التقليدي، بما في ذلك العديد من "بيوت الزوجات" لأرامل كاباكا المتوفى، اللاتي يعتنين بمقابر العائلة. تم بناء منازلهم بشكل تقليدي من المعجون والجص بأسقف من القش، على الرغم من أنه مع مرور الوقت تم إعادة بناء بعضها بإضافة الطوب والأسقف المعدنية ومقابر للعلاقات الملكية. وهو أيضًا موطن لأفراد العائلة المالكة والمسؤولين الملكيين بما في ذلك نالينيا (الوصي الروحي)، ونائبها لوبوغا (المسؤول عن تنسيق الزراعة في الموقع) ومساعدها الإداري كاتيكيرو. وهو أيضًا مركز للتصنيع التقليدي وتزيين قماش اللحاء من قبل عشيرة Ngo ولتقنيات القش التقليدية لعشيرة Ngeye.</p></section>
+<section class="part"><p>تمت صيانة المبنى وإدارته من قبل مملكة بوغندا، وهي أكبر الممالك الأربع القديمة في أوغندا، حتى تم إلغاؤه من قبل رئيس الوزراء (الرئيس آنذاك) ميلتون أوبوتي في عام 1966، ومرة أخرى بعد أن أعاده الرئيس موسيفيني في عام 1993. وأصبح موقعًا محميًا بموجب قانون أوغندا في عام 1972، وتم تسجيل الأرض باسم كاباكا نيابة عن المملكة.</p></section>
+<section class="part"><p>يظل الموقع موقعًا روحيًا وسياسيًا مهمًا لشعب باغندا. وفي عام 2001، تم إعلان مقابر كاسوبي ضمن مواقع التراث العالمي لليونسكو.</p></section>
+<section class="part"><h2>تدمير</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Kampalas_Kasubi_Tombs_%282064308892%29.jpg/250px-Kampalas_Kasubi_Tombs_%282064308892%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The interior of the Muzibu Azaala Mpanga in 2007, included relics and portraits of the buried kabakas - not not phil from SF, CA, US, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Kampalas_Kasubi_Tombs_%282064308892%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Siteviewlarge-kasubi_tombs-he.jpg/250px-Siteviewlarge-kasubi_tombs-he.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The structure containing the tombs was located at the end of a large courtyard - user:רוליג, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Siteviewlarge-kasubi_tombs-he.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Kasubi_tombs_plan_detailed_cyark.jpg/250px-Kasubi_tombs_plan_detailed_cyark.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Plan view of the Oluyga Courtyard, using data from the laser scanning project in early 2009 - CyArk, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Kasubi_tombs_plan_detailed_cyark.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في 16 مارس 2010، في حوالي الساعة 8.30 مساءً بالتوقيت المحلي، دمرت النيران مقابر كاسوبي. سبب الحريق غير معروف حتى الآن. ووعدت مملكة بوغندا بإجراء تحقيقات مستقلة في الحريق إلى جانب قوات الشرطة الوطنية.</p></section>
+<section class="part"><p>صرح جون بابتيست والوسيمبي، رئيس وزراء مملكة بوغندا، في 17 مارس:</p></section>
+<section class="part"><p>المملكة في حالة حداد. لا توجد كلمات لوصف الخسارة الناجمة عن هذا العمل الأشد قسوة.</p></section>
+<section class="part"><p>بقايا الكاباكاس سليمة، بحسب والوسيمبي، حيث تم حماية الحرم الداخلي للمقابر من الدمار الشامل.</p></section>
+<section class="part"><p>في 17 مارس 2010، قام جلالة كاباكا بوغندا، رونالد مويندا موتيبي الثاني، ورئيس أوغندا، يوري موسيفيني، بزيارة موقع المقابر. كما سافر مئات الأشخاص إلى الموقع للمساعدة في إنقاذ أي بقايا.</p></section>
+<section class="part"><p>اندلعت أعمال الشغب أثناء زيارة الرئيس. قتلت قوات الأمن بالرصاص اثنين (تقول بعض التقارير ثلاثة) من مثيري الشغب وأُصيب خمسة بجروح. كما اشتبك الجنود والشرطة الأوغندية مع مثيري الشغب في العاصمة كمبالا. واستخدمت القوات الغاز المسيل للدموع لتفريق مثيري الشغب من جماعة باغاندا العرقية.</p></section>
+<section class="part"><p>حدث التدمير في خضم علاقة حرجة بين حكومة أوغندا ومملكة بوغندا، خاصة في ضوء أعمال الشغب التي وقعت في سبتمبر 2009. قبل أعمال الشغب هذه، تم منع ملك بوغندا رونالد موتيبي من القيام بجولة في أجزاء من مملكته، وتم اعتقال العديد من الصحفيين الذين زُعم أنهم متعاطفون مع المملكة ومثيري الشغب وكانوا ينتظرون المحاكمة حتى وقت نشر المقالة.</p></section>
+<section class="part"><h2>آثار الحريق</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Kasubi_Tombs_20250815_1.jpg/250px-Kasubi_Tombs_20250815_1.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Main building after reconstrucion - Z thomas, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Kasubi_Tombs_20250815_1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تعهدت إدارة مملكة بوغندا بإعادة بناء المقابر من خلال حملة لجمع التبرعات/حشد المصادر تسمى (Etofaali)، والتي تُترجم بشكل فضفاض إلى "إعادة بناء الطوب"، وقال الرئيس موسيفيني إن الحكومة الوطنية ستساعد في الترميم.</p></section>
+<section class="part"><p>وتم تشكيل لجنة لتحديد سبب الحريق ومقتل المدنيين في الأيام التالية. سلمت هذه اللجنة تقريرًا إلى الحكومة الأوغندية في مارس/آذار 2011، لكن حتى أبريل/نيسان 2012 لم يكن قد تم نشره للعامة. اعتبارًا من ديسمبر 2012، تم إطلاق خطة لترميم مقابر كاسوبي بمساعدة المساعدات الخارجية. ركزت حكومة بوغندا بعد ذلك على الإجراءات الأمنية أثناء عملية الترميم لفحص وتقييد الدخول إلى المقابر.</p></section>
+<section class="part"><p>ردًا على الحادث، تم إرسال بعثة من خلال الصناديق الاستئمانية اليابانية لليونسكو للحفاظ على التراث الثقافي العالمي لوضع خطة وقائية لإعادة بناء المقابر. بناءً على نتائج المهمة، قررت الحكومة اليابانية توفير التعاون في صندوق المشروع لإعادة بناء المقابر، وإزالتها من قائمة التراث العالمي المعرض للخطر، وإنشاء خطة فعالة للوقاية من المخاطر وإرسال خبراء في ترميم الممتلكات الثقافية.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="viannos-massacres">Viannos massacres</a></div></div></div>
+
+<div class="rate" data-k="kasubi-tombs" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=0.3292,32.5533" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Kasubi_Tombs" target="_blank" rel="noopener">Wikipedia &mdash; Kasubi Tombs</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: not not phil from SF, CA, US, CC BY-SA 2.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Kasubi_Tombs" target="_blank" rel="noopener">ويكيبيديا &mdash; Kasubi Tombs</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: not not phil from SF, CA, US, CC BY-SA 2.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

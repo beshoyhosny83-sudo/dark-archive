@@ -1,0 +1,265 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="JoJolion" data-title-ar="JoJolion"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JoJolion &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/jojolion"><meta property="og:url" content="https://strange-history.pages.dev/jojolion"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="JoJolion"><meta property="og:description" content="Set in Japan in 2011, it follows Josuke Higashikata, a young man afflicted by retrograde amnesia, in his search to uncover his identity in Morioh Town, a coastal Japanese town affected by the Tōhoku earthquake and tsunami.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Curses" data-ar="اللعنة">Curses</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Curses" data-ar="اللعنة">Curses</div><h1 data-en="JoJolion" data-ar="JoJolion">JoJolion</h1>
+<p class="hook" data-en="JoJolion (Japanese: ジョジョリオン, Hepburn: Jojorion) is the eighth main story arc of the Japanese manga series JoJo&#x27;s Bizarre Adventure, written and illustrated by Hirohiko Araki." data-ar="">JoJolion (Japanese: ジョジョリオン, Hepburn: Jojorion) is the eighth main story arc of the Japanese manga series JoJo&#x27;s Bizarre Adventure, written and illustrated by Hirohiko Araki.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>5 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,243 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>JoJolion (Japanese: ジョジョリオン, Hepburn: Jojorion) is the eighth main story arc of the Japanese manga series JoJo&#x27;s Bizarre Adventure, written and illustrated by Hirohiko Araki. Set in Japan in 2011, it follows Josuke Higashikata, a young man afflicted by retrograde amnesia, in his search to uncover his identity in Morioh Town, a coastal Japanese town affected by the Tōhoku earthquake and tsunami. However, his digging pulls him and his adoptive family into the unfinished business between his previous life and an impending inhuman threat. It was serialized by Shueisha in the seinen manga magazine Ultra Jump from May 2011 until August 2021, and has been collected in 27 tankōbon volumes. Viz Media has licensed the manga for an English release in North America, with the first volume set to release in Q3 2027.</p></section>
+<section class="part"><h2>Plot</h2></section>
+<section class="part"><p>Following the 2011 Tōhoku earthquake and tsunami, anomalous formations known as the Wall Eyes emerge near the coastal town of Morioh. These structures possess the ability to exchange traits between objects buried within their vicinity and occasionally awaken Stand abilities in individuals. Yasuho Hirose, a local college student, discovers an amnesiac young man buried beneath the Wall Eyes and temporarily names him &quot;Josuke&quot;. Together, they endeavor to uncover his lost memories and true identity. While Yasuho investigates possible connections between Josuke and a missing ship doctor named Yoshikage Kira, she entrusts his care to the Higashikata family. Upon visiting Kira&#x27;s ailing mother, Holy Joestar-Kira, Yasuho gathers clues that eventually lead Josuke to realize he is a fusion of Kira and another individual.</p></section>
+<section class="part"><p>Josuke confronts Norisuke Higashikata IV, the family patriarch, regarding his motives for sheltering him. Norisuke reveals that the Higashikata lineage suffers from a generational curse that petrifies their firstborn children, and they require Kira&#x27;s memories to break it. Kira had been involved with a miraculous fruit called the Locacaca, capable of healing one part of the body at the expense of another. Unbeknownst to Norisuke, his eldest son Jobin has been secretly trafficking Locacaca in collaboration with a group of stone-based beings known as Rock Humans, who seek to eliminate Josuke and infiltrate human society.</p></section>
+<section class="part"><p>Further revelations expose that before Josuke&#x27;s awakening, Kira and a man named Josefumi Kujo had grafted a Locacaca branch onto a tree in the Higashikata orchard, creating a new variant of the fruit that uses another person as collateral for healing. After Kira was mortally wounded by the Rock Humans, Josefumi used this new Locacaca to save him, and the two were buried beneath what would later become the Wall Eyes. Recognizing himself as the fusion of Josefumi and Kira, Josuke resolves to retrieve the new Locacaca and fulfill their original intent: curing Holy. Meanwhile, Jobin&#x27;s mother, Kaato, is released from prison after serving a 15-year sentence for murdering a child to save Jobin&#x27;s life. Though Jobin reunites with her, he conceals his plan to use the Locacaca branch to heal his son, Tsurugi.</p></section>
+<section class="part"><p>Under Norisuke&#x27;s direction, Josuke enlists the help of Rai Mamezuku, a plant appraiser, to locate the Locacaca branch in the Higashikata orchard. However, Jobin&#x27;s alliance with the Rock Humans collapses, prompting him to set the orchard ablaze to prevent both Josuke and his former allies from securing the branch. Amid the chaos, two Rock Humans posing as paramedics seize what they believe to be the Locacaca branch, unaware that Tsurugi has deceived them—and Josuke&#x27;s group—using his Stand. The true branch remains in Jobin&#x27;s possession. After defeating one of the Rock Humans, Josuke and his allies prepare to pursue the hospital director suspected of orchestrating the conflict.</p></section>
+<section class="part"><p>Their investigation leads them to Toru, a hospital intern who directs them toward the elusive director, Satoru Akefu. During their pursuit, Akefu&#x27;s Stand manipulates natural laws to assault them, forcing the group to separate. Josuke lures Akefu into a confrontation alongside Mamezuku, while Yasuho inadvertently exposes the Locacaca branch&#x27;s location to the Higashikata family. Norisuke confronts Jobin, only to be incapacitated; moments later, Jobin falls victim to a calamitous force as Toru arrives. Yasuho deduces that Toru is the true Stand User behind Wonder of U, the ability controlling calamity, and that he has been masquerading as Akefu.</p></section>
+<section class="part"><p>Mamezuku and Josuke attempt to ambush Akefu, but Mamezuku is mortally wounded in the process. Before dying, he awakens the latent Spin within Josuke&#x27;s Stand ability. Yasuho relays her discoveries to Josuke, who then combines his power with hers and the Spin to launch a decisive attack against Toru. Though Akefu evades destruction, Toru is gravely injured and consumes a ripening Locacaca fruit in a desperate bid to initiate an exchange. Kaato intervenes, forcing Toru to bear Tsurugi&#x27;s curse in his place, resulting in both their deaths. The last remnants of the new Locacaca branch are destroyed in the struggle.</p></section>
+<section class="part"><p>With the conflict resolved, Josuke and Yasuho visit Holy in the hospital. While Yasuho catches sight of Josefumi&#x27;s mother outside, Josuke chooses not to approach her, having embraced his identity as neither Josefumi nor Kira. The two later join the surviving Higashikata family at a cake shop, where they deliberate over a celebratory dessert for Norisuke&#x27;s impending hospital discharge. The family ultimately defers the decision to Josuke as Yasuho departs, content in the knowledge that he has found both a home and a new purpose.</p></section>
+<section class="part"><h2>Production</h2></section>
+<section class="part"><p>JoJolion is written and illustrated by Hirohiko Araki. It premiered in Shueisha&#x27;s Ultra Jump on May 19, 2011, and ended on August 19, 2021, making it the longest running part of the JoJo&#x27;s Bizarre Adventure series overall. In the first volume, Araki described the story of JoJolion as being the solving of a &quot;curse&quot; (呪い, noroi). Curses, he goes on, are the sins of the ancestors and this makes people &quot;unclean&quot; (穢れ, kegare), and if this curse continues it will only turn into &quot;resentment&quot; (恨み, urami). Another theme is that from birth we see things as black and white, but this produces a &quot;friction&quot; (摩擦, masatsu) from what humanity really experiences. From these, the &quot;curse&quot; is lifted, this being the goal of the story.</p></section>
+<section class="part"><p>On the inside cover of volume 2, Araki explained that the &quot;-lion&quot; ending in the title comes from both the Christian concept of blessing and the gospels (&quot;evangelion&quot; in Greek), and the Ancient Greek myth of Pygmalion.</p></section>
+<section class="part"><h2>Chapters</h2></section>
+<section class="part"><p>The first chapter title of each pair is the title that is used in the volumization of JoJolion. The second title is the title used in the original serialization in Ultra Jump.</p></section>
+<section class="part"><h2>Reception</h2></section>
+<section class="part"><p>JoJolion won the Grand Prize for Manga Division at the 17th Japan Media Arts Festival in 2013. On Takarajimasha&#x27;s Kono Manga ga Sugoi! list, which surveys people in the manga and publishing industry, named JoJolion the 12th best manga series for male readers in 2013. The manga has been nominated for the 26th Tezuka Osamu Cultural Prize in 2022. JoJolion was nominated for the 53rd Seiun Award in the Best Comic category in 2022.</p></section>
+<section class="part"><p>The first volume of JoJolion was the second best-selling manga for its debut week of December 19–25, 2011 with 237,374 copies sold. The second volume ranked third, with 204,791 copies, for the week of April 16–22, 2012. Its third volume debuted at number two for the week of September 17–23, selling 260,080 copies. All three were some of the best-selling manga of 2012; volume one was 46th with 534,996 copies, volume two was 53rd with 516,040, and volume 3 sold 457,791 copies for 69th. Volume four was number two for the week of May 12–18, 2013, selling 224,551 copies in its first week.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>جوجوليون (اليابانية: ジョジョリオン، هيبورن: جوجوريون) هي القصة الرئيسية الثامنة لسلسلة المانجا اليابانية مغامرة جوجو العجيبة، مكتوبة وموضحة بواسطة هيروهيكو أراكي. تجري أحداث الفيلم في اليابان عام 2011، ويتبع جوسوكي هيجاشيكاتا، الشاب المصاب بفقدان الذاكرة الرجعي، أثناء بحثه للكشف عن هويته في مدينة موريوه، وهي بلدة يابانية ساحلية تأثرت بزلزال توهوكو وتسونامي. ومع ذلك، فإن أعمال الحفر التي يقوم بها تسحبه هو وعائلته بالتبني إلى العمل غير المكتمل بين حياته السابقة والتهديد اللاإنساني الوشيك. تم تسلسلها بواسطة شويشا في مجلة مانجا سينين Ultra Jump من مايو 2011 حتى أغسطس 2021، وتم جمعها في 27 مجلدًا من تانكوبون. قامت شركة Viz Media بترخيص إصدار المانجا باللغة الإنجليزية في أمريكا الشمالية، ومن المقرر إصدار المجلد الأول في الربع الثالث من عام 2027.</p></section>
+<section class="part"><h2>مؤامرة</h2></section>
+<section class="part"><p>في أعقاب زلزال وتسونامي توهوكو عام 2011، ظهرت تكوينات شاذة تُعرف باسم عيون الجدار بالقرب من مدينة موريوه الساحلية. تمتلك هذه الهياكل القدرة على تبادل السمات بين الأشياء المدفونة في المناطق المجاورة لها وفي بعض الأحيان إيقاظ قدرات الوقوف لدى الأفراد. اكتشف ياسوهو هيروس، وهو طالب جامعي محلي، شابًا فاقدًا للذاكرة مدفونًا تحت Wall Eyes وأطلق عليه اسم "Josuke" مؤقتًا. ويحاولون معًا الكشف عن ذكرياته المفقودة وهويته الحقيقية. بينما تحقق Yasuho في الروابط المحتملة بين Josuke وطبيب السفينة المفقود المسمى Yoshikage Kira، فإنها توكل رعايته إلى عائلة Higashikata. عند زيارة والدة كيرا المريضة، هولي جويستار-كيرا، يجمع ياسوهو الأدلة التي تقود جوسوكي في النهاية إلى إدراك أنه مزيج من كيرا وفرد آخر.</p></section>
+<section class="part"><p>يواجه جوسوكي نوريسوكي هيجاشيكاتا الرابع، بطريرك العائلة، فيما يتعلق بدوافع إيوائه. يكشف نوريسوكي أن سلالة هيجاشيكاتا تعاني من لعنة الأجيال التي تخيف أطفالهم البكر، ويحتاجون إلى ذكريات كيرا لكسرها. كان كيرا متورطًا في فاكهة معجزة تسمى لوكاكاكا، قادرة على شفاء جزء من الجسم على حساب جزء آخر. دون علم نوريسوكي، كان ابنه الأكبر جوبين يتاجر سرًا بـ Locacaca بالتعاون مع مجموعة من الكائنات الحجرية المعروفة باسم Rock Humans، الذين يسعون إلى القضاء على Josuke والتسلل إلى المجتمع البشري.</p></section>
+<section class="part"><p>تكشف المزيد من الاكتشافات أنه قبل استيقاظ جوسوكي، قام كيرا ورجل يُدعى جوزيفومي كوجو بتطعيم فرع لوكاكاكا على شجرة في بستان هيجاشيكاتا، مما أدى إلى إنشاء نوع جديد من الفاكهة يستخدم شخصًا آخر كضمان للشفاء. بعد إصابة كيرا بجروح قاتلة على يد Rock Humans، استخدم جوزيفومي هذا Locacaca الجديد لإنقاذه، وتم دفن الاثنين تحت ما أصبح فيما بعد Wall Eyes. بعد أن أدرك جوسوكي أنه اندماج جوزيفومي وكيرا، قرر استعادة Locacaca الجديد وتحقيق هدفهم الأصلي: علاج هولي. في هذه الأثناء، تم إطلاق سراح والدة جوبين، كاتو، من السجن بعد أن قضت حكمًا بالسجن لمدة 15 عامًا بتهمة قتل طفل لإنقاذ حياة جوبين. على الرغم من أن جوبين يجتمع معها مرة أخرى، إلا أنه يخفي خطته لاستخدام فرع Locacaca لشفاء ابنه، تسوروجي.</p></section>
+<section class="part"><p>تحت إشراف نوريسوكي، يستعين جوسوكي بمساعدة راي ماميزوكو، مثمن النباتات، لتحديد موقع فرع لوكاكاكا في بستان هيغاشيكاتا. ومع ذلك، انهار تحالف جوبين مع Rock Humans، مما دفعه إلى إشعال النار في البستان لمنع جوسوكي وحلفائه السابقين من تأمين الفرع. وسط الفوضى، قام اثنان من Rock Humans متنكرين في هيئة مسعفين بالاستيلاء على ما يعتقدون أنه فرع Locacaca، غير مدركين أن Tsurugi قد خدعهم - ومجموعة Josuke - باستخدام منصته. الفرع الحقيقي يظل في حوزة جوبين. بعد هزيمة أحد أفراد فريق Rock Humans، يستعد "جوسوكي" وحلفاؤه لملاحقة مدير المستشفى المشتبه في قيامه بتدبير الصراع.</p></section>
+<section class="part"><p>يقودهم تحقيقهم إلى تورو، المتدرب في المستشفى الذي يوجههم نحو المخرج المراوغ ساتورو أكيفو. أثناء مطاردتهم، يتلاعب موقف Akefu بالقوانين الطبيعية للاعتداء عليهم، مما يجبر المجموعة على الانفصال. يستدرج "جوسوكي" "أكيفو" إلى مواجهة إلى جانب "ماميزوكو"، بينما يكشف "ياسوهو" عن غير قصد عن موقع فرع "لوكاكاكا" لعائلة "هيغاشيكاتا". يواجه نوريسوكي جوبين، لكنه يصبح عاجزًا؛ بعد لحظات، يقع جوبين ضحية لقوة كارثية مع وصول تورو. يستنتج Yasuho أن Toru هو المستخدم القائم الحقيقي وراء Wonder of U، والقدرة على التحكم في الكارثة، وأنه كان يتنكر بشخصية Akefu.</p></section>
+<section class="part"><p>يحاول ماميزوكو وجوسوكي نصب كمين لأكيفو، لكن ماميزوكو أصيب بجروح قاتلة في هذه العملية. قبل أن يموت، أيقظ الدوران الكامن في قدرة جوسوكي على الوقوف. تنقل Yasuho اكتشافاتها إلى Josuke، الذي يجمع بعد ذلك قوتها مع قوتها وSpin لشن هجوم حاسم ضد Toru. على الرغم من تهرب Akefu من الدمار، إلا أن Toru أصيب بجروح خطيرة ويأكل فاكهة Locacaca الناضجة في محاولة يائسة لبدء عملية التبادل. يتدخل كاتو، مما يجبر تورو على تحمل لعنة تسوروجي بدلاً منه، مما أدى إلى وفاتهما. تم تدمير آخر بقايا فرع Locacaca الجديد في الصراع.</p></section>
+<section class="part"><p>مع حل النزاع، قام جوسوكي وياسوهو بزيارة هولي في المستشفى. بينما يرى ياسوهو والدة جوزيفومي في الخارج، اختار جوسوكي عدم الاقتراب منها، بعد أن اعتنق هويته على أنه ليس جوزيفومي ولا كيرا. انضم الاثنان لاحقًا إلى عائلة هيغاشيكاتا الباقية في متجر كعك، حيث تحدثوا حول الحلوى الاحتفالية بمناسبة خروج نوريسوكي الوشيك من المستشفى. في النهاية تؤجل الأسرة القرار إلى جوسوكي عندما يغادر ياسوهو، راضيًا بمعرفة أنه وجد منزلاً وهدفًا جديدًا.</p></section>
+<section class="part"><h2>الإنتاج</h2></section>
+<section class="part"><p>تم كتابة JoJolion ورسمه بواسطة هيروهيكو أراكي. تم عرضه لأول مرة في Shueisha's Ultra Jump في 19 مايو 2011، وانتهى في 19 أغسطس 2021، مما يجعله الجزء الأطول تشغيلًا في سلسلة JoJo's Bizarre Adventure بشكل عام. في المجلد الأول، وصف أراكي قصة JoJolion بأنها حل "لعنة" (呪い، نوروي). ويواصل أن اللعنات هي خطايا الأسلاف وهذا يجعل الناس "نجسين" (穢れ، كيغاري)، وإذا استمرت هذه اللعنة فإنها ستتحول فقط إلى "استياء" (恨み، أورامي). موضوع آخر هو أننا منذ الولادة نرى الأشياء بالأبيض والأسود، ولكن هذا ينتج "احتكاكًا" (摩擦، ماساتسو) مما تعيشه البشرية حقًا. ومن هؤلاء ترفع "اللعنة" وهذا هو هدف القصة.</p></section>
+<section class="part"><p>على الغلاف الداخلي للمجلد الثاني، أوضح أراكي أن نهاية "-الأسد" في العنوان تأتي من المفهوم المسيحي للبركة والأناجيل ("البشارة" باليونانية)، والأسطورة اليونانية القديمة لبيجماليون.</p></section>
+<section class="part"><h2>فصول</h2></section>
+<section class="part"><p>عنوان الفصل الأول لكل زوج هو العنوان المستخدم في تجميع JoJolion. العنوان الثاني هو العنوان المستخدم في التسلسل الأصلي في Ultra Jump.</p></section>
+<section class="part"><h2>الاستقبال</h2></section>
+<section class="part"><p>فازت JoJolion بالجائزة الكبرى لقسم المانجا في مهرجان اليابان للفنون الإعلامية السابع عشر في عام 2013. في Kono Manga ga Sugoi! القائمة، التي تستطلع آراء الأشخاص في صناعة المانجا والنشر، صنفت JoJolion في المرتبة الثانية عشرة كأفضل سلسلة مانغا للقراء الذكور في عام 2013. تم ترشيح المانجا لجائزة Tezuka Osamu الثقافية السادسة والعشرين في عام 2022. تم ترشيح JoJolion لجائزة Seiun الثالثة والخمسين في فئة أفضل فيلم كوميدي في عام 2022.</p></section>
+<section class="part"><p>كان المجلد الأول من JoJolion هو ثاني أكثر المانجا مبيعًا في الأسبوع الأول من إصداره في الفترة من 19 إلى 25 ديسمبر 2011، حيث تم بيع 237374 نسخة. احتل المجلد الثاني المرتبة الثالثة بـ 204.791 نسخة للأسبوع من 16 إلى 22 أبريل 2012. ظهر المجلد الثالث في المركز الثاني للأسبوع من 17 إلى 23 سبتمبر، حيث بيع منه 260.080 نسخة. كان الثلاثة جميعًا من أفضل المانجا مبيعًا لعام 2012؛ احتل المجلد الأول المركز 46 بـ534,996 نسخة، والمجلد الثاني احتل المركز 53 بـ516,040 نسخة، والمجلد الثالث باع 457,791 نسخة ليحتل المركز 69. احتل المجلد الرابع المركز الثاني للأسبوع من 12 إلى 18 مايو 2013، حيث بيع منه 224.551 نسخة في أسبوعه الأول.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="a-confederacy-of-dunces">A Confederacy of Dunces</a></div></div></div>
+
+<div class="rate" data-k="jojolion" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/JoJolion" target="_blank" rel="noopener">Wikipedia &mdash; JoJolion</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/JoJolion" target="_blank" rel="noopener">ويكيبيديا &mdash; JoJolion</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

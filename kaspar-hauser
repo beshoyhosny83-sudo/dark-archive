@@ -1,0 +1,393 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Kaspar Hauser" data-title-ar="كاسبر هاوزر"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kaspar Hauser &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/kaspar-hauser"><meta property="og:url" content="https://strange-history.pages.dev/kaspar-hauser"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Kaspar Hauser"><meta property="og:description" content="Hauser&#x27;s true identity and origin remain unknown.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/3/32/Hauser_Kreul.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Unsolved murders" data-ar="جرائم قتل غامضة">Unsolved murders</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Hauser_Kreul.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Unsolved murders" data-ar="جرائم قتل غامضة">Unsolved murders</div><h1 data-en="Kaspar Hauser" data-ar="كاسبر هاوزر">Kaspar Hauser</h1>
+<p class="hook" data-en="Kaspar Hauser (30 April 1812 – 17 December 1833) was a German youth who claimed to have grown up in the total isolation of a darkened cell." data-ar="كاسبر هاوزر (30 أبريل 1812 - 17 ديسمبر 1833) كان شابًا ألمانيًا ادعى أنه نشأ في عزلة تامة في زنزانة مظلمة.">Kaspar Hauser (30 April 1812 – 17 December 1833) was a German youth who claimed to have grown up in the total isolation of a darkened cell.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 4/5</span><span>15 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,459 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Kaspar Hauser (30 April 1812 – 17 December 1833) was a German youth who claimed to have grown up in the total isolation of a darkened cell. His claims, and his subsequent death from a stab wound, sparked much debate and controversy both in Nuremberg and abroad.</p></section>
+<section class="part"><p>Hauser&#x27;s true identity and origin remain unknown. Theories propounded at the time speculated that Hauser might be a member of the grand ducal House of Baden, hidden away because of dynastic intrigue. However, this theory had always been controversial and is largely dismissed by historians today, and there were also always allegations that Hauser was an impostor. In 2024, a scientific study ruled out Hauser&#x27;s princely descent by comparing mitochondrial DNA haplotypes with the House of Baden.</p></section>
+<section class="part"><h2>First appearance in Nuremberg</h2></section>
+<section class="part"><p>On 26 May 1828, Hauser, then a teenage boy, was found wandering the streets of Nuremberg, then part of the Kingdom of Bavaria (now Germany), carrying two letters. The first letter was addressed to a Captain von Wessenig, commander of the 4th squadron of the 6th cavalry regiment in Nuremberg. Its heading read:</p></section>
+<section class="part"><p>The anonymous author of this letter said that he had assumed custody of Hauser as an infant on 7 October 1812. The author said he had taught him reading, writing and the Christian religion, but never let him &quot;take a single step out of my house.&quot; The letter stated that Hauser would like to become a cavalryman &quot;as his father was.&quot; The letter invited von Wessenig either to take in Hauser or hang him.</p></section>
+<section class="part"><p>The second letter was purportedly written by Hauser&#x27;s mother to his former caretaker. It stated that the boy&#x27;s name was Kaspar, that he was born on 30 April 1812 and that his deceased father had been a cavalryman of the 6th regiment. Writing analysts in later years concluded that the same person wrote both letters. The line from the letter &quot;he writes my handwriting exactly as I do&quot; led them to assume that Hauser wrote both of them.</p></section>
+<section class="part"><p>A shoemaker named Weickmann brought Hauser to von Wessenig&#x27;s house. Once there, Hauser only repeated the words, &quot;I want to be a cavalryman, as my father was&quot; and, &quot;Horse! Horse!&quot; Any attempts at gaining more information caused Hauser to cry or simply repeat, &quot;Don&#x27;t know.&quot; Von Wessenig sent Hauser to a police station, where he wrote his name for the first time. While being examined by police, Hauser showed familiarity with money and the ability to say some prayers and a small measure of reading. However, he answered few of their questions and demonstrated a limited vocabulary. Authorities ultimately decided that Hauser was a vagrant and sent him to prison.</p></section>
+<section class="part"><p>Hauser spent the following two months in Luginsland Tower in Nuremberg Castle, in the care of jailer Andreas Hiltel. Contrary to many later accounts, observers described Hauser as being in good physical condition and able to walk well; for example, he could climb over ninety steps by himself to his room. He had a &quot;healthy facial complexion&quot; and was judged to be approximately sixteen years old but appeared to be intellectually impaired. Mayor Binder, however, claimed that Hauser had an excellent memory and was a quick learner. Various curious people visited Hauser to his apparent delight. He refused all food except bread and water.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kaspar_hauser_denkmal.jpg/250px-Kaspar_hauser_denkmal.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Statue of Hauser, Ansbach, Germany - Friedrich Schelle, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Kaspar_hauser_denkmal.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>At first, most assumed that Hauser was a person with a developmental disability, who had wandered out of the forest. During the course of many conversations with Binder, Hauser told a different version of his past life, which he later wrote down in more detail.</p></section>
+<section class="part"><p>According to Hauser&#x27;s account, he had spent his youth living in solitary confinement in a dark cell. He claimed that he found rye bread and water next to his bed each morning. At times, the water would taste bitter and drinking it would cause him to sleep more deeply than usual. On such occasions, upon awakening, Hauser noticed that someone had changed his straw and cut his hair and nails. Hauser claimed that the person he met was a masked man who visited him shortly before his release. The visitor taught him to write his own name, stand and walk. The visitor then brought Hauser to Nuremberg, where he taught him to say the phrase, &quot;I want to be a cavalryman, as my father was&quot; (in Old Bavarian dialect). Hauser claimed not to understand its meaning at the time.</p></section>
+<section class="part"><h2>Further life in Nuremberg</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mill_pencil_drawing_by_Kaspar_Hauser%2C_1829.jpg/250px-Mill_pencil_drawing_by_Kaspar_Hauser%2C_1829.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Pencil drawing by Hauser, 1829 - Kaspar Hauser, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Mill_pencil_drawing_by_Kaspar_Hauser%2C_1829.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Paul Johann Anselm Ritter von Feuerbach, president of the Bavarian court of appeals, began to investigate the case. Hauser was formally adopted by the town of Nuremberg and its citizens donated money for his upkeep and education. The town placed him into the care of Friedrich Daumer, a schoolmaster and speculative philosopher. Daumer taught Hauser various subjects and uncovered his talent for drawing.</p></section>
+<section class="part"><p>Hauser appeared to flourish with Daumer, who subjected him to homeopathy and magnetic experiments. As Feuerbach told the story, &quot;When Professor Daumer held the north pole [of a magnet] towards him, Kaspar put his hand to the pit of his stomach, and, drawing his waistcoat in an outward direction, said that it drew him thus; and that a current of air seemed to proceed from him. The south pole affected him less powerfully; and he said that it blew upon him.&quot;</p></section>
+<section class="part"><p>On 17 October 1829, Hauser was found in the cellar of Daumer&#x27;s house bleeding from a wound to his forehead. He claimed that while sitting in the outhouse, a hooded man attacked him, saying: &quot;You still have to die before you leave the city of Nuremberg.&quot; Hauser said he recognised the speaker as the man who had brought him to Nuremberg in 1828. As was obvious from his blood trail, Hauser at first fled into the house to the first floor, then went downstairs and climbed through a trap door into the cellar.</p></section>
+<section class="part"><p>Alarmed officials called for a police escort and transferred Hauser to the care of Johann Biberbach, a municipal authority. The alleged attack fueled rumours about Hauser&#x27;s possible ancestry from Hungary, England or the House of Baden. Skeptics believed that Hauser had deliberately cut himself with a razor, then left it in his room on the first floor before hiding in the cellar. Hauser had recently quarrelled with Daumer, who had accused him of lying. Hauser might have staged the attack to gain sympathy and avoid further reprimand from Daumer.</p></section>
+<section class="part"><p>On 3 April 1830, a pistol shot went off in Hauser&#x27;s room at the Biberbachs&#x27; house. His escort hurriedly entered the room and found him unconscious, bleeding from a head wound. Quickly reviving, Hauser stated that he had climbed on a chair to get some books from a shelf. The chair had fallen and he reached to grab something to stop his fall. By mistake, he grabbed a pistol hanging on the wall, which then discharged and wounded him.</p></section>
+<section class="part"><p>Again, people were dubious of Hauser&#x27;s story. His head wound seemed too superficial to have been caused by a gunshot. He had also been recently reproached by the Biberbach family for lying. Mrs Biberbach commented on Hauser&#x27;s &quot;horrendous mendacity&quot; and &quot;art of dissimulation&quot; and called him &quot;full of vanity and spite.&quot; Having outstayed his welcome in the Biberbach household, the town of Nuremberg transferred Hauser in May 1830 to the house of Baron von Tucher. The baron later complained about Hauser&#x27;s exorbitant vanity and lies.</p></section>
+<section class="part"><h2>Lord Stanhope</h2></section>
+<section class="part"><p>A British nobleman, Lord Stanhope, took an interest in Hauser and gained custody of him late in 1831. He spent a great deal of money attempting to clarify Hauser&#x27;s origin. He promised Hauser that he would eventually take him to England.</p></section>
+<section class="part"><p>Stanhope took Hauser to Hungary on two trips hoping to jog the boy&#x27;s memory. He claimed to remember some Hungarian words and had once declared that a Hungarian Countess Maytheny was his mother. However, Hauser failed to recognise any buildings or monuments in Hungary. A Hungarian nobleman who had met Hauser later told Stanhope that he and his son had a good laugh when they remembered Hauser and his histrionic behaviour.</p></section>
+<section class="part"><p>The failures of the two Hungarian trips led Stanhope to doubt Hauser&#x27;s credibility. In December 1831 he transferred Hauser to a schoolmaster named Johann Georg Meyer in Ansbach, under the patronage of Anselm von Feuerbach. The last time that Stanhope saw Hauser was in January 1832, although he continued to pay Hauser&#x27;s living expenses.</p></section>
+<section class="part"><h2>Life and death in Ansbach</h2></section>
+<section class="part"><p>Meyer was a strict and pedantic man who disliked Hauser&#x27;s excuses and apparent lies. By late 1832, Hauser was employed as a copyist in the local law office. Still hoping that Stanhope would take him to England, Hauser was dissatisfied with his life in Ansbach. When von Feuerbach died in May 1833, Hauser mourned his loss.</p></section>
+<section class="part"><p>However, some authors point out that von Feuerbach had lost faith in Hauser by the end of his life. He wrote a note saying, &quot;Caspar Hauser is a smart scheming codger, a rogue, a good-for-nothing that ought to be killed.&quot; However, there is no indication that von Feuerbach, already seriously ill, let Hauser know these feelings.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Spiegelschriftzettel_von_Kaspar_Hauser.jpg/250px-Spiegelschriftzettel_von_Kaspar_Hauser.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A photograph of the note, in mirror writing. The original has been missing since 1945. - Kaspar Hauser, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Spiegelschriftzettel_von_Kaspar_Hauser.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>On 9 December 1833, Hauser and Meyer had a serious argument. Stanhope was expected to visit Ansbach at Christmas, and Meyer stated that he did not know how he would face him.</p></section>
+<section class="part"><p>Five days later, on 14 December, Hauser came back to Meyer&#x27;s house with a deep chest wound. He claimed to have been lured to the Ansbach Court Garden, where a stranger stabbed him while handing him a purse. He was eager for authorities to find the purse he had left behind but did not ask about its contents. As he progressively deteriorated, Hauser muttered incoherently about &quot;writing with pencil&quot;. Hauser died of his wound three days later on 17 December.</p></section>
+<section class="part"><p>When a policeman searched the Court Garden, he found a small violet purse containing a pencilled note in Spiegelschrift (mirror writing). The message read, in German:</p></section>
+<section class="part"><p>&quot;Hauser will be able to tell you quite precisely how I look and from where I am. To save Hauser the effort, I want to tell you myself from where I come _ _. I come from from _ _ _ the Bavarian border _ _ On the river _ _ _ _ _ I will even tell you the name: M. L. Ö.&quot;</p></section>
+<section class="part"><p>Inconsistencies in Hauser&#x27;s account led the Ansbach court of enquiry to suspect that he had stabbed himself and then invented a tale about being attacked. The note in the purse contained a spelling error and a grammatical error, both of which were typical for Hauser. The note itself was folded into a specific triangular form, in the way in which Hauser typically folded his letters, according to Mrs Meyer.</p></section>
+<section class="part"><p>Forensic examiners agreed that Hauser&#x27;s chest wound might have been self-inflicted. Many authors believe that he had wounded himself again to revive public interest in his story and to persuade Stanhope to take him to England. However, this time Hauser fatally injured himself by mistake.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Kaspar_hauser_grab.jpg/250px-Kaspar_hauser_grab.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Hauser&#x27;s tombstone, reading: Hic jacet Casparus HauserAenigmasui temporisignota nativitasocculta morsMDCCCXXXIII - Michael Zaschka, Mainz / Fulda, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Kaspar_hauser_grab.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Hauser was buried in the Stadtfriedhof (city cemetery) in Ansbach. His headstone reads, in Latin, &quot;Here lies Kaspar Hauser, riddle of his time. His birth was unknown, his death mysterious. 1833.&quot; A monument to Hauser was later erected in the Court Garden which reads Hic occultus occulto occisus est, meaning, &quot;Here a mysterious one was killed in a mysterious manner.&quot;</p></section>
+<section class="part"><p>After Hauser&#x27;s death, Stanhope published a book in which he presented all known evidence against Hauser, taking it as his &quot;duty openly to confess that I had been deceived.&quot; Some of Hauser&#x27;s followers believed that Stanhope had ulterior motives in befriending him and had connections to the House of Baden. By contrast, some scholarly authors defend Stanhope as a philanthropist, a pious man and a seeker of truth.</p></section>
+<section class="part"><h2>Medical opinions</h2></section>
+<section class="part"><p>Friedrich Wilhelm Heidenreich, a physician present at Hauser&#x27;s autopsy, claimed that his brain was notable for its small cortical size and its few non-distinct cortical gyri, indicative to some that he suffered from cortical atrophy or, as G. Hesse argued, from epilepsy. Heidenreich may have been influenced by his phrenological ideas when examining Hauser&#x27;s brain. Dr Albert, who conducted the autopsy and wrote the official report, found no anomalies in Hauser&#x27;s brain.</p></section>
+<section class="part"><p>A 1928 medical study supported the view that Hauser had self-inflicted the wound and accidentally stabbed himself too deeply. A 2005 forensic analysis argued that it seems &quot;unlikely that the stab to the chest was inflicted exclusively for the purpose of self-damage, but neither a suicidal stab or a homicidal act (assassination) can be definitely ruled out.&quot;</p></section>
+<section class="part"><p>A 2023 study indicated that when he showed up in Nuremberg, Hauser had the markings of a cowpox vaccination, meant to prevent smallpox. These vaccinations had been mandatory in Bavaria since 1807. The young Hauser would have had to visit a vaccination site to get this, accompanied by an adult. This evidence further discredited Hauser&#x27;s claim to have grown up without human contact.</p></section>
+<section class="part"><h2>Psychological viewpoints</h2></section>
+<section class="part"><p>Hauser&#x27;s various accounts of his incarceration include several contradictions. In 1970, psychiatrist Karl Leonhard stated that:</p></section>
+<section class="part"><p>&quot;If he had been living since childhood under the conditions he describes, he would not have developed beyond the condition of an idiot; indeed he would not have remained alive long. His tale is so full of absurdities that it is astonishing that it was ever believed and is even today still believed by many people.&quot;</p></section>
+<section class="part"><p>Leonhard rejected the views of both Heidenreich and Hesse, contending that:</p></section>
+<section class="part"><p>&quot;Kaspar Hauser was, as other authors already opined, a pathological swindler. In addition to his hysterical make-up he probably had the persistence of a paranoid personality since he was able to play his role so imperturbably. From many reports on his behaviour one can recognise the hysterical as well as the paranoid trend of his personality.&quot;</p></section>
+<section class="part"><h2>Rumours</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Luise-Karoline-von-Hochberg.jpg/250px-Luise-Karoline-von-Hochberg.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Countess of Hochberg - Johann Heinrich Schröder, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Luise-Karoline-von-Hochberg.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/33/StephanieB.jpg/250px-StephanieB.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Grand Duchess Stéphanie - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:StephanieB.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>According to contemporary rumours, circa 1829, Hauser was the hereditary prince of Baden, who allegedly had been switched at birth with a commoner. The infant prince of Baden was born on 29 September 1812. His parents were Charles, Grand Duke of Baden and Stéphanie de Beauharnais, a cousin by marriage and the adopted daughter of Napoleon Bonaparte. The infant prince died on 16 October 1812 after a few weeks. When his father Charles died in 1818, he had no sons to succeed him. Charles&#x27; successor was his uncle, Louis I, who was succeeded in 1830 by Louis&#x27; half-brother, Leopold I.</p></section>
+<section class="part"><p>The rumour was that Louise Caroline of Hochberg, Leopold&#x27;s mother, had been scheming to put her son on the throne in Baden. Disguising herself as a ghost, the so-called &quot;White Lady&quot;, she sneaked into the nursery of the infant prince, kidnapped him and replaced him with a dying baby. The infant prince was then incarcerated for 16 years, until he emerged as Hauser in Nuremberg in 1828. The rumour also linked Hauser&#x27;s stabbing death in 1833 with a conspiracy to prevent him from challenging the legitimacy of Leopold I.</p></section>
+<section class="part"><h2>Evidence uncovered in the 1870s</h2></section>
+<section class="part"><p>In 1876, Otto Mittelstädt presented evidence against the hereditary prince theory, with official documents concerning the infant prince&#x27;s emergency baptism, autopsy and burial. In his Historical Mysteries, Andrew Lang summarises the results:</p></section>
+<section class="part"><p>&quot;It is true that the Grand Duchess was too ill to be permitted to see her dead baby, in 1812, but the baby&#x27;s father, grandmother, and aunt, with the ten Court physicians, the nurses and others, must have seen it, in death, and it is too absurd to suppose, on no authority, that they were all parties to the White Lady&#x27;s plot.&quot;</p></section>
+<section class="part"><p>Historian Fritz Trautz went so far as to write that, &quot;The silly fairytale, which to this day moves many pens and has found much belief, was fully disproved in Otto Mittelstädt&#x27;s book.&quot; Letters of the Grand Duke&#x27;s mother, published in 1951, give detailed accounts of the infant prince&#x27;s birth, illness and death, which would also disprove the hereditary prince theory.</p></section>
+<section class="part"><h2>DNA analyses</h2></section>
+<section class="part"><p>In November 1996, the German magazine Der Spiegel reported an attempt to genetically match a blood sample from underwear thought to have been Hauser&#x27;s. This analysis was performed in laboratories at the Forensic Science Service in Birmingham, England, and the Institute of Legal Medicine at LMU Munich in Germany. Comparisons with descendants of the princely family proved that the blood examined could not have come from the hereditary prince of Baden.</p></section>
+<section class="part"><p>In 2024, a new study corroborating previous analysis by massively parallel sequencing ruled out the prince theory by demonstrating that the mitochondrial DNA haplotypes in all samples attributed to Hauser including the previously examined blood sample were identical and different from the mitochondrial lineage of the House of Baden.</p></section>
+<section class="part"><h2>Literature</h2></section>
+<section class="part"><p>A passing reference to Hauser is made in Herman Melville&#x27;s novella Billy Budd. He is presented as an example of a person with a primitive, yet virtuous, personality.</p></section>
+<section class="part"><p>Paul Verlaine wrote a poem called &quot;Gaspard Hauser chante,&quot; &quot;[Kaspar Hauser sings&quot;] also known by its incipit, &quot;Je suis venu, calme orphelin&quot; [I came, a calm orphan&quot;].</p></section>
+<section class="part"><p>In 1913, Georg Trakl wrote the poem &quot;Kaspar Hauser Lied&quot; (&quot;Kaspar Hauser Song&quot;). It alludes to the works by Paul Verlaine and Jakob Wassermann, and has been called the &quot;most striking&quot; expression of a literary trope in which Kaspar Hauser &quot;stood for the natural, poetic genius lost in a strange world, lacking a home, a sense of origin and attachment, and fearing a violent but uncertain future.&quot; The philosopher Martin Heidegger cited this poem in his essay on poetry and language, Unterwegs zur Sprache.</p></section>
+<section class="part"><p>The 1963 Robert A. Heinlein novel, Glory Road mentions Hauser being a refugee from another universe.</p></section>
+<section class="part"><p>Kaspar, a play written by Austrian playwright Peter Handke and published in 1967 depicts &quot;the foundling Kaspar Hauser as a near-speechless innocent destroyed by society&#x27;s attempts to impose on him its language and its own rational values.&quot;</p></section>
+<section class="part"><p>In the same year, Harlan Ellison wrote the short story &quot;The Prowler in the City at the Edge of the World&quot;, where it&#x27;s mentioned that Juliette (who tortured people who were abducted from the past to death) squeezed part of his brain and sent him home. He was later abducted again, fatally stabbed and sent home. Though his name is spelled &quot;Caspar&quot; here.</p></section>
+<section class="part"><p>In 1994, the English poet David Constantine explored the story and its personae in Caspar Hauser: A Poem in Nine Cantos.</p></section>
+<section class="part"><p>Canadian artist Diane Obomsawin tells the story of Kaspar Hauser in her 2007 graphic novel Kaspar; in 2012 it was adapted into the animated short film Kaspar.</p></section>
+<section class="part"><h2>Film and television</h2></section>
+<section class="part"><p>Michael Landon played Casper Hauser in the episode The Mystery of Caspar Hauser of the television series Telephone Time in 1956.</p></section>
+<section class="part"><p>Werner Herzog&#x27;s 1974 film The Enigma of Kaspar Hauser dramatizes Hauser&#x27;s story. Bruno S., who played the part of Hauser, was an untrained actor whose childhood was marked by physical abuse and stays in mental institutions; Herzog has remarked that he considers him similar to Hauser. The film&#x27;s German title is Jeder für sich und Gott gegen alle (Every Man for Himself and God Against All), which Herzog also used as the title of his 2022 memoir. In W.G. Sebald&#x27;s 1992 novel The Emigrants (German: Die Ausgewanderten), a scene from Herzog&#x27;s film recalls a forgotten photograph to the narrator&#x27;s mind.</p></section>
+<section class="part"><p>Andre Eisermann played Kaspar Hauser, in the 1993 film Kaspar Hauser.</p></section>
+<section class="part"><p>Galician filmmaker Alberto Gracia made an avant-garde version of Hauser&#x27;s life in O quinto evanxeo de Gaspar Hauser (2013).</p></section>
+<section class="part"><p>The Legend of Kaspar Hauser (Italian: La leggenda di Kaspar Hauser) is a 2012 Italian surreal drama film written and directed by Davide Manuli. In this modern western-like re-interpretation featuring Vincent Gallo, a music-obsessive Kaspar washes up on a Mediterranean beach, where half a dozen protagonists try to make sense of who he is.</p></section>
+<section class="part"><h2>Music</h2></section>
+<section class="part"><p>Hauser&#x27;s story has inspired numerous musical references. There have been at least two operas named after him, a 2007 work by American composer Elizabeth Swados and a 2010 work by British composer Rory Boyle.</p></section>
+<section class="part"><p>In 1987, Suzanne Vega wrote &quot;Wooden Horse (Caspar Hauser&#x27;s Song)&quot;, based on how she imagined Hauser&#x27;s experiences when he emerged from the dungeon. In 1994, Birgit Scherzer, then director and choreographer of the Saarbrücken Staatstheater Ballet in Germany, used the Hauser story as the basis for the ballet Kaspar Hauser, which she presented at the Saarbrücken Staatstheater.</p></section>
+<section class="part"><h2>Non-fiction</h2></section>
+<section class="part"><p>In his later years, Paul Johann Anselm Ritter von Feuerbach took a deep interest in the fate of Kaspar Hauser. He was the first to publish a critical summary of the ascertained facts, under the title of Kaspar Hauser, ein Beispiel eines Verbrechens am Seelenleben (1832).</p></section>
+<section class="part"><p>Jeffrey Moussaieff Masson wrote Lost Prince: The Unsolved Mystery of Kaspar Hauser (1996). It was also published as The Wild Child: The Unsolved Mystery of Kaspar Hauser (2010).</p></section>
+<section class="part"><p>In a &quot;Kaspar Hauser experiment&quot;, a nonhuman animal is reared isolated from members of its own species, in an attempt at determining which behaviors are innate. When applied to humans to investigate language acquisition, they are known as language deprivation experiments.</p></section>
+<section class="part"><h2>Further reading</h2></section>
+<section class="part"><p>Terry Boardman: Kaspar Hauser Where Did He Come From? Wynstones Press 2006.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>كاسبر هاوزر (30 أبريل 1812 - 17 ديسمبر 1833) كان شابًا ألمانيًا ادعى أنه نشأ في عزلة تامة في زنزانة مظلمة. أثارت ادعاءاته ووفاته اللاحقة متأثراً بجراحه الكثير من الجدل والجدل في نورمبرغ وخارجها.</p></section>
+<section class="part"><p>لا تزال هوية هاوزر الحقيقية وأصله مجهولين. تكهنت النظريات التي تم طرحها في ذلك الوقت بأن هاوزر قد يكون عضوًا في عائلة بادن الدوقية الكبرى، وقد تم إخفاؤه بعيدًا بسبب مكائد الأسرة الحاكمة. ومع ذلك، كانت هذه النظرية دائمًا مثيرة للجدل ويرفضها المؤرخون اليوم إلى حد كبير، كما كانت هناك دائمًا مزاعم بأن هاوزر كان محتالًا. في عام 2024، استبعدت دراسة علمية أصل هاوزر الأميري من خلال مقارنة الأنماط الفردية للحمض النووي للميتوكوندريا مع عائلة بادن.</p></section>
+<section class="part"><h2>أول ظهور في نورمبرغ</h2></section>
+<section class="part"><p>في 26 مايو 1828، عُثر على هاوزر، الذي كان آنذاك صبيًا مراهقًا، وهو يتجول في شوارع نورمبرغ، التي كانت آنذاك جزءًا من مملكة بافاريا (ألمانيا الآن)، حاملاً رسالتين. كانت الرسالة الأولى موجهة إلى النقيب فون فيسينيغ، قائد السرب الرابع من فوج الفرسان السادس في نورمبرغ. يقرأ عنوانها:</p></section>
+<section class="part"><p>قال المؤلف المجهول لهذه الرسالة إنه تولى حضانة هاوزر عندما كان رضيعًا في 7 أكتوبر 1812. وقال المؤلف إنه علمه القراءة والكتابة والدين المسيحي، لكنه لم يسمح له أبدًا &quot;بالخروج من منزلي بخطوة واحدة&quot;. وذكرت الرسالة أن هاوزر يرغب في أن يصبح فارسًا &quot;مثل والده&quot;. دعت الرسالة فون فيسينيج إما لاستقبال هاوزر أو شنقه.</p></section>
+<section class="part"><p>يُزعم أن والدة هاوزر كتبت الرسالة الثانية إلى القائم على رعايته السابق. وذكرت أن اسم الصبي هو كاسبار، وأنه ولد في 30 أبريل 1812 وأن والده المتوفى كان أحد فرسان الفوج السادس. وخلص محللو الكتابة في السنوات اللاحقة إلى أن نفس الشخص هو من كتب الرسالتين. السطر من الرسالة &quot;إنه يكتب خط يدي تمامًا كما أفعل&quot; دفعهم إلى افتراض أن هاوزر هو من كتب كليهما.</p></section>
+<section class="part"><p>أحضر صانع أحذية يُدعى ويكمان هاوزر إلى منزل فون فيسينيغ. بمجرد وصوله إلى هناك، كرر هاوزر الكلمات فقط، &quot;أريد أن أصبح فارسًا، كما كان والدي&quot; و&quot;حصانًا! حصانًا!&quot; أي محاولات للحصول على مزيد من المعلومات تسببت في بكاء هاوزر أو تكرار عبارة &quot;لا أعرف&quot;. أرسل فون فيسينيغ هاوزر إلى مركز الشرطة، حيث كتب اسمه لأول مرة. أثناء فحصه من قبل الشرطة، أظهر هاوزر إلمامًا بالمال والقدرة على تلاوة بعض الصلوات وقدرًا صغيرًا من القراءة. إلا أنه أجاب على القليل من أسئلتهم وأظهر مفردات محدودة. قررت السلطات في النهاية أن هاوزر كان متشردًا وأرسلته إلى السجن.</p></section>
+<section class="part"><p>أمضى هاوزر الشهرين التاليين في برج لوجينسلاند في قلعة نورمبرغ، تحت رعاية السجان أندرياس هيلتل. وخلافًا للعديد من الروايات اللاحقة، وصف المراقبون هاوزر بأنه يتمتع بحالة بدنية جيدة وقادر على المشي بشكل جيد؛ على سبيل المثال، يمكنه أن يصعد بنفسه أكثر من تسعين درجة إلى غرفته. كان يتمتع &quot;ببشرة وجه صحية&quot; وحكم عليه بأنه يبلغ من العمر ستة عشر عامًا تقريبًا ولكن يبدو أنه يعاني من إعاقة ذهنية. ومع ذلك، ادعى العمدة بيندر أن هاوزر كان يتمتع بذاكرة ممتازة وكان سريع التعلم. قام العديد من الأشخاص الفضوليين بزيارة هاوزر مما أثار سعادته الواضحة. لقد رفض كل الطعام باستثناء الخبز والماء.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kaspar_hauser_denkmal.jpg/250px-Kaspar_hauser_denkmal.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Statue of Hauser, Ansbach, Germany - Friedrich Schelle, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Kaspar_hauser_denkmal.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في البداية، افترض معظمهم أن هاوزر كان شخصًا يعاني من إعاقة في النمو، وقد تجول خارج الغابة. خلال العديد من المحادثات مع بيندر، روى هاوزر نسخة مختلفة من حياته الماضية، والتي كتبها لاحقًا بمزيد من التفصيل.</p></section>
+<section class="part"><p>وفقًا لرواية هاوزر، فقد أمضى شبابه يعيش في الحبس الانفرادي في زنزانة مظلمة. وادعى أنه وجد خبز الجاودار والماء بجوار سريره كل صباح. وأحياناً يكون طعم الماء مراً، وشربه يجعله ينام نوماً عميقاً أكثر من المعتاد. في مثل هذه المناسبات، عند استيقاظه، لاحظ هاوزر أن شخصًا ما قد قام بتغيير قشته وقام بقص شعره وأظافره. وادعى هاوزر أن الشخص الذي التقى به كان رجلاً ملثماً زاره قبل وقت قصير من إطلاق سراحه. علمه الزائر أن يكتب اسمه ويقف ويمشي. ثم أحضر الزائر هاوزر إلى نورمبرغ، حيث علمه أن يقول عبارة &quot;أريد أن أصبح فارسًا، كما كان والدي&quot; (باللهجة البافارية القديمة). ادعى هاوزر أنه لم يفهم معناها في ذلك الوقت.</p></section>
+<section class="part"><h2>مزيد من الحياة في نورمبرغ</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mill_pencil_drawing_by_Kaspar_Hauser%2C_1829.jpg/250px-Mill_pencil_drawing_by_Kaspar_Hauser%2C_1829.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Pencil drawing by Hauser, 1829 - Kaspar Hauser, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Mill_pencil_drawing_by_Kaspar_Hauser%2C_1829.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>بدأ بول يوهان أنسيلم ريتر فون فيورباخ، رئيس محكمة الاستئناف البافارية، التحقيق في القضية. تم تبني هاوزر رسميًا من قبل مدينة نورمبرغ وتبرع مواطنوها بالمال من أجل صيانته وتعليمه. وضعته المدينة في رعاية فريدريش دومر، مدير المدرسة والفيلسوف المضارب. قام دومر بتعليم هاوزر مواضيع مختلفة واكتشف موهبته في الرسم.</p></section>
+<section class="part"><p>بدا أن هاوزر قد ازدهر مع داومر، الذي أخضعه للعلاج المثلي والتجارب المغناطيسية. كما روى فيورباخ القصة، &quot;عندما أمسك البروفيسور داومر بالقطب الشمالي [للمغناطيس] تجاهه، وضع كاسبار يده على حفرة بطنه، وسحب صدريته في الاتجاه الخارجي، وقال إنه يجذبه هكذا؛ وأن تيارًا من الهواء بدا وكأنه يخرج منه. أما القطب الجنوبي فقد أثر عليه بقوة أقل؛ وقال إنه انفجر عليه.&quot;</p></section>
+<section class="part"><p>في 17 أكتوبر 1829، تم العثور على هاوزر في قبو منزل داومر وهو ينزف من جرح في جبهته. وادعى أنه أثناء جلوسه في المبنى الخارجي، هاجمه رجل مقنع قائلاً: &quot;لا يزال عليك أن تموت قبل أن تغادر مدينة نورمبرغ&quot;. قال هاوزر إنه تعرف على المتحدث باعتباره الرجل الذي أحضره إلى نورمبرغ في عام 1828. وكما كان واضحا من أثر دمه، هرب هاوزر في البداية إلى المنزل إلى الطابق الأول، ثم نزل إلى الطابق السفلي وتسلق عبر باب مصيدة إلى القبو.</p></section>
+<section class="part"><p>واستدعى المسؤولون المذعورون مرافقة الشرطة ونقلوا هاوزر إلى رعاية يوهان بيبرباخ، وهي سلطة بلدية. أثار الهجوم المزعوم شائعات حول أصل هاوزر المحتمل من المجر أو إنجلترا أو بيت بادن. اعتقد المتشككون أن هاوزر جرح نفسه عمدًا بشفرة الحلاقة، ثم تركها في غرفته بالطابق الأول قبل أن يختبئ في القبو. وكان هاوزر قد تشاجر مؤخرًا مع داومر الذي اتهمه بالكذب. ربما يكون هاوزر قد قام بالهجوم لكسب التعاطف وتجنب المزيد من التوبيخ من داومر.</p></section>
+<section class="part"><p>في 3 أبريل 1830، انطلقت رصاصة من مسدس في غرفة هاوزر في منزل عائلة بيبرباخ. دخل مرافقه الغرفة على عجل ووجده فاقداً للوعي، وينزف من جرح في رأسه. انتعش هاوزر بسرعة، وذكر أنه صعد على كرسي ليحصل على بعض الكتب من الرف. لقد سقط الكرسي فمد يده ليمسك بشيء ليوقف سقوطه. وبالخطأ، أمسك بمسدس معلق على الحائط، فأطلق عليه الرصاص وأصابه.</p></section>
+<section class="part"><p>مرة أخرى، كان الناس متشككين في قصة هاوزر. بدا جرح رأسه سطحيًا جدًا بحيث لا يمكن أن يكون ناجمًا عن طلق ناري. كما تم توبيخه مؤخرًا من قبل عائلة بيبرباخ بسبب كذبه. علقت السيدة بيبرباخ على &quot;كذب هاوزر المروع&quot; و&quot;فن الإخفاء&quot; ووصفته بأنه &quot;مليء بالغرور والحقد&quot;. بعد أن أمضى فترة أطول من الترحيب به في أسرة بيبرباخ، نقلت مدينة نورمبرغ هاوزر في مايو 1830 إلى منزل البارون فون توشر. واشتكى البارون لاحقًا من غرور وأكاذيب هاوزر الباهظة.</p></section>
+<section class="part"><h2>اللورد ستانهوب</h2></section>
+<section class="part"><p>اهتم أحد النبلاء البريطانيين، اللورد ستانهوب، بهاوزر وحصل على الوصاية عليه في أواخر عام 1831. وأنفق قدرًا كبيرًا من المال في محاولة توضيح أصل هاوزر. لقد وعد هاوزر بأنه سيأخذه في النهاية إلى إنجلترا.</p></section>
+<section class="part"><p>اصطحب ستانهوب هاوزر إلى المجر في رحلتين على أمل تنشيط ذاكرة الصبي. ادعى أنه يتذكر بعض الكلمات المجرية وأعلن ذات مرة أن الكونتيسة المجرية مايثيني هي والدته. ومع ذلك، فشل هاوزر في التعرف على أي مباني أو آثار في المجر. أخبر أحد النبلاء المجري الذي التقى هاوزر لاحقًا ستانهوب أنه وابنه ضحكوا كثيرًا عندما تذكروا هاوزر وسلوكه المسرحي.</p></section>
+<section class="part"><p>أدى فشل الرحلتين المجريتين إلى تشكيك ستانهوب في مصداقية هاوزر. في ديسمبر 1831، نقل هاوزر إلى مدير مدرسة يُدعى يوهان جورج ماير في أنسباخ، تحت رعاية أنسيلم فون فيورباخ. آخر مرة رأى فيها ستانهوب هاوزر كانت في يناير 1832، على الرغم من استمراره في دفع نفقات معيشة هاوزر.</p></section>
+<section class="part"><h2>الحياة والموت في أنسباخ</h2></section>
+<section class="part"><p>كان ماير رجلاً صارمًا ومتحذلقًا، ولم يعجبه أعذار هاوزر وأكاذيبه الواضحة. بحلول أواخر عام 1832، كان هاوزر يعمل كناسخ في مكتب المحاماة المحلي. كان هاوزر لا يزال يأمل أن يأخذه ستانهوب إلى إنجلترا، وكان غير راضٍ عن حياته في أنسباخ. عندما توفي فون فيورباخ في مايو 1833، حزن هاوزر على خسارته.</p></section>
+<section class="part"><p>ومع ذلك، يشير بعض المؤلفين إلى أن فون فيورباخ فقد الثقة في هاوزر بنهاية حياته. لقد كتب ملاحظة يقول فيها: &quot;كاسبر هاوزر هو محتال ذكي ماكر، مارق، لا يصلح لشيء ويجب أن يُقتل&quot;. ومع ذلك، لا يوجد ما يشير إلى أن فون فيورباخ، الذي كان مريضًا بالفعل، أخبر هاوزر بهذه المشاعر.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Spiegelschriftzettel_von_Kaspar_Hauser.jpg/250px-Spiegelschriftzettel_von_Kaspar_Hauser.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A photograph of the note, in mirror writing. The original has been missing since 1945. - Kaspar Hauser, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Spiegelschriftzettel_von_Kaspar_Hauser.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في 9 ديسمبر 1833، دار جدال جدي بين هاوزر وماير. وكان من المتوقع أن يزور ستانهوب أنسباخ في عيد الميلاد، وذكر ماير أنه لا يعرف كيف سيواجهه.</p></section>
+<section class="part"><p>بعد خمسة أيام، في 14 ديسمبر، عاد هاوزر إلى منزل ماير مصابًا بجرح عميق في الصدر. وادعى أنه تم استدراجه إلى حديقة محكمة أنسباخ، حيث طعنه شخص غريب أثناء تسليمه حقيبة يد. وكان حريصاً على أن تعثر السلطات على المحفظة التي تركها وراءه، لكنه لم يسأل عن محتوياتها. مع تدهور حالته تدريجيًا، تمتم هاوزر بشكل غير متماسك حول &quot;الكتابة بالقلم الرصاص&quot;. توفي هاوزر متأثرا بجراحه بعد ثلاثة أيام في 17 ديسمبر.</p></section>
+<section class="part"><p>عندما قام أحد رجال الشرطة بتفتيش حديقة المحكمة، وجد محفظة صغيرة بنفسجية تحتوي على مذكرة مكتوبة بالقلم الرصاص باللغة Spiegelschrift (كتابة مرآة). قراءة الرسالة باللغة الألمانية:</p></section>
+<section class="part"><p>&quot;سيكون هاوزر قادرًا على إخبارك بدقة تامة كيف أبدو ومن أين أنا. لتوفير الجهد على هاوزر، أريد أن أخبرك بنفسي من أين أتيت _ _. لقد أتيت من _ _ _ الحدود البافارية _ _ على النهر _ _ _ _ _ سأخبرك بالاسم: M. L. Ö.&quot;</p></section>
+<section class="part"><p>أدت التناقضات في رواية هاوزر إلى اشتباه محكمة تحقيق أنسباخ في أنه طعن نفسه ثم اخترع قصة عن تعرضه للهجوم. تحتوي الملاحظة الموجودة في المحفظة على خطأ إملائي وخطأ نحوي، وكلاهما كان نموذجيًا بالنسبة لهاوزر. تم طي المذكرة نفسها في شكل مثلث محدد، بالطريقة التي يطوي بها هاوزر رسائله عادةً، وفقًا للسيدة ماير.</p></section>
+<section class="part"><p>اتفق مفتشو الطب الشرعي على أن جرح هاوزر في صدره ربما كان من صنع نفسه. يعتقد العديد من المؤلفين أنه جرح نفسه مرة أخرى لإحياء الاهتمام العام بقصته وإقناع ستانهوب بأخذه إلى إنجلترا. ومع ذلك، هذه المرة جرح هاوزر نفسه بشكل قاتل عن طريق الخطأ.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Kaspar_hauser_grab.jpg/250px-Kaspar_hauser_grab.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Hauser&#x27;s tombstone, reading: Hic jacet Casparus HauserAenigmasui temporisignota nativitasocculta morsMDCCCXXXIII - Michael Zaschka, Mainz / Fulda, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Kaspar_hauser_grab.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تم دفن هاوزر في Stadtfriedhof (مقبرة المدينة) في أنسباخ. يقول شاهد قبره باللاتينية: &quot;هنا يرقد كاسبار هاوزر، لغز عصره. ولادته غير معروفة، ووفاته غامضة. 1833.&quot; تم نصب تذكاري لهاوزر لاحقًا في حديقة المحكمة يقرأ Hic occultus occulto occisus est، ويعني، &quot;هنا قُتل شخص غامض بطريقة غامضة&quot;.</p></section>
+<section class="part"><p>بعد وفاة هاوزر، نشر ستانهوب كتابًا قدم فيه جميع الأدلة المعروفة ضد هاوزر، معتبرًا أن &quot;واجبه هو الاعتراف علنًا بأنني قد خدعت&quot;. يعتقد بعض أتباع هاوزر أن ستانهوب كان لديه دوافع خفية في مصادقته وكان له صلات بآل بادن. على النقيض من ذلك، يدافع بعض المؤلفين الأكاديميين عن ستانهوب باعتباره محبًا للخير، ورجلًا تقيًا، وباحثًا عن الحقيقة.</p></section>
+<section class="part"><h2>الآراء الطبية</h2></section>
+<section class="part"><p>ادعى فريدريش فيلهلم هايدنريتش، وهو طبيب حضر تشريح جثة هاوزر، أن دماغه كان ملحوظًا لصغر حجمه القشري وعدد قليل من التلافيف القشرية غير المميزة، مما يشير للبعض إلى أنه كان يعاني من ضمور قشري أو، كما قال جي هيسه، من الصرع. ربما تأثر هايدنرايش بأفكاره المتعلقة بفراسة الدماغ عند فحص دماغ هاوزر. ولم يجد الدكتور ألبرت، الذي أجرى تشريح الجثة وكتب التقرير الرسمي، أي شذوذ في دماغ هاوزر.</p></section>
+<section class="part"><p>أيدت دراسة طبية أجريت عام 1928 الرأي القائل بأن هاوزر قد ألحق الجرح بنفسه وطعن نفسه بعمق شديد عن طريق الخطأ. جادل تحليل الطب الشرعي لعام 2005 بأنه يبدو &quot;من غير المرجح أن تكون الطعنة في الصدر قد تم توجيهها حصريًا لغرض الإضرار بالنفس، ولكن لا يمكن استبعاد الطعنة الانتحارية أو القتل (الاغتيال) بشكل قاطع&quot;.</p></section>
+<section class="part"><p>أشارت دراسة أجريت عام 2023 إلى أنه عندما وصل إلى نورمبرغ، كان لدى هاوزر علامات التطعيم ضد جدري البقر، والذي يهدف إلى الوقاية من مرض الجدري. كانت هذه التطعيمات إلزامية في بافاريا منذ عام 1807. وكان على هاوزر الشاب زيارة موقع التطعيم للحصول على هذه التطعيمات برفقة شخص بالغ. وقد دحض هذا الدليل أيضًا ادعاء هاوزر بأنه نشأ دون أي اتصال بشري.</p></section>
+<section class="part"><h2>وجهات نظر نفسية</h2></section>
+<section class="part"><p>تتضمن روايات هاوزر المختلفة عن سجنه عدة تناقضات. في عام 1970، صرح الطبيب النفسي كارل ليونارد أن:</p></section>
+<section class="part"><p>&quot;لو كان يعيش منذ طفولته في ظل الظروف التي يصفها، لما تطور إلى ما هو أبعد من حالة الأحمق؛ في الواقع لم يكن ليبقى على قيد الحياة لفترة طويلة. قصته مليئة بالسخافات لدرجة أنه من المدهش أنه تم تصديقها على الإطلاق، ولا يزال يعتقدها الكثير من الناس حتى اليوم. &quot;</p></section>
+<section class="part"><p>رفض ليونهارد آراء كل من هايدنرايش وهيسه، معتبرًا أن:</p></section>
+<section class="part"><p>&quot;كان كاسبار هاوزر، كما رأى مؤلفون آخرون، محتالًا مرضيًا. بالإضافة إلى مكياجه الهستيري، ربما كان لديه إصرار على شخصية مصابة بجنون العظمة لأنه كان قادرًا على لعب دوره بثبات شديد. ومن خلال العديد من التقارير حول سلوكه، يمكن للمرء التعرف على الاتجاه الهستيري وكذلك جنون العظمة في شخصيته.&quot;</p></section>
+<section class="part"><h2>الإشاعة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Luise-Karoline-von-Hochberg.jpg/250px-Luise-Karoline-von-Hochberg.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Countess of Hochberg - Johann Heinrich Schröder, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Luise-Karoline-von-Hochberg.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/33/StephanieB.jpg/250px-StephanieB.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Grand Duchess Stéphanie - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:StephanieB.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وفقًا للشائعات المعاصرة، في حوالي عام 1829، كان هاوزر هو الأمير الوراثي لبادن، والذي يُزعم أنه تم تبديله عند الولادة مع أحد عامة الناس. ولد أمير بادن الرضيع في 29 سبتمبر 1812. والداه هما تشارلز، دوق بادن الأكبر وستيفاني دي بوهارنيه، ابنة عم بالزواج والابنة بالتبني نابليون بونابرت. توفي الأمير الرضيع في 16 أكتوبر 1812 بعد بضعة أسابيع. عندما توفي والده تشارلز عام 1818، لم يكن لديه أبناء يخلفونه. كان خليفة تشارلز عمه، لويس الأول، الذي خلفه في عام 1830 الأخ غير الشقيق للويس، ليوبولد الأول.</p></section>
+<section class="part"><p>كانت الشائعات أن لويز كارولين من هوشبيرج، والدة ليوبولد، كانت تخطط لوضع ابنها على العرش في بادن. تنكرت في هيئة شبح، تسمى &quot;السيدة البيضاء&quot;، وتسللت إلى حضانة الأمير الرضيع، واختطفته واستبدلته بطفل يحتضر. ثم سُجن الأمير الرضيع لمدة 16 عامًا، حتى ظهر باسم هاوزر في نورمبرج عام 1828. كما ربطت الشائعة بين مقتل هاوزر طعنًا عام 1833 ومؤامرة لمنعه من تحدي شرعية ليوبولد الأول.</p></section>
+<section class="part"><h2>تم الكشف عن الأدلة في سبعينيات القرن التاسع عشر</h2></section>
+<section class="part"><p>في عام 1876، قدم أوتو ميتلشتات أدلة ضد نظرية الأمير الوراثي، مع وثائق رسمية تتعلق بمعمودية الأمير الرضيع الطارئة وتشريح جثته ودفنه. في كتابه ألغاز تاريخية، يلخص أندرو لانج النتائج:</p></section>
+<section class="part"><p>&quot;صحيح أن الدوقة الكبرى كانت مريضة جدًا لدرجة أنه لم يُسمح لها برؤية طفلها الميت، في عام 1812، لكن والد الطفل وجدته وخالته، مع أطباء البلاط العشرة والممرضات وآخرين، لا بد أنهم رأوا ذلك وهو ميت، ومن السخافة جدًا أن نفترض، دون أي سلطة، أنهم كانوا جميعًا أطرافًا في مؤامرة السيدة البيضاء.&quot;</p></section>
+<section class="part"><p>ذهب المؤرخ فريتز تراوتس إلى أبعد من ذلك حيث كتب أن &quot;الحكاية الخيالية السخيفة، والتي حركت حتى يومنا هذا العديد من الأقلام ووجدت الكثير من الإيمان، تم دحضها بالكامل في كتاب أوتو ميتلشتات&quot;. رسائل والدة الدوق الأكبر، المنشورة في عام 1951، تقدم روايات مفصلة عن ولادة الأمير الرضيع ومرضه ووفاته، الأمر الذي من شأنه أيضًا دحض نظرية الأمير الوراثي.</p></section>
+<section class="part"><h2>تحليلات الحمض النووي</h2></section>
+<section class="part"><p>في نوفمبر 1996، ذكرت مجلة دير شبيغل الألمانية عن محاولة لمطابقة عينة دم وراثيًا من ملابس داخلية يُعتقد أنها تخص هاوزر. تم إجراء هذا التحليل في مختبرات خدمة علوم الطب الشرعي في برمنغهام، إنجلترا، ومعهد الطب القانوني في LMU ميونيخ في ألمانيا. أثبتت المقارنات مع أحفاد العائلة الأميرية أن الدم الذي تم فحصه لا يمكن أن يكون قد جاء من أمير بادن الوراثي.</p></section>
+<section class="part"><p>في عام 2024، استبعدت دراسة جديدة تدعم التحليل السابق عن طريق التسلسل المتوازي على نطاق واسع نظرية الأمير من خلال إظهار أن أنماط الحمض النووي للميتوكوندريا في جميع العينات المنسوبة إلى هاوزر بما في ذلك عينة الدم التي تم فحصها مسبقًا كانت متطابقة ومختلفة عن سلالة الميتوكوندريا في عائلة بادن.</p></section>
+<section class="part"><h2>الأدب الأدب الأدب</h2></section>
+<section class="part"><p>توجد إشارة عابرة إلى هاوزر في رواية هيرمان ملفيل بيلي بود. يتم تقديمه كمثال لشخص ذو شخصية بدائية، لكنها فاضلة.</p></section>
+<section class="part"><p>كتب بول فيرلين قصيدة بعنوان &quot;غاسبارد هاوزر ترنيمة&quot;، &quot;[يغني كاسبار هاوزر&quot;] والمعروفة أيضًا بمستهلها، &quot;Je suis venu، Calme Orphelin&quot; [لقد جئت، يتيمًا هادئًا&quot;].</p></section>
+<section class="part"><p>في عام 1913، كتب جورج تراكل قصيدة &quot;كذب كاسبار هاوزر&quot; (&quot;أغنية كاسبار هاوزر&quot;). إنها تلمح إلى أعمال بول فيرلين وجاكوب واسرمان، وقد تم وصفها بالتعبير &quot;الأكثر لفتًا للانتباه&quot; عن المجاز الأدبي الذي يمثل فيه كاسبار هاوزر &quot;العبقرية الشعرية الطبيعية المفقودة في عالم غريب، يفتقر إلى موطن، وإحساس بالأصل والارتباط، ويخشى من مستقبل عنيف ولكن غير مؤكد&quot;. استشهد الفيلسوف مارتن هايدجر بهذه القصيدة في مقالته عن الشعر واللغة، Unterwegs zur. سبراش.</p></section>
+<section class="part"><p>تذكر رواية روبرت أ. هاينلين عام 1963، طريق المجد، أن هاوزر لاجئ من عالم آخر.</p></section>
+<section class="part"><p>كاسبار، مسرحية كتبها الكاتب المسرحي النمساوي بيتر هاندكه ونشرت عام 1967 تصور &quot;اللقيط كاسبار هاوزر باعتباره بريئًا شبه عاجز عن الكلام دمرته محاولات المجتمع أن يفرض عليه لغته وقيمه العقلانية&quot;.</p></section>
+<section class="part"><p>وفي نفس العام، كتب هارلان إليسون القصة القصيرة &quot;المتجول في المدينة على حافة العالم&quot;، حيث يذكر أن جولييت (التي عذبت الأشخاص الذين اختطفوا من الماضي حتى الموت) عصرت جزءًا من دماغه وأرسلته إلى المنزل. وتم اختطافه مرة أخرى في وقت لاحق، وطعنه قاتلاً وأُرسل إلى منزله. على الرغم من أن اسمه مكتوب &quot;كاسبار&quot; هنا.</p></section>
+<section class="part"><p>في عام 1994، استكشف الشاعر الإنجليزي ديفيد قسطنطين القصة وشخصياتها في كاسبار هاوزر: قصيدة في تسعة كانتوس.</p></section>
+<section class="part"><p>تحكي الفنانة الكندية ديان أوبومساوين قصة كاسبار هاوزر في روايتها المصورة كاسبار الصادرة عام 2007؛ وفي عام 2012 تم تحويله إلى فيلم الرسوم المتحركة القصير كاسبار.</p></section>
+<section class="part"><h2>السينما والتلفزيون</h2></section>
+<section class="part"><p>لعب مايكل لاندون دور كاسبر هاوزر في حلقة &quot;سر كاسبار هاوزر&quot; من المسلسل التلفزيوني &quot;وقت الهاتف&quot; في عام 1956.</p></section>
+<section class="part"><p>فيلم فيرنر هيرزوغ عام 1974 لغز كاسبار هاوزر يجسد قصة هاوزر. كان برونو إس، الذي لعب دور هاوزر، ممثلاً غير مدرب، وتميزت طفولته بالإيذاء الجسدي والبقاء في المصحات العقلية؛ وقد لاحظ هرتسوغ أنه يعتبره مشابهًا لهاوزر. عنوان الفيلم الألماني هو Jeder für sich und Gott gegen alle (كل رجل لنفسه والله ضد الجميع)، والذي استخدمه هيرزوغ أيضًا كعنوان لمذكراته لعام 2022. في رواية دبليو جي سيبالد &quot;المهاجرون&quot; (بالألمانية: Die Ausgewanderten) عام 1992، يستذكر مشهد من فيلم هيرزوغ صورة منسية في ذهن الراوي.</p></section>
+<section class="part"><p>لعب أندريه آيزرمان دور كاسبار هاوزر في فيلم كاسبار هاوزر عام 1993.</p></section>
+<section class="part"><p>صنع المخرج الجاليكي ألبرتو جراسيا نسخة طليعية من حياة هاوزر في فيلم O quinto evanxeo de Gaspar Hauser (2013).</p></section>
+<section class="part"><p>أسطورة كاسبار هاوزر (إيطالي: La Leggenda di Kaspar Hauser) هو فيلم درامي سريالي إيطالي لعام 2012 من تأليف وإخراج دافيد مانولي. في إعادة التفسير الحديثة الشبيهة بالغرب والتي يظهر فيها فنسنت جالو، يظهر كاسبار المهووس بالموسيقى على شاطئ البحر الأبيض المتوسط، حيث يحاول ستة من الأبطال فهم هويته.</p></section>
+<section class="part"><h2>موسيقى</h2></section>
+<section class="part"><p>ألهمت قصة هاوزر العديد من المراجع الموسيقية. كان هناك على الأقل أوبرا تحمل اسمه، عمل عام 2007 للملحن الأمريكي إليزابيث سوادوس وعمل عام 2010 للملحن البريطاني روري بويل.</p></section>
+<section class="part"><p>في عام 1987، كتبت سوزان فيغا &quot;الحصان الخشبي (أغنية كاسبار هاوزر)&quot;، استنادًا إلى كيفية تخيلها لتجارب هاوزر عندما خرج من الزنزانة. في عام 1994، استخدمت بيرجيت شيرزر، التي كانت مديرة ومصممة الرقصات في مسرح ساربروكن شتاتستياتر باليه في ألمانيا، قصة هاوزر كأساس لباليه كاسبار هاوزر، الذي قدمته في مسرح ساربروكن شتاتستياتر.</p></section>
+<section class="part"><h2>غير</h2></section>
+<section class="part"><p>في سنواته الأخيرة، أبدى بول يوهان أنسيلم ريتر فون فيورباخ اهتمامًا عميقًا بمصير كاسبار هاوزر. كان أول من نشر ملخصًا نقديًا للحقائق المؤكدة، تحت عنوان Kaspar Hauser, ein Beispiel eines Verbrechens am Seelenleben (1832).</p></section>
+<section class="part"><p>كتب جيفري موساييف ماسون الأمير المفقود: لغز كاسبار هاوزر الذي لم يتم حله (1996). تم نشره أيضًا باسم الطفل البري: لغز كاسبار هاوزر الذي لم يتم حله (2010).</p></section>
+<section class="part"><p>في &quot;تجربة كاسبار هاوزر&quot;، تتم تربية حيوان غير بشري معزولًا عن أفراد نوعه الخاص، في محاولة لتحديد السلوكيات الفطرية. عند تطبيقها على البشر للتحقيق في اكتساب اللغة، فإنها تُعرف باسم تجارب الحرمان من اللغة.</p></section>
+<section class="part"><h2>مزيد من القراءة</h2></section>
+<section class="part"><p>تيري بوردمان: كاسبر هاوزر من أين أتى؟ مطبعة وينستون 2006.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="princes-in-the-tower">Princes in the Tower</a></div></div></div>
+<div class="film" style="margin-top:26px;padding:18px 22px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Films: " data-ar="أفلام: ">Films: </span><b style="color:var(--acc);font-weight:500">The Enigma of Kaspar Hauser (1975) · Kaspar Hauser (1993)</b></div>
+<div class="rate" data-k="kaspar-hauser" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Kaspar_Hauser" target="_blank" rel="noopener">Wikipedia &mdash; Kaspar Hauser</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Johann Lorenz Kreul, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Kaspar_Hauser" target="_blank" rel="noopener">ويكيبيديا &mdash; Kaspar Hauser</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Johann Lorenz Kreul, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

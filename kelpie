@@ -1,0 +1,305 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Kelpie" data-title-ar="Kelpie"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kelpie &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/kelpie"><meta property="og:url" content="https://strange-history.pages.dev/kelpie"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Kelpie"><meta property="og:description" content="They also reside in meres and streams in Yorkshire (Jórvik) mythology.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/d/d6/Globe_fountain_detail_-_geograph.org.uk_-_894643.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Folklore" data-ar="الفولكلور">Folklore</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/Globe_fountain_detail_-_geograph.org.uk_-_894643.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Folklore" data-ar="الفولكلور">Folklore</div><h1 data-en="Kelpie" data-ar="Kelpie">Kelpie</h1>
+<p class="hook" data-en="In Scottish folklore, a kelpie, or water kelpie (Scottish Gaelic: each-uisge), is a mythical shape-shifting spirit inhabiting lochs in Scotland." data-ar="">In Scottish folklore, a kelpie, or water kelpie (Scottish Gaelic: each-uisge), is a mythical shape-shifting spirit inhabiting lochs in Scotland.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>12 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,687 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>In Scottish folklore, a kelpie, or water kelpie (Scottish Gaelic: each-uisge), is a mythical shape-shifting spirit inhabiting lochs in Scotland. They also reside in meres and streams in Yorkshire (Jórvik) mythology. Legends of these shape-shifting water-horses, under various names, spread across the British Isles, appearing in the Northern Isles, Irish, Manx, Northern English, and Welsh folklore. It is usually described as a grey or white horse-like creature, able to adopt human form. Some accounts state that the kelpie retains its hooves when appearing as a human, leading to its association with the Christian idea of Satan as alluded to by Robert Burns in his 1786 poem &quot;Address to the Devil&quot;.</p></section>
+<section class="part"><p>Almost every sizeable body of water in Scotland has an associated kelpie story, but the most extensively reported is that of Loch Ness. The kelpie has counterparts across the world, such as the Germanic nixie, the wihwin of Central America and the Australian bunyip. The origins of narratives about the creature are unclear, but the practical purposes of keeping children away from dangerous stretches of water and warning young women to be wary of handsome strangers has been noted in secondary literature.</p></section>
+<section class="part"><p>Kelpies have been portrayed in their various forms in art and literature, including two 30-metre-high (100 ft) steel sculptures in Falkirk, The Kelpies, completed in October 2013.</p></section>
+<section class="part"><h2>Etymology</h2></section>
+<section class="part"><p>The etymology of the Scots word kelpie is uncertain, but it may be derived from the Gaelic calpa or cailpeach, meaning &quot;heifer&quot; or &quot;colt&quot;. The first recorded use of the term to describe a mythological creature, then spelled kaelpie, appears in the manuscript of an ode by William Collins, composed some time before 1759body:not(.skin-timeless):not(.skin-minerva).id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) and reproduced in the Transactions of the Royal Society of Edinburgh of 1788. The place names Kelpie hoall and Kelpie hooll are reported in A Dictionary of the Older Scottish Tongue as appearing in the 1674 burgh records for Kirkcudbright.</p></section>
+<section class="part"><h2>Description and common attributes</h2></section>
+<section class="part"><p>The kelpie is the most common water spirit in Scottish folklore, and its name is attributed to several different forms in narratives recorded throughout the country. The late 19th century saw the onset of an interest in transcribing folklore, and recorders were inconsistent in spelling and frequently anglicised words, which could result in differing names for the same spirit.</p></section>
+<section class="part"><p>Commentators have disagreed over the kelpie&#x27;s aquatic habitat. Folklorists who define kelpies as spirits living beside rivers, as distinguished from the Celtic lochside-dwelling water horse (each-uisge), include 19th-century minister of Tiree John Gregorson Campbell and 20th-century writers Lewis Spence and Katharine Briggs. This distinction is not universally applied however; Sir Walter Scott for instance claims that the kelpie&#x27;s range may extend to lochs. Mackillop&#x27;s dictionary reconciles the discrepancy, stating that the kelpie was &quot;initially thought to inhabit. streams, and later any body of water.&quot; One annotator argues that the distinction should stand, suggesting that people are led astray when an each uisge in a &quot;common practice of translating&quot; are referred to as kelpies in English accounts, and thus mistakenly attribute loch-dwelling habits to the latter.</p></section>
+<section class="part"><p>Others associate the term kelpie with a wide variety of legendary creatures. Counterparts in some regions of Scotland include the shoopiltee and nuggle of Shetland and the tangie of Orkney; in other parts of the British Islands they include the Welsh ceffyl dŵr and the Manx cabbyl-ushtey. Parallels to the general Germanic neck and the Scandinavian bäckahäst have been observed; Nick Middleton observes that &quot;the kelpie of Scottish folklore is a direct parallel of the [sic] bäckahästen [of Scandinavian folklore]&quot;. Additionally, the wihwin of Central America and the Australian bunyip are seen as similar creatures in other parts of the world.</p></section>
+<section class="part"><p>The kelpie is usually described as a powerful and beautiful black horse inhabiting the deep pools of rivers and streams of Scotland, preying on any humans it encounters. One of the water-kelpie&#x27;s common identifying characteristics is that its hooves are reversed as compared to those of a normal horse, a trait also shared by the nykur of Iceland. An Aberdeenshire variation portrays the kelpie as a horse with a mane of serpents, whereas the resident equine spirit of the River Spey was white and could entice victims onto its back by singing.</p></section>
+<section class="part"><p>The creature&#x27;s nature was described by Walter Gregor, a folklorist and one of the first members of the Folklore Society, as &quot;useful&quot;, &quot;hurtful&quot;, or seeking &quot;human companionship&quot;; in some cases, kelpies take their victims into the water, devour them, and throw the entrails to the water&#x27;s edge. In its equine form the kelpie is able to extend the length of its back to carry many riders together into the depths; a common theme in the tales is of several children clambering onto the creature&#x27;s back while one remains on the shore. Other narratives include a little boy who pets the horse but his hand sticks to its neck. In some variations the lad cuts off his fingers or hand to free himself; he survives but the other children are carried off and drowned, with only some of their entrails being found later. Such a creature said to inhabit Glen Keltney in Perthshire is considered to be a kelpie by 20th-century folklorist Katharine Mary Briggs, but a similar tale also set in Perthshire has an each uisge as the culprit and omits the embellishment of the young boy. The lad does cut his finger off when the event takes place in Thurso, where a water kelpie is identified as the culprit. The same tale set at Sunart in the Highlands gives a specific figure of nine children lost, of whom only the innards of one are recovered. The surviving boy is again saved by cutting off his finger, and the additional information is given that he had a Bible in his pocket. Gregorson Campbell considers the creature responsible to have been a water horse rather than a kelpie, and the tale &quot;obviously a pious fraud to keep children from wandering on Sundays&quot;.</p></section>
+<section class="part"><p>Kelpie myths usually describe a solitary creature, but a fairy story recorded by John F. Campbell in Popular Tales of the West Highlands (1860) has a different perspective. Entitled Of the Drocht na Vougha or Fuoah, which is given the translation of the bridge of the fairies or kelpies, it features a group of voughas. The spirits had set about constructing a bridge over the Dornoch Firth after becoming tired of travelling across the water in cockleshells. It was a magnificent piece of work resplendent with gold piers and posts, but sank into the water to become a treacherous area of quicksand after a grateful onlooker tried to bless the kelpies for their work. The same story is recorded by Folklore Society member and folklore collector Charlotte Dempster simply as The Kelpie&#x27;s Bridge (1888) with no mention of Voughas or Fuoah. Quoting the same narrative Jennifer Westwood, author and folklorist, uses the descriptor water kelpies, adding that in her opinion &quot;Kelpies, here and in a few other instances, is used in a loose sense to mean something like &#x27;imps&#x27;&quot;.</p></section>
+<section class="part"><p>Progeny resulting from a mating between a kelpie and a normal horse were impossible to drown, and could be recognised by their shorter than normal ears, a characteristic shared by the mythical water bull or tarbh uisge in Scottish Gaelic, similar to the Manx tarroo ushtey.</p></section>
+<section class="part"><h2>Shapeshifting</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Thekelpie_large.jpg/330px-Thekelpie_large.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Kelpie by Herbert James Draper, 1913 - Herbert James Draper, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Thekelpie_large.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/The_Kelpie_by_Thomas_Millie_Dow.jpg/250px-The_Kelpie_by_Thomas_Millie_Dow.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Kelpie by Thomas Millie Dow, 1895 - Thomas Millie Dow, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:The_Kelpie_by_Thomas_Millie_Dow.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Kelpies have the ability to transform themselves into non-equine forms, and can take on the outward appearance of human figures, in which guise they may betray themselves by the presence of water weeds in their hair. Gregor described a kelpie adopting the guise of a wizened old man continually muttering to himself while sitting on a bridge stitching a pair of trousers. Believing it to be a kelpie, a passing local struck it on the head, causing it to revert to its equine form and scamper back to its lair in a nearby pond. Other accounts describe the kelpie when appearing in human form as a &quot;rough, shaggy man who leaps behind a solitary rider, gripping and crushing him&quot;, or as tearing apart and devouring humans.</p></section>
+<section class="part"><p>A folk tale from Barra tells of a lonely kelpie that transforms itself into a handsome young man to woo a pretty young girl it was determined to take for its wife. But the girl recognises the young man as a kelpie and removes his silver necklace (his bridle) while he sleeps. The kelpie immediately reverts to its equine form, and the girl takes it home to her father&#x27;s farm, where it is put to work for a year. At the end of that time the girl rides the kelpie to consult a wise man, who tells her to return the silver necklace. The wise man then asks the kelpie, once again transformed into the handsome young man the girl had first met, whether if given the choice it would choose to be a kelpie or a mortal. The kelpie in turn asks the girl whether, if he were a man, she would agree to be his wife. She confirms that she would, after which the kelpie chooses to become a mortal man, and the pair are married.</p></section>
+<section class="part"><p>Traditionally, kelpies in their human form are male. One of the few stories describing the creature in female form is set at Conon House in Ross and Cromarty. It tells of a &quot;tall woman dressed in green&quot;, with a &quot;withered, meagre countenance, ever distorted by a malignant scowl&quot;, who overpowered and drowned a man and a boy after she jumped out of a stream.</p></section>
+<section class="part"><p>The arrival of Christianity in Scotland in the 6th century resulted in some folk stories and beliefs being recorded by scribes, usually Christian monks, instead of being perpetuated by word of mouth. Some accounts state that the kelpie retains its hooves even in human form, leading to its association with the Christian notion of Satan, just as with the Greek god Pan. Robert Burns refers to such a Satanic association in his &quot;Address to the Devil&quot; (1786):</p></section>
+<section class="part"><p>When thowes dissolve the snawy hoord An&#x27; float the jinglin icy boord Then, water-kelpies haunt the foord By your direction An&#x27; nighted trav&#x27;llers are allur&#x27;d To their destruction.</p></section>
+<section class="part"><h2>Capture and killing</h2></section>
+<section class="part"><p>When a kelpie appeared in its equine persona without any tack, it could be captured using a halter stamped with the sign of a cross, and its strength could then be harnessed in tasks such as the transportation of heavy mill stones. One folk tale describes how the Laird of Morphie captured a kelpie and used it to carry stones to build his castle. Once the work was complete, the laird released the kelpie, which was evidently unhappy about its treatment. The curse it issued before leaving – &quot;Sair back and sair banes/ Drivin&#x27; the Laird o&#x27; Morphies&#x27;s stanes,/ The Laird o&#x27; Morphie&#x27;ll never thrive/ As lang&#x27;s the kelpy is alive&quot; – (Sore back and sore bones/ Driving the Lord of Morphie&#x27;s stones,/ The Lord of Morphie will never thrive/ As long as the kelpie is alive) was popularly believed to have resulted in the extinction of the laird&#x27;s family. Some kelpies were said to be equipped with a bridle and sometimes a saddle, and appeared invitingly ready to ride, but if mounted they would run off and drown their riders. If the kelpie was already wearing a bridle, exorcism might be achieved by removing it. A bridle taken from a kelpie was endowed with magical properties, and if brandished towards someone, was able to transform that person into a horse or pony.</p></section>
+<section class="part"><p>Just as with cinematic werewolves, a kelpie can be killed by being shot with a silver bullet, after which it is seen to consist of nothing more than &quot;turf and a soft mass like jelly-fish&quot; according to an account published by Spence. When a blacksmith&#x27;s family were being frightened by the repeated appearances of a water kelpie at their summer cottage, the blacksmith managed to render it into a &quot;heap of starch, or something like it&quot; by penetrating the spirit&#x27;s flanks with two sharp iron spears that had been heated in a fire.</p></section>
+<section class="part"><h2>Loch Ness</h2></section>
+<section class="part"><p>Almost every sizeable Scottish body of water has a kelpie story associated with it, but the most widely reported is the kelpie of Loch Ness. Several stories of mythical spirits and monsters are attached to the loch&#x27;s vicinity, dating back to 6th-century reports of Saint Columba defeating a monster on the banks of the River Ness. The early 19th-century kelpie that haunted the woods and shores of Loch Ness was tacked up with its own saddle and bridle. A fable attached to the notoriously nasty creature has the Highlander James MacGrigor taking it by surprise and cutting off its bridle, the source of its power and life, without which it would die within twenty-four hours. As the kelpie had the power of speech, it attempted unsuccessfully to bargain with MacGrigor for the return of its bridle. After following MacGrigor to his home, the kelpie asserted that MacGrigor would be unable to enter his house while in possession of the bridle, because of the presence of a cross above the entrance door. But MacGrigor outwitted the creature by tossing the bridle through a window, so the kelpie accepted its fate and left, cursing and swearing. The myth is perpetuated with further tales of the bridle as it is passed down through the family. Referred to as &quot;Willox&#x27;s Ball and Bridle&quot;, it had magical powers of healing; a spell was made by placing the items in water while chanting &quot;In the name of the Father, the Son and of the Holy Ghost&quot;; the water could then be used as a cure.</p></section>
+<section class="part"><p>A popular and more recent explanation for the Loch Ness monster among believers is that it belongs to a line of long-surviving plesiosaurs, but the kelpie myth still survives in children&#x27;s books such as Mollie Hunter&#x27;s The Kelpie&#x27;s Pearls (1966) and Dick King-Smith&#x27;s The Water Horse (1990).</p></section>
+<section class="part"><h2>Origins</h2></section>
+<section class="part"><p>According to Derek Gath Whitley (1911), the association with horses may have its roots in horse sacrifices performed in ancient Scandinavia. Stories of malevolent water spirits served the practical purpose of keeping children away from perilous areas of water, and of warning adolescent women to be wary of attractive young strangers. The stories were also used to enforce moral standards, as they implied that the creatures took retribution for bad behaviour carried out on Sundays. The intervention of demons and spirits was possibly a way to rationalise the drowning of children and adults who had accidentally fallen into deep, fast flowing or turbulent water.</p></section>
+<section class="part"><p>Historian and symbologist Charles Milton Smith has hypothesised that the kelpie myth might originate with the water spouts that can form over the surface of Scottish lochs, giving the impression of a living form as they move across the water. Sir Walter Scott alludes to a similar explanation in his epic poem The Lady of the Lake (1810), which contains the lines</p></section>
+<section class="part"><p>He watched the wheeling eddies boil, Till from their foam his dazzled eyes Beheld the River Demon rise:</p></section>
+<section class="part"><p>in which Scott uses &quot;River Demon&quot; to denote a &quot;kelpy&quot;. Scott may also have hinted at an alternative rational explanation by naming a treacherous area of quicksand &quot;Kelpie&#x27;s Flow&quot; in his novel The Bride of Lammermoor (1818).</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Line_drawing_of_Maiden_Stone_east_side_%28cropped%29.jpg/250px-Line_drawing_of_Maiden_Stone_east_side_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Pictish beast featured in a line drawing of the Maiden Stone - Book entitled &quot;Bennachie&quot; by Alexander Inkson McConnochie published 18, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Line_drawing_of_Maiden_Stone_east_side_%28cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Artistic representations</h2></section>
+<section class="part"><p>Pictish stones dating from the 6th to 9th centuries featuring what has been dubbed the Pictish Beast may be the earliest representations of a kelpie or kelpie-like creature.</p></section>
+<section class="part"><p>Victorian artist Thomas Millie Dow sketched the kelpie in 1895 as a melancholy dark-haired maiden balanced on a rock, a common depiction for artists of the period. Other depictions show kelpies as poolside maidens, as in Draper&#x27;s 1913 oil on canvas. Folklorist Nicola Bown has suggested that painters such as Millie Dow and Draper deliberately ignored earlier accounts of the kelpie and reinvented it by altering its sex and nature.</p></section>
+<section class="part"><p>Two 30-metre-high (100 ft) steel sculptures in Falkirk on the Forth and Clyde Canal, named The Kelpies, borrow the name of the mythical creature to associate with the strength and endurance of the horse; designed by sculptor Andy Scott, they were built as monuments to Scotland&#x27;s horse-powered industrial heritage. Construction was completed in October 2013 and the sculptures were opened for public access from April 2014.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>في الفولكلور الاسكتلندي، كيلبي، أو كيلبي الماء (الغيلية الاسكتلندية: every-uisge)، هي روح أسطورية متغيرة الشكل تسكن البحيرات في اسكتلندا. كما أنهم يقيمون في الميرز والجداول في أساطير يوركشاير (يورفيك). انتشرت أساطير خيول الماء المتغيرة الشكل، تحت أسماء مختلفة، عبر الجزر البريطانية، وظهرت في الجزر الشمالية والأيرلندية وجزيرة مانكس والإنجليزية الشمالية والفولكلور الويلزي. يوصف عادةً بأنه مخلوق رمادي أو أبيض يشبه الحصان، قادر على اتخاذ الشكل البشري. تشير بعض الروايات إلى أن عشب البحر يحتفظ بحوافره عند ظهوره كإنسان، مما يؤدي إلى ارتباطه بالفكرة المسيحية عن الشيطان كما ألمح إليها روبرت بيرنز في قصيدته التي كتبها عام 1786 بعنوان "مخاطبة الشيطان".</p></section>
+<section class="part"><p>ترتبط كل مسطحات مائية كبيرة في اسكتلندا تقريبًا بقصة عشب البحر، ولكن أكثرها انتشارًا هي قصة بحيرة لوخ نيس. لدى كيلبي نظائرها في جميع أنحاء العالم، مثل نيكسي الجرمانية، ويهوين في أمريكا الوسطى، وبونييب الأسترالية. أصول الروايات حول هذا المخلوق غير واضحة، ولكن الأغراض العملية المتمثلة في إبعاد الأطفال عن مساحات المياه الخطرة وتحذير الشابات من الحذر من الغرباء الوسيمين قد تمت ملاحظتها في الأدبيات الثانوية.</p></section>
+<section class="part"><p>تم تصوير Kelpies بأشكالها المختلفة في الفن والأدب، بما في ذلك منحوتتان فولاذيتان بارتفاع 30 مترًا (100 قدم) في فالكيرك، The Kelpies، تم الانتهاء منهما في أكتوبر 2013.</p></section>
+<section class="part"><h2>أصل الكلمة</h2></section>
+<section class="part"><p>أصل الكلمة الاسكتلندية kelpie غير مؤكد، ولكنها قد تكون مشتقة من الكلمة الغيلية calpa أو cailpeach، والتي تعني "البقرة" أو "الجحش". أول استخدام مسجل للمصطلح لوصف مخلوق أسطوري، ثم تهجئته kaelpie، يظهر في مخطوطة قصيدة كتبها ويليام كولينز، تم تأليفها في وقت ما قبل عام 1759body:not(.skin-timeless):not(.skin-minerva).id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) وتم إعادة إنتاجها في معاملات الجمعية الملكية في إدنبرة عام 1788. تم ذكر أسماء الأماكن Kelpie hoall وKelpie hooll في قاموس اللسان الاسكتلندي الأقدم كما تظهر في سجلات بورغ لعام 1674 لكيركودبرايت.</p></section>
+<section class="part"><h2>الوصف والصفات المشتركة</h2></section>
+<section class="part"><p>كيلبي هو الروح المائية الأكثر شيوعًا في الفولكلور الاسكتلندي، ويُنسب اسمها إلى عدة أشكال مختلفة في الروايات المسجلة في جميع أنحاء البلاد. شهد أواخر القرن التاسع عشر بداية الاهتمام بنسخ الفولكلور، وكانت المسجلات غير متسقة في التهجئة والكلمات المنقحة بشكل متكرر، مما قد يؤدي إلى أسماء مختلفة لنفس الروح.</p></section>
+<section class="part"><p>اختلف المعلقون حول الموائل المائية لكيلبي. علماء الفولكلور الذين يعرّفون عشب البحر على أنه أرواح تعيش بجانب الأنهار، كما يتميز عن حصان الماء السلتي الذي يعيش على ضفاف البحيرة (كل uisge)، يشمل وزير تيري جون جريجورسون كامبل في القرن التاسع عشر وكتاب القرن العشرين لويس سبنس وكاثرين بريجز. ومع ذلك، لا يتم تطبيق هذا التمييز عالميًا؛ على سبيل المثال، يدعي السير والتر سكوت أن نطاق كيلبي قد يمتد إلى البحيرات. يوفق قاموس ماكيلوب بين هذا التناقض، مشيرًا إلى أن كيلبي "كان يُعتقد في البداية أنه يعيش في الجداول، وبعد ذلك في أي مسطح مائي." يجادل أحد المعلقين بأن التمييز يجب أن يظل قائمًا، مشيرًا إلى أن الناس يضللون عندما يُشار إلى كل وجه في "ممارسة شائعة للترجمة" باسم عشب البحر في الروايات الإنجليزية، وبالتالي ينسبون خطأً عادات سكن البحيرة إلى الأخيرة.</p></section>
+<section class="part"><p>ويربط آخرون مصطلح كيلبي بمجموعة واسعة من المخلوقات الأسطورية. تشمل نظيراتها في بعض مناطق اسكتلندا shoopiltee وnuggle of Shetland وtangie of Orkney؛ وفي أجزاء أخرى من الجزر البريطانية تشمل جزر سيفيل دور الويلزية وجزر مانكس كاببيل أوشتي. وقد لوحظت أوجه تشابه مع الرقبة الجرمانية العامة والرقبة الاسكندنافية. لاحظ نيك ميدلتون أن "Kelpie الفولكلور الاسكتلندي هو توازي مباشر لـ [كذا] bäckahästen [من الفولكلور الاسكندنافي]". بالإضافة إلى ذلك، يُنظر إلى ويهوين في أمريكا الوسطى وبونييب الأسترالية على أنهما مخلوقات مماثلة في أجزاء أخرى من العالم.</p></section>
+<section class="part"><p>يوصف كيلبي عادة بأنه حصان أسود قوي وجميل يسكن البرك العميقة للأنهار والجداول في اسكتلندا، ويفترس أي إنسان يصادفه. إحدى الخصائص المميزة الشائعة لعشب الماء هي أن حوافره معكوسة مقارنة بحوافر الحصان العادي، وهي سمة مشتركة أيضًا مع نيكور أيسلندا. يصور أحد أشكال أبردينشاير كيلبي كحصان له عرف من الثعابين، في حين أن روح الخيل المقيمة في نهر سباي كانت بيضاء ويمكن أن تغري الضحايا على ظهرها من خلال الغناء.</p></section>
+<section class="part"><p>تم وصف طبيعة المخلوق من قبل والتر جريجور، عالم الفولكلور وأحد الأعضاء الأوائل في جمعية الفولكلور، بأنها "مفيدة" أو "مؤذية" أو تسعى إلى "الرفقة الإنسانية". في بعض الحالات، يأخذ عشب البحر ضحاياه إلى الماء، ويلتهمهم، ويرمي الأحشاء إلى حافة الماء. في شكله الحصاني، يستطيع كيلبي تمديد طول ظهره لحمل العديد من الفرسان معًا إلى الأعماق؛ الموضوع الشائع في الحكايات هو قيام العديد من الأطفال بالتسلق على ظهر المخلوق بينما يبقى أحدهم على الشاطئ. وتشمل الروايات الأخرى صبيًا صغيرًا كان يداعب الحصان لكن يده ملتصقة برقبته. وفي بعض الروايات يقطع الصبي أصابعه أو يده ليحرر نفسه؛ لقد نجا ولكن تم نقل الأطفال الآخرين وغرقهم، ولم يتم العثور إلا على بعض أحشاءهم لاحقًا. مثل هذا المخلوق الذي يقال إنه يسكن جلين كيلتني في بيرثشاير يعتبر كيلبي من قبل عالمة الفولكلور في القرن العشرين كاثرين ماري بريجز، ولكن حكاية مماثلة تدور أحداثها أيضًا في بيرثشاير لها كل اسم باعتباره الجاني وتغفل زخرفة الصبي الصغير. قام الصبي بقطع إصبعه عندما وقع الحدث في ثورسو، حيث تم التعرف على عشب الماء باعتباره الجاني. نفس الحكاية التي تدور أحداثها في سونارت في المرتفعات تعطي رقمًا محددًا لتسعة أطفال فقدوا، وتم استرداد أحشاء واحد منهم فقط. يتم إنقاذ الصبي الناجي مرة أخرى بقطع إصبعه، وتعطى المعلومات الإضافية أنه كان لديه كتاب مقدس في جيبه. يعتبر جريجورسون كامبل أن المخلوق المسؤول كان حصانًا مائيًا وليس كيلبي، ومن الواضح أن الحكاية "خدعة تقية لمنع الأطفال من التجول في أيام الأحد".</p></section>
+<section class="part"><p>تصف أساطير كيلبي عادةً مخلوقًا منعزلًا، لكن القصة الخيالية التي سجلها جون إف كامبل في الحكايات الشعبية للمرتفعات الغربية (1860) لها منظور مختلف. بعنوان Of the Drocht na Vougha أو Fuoah، والذي يُعطى كترجمة لجسر الجنيات أو kelpies، ويضم مجموعة من voughas. شرعت الأرواح في بناء جسر فوق Dornoch Firth بعد أن سئمت من السفر عبر الماء بقذائف القواقع. لقد كان عملاً رائعًا متألقًا بأرصفة وأعمدة ذهبية، لكنه غرق في الماء ليصبح منطقة غادرة من الرمال المتحركة بعد أن حاول أحد المتفرجين أن يبارك أعشاب البحر على عملهم. تم تسجيل نفس القصة من قبل عضو جمعية الفولكلور وجامع الفولكلور شارلوت ديمبستر ببساطة باسم جسر كيلبي (1888) دون ذكر Voughas أو Fuoah. نقلاً عن نفس الرواية، تستخدم جينيفر ويستوود، المؤلفة والفولكلورية، واصف عشب البحر المائي، مضيفة أنه في رأيها "يتم استخدام Kelpies، هنا وفي حالات قليلة أخرى، بمعنى فضفاض ليعني شيئًا مثل" العفاريت "".</p></section>
+<section class="part"><p>كان من المستحيل إغراق النسل الناتج عن التزاوج بين كيلبي وحصان عادي، ويمكن التعرف عليه من خلال آذانه الأقصر من المعتاد، وهي سمة مشتركة بين ثور الماء الأسطوري أو tarbh uisge في الغيلية الاسكتلندية، على غرار مانكس تارو أوشتي.</p></section>
+<section class="part"><h2>تغيير الشكل</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Thekelpie_large.jpg/330px-Thekelpie_large.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Kelpie by Herbert James Draper, 1913 - Herbert James Draper, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Thekelpie_large.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/The_Kelpie_by_Thomas_Millie_Dow.jpg/250px-The_Kelpie_by_Thomas_Millie_Dow.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Kelpie by Thomas Millie Dow, 1895 - Thomas Millie Dow, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:The_Kelpie_by_Thomas_Millie_Dow.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تتمتع Kelpies بالقدرة على تحويل نفسها إلى أشكال غير خيولية، ويمكنها أن تتخذ المظهر الخارجي للأشكال البشرية، حيث قد يخونون أنفسهم من خلال وجود أعشاب مائية في شعرهم. وصف جريجور كيلبي وهو يتخذ شكل رجل عجوز ذهل يتمتم لنفسه باستمرار بينما كان جالسًا على الجسر وهو يخيط بنطالًا. معتقدًا أنه كيلبي، ضربه أحد السكان المحليين على رأسه، مما جعله يعود إلى شكله الحصاني ويهرول عائداً إلى مخبأه في بركة قريبة. تصف روايات أخرى عشب البحر عندما يظهر في شكل بشري على أنه "رجل خشن أشعث يقفز خلف راكب منفرد، ويمسك به ويسحقه"، أو أنه يمزق البشر ويلتهمهم.</p></section>
+<section class="part"><p>تحكي إحدى الحكايات الشعبية من بارا عن عشب البحر الوحيد الذي يحول نفسه إلى شاب وسيم لجذب فتاة صغيرة جميلة كان مصممًا على اتخاذها زوجة له. لكن الفتاة تتعرف على الشاب على أنه كيلبي وتزيل قلادته الفضية (لجامه) أثناء نومه. يعود عشب البحر على الفور إلى شكله الحصاني، وتأخذه الفتاة إلى منزلها في مزرعة والدها، حيث يتم تشغيله لمدة عام. في نهاية ذلك الوقت، تركب الفتاة كيلبي لاستشارة رجل حكيم، الذي يطلب منها إعادة القلادة الفضية. ثم يسأل الرجل الحكيم كيلبي، الذي تحول مرة أخرى إلى الشاب الوسيم الذي التقت به الفتاة لأول مرة، عما إذا كان إذا أُتيح له الاختيار، فسيختار أن يكون كيلبي أو بشرًا. ويسأل كيلبي بدوره الفتاة عما إذا كانت توافق على أن تكون زوجته لو كان رجلاً. تؤكد أنها ستفعل ذلك، وبعد ذلك اختار كيلبي أن يصبح رجلاً مميتًا، وتزوجا.</p></section>
+<section class="part"><p>تقليديا، عشب البحر في شكله البشري هم من الذكور. إحدى القصص القليلة التي تصف المخلوق في شكل أنثوي تدور أحداثها في Conon House في روس وكرومارتي. إنها تحكي عن "امرأة طويلة ترتدي ملابس خضراء" ذات "وجه ذابل هزيل ومشوه دائمًا بسبب عبوس خبيث" تغلبت على رجل وصبي وأغرقتهما بعد أن قفزت من النهر.</p></section>
+<section class="part"><p>أدى وصول المسيحية إلى اسكتلندا في القرن السادس إلى تسجيل بعض القصص والمعتقدات الشعبية من قبل الكتبة، وهم عادةً رهبان مسيحيون، بدلًا من تناقلها شفهيًا. تشير بعض الروايات إلى أن عشب البحر يحتفظ بحوافره حتى في الشكل البشري، مما يؤدي إلى ارتباطه بالمفهوم المسيحي للشيطان، تمامًا كما هو الحال مع الإله اليوناني بان. يشير روبرت بيرنز إلى مثل هذا الارتباط الشيطاني في كتابه "خطاب إلى الشيطان" (1786):</p></section>
+<section class="part"><p>عندما تذوب الثلوج الحشد الثلجي وتطفو على لوح جينجلين الجليدي، بعد ذلك، تطارد عشب البحر الغابة باتجاهك، ويتم إغراء المسافرين ليلاً بتدميرها.</p></section>
+<section class="part"><h2>القبض والقتل</h2></section>
+<section class="part"><p>عندما يظهر كيلبي في شخصية الحصان دون أي مسمار، يمكن التقاطه باستخدام رسن مختوم بعلامة الصليب، ويمكن بعد ذلك تسخير قوته في مهام مثل نقل أحجار الطاحونة الثقيلة. تصف إحدى الحكايات الشعبية كيف استولى Laird of Morphie على كيلبي واستخدمه لحمل الحجارة لبناء قلعته. وبمجرد الانتهاء من العمل، أطلق المخبأ سراح كيلبي، الذي كان من الواضح أنه غير راضٍ عن معاملته. اللعنة التي أصدرتها قبل المغادرة - "Sair back and sairbanes / قيادة أحجار Laird o' Morphie، / لن يزدهر Laird o' Morphie أبدًا / بما أن عشب البحر لانغ لا يزال على قيد الحياة" - (يعتقد شعبيًا أنها أدت إلى انقراض عظام مورفي) عائلة العرين. قيل أن بعض أسماك البحر كانت مجهزة بلجام وأحيانًا سرج، وبدت جاهزة للركوب بشكل جذاب، ولكن إذا تم تركيبها فإنها تهرب وتغرق راكبيها. إذا كان كيلبي يرتدي لجامًا بالفعل، فيمكن تحقيق طرد الأرواح الشريرة عن طريق إزالته. كان اللجام المأخوذ من كيلبي يتمتع بخصائص سحرية، وإذا تم التلويح به تجاه شخص ما، كان قادرًا على تحويل ذلك الشخص إلى حصان أو مهر.</p></section>
+<section class="part"><p>تمامًا كما هو الحال مع المستذئبين السينمائيين، يمكن قتل عشب البحر بإطلاق رصاصة فضية، وبعد ذلك يُنظر إليه على أنه لا يتكون أكثر من "عشب وكتلة ناعمة مثل قنديل البحر" وفقًا لحساب نشره سبنس. عندما شعرت عائلة أحد الحداد بالخوف من الظهور المتكرر لعشب الماء في كوخهم الصيفي، تمكن الحداد من تحويله إلى "كومة من النشا، أو شيء من هذا القبيل" عن طريق اختراق جوانب الروح برمحين حديديين حادين تم تسخينهما في النار.</p></section>
+<section class="part"><h2>بحيرة لوخ نيس</h2></section>
+<section class="part"><p>تقريبًا كل مسطح مائي كبير في اسكتلندا لديه قصة عشب البحر مرتبطة به، ولكن أكثرها انتشارًا هو عشب البحر في بحيرة لوخ نيس. ترتبط العديد من القصص عن الأرواح والوحوش الأسطورية بالمنطقة المجاورة للبحيرة، والتي يعود تاريخها إلى تقارير القرن السادس عن هزيمة القديس كولومبا لوحش على ضفاف نهر نيس. كان كيلبي الذي يعود تاريخه إلى أوائل القرن التاسع عشر والذي كان يطارد الغابات وشواطئ بحيرة لوخ نيس مزودًا بسرج ولجام خاصين به. هناك حكاية مرتبطة بالمخلوق السيئ السمعة حيث أخذه هايلاندر جيمس ماكجريجور على حين غرة وقطع لجامه، مصدر قوته وحياته، والذي بدونه سيموت في غضون أربع وعشرين ساعة. نظرًا لأن كيلبي كان يمتلك القدرة على الكلام، فقد حاول دون جدوى المساومة مع ماكجريجور لاستعادة لجامه. بعد اتباع ماكجريجور إلى منزله، أكد كيلبي أن ماكجريجور لن يتمكن من دخول منزله أثناء حيازته اللجام، بسبب وجود صليب فوق باب المدخل. لكن ماكجريجور تغلب على المخلوق برمي اللجام من خلال النافذة، فقبل كيلبي مصيره وغادر، وهو يشتم ويلعن. تستمر الأسطورة بحكايات أخرى عن اللجام حيث تنتقل عبر العائلة. يشار إليها باسم "Willox's Ball and Bridle"، ولديها قوى شفاء سحرية. تم عمل تعويذة بوضع الأشياء في الماء أثناء ترديد "باسم الآب والابن والروح القدس" ؛ ويمكن بعد ذلك استخدام الماء كعلاج.</p></section>
+<section class="part"><p>أحد التفسيرات الشائعة والأكثر حداثة لوحش بحيرة لوخ نيس بين المؤمنين هو أنه ينتمي إلى سلسلة من البليزوصورات التي بقيت على قيد الحياة لفترة طويلة، لكن أسطورة كيلبي لا تزال موجودة في كتب الأطفال مثل كتاب مولي هانتر The Kelpie's Pearls (1966) وكتاب ديك كينج سميث The Water Horse (1990).</p></section>
+<section class="part"><h2>أصول</h2></section>
+<section class="part"><p>وفقًا لديريك جاث وايتلي (1911)، قد يكون للارتباط بالخيول جذوره في تضحيات الخيول التي تم إجراؤها في الدول الاسكندنافية القديمة. خدمت قصص الأرواح المائية الحاقدة الغرض العملي المتمثل في إبعاد الأطفال عن مناطق المياه المحفوفة بالمخاطر، وتحذير المراهقات من الحذر من الغرباء الشباب الجذابين. تم استخدام القصص أيضًا لفرض المعايير الأخلاقية، لأنها تشير ضمنًا إلى أن المخلوقات تنتقم من السلوك السيئ الذي ارتكبته في أيام الأحد. ربما كان تدخل الشياطين والأرواح وسيلة لتبرير غرق الأطفال والبالغين الذين سقطوا عن طريق الخطأ في مياه عميقة أو سريعة التدفق أو مضطربة.</p></section>
+<section class="part"><p>افترض المؤرخ وعالم الرموز تشارلز ميلتون سميث أن أسطورة كيلبي قد تنشأ من أنابيب المياه التي يمكن أن تتشكل فوق سطح البحيرات الاسكتلندية، مما يعطي انطباعًا بوجود شكل حي أثناء تحركها عبر الماء. ويلمح السير والتر سكوت إلى تفسير مماثل في قصيدته الملحمية سيدة البحيرة (1810) التي تحتوي على السطور</p></section>
+<section class="part"><p>شاهد الدوامات وهي تغلي، حتى رأت عيناه المبهورتان من زبدها نهر شيطان النهر يتصاعد:</p></section>
+<section class="part"><p>حيث يستخدم سكوت "River Demon" للإشارة إلى "kelpy". ربما ألمح سكوت أيضًا إلى تفسير عقلاني بديل من خلال تسمية منطقة غادرة من الرمال المتحركة باسم "تدفق كيلبي" في روايته عروس لاميرمور (1818).</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Line_drawing_of_Maiden_Stone_east_side_%28cropped%29.jpg/250px-Line_drawing_of_Maiden_Stone_east_side_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Pictish beast featured in a line drawing of the Maiden Stone - Book entitled &quot;Bennachie&quot; by Alexander Inkson McConnochie published 18, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Line_drawing_of_Maiden_Stone_east_side_%28cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>تمثيلات فنية</h2></section>
+<section class="part"><p>قد تكون الحجارة المصورة التي يرجع تاريخها إلى القرن السادس إلى القرن التاسع الميلادي والتي يُطلق عليها اسم "الوحش المصور" هي أقدم تمثيلات لمخلوق كيلبي أو مخلوق يشبه كيلبي.</p></section>
+<section class="part"><p>قام الفنان الفيكتوري توماس ميلي داو برسم كيلبي في عام 1895 كعذراء حزينة ذات شعر داكن تتوازن على صخرة، وهو تصوير شائع للفنانين في تلك الفترة. تُظهر صور أخرى عشب البحر كعذارى بجانب حمام السباحة، كما هو الحال في لوحة دريبر الزيتية على القماش عام 1913. اقترح عالم الفولكلور نيكولا باون أن الرسامين مثل ميلي داو ودريبر تجاهلوا عمدا الروايات السابقة عن كيلبي وأعادوا اختراعه عن طريق تغيير جنسه وطبيعته.</p></section>
+<section class="part"><p>منحوتتان فولاذيتان بارتفاع 30 مترًا (100 قدم) في فالكيرك على قناة فورث وكلايد، تسمى The Kelpies، تستعير اسم المخلوق الأسطوري لربطه بقوة الحصان وقدرته على التحمل؛ صممها النحات آندي سكوت، وقد تم بناؤها كنصب تذكارية للتراث الصناعي الذي يعمل بالحصان في اسكتلندا. تم الانتهاء من البناء في أكتوبر 2013 وتم فتح المنحوتات أمام الجمهور اعتبارًا من أبريل 2014.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="selkie">Selkie</a></div></div></div>
+
+<div class="rate" data-k="kelpie" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Kelpie" target="_blank" rel="noopener">Wikipedia &mdash; Kelpie</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Thomas Nugent, CC BY-SA 2.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Kelpie" target="_blank" rel="noopener">ويكيبيديا &mdash; Kelpie</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Thomas Nugent, CC BY-SA 2.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

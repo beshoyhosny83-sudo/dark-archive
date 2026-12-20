@@ -1,0 +1,279 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="MetaZoo" data-title-ar="الدالةSESU"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MetaZoo &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/metazoo"><meta property="og:url" content="https://strange-history.pages.dev/metazoo"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="MetaZoo"><meta property="og:description" content="The game is based on cryptozoology, folklore, and the paranormal, centering around creatures known as &quot;Beasties&quot;, which are inspired by cryptids and other figures from mythology such as Bigfoot, Mothman, and other fearsome critters.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/5/5b/MetaZoo_Logo_2020-2023.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Cryptids" data-ar="الكائنات الغامضة">Cryptids</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/MetaZoo_Logo_2020-2023.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Cryptids" data-ar="الكائنات الغامضة">Cryptids</div><h1 data-en="MetaZoo" data-ar="الدالةSESU">MetaZoo</h1>
+<p class="hook" data-en="MetaZoo is a tabletop collectible card game currently owned by MetaTwo Enterprises and developed by GameQbator Labs, following the 2024 bankruptcy of its original publisher, MetaZoo Games LLC." data-ar="ميتازو (Metazo) هي لعبة بطاقات جمع للقائمة مملوكة حاليا لشركة ميتاوين، طورتها مختبرات GameQbator، بعد إفلاس عام 2024 للناشر الأصلي، Metazo games LLC.">MetaZoo is a tabletop collectible card game currently owned by MetaTwo Enterprises and developed by GameQbator Labs, following the 2024 bankruptcy of its original publisher, MetaZoo Games LLC.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>4 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>968 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>MetaZoo is a tabletop collectible card game currently owned by MetaTwo Enterprises and developed by GameQbator Labs, following the 2024 bankruptcy of its original publisher, MetaZoo Games LLC. The game is based on cryptozoology, folklore, and the paranormal, centering around creatures known as &quot;Beasties&quot;, which are inspired by cryptids and other figures from mythology such as Bigfoot, Mothman, and other fearsome critters. Following its $2 million acquisition, MetaZoo was successfully relaunched in 2025 by a veteran development team featuring Magic: The Gathering creator Richard Garfield and former Pokémon executives. The card game also previously featured a Hello Kitty-themed crossover with Sanrio.</p></section>
+<section class="part"><h2>Kickstarter and Original Run (2020–2024)</h2></section>
+<section class="part"><p>After a successful crowdfunding campaign during the COVID-19 pandemic that raised $18,249 through Kickstarter, MetaZoo was first officially launched with the release of MetaZoo: Cryptid Nation, the first full set of the game.</p></section>
+<section class="part"><p>In 2021, DJ and music producer Steve Aoki became a full equity partner and a designated cofounder, while Game Kastle and Hobby Games Distribution, Inc. founder Shaw Mead was named COO of the company. Highly sought-after cards and items that skyrocketed in the secondary market helped MetaZoo grow quickly during 2021, and, by the end of the year, many of its cards were among the top 10 most submitted items to the Collectors Universe card grader Professional Sports Authenticator (PSA) within a two-month period.</p></section>
+<section class="part"><p>On January 29, 2024, MetaZoo Games founder Michael Waddell wrote on the company&#x27;s official Discord server that it was shutting down production effective immediately. Shortly afterward, the company wiped its social media and shut down the Discord server.</p></section>
+<section class="part"><h2>GameQbator Labs &amp; MetaTwo Relaunch (2025–Present)</h2></section>
+<section class="part"><p>Following the bankruptcy, the MetaZoo intellectual property was sold in bankruptcy court for $2 million to MetaTwo Enterprises LLC, with the game&#x27;s direction taken over by GameQbator Labs. GameQbator Labs officially announced the game&#x27;s return in late 2024, assembling a development team composed of major tabletop industry veterans. The new leadership and design team includes:</p></section>
+<section class="part"><p>The revamped game officially relaunched its first new base set in Q1 2025, introducing redesigned mechanics while maintaining the original theme of cryptids and folklore. As part of the relaunch, GameQbator Labs partnered with Collect-A-Con for organized play and expanded international distribution in an effort to revitalize the game&#x27;s community.</p></section>
+<section class="part"><h2>Original rules (2020–2024)</h2></section>
+<section class="part"><p>In its original iteration, MetaZoo was often compared to the Pokémon Trading Card Game due to its cartoon-like artwork, the gameplay resembles more that of games such as Magic: The Gathering. Like many trading card games, the goal of this iteration of MetaZoo was to reduce the Life Points of all opponents from 1000 to 0. The game featured &quot;fourth-wall effects&quot;, which incorporate the real environment of players into gameplay. Examples include avoiding damage by drinking when playing the Cactus Cat card, taking damage if near a radio while using the Metal Man of Alabama card, and reducing damage by screaming while playing the Jersey Devil card.</p></section>
+<section class="part"><p>When the original publisher was still active, experienced players could become &quot;MetaZoologists&quot;, or volunteer tournament judges, by taking official tests to prove their knowledge of the game&#x27;s rules.</p></section>
+<section class="part"><h2>2025 Relaunch rules (2025–Present)</h2></section>
+<section class="part"><p>Following the 2025 relaunch by GameQbator Labs, Lead Designer Richard Garfield completely overhauled the game&#x27;s mechanics, shifting away from the original life-point system and fourth-wall gimmicks. The revamped game transitioned into a &quot;lane-battler&quot; format focused on accumulating victory points. Players now pilot their deck using a central &quot;Caster&quot; leader card located in a dedicated Caster Zone. Instead of attacking opponents directly, players strategically deploy creature cards and &quot;Aura&quot; resources across four distinct lanes to build influence and control the board. Winning lane battles or securing uncontested lanes scores points toward a predetermined victory threshold. This updated gameplay style has drawn comparisons to more modern strategic card games like Disney Lorcana.</p></section>
+<section class="part"><h2>Original Style (2020–2024)</h2></section>
+<section class="part"><p>The original artwork of MetaZoo was heavily inspired by the style of late 1990s card games, particularly the Pokémon Trading Card Game and the artwork of Ken Sugimori.</p></section>
+<section class="part"><p>The Artists in particular played a significant role in the game&#x27;s early popularity. frequently attending tournaments and conventions to meet fans, sign cards, and engage with the community. Prominent artists from the game&#x27;s original run included Poncho, Sebastian Botello, Kelsey Jachino, JoJo Seams, Pepper Deluca, Michael Peckham, Kris Kampmann, Isaac Lee, Jett Yates, and Lillie McKay.</p></section>
+<section class="part"><h2>2025 Relaunch (2025–Present)</h2></section>
+<section class="part"><p>With the 2025 relaunch under GameQbator Labs, MetaZoo maintained its thematic focus on cryptids and folklore but introduced a completely redesigned card layout to accommodate the new lane-battler mechanics. The updated card templates were restructured to improve readability and clearly display new gameplay elements, such as specific Aura costs and lane positioning. Additionally, the relaunch introduced modernized rarity icons, improved print quality, and featured contributions from over 70 artists to expand the game&#x27;s visual storytelling.</p></section>
+<section class="part"><h2>Original Run (2020–2024)</h2></section>
+<section class="part"><p>In addition to the main set releases, MetaZoo released special sets in collaboration with other intellectual properties and external companies. The trading card company Topps also released a special set of collector cards inspired by and depicting art from MetaZoo: Cryptid Nation in October 2021.</p></section>
+<section class="part"><p>Announced during the 2023 San Diego Comic-Con, MetaZoo released their promotional crossover with Sanrio titled Kuromi&#x27;s Cryptid Carnival on November 17, 2023. It features Hello Kitty and other related characters.</p></section>
+<section class="part"><p>Hiroquest: Genesis (stylized as HiROQUEST: Genesis) is a promotional crossover set released together with the concept album of the same name by Steve Aoki on September 16, 2022. Although the set takes place in the same MetaZoo universe, the story features different characters, such as Hiro, the protagonist of the story, who is on a journey to find the magical rings mentioned in the Black Pullet, an 18th-century French grimoire. The cards of this set feature Hiro and other characters belonging to five factions called Melodias, which correspond to the five musical interludes into which the album is divided.</p></section>
+<section class="part"><h2>2025 Relaunch (2025–Present)</h2></section>
+<section class="part"><p>Under the direction of GameQbator Labs, MetaZoo transitioned into a structured release schedule featuring full expansion sets, pre-constructed &quot;Flex Decks&quot; for beginners, and randomized &quot;Dynamic Decks&quot; for limited-format play.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>ميتازو (Metazo) هي لعبة بطاقات جمع للقائمة مملوكة حاليا لشركة ميتاوين، طورتها مختبرات GameQbator، بعد إفلاس عام 2024 للناشر الأصلي، Metazo games LLC. تستند اللعبة على علم دراجات الحيوانات، والفولكلور، والخوارق، التي تتمركز حول مخلوقات تعرف باسم &quot;بريشيس&quot;، والتي تستلهم من الترميزات وشخصيات أخرى من الأساطير مثل بيجفوت، موتمان، وغيرها من المخلوقات المخيفة. وبعد شراءها بمبلغ مليوني دولار، أُعيد إطلاق شركة ميتازو بنجاح في عام 2025 من قبل فريق تطوير المحاربين القدماء الذي كان يُعنى بالسحر: المبدع المجتمع ريتشارد غارفيلد والمديرون التنفيذيون السابقون لشركة بوكيمون. وكان لعب الورق سابقاً أيضاً عرض مع سانريو مع &quot;ملصقة على &quot;الهاوية</p></section>
+<section class="part"><h2>Kickstarer و الأصلي Ran (2020-2024)</h2></section>
+<section class="part"><p>بعد حملة ناجحة لتمويل الجماهير خلال وباء COVID-19 الذي جمع 18,249 دولار من خلال كيكستارتر، أطلق ميتازو رسميا لأول مرة مع إطلاق ميتازو: أمة كريبتيد، المجموعة الأولى الكاملة من اللعبة.</p></section>
+<section class="part"><p>في عام 2021، أصبح الـ دي جي ومنتج الموسيقى ستيف أوكي شريكاً في الأسهم بالكامل ومؤسساً معيناً، بينما توزيع جام كاسل وHobby Bamins, Inc. وكان اسم المؤسسة شو ميد هو رئيس الشركة. وساعدت البطاقات والمواد التي كانت مطلوبة كثيرا والتي ارتفعت سرعتها في السوق الثانوية ميتازو على النمو السريع خلال عام 2021، وبحلول نهاية العام، كان العديد من بطاقاتها من بين أكثر 10 بنود مقدمة إلى الصنف الأول من بين الأصناف العشرة الأكثر تقدما إلى الصنف الفني المصنف في بطاقة الجمع الكوني للرياضة المهنية في غضون شهرين.</p></section>
+<section class="part"><p>في 29 يناير 2024، من طراز Metaso الألعاب، المُؤسس مايكل وادديل كتب على خادم الشركة الرسمي Discord أنها كانت توقف الإنتاج على الفور. بعد ذلك بفترة قصيرة، مسحت الشركة وسائل التواصل الاجتماعي و أغلقت خادم &quot;ديسكورد&quot;.</p></section>
+<section class="part"><h2>لعبةQbatabs &amp; تنفيذ تنفيذ إطلاق (25 - Ppressent)</h2></section>
+<section class="part"><p>وبعد الإفلاس، بيعت الملكية الفكرية لميتازو في محكمة الإفلاس بمبلغ مليوني دولار لشركة MetaTOEN Enterprises LLC، مع توجيه اللعبة التي تولتها مختبرات جامQbator. مدونة (جيم كيوبتور) للمختبرات أعلنت رسمياً عودة اللعبة في أواخر عام 2024، تجمع فريق تطوير مكون من كبار قدامى الصناعات. ويشمل فريق القيادة والتصميم الجديد ما يلي:</p></section>
+<section class="part"><p>وقد أعادت اللعبة المجددة رسميا إطلاق أول قاعدة جديدة لها في كيو 1 2025، حيث أدخلت ميكانيكا مع إعادة تصميمها مع الحفاظ على الموضوع الأصلي للتفريفات والفولكلور. وكجزء من عملية إعادة إطلاق اللعبة، شاركت مختبرات GameQbator مع Collection-A-Con لتنظيم اللعب وتوسيع التوزيع الدولي في محاولة لتنشيط مجتمع اللعبة.</p></section>
+<section class="part"><h2>القواعد الأصلية في القواعد (2020-20-2024)</h2></section>
+<section class="part"><p>في كتابها الأصلي، كانت ميتازو في كثير من الأحيان مقارنة مع لعبة بطاقة بوكيمون التجارية بسبب عملها الفني الكارتوني، واللعبة تشبه أكثر من ذلك ألعاب مثل السحر: التجمع. مثل العديد من ألعاب البطاقات التجارية، الهدف من هذا تكرار ميتازو كان تقليل نقاط الحياة لجميع المعارضين من 1000 إلى 0. اللعبة تضمنت &quot;آثار الجدار الرابع&quot; التي تدمج البيئة الحقيقية لللاعبين في اللعب. ومن الأمثلة على ذلك تجنب الضرر بالشرب عند لعب بطاقة كات الكاكتوس، والضرر إذا قرب من جهاز لاسلكي أثناء استخدام بطاقة الرجل المعدني في ألاباما، والحد من الضرر بالصراخ أثناء لعب بطاقة جيرسي ديفل.</p></section>
+<section class="part"><p>عندما كان الناشر الأصلي لا يزال نشطاً، يمكن أن يصبح اللاعبين ذوي الخبرة &quot;ميتازوائيولوجيو&quot; أو قضاة البطولة المتطوعين، من خلال إجراء اختبارات رسمية لإثبات معرفتهم بقواعد اللعبة.</p></section>
+<section class="part"><h2>قواعد إعادة إطلاق DDO DOD Relare relare Relach (2025-Present)</h2></section>
+<section class="part"><p>بعد إعادة إطلاق عام 2025 من قبل GameQbator مختبرات، مصمم الرصاص ريتشارد غارفيلد إصلاح تماما ميكانيكا اللعبة، التحول بعيدا عن نظام نقطة الحياة الأصلية و تحولت اللعبة بعد التجديد إلى شكل &quot;Lane-Pattler&quot; يركز على نقاط النصر المتراكمة. اللاعبون الآن يقودون سطح السفينة باستخدام بطاقة قائد &quot;أحمر&quot; مركزية تقع في منطقة منتصبة مخصصة. بدلاً من مهاجمة المعارضين مباشرةً، يقوم اللاعبين بشكل إستراتيجي بنشر بطاقات مخلوق وموارد &quot;أورا&quot; عبر أربعة ممرات مميزة لبناء النفوذ والسيطرة على المجلس. الفوز بالمنازه أو تأمين ممرات غير متنازع عليها يُحرز نقاطاً نحو عتبة نصر مُسبقة هذا الأسلوب المستكمل لألعاب اللعب قد رسم مقارنات لألعاب الورق الاستراتيجية الأكثر حداثة مثل ديز لورانا.</p></section>
+<section class="part"><h2>(الأصل: واسط ( 2020-2020</h2></section>
+<section class="part"><p>وقد استلهمت الأعمال الفنية الأصلية لميتسو بشكل كبير من أسلوب ألعاب بطاقات أواخر التسعينات، وخاصة لعبة بطاقات بوكيمون التجارية والأعمال الفنية لكين سوجيموري.</p></section>
+<section class="part"><p>الفنانون بشكل خاص لعبوا دوراً مهماً في شعبية اللعبة المبكرة ويحضرون في كثير من الأحيان بطولات واتفاقيات للقاء المعجبين، والتوقيع على البطاقات، والمشاركة مع المجتمع. ومن بين الفنانين البارزين من اللعبة الأصلية بونشو، وسيباستيان بوتيلو، وكيلسي جاشينو، وجوجو سيمز، وبيبر ديلوكا، ومايكل بيكهام، وكريس كامبمان، وإسحاق لي، وجيت ياتس، وليلى ماي.</p></section>
+<section class="part"><h2>إعادة إطلاق 2025 (25-20</h2></section>
+<section class="part"><p>مع إعادة إطلاق عام 2025 في إطار مختبرات لعبةQbator، حافظت ميتازو على تركيزها المواضيعي على المظلات والفولكلور، ولكن أدخلت تصميم بطاقة إعادة تصميم تماما لاستيعاب ميكانيكيي المسار الجديد. وأعيدت هيكلة نماذج بطاقات الهوية المحدثة لتحسين إمكانية القراءة وعرض عناصر جديدة للألعاب بوضوح، مثل تكاليف أورا المحددة وتحديد موقع الممر. إضافة إلى ذلك، أدخلت إعادة إطلاق أيقونات حديثة نادرة، وتحسين جودة الطباعة، وساهمت من أكثر من 70 فنانا لتوسيع قصة اللعبة البصرية.</p></section>
+<section class="part"><h2>(أ) أُعيد تنظيمه (2020-2020-2024)</h2></section>
+<section class="part"><p>وبالإضافة إلى الإصدارات الرئيسية، أطلقت ميتازو مجموعات خاصة بالتعاون مع غيرها من الممتلكات الفكرية والشركات الخارجية. كما أصدرت شركة البطاقة التجارية توبس مجموعة خاصة من بطاقات الجمع التي استلهمت من ميتازو: أمة الكريبتيد في أكتوبر 2021، وصورت فنها.</p></section>
+<section class="part"><p>أعلن خلال 2023 سان دييغو كوميك كون، أطلق ميتازو عبور الترويج مع سانريو ويرنج كرنفال الكربستيد الكرتوني في 17 نوفمبر 2023. ويتميز هذا البرنامج بـ &quot; هيلو كيتي &quot; وشخصيات أخرى ذات صلة.</p></section>
+<section class="part"><p>هو بمثابة متقاطع ترويجي تم إصداره مع الألبوم المفاهيمي لنفس الاسم الذي وضعه ستيف أوكي في 16 سبتمبر 2022. على الرغم من أن المجموعة تقع في نفس الكون ميتازو، القصة تظهر شخصيات مختلفة، مثل هيرو، بطل القصة، الذي هو في رحلة للعثور على الحلقات السحرية المذكورة في البولليت الأسود، وبطاقات هذه المجموعة هيرو وشخصيات أخرى تنتمي لخمس فصائل تسمى ملودياس، والتي تقابل خمسة مداخل موسيقية التي ينقسم إليها الألبوم.</p></section>
+<section class="part"><h2>إعادة إطلاق 2025 (25-20</h2></section>
+<section class="part"><p>تحت توجيه من لعبةQbator مختبرات، تحول ميتازوو إلى جدول إطلاق منظم يحتوي على مجموعات توسع كاملة، و &quot;Flex dex&quot; مع بناء مسبقا للمبتدئين، و عشوائياً &quot;Denamic decs&quot; للعبة محدود الشكل.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="alyoshenka">Alyoshenka</a></div></div></div>
+
+<div class="rate" data-k="metazoo" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/MetaZoo" target="_blank" rel="noopener">Wikipedia &mdash; MetaZoo</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: MetaZoo Games, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/MetaZoo" target="_blank" rel="noopener">ويكيبيديا &mdash; MetaZoo</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: MetaZoo Games, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

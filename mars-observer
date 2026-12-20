@@ -1,0 +1,297 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Mars Observer" data-title-ar="مراقب"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mars Observer &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/mars-observer"><meta property="og:url" content="https://strange-history.pages.dev/mars-observer"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Mars Observer"><meta property="og:description" content="It is unknown whether the spacecraft was able to follow its automatic programming and go into Mars orbit or if it flew by Mars and is now in a heliocentric orbit.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Space disasters" data-ar="كوارث الفضاء">Space disasters</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Space disasters" data-ar="كوارث الفضاء">Space disasters</div><h1 data-en="Mars Observer" data-ar="مراقب">Mars Observer</h1>
+<p class="hook" data-en="Mars Observer was an American robotic space probe launched by NASA on September 25, 1992, to study the surface, atmosphere, climate and magnetic field of Mars." data-ar="كان المريخ هو مسبار فضائي آلي أمريكي أطلقته ناسا في 25 سبتمبر 1992 لدراسة سطح المريخ والغلاف الجوي والمناخ والمجال المغناطيسي للمريخ.">Mars Observer was an American robotic space probe launched by NASA on September 25, 1992, to study the surface, atmosphere, climate and magnetic field of Mars.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>8 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,799 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Mars Observer was an American robotic space probe launched by NASA on September 25, 1992, to study the surface, atmosphere, climate and magnetic field of Mars. The spacecraft was developed and managed by the Jet Propulsion Laboratory.</p></section>
+<section class="part"><p>The project originated with a 1984 proposal for a new Mars mission, originally titled the Mars Geoscience Climatology Orbiter. As the first and ultimately only mission in the Planetary Observer program, its design was based on earlier Earth-orbiting satellites, including the TIROS and DMSP series. Seven scientific instruments were included.</p></section>
+<section class="part"><p>On August 21, 1993, during the interplanetary cruise phase, communication with Mars Observer was lost, three days prior to its scheduled orbital insertion around Mars. Attempts to re-establish communications with the spacecraft were unsuccessful. Investigators concluded that the likely cause of the failure was a rupture of the fuel pressurization tank in the spacecraft&#x27;s propulsion system. Several instruments designed for Mars Observer, including the Mars Orbiter Camera, were successfully flown on subsequent missions, beginning with Mars Global Surveyor in 1996.</p></section>
+<section class="part"><h2>History</h2></section>
+<section class="part"><p>In October 1984, NASA approved a new mission to Mars, considered high priority by the Solar System Exploration Committee. The original name of the mission was the Mars Geoscience Climatology Orbiter, emphasizing the scientific goals of geology, geophysics and climatology. The Martian orbiter was planned to expand on the information already gathered by the Viking program. Preliminary mission goals expected the probe to provide planetary magnetic field data, detection of certain spectral line signatures of minerals on the surface, images of the surface at 1 meter/pixel and global elevation data. The Jet Propulsion Laboratory managed the project for NASA, and was responsible for mission design, acquisition of science instruments, and direction of flight operations.</p></section>
+<section class="part"><p>Mars Observer was originally planned to be launched in 1990 by a Space Shuttle orbiter. The possibility for an expendable rocket to be used was also suggested, if the spacecraft was designed to meet certain constraints. On March 12, 1987, the mission was rescheduled for launch in 1992, with NASA citing budget concerns over the cost of the launch vehicle. Other missions that had been backlogged after the Space Shuttle Challenger disaster, including Galileo, Magellan, and Ulysses, were given priority. Along with a launch delay, budget overruns necessitated the elimination of two instruments to meet the 1992 planned launch: a mapping spectrometer was removed for programmatic reasons, and a laser altimeter was substituted for the original, more complex radar altimeter.body:not(.skin-timeless):not(.skin-minerva).id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) As the development matured, the primary science objectives were finalized as:</p></section>
+<section class="part"><h2>Spacecraft design</h2></section>
+<section class="part"><p>The Mars Observer spacecraft had a mass of 1,018 kilograms (2,244 lb). Its bus measured 1.1 meters tall, 2.2 meters wide, and 1.6 meters deep. The spacecraft was based on previous satellite designs that were originally intended and developed to orbit Earth. The RCA AS-4000 Ku-band satellite design was used extensively for the spacecraft bus, propulsion, thermal protection, and solar array. RCA TIROS and DMSP Block 50-2 satellite designs were also utilized in implementing the Attitude and Articulation Control System (AACS), command and data handling subsystem, and power subsystem, into Mars Observer. Other elements such as the bipropellant components and high-gain antenna were designed specifically for the mission.</p></section>
+<section class="part"><p>Consists of narrow-angle and wide-angle telescopic cameras to study the meteorology/climatology and geoscience of Mars.</p></section>
+<section class="part"><p>Uses three sensors (Michelson interferometer, solar reflectance sensor, broadband radiance sensor) to measure thermal infrared emissions to map the mineral content of surface rocks, frosts and the composition of clouds.</p></section>
+<section class="part"><p>Uses narrow-band radiometric channels and two pressure modulation cells to measure atmospheric and surface emissions in the thermal infrared and a visible channel to measure dust particles and condensates in the atmosphere and on the surface at varying longitudes and seasons.</p></section>
+<section class="part"><p>Records the spectrum of gamma rays and neutrons emitted by the radioactive decay of elements contained in the Martian surface.</p></section>
+<section class="part"><p>Uses the components of the on-board telecommunications system and the stations of the Deep Space Network to collect data on the nature of the magnetic field and interactions the field may have with solar wind.</p></section>
+<section class="part"><p>Collects data on the gravity field and the Martian atmospheric structure with a special emphasis on temporal changes near the polar regions.</p></section>
+<section class="part"><p>Planned as augmentation to return data from the penetrators and surface stations of the Russian Mars &#x27;94 mission and from penetrators, surface stations, a rover, and a balloon from the Mars &#x27;96 mission.</p></section>
+<section class="part"><p>@media all and (max-width:720px){}@media screen{html.skin-theme-clientpref-night.mod-gallery.bordered-images.thumb img[alt*=&quot;\200b \200b \200b &quot;],html.skin-theme-clientpref-night html.skin-theme-clientpref-night html.skin-theme-clientpref-night html.skin-theme-clientpref-night }@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os.mod-gallery.bordered-images.thumb img[alt*=&quot;\200b \200b \200b &quot;],html.skin-theme-clientpref-os html.skin-theme-clientpref-os html.skin-theme-clientpref-os html.skin-theme-clientpref-os }</p></section>
+<section class="part"><h2>Preparations for launch</h2></section>
+<section class="part"><p>On August 25, 1992, particulate contamination was found within the spacecraft. After a full inspection, a cleaning was determined necessary and was performed on August 29. The suspected cause of the contamination were measures taken to protect the spacecraft prior to the landfall of Hurricane Andrew which struck the coast of Florida on August 24.</p></section>
+<section class="part"><h2>Launch and trajectory</h2></section>
+<section class="part"><p>Mars Observer was launched on September 25, 1992, at 17:05:01 UTC by the National Aeronautics and Space Administration from Space Launch Complex 40 at the Cape Canaveral Air Force Station in Florida, aboard a Commercial Titan III CT-4 launch vehicle. The complete burn sequence lasted for 34 minutes after a solid propellant Transfer Orbit Stage placed the spacecraft into an 11-month, Mars transfer trajectory, at a final speed of 5.28 km/s with respect to Mars.</p></section>
+<section class="part"><h2>Encounter with Mars</h2></section>
+<section class="part"><p>Mars Observer was scheduled to perform an orbital insertion maneuver on August 24, 1993, but contact with the spacecraft was lost on August 21, 1993. The likely reason for the spacecraft failure was the leakage of fuel and oxidizer vapors through the improperly designed PTFE check valve to the common pressurization system. During interplanetary cruise, the vapor mix had accumulated in feed lines and pressurant lines, resulting in explosion and their rupture after the engine was restarted for routine course correction. Although none of the primary objectives were achieved, the mission provided interplanetary cruise phase data, collected up to the date of last contact. This data would be useful for subsequent missions to Mars. Science instruments originally developed for Mars Observer were placed on four subsequent spacecraft to complete the mission objectives: Mars Global Surveyor launched in 1996, Mars Climate Orbiter launched in 1998, 2001 Mars Odyssey launched in 2001, and Mars Reconnaissance Orbiter launched in 2005.</p></section>
+<section class="part"><p>On August 24, 1993, Mars Observer would turn 180 degrees and ignite the bipropellant thrusters to slow the spacecraft, entering into a highly elliptical orbit. Over the next three months, subsequent &quot;transfer to lower orbit&quot; (TLO) maneuvers would be performed as the spacecraft reached periapsis, eventually resulting in an approximately circular, 118-minute orbit around Mars.</p></section>
+<section class="part"><p>The primary mission was to begin on November 23, 1993, collecting data during one Martian year (approximately 687 Earth days). The first global map was expected to be completed on December 16, followed by solar conjunction beginning on December 20, and lasting for nineteen days, ending on January 3, 1994; during this time, mission operations would be suspended as radio contact would not be possible.</p></section>
+<section class="part"><p>Orbiting Mars at an approximate speed of 3.4 km/s, the spacecraft would travel around Mars in a north-to-south polar orbit. As the spacecraft circled the planet, horizon sensors would indicate the orientation of the spacecraft while the reaction wheels would maintain the orientation of the instruments towards Mars. The chosen orbit was also Sun-synchronous, allowing the daylit side of Mars to always be captured during the mid-afternoon of each Martian sol. While some instruments could provide a real-time data link when Earth was in view of the spacecraft, data would also be recorded to the digital tape recorders and played back to Earth each day. Over 75 gigabytes of scientific data was expected to be yielded during the primary mission, much more than any previous mission to Mars. The end of the operable life for the spacecraft was expected to be limited by the supply of propellant and the condition of the batteries.</p></section>
+<section class="part"><h2>Communications loss</h2></section>
+<section class="part"><p>On August 21, 1993, at 01:00 UTC, three days prior to the scheduled Mars orbital insertion, there was an &quot;inexplicable&quot; loss of contact with Mars Observer. New commands were sent every 20 minutes in the hopes that the spacecraft had drifted off course and could regain contact. However, the attempt was unsuccessful. It is unknown whether the spacecraft was able to follow its automatic programming and go into Mars orbit or if it flew by Mars and is now in a heliocentric orbit.</p></section>
+<section class="part"><p>On January 4, 1994, an independent investigation board from the Naval Research Laboratory announced their findings: the most probable cause in the loss of communication was a rupture of the fuel pressurization tank in the spacecraft&#x27;s propulsion system. It is believed that hypergolic fuel may have leaked past valves in the system during the cruise to Mars, allowing the fuel and oxidizer to combine prematurely before reaching the combustion chamber. The leaking fuel and gas probably resulted in a high spin rate, causing the spacecraft to enter into &quot;contingency mode&quot;; this interrupted the stored command sequence and did not turn the transmitter on. A NASA investigation board further suggested that too much reliance may have been placed on spacecraft hardware that had been designed for fundamentally different operations than required of the Mars Observer mission.</p></section>
+<section class="part"><p>However, after conducting extensive analyses, the board reported that the most probable cause of the loss of communications with the spacecraft on August 21, 1993, was a rupture of the fuel (monomethyl hydrazine (MMH)) pressurization side of the spacecraft&#x27;s propulsion system, resulting in a pressurized leak of both helium gas and liquid MMH under the spacecraft&#x27;s thermal blanket. The gas and liquid would most likely have leaked out from under the blanket in an unsymmetrical manner, resulting in a net spin rate. This high spin rate would cause the spacecraft to enter into the &quot;contingency mode,&quot; which interrupted the stored command sequence and thus, did not turn the transmitter on.</p></section>
+<section class="part"><p>Additionally, this high spin rate precluded proper orientation of the solar arrays, resulting in discharge of the batteries. However, the spin effect may be academic, because the released MMH would have likely damaged critical electrical circuits within the spacecraft.</p></section>
+<section class="part"><p>The board&#x27;s study concluded that the propulsion system failure most probably was caused by the inadvertent mixing and the reaction of nitrogen tetroxide (NTO) and MMH within titanium pressurization tubing, during the helium pressurization of the propellant tanks. This reaction caused the tubing to rupture, resulting in helium and MMH being released from the tubing, thus forcing the spacecraft into a catastrophic spin and also damaging critical electrical circuits.</p></section>
+<section class="part"><h2>Aftermath</h2></section>
+<section class="part"><p>Following the failure of Mars Observer, NASA undertook several organizational reforms, implementing new policies to avoid over-reliance on heritage spacecraft systems and revising project management protocol. Furthermore, the Mars Exploration Program was established in 1993 to provide a long-term, comprehensive program for the exploration of Mars, with goals focused on identifying the location of water, and preparing for crewed missions to Mars.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>كان المريخ هو مسبار فضائي آلي أمريكي أطلقته ناسا في 25 سبتمبر 1992 لدراسة سطح المريخ والغلاف الجوي والمناخ والمجال المغناطيسي للمريخ. وقد طور المركبة الفضائية ودارها مختبر الدفع النفثي.</p></section>
+<section class="part"><p>وقد نشأ المشروع باقتراح مقدم في عام 1984 بشأن بعثة جديدة للمريخ، كانت تسمى أصلاً &quot;مدير علم المناخ في مجال علوم المناخ في المريخ&quot;. وكان تصميمه، باعتباره أول بعثة في برنامج المراقبة الكوكبية، وفي نهاية المطاف البعثة الوحيدة في برنامج المراقبة الكوكبية، يستند إلى سواتل سابقة مدارة على الأرض، بما في ذلك سلسلة &quot; تيروس &quot; و &quot; دي مار &quot;. وقد أدرجت سبعة صكوك علمية.</p></section>
+<section class="part"><p>وفي ٢١ آب/أغسطس ١٩٩٣، خلال مرحلة الرحلة البحرية بين الكواكب، فُقد الاتصال مع مرصد المريخ، قبل ثلاثة أيام من تاريخ وضعه في مداره المقرر حول المريخ. ولم تكلل بالنجاح محاولات إعادة إقامة اتصالات مع المركبة الفضائية. وخلص المحقّقون إلى أن السبب المحتمل للفشل هو تمزق خزان ضغط الوقود في نظام الدفع الخاص بالمركبة الفضائية. وقد نجحت عدة أجهزة مصممة لمراقبة المريخ، بما في ذلك كاميرا المريخ المدارية، في الطيران في بعثات لاحقة، بدءا بمساح المريخ العالمي في عام 1996.</p></section>
+<section class="part"><h2>تاريخ التاريخ</h2></section>
+<section class="part"><p>وفي تشرين الأول/أكتوبر 1984، وافقت ناسا على بعثة جديدة إلى المريخ، اعتبرتها لجنة استكشاف المنظومة الشمسية ذات أولوية عالية. وكان الاسم الأصلي للبعثة هو عالم المناخ الأرضي للمريخ، الذي يؤكد الأهداف العلمية للجيولوجيا والجيوفيزياء وعلم المناخ. وكان من المخطط ان يتوسع مدار المريخ في المعلومات التي جمعها برنامج الفايكنغ. وتتوقع أهداف البعثة الأولية أن يوفر المسبار بيانات ميدانية مغنطيسية عن كوكب الأرض، وكشف بعض علامات خط الطيف على المعادن على السطح، وصورا للسطح عند 1 متر/بيكسل وبيانات عن الارتفاعات العالمية. ودار مختبر الدفع النفثي المشروع الخاص بناسا، وكان مسؤولا عن تصميم البعثات، واقتناء الأدوات العلمية، وتوجيه عمليات الطيران.</p></section>
+<section class="part"><p>وكان من المقرر أصلا أن يطلق مدارس مكوك فضائي في عام ٠٩٩١ رصد المريخ. كما اقتُرحت إمكانية استخدام صاروخ مستهلك إذا كانت المركبة الفضائية مصممة لمواجهة قيود معينة. وفي 12 آذار/مارس 1987، أعيد جدولة البعثة لإطلاقها في عام 1992، مع إشارة ناسا إلى شواغل الميزانية بشأن تكلفة مركبة الإطلاق. وأُعطيت الأولوية للبعثات الأخرى التي كانت قد تراكمت بعد كارثة مكوك الفضاء Challer، بما في ذلك غاليليو وماغيان وأوليسيس. وبالإضافة إلى تأخير الإطلاق، استلزمت تجاوزات الميزانية إلغاء أداتين لمواجهة عملية الإطلاق المقررة لعام 1992: أزيل مطياف رسم خرائط لأسباب برنامجية، وحل مقياس ارتفاع ليزر محل مقياس الارتفاع الأصلي الأكثر تعقيداً الذي كان قائماً على الرادار.</p></section>
+<section class="part"><h2>تصميم تصميم تصميمي لـ تصميم</h2></section>
+<section class="part"><p>وكان حجم المركبة الفضائية المراقبة للمريخ 018 1 كيلوغراما (244 2 رطلا). يبلغ طول حافلته 1.1 متر وعرضها 2.2 متر وعمقها 1.6 متر. وقد استندت المركبة الفضائية إلى تصميمات ساتلية سابقة كانت في الأصل موجهة ومطورة لكي تدور حول الأرض. واستُخدم تصميم الساتل &quot; RCA &quot; الذي يعمل على نطاق التردد Ku AS-4000 على نطاق واسع في حافلات المركبات الفضائية، وفي الدفع، والحماية الحرارية، والمصفوفة الشمسية. كما استُخدمت تصاميم ساتلية من طرازي RCA TIROS و DMSP Ploc 50-2 في تنفيذ نظام مراقبة الوضع والحرف (AACS)، والنظام الفرعي للقيادة ومناولة البيانات، والنظام الفرعي للطاقة، إلى نظام مراقبة المريخ. وقد صممت عناصر أخرى للبعثة خصيصا مثل مكونات البوليفارات الثنائية وهوائيات عالية المكسب.</p></section>
+<section class="part"><p>(ج) تركيب كاميرات تُلتقط عن بعد ضيقة النطاق وواسعة النطاق لدراسة الأرصاد الجوية/علم التصاميم وعلم الأرض في المريخ.</p></section>
+<section class="part"><p>وتستخدم ثلاثة أجهزة استشعار (مقياس تأثير مايشيلسون، وجهاز استشعار انعكاسي شمسي، واستشعار تشعُّعي النطاق العريض) لقياس الانبعاثات الحرارية تحت الحمراء لرسم خريطة للمحتوى المعدني للصخور السطحية والصقيع وتكوين السحب.</p></section>
+<section class="part"><p>وتستخدم قنوات قياس إشعاعية ضيقة النطاق وخلايتان لتطور الضغط لقياس الانبعاثات الجوية والسطحية في الأشعة تحت الحمراء الحرارية وقناة مرئية لقياس جسيمات الغبار والتكثفات في الغلاف الجوي وعلى السطح في درجات وفصول متفاوتة من الطول والمواسم.</p></section>
+<section class="part"><p>تسجيلات طيف أشعة ونيوترونات غاما المنبعثة من التحلل الإشعاعي للعناصر التي تحتويها سطح المريخ.</p></section>
+<section class="part"><p>وتستخدم مكونات نظام الاتصالات السلكية واللاسلكية على متن السفينة ومحطات شبكة الفضاء العميق لجمع البيانات عن طبيعة المجال المغنطيسي والتفاعلات التي قد يكون لها في الميدان مع الرياح الشمسية.</p></section>
+<section class="part"><p>يجمع البيانات عن حقل الجاذبية وهيكل الغلاف الجوي المريخي مع التركيز بشكل خاص على التغيرات الزمنية بالقرب من المناطق القطبية.</p></section>
+<section class="part"><p>كزيادة مقررة لإعادة البيانات من المخترقات والمحطات السطحية لبعثة المريخ الروسي لعام ٩٤٩١ ومن المخترقات والمحطات السطحية ومركبة نقل وبالون من بعثة المريخ ١٩٩٦.</p></section>
+<section class="part"><p>كل و (ماخس-ويدين: 720 بيكس) {{{{اللائق / / / / / / / / / / / / / / / / / / / / / / / / / } / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / } / / / / / / /</p></section>
+<section class="part"><h2>الأعمال التحضيرية لإطلاق</h2></section>
+<section class="part"><p>وفي 25 آب/أغسطس 1992، وُجد تلوث جسيم داخل المركبة الفضائية. وبعد تفتيش كامل، تقرر أن من الضروري القيام بعملية تنظيف، وأجريت هذه العملية في 29 آب/أغسطس. وكان السبب المشتبه في تلوثه هو التدابير المتخذة لحماية المركبة الفضائية قبل سقوط إعصار أندرو الذي ضرب ساحل فلوريدا في 24 آب/أغسطس.</p></section>
+<section class="part"><h2>الإطلاق والمسار</h2></section>
+<section class="part"><p>أطلقت الإدارة الوطنية للملاحة الجوية والفضاء (ناسا) مركز رصد المريخ في 25 أيلول/سبتمبر 1992، الساعة 05/17، الساعة 1 بالتوقيت العالمي المنسّق، من مجمّع الإطلاق الفضائي 40، في محطة كيب كانافيرال الجوية للقوات الجوية في فلوريدا، على متن مركبة إطلاق تجارية من طراز تيتان III CT-4. وقد استمر تسلسل الحرق الكامل لمدة 34 دقيقة بعد أن وضعت المرحلة المدارية لنقل الوقود الصلب المركبة الفضائية في مسار انتقالي للمريخ مدته 11 شهرا، بسرعة نهائية قدرها 5.28 كم/ثانية فيما يتعلق بالمريخ.</p></section>
+<section class="part"><h2>مقابلة مع المريخ</h2></section>
+<section class="part"><p>وكان من المقرر أن يقوم مراقب المريخ بمناورة مدارية في 24 آب/أغسطس 1993، ولكن الاتصال بالمركبة الفضائية فُقد في 21 آب/أغسطس 1993. والسبب المحتمل في فشل المركبة الفضائية هو تسرب الوقود وبخار المؤكسد من خلال صمام فحص PTFE غير المصمم تصميماً سليماً إلى نظام الضغط الموحد. وخلال الرحلة البحرية بين الكواكب، تراكمت مجموعة الأبخرة في خطوط التغذية وخطوط الضغط، مما أدى إلى انفجار وتمزقها بعد إعادة تشغيل المحرك من أجل تصحيح المسار الروتيني. ورغم عدم تحقيق أي من الأهداف الرئيسية، قدمت البعثة بيانات عن المرحلة السياحية بين الكواكب، جمعت حتى تاريخ آخر اتصال. وستكون هذه البيانات مفيدة للبعثات اللاحقة إلى المريخ. وقد وضعت الصكوك العلمية التي وضعت أصلاً لمراقبة المريخ على أربع مركبات فضائية لاحقة لاستكمال أهداف البعثة: المريخ المساح العالمي الذي أطلق في عام 1996، والمريخ المداري المناخي الذي أطلق في عام 1998، والمريخ أوديسي الذي أطلق في عام 2001، ومارس أوديسسي الذي أطلق في عام 2001، ومارس استطلاعي أوربيتر الذي أطلق في عام 2005.</p></section>
+<section class="part"><p>وفي 24 آب/أغسطس 1993، سيتحول مركز رصد المريخ إلى 180 درجة ويشعل الدفعات الثنائية الدفع لإبطاء المركبة الفضائية، وسيدخل في مدار إهليلجي بدرجة عالية. وخلال الأشهر الثلاثة القادمة، سوف تُجرى المناورات اللاحقة &quot;النقل إلى المدار الأدنى&quot; (TLO) عندما تصل المركبة الفضائية إلى شبه البؤرة، مما يؤدي في نهاية المطاف إلى مدار دائري تقريباً مدته 118 دقيقة حول المريخ.</p></section>
+<section class="part"><p>وكانت البعثة الرئيسية هي أن تبدأ في 23 تشرين الثاني/نوفمبر 1993، جمع البيانات خلال سنة مريخية واحدة (حوالي 687 يوما من أيام الأرض). ومن المتوقع أن تكتمل الخريطة العالمية الأولى في 16 كانون الأول/ديسمبر، يليها الاقتران الشمسي الذي يبدأ في 20 كانون الأول/ديسمبر، وتستمر لمدة تسعة عشر يوما تنتهي في 3 كانون الثاني/يناير 1994؛ وخلال هذه الفترة، ستعلق عمليات البعثات نظرا لعدم إمكانية الاتصال الإذاعي.</p></section>
+<section class="part"><p>وبتدارك المريخ بسرعة تقريبية تبلغ 3.4 كم/ثانية، ستسافر المركبة الفضائية حول المريخ في مدار قطبي شمالي إلى جنوبي. ومع قيام المركبة الفضائية بدورة دائرية حول الكوكب، فإن أجهزة الاستشعار في الأفق ستبين اتجاه المركبة الفضائية بينما تحافظ عجلات التفاعل على اتجاه الأجهزة نحو المريخ. وكان المدار المختار أيضا متزامنا مع الشمس، مما سمح دائما بضبط الجانب المضاء النهاري من المريخ أثناء منتصف فترة ما بعد الظهر من كل صول المريخ. وفي حين أن بعض الأجهزة يمكن أن توفر وصلة بيانات آنية عندما يكون الأرض في نظر المركبة الفضائية، فإن البيانات سوف تسجل أيضا في مسجلات التسجيلات الرقمية وتعاد إلى الأرض كل يوم. وكان من المتوقع أن ينتج أكثر من 75 غيغابايت من البيانات العلمية أثناء البعثة الأولية، أي أكثر بكثير من أي بعثة سابقة إلى المريخ. ومن المتوقع أن تكون نهاية العمر التشغيلي للمركبة الفضائية محدودة بسبب توريد الوقود الداسر وحالة البطاريات.</p></section>
+<section class="part"><h2>الخسائر</h2></section>
+<section class="part"><p>في 21 أغسطس 1993، في الساعة 0:00 من مركز تونكتيكا، قبل ثلاثة أيام من دخول المريخ المداري المقرر، كان هناك فقدان &quot;غير قابل للتفسير&quot; في الاتصال مع مراقب المريخ. وترسل الأوامر الجديدة كل 20 دقيقة على أمل أن تكون المركبة الفضائية قد انحرفت عن مسارها وأن تتمكن من استعادة الاتصال بها. بيد أن المحاولة لم تكلل بالنجاح. ومن غير المعروف ما إذا كانت المركبة الفضائية قادرة على اتباع برمجتها التلقائية والذهاب إلى مدار المريخ أو ما إذا كانت تحلق بواسطة المريخ وهي الآن في مدار محوري.</p></section>
+<section class="part"><p>وفي 4 كانون الثاني/يناير 1994، أعلن مجلس تحقيق مستقل من مختبر البحوث البحرية استنتاجاته: وكان السبب الأكثر احتمالاً في فقدان الاتصال هو تمزق خزان ضغط الوقود في نظام الدفع الخاص بالمركبة الفضائية. ويعتقد أن الوقود الزائد عن الحد ربما يكون قد تسرب من الصمامات السابقة في النظام أثناء الرحلة إلى المريخ، مما يسمح للوقود والمؤكسد بالجمع قبل الأوان قبل الوصول إلى غرفة الاحتراق. وربما أدى تسرب الوقود والغاز إلى ارتفاع معدل الدوران، مما أدى إلى دخول المركبة الفضائية في &quot;وضعية الثبات&quot;؛ مما أدى إلى انقطاع تسلسل القيادة المخزنة ولم يشغّل جهاز الإرسال. كما أشار مجلس تحقيق تابع لناسا إلى أنه ربما يكون الاعتماد على معدات فضائية قد صُمّمَت لعمليات مختلفة اختلافا جوهريا عن المطلوب من بعثة مراقبي المريخ أكبر مما ينبغي.</p></section>
+<section class="part"><p>بيد أنه بعد إجراء تحليلات مستفيضة، أفاد المجلس بأن السبب الأكثر احتمالا لفقدان الاتصالات مع المركبة الفضائية في 21 آب/أغسطس 1993، هو تمزق الوقود (مم م ه ه) جانب الضغط في نظام دفع المركبة الفضائية، مما أدى إلى تسرب مضغوط لكل من غاز الهيليوم وغاز الميثامون الميثامون السائل تحت غطاء المركبة الحرارية. وكان من المرجح أن يكون الغاز والسائل قد تسربا من أسفل البطانية بطريقة غير متماثلة، مما يسفر عن معدل دوران صاف. وهذا المعدل الدوراني العالي من شأنه أن يجعل المركبة الفضائية تدخل في &quot;وضعية الثبات&quot;، التي توقف تسلسل القيادة المخزنة، وبالتالي، لم تقم بتشغيل الارسال.</p></section>
+<section class="part"><p>وبالإضافة إلى ذلك، أدى هذا المعدل الدوراني المرتفع إلى استبعاد التوجه السليم للمصفوفات الشمسية، مما أدى إلى تصريف البطاريات. غير أن التأثير الدوري قد يكون أكاديميا لأن من المرجح أن يكون جهاز MMH المطلق قد ألحق أضرارا بدوائر كهربائية حرجة داخل المركبة الفضائية.</p></section>
+<section class="part"><p>وخلصت دراسة المجلس إلى أن فشل نظام الدفع غالباً ما يكون بسبب الاختلاط غير المقصود وتفاعل أكسيد تيروكسين النيتروجين وMMH ضمن أنبوبة ضغط التيتانيوم أثناء ضغط الهيليوم على خزانات الوقود الدفعي. وتسبب هذا التفاعل في تمزق الأنبوب، مما أدى إلى إطلاق الهيليوم وMMH من الأنبوب، مما أجبر المركبة الفضائية على القيام بدورة كارثية وأدى أيضا إلى تدمير الدوائر الكهربائية الحرجة.</p></section>
+<section class="part"><h2>&amp; ما قبل</h2></section>
+<section class="part"><p>وبعد فشل مراقب المريخ، أجرت ناسا عدة إصلاحات تنظيمية، ونفذت سياسات جديدة لتجنب الإفراط في الاعتماد على نظم المركبات الفضائية التراثية وتنقيح بروتوكول إدارة المشاريع. وعلاوة على ذلك، أنشئ برنامج استكشاف المريخ في عام 1993 لتوفير برنامج شامل طويل الأجل لاستكشاف المريخ، مع أهداف تركز على تحديد موقع المياه، والإعداد للبعثات المطحونة إلى المريخ.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="soyuz-7k-st-no-16l">Soyuz 7K-ST No.16L</a></div></div></div>
+
+<div class="rate" data-k="mars-observer" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Mars_Observer" target="_blank" rel="noopener">Wikipedia &mdash; Mars Observer</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Mars_Observer" target="_blank" rel="noopener">ويكيبيديا &mdash; Mars Observer</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

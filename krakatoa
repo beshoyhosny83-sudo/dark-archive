@@ -1,0 +1,353 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Krakatoa" data-title-ar="Krakatoa"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Krakatoa &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/krakatoa"><meta property="og:url" content="https://strange-history.pages.dev/krakatoa"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Krakatoa"><meta property="og:description" content="The pre-1883 fauna is virtually unknown but was probably typical of the smaller islands in the area.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/4/49/Krakatoa_eruption_lithograph.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Disasters" data-ar="الكوارث">Disasters</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Krakatoa_eruption_lithograph.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Disasters" data-ar="الكوارث">Disasters</div><h1 data-en="Krakatoa" data-ar="Krakatoa">Krakatoa</h1>
+<p class="hook" data-en="Krakatoa (/ˌkrɑːkəˈtoʊə, ˌkræk-/), also transcribed Krakatau (/-ˈtaʊ/), is a caldera in the Sunda Strait between the islands of Java and Sumatra in the Indonesian province of Lampung." data-ar="">Krakatoa (/ˌkrɑːkəˈtoʊə, ˌkræk-/), also transcribed Krakatau (/-ˈtaʊ/), is a caldera in the Sunda Strait between the islands of Java and Sumatra in the Indonesian province of Lampung.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>14 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,176 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Krakatoa (/ˌkrɑːkəˈtoʊə, ˌkræk-/), also transcribed Krakatau (/-ˈtaʊ/), is a caldera in the Sunda Strait between the islands of Java and Sumatra in the Indonesian province of Lampung. The caldera is part of a volcanic island group (Krakatoa archipelago) comprising four islands. Two of them are known as Lang and Verlaten; another, Rakata, is the only remnant of an island, also called Krakatoa, mostly destroyed by an eruption in 1883 that created the caldera.</p></section>
+<section class="part"><p>In 1927, a fourth island, Anak Krakatoa (&quot;Child of Krakatoa&quot;), emerged from the caldera formed in 1883. There has been new eruptive activity since the late 20th century, with a large collapse causing the 2018 Sunda Strait tsunami. In the 2020s, a new cinder cone grew out of its collapse scar from eruptions.</p></section>
+<section class="part"><h2>Historical significance</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/The_Scream.jpg/250px-The_Scream.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>In 2004, an astronomer suggested that the blood-red sky shown in Edvard Munch&#x27;s famous 1893 painting The Scream depicts the sky over Norway after the eruption. - Edvard Munch, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:The_Scream.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Indonesia_1992_100r_r.jpg/250px-Indonesia_1992_100r_r.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Krakatoa featured in 100-rupiah banknote - Bank Indonesia, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Indonesia_1992_100r_r.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The most notable eruptions of Krakatoa culminated in a series of massive explosions over 26–27 August 1883, which were among the most violent volcanic events in recorded history.</p></section>
+<section class="part"><p>With an estimated volcanic explosivity index of 6, the eruption was equivalent to 200 megatons of TNT (840 PJ)—about 13,000 times the nuclear yield of the Little Boy bomb (13 to 16 kt) dropped on Hiroshima, Japan, during World War II, and four times the yield of Tsar Bomba, the most powerful nuclear device ever detonated at 50 Mt.</p></section>
+<section class="part"><p>The 1883 eruption ejected approximately 25 km3 (6 cubic miles) of rock. The cataclysmic explosion was heard 3,600 km (2,200 mi) away in Alice Springs, Australia, and on the island of Rodrigues near Mauritius, 4,780 km (2,970 mi) to the west.</p></section>
+<section class="part"><p>According to the official records of the Dutch East Indies colony, 165 villages and towns were destroyed near Krakatoa, and 132 were seriously damaged. At least 36,417 people died, and many more thousands were injured, mostly from the tsunamis that followed the explosion. The eruption destroyed two-thirds of the island of Krakatoa.</p></section>
+<section class="part"><p>Eruptions in the area since 1927 have built a new island at the same location, named Anak Krakatau (which is Indonesian for &quot;Child of Krakatoa&quot;). Periodic eruptions have continued since, with recent eruptions in 2009, 2010, 2011, and 2012, and a major collapse in 2018. In late 2011, this island had a radius of roughly 2 kilometres (1.2 mi), and a highest point of about 324 metres (1,063 ft) above sea level, growing five metres (16 ft) each year. In 2017, the height of Anak Krakatau was reported as over 400 m (1,300 ft) above sea level; following a collapse in December 2018, the height was reduced to 110 meters (361 ft). The most recent eruption at Anak Krakatau took place in September 2026, beginning on 4 September 2026.</p></section>
+<section class="part"><h2>Etymology</h2></section>
+<section class="part"><p>One of the earliest mentions of the name Krakatoa is in the Old Sundanese text Bujangga Manik, which was probably written in western Java in the late 15th century. In it, Krakatoa is called &quot;the island of Rakata, a mountain in the middle of the sea&quot; (pulo Rakata gunung ti tengah sagara, f. 27v). There are earlier descriptions in European sources of an island in the Sunda Strait with a &quot;pointed mountain&quot;, but the earliest mention of Krakatoa by name in the western world was on a 1611 map by Lucas Janszoon Waghenaer, who labelled the island &quot;Pulo Carcata&quot; (pulo is the Sundanese word for &quot;island&quot;). About two dozen variants have been found, including Crackatouw, Cracatoa, and Krakatao (in an older Portuguese-based spelling). The first known appearance of the spelling Krakatau was by Wouter Schouten, who passed by &quot;the high tree-covered island of Krakatau&quot; in October 1658.</p></section>
+<section class="part"><p>The origin of the Indonesian name Krakatau is uncertain. The main theories are:</p></section>
+<section class="part"><p>The Smithsonian Institution&#x27;s Global Volcanism Program cites the Indonesian name, Krakatau, as the correct name, but says that Krakatoa is often employed.</p></section>
+<section class="part"><h2>Geographical setting</h2></section>
+<section class="part"><p>Indonesia has over 130 active volcanoes, the most of any nation. They make up the axis of the Indonesian island arc system produced by northeastward subduction of the Indo-Australian Plate. Most of them are on Indonesia&#x27;s two largest islands, Java and Sumatra. These two islands are separated by the Sunda Strait, at a bend in the axis of the island arc. Krakatau is directly above the subduction zone of the Eurasian Plate and the Indo-Australian Plate where the plate boundaries make a sharp change of direction, possibly resulting in an unusually weak crust in the region.</p></section>
+<section class="part"><h2>Pre-1883 history</h2></section>
+<section class="part"><p>At some point in prehistory, an earlier caldera-forming eruption had occurred, leaving as remnants the islands of Verlaten (or Sertung); Lang (also known as Rakata Kecil, or Panjang); Poolsche Hoed (&quot;Polish Hat&quot;); and the base of Rakata. Later, at least two more cones (Perboewatan and Danan) formed and eventually joined with Rakata, forming the main island of Krakatoa. At the time of the 1883 eruption, the Krakatoa group comprised Lang, Verlaten, and Krakatoa itself, an island 9 km (5.6 mi) long by 5 km (3.1 mi) wide. There were also the tree-covered islet near Lang (Poolsche Hoed) and several small rocky islets or banks between Krakatoa and Verlaten.</p></section>
+<section class="part"><p>There were three volcanic cones on Krakatoa Island: Rakata, (820 m or 2,690 ft) to the south; Danan, (450 m or 1,480 ft) near the center; and Perboewatan, (120 m or 390 ft) to the north.</p></section>
+<section class="part"><h2>AD 416 event</h2></section>
+<section class="part"><p>The Javanese Book of Kings [id] (Pustaka Raja), a 19th-century compilation of historical traditions from Central Java, records that in the year 338 Śaka (416 AD):</p></section>
+<section class="part"><p>A thundering sound was heard from the mountain Batuwara [now called Pulosari, an extinct volcano in Bantam, the nearest to the Sunda Strait] which was answered by a similar noise from Kapi, lying westward of the modern Bantam [(Banten) is the westernmost province in Java, so this seems to indicate that Krakatoa is meant]. A great glowing fire, which reached the sky, came out of the last-named mountain; the whole world was greatly shaken and violent thundering, accompanied by heavy rain and storms took place, but not only did not this heavy rain extinguish the eruption of the fire of the mountain Kapi, but augmented the fire; the noise was fearful, at last the mountain Kapi with a tremendous roar burst into pieces and sank into the deepest of the earth. The water of the sea rose and inundated the land, the country to the east of the mountain Batuwara, to the mountain Rajabasa [the most southerly volcano in Sumatra], was inundated by the sea; the inhabitants of the northern part of the Sunda country to the mountain Rajabasa were drowned and swept away with all property. The water subsided but the land on which Kapi stood became sea, and Java and Sumatra were divided into two parts.</p></section>
+<section class="part"><p>The Pustaka Raja does not draw on primary sources for its description of this event, and its historical reliability is highly dubious. It is therefore impossible to verify its description of this eruption. There is no geological evidence presented that substantiates this eruption.[failed verification] David Keys, Ken Wohletz, and others have postulated that a violent volcanic eruption, possibly of Krakatoa, in 535 was responsible for the global climate changes of 535–536. Drilling projects in Sunda Strait ruled out any possibility that an eruption took place in 535 AD.</p></section>
+<section class="part"><h2>Middle Ages</h2></section>
+<section class="part"><p>Ian Thornton mentions that Krakatoa was known as &quot;The Fire Mountain&quot; during Java&#x27;s Sailendra dynasty, with records of seven eruptive events between the 9th and 16th centuries. These have been tentatively dated as having occurred in 850, 950, 1050, 1150, 1320, and 1530.</p></section>
+<section class="part"><h2>1680</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/AMH-8034-KB_View_of_Gunung_Api.jpg/250px-AMH-8034-KB_View_of_Gunung_Api.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Simon Winchester maintains that the 1680 eruption was depicted in this eighteenth-century Dutch etching. - Pieter de Hondt / Jakob van der Schley, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:AMH-8034-KB_View_of_Gunung_Api.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In February 1681, Johann Wilhelm Vogel, a Dutch mining engineer at Salida, Sumatra (near Padang), on his way to Batavia (now Jakarta) passed through the Sunda Strait. In his diary he wrote:</p></section>
+<section class="part"><p>.I saw with amazement that the island of Krakatoa, on my first trip to Sumatra [June 1679] completely green and healthy with trees, lay completely burnt and barren in front of our eyes and that at four locations was throwing up large chunks of fire. And when I asked the ship&#x27;s Captain when the aforementioned island had erupted, he told me that this had happened in May 1680. He showed me a piece of pumice as big as his fist.</p></section>
+<section class="part"><p>Vogel spent several months in Batavia, returning to Sumatra in November 1681. On the same ship were several other Dutch travellers, including Elias Hesse, a writer. Hesse&#x27;s journal reports:</p></section>
+<section class="part"><p>.on the 19th [of November 1681] we again lifted anchor and proceeded first to the north of us to the island of Sleepzie (Sebesi), uninhabited,. and then still north of the island of Krakatou, which erupted about a year ago and also is uninhabited. The rising smoke column of this island can be seen from miles away; we were with our ship very close to shore and we could see the trees sticking out high on the mountain, and which looked completely burned, but we could not see the fire itself.</p></section>
+<section class="part"><p>The eruption was also reported by a Bengali sea captain, who wrote of the event later, but had not recorded it at the time in the ship&#x27;s log. Neither Vogel nor Hesse mention Krakatoa in any real detail in their other passages, and no other travellers at the time mention an eruption or evidence of one. (In November 1681, a pepper crop was being offered for sale by inhabitants.)</p></section>
+<section class="part"><p>In his 2003 book Krakatoa: The Day the World Exploded: August 27, 1883, Simon Winchester writes that the 1680 eruption was depicted in an 18th-century etching by Dutch cartographer Jan van Schley called Het Brandende Eiland (&quot;The Burning Island&quot;): &quot;it was a depiction, without a doubt, of the otherwise little-chronicled eruption that supposedly took place in 1680.&quot;</p></section>
+<section class="part"><p>In 1880, Verbeek investigated a fresh unweathered lava flow at the northern coast of Perboewatan, which he claimed could not have been more than two centuries old.</p></section>
+<section class="part"><h2>Visit by HMS Discovery</h2></section>
+<section class="part"><p>In February 1780, the crews of HMS Resolution (1771) and HMS Discovery (1774), on the way home after Captain James Cook&#x27;s death in Hawaiʻi, stopped for a few days on Krakatoa. They found a freshwater and a hot spring on the island. They called the natives who then lived on the island &quot;friendly&quot; and made several sketches. (In his journal, John Ledyard calls the island &quot;Cocoterra&quot;.)</p></section>
+<section class="part"><h2>Visit by USS Peacock</h2></section>
+<section class="part"><p>Edmund Roberts calls the island Crokatoa in his journal. A paraphrased account follows:</p></section>
+<section class="part"><p>On 8 September 1832, US sloop-of-war Peacock anchored off the north end, also visiting Lang Island, in search of inhabitants, fresh water and yams. It was found difficult to land anywhere, due to a heavy surf and to the coral having extended itself to a considerable distance from the shore. Hot springs boiling furiously up, through many fathoms of water, were found on the eastern side of Krakatoa, 150 feet (46 m) from the shore. Roberts, Captain Geisinger, and marine lieutenant Fowler visited Forsaken island, having mistaken the singing of locusts for the sound of running water. The boat glided over crystal clear water, over an extensive and highly beautiful submarine garden. Corals of every shape and hue were there, some resembling sunflowers and mushrooms, others cabbages from 1 to 36 inches (3 to 91 cm) in diameter, while a third type bore a striking likeness to the rose. The hillsides were typical of tropical climate; large flocks of parrots, monkeys in great variety, wild-mango and orange groves—a superb scene of plants and flowers of every description, glowing in vivid tints of purple, red, blue, brown, and green—but not water or provisions.</p></section>
+<section class="part"><h2>Dutch activity</h2></section>
+<section class="part"><p>In 1620, the Dutch set up a naval station on the islands and somewhat later a shipyard was built. Sometime in the late 17th century, an attempt was made to establish a pepper plantation on Krakatoa, but the islands were generally ignored by the Dutch East India Company. In 1809, a penal colony was established at an unspecified location, which was in operation for about a decade. By the 1880s, the islands were without permanent inhabitants; the nearest settlement was the nearby island of Sebesi (about 12 km or 7.5 mi away) with a population of 3,000.</p></section>
+<section class="part"><p>Several surveys and mariners&#x27; charts were made, and the islands were little explored or studied. An 1854 map of the islands was used in an English chart, which shows some difference from a Dutch chart made in 1874. In July 1880, Rogier Verbeek made an official survey of the islands, but was allowed to spend only a few hours there. He was able to collect samples from several places, and his investigation later proved important in judging the geological impact of the 1883 eruption.: 9</p></section>
+<section class="part"><h2>1883 eruption</h2></section>
+<section class="part"><p>While seismic activity around the volcano was intense in the years preceding the 1883 eruption, a series of lesser eruptions began on 20 May 1883. The volcano released huge plumes of steam and ash until late August.</p></section>
+<section class="part"><p>On 27 August, a series of four huge explosions almost destroyed the island. The explosions were so violent that they were heard 3,110 km (1,930 mi) away in Perth, Western Australia, and on the island of Rodrigues near Mauritius, 4,800 km (3,000 mi) away. The pressure wave from the third and most violent explosion was recorded on barographs worldwide. Several barographs recorded the wave seven times over the course of five days: four times with the wave travelling away from the volcano to its antipodal point, and three times travelling back to the volcano;: 63 the wave rounded the globe three and a half times. Ash was propelled to a height of 80 km (260,000 ft). People within 160 kilometres (100 mi) were reportedly deafened by the eruption, experiencing intense ear pain and permanent hearing loss. At this distance the sound intensity was measured at 172 dB, roughly equivalent to the sound produced by the Space Shuttle&#x27;s rockets during takeoff. A ship about 64 kilometres (40 mi) from the island experienced a pressure wave roughly equal to 190 dB, rupturing the eardrums of over half the crew.</p></section>
+<section class="part"><p>The combined effects of pyroclastic flows, volcanic ashes, and tsunamis had disastrous results in the region and worldwide. The Dutch authorities recorded a death toll of 36,417; some sources estimate it at more than 120,000. There are numerous documented reports of groups of human skeletons floating across the Indian Ocean on rafts of volcanic pumice and washing up on the east coast of Africa up to a year after the eruption. Summer temperatures in the northern hemisphere fell by an average of 0.4 °C (0.72 °F) that year.</p></section>
+<section class="part"><h2>Anak Krakatau</h2></section>
+<section class="part"><p>In his report on the eruption, Verbeek predicted that any new activity would occur in the region that had been between Perboewatan and Danan. This prediction came true on 29 December 1927, when a submarine lava dome in the area of Perboewatan showed evidence of eruptions (another event in the same area had been reported in June 1927). A new island volcano rose above the waterline a few days later. The eruptions were initially of pumice and ash, and that island and the two islands that followed quickly eroded away. Eventually, a fourth island, named Anak Krakatau (&quot;child of Krakatoa&quot; in Indonesian), broke water in August 1930 and produced lava flows more quickly than the waves could erode them. Anak Krakatoa experienced multiple eruptions throughout the next century.</p></section>
+<section class="part"><p>On 22 December 2018, an eruption of Anak Krakatoa collapsed the main volcanic cone and the volcano&#x27;s southwestern flank, causing a deadly tsunami, with waves up to five meters in height making landfall. On 10 January 2019, eruptive activity resumed, with a phreatomagmatic eruption observed in May 2019 around the newly reconstructed crater. Periodic eruptions continued into September 2023 and in July and September 2026. They disrupted fishing, school, and flight activities in the nearby area.</p></section>
+<section class="part"><h2>Political</h2></section>
+<section class="part"><p>On 2 October 1883, five weeks after the eruption, a Dutch soldier was repeatedly stabbed by a bearded, white-robed man while paying for tobacco in the small town of Serang. The assailant was never captured, but a similarly dressed man attacked a sentry at the garrison six weeks later, blaming the Dutch for bringing divine vengeance upon the area. The &quot;extreme religious zeal&quot; noted by the man&#x27;s interrogators was seen as widespread, and historians suggest it was exploited by rising Muslim conservatives and anticolonial leaders (such as Abdul Karim Amrullah) to foment the Banten Peasant&#x27;s Revolt in 1888, and to prey upon the Dutch conscience made uneasy by Max Havelaar and subsequent revelations of abuses.</p></section>
+<section class="part"><p>The explosion was the first natural disaster in history whose effects were definitively felt worldwide and whose cause was known, following the development of transoceanic communication cables. Winchester suggests the disaster marks the birth of an era of global awareness.</p></section>
+<section class="part"><h2>Biological research</h2></section>
+<section class="part"><p>The islands have become a major case study of island biogeography and founder populations in an ecosystem being built from the ground up in an environment virtually cleaned.</p></section>
+<section class="part"><p>The islands had been little studied or biologically surveyed before the 1883 catastrophe—only two pre-1883 biological collections are known: one of plant specimens and the other part of a shell collection. From descriptions and drawings made by HMS Discovery, the flora appears to have been representative of a typical Javan tropical climax forest. The pre-1883 fauna is virtually unknown but was probably typical of the smaller islands in the area.</p></section>
+<section class="part"><h2>Botanical studies</h2></section>
+<section class="part"><p>From a biological perspective, the Krakatau problem refers to the question of whether the islands were completely sterilized by the 1883 eruption or whether some indigenous life survived. When the first researchers reached the islands in May 1884, the only living thing they found was a spider in a crevice on the south side of Rakata. Life quickly recolonized the islands, however; Verbeek&#x27;s visit in October 1884 found grass shoots already growing. The eastern side of the island has been extensively vegetated by trees and shrubs, presumably brought there as seeds washed up by ocean currents or carried in birds&#x27; droppings (or brought by natives and scientific investigators). However, the floral ecosystem on Rakata is considerably vulnerable to environmental factors, and has been damaged by recent eruptions at Anak Krakatau.</p></section>
+<section class="part"><h2>Handl&#x27;s occupancy</h2></section>
+<section class="part"><p>In 1914, plans were to set aside Rakata as a nature preserve. In 1916, Johann Handl, a German &quot;pumice collector&quot;, obtained a permit to mine pumice, against &quot;strong community objections&quot;, apparently to get away from World War I. His lease of 8.7 square kilometres (3.4 sq mi) (basically the eastern half of the island) was to be for 30 years. Handl took up residence on the south coast of Rakata, where he built a house and planted a garden along with &quot;four European families and about 30 coolies&quot;. Handl found un-burned wood below the 1883 ash deposits while digging, and fresh water was found below 5.5 metres (18 ft). He and his entourage stayed there for four years, but left due to &quot;violation of the terms of the lease.&quot; It is his party that is believed to have inadvertently introduced the black rat to the island, which quickly proliferated.</p></section>
+<section class="part"><h2>Conservation</h2></section>
+<section class="part"><p>Krakatoa was declared as a nature reserve in 1921, corresponding to IUCN management category Ia (strict nature reserve). Along with several other nature reserves, it was proposed as a national park in 1980. In 1991, &quot;Ujung Kulon National Park and Krakatau Nature Reserve&quot; was inscribed as an UNESCO World Heritage Site, matching Natural criteria (vii) and (x). Ujung Kulon National Park was officially established in 1992, including Krakatoa.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>كراكاتوا (/ ˌkrɑːkəˈtoʊə، ˌkræk- /)، مكتوبة أيضًا كراكاتو (/ -ˈtaʊ /)، هي كالديرا في مضيق سوندا بين جزيرتي جاوة وسومطرة في مقاطعة لامبونج الإندونيسية. كالديرا هي جزء من مجموعة جزر بركانية (أرخبيل كراكاتوا) تضم أربع جزر. اثنان منهم معروفان باسم لانج وفيرلاتن. جزيرة أخرى، راكاتا، هي البقية الوحيدة من الجزيرة، والتي تسمى أيضًا كراكاتوا، والتي دمر معظمها بسبب ثوران بركاني عام 1883 أدى إلى تكوين الكالديرا.</p></section>
+<section class="part"><p>في عام 1927، ظهرت جزيرة رابعة، أناك كراكاتوا ("طفل كراكاتوا")، من الكالديرا التي تشكلت في عام 1883. كان هناك نشاط بركاني جديد منذ أواخر القرن العشرين، مع انهيار كبير تسبب في تسونامي مضيق سوندا عام 2018. في عشرينيات القرن الحالي، نما مخروط جمرة جديد من ندبة الانهيار الناتجة عن الانفجارات البركانية.</p></section>
+<section class="part"><h2>أهمية تاريخية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/The_Scream.jpg/250px-The_Scream.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>In 2004, an astronomer suggested that the blood-red sky shown in Edvard Munch&#x27;s famous 1893 painting The Scream depicts the sky over Norway after the eruption. - Edvard Munch, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:The_Scream.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Indonesia_1992_100r_r.jpg/250px-Indonesia_1992_100r_r.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Krakatoa featured in 100-rupiah banknote - Bank Indonesia, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Indonesia_1992_100r_r.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>بلغت أبرز ثورات بركان كراكاتوا ذروتها في سلسلة من الانفجارات الضخمة خلال الفترة من 26 إلى 27 أغسطس 1883، والتي كانت من بين الأحداث البركانية الأكثر عنفًا في التاريخ المسجل.</p></section>
+<section class="part"><p>مع مؤشر انفجار بركاني يقدر بـ 6، كان الثوران يعادل 200 ميجا طن من مادة تي إن تي (840 بيجاجول) - حوالي 13000 مرة من القوة النووية لقنبلة الولد الصغير (13 إلى 16 كيلوطن) التي أسقطت على هيروشيما، اليابان، خلال الحرب العالمية الثانية، وأربعة أضعاف قوة قنبلة القيصر، أقوى جهاز نووي تم تفجيره على الإطلاق عند 50 مليون طن.</p></section>
+<section class="part"><p>أدى ثوران البركان عام 1883 إلى إخراج ما يقرب من 25 كيلومترًا مكعبًا (6 أميال مكعبة) من الصخور. سُمع الانفجار الكارثي على بعد 3,600 كيلومتر (2,200 ميل) في أليس سبرينغز، أستراليا، وفي جزيرة رودريغز بالقرب من موريشيوس، على بعد 4,780 كيلومتر (2,970 ميل) إلى الغرب.</p></section>
+<section class="part"><p>وفقًا للسجلات الرسمية لمستعمرة جزر الهند الشرقية الهولندية، تم تدمير 165 قرية وبلدة بالقرب من كراكاتوا، ولحقت أضرار جسيمة بـ 132 أخرى. وقد توفي ما لا يقل عن 36,417 شخصًا، وأصيب آلاف آخرون، معظمهم بسبب موجات التسونامي التي أعقبت الانفجار. ودمر الثوران ثلثي جزيرة كراكاتوا.</p></section>
+<section class="part"><p>أدت الثورات البركانية في المنطقة منذ عام 1927 إلى بناء جزيرة جديدة في نفس الموقع، تسمى أناك كراكاتاو (وهي كلمة إندونيسية تعني "طفل كراكاتوا"). استمرت الانفجارات الدورية منذ ذلك الحين، مع الانفجارات الأخيرة في 2009 و2010 و2011 و2012، وانهيار كبير في عام 2018. في أواخر عام 2011، كان نصف قطر هذه الجزيرة حوالي 2 كيلومتر (1.2 ميل)، وأعلى نقطة تبلغ حوالي 324 مترًا (1063 قدمًا) فوق مستوى سطح البحر، وتنمو خمسة أمتار (16 قدمًا) كل عام. في عام 2017، تم الإبلاغ عن ارتفاع أناك كراكاتاو بأكثر من 400 متر (1300 قدم) فوق مستوى سطح البحر؛ بعد الانهيار في ديسمبر 2018، انخفض الارتفاع إلى 110 أمتار (361 قدمًا). أحدث ثوران في أناك كراكاتاو حدث في سبتمبر 2026، بدءًا من 4 سبتمبر 2026.</p></section>
+<section class="part"><h2>أصل الكلمة</h2></section>
+<section class="part"><p>واحدة من أقدم الإشارات لاسم كراكاتوا موجودة في النص السوداني القديم Bujangga Manik، والذي ربما كان مكتوبًا في جاوة الغربية في أواخر القرن الخامس عشر. يُطلق على كراكاتوا فيه اسم "جزيرة راكاتا، جبل في وسط البحر" (pulo Rakata gunung ti Tengah sagara، ص. ٢٧ظ). توجد أوصاف سابقة في المصادر الأوروبية لجزيرة في مضيق سوندا بها "جبل مدبب"، لكن أول ذكر لكراكاتوا بالاسم في العالم الغربي كان على خريطة عام 1611 رسمها لوكاس يانسون فاجينير، الذي أطلق على الجزيرة اسم "بولو كاركاتا" (بولو هي الكلمة السودانية التي تعني "جزيرة"). تم العثور على حوالي عشرين نوعًا مختلفًا، بما في ذلك Crackatouw وCracatoa وKrakatao (في تهجئة برتغالية قديمة). أول ظهور معروف للتهجئة كراكاتاو كان من قبل فوتر سكوتن، الذي مر بجزيرة كراكاتوا العالية المغطاة بالأشجار في أكتوبر 1658.</p></section>
+<section class="part"><p>أصل الاسم الإندونيسي كراكاتاو غير مؤكد. النظريات الرئيسية هي:</p></section>
+<section class="part"><p>يستشهد برنامج البراكين العالمي التابع لمؤسسة سميثسونيان بالاسم الإندونيسي، كراكاتوا، باعتباره الاسم الصحيح، لكنه يقول إن كراكاتوا يُستخدم غالبًا.</p></section>
+<section class="part"><h2>الإعداد الجغرافي</h2></section>
+<section class="part"><p>يوجد في إندونيسيا أكثر من 130 بركانًا نشطًا، وهو أكبر عدد من البراكين في أي دولة أخرى. وهي تشكل محور نظام قوس الجزيرة الإندونيسية الناتج عن اندساس الصفيحة الهندية الأسترالية باتجاه الشمال الشرقي. ويقع معظمها في أكبر جزيرتين في إندونيسيا، جاوة وسومطرة. ويفصل بين هاتين الجزيرتين مضيق سوندا، عند انحناء في محور قوس الجزيرة. تقع كراكاتاو مباشرة فوق منطقة الاندساس للصفيحة الأوراسية والصفيحة الهندية الأسترالية حيث تحدث حدود الصفائح تغيرًا حادًا في الاتجاه، مما قد يؤدي إلى قشرة ضعيفة بشكل غير عادي في المنطقة.</p></section>
+<section class="part"><h2>تاريخ ما قبل 1883</h2></section>
+<section class="part"><p>في مرحلة ما من عصور ما قبل التاريخ، حدث ثوران سابق مكون من كالديرا، تاركًا بقايا جزر فيرلاتن (أو سيرتونج)؛ لانج (المعروف أيضًا باسم راكاتا كيسيل، أو بانجانج)؛ Poolsche Hoed ("القبعة البولندية")؛ وقاعدة ركاتا. في وقت لاحق، تشكل مخروطان آخران على الأقل (بيربوواتان ودانان) وانضما في النهاية إلى راكاتا، لتشكلا جزيرة كراكاتوا الرئيسية. في وقت ثوران البركان عام 1883، كانت مجموعة كراكاتوا تتألف من لانج، وفيرلاتن، وكراكاتوا نفسها، وهي جزيرة يبلغ طولها 9 كم (5.6 ميل) وعرضها 5 كم (3.1 ميل). كانت هناك أيضًا الجزيرة المغطاة بالأشجار بالقرب من لانج (Poolsche Hoed) والعديد من الجزر الصخرية الصغيرة أو البنوك بين كراكاتوا وفيرلاتن.</p></section>
+<section class="part"><p>كانت هناك ثلاثة مخاريط بركانية في جزيرة كراكاتوا: راكاتا (820 م أو 2690 قدمًا) إلى الجنوب؛ دنان (450 م أو 1480 قدم) بالقرب من المركز؛ وبيربوواتان (120 م أو 390 قدمًا) إلى الشمال.</p></section>
+<section class="part"><h2>حدث 416 م</h2></section>
+<section class="part"><p>كتاب الملوك الجاوي [id] (Pustaka Raja)، وهو تجميع للتقاليد التاريخية من جاوة الوسطى في القرن التاسع عشر، يسجل أنه في عام 338 شاكا (416 م):</p></section>
+<section class="part"><p>سمع صوت رعد من جبل باتوارا [يُسمى الآن بولوساري، وهو بركان خامد في بانتام، الأقرب إلى مضيق سوندا] والذي تم الرد عليه بضوضاء مماثلة من كابي، الواقعة غرب بانتام الحديثة [(بانتن) هي المقاطعة الواقعة في أقصى الغرب في جاوة، لذلك يبدو أن هذا يشير إلى أن المقصود كراكاتوا]. خرجت نار عظيمة متوهجة وصلت إلى السماء من الجبل الأخير. اهتز العالم كله بشدة وحدث رعد عنيف، صاحبه هطول أمطار غزيرة وعواصف، لكن هذا المطر الغزير لم يطفئ اندلاع حريق جبل كابي فحسب، بل زاد من النيران؛ كان الضجيج مخيفًا، وأخيرًا انفجر جبل كابي مع هدير هائل إلى أجزاء وغرق في أعماق الأرض. ارتفعت مياه البحر وغمرت الأرض، البلاد الواقعة شرق جبل باتوارا، إلى جبل راجاباسا [أقصى بركان جنوبي سومطرة]، فغمرها البحر؛ وغرق سكان الجزء الشمالي من بلاد سوندا حتى جبل راجاباسا وجرفت جميع ممتلكاتهم. انحسرت المياه لكن الأرض التي كان يقف عليها كابي أصبحت بحرًا، وانقسمت جاوة وسومطرة إلى قسمين.</p></section>
+<section class="part"><p>لا يعتمد بوستاكا راجا على مصادر أولية في وصفه لهذا الحدث، كما أن موثوقيته التاريخية مشكوك فيها إلى حد كبير. ولذلك فمن المستحيل التحقق من وصفها لهذا الثوران. لا توجد أدلة جيولوجية تثبت هذا الانفجار. [فشل التحقق] افترض ديفيد كيز وكين ووهليتز وآخرون أن ثورانًا بركانيًا عنيفًا، ربما في كراكاتوا، في عام 535 كان مسؤولاً عن تغيرات المناخ العالمي في الفترة من 535 إلى 536. استبعدت مشاريع الحفر في مضيق سوندا أي احتمال لحدوث ثوران عام 535 م.</p></section>
+<section class="part"><h2>العصور الوسطى</h2></section>
+<section class="part"><p>يذكر إيان ثورنتون أن كراكاتوا كانت تُعرف باسم "جبل النار" خلال عهد أسرة سيليندرا في جاوة، مع سجلات لسبعة أحداث ثوران بين القرنين التاسع والسادس عشر. تم تأريخ هذه الأحداث مبدئيًا على أنها حدثت في الأعوام 850 و950 و1050 و1150 و1320 و1530.</p></section>
+<section class="part"><h2>1680</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/AMH-8034-KB_View_of_Gunung_Api.jpg/250px-AMH-8034-KB_View_of_Gunung_Api.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Simon Winchester maintains that the 1680 eruption was depicted in this eighteenth-century Dutch etching. - Pieter de Hondt / Jakob van der Schley, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:AMH-8034-KB_View_of_Gunung_Api.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في فبراير 1681، مر يوهان فيلهلم فوجل، مهندس التعدين الهولندي في ساليدا، سومطرة (بالقرب من بادانج)، في طريقه إلى باتافيا (جاكرتا الآن) عبر مضيق سوندا. وكتب في مذكراته:</p></section>
+<section class="part"><p>لقد رأيت بدهشة أن جزيرة كراكاتوا، في رحلتي الأولى إلى سومطرة [يونيو 1679] خضراء تمامًا وصحية بالأشجار، كانت محترقة تمامًا وقاحلة أمام أعيننا، وأنه في أربعة مواقع كانت تقذف قطعًا كبيرة من النار. وعندما سألت قبطان السفينة متى ثار بركان الجزيرة المذكورة، أخبرني أن ذلك حدث في مايو 1680. وأراني قطعة من الخفاف بحجم قبضة يده.</p></section>
+<section class="part"><p>قضى فوغل عدة أشهر في باتافيا، وعاد إلى سومطرة في نوفمبر 1681. وكان على نفس السفينة العديد من المسافرين الهولنديين الآخرين، بما في ذلك الكاتب إلياس هيسه. تقارير مجلة هيسه:</p></section>
+<section class="part"><p>.في التاسع عشر [من نوفمبر 1681] رفعنا المرساة مرة أخرى وتوجهنا أولاً إلى الشمال منا إلى جزيرة سليبزي (سيبيسي)، غير المأهولة. ثم لا يزال شمال جزيرة كراكاتو التي ثارت منذ حوالي عام وهي أيضًا غير مأهولة بالسكان. يمكن رؤية عمود الدخان المتصاعد في هذه الجزيرة من على بعد أميال؛ كنا مع سفينتنا على مقربة شديدة من الشاطئ واستطعنا رؤية الأشجار بارزة في أعلى الجبل، والتي بدت محترقة تمامًا، لكننا لم نتمكن من رؤية النار نفسها.</p></section>
+<section class="part"><p>تم الإبلاغ أيضًا عن الثوران من قبل قبطان بحري بنغالي، والذي كتب عن الحدث لاحقًا، لكنه لم يسجله في ذلك الوقت في سجل السفينة. لم يذكر فوغل ولا هيسه كراكاتوا بأي تفاصيل حقيقية في مقاطعهما الأخرى، ولم يذكر أي مسافرين آخرين في ذلك الوقت ثورانًا أو دليلاً على ذلك. (في نوفمبر 1681، تم عرض محصول الفلفل للبيع من قبل السكان).</p></section>
+<section class="part"><p>في كتابه الصادر عام 2003 كراكاتوا: اليوم الذي انفجر فيه العالم: 27 أغسطس 1883، كتب سايمون وينشستر أن ثوران عام 1680 تم تصويره في نقش من القرن الثامن عشر لرسام الخرائط الهولندي جان فان شلي أطلق عليه اسم هيت براندندي إيلاند ("الجزيرة المحترقة"): "لقد كان تصويرًا، دون أدنى شك، للثوران الذي لم يتم تأريخه إلا قليلًا والذي من المفترض أنه حدث في 1680."</p></section>
+<section class="part"><p>في عام 1880، قام فيربيك بالتحقيق في تدفق الحمم البركانية الطازجة غير الجوية في الساحل الشمالي لبيربوواتان، والذي ادعى أنه لا يمكن أن يكون عمره أكثر من قرنين من الزمان.</p></section>
+<section class="part"><h2>زيارة بواسطة HMS Discovery</h2></section>
+<section class="part"><p>في فبراير 1780، توقف طاقم السفينة إتش إم إس ريسوليوشن (1771) وإتش إم إس ديسكفري (1774)، في طريق العودة إلى المنزل بعد وفاة الكابتن جيمس كوك في هاواي، لبضعة أيام في كراكاتوا. لقد وجدوا مياهًا عذبة وينبوعًا ساخنًا في الجزيرة. أطلقوا على السكان الأصليين الذين عاشوا في الجزيرة اسم "الودود" وقاموا بعمل عدة رسومات تخطيطية. (في يومياته، يطلق جون ليديارد على الجزيرة اسم "كوكوتيرا".)</p></section>
+<section class="part"><h2>زيارة يو اس اس الطاووس</h2></section>
+<section class="part"><p>إدموند روبرتس يسمي الجزيرة كروكاتوا في يومياته. الحساب المعاد صياغته ما يلي:</p></section>
+<section class="part"><p>في 8 سبتمبر 1832، رست السفينة الشراعية الأمريكية بيكوك قبالة الطرف الشمالي، وزارت أيضًا جزيرة لانج، بحثًا عن السكان والمياه العذبة والبطاطا. كان من الصعب الهبوط في أي مكان، بسبب الأمواج الكثيفة وامتداد الشعاب المرجانية لمسافة كبيرة من الشاطئ. تم العثور على ينابيع ساخنة تغلي بشدة، من خلال العديد من قامات المياه، على الجانب الشرقي من كراكاتوا، على بعد 150 قدمًا (46 مترًا) من الشاطئ. قام روبرتس والكابتن جايسينجر والملازم البحري فاولر بزيارة جزيرة فورساكن، بعد أن أخطأوا في غناء الجراد وصوت المياه الجارية. انزلق القارب فوق المياه الصافية الكريستالية، فوق حديقة غواصة واسعة وجميلة للغاية. كانت هناك شعاب مرجانية من كل الأشكال والألوان، بعضها يشبه عباد الشمس والفطر، والبعض الآخر يشبه الكرنب يتراوح قطرها من 1 إلى 36 بوصة (3 إلى 91 سم)، بينما كان النوع الثالث يشبه الورد بشكل مذهل. كانت سفوح التلال نموذجية للمناخ الاستوائي. قطعان كبيرة من الببغاوات، والقرود في تنوع كبير، وبساتين المانجو البرية والبرتقال - مشهد رائع من النباتات والزهور من كل وصف، متوهجة بألوان زاهية من اللون الأرجواني والأحمر والأزرق والبني والأخضر - ولكن ليس الماء أو المؤن.</p></section>
+<section class="part"><h2>النشاط الهولندي</h2></section>
+<section class="part"><p>في عام 1620، أنشأ الهولنديون محطة بحرية على الجزر، وبعد ذلك بقليل تم بناء حوض لبناء السفن. في وقت ما في أواخر القرن السابع عشر، جرت محاولة لإنشاء مزرعة فلفل في كراكاتوا، ولكن تم تجاهل الجزر بشكل عام من قبل شركة الهند الشرقية الهولندية. في عام 1809، تم إنشاء مستعمرة جزائية في مكان غير محدد، والتي ظلت تعمل لمدة عقد تقريبًا. بحلول ثمانينيات القرن التاسع عشر، كانت الجزر بدون سكان دائمين؛ كانت أقرب مستوطنة هي جزيرة سيبيسي القريبة (حوالي 12 كم أو 7.5 ميل) ويبلغ عدد سكانها 3000 نسمة.</p></section>
+<section class="part"><p>تم إجراء العديد من المسوحات وخرائط البحارة، ولم يتم استكشاف أو دراسة الجزر إلا قليلاً. تم استخدام خريطة الجزر لعام 1854 في مخطط باللغة الإنجليزية، والذي يوضح بعض الاختلاف عن المخطط الهولندي الذي تم إعداده في عام 1874. في يوليو 1880، أجرى روجير فيربيك مسحًا رسميًا للجزر، ولكن لم يُسمح له بقضاء سوى بضع ساعات هناك. كان قادرًا على جمع عينات من عدة أماكن، وأثبت بحثه لاحقًا أهميته في الحكم على التأثير الجيولوجي لثوران عام 1883.: 9</p></section>
+<section class="part"><h2>ثوران 1883</h2></section>
+<section class="part"><p>بينما كان النشاط الزلزالي حول البركان مكثفًا في السنوات التي سبقت ثوران عام 1883، بدأت سلسلة من الانفجارات الأقل حجمًا في 20 مايو 1883. أطلق البركان أعمدة ضخمة من البخار والرماد حتى أواخر أغسطس.</p></section>
+<section class="part"><p>في 27 أغسطس، دمرت سلسلة من أربعة انفجارات ضخمة الجزيرة تقريبًا. كانت الانفجارات عنيفة للغاية لدرجة أنها سُمعت على بعد 3,110 كيلومتر (1,930 ميل) في بيرث، أستراليا الغربية، وفي جزيرة رودريغز بالقرب من موريشيوس، على بعد 4,800 كيلومتر (3,000 ميل). تم تسجيل موجة الضغط الناتجة عن الانفجار الثالث والأكثر عنفًا على الباروغرافات في جميع أنحاء العالم. سجلت العديد من أجهزة الباروغراف الموجة سبع مرات على مدار خمسة أيام: أربع مرات مع انتقال الموجة بعيدًا عن البركان إلى النقطة المقابلة لها، وثلاث مرات عائدة إلى البركان؛: 63 دارت الموجة حول الكرة الأرضية ثلاث مرات ونصف. تم دفع الرماد إلى ارتفاع 80 كم (260.000 قدم). وبحسب ما ورد أصيب الأشخاص الموجودون على بعد 160 كيلومترًا (100 ميل) بالصمم بسبب الثوران، وعانوا من آلام شديدة في الأذن وفقدان السمع الدائم. عند هذه المسافة، تم قياس شدة الصوت عند 172 ديسيبل، أي ما يعادل تقريبًا الصوت الناتج عن صواريخ مكوك الفضاء أثناء الإقلاع. تعرضت سفينة على بعد حوالي 64 كيلومترًا (40 ميلًا) من الجزيرة لموجة ضغط تساوي تقريبًا 190 ديسيبل، مما أدى إلى تمزق طبلة الأذن لأكثر من نصف الطاقم.</p></section>
+<section class="part"><p>وكان للآثار المجمعة لتدفقات الحمم البركانية والرماد البركاني وأمواج تسونامي نتائج كارثية في المنطقة وفي جميع أنحاء العالم. وسجلت السلطات الهولندية حصيلة وفيات بلغت 36417؛ وتقدر بعض المصادر العدد بأكثر من 120 ألفًا. هناك العديد من التقارير الموثقة عن مجموعات من الهياكل العظمية البشرية التي تطفو عبر المحيط الهندي على أطواف من الخفاف البركاني وتغسل على الساحل الشرقي لأفريقيا لمدة تصل إلى عام بعد ثوران البركان. انخفضت درجات الحرارة في الصيف في نصف الكرة الشمالي بمتوسط ​​0.4 درجة مئوية (0.72 درجة فهرنهايت) في ذلك العام.</p></section>
+<section class="part"><h2>أناك كراكاتوا</h2></section>
+<section class="part"><p>وفي تقريره عن الثوران، توقع فيربيك حدوث أي نشاط جديد في المنطقة التي كانت تقع بين بيربوواتان ودانان. أصبح هذا التنبؤ صحيحًا في 29 ديسمبر 1927، عندما أظهرت قبة الحمم البركانية تحت الماء في منطقة بيربوواتان دليلاً على الانفجارات (تم الإبلاغ عن حدث آخر في نفس المنطقة في يونيو 1927). ارتفع بركان جزيرة جديد فوق خط الماء بعد بضعة أيام. كانت الانفجارات في البداية عبارة عن خفاف ورماد، وسرعان ما تآكلت تلك الجزيرة والجزيرتين اللتين تلتهما. وفي نهاية المطاف، حطمت جزيرة رابعة، اسمها أناك كراكاتاو ("ابن كراكاتوا" بالإندونيسية)، المياه في أغسطس 1930 وأنتجت تدفقات الحمم البركانية بسرعة أكبر من قدرة الأمواج على تآكلها. شهدت أناك كراكاتوا عدة ثورانات بركانية طوال القرن التالي.</p></section>
+<section class="part"><p>في 22 ديسمبر 2018، أدى ثوران بركان أناك كراكاتوا إلى انهيار المخروط البركاني الرئيسي والجناح الجنوبي الغربي للبركان، مما تسبب في حدوث تسونامي مميت، مع وصول أمواج يصل ارتفاعها إلى خمسة أمتار إلى اليابسة. في 10 يناير 2019، استؤنف النشاط البركاني، مع حدوث ثوران صهامي في مايو 2019 حول الحفرة المعاد بناؤها حديثًا. استمرت الانفجارات الدورية حتى سبتمبر 2023 وفي يوليو وسبتمبر 2026. وقد عطلت أنشطة الصيد والمدارس والطيران في المنطقة المجاورة.</p></section>
+<section class="part"><h2>سياسي</h2></section>
+<section class="part"><p>في 2 أكتوبر 1883، بعد خمسة أسابيع من ثوران البركان، تعرض جندي هولندي للطعن بشكل متكرر على يد رجل ملتح يرتدي ملابس بيضاء بينما كان يدفع ثمن التبغ في بلدة سيرانج الصغيرة. لم يتم القبض على المعتدي مطلقًا، لكن رجلًا يرتدي ملابس مماثلة هاجم حارسًا في الحامية بعد ستة أسابيع، وألقى باللوم على الهولنديين في جلب الانتقام الإلهي إلى المنطقة. كان يُنظر إلى "الحماسة الدينية المتطرفة" التي لاحظها مستجوبو الرجل على نطاق واسع، ويشير المؤرخون إلى أنه تم استغلالها من قبل المحافظين المسلمين الصاعدين والقادة المناهضين للاستعمار (مثل عبد الكريم أمر الله) لإثارة ثورة فلاحي بانتن في عام 1888، واستغلال الضمير الهولندي الذي أصبح مضطربًا بسبب ماكس هافيلار والكشف اللاحق عن الانتهاكات.</p></section>
+<section class="part"><p>كان الانفجار أول كارثة طبيعية في التاريخ، وكانت آثارها محسوسة بشكل قاطع في جميع أنحاء العالم، وكان سببها معروفًا، بعد تطوير كابلات الاتصالات عبر المحيطات. يقترح وينشستر أن الكارثة تمثل ولادة عصر الوعي العالمي.</p></section>
+<section class="part"><h2>البحوث البيولوجية</h2></section>
+<section class="part"><p>أصبحت الجزر دراسة حالة رئيسية للجغرافيا الحيوية للجزيرة والسكان المؤسسين في نظام بيئي يتم بناؤه من الألف إلى الياء في بيئة يتم تنظيفها فعليًا.</p></section>
+<section class="part"><p>لم تتم دراسة الجزر أو مسحها بيولوجيًا إلا قليلاً قبل كارثة 1883 - لا يُعرف سوى مجموعتين بيولوجيتين قبل عام 1883: واحدة من عينات النباتات والجزء الآخر من مجموعة الأصداف. من الأوصاف والرسومات التي قدمتها سفينة HMS Discovery، يبدو أن النباتات كانت تمثل غابة ذروة استوائية نموذجية في جزيرة جاوا. الحيوانات الموجودة قبل عام 1883 غير معروفة فعليًا، ولكنها ربما كانت نموذجية للجزر الصغيرة في المنطقة.</p></section>
+<section class="part"><h2>الدراسات النباتية</h2></section>
+<section class="part"><p>من منظور بيولوجي، تشير مشكلة كراكاتاو إلى مسألة ما إذا كانت الجزر قد تم تعقيمها بالكامل بسبب ثوران عام 1883 أو ما إذا كانت بعض الحياة الأصلية قد نجت. عندما وصل الباحثون الأوائل إلى الجزر في مايو 1884، كان الشيء الحي الوحيد الذي عثروا عليه هو عنكبوت في شق على الجانب الجنوبي من راكاتا. ومع ذلك، سرعان ما أعادت الحياة استعمار الجزر؛ وجدت زيارة فيربيك في أكتوبر 1884 أن براعم العشب تنمو بالفعل. كان الجانب الشرقي من الجزيرة مغطى بالأشجار والشجيرات على نطاق واسع، ويُفترض أنه تم إحضارها إلى هناك كبذور تجرفها تيارات المحيط أو تحملها فضلات الطيور (أو يجلبها السكان الأصليون والباحثون العلميون). ومع ذلك، فإن النظام البيئي الزهري في راكاتا معرض إلى حد كبير للعوامل البيئية، وقد تضرر بسبب الانفجارات الأخيرة في أناك كراكاتاو.</p></section>
+<section class="part"><h2>إشغال هاندل</h2></section>
+<section class="part"><p>في عام 1914، كانت الخطط لتخصيص راكاتا كمحمية طبيعية. في عام 1916، حصل يوهان هاندل، "جامع الخفاف" الألماني، على تصريح لاستخراج الخفاف، رغم "اعتراضات المجتمع القوية"، على ما يبدو للهروب من الحرب العالمية الأولى. كان من المقرر أن يكون عقد إيجاره الذي تبلغ مساحته 8.7 كيلومتر مربع (3.4 ميل مربع) (النصف الشرقي من الجزيرة بشكل أساسي) لمدة 30 عامًا. أقام هاندل على الساحل الجنوبي لراكاتا، حيث بنى منزلاً وزرع حديقة مع "أربع عائلات أوروبية وحوالي 30 من الحمّال". عثر هاندل على خشب غير محترق أسفل رواسب الرماد عام 1883 أثناء الحفر، كما تم العثور على مياه عذبة على عمق أقل من 5.5 متر (18 قدمًا). وبقي هو والوفد المرافق له هناك لمدة أربع سنوات، لكنهم غادروا بسبب "انتهاك شروط عقد الإيجار". ويُعتقد أن حزبه هو الذي أدخل الفأر الأسود إلى الجزيرة عن غير قصد، والذي انتشر بسرعة.</p></section>
+<section class="part"><h2>الحفظ</h2></section>
+<section class="part"><p>تم إعلان كراكاتوا كمحمية طبيعية في عام 1921، بما يتوافق مع فئة إدارة الاتحاد الدولي لحفظ الطبيعة Ia (محمية طبيعية صارمة). إلى جانب العديد من المحميات الطبيعية الأخرى، تم اقتراحها كمنتزه وطني في عام 1980. وفي عام 1991، تم إدراج "منتزه أوجونغ كولون الوطني ومحمية كراكاتاو الطبيعية" كموقع للتراث العالمي لليونسكو، مطابقًا للمعايير الطبيعية (7) و (x). تم إنشاء منتزه أوجونج كولون الوطني رسميًا في عام 1992، بما في ذلك كراكاتوا.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="centralia-pennsylvania">Centralia, Pennsylvania</a></div></div></div>
+
+<div class="rate" data-k="krakatoa" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=-6.102,105.423" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Krakatoa" target="_blank" rel="noopener">Wikipedia &mdash; Krakatoa</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Lithograph: Parker &amp; Coward, Britain;, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Krakatoa" target="_blank" rel="noopener">ويكيبيديا &mdash; Krakatoa</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Lithograph: Parker &amp; Coward, Britain;, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

@@ -1,0 +1,255 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Little Danes experiment" data-title-ar="حداث"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Little Danes experiment &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/little-danes-experiment"><meta property="og:url" content="https://strange-history.pages.dev/little-danes-experiment"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Little Danes experiment"><meta property="og:description" content="While the children were all supposed to be orphans, most were not.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Strange experiments" data-ar="تجارب غريبة">Strange experiments</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Strange experiments" data-ar="تجارب غريبة">Strange experiments</div><h1 data-en="Little Danes experiment" data-ar="حداث">Little Danes experiment</h1>
+<p class="hook" data-en="The little Danes experiment, also known simply as the experiment (Danish: eksperimentet), was a 1951 Danish operation where 22 Greenlandic Inuit children (known as &quot;experiment children&quot;; Danish: eksperimentbørn)…" data-ar="التجربة الدنماركية الصغيرة، المعروفة أيضاً ببساطة بالتجربة (الدانماركية: eksperimentet)، كانت عملية دانمركية 1951 حيث تم إرسال 22 طفل إنويت غرينلاندي (المعروف باسم &quot;أطفال التجارب&quot;؛ دانمركي: Experimentbürn) إلى…">The little Danes experiment, also known simply as the experiment (Danish: eksperimentet), was a 1951 Danish operation where 22 Greenlandic Inuit children (known as &quot;experiment children&quot;; Danish: eksperimentbørn)…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>4 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,037 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The little Danes experiment, also known simply as the experiment (Danish: eksperimentet), was a 1951 Danish operation where 22 Greenlandic Inuit children (known as &quot;experiment children&quot;; Danish: eksperimentbørn) were sent to Danish foster families in an attempt to re-educate them as &quot;little Danes&quot;. While the children were all supposed to be orphans, most were not. Six children were adopted while in Denmark, and sixteen returned to Greenland, only to be placed in Danish-speaking orphanages and never lived with their families again. Half of the children died in young adulthood and survivors experienced mental health disturbances. The government of Denmark officially apologised in 2020, after several years of demands from Greenlandic officials.</p></section>
+<section class="part"><h2>Background</h2></section>
+<section class="part"><p>Following World War II, Danish government officials and non-governmental organisations believed Greenlandic society was underdeveloped and sought to redesign it. Together with the Red Cross and Save the Children, they manufactured an experiment to create a system where Greenlandic children would be brought to the Danish mainland, learn Danish, be fostered by Danish families, and then come back to Greenland as &quot;little Danes&quot;: A population that was to become, according to the colonial studies researcher Claire Louise McLisky, the &quot;new ruling class of Greenlanders&quot;. The children were supposed to be selected by Greenlandic priests according to certain criteria: Around six years old, without mental or physical impairments, and orphaned.</p></section>
+<section class="part"><h2>Experiment</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Ingrid_of_Sweden_visits_children_at_Fedgaarden%2C_1951.jpg/250px-Ingrid_of_Sweden_visits_children_at_Fedgaarden%2C_1951.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Queen Ingrid visiting Fedgaarden in 1951 - Unknown authorUnknown author, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Ingrid_of_Sweden_visits_children_at_Fedgaarden%2C_1951.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Even though the participants selected were supposed to all be parentless and about six years old, priests could not find enough qualifying children. As a result, only six were orphans, and one child was nine years old when the experiment began. With the selections made, the MS Disko departed Nuuk in May 1951 carrying 22 Greenlandic Inuit children: thirteen boys and nine girls. They soon arrived in Copenhagen, Denmark—a country Helene Thiesen, one of the children, &quot;had never previously heard of&quot;. After being moved to a so-called holiday camp at Fedgaarden, operated by Save the Children, they were immediately placed in quarantine over fears they carried contagious diseases. This quarantine lasted the whole of the summer; there, Thiesen broke out with eczema. The queen of Denmark, Ingrid, visited the camp and took pictures with the children. Thiesen said she &quot;didn&#x27;t understand a thing&quot; of the queen&#x27;s visit, and that her general unease of the experiment showed through in the photo, in which &quot;none of us is smiling&quot;.</p></section>
+<section class="part"><p>The children were then placed in Danish foster families for over a year. There, they learned the Danish language and forgot Kalaallisut. They were supposed to be sent back to Nuuk after about six months, but the construction of the orphanage by the program stalled, and over the course of their yearlong stay in Denmark, six of them were adopted by Danish families.</p></section>
+<section class="part"><h2>Aftermath and apology</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Children_play_at_a_Danish_Red_Cross-run_orphanage_in_Greenland.jpg/250px-Children_play_at_a_Danish_Red_Cross-run_orphanage_in_Greenland.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Children at the Greenlandic orphanage - Unknown authorUnknown author, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Children_play_at_a_Danish_Red_Cross-run_orphanage_in_Greenland.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Sixteen children returned to Greenland, while six were adopted by Danish families. Those who returned to Greenland were &quot;top class&quot; according to archival documents. None of them were to ever live with their families again, and even if they could, they could no longer speak the same language. They were placed into the orphanage, only permitted (alongside their Greenlandic Inuit staff) to speak Danish; this policy was to distill the &quot;benefits&quot; of Danish living to the children. By 1960, all of the children had vacated their orphanage, and sixteen of the 22 children lived outside of Greenland for most of their lives. About half of the children experienced mental health disturbances, substance abuse, and suicide attempts over the course of their lives, and half of the children died in young adulthood. They experienced extensive cultural isolation and social alienation, and Thiesen said they &quot;lost their sense of purpose in life&quot;. Modified forms of the experiment were held in the 1960s and 1970s, where children would go to Denmark only for a short while, and then be returned to their families; these experiments also negatively affected the children.</p></section>
+<section class="part"><p>In 1996, a Danish archivist told Thiesen for the first time that she was a participant in an experiment, and in 1998, the Danish Red Cross shared its &quot;regret&quot; for it. In 2009, the prime minister of Greenland, Kuupik Kleist, demanded an apology from the Danish government, saying the experiment is a &quot;classic colonial case&quot;. The same demand was also made by the Social Democrats of Denmark, calling it a &quot;black chapter&quot; for the nation, alongside requests for an investigating commission of the experiment. Despite these calls, no apology was made by Lars Løkke Rasmussen, the prime minister of Denmark, who said instead: &quot;History cannot be changed. The government regards the colonial period as a closed part of our shared history. We must be pleased with the fact that times have changed.&quot; Conversely, Save the Children apologised for the experiment, while also saying that they may have intentionally destroyed their documents relating to it; they apologised again in 2015, with the general secretary saying they &quot;will never enter into a cooperation of this nature with the authorities&quot;. Just as Rasmussen refused to apologise, so too did following prime ministers of Denmark, and Helle Thorning-Schmidt declined to participate in an investigation. In 2019, two Greenlandic members of the Folketing made demands: Aaja Chemnitz (Inuit Ataqatigiit) demanded that an apology be made, and Ineqi Kielsen (Siumut) demanded that an investigating commission be made. As a result of Kielsen&#x27;s request, Rasmussen agreed with Greenlandic prime minister Kim Kielsen to create a commission, though he again refused to make an apology.</p></section>
+<section class="part"><p>The next year, after waiting for the commission&#x27;s report, the government of Denmark and its prime minister, Mette Frederiksen, officially apologised for the little Danes experiment. There were only six surviving members of the experiment, among them Helene Thiesen, then 76 years old, who had been a proponent of officially recognising it.[D] In December 2021, the survivors sued for 250,000 kroner (US$38,000) in compensation from Denmark for &quot;violation of current Danish law and human rights&quot;; Astrid Krag, the Danish minister for social affairs, said the government was &quot;in dialogue&quot; with their lawyers, though she stressed the most important aspect for Denmark &quot;has been an official apology&quot;. In March 2022, the government announced that the six surviving experiment members will receive a face-to-face apology from the prime minister and their requested compensation of 250,000 kroner; Frederiksen traveled to Nuuk to apologise in a speech.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>التجربة الدنماركية الصغيرة، المعروفة أيضاً ببساطة بالتجربة (الدانماركية: eksperimentet)، كانت عملية دانمركية 1951 حيث تم إرسال 22 طفل إنويت غرينلاندي (المعروف باسم &quot;أطفال التجارب&quot;؛ دانمركي: Experimentbürn) إلى الأسر الحاضنة الدانمركية في محاولة لإعادة تعليمهم كـ &quot;الدانماركيين الصغار&quot;. وفي حين كان من المفترض أن يكون الأطفال جميعا أيتاما، فإن معظمهم لم يكونوا كذلك. وتم تبني ستة أطفال في الدانمرك، وعاد ستة عشر طفلا إلى غرينلاند، فقط ليودعوا في دور الأيتام الناطقة بالدانمركية ولا يعيشون أبدا مع أسرهم مرة أخرى. وتوفي نصف الأطفال في سن البلوغ وتعرض الناجيات لاضطرابات صحية عقلية. حكومة الدنمارك إعتذارت رسمياً في عام 2020 بعد عدة سنوات من المطالب من المسؤولين الغرينلانديين</p></section>
+<section class="part"><h2>أولاً - معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات معلومات</h2></section>
+<section class="part"><p>وفي أعقاب الحرب العالمية الثانية، كان المسؤولون الحكوميون والمنظمات غير الحكومية الدانمركية يعتقدون أن مجتمع غرينلاند متخلف، ويسعى إلى إعادة تصميمه. إلى جانب الصليب الأحمر و إنقاذ الطفولة، قاموا بصنع تجربة لإنشاء نظام حيث يتم جلب الأطفال الغرينلانديين إلى البر الدنيماركي، تعلم الدنمارك، وتبنيهم من قبل الأسر الدانمركية، ثم يعودون إلى غرينلاند كـ &quot;الدنماركيين الصغار&quot;: سكان كانوا سيصبحون، وفقاً للدراسات الاستعمارية الباحثة كلير لويز ماكليسكي، &quot;الطبقة الحاكمة الجديدة للغرينلانديين&quot;. وكان من المفترض أن يختار الكهنة في غرينلاند الأطفال وفقاً لمعايير معينة: حوالي ست سنوات من العمر، بدون إعاقة عقلية أو بدنية، ويتم.</p></section>
+<section class="part"><h2>تجربة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Ingrid_of_Sweden_visits_children_at_Fedgaarden%2C_1951.jpg/250px-Ingrid_of_Sweden_visits_children_at_Fedgaarden%2C_1951.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Queen Ingrid visiting Fedgaarden in 1951 - Unknown authorUnknown author, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Ingrid_of_Sweden_visits_children_at_Fedgaarden%2C_1951.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>ورغم ان المشاركين المختارين كان من المفترض ان يكونوا جميعا بلا والد وحوالي ست سنوات من العمر ، لم يتمكن الكهنة من ايجاد اولاد مؤهلين بما فيه الكفاية. ونتيجة لذلك، لم يكن هناك سوى ستة أيتام، وكان طفل واحد في التاسعة من عمره عندما بدأت التجربة. ومع الاختيارات التي تم اختيارها، غادرت وزارة الصحة الديسكو نوك في أيار/مايو 1951 حاملة 22 طفلا من شعب الإنويت الغرينلاندي: ثلاثة عشر صبيا وتسع فتيات. وسرعان ما وصلوا إلى كوبنهاغن، الدنمرك - بلد هيلين ثيسين، أحد الأطفال، &quot;لم يسبق أن سمعت به من قبل&quot;. وبعد نقلهم إلى ما يسمى بمخيم عطلة في فيدغاردن، الذي يديره صندوق إنقاذ الطفولة، وُضعوا فوراً في الحجر الصحي بسبب مخاوف من إصابتهم بأمراض معدية. هذا الحجر استمر طوال الصيف، هناك، ثيزن انفجر مع اكزيما. وقامت ملكة الدانمرك، إنغريد، بزيارة المخيم وأخذت صورا مع الأطفال. قال ثايزن أنها &quot;لا تفهم شيئاً&quot; من زيارة الملكة، وأن عدم رضاها العام عن التجربة التي ظهرت خلال الصورة، والتي &quot;لا أحد منا يبتسم&quot;.</p></section>
+<section class="part"><p>ثم يوضع الأطفال في أسر حاضنة دانمركية لمدة تزيد على سنة. هناك تعلموا اللغة الدانمركية ونسيوا كالاليسوت وكان من المفترض أن يعادوا إلى نوك بعد نحو ستة أشهر، ولكن بناء دار الأيتام من قبل البرنامج توقف، وعلى مدى إقامتهم في الدانمرك لمدة عام، كانت ستة منهم قد تبنتهم أسر دانمركية.</p></section>
+<section class="part"><h2>بعد الثمان والاعتذار</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Children_play_at_a_Danish_Red_Cross-run_orphanage_in_Greenland.jpg/250px-Children_play_at_a_Danish_Red_Cross-run_orphanage_in_Greenland.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Children at the Greenlandic orphanage - Unknown authorUnknown author, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Children_play_at_a_Danish_Red_Cross-run_orphanage_in_Greenland.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وعاد ستة عشر طفلا إلى غرينلاند، بينما اعتمدت الأسر الدانمركية ستة أطفال. أولئك الذين عادوا إلى غرينلاند كانوا &quot;الطبقة العليا&quot; وفقاً لوثائق المحفوظات. ولا يجوز لأي منهم أن يعيش مع أسرته مرة أخرى، وحتى لو استطاعوا، فإنهم لا يستطيعون بعد الآن أن يتكلموا نفس اللغة. وقد وضعوا في دار الأيتام، ولم يسمح لهم إلا (إلى جانب موظفيهم من الإنويت الغرينلاندي) بالتحدث باللغة الدانمركية؛ وكانت هذه السياسة هي إزالة &quot;منافع&quot; حياة الدانمرك للأطفال. وبحلول عام 1960، كان جميع الأطفال قد أخلوا دار الأيتام، وكان ستة عشر طفلا من الأطفال الـ 22 يعيشون خارج غرينلاند لمعظم حياتهم. وتعرض نصف الأطفال تقريباً لاضطرابات صحية عقلية، وإساءة استعمال المخدرات، ومحاولات انتحارية طوال حياتهم، وتوفي نصف الأطفال في سن البلوغ. لقد عانوا من عزلة ثقافية واسعة وعزلة اجتماعية، وقال ثايسن إنهم &quot;فقدوا إحساسهم بالهدف في الحياة&quot;. وقد أجريت أشكال معدلة من التجربة في الستينات والسبعينات، حيث يذهب الأطفال إلى الدانمرك لفترة قصيرة فقط، ثم يعادون إلى أسرهم؛ وأثرت هذه التجارب سلباً على الأطفال أيضاً.</p></section>
+<section class="part"><p>في عام 1996، أخبر أحد الأرشيفات الدانمركية لثيسن لأول مرة أنها كانت مشاركة في تجربة، وفي عام 1998، شارك الصليب الأحمر الدنمركي &quot;الندم&quot; الخاص به. في عام 2009، طلب رئيس وزراء غرينلاند، كوبيك كليست، اعتذارا من الحكومة الدانمركية، قائلا إن التجربة هي &quot;حالة استعمارية كلاسيكية&quot;. نفس الطلب أيضاً من قبل الديمقراطيين الاجتماعيين في الدنمارك، وتسميه &quot;فصل أسود&quot; للأمة، بالإضافة إلى طلبات لجنة تحقيق من التجربة. ورغم هذه النداءات، لم يقدم لارس لوكي راسموسن، رئيس وزراء الدانمرك، أي اعتذار، فقال بدلا من ذلك: &quot; لا يمكن تغيير التاريخ. تعتبر الحكومة الفترة الاستعمارية جزءاً مغلقاً من تاريخنا المشترك لابد أن نكون سعداء بحقيقة أن الزمن قد تغير.&quot; على العكس من ذلك، اعتذرت منظمة إنقاذ الطفولة عن التجربة، بينما قالت أيضاً أنهم ربما قاموا عمداً بتدمير وثائقهم المتصلة بها؛ واعتذروا مرة أخرى في عام 2015 مع الأمين العام قائلاً &quot;لن يدخلوا أبداً في تعاون من هذا القبيل مع السلطات&quot;. تماما كما رفض راسموسن الاعتذار، وكذلك أيضا بعد رؤساء وزراء الدانمرك، ورفض هيلي ثورننغ-شميدت المشاركة في تحقيق. وفي عام 2019، طالب اثنان من سكان غرينلاند من أعضاء البرلمان: أديا شمنيتز (Inuit Ataqatigiit) بتقديم اعتذار، وطالب إينيكي كيلسن (Siumut) بتقديم لجنة تحقيق. نتيجة لطلب كيلسن، وافق راسموسن مع رئيس الوزراء غرينلاندي كيم كيلسن لإنشاء لجنة، على الرغم من أنه رفض مرة أخرى لتقديم اعتذار.</p></section>
+<section class="part"><p>في العام التالي، بعد انتظار تقرير اللجنة، اعتذرت رسمياً حكومة الدنمارك ورئيس وزرائها، ميت فريدريكسن، عن التجربة الدنماركية الصغيرة. كان هناك ستة أعضاء فقط على قيد الحياة من التجربة، من بينهم هيلين ثيسن، ثم 76 عاما، التي كانت من مؤيدي الاعتراف رسميا بها. [D] في ديسمبر 2021، رفع الناجون دعوى للحصول على 250،000 كرونة (38000 دولار أمريكي) في تعويض من الدانمرك عن &quot;انتهاك القانون الدانمركي الحالي وحقوق الإنسان&quot;؛ أستريد كراغ، وزير الشؤون الاجتماعية الدانمركي، قال الحكومة كانت &quot;في حوار&quot; مع محاميهم، رغم أنها شددت على الجانب الأكثر أهمية بالنسبة للدانمرك &quot;كان اعتذارا رسميا&quot;. في مارس 2022 أعلنت الحكومة أن الأعضاء الستة الناجين من التجربة سوف يتلقون اعتذارا وجها لوجه من رئيس الوزراء و تعويضهم المطلوب بمبلغ 250 ألف كرونر؛ سافر فريدريكسن إلى نوك للاعتذار في خطاب.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="desert-rock-exercises">Desert Rock exercises</a></div></div></div>
+
+<div class="rate" data-k="little-danes-experiment" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Little_Danes_experiment" target="_blank" rel="noopener">Wikipedia &mdash; Little Danes experiment</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Little_Danes_experiment" target="_blank" rel="noopener">ويكيبيديا &mdash; Little Danes experiment</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

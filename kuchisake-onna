@@ -1,0 +1,261 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Kuchisake-onna" data-title-ar="Kuchisake-onna"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kuchisake-onna &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/kuchisake-onna"><meta property="og:url" content="https://strange-history.pages.dev/kuchisake-onna"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Kuchisake-onna"><meta property="og:description" content="Described as the malicious, cursed spirit, or onryō, of a woman, she partially covers her face with a mask or other item to hide her scar and carries a pair of scissors, a knife, or some other sharp object.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/2/2c/Shungyosai_Tayu-no-kao.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Folklore" data-ar="الفولكلور">Folklore</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Shungyosai_Tayu-no-kao.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Folklore" data-ar="الفولكلور">Folklore</div><h1 data-en="Kuchisake-onna" data-ar="Kuchisake-onna">Kuchisake-onna</h1>
+<p class="hook" data-en="Kuchisake-onna (口裂け女; &#x27;Slit-Mouthed Woman&#x27;) is a malevolent figure in Japanese urban legends and folklore." data-ar="">Kuchisake-onna (口裂け女; &#x27;Slit-Mouthed Woman&#x27;) is a malevolent figure in Japanese urban legends and folklore.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>6 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,329 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Kuchisake-onna (口裂け女; &#x27;Slit-Mouthed Woman&#x27;) is a malevolent figure in Japanese urban legends and folklore. Described as the malicious, cursed spirit, or onryō, of a woman, she partially covers her face with a mask or other item to hide her scar and carries a pair of scissors, a knife, or some other sharp object. She is most often described as a tall woman of about 175–180 cm (or 5’9-5’11 ft); however, some people believe she is up to 243.84 cm (or 8ft) tall, having long straight black hair, white hands, pale skin, and otherwise being considered beautiful (except for her scar).</p></section>
+<section class="part"><p>According to popular legend, she asks potential victims if they think she is beautiful. If they respond with &quot;no,&quot; she will either kill them with her long medical scissors on the spot or wait until nightfall and murder them in their sleep. If they say &quot;yes,&quot; she will reveal that the corners of her mouth are slit from ear to ear, and she will then repeat her question. If the individual responds with &quot;no,&quot; she will kill them with her weapon, and if they say &quot;yes&quot; hesitantly, she will cut the corners of their mouth in such a way that resembles her own disfigurement. Methods that can be used to survive an encounter with Kuchisake-onna include answering her question by describing her appearance as &quot;average.&quot;</p></section>
+<section class="part"><p>The Kuchisake-onna legend has been described as dating back to the 17th to 19th centuries, during Japan&#x27;s Edo period. The modern story of Kuchisake-onna originates from 1978 but only became popular in the summer of 1979, when several newspapers and magazines reported on the legend, and rumors surrounding it spread throughout the country, leading to young children being accompanied by groups of adults while walking home from school.</p></section>
+<section class="part"><h2>Legend and variations</h2></section>
+<section class="part"><p>The legend says Kuchisake-onna was a woman who was mutilated during her life, with her mouth being slit from ear to ear. In the most common version of the story in Japan, her appearance came as a result of an attack by a jealous woman, often her sister, or a botched plastic surgery or dental procedure; in the West, the most common version says that Kuchisake-onna was the adulterous wife or a mistress of a samurai during her life. She grew lonely because the samurai was always away from home fighting, and began having affairs with men around the town. When the samurai heard of her actions, he was outraged. As punishment for her infidelity, her husband sliced the corners of her mouth from ear to ear. In other versions, her mouth is filled with numerous sharp teeth.</p></section>
+<section class="part"><p>After her death, the woman returned as a vengeful spirit, or onryō. As an onryō, she covers her mouth with a cloth mask (often specified as a surgical mask), or in some iterations, a hand fan or handkerchief. She carries a sharp instrument with her, which has been described as a knife, a machete, a scythe, or a large pair of scissors. She is also described as having supernatural speed. She is said to ask potential victims if they think she is attractive, often phrased as &quot;Watashi, kirei?&quot; (which translates to &quot;Am I pretty?&quot; or &quot;Am I beautiful?&quot;). If the person answers &quot;no,&quot; she will kill them with her weapon, and if the person answers &quot;yes,&quot; she will reveal her mutilated mouth. She then repeats her question (or asks &quot;Kore demo?&quot; which translates to &quot;Even with this?&quot; or &quot;Even now?&quot;) and if the person responds with &quot;no&quot; or screams in fright, she will kill the person with her weapon. If the response is &quot;yes,&quot; she will slice the corners of the person&#x27;s mouth from ear to ear, resembling her own disfigurement.</p></section>
+<section class="part"><p>An individual can survive an encounter with Kuchisake-onna by using one of several methods. In some versions of the legend, Kuchisake-onna will leave the potential victim alone if they answer &quot;yes&quot; to both of her questions, though in other versions, she will visit the individual&#x27;s residence later that night and murder the person while sleeping. Another tactic is to say that the individual is running late and she will simply bow and apologize, allowing the individual to pass. Other survival tactics include replying to Kuchisake-onna&#x27;s question by describing her appearance as &quot;average&quot;, giving the individual enough time to run away; distracting her by giving her money or hard candies, particularly the variety of candy known as bekko ame [ja], made of caramelised sugar (or throwing them in her direction, as she will stop to pick them up); or by saying the word &quot;pomade&quot; three times.</p></section>
+<section class="part"><h2>History</h2></section>
+<section class="part"><p>Author and folklorist Matthew Meyer has described the Kuchisake-onna legend as having roots dating back to Japan&#x27;s Edo period, which spanned from the 17th to 19th centuries but Japanese literature professor Iikura Yoshiyuki believes it dates from the 1970s. The most accepted idea of its origins is that it comes from the Gifu Prefecture in 1978.</p></section>
+<section class="part"><p>In print, the legend of Kuchisake-onna dates back to at least as early as 1979. The legend was reported in such publications as the Gifu Prefecture newspaper Gifu Nichi Nichi Shinbun on 26 January 1979, the weekly publication Shukan Asahi on 23 March 1979, and the weekly news magazine Shukan Shincho on 5 April 1979. Rumors about Kuchisake-onna spread throughout Japan, which led to young children sometimes being accompanied by members of parent–teacher association groups while walking home from school.</p></section>
+<section class="part"><p>Historian and manga author Shigeru Mizuki considered Kuchisake-onna to be an example of a yōkai, a term that can refer to a variety of supernatural monsters, spirits, and demons in Japanese folklore. According to Zack Davisson, a translator of many of Mizuki&#x27;s works, &quot;When Mizuki put her in one of his newest yokai encyclopedias, that&#x27;s when she was officially considered a yokai.&quot;</p></section>
+<section class="part"><h2>In popular culture</h2></section>
+<section class="part"><p>Kuchisake-onna has appeared in live-action films, as well as in manga, anime, and video games. The character appears in the 1994 animated film Pom Poko, produced by Studio Ghibli, and later appears in the 1996 live-action short film Kuchisake-onna, directed by Teruyoshi Ishii. She is the antagonist in Kanako Inuki&#x27;s horror manga oneshot Kuchisake-onna Densetsu and its sequel Mama wa Kuchisake-onna, both were first published in the magazine Suspense &amp; Horror, these stories were included in the 2-volume anthology Kuchisake-onna Densetsu. Kuchisake-onna is also mentioned in the 1998 film Ring, directed by Hideo Nakata. In 2007, the film Carved: The Slit-Mouthed Woman (also known under the titles Kuchisake-onna or A Slit-Mouthed Woman), directed by Kōji Shiraishi and featuring Miki Mizuno as Kuchisake-onna, was released. The film was followed by Carved 2: The Scissors Massacre (also known as Kuchisake-onna 2) and The Slit-Mouthed Woman 0: The Beginning (or Kuchisake-onna 0: Biginingu), both of which were released in 2008. The Kuchisake-onna character later appeared in the 2012 films Kuchisake-onna Returns and found-footage mockumentary Senritsu Kaiki File Kowasugi File 01: Operation Capture the Slit-Mouthed Woman. The Kuchisake-onna also the main character in Sensei! Kuchisake-onna desu! She has also made an appearance as a cursed spirit, summoned by Geto Suguru in Jujutsu Kaisen.</p></section>
+<section class="part"><p>Kuchisake-onna is the main female character of the manga Even If You Slit My Mouth by Akari Kajimoto. Kuchisake-onna is also featured in Dandadan, Jujutsu Kaisen, and in the webcomic Mob Psycho 100. Kuchisake-onna was the basis for a character that appears in &quot;Danse Vaudou&quot;, an episode of the American DC superhero television series Constantine.</p></section>
+<section class="part"><p>An enemy called Scissor Woman, inspired by Kuchisake-onna, appears in the video game World of Horror. Kuchisake-onna also appears as a moderately strong enemy in the game Ghostwire: Tokyo. She has two different forms: in the first one she has a long white coat, a large white hat, and is wearing a surgical mask. In her second form, her coat turns to red, and she drops both the hat and the mask, revealing her slit mouth. In both forms she uses a long pair of scissors to attack the player. A Kuchisake-onna named Sakura also appears in the upcoming platform fighter Royalty Free-For-All. She attacks using scissors and ghostly movement.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>Kuchisake-onna (口裂け女؛ 'المرأة ذات الفم المشقوق') هي شخصية خبيثة في الأساطير والفولكلور الحضري الياباني. توصف بأنها الروح الخبيثة الملعونة، أو أوريو، للمرأة، وهي تغطي وجهها جزئيًا بقناع أو أي شيء آخر لإخفاء ندبتها وتحمل مقصًا أو سكينًا أو أي أداة حادة أخرى. غالبًا ما توصف بأنها امرأة طويلة القامة يبلغ طولها حوالي 175-180 سم (أو 5'9-5'11 قدمًا) ؛ ومع ذلك، يعتقد بعض الناس أن طولها يصل إلى 243.84 سم (أو 8 أقدام)، ولها شعر أسود طويل مستقيم، وأيدي بيضاء، وبشرة شاحبة، وتعتبر جميلة (باستثناء ندبتها).</p></section>
+<section class="part"><p>وفقا للأسطورة الشعبية، فإنها تسأل الضحايا المحتملين إذا كانوا يعتقدون أنها جميلة. إذا أجابوا بـ "لا"، فسوف تقتلهم بمقصها الطبي الطويل على الفور أو تنتظر حتى حلول الظلام وتقتلهم أثناء نومهم. إذا قالوا "نعم"، فسوف تكشف أن زوايا فمها مشقوقة من الأذن إلى الأذن، ثم تكرر سؤالها. إذا أجاب الفرد بـ "لا" فسوف تقتلهم بسلاحها، وإذا أجابوا بـ "نعم" بتردد، فسوف تقطع زوايا أفواههم بطريقة تشبه تشوهها. تشمل الأساليب التي يمكن استخدامها للنجاة من مواجهة كوتشيساكي-أونا الإجابة على سؤالها من خلال وصف مظهرها بأنه "متوسط".</p></section>
+<section class="part"><p>تم وصف أسطورة Kuchisake-onna بأنها تعود إلى القرن السابع عشر إلى القرن التاسع عشر، خلال فترة إيدو في اليابان. تعود قصة كوتشيساكي-أونا الحديثة إلى عام 1978 ولكنها لم تصبح مشهورة إلا في صيف عام 1979، عندما نشرت العديد من الصحف والمجلات تقارير عن الأسطورة، وانتشرت الشائعات المحيطة بها في جميع أنحاء البلاد، مما أدى إلى اصطحاب الأطفال الصغار مع مجموعات من البالغين أثناء عودتهم من المدرسة إلى المنزل.</p></section>
+<section class="part"><h2>الأسطورة والاختلافات</h2></section>
+<section class="part"><p>تقول الأسطورة إن كوتشيساكي-أونا كانت امرأة تعرضت للتشويه خلال حياتها، حيث تم شق فمها من الأذن إلى الأذن. في النسخة الأكثر شيوعًا من القصة في اليابان، جاء ظهورها نتيجة لهجوم من قبل امرأة غيورة، غالبًا ما تكون أختها، أو نتيجة لعملية تجميل فاشلة أو إجراء أسنان؛ في الغرب، تقول النسخة الأكثر شيوعًا أن كوتشيساكي أونا كانت زوجة زانية أو عشيقة للساموراي خلال حياتها. لقد أصبحت وحيدة لأن الساموراي كان دائمًا بعيدًا عن القتال في المنزل، وبدأت في إقامة علاقات مع الرجال في جميع أنحاء المدينة. عندما سمع الساموراي بأفعالها، غضب. وكعقاب لها على خيانتها، قام زوجها بتقطيع زوايا فمها من الأذن إلى الأذن. وفي إصدارات أخرى، يمتلئ فمها بالعديد من الأسنان الحادة.</p></section>
+<section class="part"><p>بعد وفاتها، عادت المرأة كروح انتقامية، أو أوريو. باعتبارها أوريو، تغطي فمها بقناع من القماش (غالبًا ما يتم تحديده كقناع جراحي)، أو في بعض التكرارات، بمروحة يد أو منديل. تحمل معها أداة حادة توصف بأنها سكين أو منجل أو منجل أو مقص كبير. توصف أيضًا بأنها تتمتع بسرعة خارقة للطبيعة. يقال إنها تسأل الضحايا المحتملين عما إذا كانوا يعتقدون أنها جذابة، وغالبًا ما يتم صياغتها على أنها "واتاشي، كيري؟" (والتي تُترجم إلى "هل أنا جميلة؟" أو "هل أنا جميلة؟"). إذا أجاب الشخص بـ "لا" فسوف تقتله بسلاحها، وإذا أجاب الشخص بـ "نعم" فسوف تكشف عن فمها المشوه. ثم تكرر سؤالها (أو تسأل "Kore demo؟" والذي يترجم إلى "حتى مع هذا؟" أو "حتى الآن؟") وإذا أجاب الشخص بـ "لا" أو صرخ في خوف، فسوف تقتل الشخص بسلاحها. إذا كان الجواب "نعم"، فإنها ستقطع زوايا فم الشخص من الأذن إلى الأذن، مما يشبه تشوهها.</p></section>
+<section class="part"><p>يمكن لأي فرد أن ينجو من مواجهة Kuchisake-onna باستخدام إحدى الطرق العديدة. في بعض إصدارات الأسطورة، ستترك كوتشيساكي-أونا الضحية المحتملة بمفردها إذا أجابت بـ "نعم" على كلا السؤالين، على الرغم من أنها في إصدارات أخرى، ستزور مسكن الفرد في وقت لاحق من تلك الليلة وتقتل الشخص أثناء نومه. هناك تكتيك آخر يتمثل في القول إن الفرد متأخر وأنه ببساطة سوف ينحني ويعتذر، مما يسمح للفرد بالمرور. تتضمن أساليب البقاء الأخرى الرد على سؤال كوتشيساكي-أونا من خلال وصف مظهرها بأنه "متوسط"، مما يمنح الفرد وقتًا كافيًا للهروب؛ تشتيت انتباهها عن طريق إعطائها المال أو الحلوى الصلبة، ولا سيما مجموعة الحلوى المتنوعة المعروفة باسم bekko ame [جا]، المصنوعة من السكر بالكراميل (أو رميها في اتجاهها، حيث ستتوقف لالتقاطها)؛ أو بقول كلمة "دهن" ثلاث مرات.</p></section>
+<section class="part"><h2>التاريخ</h2></section>
+<section class="part"><p>وصف المؤلف والفولكلوري ماثيو ماير أسطورة كوتشيساكي-أونا بأن لها جذور تعود إلى فترة إيدو في اليابان، والتي امتدت من القرن السابع عشر إلى القرن التاسع عشر، لكن أستاذ الأدب الياباني إيكورا يوشيوكي يعتقد أنها تعود إلى السبعينيات. الفكرة الأكثر قبولًا عن أصولها هي أنها تأتي من محافظة جيفو في عام 1978.</p></section>
+<section class="part"><p>في المطبوعات، تعود أسطورة كوتشيساكي-أونا إلى عام 1979 على الأقل. وقد تم ذكر الأسطورة في منشورات مثل صحيفة محافظة جيفو جيفو نيشي نيتشي شينبون في 26 يناير 1979، والنشرة الأسبوعية شوكان أساهي في 23 مارس 1979، والمجلة الإخبارية الأسبوعية شوكان شينشو في 5 أبريل 1979. انتشرت الشائعات حول كوتشيساكي-أونا في جميع أنحاء اليابان، والتي أدى ذلك إلى أن يكون الأطفال الصغار في بعض الأحيان برفقة أعضاء مجموعات جمعية الآباء والمعلمين أثناء عودتهم من المدرسة إلى المنزل.</p></section>
+<section class="part"><p>اعتبر المؤرخ ومؤلف المانجا شيجيرو ميزوكي أن كوتشيساكي أونا هو مثال على يوكاي، وهو مصطلح يمكن أن يشير إلى مجموعة متنوعة من الوحوش والأرواح والشياطين الخارقة للطبيعة في الفولكلور الياباني. وفقًا لزاك دافيسون، مترجم العديد من أعمال ميزوكي، "عندما وضعها ميزوكي في إحدى أحدث موسوعات اليوكاي، عندها تم اعتبارها يوكاي رسميًا."</p></section>
+<section class="part"><h2>في الثقافة الشعبية</h2></section>
+<section class="part"><p>ظهر Kuchisake-onna في أفلام الحركة الحية، وكذلك في المانجا والأنمي وألعاب الفيديو. ظهرت الشخصية في فيلم الرسوم المتحركة عام 1994 بوم بوكو، من إنتاج ستوديو جيبلي، وظهرت لاحقًا في الفيلم القصير المباشر لعام 1996 كوتشيساكي أونا، من إخراج تيرويوشي إيشي. إنها الخصم في مانجا الرعب Oneshot Kuchisake-onna Densetsu لـ Kanako Inuki وتكملة لها Mama wa Kuchisake-onna، وكلاهما نُشر لأول مرة في مجلة Suspense &amp; Horror، وتم تضمين هذه القصص في مختارات Kuchisake-onna Densetsu المكونة من مجلدين. تم ذكر كوتشيساكي-أونا أيضًا في فيلم Ring عام 1998، من إخراج هيديو ناكاتا. في عام 2007، تم إصدار الفيلم المنحوت: المرأة ذات الفم المشقوق (المعروف أيضًا تحت عنوان كوتشيساكي أونا أو المرأة ذات الفم المشقوق)، من إخراج كوجي شيراشي ويضم ميكي ميزونو في دور كوتشيساكي أونا. تبع الفيلم فيلم Carved 2: The Scissors Massacre (المعروف أيضًا باسم Kuchisake-onna 2) والمرأة ذات الفم المشقوق 0: البداية (أو Kuchisake-onna 0: Biginingu)، وكلاهما تم إصدارهما في عام 2008. ظهرت شخصية Kuchisake-onna لاحقًا في أفلام 2012 بعنوان Kuchisake-onna Returns والفيلم الوثائقي الساخر الذي تم العثور عليه. Senritsu Kaiki File Kowasugi File 01: عملية القبض على المرأة ذات الفم المشقوق. Kuchisake-onna أيضًا الشخصية الرئيسية في Sensei! كوتشيساكي-أونا ديسو! لقد ظهرت أيضًا على أنها روح ملعونة، تم استدعاؤها بواسطة Geto Suguru في Jujutsu Kaisen.</p></section>
+<section class="part"><p>Kuchisake-onna هي الشخصية الأنثوية الرئيسية في مانجا حتى لو قمت بشق فمي من تأليف أكاري كاجيموتو. يظهر Kuchisake-onna أيضًا في Dandadan وJujutsu Kaisen وفي webcomic Mob Psycho 100. كان Kuchisake-onna أساسًا للشخصية التي تظهر في "Danse Vaudou"، وهي حلقة من المسلسل التلفزيوني الأمريكي DC للأبطال الخارقين قسطنطين.</p></section>
+<section class="part"><p>يظهر عدو يُدعى Scissor Woman، مستوحى من Kuchisake-onna، في لعبة الفيديو World of Horror. يظهر Kuchisake-onna أيضًا كعدو قوي إلى حد ما في اللعبة Ghostwire: Tokyo. لها شكلان مختلفان: في الأول ترتدي معطفًا أبيض طويلًا وقبعة بيضاء كبيرة وترتدي قناعًا جراحيًا. في شكلها الثاني، يتحول معطفها إلى اللون الأحمر، وتسقط القبعة والقناع، لتكشف عن فمها المشقوق. في كلا الشكلين تستخدم مقصًا طويلًا لمهاجمة اللاعب. يظهر أيضًا Kuchisake-onna المسمى Sakura في مقاتلة المنصات القادمة Royalty Free-For-All. إنها تهاجم باستخدام المقص والحركة الشبحية.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="hanako-san">Hanako-san</a></div></div></div>
+
+<div class="rate" data-k="kuchisake-onna" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Kuchisake-onna" target="_blank" rel="noopener">Wikipedia &mdash; Kuchisake-onna</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Hayami Shungyōsai (速水春暁斎, Japanese, *1767, †1823), Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Kuchisake-onna" target="_blank" rel="noopener">ويكيبيديا &mdash; Kuchisake-onna</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Hayami Shungyōsai (速水春暁斎, Japanese, *1767, †1823), Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

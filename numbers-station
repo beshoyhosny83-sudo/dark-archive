@@ -1,0 +1,339 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Numbers station" data-title-ar="Numbers station"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Numbers station &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/numbers-station"><meta property="og:url" content="https://strange-history.pages.dev/numbers-station"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Numbers station"><meta property="og:description" content="Most identified stations use speech synthesis to vocalize numbers, although digital modes such as phase-shift keying and frequency-shift keying, as well as Morse code transmissions, are also used.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Unexplained" data-ar="ظواهر غير مفسرة">Unexplained</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Unexplained" data-ar="ظواهر غير مفسرة">Unexplained</div><h1 data-en="Numbers station" data-ar="Numbers station">Numbers station</h1>
+<p class="hook" data-en="A numbers station is a shortwave radio station characterized by broadcasts of formatted numbers, which are addressed to intelligence officers operating in foreign countries." data-ar="">A numbers station is a shortwave radio station characterized by broadcasts of formatted numbers, which are addressed to intelligence officers operating in foreign countries.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>11 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,533 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>A numbers station is a shortwave radio station characterized by broadcasts of formatted numbers, which are addressed to intelligence officers operating in foreign countries. Most identified stations use speech synthesis to vocalize numbers, although digital modes such as phase-shift keying and frequency-shift keying, as well as Morse code transmissions, are also used. Stations may operate on set schedules and frequencies in the high-frequency band, while others broadcast at irregular times.</p></section>
+<section class="part"><p>Numbers stations have been documented since at least World War I and reached peak activity during the Cold War. Several espionage prosecutions have confirmed the practice: the conviction of the Cuban Five in the United States in 2001, and the arrest of members of the Russian Illegals Program in 2010, both involved the use of shortwave number broadcasts to transmit instructions to agents. Messages are typically encrypted using a one-time pad, a method considered theoretically unbreakable when applied correctly.</p></section>
+<section class="part"><p>Shortwave signals can propagate over intercontinental distances by reflecting off the ionosphere, allowing a single transmitter to reach agents worldwide. The receiving agent requires only an ordinary consumer shortwave radio, possession of which carries a degree of plausible deniability. These properties, combined with independence from satellite and internet infrastructure, have led analysts to argue that numbers stations retain operational relevance even in the 21st century.</p></section>
+<section class="part"><p>Numbers stations have long been monitored by shortwave listeners, and many are known by informal nicknames based on distinctive interval signals. Hobbyist groups including ENIGMA 2000 have also developed systems for classifying identified stations.</p></section>
+<section class="part"><h2>History</h2></section>
+<section class="part"><p>According to the notes of The Conet Project, which has compiled recordings of these transmissions, number stations have been reported since World War I with the numbers transmitted in Morse code. It is reported that Archduke Anton of Austria in his youth during World War I used to listen in to their transmissions, writing them down and passing them on to the Austrian military intelligence.</p></section>
+<section class="part"><p>Numbers stations were most abundant during the Cold War era. According to an internal Cold War-era report of the Polish Ministry of the Interior, numbers stations DCF37 (3.370 MHz) and DFD21 (4.010 MHz) were transmitted from West Germany beginning in the early 1950s.</p></section>
+<section class="part"><p>Many stations from this era continue to broadcast and some long-time stations may have been taken over by different operators. The Czech Ministry of the Interior and the Swedish Security Service have both acknowledged the use of numbers stations by Czechoslovakia for espionage, with declassified documents proving the same. In rare cases, shortwave listeners who sent reception reports to stations that identified themselves received QSL responses, an unusual occurrence for a clandestine operation.</p></section>
+<section class="part"><p>One well-known numbers station was the E03 &quot;Lincolnshire Poacher&quot;, which is thought to have been run by the British Secret Intelligence Service. It was first broadcast from Bletchley Park in the mid-1970s but later was broadcast from RAF Akrotiri in Cyprus. It ceased broadcasting in 2008.</p></section>
+<section class="part"><p>In 2001, the United States tried the Cuban Five on the charge of spying for Cuba. The group had received and decoded messages that had been broadcast from the &quot;Atención&quot; number station in Cuba.</p></section>
+<section class="part"><h2>Atención spy case</h2></section>
+<section class="part"><p>The &quot;Atención&quot; station of Cuba became the world&#x27;s first numbers station to be officially and publicly accused of transmitting to spies. It was the centerpiece of a United States federal court espionage trial, following the arrest of the Wasp Network of Cuban spies in 1998. The U.S. prosecutors claimed the accused were writing down number codes received from Atención, using Sony hand-held shortwave receivers, and typing the numbers into laptop computers to decode spying instructions. The FBI testified that they had entered a spy&#x27;s apartment in 1995, and copied the computer decryption program for the Atención numbers code. They used it to decode Atención spy messages, which the prosecutors unveiled in court.</p></section>
+<section class="part"><p>The United States government&#x27;s evidence included the following three examples of decoded Atención messages.</p></section>
+<section class="part"><p>The moderator of an e-mail list for global numbers station hobbyists claimed that &quot;Someone on the Spooks list had already cracked the code for a repeated transmission [from Havana to Miami] if it was received garbled.&quot; Such code-breaking may be possible if a one-time pad decoding key is used more than once. If used properly, however, the code cannot be broken.</p></section>
+<section class="part"><h2>21st century cases</h2></section>
+<section class="part"><p>In 2001, Ana Belén Montes, a senior US Defense Intelligence Agency analyst, was arrested and charged with espionage. The federal prosecutors alleged that Montes was able to communicate with the Cuban Intelligence Directorate through encoded messages, with instructions being received through &quot;encrypted shortwave transmissions from Cuba&quot;.</p></section>
+<section class="part"><p>In 2006, Carlos Alvarez and his wife, Elsa, were arrested in Miami and charged with failing to register as agents of the Cuban government. Prosecutors said the couple admitted to using a shortwave radio and a five-digit code to communicate with Cuban intelligence.</p></section>
+<section class="part"><p>In June 2009, the United States similarly charged Walter Kendall Myers with conspiracy to spy for Cuba, and receiving and decoding messages broadcast from a numbers station operated by the Cuban Intelligence Directorate to further that conspiracy. As discovered by the FBI up to 2010, one way that Russian agents of the Illegals Program were receiving instructions was via coded messages on shortwave radio. It has been reported that the United States has used number stations to communicate encoded information to persons in other countries. There are also claims that State Department-operated stations, such as KKN50 and KKN44, used to broadcast similar &quot;numbers&quot; messages or related traffic, although these radio stations have been off the air for many years.</p></section>
+<section class="part"><p>In October 2011, Heidrun and Andreas Anschlag were arrested in Marburg, Germany, and later jailed after being found guilty of spying for Russia for over 20 years. At the time of the arrest, Heidrun was found receiving encrypted messages using a shortwave radio connected to a computer. &quot;She was reported to have been so shocked she fell off her chair, pulling the connection cable with her.&quot;</p></section>
+<section class="part"><p>North Korea revived number broadcasts in July 2016 after a hiatus of sixteen years, a move which some analysts speculated was psychological war; sixteen such broadcasts occurred in 2017, including unusually timed transmissions in April.</p></section>
+<section class="part"><p>In late February 2026, coinciding with the outbreak of the 2026 Iran war and subsequent internet blackouts, a new Persian-language numbers station began broadcasting on 7910 kHz (USB). The station, designated V32 by the ENIGMA 2000 monitoring group on March 3, 2026, features a male voice reading structured numeric groups in Persian, frequently repeating the word &quot;Tavajjoh&quot; (Persian for &quot;Attention&quot;). The origin is traced to a facility inside Panzer Kaserne, a US military base in Böblingen, Germany.</p></section>
+<section class="part"><h2>Suspected use for espionage</h2></section>
+<section class="part"><p>It has long been speculated, and was argued in one court case, that these stations operate as a simple and fool-proof method for government agencies to communicate with spies working undercover. According to this hypothesis, the messages must have been encrypted with a one-time pad to avoid any risk of decryption by the enemy. Writing in 2008, Wallace and Melton described how numbers stations could be used in this way for espionage:</p></section>
+<section class="part"><p>Evidence to support this theory includes the fact that numbers stations have changed details of their broadcasts or produced special, nonscheduled broadcasts coincident with extraordinary political events, such as the attempted coup of August 1991 in the Soviet Union.</p></section>
+<section class="part"><p>A 1998 article in The Daily Telegraph quoted a spokesperson for the Department of Trade and Industry (the government department that, at that time, regulated radio broadcasting in the United Kingdom) as saying</p></section>
+<section class="part"><h2>Formats</h2></section>
+<section class="part"><p>Generally, numbers stations follow a basic format, although there are many differences in details between stations. Transmissions usually begin on the hour or half-hour.</p></section>
+<section class="part"><p>The prelude, introduction, or call-up of a transmission (from which stations&#x27; informal nicknames are often derived) includes some kind of identifier, for the station itself, the intended recipient, or both. This can take the form of numeric or radio-alphabet &quot;code names&quot; (e.g. &quot;Charlie India Oscar&quot;, &quot;250 250 250&quot;, &quot;Six-Niner-Zero-Oblique-Five-Four&quot;), characteristic phrases (e.g. &quot;¡Atención!&quot;, &quot;Achtung!&quot;, &quot;Ready? Ready?&quot;, &quot;1234567890&quot;), and sometimes musical or electronic sounds (e.g. &quot;The Lincolnshire Poacher&quot;, &quot;Magnetic Fields&quot;). Sometimes, as in the case of radio-alphabet stations, the prelude can also signify the nature or priority of the message to follow (e.g., it may indicate that no message follows). Often the prelude repeats for a period before the body of the message begins.</p></section>
+<section class="part"><p>After the prelude, there is usually an announcement of the number of number-groups in the message, the page to be used from the one-time pad, or other pertinent information. The groups are then recited. Groups are usually either four or five digits or radio-alphabet letters. The groups are typically repeated, either by reading each group twice or by repeating the entire message as a whole.</p></section>
+<section class="part"><p>Some stations send more than one message during a transmission. In this case, some or all of the above process is repeated, with different contents.</p></section>
+<section class="part"><p>Finally, after all the messages have been sent, the station will sign off in some characteristic fashion. Usually, it will simply be some form of the word &quot;end&quot; in whatever language the station uses (e.g., &quot;End of message; End of transmission&quot;, &quot;Ende&quot;, &quot;Fini&quot;, &quot;Final&quot;, &quot;конец&quot;). Some stations, especially those thought to originate from the former Soviet Union, end with a series of zeros, e.g., &quot;00000&quot; &quot;000 000&quot;; others end with music or other sounds.</p></section>
+<section class="part"><p>Because of the secretive nature of the messages, the cryptographic function employed by particular stations is not publicly known, except in one (or possibly two) cases. It is assumed that most stations use a one-time pad that would make the contents of these number groups indistinguishable from randomly generated numbers or digits. In one confirmed case, West Germany did use a one-time pad for numbers transmissions.</p></section>
+<section class="part"><h2>Transmission technology</h2></section>
+<section class="part"><p>High-frequency radio signals transmitted at relatively low power can travel around the world under ideal propagation conditions – which are affected by local RF noise levels, weather, season, and sunspots – and can then be best received with a properly tuned antenna (of adequate, possibly conspicuous size) and a good receiver.</p></section>
+<section class="part"><p>Although few numbers stations have been tracked down by location, the technology used to transmit the numbers has historically been clear—stock shortwave transmitters using powers from 10 kW to 100 kW.</p></section>
+<section class="part"><p>Amplitude modulated (AM) transmitters with optionally–variable frequency, using class-C power output stages with plate modulation, are the workhorses of international shortwave broadcasting, including numbers stations.</p></section>
+<section class="part"><p>Application of spectrum analysis to numbers station signals has revealed the presence of data bursts, radioteletype-modulated subcarriers, phase-shifted carriers, and other unusual transmitter modulations like polytones. (RTTY-modulated subcarriers were also present on some U.S. commercial radio transmissions during the Cold War.)</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Sprach-Morse-Generator.jpg/250px-Sprach-Morse-Generator.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The speech/Morse generator (pictured here) is a machine that has been used for many well-known numbers stations. - Mfs-sammler, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Sprach-Morse-Generator.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The frequently reported use of high-tech modulations like data bursts, in combination or in sequence with spoken numbers, suggests varying transmissions for differing intelligence operations.</p></section>
+<section class="part"><p>Those receiving the signals often have to work only with available hand-held receivers, sometimes under difficult local conditions, and in all reception conditions (such as sunspot cycles and seasonal static). However, in the field low-tech spoken number transmissions continue to have advantages even in the 21st century. High-tech data-receiving equipment can be difficult to obtain and even a non-standard civilian shortwave radio can be difficult to obtain in a totalitarian state. Being caught with just a shortwave radio has a degree of plausible deniability, for example, that no spying is being conducted.</p></section>
+<section class="part"><h2>Interfering with other broadcasts</h2></section>
+<section class="part"><p>The North Korean foreign language service Voice of Korea began to broadcast on the E03 Lincolnshire Poacher&#x27;s former frequency, 11545 kHz, in 2006, possibly to deliberately interfere with its propagation. However, Lincolnshire Poacher broadcasts on three different frequencies, and the remaining two have not been interfered with. The apparent target zone for the Lincolnshire Poacher signals originating in Cyprus was the Middle East, not the Far East, which is covered by its sister station, E03a Cherry Ripe.</p></section>
+<section class="part"><p>On 27 September 2006, amateur radio transmissions in the 30 m band were affected by an S06 &quot;Russian Man&quot; numbers station at 17:40 UTC.</p></section>
+<section class="part"><p>In October 1990, it was reported that a numbers station had been interfering with communications on 6577 kHz, a frequency used by air traffic in the Caribbean. The interference was such that on at least one monitored transmission, it blocked the channel entirely and forced the air traffic controller to switch the pilot to an alternative frequency.</p></section>
+<section class="part"><p>A BBC frequency, 7325 kHz, has also been used. This prompted a letter to the BBC from a listener in Andorra. She wrote to the World Service Waveguide programme in 1983 complaining that her listening had been spoiled by a female voice reading out numbers in English and asked the announcer what this interference was. The BBC presenter laughed at the suggestion of spy activity. He had consulted the experts at Bush House (BBC World Service headquarters), who declared that the voice was reading out nothing more sinister than snowfall figures for the ski slopes near the listener&#x27;s home. After more research into this case, shortwave enthusiasts are fairly certain that this was a numbers station being broadcast on a random frequency.</p></section>
+<section class="part"><p>The Cuban numbers station &quot;HM01&quot; has been known to interfere with shortwave broadcaster Voice of Welt on 11530 kHz.</p></section>
+<section class="part"><h2>Attempted jamming</h2></section>
+<section class="part"><p>Numbers station transmissions have often been the target of intentional jamming attempts. Despite this targeting, many numbers stations continue to broadcast unhindered. Historical examples of jamming include the E10 (a station thought to originate from Israel&#x27;s Mossad intelligence agency) being jammed by the &quot;Chinese Music Station&quot; (thought to originate from the People&#x27;s Republic of China and usually used to jam &quot;Sound of Hope&quot; radio broadcasts which are anti-CCP in nature).</p></section>
+<section class="part"><h2>Identification and classification</h2></section>
+<section class="part"><p>Monitoring and chronicling transmissions from numbers stations has been a hobby for shortwave and ham radio enthusiasts from as early as the 1970s. Numbers stations are often given nicknames by enthusiasts, often reflecting some distinctive element of the station such as the interval signal. For example, the &quot;Lincolnshire Poacher&quot; station played the first two bars of the folk song &quot;The Lincolnshire Poacher&quot; before each string of numbers. Sometimes these traits have helped to uncover the broadcast location of a station. The &quot;Atención&quot; station was thought to be from Cuba, because a supposed error allowed Radio Havana Cuba to be carried on the frequency.[full citation needed]</p></section>
+<section class="part"><p>Although many numbers stations have nicknames which usually describe some aspect of the station itself, these nicknames have sometimes led to confusion among listeners, particularly when discussing stations with similar traits. M. Gauffman of the ENIGMA numbers stations monitoring group originally assigned a code to each known station.</p></section>
+<section class="part"><p>Portions of the original ENIGMA group moved on to other interests in 2000 and the classification of numbers stations was continued by the follow-on group ENIGMA 2000. The document containing the description of each station and its code designation was called the &quot;ENIGMA Control List&quot; until 2016, after which it was incorporated into the &quot;ENIGMA 2000 Active Station List&quot;; the latest edition of the list was published in September 2017. This classification scheme takes the form of a letter followed by a number (or, in the case of some &quot;X&quot; stations, more numbers). The letter indicates the language used by the station in question:</p></section>
+<section class="part"><p>There are also a few other stations with a specific classification:</p></section>
+<section class="part"><p>Some stations have also been stripped of their designation when they were discovered not to be a numbers station. This was the case for E22, which was discovered in 2005 to be test transmissions for All India Radio.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>محطة الأرقام هي محطة إذاعية على الموجة القصيرة تتميز ببث أرقام منسقة، وهي موجهة إلى ضباط المخابرات العاملين في البلدان الأجنبية. تستخدم معظم المحطات المحددة تركيب الكلام لنطق الأرقام، على الرغم من استخدام الأوضاع الرقمية مثل مفتاح تحويل الطور ومفتاح تحويل التردد، بالإضافة إلى إرسالات شفرة مورس. قد تعمل المحطات وفقًا لجداول زمنية وترددات محددة في نطاق التردد العالي، بينما تبث محطات أخرى في أوقات غير منتظمة.</p></section>
+<section class="part"><p>تم توثيق محطات الأرقام منذ الحرب العالمية الأولى على الأقل ووصلت إلى ذروة نشاطها خلال الحرب الباردة. وقد أكدت العديد من محاكمات التجسس هذه الممارسة: إدانة الكوبيين الخمسة في الولايات المتحدة في عام 2001، واعتقال أعضاء برنامج المهاجرين غير الشرعيين الروس في عام 2010، وكلاهما ينطوي على استخدام البث على الموجات القصيرة لنقل التعليمات إلى العملاء. عادةً ما يتم تشفير الرسائل باستخدام لوحة لمرة واحدة، وهي طريقة تعتبر غير قابلة للكسر من الناحية النظرية عند تطبيقها بشكل صحيح.</p></section>
+<section class="part"><p>يمكن أن تنتشر إشارات الموجات القصيرة عبر مسافات عابرة للقارات من خلال انعكاسها على الغلاف الأيوني، مما يسمح لجهاز إرسال واحد بالوصول إلى العملاء في جميع أنحاء العالم. ولا يتطلب وكيل الاستقبال سوى جهاز راديو عادي على الموجات القصيرة للمستهلك، والذي تحمل حيازته درجة من الإنكار المعقول. هذه الخصائص، جنبًا إلى جنب مع الاستقلال عن البنية التحتية للأقمار الصناعية والإنترنت، دفعت المحللين إلى القول بأن محطات الأرقام تحتفظ بأهميتها التشغيلية حتى في القرن الحادي والعشرين.</p></section>
+<section class="part"><p>تمت مراقبة محطات الأرقام منذ فترة طويلة من قبل مستمعي الموجات القصيرة، ويُعرف الكثير منها بألقاب غير رسمية تعتمد على إشارات الفاصل الزمني المميزة. قامت مجموعات الهواة بما في ذلك ENIGMA 2000 أيضًا بتطوير أنظمة لتصنيف المحطات المحددة.</p></section>
+<section class="part"><h2>التاريخ</h2></section>
+<section class="part"><p>وفقًا لملاحظات مشروع Conet، الذي قام بتجميع تسجيلات لعمليات الإرسال هذه، فقد تم الإبلاغ عن عدد من المحطات منذ الحرب العالمية الأولى مع الأرقام المرسلة بشفرة مورس. يُذكر أن الأرشيدوق أنطون النمسا في شبابه خلال الحرب العالمية الأولى كان يستمع إلى بثهم ويكتبه ويمرره إلى المخابرات العسكرية النمساوية.</p></section>
+<section class="part"><p>كانت محطات الأرقام أكثر وفرة خلال حقبة الحرب الباردة. وفقًا لتقرير داخلي عن حقبة الحرب الباردة صادر عن وزارة الداخلية البولندية، تم نقل محطات الأرقام DCF37 (3.370 ميجاهرتز) وDFD21 (4.010 ميجاهرتز) من ألمانيا الغربية بدءًا من أوائل الخمسينيات.</p></section>
+<section class="part"><p>تستمر العديد من المحطات من هذا العصر في البث وربما تم الاستيلاء على بعض المحطات القديمة من قبل مشغلين مختلفين. اعترفت وزارة الداخلية التشيكية وجهاز الأمن السويدي باستخدام تشيكوسلوفاكيا لمحطات الأرقام للتجسس، مع وجود وثائق رفعت عنها السرية تثبت ذلك. في حالات نادرة، تلقى مستمعو الموجات القصيرة الذين أرسلوا تقارير الاستقبال إلى المحطات التي عرّفت عن نفسها ردود QSL، وهو أمر غير معتاد بالنسبة لعملية سرية.</p></section>
+<section class="part"><p>إحدى محطات الأرقام المعروفة كانت E03 "Lincolnshire Poacher"، والتي يُعتقد أنها كانت تديرها المخابرات السرية البريطانية. تم بثه لأول مرة من بلتشلي بارك في منتصف السبعينيات ولكن تم بثه لاحقًا من سلاح الجو الملكي البريطاني أكروتيري في قبرص. توقفت عن البث في عام 2008.</p></section>
+<section class="part"><p>وفي عام 2001، حاكمت الولايات المتحدة الكوبيين الخمسة بتهمة التجسس لصالح كوبا. وكانت المجموعة قد تلقت رسائل تم بثها من محطة رقم "Atención" في كوبا وقامت بفك تشفيرها.</p></section>
+<section class="part"><h2>الاهتمام بقضية التجسس</h2></section>
+<section class="part"><p>أصبحت محطة "Atención" في كوبا أول محطة أرقام في العالم يتم اتهامها رسميًا وعلنيًا بإرسال رسائل جواسيس. لقد كانت محور محاكمة التجسس أمام المحكمة الفيدرالية الأمريكية، بعد القبض على شبكة واسب للجواسيس الكوبيين في عام 1998. وادعى المدعون الأمريكيون أن المتهمين كانوا يكتبون رموز الأرقام الواردة من أتينسيون، باستخدام أجهزة استقبال الموجات القصيرة المحمولة من سوني، وكتابة الأرقام على أجهزة الكمبيوتر المحمولة لفك تعليمات التجسس. شهد مكتب التحقيقات الفيدرالي أنهم دخلوا شقة جاسوس في عام 1995، وقاموا بنسخ برنامج فك تشفير الكمبيوتر لرمز أرقام أتينسيون. واستخدموها لفك تشفير رسائل تجسس أتينسيون، التي كشف عنها المدعون في المحكمة.</p></section>
+<section class="part"><p>تضمنت أدلة حكومة الولايات المتحدة الأمثلة الثلاثة التالية لرسائل Atención التي تم فك تشفيرها.</p></section>
+<section class="part"><p>ادعى مشرف قائمة البريد الإلكتروني لهواة محطات الأرقام العالمية أن "شخصًا ما في قائمة الأشباح قد قام بالفعل بفك شفرة الإرسال المتكرر [من هافانا إلى ميامي] إذا تم استلامه مشوهًا." قد يكون فك التشفير هذا ممكنًا إذا تم استخدام مفتاح فك تشفير اللوحة لمرة واحدة أكثر من مرة. ومع ذلك، إذا تم استخدامه بشكل صحيح، لا يمكن كسر الرمز.</p></section>
+<section class="part"><h2>حالات القرن الحادي والعشرين</h2></section>
+<section class="part"><p>وفي عام 2001، ألقي القبض على آنا بيلين مونتيس، وهي محللة بارزة في وكالة استخبارات الدفاع الأمريكية، ووجهت إليها تهمة التجسس. وزعم المدعون الفيدراليون أن مونتيس كان قادرًا على التواصل مع مديرية المخابرات الكوبية من خلال رسائل مشفرة، مع تلقي التعليمات من خلال "إرسالات مشفرة على الموجات القصيرة من كوبا".</p></section>
+<section class="part"><p>في عام 2006، ألقي القبض على كارلوس ألفاريز وزوجته إلسا في ميامي ووجهت إليهما تهمة عدم التسجيل كعملاء للحكومة الكوبية. وقال ممثلو الادعاء إن الزوجين اعترفا باستخدام جهاز لاسلكي على الموجات القصيرة وشفرة مكونة من خمسة أرقام للتواصل مع المخابرات الكوبية.</p></section>
+<section class="part"><p>وفي حزيران/يونيه 2009، اتهمت الولايات المتحدة بالمثل والتر كيندال مايرز بالتآمر للتجسس لصالح كوبا، وتلقي وفك تشفير رسائل تبث من محطة أرقام تديرها مديرية المخابرات الكوبية لتعزيز تلك المؤامرة. وكما اكتشف مكتب التحقيقات الفيدرالي حتى عام 2010، فإن إحدى الطرق التي كان العملاء الروس التابعون لبرنامج المهاجرين غير الشرعيين يتلقون فيها التعليمات كانت عبر رسائل مشفرة على موجات الراديو القصيرة. تم الإبلاغ عن أن الولايات المتحدة استخدمت محطات الأرقام لتوصيل المعلومات المشفرة إلى أشخاص في بلدان أخرى. هناك أيضًا ادعاءات بأن المحطات التي تديرها وزارة الخارجية، مثل KKN50 وKKN44، تستخدم لبث رسائل "أرقام" مماثلة أو حركة المرور ذات الصلة، على الرغم من أن هذه المحطات الإذاعية كانت متوقفة عن البث لسنوات عديدة.</p></section>
+<section class="part"><p>في أكتوبر 2011، ألقي القبض على هايدرون وأندرياس أنشلاغ في ماربورغ بألمانيا، وسُجنا لاحقًا بعد إدانتهما بالتجسس لصالح روسيا لأكثر من 20 عامًا. وفي وقت الاعتقال، وجد أن هايدرون يتلقى رسائل مشفرة باستخدام راديو على الموجات القصيرة متصل بجهاز كمبيوتر. "ورد أنها أصيبت بصدمة شديدة لدرجة أنها سقطت من كرسيها، وسحبت كابل التوصيل معها."</p></section>
+<section class="part"><p>أعادت كوريا الشمالية إحياء عدد البث في يوليو 2016 بعد توقف دام ستة عشر عامًا، وهي خطوة توقع بعض المحللين أنها حرب نفسية. تم إجراء ستة عشر عملية بث من هذا القبيل في عام 2017، بما في ذلك عمليات البث ذات التوقيت غير المعتاد في أبريل.</p></section>
+<section class="part"><p>في أواخر فبراير 2026، وبالتزامن مع اندلاع حرب إيران عام 2026 وانقطاع الإنترنت اللاحق، بدأت محطة أرقام جديدة باللغة الفارسية في البث على التردد 7910 كيلو هرتز (USB). تتميز المحطة، التي تم تعيينها V32 من قبل مجموعة المراقبة ENIGMA 2000 في 3 مارس 2026، بصوت ذكر يقرأ مجموعات رقمية منظمة باللغة الفارسية، ويكرر بشكل متكرر كلمة "Tavajjoh" (تعني "انتباه" بالفارسية). يتم إرجاع الأصل إلى منشأة داخل بانزر كاسيرن، وهي قاعدة عسكرية أمريكية في بوبلينجن، ألمانيا.</p></section>
+<section class="part"><h2>يشتبه في استخدامه للتجسس</h2></section>
+<section class="part"><p>لقد تم التكهن منذ فترة طويلة، وقيل في إحدى الدعاوى القضائية، أن هذه المحطات تعمل كوسيلة بسيطة وغير مضمونة للوكالات الحكومية للتواصل مع الجواسيس الذين يعملون متخفيين. ووفقاً لهذه الفرضية، يجب أن تكون الرسائل مشفرة بلوحة لمرة واحدة لتجنب أي خطر لفك التشفير من قبل العدو. في عام 2008، وصف والاس وميلتون كيف يمكن استخدام محطات الأرقام بهذه الطريقة للتجسس:</p></section>
+<section class="part"><p>تتضمن الأدلة التي تدعم هذه النظرية حقيقة أن محطات الأرقام قد غيرت تفاصيل برامجها الإذاعية أو أنتجت برامج بث خاصة غير مجدولة تتزامن مع أحداث سياسية غير عادية، مثل محاولة الانقلاب في أغسطس 1991 في الاتحاد السوفيتي.</p></section>
+<section class="part"><p>نقلت مقالة نشرت عام 1998 في صحيفة ديلي تلغراف عن متحدث باسم وزارة التجارة والصناعة (الإدارة الحكومية التي كانت، في ذلك الوقت، تنظم البث الإذاعي في المملكة المتحدة) قوله</p></section>
+<section class="part"><h2>التنسيقات</h2></section>
+<section class="part"><p>بشكل عام، تتبع محطات الأرقام تنسيقًا أساسيًا، على الرغم من وجود اختلافات كثيرة في التفاصيل بين المحطات. تبدأ عمليات الإرسال عادةً بعد ساعة أو نصف ساعة.</p></section>
+<section class="part"><p>تتضمن المقدمة أو المقدمة أو الاستدعاء للإرسال (والتي غالبًا ما تُشتق منها الألقاب غير الرسمية للمحطات) نوعًا ما من المعرفات للمحطة نفسها أو المستلم المقصود أو كليهما. يمكن أن يتخذ ذلك شكل "أسماء رمزية" رقمية أو أبجدية راديوية (مثل "Charlie India Oscar"، "250 250 250"، "Six-Niner-Zero-Oblique-Five-Four")، والعبارات المميزة (مثل "¡Atención!"، "Achtung!"، "جاهز؟ جاهز؟"، "1234567890")، وأحيانًا الأصوات الموسيقية أو الإلكترونية (على سبيل المثال، "The Lincolnshire Poacher"، "المجالات المغناطيسية"). في بعض الأحيان، كما هو الحال في محطات الراديو الأبجدية، يمكن أن تشير المقدمة أيضًا إلى طبيعة أو أولوية الرسالة التي يجب متابعتها (على سبيل المثال، قد تشير إلى عدم وجود أي رسالة تتبع). غالبًا ما تتكرر المقدمة لفترة قبل بدء نص الرسالة.</p></section>
+<section class="part"><p>بعد المقدمة، عادة ما يكون هناك إعلان عن عدد مجموعات الأرقام في الرسالة، أو الصفحة التي سيتم استخدامها من لوحة المرة الواحدة، أو غيرها من المعلومات ذات الصلة. ثم يتم تلاوة المجموعات. تتكون المجموعات عادةً من أربعة أو خمسة أرقام أو حروف أبجدية راديوية. يتم تكرار المجموعات عادةً، إما عن طريق قراءة كل مجموعة مرتين أو عن طريق تكرار الرسالة بأكملها ككل.</p></section>
+<section class="part"><p>ترسل بعض المحطات أكثر من رسالة أثناء الإرسال. في هذه الحالة، يتم تكرار بعض أو كل العملية المذكورة أعلاه، بمحتويات مختلفة.</p></section>
+<section class="part"><p>أخيرًا، بعد إرسال كافة الرسائل، ستقوم المحطة بالتوقيع بطريقة مميزة. عادة، سيكون ببساطة شكلاً من أشكال كلمة "النهاية" بأي لغة تستخدمها المحطة (على سبيل المثال، "نهاية الرسالة؛ نهاية الإرسال"، "Ende"، "Fini"، "Final"، "konец"). بعض المحطات، خاصة تلك التي يعتقد أنها نشأت من الاتحاد السوفيتي السابق، تنتهي بسلسلة من الأصفار، على سبيل المثال، "00000" "000000"؛ وينتهي البعض الآخر بالموسيقى أو الأصوات الأخرى.</p></section>
+<section class="part"><p>ونظرًا للطبيعة السرية للرسائل، فإن وظيفة التشفير التي تستخدمها محطات معينة ليست معروفة علنًا، إلا في حالة واحدة (أو ربما حالتين). من المفترض أن معظم المحطات تستخدم لوحة لمرة واحدة من شأنها أن تجعل محتويات مجموعات الأرقام هذه لا يمكن تمييزها عن الأرقام أو الأرقام التي يتم إنشاؤها عشوائيًا. وفي إحدى الحالات المؤكدة، استخدمت ألمانيا الغربية لوحة المرة الواحدة لنقل الأرقام.</p></section>
+<section class="part"><h2>تكنولوجيا النقل</h2></section>
+<section class="part"><p>يمكن للإشارات الراديوية عالية التردد المرسلة بطاقة منخفضة نسبيًا أن تنتقل حول العالم في ظل ظروف انتشار مثالية - والتي تتأثر بمستويات ضوضاء التردد اللاسلكي المحلية، والطقس، والموسم، والبقع الشمسية - ويمكن بعد ذلك استقبالها على أفضل وجه باستخدام هوائي مضبوط بشكل صحيح (بحجم مناسب، وربما واضح) وجهاز استقبال جيد.</p></section>
+<section class="part"><p>على الرغم من أنه تم تعقب عدد قليل من محطات الأرقام حسب الموقع، إلا أن التكنولوجيا المستخدمة لنقل الأرقام كانت واضحة تاريخيًا - أجهزة إرسال على الموجات القصيرة تستخدم قوى تتراوح من 10 كيلووات إلى 100 كيلووات.</p></section>
+<section class="part"><p>تعد أجهزة الإرسال ذات السعة المضمنة (AM) ذات التردد المتغير اختياريًا، باستخدام مراحل خرج الطاقة من الفئة C مع تعديل اللوحة، بمثابة العمود الفقري للبث الدولي على الموجات القصيرة، بما في ذلك محطات الأرقام.</p></section>
+<section class="part"><p>كشف تطبيق تحليل الطيف على إشارات محطات الأرقام عن وجود تدفقات بيانات، وموجات حاملة فرعية مُشكَّلة بالراديو، وموجات حاملة منزاحة الطور، وتشكيلات إرسال غير عادية أخرى مثل البوليتونات. (كانت الموجات الحاملة الفرعية المعدلة بـ RTTY موجودة أيضًا في بعض عمليات البث الإذاعي التجارية الأمريكية خلال الحرب الباردة.)</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Sprach-Morse-Generator.jpg/250px-Sprach-Morse-Generator.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The speech/Morse generator (pictured here) is a machine that has been used for many well-known numbers stations. - Mfs-sammler, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Sprach-Morse-Generator.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>إن الاستخدام المتكرر لتعديلات التكنولوجيا العالية مثل تدفقات البيانات، بالاشتراك أو بالتسلسل مع الأرقام المنطوقة، يشير إلى عمليات إرسال مختلفة لعمليات استخباراتية مختلفة.</p></section>
+<section class="part"><p>غالبًا ما يتعين على أولئك الذين يتلقون الإشارات العمل فقط مع أجهزة الاستقبال المحمولة المتوفرة، وأحيانًا في ظل ظروف محلية صعبة، وفي جميع ظروف الاستقبال (مثل دورات البقع الشمسية والثبات الموسمي). ومع ذلك، في هذا المجال، لا تزال عمليات نقل الأرقام المنطوقة منخفضة التقنية تتمتع بمزايا حتى في القرن الحادي والعشرين. قد يكون من الصعب الحصول على معدات استقبال البيانات عالية التقنية، وحتى جهاز راديو مدني غير قياسي على الموجات القصيرة قد يكون من الصعب الحصول عليه في دولة شمولية. إن القبض عليك وبحوزتك جهاز راديو على الموجات القصيرة فقط ينطوي على درجة من الإنكار المعقول، على سبيل المثال، عدم إجراء أي تجسس.</p></section>
+<section class="part"><h2>التدخل في عمليات البث الأخرى</h2></section>
+<section class="part"><p>بدأت خدمة اللغات الأجنبية الكورية الشمالية صوت كوريا البث على التردد السابق لـ E03 Lincolnshire Poacher، 11545 كيلو هرتز، في عام 2006، ربما للتدخل عمدًا في انتشارها. ومع ذلك، Lincolnshire Poacher يبث على ثلاثة ترددات مختلفة، ولم يتم التدخل في الترددين المتبقيين. كانت المنطقة المستهدفة الواضحة لإشارات Lincolnshire Poacher الصادرة في قبرص هي الشرق الأوسط، وليس الشرق الأقصى، الذي تغطيه المحطة الشقيقة E03a Cherry Ripe.</p></section>
+<section class="part"><p>في 27 سبتمبر 2006، تأثرت عمليات إرسال راديو الهواة في النطاق 30 مترًا بمحطة أرقام S06 "الرجل الروسي" في الساعة 17:40 بالتوقيت العالمي المنسق.</p></section>
+<section class="part"><p>في أكتوبر 1990، أفيد أن محطة أرقام كانت تتداخل مع الاتصالات على التردد 6577 كيلو هرتز، وهو التردد الذي تستخدمه الحركة الجوية في منطقة البحر الكاريبي. كان التداخل كبيرًا لدرجة أنه في إرسال واحد مراقب على الأقل، أغلق القناة بالكامل وأجبر مراقب الحركة الجوية على تحويل الطيار إلى تردد بديل.</p></section>
+<section class="part"><p>كما تم استخدام تردد بي بي سي 7325 كيلو هرتز. دفع هذا أحد المستمعين في أندورا إلى إرسال رسالة إلى بي بي سي. كتبت إلى برنامج World Service Waveguide في عام 1983 تشكو من أن صوت أنثى يقرأ الأرقام باللغة الإنجليزية قد أفسد استماعها وسألت المذيع عن سبب هذا التدخل. ضحك مذيع بي بي سي على الإيحاء بوجود نشاط تجسس. لقد استشار الخبراء في Bush House (مقر الخدمة العالمية لهيئة الإذاعة البريطانية)، الذين أعلنوا أن الصوت لم يكن يقرأ شيئًا أكثر شرًا من أرقام تساقط الثلوج على منحدرات التزلج بالقرب من منزل المستمع. وبعد إجراء المزيد من الأبحاث في هذه الحالة، أصبح المتحمسون للموجات القصيرة على يقين تام من أن هذه كانت محطة أرقام يتم بثها على تردد عشوائي.</p></section>
+<section class="part"><p>من المعروف أن محطة الأرقام الكوبية "HM01" تتداخل مع إذاعة الموجات القصيرة Voice of Welt على تردد 11530 كيلو هرتز.</p></section>
+<section class="part"><h2>محاولة التشويش</h2></section>
+<section class="part"><p>غالبًا ما كانت عمليات إرسال محطة الأرقام هدفًا لمحاولات التشويش المتعمدة. وعلى الرغم من هذا الاستهداف، تواصل العديد من محطات الأرقام البث دون عوائق. تشمل الأمثلة التاريخية للتشويش محطة E10 (محطة يُعتقد أنها تابعة لوكالة المخابرات الإسرائيلية الموساد) التي تم التشويش عليها بواسطة "محطة الموسيقى الصينية" (يُعتقد أنها نشأت من جمهورية الصين الشعبية وتستخدم عادةً للتشويش على البث الإذاعي لـ "صوت الأمل" الذي يعتبر بطبيعته مناهضًا للحزب الشيوعي الصيني).</p></section>
+<section class="part"><h2>تحديد وتصنيف</h2></section>
+<section class="part"><p>كانت مراقبة وتأريخ عمليات الإرسال من محطات الأرقام هواية لعشاق الراديو على الموجات القصيرة وراديو لحم الخنزير منذ أوائل السبعينيات. غالبًا ما يُطلق المتحمسون على محطات الأرقام ألقابًا، مما يعكس غالبًا بعض العناصر المميزة للمحطة مثل إشارة الفاصل الزمني. على سبيل المثال، قامت محطة "Lincolnshire Poacher" بتشغيل أول شريطين من الأغنية الشعبية "The Lincolnshire Poacher" قبل كل سلسلة من الأرقام. في بعض الأحيان ساعدت هذه السمات في الكشف عن موقع البث للمحطة. يُعتقد أن محطة "Atención" هي من كوبا، لأن خطأ مفترضًا سمح لراديو هافانا كوبا بالبث على التردد.</p></section>
+<section class="part"><p>على الرغم من أن العديد من محطات الأرقام لها ألقاب تصف عادةً بعض جوانب المحطة نفسها، إلا أن هذه الألقاب أدت أحيانًا إلى ارتباك بين المستمعين، خاصة عند مناقشة محطات ذات سمات مماثلة. قام M. Gauffman من مجموعة مراقبة محطات أرقام ENIGMA في الأصل بتعيين رمز لكل محطة معروفة.</p></section>
+<section class="part"><p>انتقلت أجزاء من مجموعة إنيجما الأصلية إلى اهتمامات أخرى في عام 2000 واستمر تصنيف محطات الأرقام من قبل مجموعة المتابعة إنيجما 2000. الوثيقة التي تحتوي على وصف كل محطة وتعيين رمزها كانت تسمى "قائمة التحكم إنيجما" حتى عام 2016، وبعد ذلك تم دمجها في "قائمة المحطات النشطة إنيجما 2000"؛ تم نشر الإصدار الأخير من القائمة في سبتمبر 2017. ويأخذ نظام التصنيف هذا شكل حرف متبوعًا برقم (أو، في حالة بعض المحطات "X"، أرقام أكثر). تشير الرسالة إلى اللغة التي تستخدمها المحطة المعنية:</p></section>
+<section class="part"><p>هناك أيضًا عدد قليل من المحطات الأخرى ذات تصنيف محدد:</p></section>
+<section class="part"><p>تم أيضًا تجريد بعض المحطات من تصنيفاتها عندما تم اكتشاف أنها ليست محطة أرقام. كان هذا هو الحال بالنسبة لـ E22، والتي تم اكتشافها في عام 2005 لتكون بمثابة إرسال اختباري لراديو All India.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="bloop">Bloop</a></div></div></div>
+
+<div class="rate" data-k="numbers-station" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Numbers_station" target="_blank" rel="noopener">Wikipedia &mdash; Numbers station</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Numbers_station" target="_blank" rel="noopener">ويكيبيديا &mdash; Numbers station</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

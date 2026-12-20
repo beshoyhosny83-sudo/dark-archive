@@ -1,0 +1,349 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Nazca lines" data-title-ar="Nazca lines"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nazca lines &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/nazca-lines"><meta property="og:url" content="https://strange-history.pages.dev/nazca-lines"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Nazca lines"><meta property="og:description" content="The precise meanings of many of the individual geoglyphs remain unknown.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/f/f7/L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_49.JPG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Unexplained" data-ar="ظواهر غير مفسرة">Unexplained</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_49.JPG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Unexplained" data-ar="ظواهر غير مفسرة">Unexplained</div><h1 data-en="Nazca lines" data-ar="Nazca lines">Nazca lines</h1>
+<p class="hook" data-en="The Nazca lines (/ˈnɑːzkə/, /-kɑː/) are a group of geoglyphs made in the soil of the Nazca Desert in southern Peru." data-ar="">The Nazca lines (/ˈnɑːzkə/, /-kɑː/) are a group of geoglyphs made in the soil of the Nazca Desert in southern Peru.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 3/5</span><span>15 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,390 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Nazca lines (/ˈnɑːzkə/, /-kɑː/) are a group of geoglyphs made in the soil of the Nazca Desert in southern Peru. The area was designated a UNESCO World Heritage Site in 1994. The lines were created between 500 BC and 500 AD by people making depressions or shallow incisions in the desert floor, removing pebbles and leaving different-colored dirt exposed. There are two major phases of the Nazca lines, Paracas phase, from 400 to 200 BC, and Nazca phase, from 200 BC to 500 AD. In the 21st century, several hundred new figures have been found with the use of drones, and archaeologists believe that there are more to be found.</p></section>
+<section class="part"><p>Most lines run straight across the landscape, but there are also figurative designs of animals and plants. The combined length of all the lines is more than 1,300 km (800 mi), and the group covers an area of about 50 km2 (19 sq mi). The lines are typically 10 to 15 cm (4–6 in) deep. They were made by removing the top layer of reddish-brown ferric oxide–coated pebbles to reveal a yellow-grey subsoil. The width of the lines varies considerably, but more than half are slightly more than 33 cm (13 in) wide. In some places they may be only 30 cm (12 in) wide, and in others reach 1.8 m (6 ft) wide.</p></section>
+<section class="part"><p>Some of the Nazca lines form shapes that are best seen from the air (at around 500 m [1,600 ft]), although they are also visible from the surrounding foothills and other high places. The shapes are usually made from one continuous line. The largest ones are about 370 m (400 yd) long. Because of its isolation and the dry, windless, stable climate of the plateau, the lines have mostly been preserved naturally. Extremely rare changes in weather may temporarily alter the general designs. As of 2012, the lines are said to have been deteriorating because of an influx of squatters inhabiting the lands.[needs update]</p></section>
+<section class="part"><p>The figures vary in complexity. Hundreds are simple lines and geometric shapes; more than 70 are zoomorphic designs, including a hummingbird, arachnid, fish, condor, heron, monkey, lizard, dog, cat, and a human. Other shapes include trees and flowers. Scholars differ in interpreting the purpose of the designs, but in general, they ascribe religious significance to them.</p></section>
+<section class="part"><h2>Location</h2></section>
+<section class="part"><p>The high, arid plateau stretches more than 80 km (50 mi) between the towns of Nazca and Palpa on the Pampas de Jumana, approximately 400 km (250 mi) south of Lima. The main PE-1S Panamericana Sur runs parallel to it. The main concentration of designs is in a 10 by 4 km (6 by 2 mi) rectangle, south of the hamlet of San Miguel de la Pascana. In this area, the most notable geoglyphs are visible.</p></section>
+<section class="part"><h2>Recorded history</h2></section>
+<section class="part"><p>The first published mention of the Nazca Lines was by Spanish conquistador Pedro Cieza de León in his 1553 book, where he described them as trail markers. In 1569, Spanish magistrate Luis Monzón reported having seen ancient ruins in Peru, including the remains of &quot;roads&quot;.</p></section>
+<section class="part"><p>Although the lines were partially visible from nearby hills, the first to report them in the twentieth century were Peruvian military and civilian pilots. In 1927, Peruvian archaeologist Toribio Mejía Xesspe spotted them while he was hiking through the foothills. He discussed them at a conference in Lima in 1939.</p></section>
+<section class="part"><p>American historian Paul Kosok is credited as the first scholar to study the lines in depth. While in Peru in 1940–41 to study ancient irrigation systems, he flew over the lines and realized that one was in the shape of a bird. Another chance observation helped him see how lines converged on the horizon at the winter solstice in the Southern Hemisphere.</p></section>
+<section class="part"><p>Kosok began to study how the lines might have been created, as well as to try to determine their purpose. He was joined by archaeologist Richard P. Schaedel from the United States, and Maria Reiche, a German mathematician and archaeologist from Lima, to try to determine the purpose of the Nazca Lines. They proposed that the figures were designed as astronomical markers on the horizon to show where the sun and other celestial bodies rose on significant dates. Archaeologists, historians, and mathematicians have all tried to determine the purpose of the lines.</p></section>
+<section class="part"><p>Determining how they were made has been easier than determining why they were made. Scholars have theorized that the Nazca people could have used simple tools and surveying equipment to construct the lines. Archaeological surveys have found wooden stakes in the ground at the end of some lines, which supports this theory. One such stake was carbon-dated and was the basis for establishing the age of the design complex.</p></section>
+<section class="part"><p>Joe Nickell, an American investigator of the paranormal, religious artifacts, and folk mysteries, reproduced the figures in the early twenty-first century by using the same tools and technology that would have been available to the Nazca people. In so doing, he refuted the 1969 hypothesis of Erich von Däniken, who suggested that &quot;ancient astronauts&quot; had constructed these works. With careful planning and simple technologies, Nickell proved that a small team of people could recreate even the largest figures within days, without any aerial assistance. Scientific American characterized Nickell&#x27;s work as &quot;remarkable in its exactness&quot; when compared to the existing lines.</p></section>
+<section class="part"><p>Most of the lines are formed on the ground by a shallow trench, with a depth between 10 and 15 cm (4 and 6 in). Such trenches were made by removing the reddish-brown, iron oxide-coated pebbles that cover the surface of the Nazca Desert. When this gravel is removed, the light-colored clay earth exposed in the bottom of the trench contrasts sharply in color and tone with the surrounding land surface, producing visible lines. This sub-layer contains high amounts of lime. With moisture from morning mist, it hardens to form a protective layer that shields the lines from winds, thereby preventing erosion.</p></section>
+<section class="part"><p>The Nazca used this technique to &quot;draw&quot; several hundred simple, but huge, curvilinear animal and human figures. In total, the earthwork project is huge and complex: the area encompassing the lines is nearly 450 km2 (170 mi2), and the largest figures can span nearly 370 m (1,200 ft). Some figures have been measured: the hummingbird is 93 m (305 ft) long, the condor is 134 m (440 ft), the monkey is 93 by 58 m (305 by 190 ft), and the spider is 47 m (154 ft). The very dry, windless, and constant climate of the Nazca region has preserved the lines well.</p></section>
+<section class="part"><p>The discovery of two new small figures was announced in early 2011 by a Japanese team from Yamagata University. One of these resembles a human head and is dated to the early period of Nazca culture or earlier. The other, undated, is an animal. The team has been conducting fieldwork there since 2006, and by 2012 has found approximately 100 new geoglyphs. In March 2012, the university announced that it would open a new research center at the site in September 2012, related to a long-term project to study the area for the next 15 years.</p></section>
+<section class="part"><p>A June 2019 article in Smithsonian magazine describes recent work by a multi-disciplinary team of Japanese researchers who identified or re-identified some of the birds depicted. They note that birds are the animals most frequently depicted in the Nazca geoglyphs. The team believes that some of the bird images that previous researchers assumed to be indigenous species more closely resemble exotic birds found in non-desert habitats. They speculated that &quot;The reason exotic birds were depicted in the geoglyphs instead of indigenous birds is closely related to the purpose of the etching process.&quot;</p></section>
+<section class="part"><p>The discovery of 143 new geoglyphs on the Nazca Pampa and in the surrounding area was announced in 2019 by Yamagata University and IBM Japan. One of these was found by using machine learning-based methods.</p></section>
+<section class="part"><p>Lines forming the shape of a cat were discovered on a hill in 2020. The figure is on a steep slope prone to erosion, explaining why it had not previously been discovered until archaeologists carefully studied the image. Drones are revealing sites for further research.</p></section>
+<section class="part"><p>The number of known Nazca geoglyphs amounted to 358 in 2022. Drones now are being used to assist the anthropologists researching the area and are expected to enable them to discover many more.</p></section>
+<section class="part"><h2>2024 AI-assisted discoveries</h2></section>
+<section class="part"><p>In 2024, a team of archaeologists from the Yamagata University&#x27;s Nazca Institute, in collaboration with IBM Research, used artificial intelligence (AI) to discover 303 previously unknown geoglyphs depicting parrots, cats, monkeys, killer whales, and even severed heads near the Nazca Lines in Peru.</p></section>
+<section class="part"><p>The field survey took place between September 2022 and February 2023 and was conducted on foot, with the permission of the Peruvian Ministry of Culture. It required 1,440 labor hours and resulted in 303 newly confirmed figurative geoglyphs. The 1,309 candidates with high potential were further sorted into three ranks. A total of 1,200 labor hours were spent screening the AI-model geoglyph candidate photos.</p></section>
+<section class="part"><h2>Speculation regarding purpose</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Nazca_Lines_SPOT_1311.jpg/250px-Nazca_Lines_SPOT_1311.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Nazca lines seen from SPOT satellite - Cnes - Spot Image, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Nazca_Lines_SPOT_1311.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Astronomical explanations</h2></section>
+<section class="part"><p>Paul Kosok and Maria Reiche advanced a purpose related to astronomy and cosmology, as has been common in monuments of other ancient cultures: the lines were intended to act as a kind of observatory, to point to the places on the distant horizon where the sun and other celestial bodies rose or set at the solstices. Many prehistoric indigenous cultures in the Americas and elsewhere constructed earthworks that combined such astronomical sighting with their religious cosmology, as did the late Mississippian culture at Cahokia and other sites in present-day United States. Another example is Stonehenge in England. Newgrange in Ireland has tombs that are oriented to admit light at the winter solstice.</p></section>
+<section class="part"><p>Gerald Hawkins and Anthony Aveni, experts in archaeoastronomy, concluded in 1990 that the evidence was insufficient to support such an astronomical explanation.</p></section>
+<section class="part"><p>Maria Reiche asserted that some or all of the figures represented constellations. By 1998, Phyllis B. Pitluga, a protégé of Reiche and senior astronomer at the Adler Planetarium in Chicago, had concluded that the animal figures were &quot;not shapes of constellations, but of what might be called counter constellations, the irregularly-shaped dark patches within the twinkling expanse of the Milky Way.&quot; She asserted the giant spider figure is an anamorphic diagram of the constellation Orion, and that three of the straight lines leading to the figure were used to track the changing declinations of the three stars of Orion&#x27;s Belt. Aveni has since critiqued her analysis, noting she did not account for the other 12 lines of the figure, and commented generally on her conclusions. For example:</p></section>
+<section class="part"><p>I really had trouble finding good evidence to back up what she contended. Pitluga never laid out the criteria for selecting the lines she chose to measure, nor did she pay much attention to the archaeological data Clarkson and Silverman had unearthed. Her case did little justice to other information about the coastal cultures, save applying, with subtle contortions, Urton&#x27;s representations of constellations from the highlands. As historian Jacquetta Hawkes might ask: was she getting the pampa she desired?</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/66/NEO_nazca_lines_big.jpg/250px-NEO_nazca_lines_big.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Satellite picture of an area containing lines: north is to the right (coordinates: 14°42′S 75°00′W﻿ / ﻿14.7°S 75.°W﻿ / -14.7; -75.) - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:NEO_nazca_lines_big.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Cultural hypotheses</h2></section>
+<section class="part"><p>Some scholars argue that the role of shamanistic rituals within the Nazca culture could have influenced the creation of these geoglyphs throughout southern Peru.</p></section>
+<section class="part"><p>Henri Stierlin, a Swiss art historian specializing in Egypt and the Middle East, published a book in 1983 linking the Nazca Lines to the production of ancient textiles that archeologists have found wrapping mummies of the Paracas culture. He contended that the people may have used the lines and trapezes as giant, primitive looms to fabricate the extremely long strings and wide pieces of textiles typical of the area. According to his theory, the figurative patterns (smaller and less common) were meant only for ritualistic purposes. This theory is not widely accepted, although scholars have noted similarities in patterns between the textiles and the Nazca Lines. They interpret these similarities as arising from the common culture.</p></section>
+<section class="part"><p>The first systematic field study of the geoglyphs was made by Markus Reindel and Johny Cuadrado Isla. Since 1996, they have documented and excavated more than 650 sites. They compared the iconography of the lines to ceramics of the cultures. As archeologists, they believe that the figurative motifs of geoglyphs can be dated to having been made between 600 and 200 BC.</p></section>
+<section class="part"><h2>Role of water</h2></section>
+<section class="part"><p>In 1985, archaeologist Johan Reinhard published archaeological, ethnographic, and historical data demonstrating that worship of mountains and other water sources predominated in Nazca religion and economy from ancient to recent times. He theorized that the lines and figures were part of religious practices involving the worship of deities associated with the availability of water, which directly related to the success and productivity of crops. He interpreted the lines as sacred paths leading to places where these deities could be worshiped. The figures were symbols representing animals and objects meant to invoke the aid of the deities in supplying water. The precise meanings of many of the individual geoglyphs remain unknown.</p></section>
+<section class="part"><p>Based on the results of geophysical investigations and the observation of geological faults, David Johnson argued that some geoglyphs followed the paths of aquifers from which aqueducts (or puquios) collected water.</p></section>
+<section class="part"><h2>Modern multi-functional theories</h2></section>
+<section class="part"><p>Theories have posited that the geometric lines could indicate water flow or irrigation schemes, or be a part of rituals to &quot;summon&quot; water, whereas spiders, birds, and plants may be fertility symbols. It also has been theorized that the lines could act as an astronomical calendar. Alberto Rossel Castro (1977) proposed a multi-functional interpretation of the geoglyphs. He classified them into three groups: the first appeared to be tracks connected to irrigation and field division, the second are lines that are axes connected with mounds and cairns, and the third was linked to astronomical interpretations.</p></section>
+<section class="part"><p>Nicola Masini and Giuseppe Orefici have conducted research in Pampa de Atarco, about 10 km (6 mi) south of Pampa de Nasca, which they believe reveals a spatial, functional and religious relationship between these geoglyphs and the temples of Cahuachi. In particular, using remote sensing techniques (from satellite to drone based remote sensing), they investigated and found &quot;five groups of geoglyphs, each of them characterized by a specific motif and shape, and associated with a distinct function.&quot; They identified a ceremonial one, characterized by meandering motifs. Another is related to calendrical purpose, as proved by the presence of radial centers aligned along the directions of winter solstice and equinox sunset. As have earlier scholars, the two Italians believe that the geoglyphs were the venues of events linked to the agriculture calendar. These also served to strengthen social cohesion among various groups of pilgrims, sharing common ancestors and religious beliefs.</p></section>
+<section class="part"><p>Using a deep neural network trained on ImageNet and fine-tuned on &#x27;relief-type&#x27; geoglyphs, a 2024 paper classified geoglyphs by walking route (either trail or road) and whether they were &#x27;geometric&#x27; or &#x27;figurative.&#x27; The geometric geoglyphs were then labeled either &#x27;linear&#x27; or &#x27;areal,&#x27; and the figurative geoglyphs either &#x27;line-type&#x27; or &#x27;relief-type.&#x27; The authors focus on figurative geoglyphs, hypothesizing that &quot;since the main motifs of the line-type geoglyphs are wild animals, it is probable that ceremonial activities related to these animals were performed during pilgrimages&quot;; the line-types can thus &quot;be regarded as planned public architecture.&quot; They also find that the relief-type geoglyphs, often half the length of the line-types, could be recognized from walking trails: &quot;The main motifs of the relief-type geoglyphs were humans, livestock, and human sacrifice, all of which depict scenes with humans or things modified by humans. Repeatedly observing relief-type geoglyphs from the trails probably facilitated sharing information about human activities related to these scenes.&quot;</p></section>
+<section class="part"><h2>Pseudoscientific extraterrestrial origin</h2></section>
+<section class="part"><p>Swiss pseudoscientific writer Erich von Däniken was fascinated by Nazca and was also a strong believer in extraterrestrial visitations. Von Däniken published a best-selling book titled Chariots of the Gods? in 1968. In this book he describes his theory that the lines were used as landing sites for UFOs. Däniken claimed that the Nazca lines site reflected visits by astronauts from other worlds, who became the creators of ancient civilizations. According to Von Däniken, Sanskrit literature describes a story in which an aircraft landed on Earth, and the local people watched in amazement as &quot;human-like beings with golden, shimmering skins&quot; walked, mined for metals and then flew away in their ship. These ancient astronauts supposedly soon returned where they built landing tracks and then eventually left forever. The amazed Native Americans then considered Nazca a place of pilgrimage and generations of their people built more figures and runways as an invitation for gods to return, but they never did.</p></section>
+<section class="part"><p>At the time of Erich von Däniken&#x27;s publishing of Chariots of the Gods?, scientists and archeologists such as Maria Reiche declared that his ideas were absurd and should be discarded. These scientists and archeologists also were able to prove that these lines could have been made using simple tools that would have been available to the people at the time they were created. Erich von Däniken&#x27;s books Arrival of the Gods and Chariots of the Gods? were considered to not have any intellectual credibility or literary merit. Before Von Däniken&#x27;s work, other authors had presented ideas of extraterrestrial contact with ancient humans, but he failed to credit these authors, even when making the same claims and also using identical or similar evidence. Nevertheless, Von Däniken&#x27;s books drew in thousands of visitors and believers to the site.</p></section>
+<section class="part"><h2>Preservation and environmental concerns</h2></section>
+<section class="part"><p>Conservationists who seek to preserve the Nazca Lines are concerned about threats of pollution and erosion in the region.</p></section>
+<section class="part"><p>The Lines themselves are superficial, they are only 10 to 30 cm (4 to 12 in) deep and could be washed away. Nazca has only ever received a small amount of rain. But now there are great changes to the weather all over the world. The Lines cannot resist heavy rain without being damaged.</p></section>
+<section class="part"><p>After flooding and mudslides in the area in mid-February 2007, Mario Olaechea Aquije, archaeological resident from Peru&#x27;s National Institute of Culture, and a team of specialists surveyed the area. He said, &quot;[T]he mudslides and heavy rains did not appear to have caused any significant damage to the Nazca Lines&quot;. He noted that the nearby Southern Pan-American Highway did suffer damage, and &quot;the damage done to the roads should serve as a reminder to just how fragile these figures are.&quot;</p></section>
+<section class="part"><p>In 2012, squatters occupied land in the area, damaging a Nazca-era cemetery and allowing their pigs to have access to some of the land.</p></section>
+<section class="part"><p>In 2013, machinery used in a limestone quarry was reported to have destroyed a small section of a line, and caused damage to another.</p></section>
+<section class="part"><p>In December 2014, a controversy arose involving Greenpeace activity on the site, as Greenpeace activists set up a banner within the lines of one of the geoglyphs, damaging the site. Greenpeace issued an apology following the incident, though one of the activists was convicted and fined for their part in causing damage.</p></section>
+<section class="part"><p>The Greenpeace incident also directed attention to other damage to geoglyphs outside of the World Heritage area caused in 2012 and 2013 by off-road vehicles of the Dakar Rally, which is visible from satellite imagery.</p></section>
+<section class="part"><p>In January 2018, an errant truck driver was arrested but later released for lack of evidence indicating any intent other than a simple error. He had damaged three of the geoglyphs by leaving substantial tire marks across an area of approximately 46 m by 107 m (150 by 350 feet).</p></section>
+<section class="part"><p>In 2025, the Ministry of Culture ordered a 42% reduction in the land area of the Nazca lines reserve from about 5,600 square kilometers to roughly 3,200 square kilometers, citing updated archeological studies. The reduction was criticized amid concerns over informal mining in the area and led to the ministry reversing its decision shortly afterwards.</p></section>
+<section class="part"><h2>Palpa glyphs</h2></section>
+<section class="part"><p>The Paracas culture is considered by some historians to be the possible precursor that influenced the development of the Nazca Lines. In 2018, drones used by archaeologists revealed 25 geoglyphs in the Palpa province that are being assigned to the Paracas culture. Many predate the associated Nazca lines by a thousand years. Some demonstrate a significant difference in the subjects and locations, such as some being on hillsides. Their co-discoverer, Peruvian archaeologist Luis Jaime Castillo Butters, indicates that many of these newly discovered geoglyphs represent warriors. The Paracas is the same group that some believe created the well-known geoglyph known as the Paracas Candelabra.</p></section>
+<section class="part"><h2>Chinchas glyphs</h2></section>
+<section class="part"><p>Farther north from the Nazca, Palpas region and along the Peruvian coast are other glyphs from the Chincha culture that have also been discovered.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>خطوط نازكا (/ˈnɑːzkə/, / -kɑː/) هي مجموعة من النقوش الجيوغليفية المصنوعة في تربة صحراء نازكا في جنوب بيرو. تم تصنيف المنطقة كموقع للتراث العالمي لليونسكو في عام 1994. تم إنشاء الخطوط بين عامي 500 قبل الميلاد و500 بعد الميلاد من قبل أشخاص يقومون بعمل منخفضات أو شقوق ضحلة في أرضية الصحراء، وإزالة الحصى وترك الأوساخ ذات الألوان المختلفة مكشوفة. هناك مرحلتان رئيسيتان لخطوط نازكا، مرحلة باراكاس، من 400 إلى 200 قبل الميلاد، ومرحلة نازكا، من 200 قبل الميلاد إلى 500 بعد الميلاد. في القرن الحادي والعشرين، تم العثور على عدة مئات من الشخصيات الجديدة باستخدام الطائرات بدون طيار، ويعتقد علماء الآثار أن هناك المزيد يمكن العثور عليه.</p></section>
+<section class="part"><p>تمتد معظم الخطوط بشكل مستقيم عبر المناظر الطبيعية، ولكن هناك أيضًا تصميمات تصويرية للحيوانات والنباتات. يبلغ الطول المشترك لجميع الخطوط أكثر من 1300 كيلومتر (800 ميل)، وتغطي المجموعة مساحة تبلغ حوالي 50 كيلومترًا مربعًا (19 ميلًا مربعًا). يبلغ عمق الخطوط عادةً من 10 إلى 15 سم (4-6 بوصات). تم تصنيعها عن طريق إزالة الطبقة العليا من الحصى المطلية بأكسيد الحديديك ذات اللون البني المحمر للكشف عن تربة تحتية باللون الأصفر والرمادي. يختلف عرض الخطوط بشكل كبير، لكن عرض أكثر من نصفها يزيد قليلاً عن 33 سم (13 بوصة). في بعض الأماكن قد يصل عرضها إلى 30 سم (12 بوصة) فقط، وفي أماكن أخرى يصل عرضها إلى 1.8 متر (6 قدم).</p></section>
+<section class="part"><p>تشكل بعض خطوط نازكا أشكالًا يمكن رؤيتها بشكل أفضل من الجو (على ارتفاع حوالي 500 متر [1600 قدم])، على الرغم من أنها يمكن رؤيتها أيضًا من سفوح التلال المحيطة والأماكن المرتفعة الأخرى. عادة ما تكون الأشكال مصنوعة من خط واحد مستمر. يبلغ طول أكبرها حوالي 370 مترًا (400 ياردة). بسبب عزلتها ومناخ الهضبة الجاف والهادئ والمستقر، فقد تم الحفاظ على الخطوط في الغالب بشكل طبيعي. قد تؤدي التغيرات النادرة للغاية في الطقس إلى تغيير التصميمات العامة مؤقتًا. اعتبارًا من عام 2012، يقال إن الخطوط قد تدهورت بسبب تدفق واضعي اليد الذين يسكنون الأراضي. [بحاجة إلى التحديث]</p></section>
+<section class="part"><p>الأرقام تختلف في التعقيد. المئات عبارة عن خطوط بسيطة وأشكال هندسية؛ أكثر من 70 تصميمًا عبارة عن أشكال حيوانية، بما في ذلك الطائر الطنان، والعنكبوت، والأسماك، والكوندور، ومالك الحزين، والقرد، والسحلية، والكلب، والقط، والإنسان. وتشمل الأشكال الأخرى الأشجار والزهور. ويختلف العلماء في تفسير الغرض من التصاميم، لكنهم بشكل عام ينسبون لها أهمية دينية.</p></section>
+<section class="part"><h2>الموقع</h2></section>
+<section class="part"><p>تمتد الهضبة القاحلة المرتفعة لأكثر من 80 كيلومترًا (50 ميلًا) بين مدينتي نازكا وبالبا على بامباس دي جومانا، على بعد حوالي 400 كيلومتر (250 ميلًا) جنوب ليما. تعمل طائرة PE-1S Panamericana Sur الرئيسية بالتوازي معها. يقع التركيز الرئيسي للتصميمات في مستطيل مساحته 10 × 4 كم (6 × 2 ميل)، جنوب قرية سان ميغيل دي لا باسكانا. في هذه المنطقة، يمكن رؤية أبرز النقوش الجيوغليفية.</p></section>
+<section class="part"><h2>التاريخ المسجل</h2></section>
+<section class="part"><p>أول ذكر منشور لخطوط نازكا كان من قبل الفاتح الإسباني بيدرو سيزا دي ليون في كتابه عام 1553، حيث وصفها بأنها علامات درب. في عام 1569، أفاد القاضي الإسباني لويس مونزون أنه شاهد آثارًا قديمة في بيرو، بما في ذلك بقايا "الطرق".</p></section>
+<section class="part"><p>على الرغم من أن الخطوط كانت مرئية جزئيًا من التلال القريبة، إلا أن أول من أبلغ عنها في القرن العشرين كان الطيارون العسكريون والمدنيون في بيرو. في عام 1927، اكتشفهم عالم الآثار البيروفي توريبيو ميخيا شيسبي بينما كان يتنزه عبر سفوح التلال. وقد ناقشها في مؤتمر عقد في ليما عام 1939.</p></section>
+<section class="part"><p>يُنسب إلى المؤرخ الأمريكي بول كوسوك باعتباره أول باحث يدرس الخطوط بعمق. وأثناء وجوده في بيرو في الفترة ما بين عامي 1940 و1941 لدراسة أنظمة الري القديمة، طار فوق الخطوط وأدرك أن إحداها كانت على شكل طائر. ساعدته ملاحظة أخرى بالصدفة على رؤية كيفية تقارب الخطوط في الأفق عند الانقلاب الشتوي في نصف الكرة الجنوبي.</p></section>
+<section class="part"><p>بدأ كوسوك في دراسة كيفية إنشاء الخطوط، وكذلك محاولة تحديد الغرض منها. وانضم إليه عالم الآثار ريتشارد بي شيدل من الولايات المتحدة، وماريا رايتشي، عالمة الرياضيات الألمانية وعالمة الآثار من ليما، لمحاولة تحديد الغرض من خطوط نازكا. واقترحوا أن الأشكال صُممت كعلامات فلكية في الأفق لإظهار مكان شروق الشمس والأجرام السماوية الأخرى في تواريخ مهمة. لقد حاول علماء الآثار والمؤرخون وعلماء الرياضيات تحديد الغرض من هذه الخطوط.</p></section>
+<section class="part"><p>كان تحديد كيفية صنعها أسهل من تحديد سبب صنعها. افترض العلماء أن شعب نازكا كان من الممكن أن يستخدم أدوات بسيطة ومعدات مسح لبناء الخطوط. وقد وجدت المسوحات الأثرية أوتاداً خشبية في الأرض في نهاية بعض السطور، مما يدعم هذه النظرية. كانت إحدى هذه الحصص مؤرخة بالكربون وكانت الأساس لتحديد عمر مجمع التصميم.</p></section>
+<section class="part"><p>قام جو نيكيل، وهو محقق أمريكي في الخوارق والتحف الدينية والألغاز الشعبية، بإعادة إنتاج الأرقام في أوائل القرن الحادي والعشرين باستخدام نفس الأدوات والتكنولوجيا التي كانت متاحة لشعب نازكا. وبذلك، دحض فرضية إريك فون دانيكن عام 1969، الذي اقترح أن "رواد الفضاء القدماء" هم من قاموا ببناء هذه الأعمال. ومن خلال التخطيط الدقيق والتقنيات البسيطة، أثبت نيكل أن فريقًا صغيرًا من الأشخاص يمكنه إعادة إنشاء أكبر الشخصيات في غضون أيام، دون أي مساعدة جوية. وصفت مجلة ساينتفيك أمريكان عمل نيكل بأنه "رائع في دقته" عند مقارنته بالسطور الموجودة.</p></section>
+<section class="part"><p>تتشكل معظم الخطوط على الأرض بواسطة خندق ضحل يتراوح عمقه بين 10 و15 سم (4 و6 بوصات). تم إنشاء هذه الخنادق عن طريق إزالة الحصى ذات اللون البني المحمر والمغطاة بأكسيد الحديد والتي تغطي سطح صحراء نازكا. عند إزالة هذا الحصى، تتناقض التربة الطينية ذات اللون الفاتح المكشوفة في الجزء السفلي من الخندق بشكل حاد في اللون والنغمة مع سطح الأرض المحيطة، مما ينتج عنه خطوط مرئية. تحتوي هذه الطبقة الفرعية على كميات عالية من الجير. مع الرطوبة الناتجة عن ضباب الصباح، تتصلب لتشكل طبقة واقية تحمي الخطوط من الرياح، وبالتالي تمنع التآكل.</p></section>
+<section class="part"><p>استخدمت قبيلة النازكا هذه التقنية "لرسم" عدة مئات من الأشكال الحيوانية والبشرية البسيطة، ولكن الضخمة، المنحنية الخطوط. في المجمل، يعد مشروع الأعمال الترابية ضخمًا ومعقدًا: تبلغ المساحة المحيطة بالخطوط حوالي 450 كيلومترًا مربعًا (170 ميلًا مربعًا)، ويمكن أن تمتد أكبر الأرقام إلى ما يقرب من 370 مترًا (1200 قدمًا). تم قياس بعض الأرقام: يبلغ طول الطائر الطنان 93 مترًا (305 قدمًا)، ويبلغ طول الكوندور 134 مترًا (440 قدمًا)، ويبلغ طول القرد 93 × 58 مترًا (305 × 190 قدمًا)، ويبلغ طول العنكبوت 47 مترًا (154 قدمًا). لقد حافظ المناخ الجاف للغاية والهادئ والثابت في منطقة نازكا على الخطوط جيدًا.</p></section>
+<section class="part"><p>تم الإعلان عن اكتشاف شخصيتين صغيرتين جديدتين في أوائل عام 2011 من قبل فريق ياباني من جامعة ياماغاتا. أحدها يشبه رأس الإنسان ويعود تاريخه إلى الفترة المبكرة من ثقافة نازكا أو قبل ذلك. والآخر، بدون تاريخ، هو حيوان. أجرى الفريق عملاً ميدانيًا هناك منذ عام 2006، وبحلول عام 2012 عثر على ما يقرب من 100 صورة جغرافية جديدة. وفي مارس 2012، أعلنت الجامعة أنها ستفتتح مركزًا بحثيًا جديدًا في الموقع في سبتمبر 2012، يتعلق بمشروع طويل الأمد لدراسة المنطقة على مدار الخمسة عشر عامًا القادمة.</p></section>
+<section class="part"><p>تصف مقالة نشرت في يونيو 2019 في مجلة سميثسونيان العمل الأخير الذي قام به فريق متعدد التخصصات من الباحثين اليابانيين الذين حددوا أو أعادوا التعرف على بعض الطيور المصورة. لاحظوا أن الطيور هي الحيوانات التي تم تصويرها بشكل متكرر في جغرافيو نازكا. ويعتقد الفريق أن بعض صور الطيور التي افترض الباحثون السابقون أنها من الأنواع المحلية تشبه إلى حد كبير الطيور الغريبة الموجودة في الموائل غير الصحراوية. وتكهنوا بأن "سبب تصوير الطيور الغريبة في Geoglyphs بدلاً من الطيور المحلية يرتبط ارتباطًا وثيقًا بالغرض من عملية النقش".</p></section>
+<section class="part"><p>تم الإعلان عن اكتشاف 143 رسمًا جغرافيًا جديدًا في نازكا بامبا وفي المنطقة المحيطة بها في عام 2019 من قبل جامعة ياماغاتا وآي بي إم اليابان. تم العثور على واحدة من هذه باستخدام الأساليب القائمة على التعلم الآلي.</p></section>
+<section class="part"><p>تم اكتشاف خطوط تشكل شكل قطة على تلة في عام 2020. ويظهر الشكل على منحدر شديد الانحدار معرض للتآكل، وهو ما يوضح سبب عدم اكتشافه من قبل حتى قام علماء الآثار بدراسة الصورة بعناية. تكشف الطائرات بدون طيار عن مواقع لمزيد من البحث.</p></section>
+<section class="part"><p>بلغ عدد جيوغليفس نازكا المعروفة 358 في عام 2022. وتُستخدم الطائرات بدون طيار الآن لمساعدة علماء الأنثروبولوجيا الذين يبحثون في المنطقة، ومن المتوقع أن تمكنهم من اكتشاف المزيد.</p></section>
+<section class="part"><h2>2024 الاكتشافات بمساعدة الذكاء الاصطناعي</h2></section>
+<section class="part"><p>في عام 2024، استخدم فريق من علماء الآثار من معهد نازكا بجامعة ياماغاتا، بالتعاون مع أبحاث IBM، الذكاء الاصطناعي (AI) لاكتشاف 303 أشكال جغرافية غير معروفة سابقًا تصور الببغاوات والقطط والقرود والحيتان القاتلة، وحتى الرؤوس المقطوعة بالقرب من خطوط نازكا في بيرو.</p></section>
+<section class="part"><p>تم إجراء المسح الميداني في الفترة ما بين سبتمبر 2022 وفبراير 2023، وتم إجراؤه سيرًا على الأقدام، بإذن من وزارة الثقافة البيروفية. لقد تطلب الأمر 1440 ساعة عمل وأسفر عن 303 أشكال جغرافية تصويرية مؤكدة حديثًا. وتم تصنيف المرشحين البالغ عددهم 1309 من ذوي الإمكانات العالية إلى ثلاث مراتب. تم قضاء ما مجموعه 1200 ساعة عمل في فحص الصور المرشحة لنموذج Geoglyph القائم على الذكاء الاصطناعي.</p></section>
+<section class="part"><h2>التكهنات بشأن الغرض</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Nazca_Lines_SPOT_1311.jpg/250px-Nazca_Lines_SPOT_1311.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Nazca lines seen from SPOT satellite - Cnes - Spot Image, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Nazca_Lines_SPOT_1311.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>التفسيرات الفلكية</h2></section>
+<section class="part"><p>قدم بول كوسوك وماريا رايتشي غرضًا يتعلق بعلم الفلك وعلم الكونيات، كما كان شائعًا في آثار الثقافات القديمة الأخرى: كان الهدف من الخطوط أن تكون بمثابة نوع من المرصد، للإشارة إلى الأماكن في الأفق البعيد حيث تشرق الشمس والأجرام السماوية الأخرى أو تغرب عند الانقلابات. قامت العديد من ثقافات السكان الأصليين في عصور ما قبل التاريخ في الأمريكتين وأماكن أخرى ببناء أعمال ترابية جمعت بين هذه الرؤية الفلكية وعلم الكونيات الديني، كما فعلت ثقافة المسيسيبي المتأخرة في كاهوكيا ومواقع أخرى في الولايات المتحدة الحالية. مثال آخر هو ستونهنج في إنجلترا. يوجد في نيوجرانج في أيرلندا مقابر موجهة لاستقبال الضوء عند الانقلاب الشتوي.</p></section>
+<section class="part"><p>توصل جيرالد هوكينز وأنتوني أفيني، الخبراء في علم الفلك الأثري، في عام 1990 إلى أن الأدلة لم تكن كافية لدعم مثل هذا التفسير الفلكي.</p></section>
+<section class="part"><p>وأكدت ماريا رايتشي أن بعض أو كل الشخصيات تمثل الأبراج. بحلول عام 1998، خلصت فيليس بي. بيتلوجا، إحدى ربيب رايتشي وكبيرة علماء الفلك في قبة أدلر السماوية في شيكاغو، إلى أن الأشكال الحيوانية "لم تكن أشكالًا لمجموعات كوكبية، ولكن لما يمكن تسميته بالأبراج المضادة، وهي البقع الداكنة غير المنتظمة الشكل داخل الامتداد المتلألئ لدرب التبانة". وأكدت أن شكل العنكبوت العملاق هو رسم تخطيطي مشوه لكوكبة أوريون، وأن ثلاثة من الخطوط المستقيمة المؤدية إلى الشكل تم استخدامها لتتبع الانحرافات المتغيرة للنجوم الثلاثة لحزام أوريون. انتقدت أفيني منذ ذلك الحين تحليلها، مشيرة إلى أنها لم تأخذ في الاعتبار الأسطر الـ 12 الأخرى من الشكل، وعلقت بشكل عام على استنتاجاتها. على سبيل المثال:</p></section>
+<section class="part"><p>لقد واجهت حقًا صعوبة في العثور على أدلة جيدة لدعم ما ادعت. لم تضع بيتلوجا أبدًا معايير اختيار الخطوط التي اختارت قياسها، كما أنها لم تهتم كثيرًا بالبيانات الأثرية التي اكتشفها كلاركسون وسيلفرمان. لم تنصف قضيتها المعلومات الأخرى حول الثقافات الساحلية، باستثناء تطبيق تمثيلات أورتون للأبراج من المرتفعات، مع التواءات دقيقة. وكما قد يتساءل المؤرخ جاكيتا هوكس: هل حصلت على البامبا التي كانت ترغب فيها؟</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/66/NEO_nazca_lines_big.jpg/250px-NEO_nazca_lines_big.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Satellite picture of an area containing lines: north is to the right (coordinates: 14°42′S 75°00′W﻿ / ﻿14.7°S 75.°W﻿ / -14.7; -75.) - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:NEO_nazca_lines_big.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>الفرضيات الثقافية</h2></section>
+<section class="part"><p>يجادل بعض العلماء بأن دور الطقوس الشامانية في ثقافة نازكا كان من الممكن أن يكون له تأثير على إنشاء هذه النقوش الجيوغليفية في جميع أنحاء جنوب بيرو.</p></section>
+<section class="part"><p>ونشر هنري ستيرلين، وهو مؤرخ فني سويسري متخصص في مصر والشرق الأوسط، كتابًا في عام 1983 يربط بين خطوط نازكا وإنتاج المنسوجات القديمة التي عثر عليها علماء الآثار وهي تغلف مومياوات ثقافة باراكاس. وأكد أن الناس ربما استخدموا الخطوط والأراجيح كأنوال عملاقة وبدائية لتصنيع خيوط طويلة للغاية وقطع واسعة من المنسوجات النموذجية للمنطقة. وفقًا لنظريته، فإن الأنماط التصويرية (الأصغر والأقل شيوعًا) كانت مخصصة للأغراض الشعائرية فقط. هذه النظرية غير مقبولة على نطاق واسع، على الرغم من أن العلماء لاحظوا أوجه التشابه في الأنماط بين المنسوجات وخطوط نازكا. ويفسرون أوجه التشابه هذه على أنها ناشئة عن الثقافة المشتركة.</p></section>
+<section class="part"><p>تم إجراء أول دراسة ميدانية منهجية للجيوغليف بواسطة ماركوس ريندل وجوني كوادرادو إيسلا. ومنذ عام 1996، قاموا بتوثيق وحفر أكثر من 650 موقعًا. لقد قارنوا أيقونية الخطوط بسيراميك الثقافات. باعتبارهم علماء آثار، يعتقدون أن الزخارف التصويرية للجيوغليف يمكن تأريخها إلى ما بين 600 و200 قبل الميلاد.</p></section>
+<section class="part"><h2>دور الماء</h2></section>
+<section class="part"><p>في عام 1985، نشر عالم الآثار يوهان راينهارد بيانات أثرية وإثنوغرافية وتاريخية توضح أن عبادة الجبال ومصادر المياه الأخرى هيمنت على دين واقتصاد نازكا منذ العصور القديمة وحتى العصور الحديثة. وافترض أن الخطوط والأشكال كانت جزءًا من الممارسات الدينية التي تنطوي على عبادة الآلهة المرتبطة بتوفر المياه، والتي ترتبط ارتباطًا مباشرًا بنجاح وإنتاجية المحاصيل. لقد فسر الخطوط على أنها مسارات مقدسة تؤدي إلى أماكن يمكن عبادة هذه الآلهة فيها. كانت الأشكال عبارة عن رموز تمثل حيوانات وأشياء تهدف إلى طلب مساعدة الآلهة في توفير المياه. لا تزال المعاني الدقيقة للعديد من الحروف الجيوغليفية الفردية غير معروفة.</p></section>
+<section class="part"><p>واستنادًا إلى نتائج التحقيقات الجيوفيزيائية ومراقبة العيوب الجيولوجية، زعم ديفيد جونسون أن بعض النقوش الجيوغليفية اتبعت مسارات طبقات المياه الجوفية التي تجمع منها القنوات المائية (أو بوكيوس) المياه.</p></section>
+<section class="part"><h2>النظريات الحديثة متعددة الوظائف</h2></section>
+<section class="part"><p>افترضت النظريات أن الخطوط الهندسية يمكن أن تشير إلى تدفق المياه أو مخططات الري، أو أن تكون جزءًا من طقوس "استدعاء" الماء، في حين أن العناكب والطيور والنباتات قد تكون رموزًا للخصوبة. كما تم الافتراض بأن الخطوط يمكن أن تكون بمثابة تقويم فلكي. اقترح ألبرتو روسيل كاسترو (1977) تفسيرًا متعدد الوظائف للجيوغليف. وصنفها إلى ثلاث مجموعات: الأولى ظهرت أنها مسارات متصلة بالري وتقسيم الحقول، والثانية عبارة عن خطوط عبارة عن محاور متصلة بالتلال والأحجار، والثالثة ارتبطت بالتأويلات الفلكية.</p></section>
+<section class="part"><p>أجرى نيكولا ماسيني وجوزيبي أوريفيسي بحثًا في بامبا دي أتاركو، على بعد حوالي 10 كم (6 ميل) جنوب بامبا دي ناسكا، والذي يعتقدون أنه يكشف عن علاقة مكانية ووظيفية ودينية بين هذه النقوش الجيوغليفية ومعابد كاهواتشي. على وجه الخصوص، باستخدام تقنيات الاستشعار عن بعد (من الأقمار الصناعية إلى الاستشعار عن بعد المعتمد على الطائرات بدون طيار)، قاموا بالتحقيق ووجدوا "خمس مجموعات من Geoglyphs، تتميز كل منها بفكرة وشكل محدد، وترتبط بوظيفة مميزة." لقد حددوا شكلًا احتفاليًا يتميز بزخارف متعرجة. وهناك سبب آخر يتعلق بالغرض التقويمي، كما يتضح من وجود مراكز شعاعية تتماشى مع اتجاهات الانقلاب الشتوي وغروب الشمس الاعتدالي. كما فعل الباحثون السابقون، يعتقد الإيطاليان أن الجيوغليف كانت أماكن لأحداث مرتبطة بالتقويم الزراعي. وقد عملت هذه أيضًا على تعزيز التماسك الاجتماعي بين مجموعات مختلفة من الحجاج، الذين يتقاسمون أسلافًا ومعتقدات دينية مشتركة.</p></section>
+<section class="part"><p>باستخدام شبكة عصبية عميقة تم تدريبها على ImageNet وتم ضبطها بدقة على الأشكال الجغرافية "من النوع البارز"، صنفت ورقة بحثية عام 2024 الأشكال الجغرافية حسب مسار المشي (إما المسار أو الطريق) وما إذا كانت "هندسية" أو "رمزية". تم بعد ذلك تسمية Geoglyphs الهندسية إما "خطية" أو "مساحية"، وتم تسمية Geoglyphs التصويرية إما "من النوع الخطي" أو "من النوع البارز". يركز المؤلفون على Geoglyphs التصويرية، مفترضين أنه "نظرًا لأن العناصر الرئيسية للgeoglyphs من النوع الخطي هي حيوانات برية، فمن المحتمل أن الأنشطة الاحتفالية المتعلقة بهذه الحيوانات تم إجراؤها أثناء رحلات الحج"؛ وبالتالي يمكن اعتبار أنواع الخطوط بمثابة بنية عامة مخططة. ووجدوا أيضًا أنه يمكن التعرف على النقوش الجيوغليفية من النوع البارز، والتي غالبًا ما تكون نصف طول أنواع الخطوط، من مسارات المشي: "كانت العناصر الرئيسية للجيوغليف من النوع البارز هي البشر والماشية والتضحيات البشرية، وكلها تصور مشاهد مع البشر أو أشياء تم تعديلها بواسطة البشر. ربما سهّلت مراقبة النقوش الجيوغليفية من الممرات بشكل متكرر تبادل المعلومات حول الأنشطة البشرية المتعلقة بهذه المشاهد."</p></section>
+<section class="part"><h2>أصل علمي كاذب من خارج كوكب الأرض</h2></section>
+<section class="part"><p>كان الكاتب العلمي الزائف السويسري إريك فون دانيكن مفتونًا بنازكا وكان أيضًا مؤمنًا قويًا بالزيارات خارج كوكب الأرض. نشر Von Däniken كتابًا الأكثر مبيعًا بعنوان عربات الآلهة؟ في عام 1968. يصف في هذا الكتاب نظريته القائلة بأن الخطوط استخدمت كمواقع هبوط للأجسام الطائرة المجهولة. وزعم دانكن أن موقع خطوط نازكا يعكس زيارات رواد فضاء من عوالم أخرى، والذين أصبحوا مبدعي الحضارات القديمة. وفقًا لفون دانيكن، يصف الأدب السنسكريتي قصة هبطت فيها طائرة على الأرض، وشاهد السكان المحليون بدهشة "كائنات تشبه الإنسان ذات جلود ذهبية متلألئة" تمشي وتستخرج المعادن ثم تطير بعيدًا في سفينتهم. من المفترض أن رواد الفضاء القدماء عادوا قريبًا حيث بنوا مسارات الهبوط ثم غادروا في النهاية إلى الأبد. اعتبر الأمريكيون الأصليون المذهولون نازكا مكانًا للحج، وقامت أجيال من شعبهم ببناء المزيد من الشخصيات والممرات كدعوة للآلهة للعودة، لكنهم لم يفعلوا ذلك أبدًا.</p></section>
+<section class="part"><p>في وقت نشر إريك فون دانكن لكتابه "عربات الآلهة؟"، أعلن العلماء وعلماء الآثار مثل ماريا رايش أن أفكاره كانت سخيفة ويجب التخلص منها. وتمكن هؤلاء العلماء وعلماء الآثار أيضًا من إثبات أن هذه الخطوط كان من الممكن صنعها باستخدام أدوات بسيطة كانت متاحة للناس وقت إنشائها. كتب إريك فون دانكن وصول الآلهة وعربات الآلهة؟ واعتبروا أنهم لا يتمتعون بأي مصداقية فكرية أو جدارة أدبية. قبل عمل فون دانكن، قدم مؤلفون آخرون أفكارًا حول الاتصال خارج كوكب الأرض مع البشر القدماء، لكنه فشل في اعتماد هؤلاء المؤلفين، حتى عند تقديم نفس الادعاءات وأيضًا باستخدام أدلة متطابقة أو مشابهة. ومع ذلك، جذبت كتب فون دانكن آلاف الزوار والمؤمنين إلى الموقع.</p></section>
+<section class="part"><h2>الحفاظ على البيئة والمخاوف البيئية</h2></section>
+<section class="part"><p>يشعر دعاة الحفاظ على البيئة الذين يسعون إلى الحفاظ على خطوط نازكا بالقلق إزاء تهديدات التلوث والتآكل في المنطقة.</p></section>
+<section class="part"><p>الخطوط نفسها سطحية، ويبلغ عمقها من 10 إلى 30 سم فقط (4 إلى 12 بوصة) ويمكن غسلها بعيدًا. لم تتلق نازكا سوى كمية صغيرة من المطر. ولكن الآن هناك تغييرات كبيرة في الطقس في جميع أنحاء العالم. لا تستطيع الخطوط مقاومة الأمطار الغزيرة دون أن تتضرر.</p></section>
+<section class="part"><p>بعد الفيضانات والانهيارات الطينية التي شهدتها المنطقة في منتصف فبراير 2007، قام ماريو أوليتشيا أكويجي، عالم الآثار المقيم من المعهد الوطني للثقافة في بيرو، وفريق من المتخصصين بمسح المنطقة. قال: "لا يبدو أن الانهيارات الطينية والأمطار الغزيرة قد تسببت في أي أضرار جسيمة لخطوط نازكا". وأشار إلى أن الطريق السريع الجنوبي الأمريكي القريب تعرض لأضرار، و"الأضرار التي لحقت بالطرق يجب أن تكون بمثابة تذكير بمدى هشاشة هذه الأرقام".</p></section>
+<section class="part"><p>وفي عام 2012، احتل واضعو اليد أرضًا في المنطقة، مما أدى إلى إتلاف مقبرة تعود إلى عصر نازكا، وسمحوا لخنازيرهم بالوصول إلى بعض الأراضي.</p></section>
+<section class="part"><p>في عام 2013، تم الإبلاغ عن أن الآلات المستخدمة في محجر الحجر الجيري دمرت جزءًا صغيرًا من الخط، وتسببت في تلف جزء آخر.</p></section>
+<section class="part"><p>في ديسمبر 2014، نشأ جدل حول نشاط منظمة السلام الأخضر في الموقع، حيث قام نشطاء منظمة السلام الأخضر بوضع لافتة ضمن خطوط أحد الجيوغليف، مما أدى إلى إتلاف الموقع. وأصدرت منظمة السلام الأخضر اعتذارًا عقب الحادث، على الرغم من إدانة أحد النشطاء وتغريمه لدوره في التسبب في الضرر.</p></section>
+<section class="part"><p>كما لفت حادث غرينبيس الانتباه إلى الأضرار الأخرى التي لحقت بالجيوغليف خارج منطقة التراث العالمي والتي حدثت في عامي 2012 و2013 بسبب المركبات على الطرق الوعرة في رالي داكار، والتي يمكن رؤيتها من صور الأقمار الصناعية.</p></section>
+<section class="part"><p>في يناير 2018، تم القبض على سائق شاحنة مخطئ ولكن تم إطلاق سراحه لاحقًا لعدم وجود أدلة تشير إلى أي نية سوى خطأ بسيط. لقد ألحق الضرر بثلاثة من Geoglyphs من خلال ترك علامات إطارات كبيرة على مساحة تبلغ حوالي 46 مترًا × 107 مترًا (150 × 350 قدمًا).</p></section>
+<section class="part"><p>وفي عام 2025، أمرت وزارة الثقافة بتخفيض مساحة أراضي محمية خطوط نازكا بنسبة 42% من حوالي 5600 كيلومتر مربع إلى حوالي 3200 كيلومتر مربع، نقلاً عن دراسات أثرية محدثة. وقد تم انتقاد هذا التخفيض وسط مخاوف بشأن التعدين غير الرسمي في المنطقة، مما أدى إلى تراجع الوزارة عن قرارها بعد ذلك بوقت قصير.</p></section>
+<section class="part"><h2>الحروف الرسومية بالبا</h2></section>
+<section class="part"><p>يعتبر بعض المؤرخين أن ثقافة باراكاس هي الطليعة المحتملة التي أثرت على تطور خطوط نازكا. وفي عام 2018، كشفت الطائرات بدون طيار التي استخدمها علماء الآثار عن 25 صورة جغرافية في مقاطعة بالبا تم تخصيصها لثقافة باراكاس. العديد منها يسبق خطوط نازكا المرتبطة بها بألف عام. يُظهر البعض اختلافًا كبيرًا في الموضوعات والمواقع، مثل وجود البعض على سفوح التلال. ويشير عالم الآثار البيروفي لويس خايمي كاستيلو باترز، الذي شارك في اكتشافهم، إلى أن العديد من هذه النقوش الجيوغليفية المكتشفة حديثًا تمثل محاربين. باراكاس هي نفس المجموعة التي يعتقد البعض أنها خلقت الشكل الجغرافي المعروف المعروف باسم باراكاس كانديلابرا.</p></section>
+<section class="part"><h2>الحروف الرسومية Chinchas</h2></section>
+<section class="part"><p>في أقصى الشمال من نازكا، توجد منطقة بالباس وعلى طول ساحل البيرو، وهي رموزًا أخرى من ثقافة تشينتشا تم اكتشافها أيضًا.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="piri-reis-map">Piri Reis map</a></div></div></div>
+
+<div class="rate" data-k="nazca-lines" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=-14.6975,-75.135" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Nazca_lines" target="_blank" rel="noopener">Wikipedia &mdash; Nazca lines</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Diego Delso, CC BY-SA 4.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Nazca_lines" target="_blank" rel="noopener">ويكيبيديا &mdash; Nazca lines</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Diego Delso, CC BY-SA 4.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

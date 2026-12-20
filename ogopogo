@@ -1,0 +1,317 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Ogopogo" data-title-ar="Ogopogo"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ogopogo &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/ogopogo"><meta property="og:url" content="https://strange-history.pages.dev/ogopogo"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Ogopogo"><meta property="og:description" content="These sightings sparked a media frenzy in which they were cataloged in a Time Magazine, and appeared in an episode of Unsolved Mysteries.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/9/92/OgoPogo_crop.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Folklore" data-ar="الفولكلور">Folklore</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/9/92/OgoPogo_crop.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Folklore" data-ar="الفولكلور">Folklore</div><h1 data-en="Ogopogo" data-ar="Ogopogo">Ogopogo</h1>
+<p class="hook" data-en="The Ogopogo is a lake monster in Canadian folklore said to inhabit Okanagan Lake in the province of British Columbia." data-ar="">The Ogopogo is a lake monster in Canadian folklore said to inhabit Okanagan Lake in the province of British Columbia.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 3/5</span><span>12 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,692 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Ogopogo is a lake monster in Canadian folklore said to inhabit Okanagan Lake in the province of British Columbia. Some scholars have charted the entity&#x27;s development from First Nations tradition as well as motifs found in widespread water monster legends. The Ogopogo now plays a role in the commercial symbolism and media representation of the region.</p></section>
+<section class="part"><h2>Background</h2></section>
+<section class="part"><p>Okanagan Lake is the largest of five interconnected freshwater fjord lakes in the Okanagan Valley in British Columbia. Named after the Syilx Okanagan Nation that have lived in the valley since time immemorial, it was created when melting glaciers flooded a valley 10,000 years ago. It stretches for 127.1 kilometres (79.0 miles), with a maximum depth of 232.3 metres (762 feet) and an average depth of 75.9 metres (249 feet). Okanagan has frozen over during eight winters in the last 110 years.</p></section>
+<section class="part"><p>The purported lake monster has been generally described as resembling a serpentine creature with smooth, dark skin that possesses a massive body measuring up to 15 m (49 ft) in length with a thickness exceeding that of a telephone pole. The creature reportedly moves at a rapid speed, coiling itself in vertical undulations, and propelling its mass forward with a powerful tail. Comparisons have been drawn to descriptions of another British Columbian cryptid, Cadborosaurus, or the extinct Basilosaurus.</p></section>
+<section class="part"><h2>Etymology</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Ogo-Pogo%2C_The_Funny_Fox-Trot.jpg/250px-Ogo-Pogo%2C_The_Funny_Fox-Trot.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Sheet music cover - Fred Low, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Ogo-Pogo%2C_The_Funny_Fox-Trot.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>According to historian Mark M. Orkin, the creature received its colonial name &quot;on a night in 1924 when the strains of an English music-hall song were first heard in the city of Vernon, British Columbia&quot;. Orkin cites the following lines from the song:</p></section>
+<section class="part"><p>Orkin, however, notes that &quot;A somewhat different version of the song appeared in the Vancouver Province, August 24, 1926. According to the DC the name was first applied in 1912.&quot; Additionally, the creature may sometimes be referred to by the pet name Oggy. Orkin points out that the word Ogopogo is a palindrome, and asserts that part of the creature&#x27;s lore includes the suggestion that it similarly &quot;appears the same when looked at from either end.&quot; Smaller creatures may be referred to as Ogopups.</p></section>
+<section class="part"><h2>Native origins</h2></section>
+<section class="part"><p>According to skeptic Benjamin Radford, the Ogopogo is &quot;more closely tied to native myths than is any other lake monster.&quot; The Secwepemc and Syilx natives regarded the Ogopogo, which they called the Naitaka, as &quot;an evil supernatural entity with great power and ill intent.&quot; The word &quot;n&#x27;ha-a-itk&quot; has various translations, such as &quot;water-demon&quot;, &quot;water god&quot;, or &quot;sacred creature of the water&quot;. In Native lore, Naitaka demanded a live sacrifice for safe crossing of the lake. For hundreds of years, First Nations would sacrifice small animals before entering the water. Oral traditions often described visiting chief Timbasket, who rejected the required sacrifice, denying the existence of the demon. Upon entering the water on a canoe with his family, Naitaka &quot;whipped up the surface of the lake with his long tail&quot; and the canoe and its occupants were sucked to the bottom of the lake. The Naitaka was often described as using its tail to create fierce storms to drown victims. In 1855, settler John MacDougal claimed that his horses were sucked down into the water. He went on to assert that his canoe almost met the same fate, but that he had managed to cut the line.</p></section>
+<section class="part"><p>According to Pat Raphael of the Westbank First Nation, a member nation of the larger Okanagan Nation Alliance, the demonic view of Naitaka came about through miscommunication between Canada&#x27;s early European settlers and the Syilx/Okanagan people. To the Syilx, the being is known as n ̓x̌ax̌aitkʷ (n-ha-ha-it-koo), a sacred spirit of the lake that protects the valley. The spirit was said to dwell in caves under Rattlesnake Island (a.k.a. Monster Island) or adjacent to Squally Point. However, Jordan Coble of the Westbank First Nation counters by saying that the creature is a being that is meant to be respected, not feared. He also goes on to explain that the concept of &quot;n&#x27;ha-a-itk&quot; includes the creature as well as everything that exists in the valley. Coble also disputes the notion of &quot;n&#x27;ha&#x27;a&#x27;itk&quot; being an evil spirit, as the creature is not restricted to the water and has been witnessed on land, which indicates a physical creature rather than a lakebound phantasm. The First Nations around Okanagan do not dismiss the creature as being purely folkloric. Knowledge keeper Richard Armstrong in Penticton, the southernmost town on Okanagan Lake, commented that Western culture often attempts to explain things away and to First Nation peoples, the existence of the lake creature is an accepted part of life and reality.</p></section>
+<section class="part"><h2>Alleged sightings</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Okanagan_Lake_-_panoramio.jpg/250px-Okanagan_Lake_-_panoramio.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Ogopogo is said to inhabit Okanagan Lake - Jack Borno, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Okanagan_Lake_-_panoramio.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Susan Allison&#x27;s 1872 sighting was the first detailed Ogopogo account from a white settler. She was the first non-native person to live in the region, establishing relations with the native peoples.</p></section>
+<section class="part"><p>While driving on Highway 97 in 1968, Art Folden noticed something moving in the lake. He pulled off the road and filmed what he claimed to be footage of the alleged creature, showing a large wake moving across the water. Folden estimated that the Ogopogo was 100 metres (110 yards) offshore. A computer analysis of the footage concluded it was a solid, three-dimensional object. Folden noticed &quot;something large and lifelike&quot; out in the distance on the calm water and pulled out his home movie camera to capture the object. A 2005 investigation conducted by Benjamin Radford with Joe Nickell and John Kirk for the National Geographic Channel television show Is It Real?, utilized surveyor boats to find the actual distance of the alleged creature from the shore. They found that it was much closer to shore than originally thought, resulting in a reduction of actual size and speed. They concluded that it was likely a real animal, but its size had been greatly overestimated and that it was probably a water fowl, otter, or beaver too far away to be identified.</p></section>
+<section class="part"><p>In the 1980s, a local tourism agency offered a cash reward for a proven sighting of the beast. Greenpeace announced that the beast must be filmed and not captured: the Ogopogo was listed as an endangered species.</p></section>
+<section class="part"><p>In 1980, around 50 tourists watched an alleged Ogopogo for about 45 minutes off a beach at Kelowna. Larry Thal, a tourist from Vancouver, captured 10 seconds of the sighting on 8 mm film. Some skeptics have suggested that this footage captured only a pair of otters.</p></section>
+<section class="part"><p>In 1989, John Kirk reportedly saw an animal which was 10.7 to 12.2 metres (35 to 40 ft) long and consisted of &quot;five sleek jet-black humps&quot; with a lashing tail. He believed it to be traveling at around 40 kilometres (25 miles) per hour.</p></section>
+<section class="part"><p>Another sighting occurred in 1989, in an area of log booms near Bear Creek. Ken Chaplin and his 78 year old father Clem staked out the area with a video camera. Chaplin caught what he described as a slim, serpent-like creature measuring up to 15 feet (4.6 m) in length swimming approximately 75 feet (23 m) from their canoe. The creature slapped its tail before diving, with force Chaplin described as being enough to &quot;have killed a man if it had hit him.&quot; Chaplin returned to the location with his daughter a few days later and sighted the same creature again. These sightings sparked a media frenzy in which they were cataloged in a Time Magazine, and appeared in an episode of Unsolved Mysteries. However, the sighting was quickly dismissed by local biologists with Robert Lincoln stating Chaplin had likely exaggerated the size, and that the creature in the video was likely a beaver. Chris Bull a former head of the Fisheries and Oceans Canada backed up Robert&#x27;s conclusion stating that sightings like Chaplin&#x27;s are commonly the result of quick thinking, and misinterpretations.</p></section>
+<section class="part"><p>On July 24, 1992, Paul Demara videotaped &quot;something or some things&quot; that were &quot;traveling just below the surface of the water at a fairly good speed,&quot; which was estimated to have been 8 kilometres per hour (5.0 miles per hour). In the footage, a boat towing a water skier suddenly appears in frame and the skier falls into the water near the object. Within several minutes, DeMara made two other videotapes, each showing what appeared to be multiple animals in the water. Benjamin Radford suggested that the creature was only several otters. In 2005, FBI contract instructor and Certified Forensic Video Analyst Grant Fredericks concluded that the object &quot;was very consistent with debris from a fallen tree in the water,&quot; noting that it &quot;very slowly bobs up and down.&quot; He also pointed out that the alleged creature did not react to the water skier, and the skier did not seem alarmed.</p></section>
+<section class="part"><p>In August 2008, a local photographer named Sean Viloria and his girlfriend Jessica Weagers were sitting by the lakeshore in Peachland when Weagers noticed a disturbance in the water. Viloria snapped one photograph, but his camera died and he wasn&#x27;t able to capture any more. The image captured depicted two humps emerging from the water(The image wouldn&#x27;t make a public appearance until 2020). Eight days later, south of the original sighting, Viloria, and Weagers spotted another disturbance on the water snapping 11 photographs of an unknown object as it surfaced near a boat(Only 3-4 have been publicly shown). The main photograph was interpreted as either being the tail or neck of the object, while the other two showed the back. Viloria estimated the creature as being 5.5–6 m (18–20 ft) long, judging by the size of the boat in the background. The photos were examined by many local experts. Chris Bull concluded it didn&#x27;t look like any known animal of the lake. A biologist noted the black/red texture was possibly a different creature or pollution. Members of the show MonsterQuest examined the photographs and found no evidence of tampering, as featured in the 2009 episode &quot;Lake Demons&quot;. This broadcast marked the first appearance of the photos on television(A special edition version in 2020 shows Viloria&#x27;s first photo). However people have suggested Viloria had taken photos of a wind surfer that had tipped over which explained the colors.</p></section>
+<section class="part"><p>In 2011, a cell phone video captured two dark shapes in the water. A suggested explanation is that the video shows two logs. Radford analyzed the video for Discovery News and concluded that &quot;the video quality is poor and the camera is shaky, but a closer look at the 30-second video reveals that, instead of one long object, there are actually two shorter ones, and they seem to be floating next to each other at slightly different angles. There are no humps, nor head, nor form; only two long, darkish, more or less straight forms that appear to be a few dozen feet long. In short, they look a lot like floating logs, which would not be surprising since Okanagan Lake has tens of thousands of logs harvested by the timber industry floating just under the lake&#x27;s surface.&quot;</p></section>
+<section class="part"><p>Three sightings were reported in September 2018, one of which described a giant snake approximately 15 m (49 ft) long.</p></section>
+<section class="part"><p>In June 2024, there was a reported sighting which described a long snake in the water.</p></section>
+<section class="part"><h2>Searches</h2></section>
+<section class="part"><p>In 2000, a Japanese expedition caught a 40 foot sonar image of an object about 7 meters below the point near Rattlesnake Island. Several underwater caves were also discovered off of the island as well. A following expedition in 2001 resulted in inconclusive sonar readings of a large object, and another in 2006 discovered more caves at much greater depths.</p></section>
+<section class="part"><p>In 2009 an expedition was led by Ogopogo enthusiast Bill niy which consisted of thermal imaging by helicopter, a zodiac chase boat, and a dive team to investigate various caves reported near Rattlesnake Island and Squally Point. The expedition started near the break of dawn where immediately the Chase Boat encountered a cluster of bird activity North of Rattlesnake Island hinting something large was preying below the surface. The thermal imaging helicopter found large heat trails near the surface offshore of Squally Point. Ray Snitynsky who took the thermal images analyzed the object that made the trails ranged from 40-50ft in length. A dive expedition led to the divers recovering a decomposed snake like carcass off an underwater ledge. Unfortunately, a DNA analysis revealed the carcass was a Kokanee salmon that deteriorated to the point it was unidentifiable. The following day, diver Craig Smiley was dropped into the lake near Rattlesnake Island, and hydroacoustic baiting via underwater recordings by Bill Steciuk were used to lure in the creature. When the sound frequency increased, Smiley&#x27;s signal was temporarily lost after sediment was stirred around him supposedly triggering an animal. Smiley also discovered large sinkholes on the lake floor with some up to 5 meters long. This expedition was broadcast on the show Monster Quest in the episode &quot;Lake Demons&quot;.</p></section>
+<section class="part"><p>In 2023, an expedition was led by Bill Gibbons, and Bill Steciuk consisting of ROV equipment investigating known locations of sightings. The first location was Rattlesnake Island, and Squally Point, but a strong wind forced them to retreat North past Kelowna. The next location was the mouth of Bear Creek where a small dark mass passed their boat. They then moved to the deepest part of the lake where they caught on camera an object about 3 m(9 ft) long swimming near their boat.</p></section>
+<section class="part"><h2>Explanations</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/RiverOtterSwimmingOregonZoo.jpg/250px-RiverOtterSwimmingOregonZoo.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Otters, especially when swimming in a row, may be mistaken for a lake monster - User:Cacophony, CC BY 2.5 &middot; <a href="https://commons.wikimedia.org/wiki/File:RiverOtterSwimmingOregonZoo.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>According to skeptical author Benjamin Radford, contemporary sightings of Ogopogo were most likely misidentifications of water fowl, otter, or beaver, adding, &quot;[the First Nations stories] were not referring to a literal lake monster like Ogopogo, but instead to a legendary water spirit. Though the supernatural N&#x27;ha-a-itk of the Okanagan Valley Indians are long gone, a decidedly less fearsome — and more biological — beast, whose exact form is a matter of debate, has replaced it.&quot; Joe Nickel and Benjamin Radford propose an origin in claims of &quot;sightings&quot; in wildlife in the region. Otters often swim in a row and their motion can often be mistaken for one continuous serpent. Radford pointed to John Kirk&#x27;s 1989 sighting as likely being a group of otters.</p></section>
+<section class="part"><p>Sturgeon are often mistaken as lake monsters, but their existence in Okanagan is unclear. There is currently an unclaimed $10,000 reward for definitive evidence of sturgeon in Okanagan.</p></section>
+<section class="part"><p>Benjamin Radford has pointed to waterspouts as a likely source of inspiration for First Nation myths. Waterspouts are fairly common on Okanagan Lake, often forming when air temperatures drop and the lake still has a relatively warm water temperature.</p></section>
+<section class="part"><h2>Appearances in other media</h2></section>
+<section class="part"><p>In &quot;Quagmire&quot;, a third season episode of The X-Files, Agent Mulder mentions the Ogopogo of Lake Okanagan to his partner Agent Scully as an example of recognized lake creatures.</p></section>
+<section class="part"><p>The Ogopogo is referenced in the English language translation of the Super Nintendo game Final Fantasy IV, lending its name to a superboss in the game&#x27;s final dungeon. The creature manifests as a more deadly incarnation of the summoned monster Leviathan, and uses a water attack named Deluge.</p></section>
+<section class="part"><p>The animated series The Venture Bros. references the Ogopogo in the episode &quot;Return to Malice&quot;. Number 21, a henchman of the series&#x27; antagonist and a prominent secondary character, claims the creature is real, clarifying that it is a plesiosaur, and derides Champ and Nessie as hoaxes.</p></section>
+<section class="part"><p>Okanagan Lake and the Ogopogo feature prominently in the plot of &quot;Ogopogo!&quot;, an episode of Mike Tyson Mysteries.</p></section>
+<section class="part"><p>The Yu-Gi-Oh! trading card game features a set of monsters based on cryptids from around the world. Among them is a version of the Ogopogo, with an appearance based on its commonly accepted features.</p></section>
+<section class="part"><p>In Paranormasight: The Seven Mysteries of Honjo, Yoko Fukunaga named her dog Ogopogo after the lake monster.</p></section>
+<section class="part"><p>The Gravity Falls Season 1 episode, &quot;The Legend of the Gobblewonker&quot; depicts a Plesiosaur-like lake monster similar to that of the Ogopogo and Nessie. The monster is said to live on &quot;Scuttlebutt Island&quot; in Lake Gravity Falls which takes inspiration from Rattlesnake Island. The monster chases the main protagonists around the lake before being caught in a cave entrance revealing it to be a robot controlled by the town&#x27;s idiot Fiddleford McGucket, who explains he made it so he can get attention from his son. At the end it is revealed there is a real Gobblewonker swimming in the lake.</p></section>
+<section class="part"><h2>External links</h2></section>
+<section class="part"><p>49°32′50″N 119°35′44″W﻿ / ﻿49.54722°N 119.59556°W﻿ / 49.54722; -119.59556</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>Ogopogo هو وحش بحيرة في الفولكلور الكندي يقال إنه يسكن بحيرة أوكاناجان في مقاطعة كولومبيا البريطانية. رسم بعض العلماء تطور الكيان من تقاليد الأمم الأولى بالإضافة إلى الزخارف الموجودة في أساطير وحش الماء المنتشرة على نطاق واسع. يلعب Ogopogo الآن دورًا في الرمزية التجارية والتمثيل الإعلامي للمنطقة.</p></section>
+<section class="part"><h2>الخلفية</h2></section>
+<section class="part"><p>بحيرة أوكاناجان هي أكبر بحيرات المضيق البحري الخمس المترابطة للمياه العذبة في وادي أوكاناجان في كولومبيا البريطانية. تم تسميته على اسم أمة Syilx Okanagan التي عاشت في الوادي منذ زمن سحيق، وقد تم إنشاؤه عندما غمرت الأنهار الجليدية الذائبة الوادي منذ 10000 عام. يمتد لمسافة 127.1 كيلومترًا (79.0 ميلًا)، ويبلغ أقصى عمق له 232.3 مترًا (762 قدمًا) ومتوسط ​​عمق 75.9 مترًا (249 قدمًا). لقد تجمدت أوكاناجان خلال ثمانية فصول شتاء خلال الـ 110 سنوات الماضية.</p></section>
+<section class="part"><p>تم وصف وحش البحيرة المزعوم عمومًا على أنه يشبه مخلوقًا أفعوانيًا ذو بشرة ناعمة داكنة ويمتلك جسمًا ضخمًا يصل طوله إلى 15 مترًا (49 قدمًا) ويتجاوز سمكه سمك عمود الهاتف. يقال إن المخلوق يتحرك بسرعة كبيرة، ويلتف في تموجات عمودية، ويدفع كتلته للأمام بذيل قوي. تم إجراء مقارنات مع أوصاف كائن خفي آخر من كولومبيا البريطانية، وهو الكادبوروصور، أو الباسيلوصور المنقرض.</p></section>
+<section class="part"><h2>أصل الكلمة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Ogo-Pogo%2C_The_Funny_Fox-Trot.jpg/250px-Ogo-Pogo%2C_The_Funny_Fox-Trot.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Sheet music cover - Fred Low, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Ogo-Pogo%2C_The_Funny_Fox-Trot.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وفقًا للمؤرخ مارك إم أوركين، حصل المخلوق على اسمه الاستعماري "في إحدى ليالي عام 1924 عندما سُمعت نغمات أغنية قاعة الموسيقى الإنجليزية لأول مرة في مدينة فيرنون، كولومبيا البريطانية". يستشهد أوركين بالسطور التالية من الأغنية:</p></section>
+<section class="part"><p>ومع ذلك، يشير أوركين إلى أن "نسخة مختلفة إلى حد ما من الأغنية ظهرت في مقاطعة فانكوفر، في 24 أغسطس 1926. ووفقًا للعاصمة، تم تطبيق الاسم لأول مرة في عام 1912." بالإضافة إلى ذلك، قد تتم الإشارة إلى المخلوق أحيانًا باسم الحيوان الأليف أوجي. يشير Orkin إلى أن كلمة Ogopogo هي عبارة عن متناظرة، ويؤكد أن جزءًا من تقاليد المخلوق يتضمن اقتراحًا بأنه بالمثل "يبدو كما هو عند النظر إليه من أي من الطرفين". يمكن الإشارة إلى المخلوقات الأصغر باسم Ogopups.</p></section>
+<section class="part"><h2>أصول محلية</h2></section>
+<section class="part"><p>وفقًا للمتشكك بنيامين رادفورد، فإن Ogopogo "يرتبط ارتباطًا وثيقًا بالأساطير المحلية أكثر من أي وحش بحيرة آخر". اعتبر سكان Secwepemc وSyilx الأصليين Ogopogo، الذين أطلقوا عليهم اسم Naitaka، على أنهم "كيان شرير خارق للطبيعة يتمتع بقوة كبيرة ونية سيئة". كلمة "n'ha-a-itk" لها ترجمات مختلفة، مثل "شيطان الماء" أو "إله الماء" أو "مخلوق الماء المقدس". في تقاليد السكان الأصليين، طالب نايتاكا بالتضحية الحية من أجل العبور الآمن للبحيرة. لمئات السنين، كانت الأمم الأولى تضحي بالحيوانات الصغيرة قبل دخول الماء. غالبًا ما تصف التقاليد الشفهية الزعيم الزائر تيمباسكيت، الذي رفض التضحية المطلوبة، منكرًا وجود الشيطان. عند دخول الماء على متن زورق مع عائلته، "ضرب نايتاكا سطح البحيرة بذيله الطويل" وتم امتصاص الزورق وركابه إلى قاع البحيرة. غالبًا ما يوصف النايتاكا بأنه يستخدم ذيله لإحداث عواصف شديدة لإغراق الضحايا. في عام 1855، ادعى المستوطن جون ماكدوغال أن خيوله قد تم امتصاصها إلى الماء. ومضى يؤكد أن زورقه كاد أن يلقى نفس المصير، لكنه تمكن من قطع الخط.</p></section>
+<section class="part"><p>وفقًا لبات رافائيل من Westbank First Nation، وهي دولة عضو في تحالف أمة أوكاناغان الأكبر، فإن النظرة الشيطانية لنايتاكا جاءت من خلال سوء الفهم بين المستوطنين الأوروبيين الأوائل في كندا وشعب Syilx/Okanagan. بالنسبة إلى Syilx، يُعرف الكائن باسم n̓x̌ax̌aitkʷ (n-ha-ha-it-koo)، وهي روح البحيرة المقدسة التي تحمي الوادي. قيل أن الروح تسكن في الكهوف الموجودة أسفل جزيرة Rattlesnake (المعروفة أيضًا باسم Monster Island) أو المجاورة لـ Squally Point. ومع ذلك، فإن جوردان كوبل من الأمم الأولى في الضفة الغربية يرد بالقول إن المخلوق كائن من المفترض أن يحظى بالاحترام، وليس الخوف منه. ويواصل أيضًا توضيح أن مفهوم "n'ha-a-itk" يشمل المخلوق بالإضافة إلى كل ما هو موجود في الوادي. يعارض كوبل أيضًا فكرة كون "نحيتك" روحًا شريرة، حيث أن المخلوق لا يقتصر على الماء وقد تمت مشاهدته على الأرض، مما يشير إلى مخلوق مادي وليس وهمًا على البحيرة. الأمم الأولى المحيطة بأوكاناجان لا ترفض هذا المخلوق باعتباره فولكلوريًا بحتًا. علق ريتشارد أرمسترونج، حارس المعرفة في بينتيكتون، المدينة الواقعة في أقصى الجنوب على بحيرة أوكاناجان، قائلاً إن الثقافة الغربية غالبًا ما تحاول تفسير الأمور بعيدًا، وبالنسبة لشعوب الأمم الأولى، فإن وجود مخلوق البحيرة هو جزء مقبول من الحياة والواقع.</p></section>
+<section class="part"><h2>مشاهدات مزعومة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Okanagan_Lake_-_panoramio.jpg/250px-Okanagan_Lake_-_panoramio.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Ogopogo is said to inhabit Okanagan Lake - Jack Borno, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Okanagan_Lake_-_panoramio.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>كانت رؤية سوزان أليسون عام 1872 أول رواية مفصلة عن أوجوبوجو من مستوطن أبيض. وكانت أول شخص غير أصلي يعيش في المنطقة، وأقام علاقات مع السكان الأصليين.</p></section>
+<section class="part"><p>أثناء القيادة على الطريق السريع 97 في عام 1968، لاحظ آرت فولدن شيئًا يتحرك في البحيرة. لقد توقف عن الطريق وقام بتصوير ما ادعى أنها لقطات للمخلوق المزعوم، ويظهر أثرًا كبيرًا يتحرك عبر الماء. قدر فولدن أن أوجوبوجو كان على بعد 100 متر (110 ياردة) من الشاطئ. وخلص تحليل الكمبيوتر للقطات إلى أنها جسم صلب ثلاثي الأبعاد. لاحظ فولدن "شيئًا كبيرًا ونابضًا بالحياة" على مسافة بعيدة على المياه الهادئة وأخرج كاميرا الفيلم المنزلية الخاصة به لالتقاط هذا الشيء. تحقيق عام 2005 أجراه بنجامين رادفورد مع جو نيكل وجون كيرك لبرنامج تلفزيوني على قناة ناشيونال جيوغرافيك هل هذا حقيقي؟، استخدم قوارب المسح للعثور على المسافة الفعلية للمخلوق المزعوم من الشاطئ. ووجدوا أنه كان أقرب بكثير إلى الشاطئ مما كان يعتقد في الأصل، مما أدى إلى انخفاض الحجم الفعلي والسرعة. وخلصوا إلى أنه من المحتمل أن يكون حيوانًا حقيقيًا، ولكن تم المبالغة في تقدير حجمه إلى حد كبير وأنه ربما كان طيرًا مائيًا أو ثعلب الماء أو قندسًا بعيدًا جدًا بحيث لا يمكن التعرف عليه.</p></section>
+<section class="part"><p>وفي الثمانينيات، عرضت وكالة سياحة محلية مكافأة نقدية لمن يثبت رؤية الوحش. أعلنت منظمة السلام الأخضر أنه يجب تصوير الوحش وعدم القبض عليه: تم إدراج Ogopogo على أنه من الأنواع المهددة بالانقراض.</p></section>
+<section class="part"><p>في عام 1980، شاهد حوالي 50 سائحًا سفينة أوجوبوجو المزعومة لمدة 45 دقيقة تقريبًا قبالة الشاطئ في كيلونا. قام لاري ثال، وهو سائح من فانكوفر، بالتقاط 10 ثوانٍ من المشاهدة على فيلم مقاس 8 ملم. اقترح بعض المتشككين أن هذه اللقطات لم تصور سوى زوج من ثعالب الماء.</p></section>
+<section class="part"><p>في عام 1989، ورد أن جون كيرك رأى حيوانًا يبلغ طوله 10.7 إلى 12.2 مترًا (35 إلى 40 قدمًا) ويتكون من "خمس حدبات ملساء سوداء اللون" وذيل مدبب. كان يعتقد أنه يسافر بسرعة حوالي 40 كيلومترًا (25 ميلًا) في الساعة.</p></section>
+<section class="part"><p>حدثت رؤية أخرى في عام 1989، في منطقة ذات طفرات خشبية بالقرب من بير كريك. قام كين شابلن ووالده كليم البالغ من العمر 78 عامًا بمراقبة المنطقة بكاميرا فيديو. أمسك "تشابلن" بما وصفه بأنه مخلوق نحيف يشبه الثعبان يصل طوله إلى 15 قدمًا (4.6 مترًا) وهو يسبح على بعد 75 قدمًا (23 مترًا) تقريبًا من زورقهم. صفع المخلوق ذيله قبل أن يغوص، بقوة وصفها "تشابلن" بأنها كافية "لقتل رجل إذا أصابه". عاد "تشابلن" إلى الموقع مع ابنته بعد بضعة أيام ورأى نفس المخلوق مرة أخرى. أثارت هذه المشاهدات ضجة إعلامية حيث تم فهرستها في مجلة تايم، وظهرت في حلقة من ألغاز لم تحل. ومع ذلك، تم رفض هذه الرؤية سريعًا من قبل علماء الأحياء المحليين، حيث قال روبرت لينكولن إن "تشابلن" على الأرجح بالغ في حجمه، وأن المخلوق الموجود في الفيديو كان على الأرجح قندسًا. أيد كريس بول، الرئيس السابق لمصايد الأسماك والمحيطات في كندا، استنتاج روبرت قائلاً إن المشاهدات المشابهة لمشاهد "تشابلن" عادة ما تكون نتيجة للتفكير السريع والتفسيرات الخاطئة.</p></section>
+<section class="part"><p>في 24 يوليو 1992، قام بول ديمارا بتصوير "شيء أو بعض الأشياء" بالفيديو والتي كانت "تتحرك مباشرة تحت سطح الماء بسرعة جيدة إلى حد ما"، والتي قُدرت بـ 8 كيلومترات في الساعة (5.0 ميل في الساعة). في اللقطات، يظهر فجأة في الإطار قارب يسحب متزلجًا على الماء ويسقط المتزلج في الماء بالقرب من الجسم. وفي غضون عدة دقائق، صنع ديمارا شريطي فيديو آخرين، يُظهر كل منهما ما يبدو أنه حيوانات متعددة في الماء. اقترح بنيامين رادفورد أن المخلوق كان عبارة عن عدة ثعالب فقط. في عام 2005، خلص جرانت فريدريكس، المدرب المتعاقد مع مكتب التحقيقات الفيدرالي ومحلل الفيديو الشرعي المعتمد، إلى أن الجسم "كان متسقًا جدًا مع الحطام الناتج عن شجرة ساقطة في الماء"، مشيرًا إلى أنه "يتمايل ببطء شديد لأعلى ولأسفل". كما أشار إلى أن المخلوق المزعوم لم يتفاعل مع المتزلج على الماء، ولم يبدو المتزلج منزعجا.</p></section>
+<section class="part"><p>في أغسطس 2008، كان مصور محلي يدعى شون فيلوريا وصديقته جيسيكا ويجرز يجلسان على شاطئ البحيرة في بيتشلاند عندما لاحظ ويجرز اضطرابًا في الماء. التقط فيلوريا صورة واحدة، لكن كاميرته تعطلت ولم يتمكن من التقاط المزيد. تُظهر الصورة الملتقطة حدبتين تخرجان من الماء (لن تظهر الصورة للعامة حتى عام 2020). بعد ثمانية أيام، جنوب مكان المشاهدة الأصلية، رصدت فيلوريا وويجرز اضطرابًا آخر على الماء والتقطوا 11 صورة لجسم غير معروف أثناء ظهوره بالقرب من قارب (تم عرض 3-4 فقط منها علنًا). تم تفسير الصورة الرئيسية على أنها إما ذيل الجسم أو رقبته، بينما أظهرت الصورتان الأخريان الجزء الخلفي. قدرت فيلوريا طول المخلوق بحوالي 5.5-6 أمتار (18-20 قدمًا)، استنادًا إلى حجم القارب الموجود في الخلفية. تم فحص الصور من قبل العديد من الخبراء المحليين. وخلص كريس بول إلى أنه لا يبدو مثل أي حيوان معروف في البحيرة. لاحظ أحد علماء الأحياء أن النسيج الأسود/الأحمر ربما كان مخلوقًا مختلفًا أو تلوثًا. قام أعضاء برنامج MonsterQuest بفحص الصور ولم يجدوا أي دليل على التلاعب، كما ظهر في حلقة 2009 "Lake Demons". يمثل هذا البث أول ظهور للصور على شاشة التلفزيون (نسخة خاصة عام 2020 تعرض الصورة الأولى لفيلوريا). ومع ذلك، اقترح الناس أن فيلوريا التقطت صوراً لراكب الأمواج الذي انقلب وهو ما يفسر الألوان.</p></section>
+<section class="part"><p>في عام 2011، التقط مقطع فيديو بالهاتف الخليوي شكلين داكنين في الماء. التفسير المقترح هو أن الفيديو يعرض سجلين. قام رادفورد بتحليل الفيديو لصالح Discovery News وخلص إلى أن "جودة الفيديو رديئة والكاميرا مهتزة، ولكن نظرة فاحصة على الفيديو الذي تبلغ مدته 30 ثانية تكشف أنه بدلاً من جسم واحد طويل، يوجد في الواقع جسمان أقصر، ويبدو أنهما يطفوان بجانب بعضهما البعض بزوايا مختلفة قليلاً. لا توجد حدبات ولا رأس ولا شكل، فقط شكلان طويلان ومظلمان ومستقيمان إلى حد ما يبدو أن طولهما بضع عشرات من الأقدام. باختصار، تبدو مثل جذوع الأشجار العائمة، والتي لن يكون ذلك مفاجئًا نظرًا لأن بحيرة أوكاناجان بها عشرات الآلاف من جذوع الأشجار التي تحصدها صناعة الأخشاب والتي تطفو تحت سطح البحيرة مباشرةً.</p></section>
+<section class="part"><p>تم الإبلاغ عن ثلاث مشاهدات في سبتمبر 2018، وصفت إحداها ثعبانًا عملاقًا يبلغ طوله حوالي 15 مترًا (49 قدمًا).</p></section>
+<section class="part"><p>في يونيو 2024، تم الإبلاغ عن رؤية تصف ثعبانًا طويلًا في الماء.</p></section>
+<section class="part"><h2>عمليات البحث</h2></section>
+<section class="part"><p>في عام 2000، التقطت بعثة يابانية صورة بالسونار يبلغ ارتفاعها 40 قدمًا لجسم يقع على عمق 7 أمتار أسفل النقطة القريبة من جزيرة الأفعى الجرسية. كما تم اكتشاف العديد من الكهوف تحت الماء خارج الجزيرة أيضًا. أسفرت رحلة استكشافية لاحقة في عام 2001 عن قراءات غير حاسمة بالسونار لجسم كبير، واكتشفت أخرى في عام 2006 المزيد من الكهوف على أعماق أكبر بكثير.</p></section>
+<section class="part"><p>في عام 2009، قاد بيل نيي، المتحمس لأوجوبوجو، رحلة استكشافية تتكون من تصوير حراري بطائرة هليكوبتر، وقارب مطاردة زودياك، وفريق غوص للتحقيق في العديد من الكهوف التي تم الإبلاغ عنها بالقرب من جزيرة الأفعى الجرسية وسكوالي بوينت. بدأت الرحلة الاستكشافية قرب بزوغ الفجر حيث واجه قارب المطاردة على الفور مجموعة من نشاط الطيور شمال جزيرة الأفعى الجرسية مما يشير إلى وجود شيء كبير يفترس تحت السطح. عثرت مروحية التصوير الحراري على مسارات حرارية كبيرة بالقرب من السطح قبالة شاطئ سكوالي بوينت. قام راي سنيتينسكي، الذي التقط الصور الحرارية، بتحليل الجسم الذي صنع المسارات التي تراوح طولها بين 40 و50 قدمًا. أدت رحلة الغوص إلى قيام الغواصين باستعادة جثة ثعبان متحللة من حافة تحت الماء. ولسوء الحظ، كشف تحليل الحمض النووي أن الجثة كانت من سمك سلمون كوكاني الذي تدهور إلى درجة أنه لم يعد من الممكن التعرف عليه. في اليوم التالي، تم إسقاط الغواص كريج سمايلي في البحيرة بالقرب من جزيرة الأفعى الجرسية، وتم استخدام الطعم المائي الصوتي عبر التسجيلات تحت الماء بواسطة بيل ستيسيوك لجذب المخلوق. عندما زاد تردد الصوت، فقدت إشارة سمايلي مؤقتًا بعد أن تحركت الرواسب حوله مما أدى إلى ظهور حيوان. اكتشف سمايلي أيضًا حفرًا كبيرة في قاع البحيرة يصل طول بعضها إلى 5 أمتار. تم بث هذه الرحلة الاستكشافية في برنامج Monster Quest في حلقة "Lake Demons".</p></section>
+<section class="part"><p>في عام 2023، قاد بيل جيبونز وبيل ستيسيوك رحلة استكشافية مكونة من معدات ROV للتحقيق في المواقع المعروفة للمشاهدات. كان الموقع الأول هو جزيرة Rattlesnake وSqually Point، لكن الرياح القوية أجبرتهم على التراجع شمالًا بعد كيلونا. الموقع التالي كان مصب بير كريك حيث مرت كتلة داكنة صغيرة بقاربهم. ثم انتقلوا بعد ذلك إلى أعمق جزء من البحيرة حيث التقطوا بالكاميرا جسمًا يبلغ طوله حوالي 3 أمتار (9 أقدام) يسبح بالقرب من قاربهم.</p></section>
+<section class="part"><h2>تفسيرات</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/RiverOtterSwimmingOregonZoo.jpg/250px-RiverOtterSwimmingOregonZoo.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Otters, especially when swimming in a row, may be mistaken for a lake monster - User:Cacophony, CC BY 2.5 &middot; <a href="https://commons.wikimedia.org/wiki/File:RiverOtterSwimmingOregonZoo.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وفقًا للمؤلف المتشكك بنجامين رادفورد، فإن المشاهدات المعاصرة لأوجوبوجو كانت على الأرجح خطأ في التعرف على الطيور المائية أو ثعالب الماء أو القندس، مضيفًا، "[قصص الأمم الأولى] لم تكن تشير إلى وحش بحيرة حرفيًا مثل أوجوبوجو، ولكن بدلاً من ذلك إلى روح مائية أسطورية. على الرغم من أن N'ha-a-itk الخارق للطبيعة لدى هنود وادي أوكاناغان قد اختفى منذ فترة طويلة، إلا أنه بالتأكيد وحش أقل مخيفًا - وأكثر بيولوجية -، وشكله الدقيق هو مسألة تتعلق بالطبيعة. النقاش، قد حل محله." يقترح جو نيكل وبنجامين رادفورد أصلًا في ادعاءات "مشاهدة" الحياة البرية في المنطقة. غالبًا ما تسبح ثعالب الماء في صف واحد، وغالبًا ما يمكن الخلط بين حركتها وبين ثعبان واحد مستمر. أشار رادفورد إلى رؤية جون كيرك عام 1989 على أنها مجموعة من ثعالب الماء على الأرجح.</p></section>
+<section class="part"><p>غالبًا ما يتم الخلط بين سمك الحفش باعتباره وحوش بحيرة، لكن وجوده في أوكاناجان غير واضح. توجد حاليًا مكافأة قدرها 10000 دولار لم يطالب بها أحد للحصول على دليل قاطع على وجود سمك الحفش في أوكاناجان.</p></section>
+<section class="part"><p>أشار بنيامين رادفورد إلى خراطيم المياه كمصدر محتمل للإلهام لأساطير الأمة الأولى. تعتبر خراطيم المياه شائعة إلى حد ما في بحيرة أوكاناجان، وغالبًا ما تتشكل عندما تنخفض درجات حرارة الهواء ولا تزال درجة حرارة الماء دافئة نسبيًا في البحيرة.</p></section>
+<section class="part"><h2>الظهور في وسائل الإعلام الأخرى</h2></section>
+<section class="part"><p>في "Quagmire"، حلقة الموسم الثالث من The X-Files، يذكر العميل مولدر Ogopogo of Lake Okanagan لشريكه العميل Scully كمثال لمخلوقات البحيرة المعترف بها.</p></section>
+<section class="part"><p>تمت الإشارة إلى Ogopogo في الترجمة الإنجليزية للعبة Super Nintendo Final Fantasy IV، مما يمنح اسمها لرئيس رائع في الزنزانة النهائية للعبة. يظهر المخلوق على أنه تجسيد أكثر فتكًا للوحش المستدعى ليفياثان، ويستخدم هجومًا مائيًا يسمى الطوفان.</p></section>
+<section class="part"><p>تشير سلسلة الرسوم المتحركة The Venture Bros. إلى Ogopogo في حلقة "العودة إلى الحقد". يدعي رقم 21، أحد أتباع خصم المسلسل وشخصية ثانوية بارزة، أن المخلوق حقيقي، موضحًا أنه بليزوصور، ويسخر من Champ وNessie باعتبارهما خدعة.</p></section>
+<section class="part"><p>تظهر بحيرة Okanagan وOgopogo بشكل بارز في حبكة "Ogopogo!"، وهي حلقة من ألغاز مايك تايسون.</p></section>
+<section class="part"><p>يو غي أوه! تتميز لعبة بطاقة التداول بمجموعة من الوحوش المبنية على الكريبتيدات من جميع أنحاء العالم. من بينها نسخة من Ogopogo، بمظهر يعتمد على ميزاته المقبولة بشكل عام.</p></section>
+<section class="part"><p>في Paranormasight: ألغاز Honjo السبعة، أطلقت Yoko Fukunaga على كلبها اسم Ogopogo على اسم وحش البحيرة.</p></section>
+<section class="part"><p>تصور حلقة الموسم الأول من The Gravity Falls، "The Legend of the Gobblewonker"، وحش بحيرة يشبه البليزوصور مشابهًا لوحش Ogopogo وNessie. يقال إن الوحش يعيش في "جزيرة Scuttlebutt" في بحيرة Gravity Falls والتي مستوحاة من جزيرة Rattlesnake. يطارد الوحش الأبطال الرئيسيين حول البحيرة قبل أن يتم القبض عليه في مدخل الكهف ليكشف أنه روبوت يتحكم فيه أحمق المدينة فيدلفورد ماكجوكيت، الذي يوضح أنه صنعه حتى يتمكن من جذب انتباه ابنه. في النهاية تم الكشف عن وجود Gobblewonker حقيقي يسبح في البحيرة.</p></section>
+<section class="part"><h2>روابط خارجية</h2></section>
+<section class="part"><p>49°32′50″N 119°35′44″W﻿ / ﻿49.54722°N 119.59556°W﻿ / 49.54722; -119.59556</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="champ-folklore">Champ (folklore)</a></div></div></div>
+
+<div class="rate" data-k="ogopogo" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=49.5472,-119.5956" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Ogopogo" target="_blank" rel="noopener">Wikipedia &mdash; Ogopogo</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Hamedog at English Wikipedia; cropped by Beyond My Ken (talk) 18:39, 2, CC BY-SA 3.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Ogopogo" target="_blank" rel="noopener">ويكيبيديا &mdash; Ogopogo</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Hamedog at English Wikipedia; cropped by Beyond My Ken (talk) 18:39, 2, CC BY-SA 3.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

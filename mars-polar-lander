@@ -1,0 +1,313 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Mars Polar Lander" data-title-ar="طراز"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mars Polar Lander &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/mars-polar-lander"><meta property="og:url" content="https://strange-history.pages.dev/mars-polar-lander"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Mars Polar Lander"><meta property="og:description" content="It formed part of the Mars Surveyor &#x27;98 mission.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/9/96/Mars_Polar_Lander_-_artist_depiction.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Space disasters" data-ar="كوارث الفضاء">Space disasters</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Mars_Polar_Lander_-_artist_depiction.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Space disasters" data-ar="كوارث الفضاء">Space disasters</div><h1 data-en="Mars Polar Lander" data-ar="طراز">Mars Polar Lander</h1>
+<p class="hook" data-en="The Mars Polar Lander, also known as the Mars Surveyor &#x27;98 Lander, was a 290-kilogram uncrewed spacecraft lander launched by NASA on January 3, 1999, to study the soil and climate of Planum Australe, a region near…" data-ar="وكان لاندر المريخي، المعروف أيضا باسم مساح المريخ &#x27; 98 لاندر`، هو أرض فضائي غير ملغومة طوله 290 كيلوغرام أطلقته ناسا في 3 كانون الثاني/يناير 1999، لدراسة التربة والمناخ في منطقة بلانوم أوسترالي، وهي منطقة قرب القطب…">The Mars Polar Lander, also known as the Mars Surveyor &#x27;98 Lander, was a 290-kilogram uncrewed spacecraft lander launched by NASA on January 3, 1999, to study the soil and climate of Planum Australe, a region near…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>9 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,181 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Mars Polar Lander, also known as the Mars Surveyor &#x27;98 Lander, was a 290-kilogram uncrewed spacecraft lander launched by NASA on January 3, 1999, to study the soil and climate of Planum Australe, a region near the south pole on Mars. It formed part of the Mars Surveyor &#x27;98 mission. On December 3, 1999, however, after the descent phase was expected to be complete, the lander failed to reestablish communication with Earth. A post-mortem analysis determined the most likely cause of the mishap was premature termination of the engine firing prior to the lander touching the surface, causing it to strike the planet at a high velocity.</p></section>
+<section class="part"><p>The total cost of the Mars Polar Lander was US$165 million. Spacecraft development cost US$110 million, launch was estimated at US$45 million, and mission operations at US$10 million.</p></section>
+<section class="part"><h2>History</h2></section>
+<section class="part"><p>As part of the Mars Surveyor &#x27;98 mission, a lander was sought as a way to gather climate data from the ground in conjunction with an orbiter. NASA suspected that a large quantity of frozen water may exist under a thin layer of dust at the south pole. In planning the Mars Polar Lander, the potential water content in the Martian south pole was the strongest determining factor for choosing a landing location. A CD-ROM containing the names of one million children from around the world was placed on board the spacecraft as part of the &quot;Send Your Name to Mars&quot; program designed to encourage interest in the space program among children.</p></section>
+<section class="part"><h2>Deep Space 2 probes</h2></section>
+<section class="part"><p>The Mars Polar Lander carried two small, identical impactor probes known as &quot;Deep Space 2 A and B&quot;. The probes were intended to strike the surface with a high velocity at approximately 73°S 210°W﻿ / ﻿73°S 210°W﻿ / -73; -210﻿ (Deep Space 2) to penetrate the Martian soil and study the subsurface composition up to a meter in depth. However, after entering the Martian atmosphere, attempts to contact the probes failed.</p></section>
+<section class="part"><p>Deep Space 2 was funded by the New Millennium Program, and their development costs was US$28 million.</p></section>
+<section class="part"><h2>Spacecraft design</h2></section>
+<section class="part"><p>The spacecraft measured 3.6 meters wide and 1.06 meters tall with the legs and solar arrays fully deployed. The base was primarily constructed with an aluminum honeycomb deck, composite graphite-epoxy sheets forming the edge, and three aluminum legs. During landing, the legs were to deploy from stowed position with compression springs and absorb the force of the landing with crushable aluminum honeycomb inserts in each leg. On the deck of the lander, a small thermal Faraday cage enclosure housed the computer, power distribution electronics and batteries, telecommunication electronics, and the capillary pump loop heat pipe (LHP) components, which maintained operable temperature. Each of these components included redundant units in the event that one may fail.</p></section>
+<section class="part"><p>While traveling to Mars, the cruise stage was three-axis stabilized with four hydrazine monopropellant reaction engine modules, each including a 22-newton trajectory correction maneuver thruster for propulsion and a 4-newton reaction control system thruster for attitude control (orientation). Orientation of the spacecraft was performed using redundant Sun sensors, star trackers, and inertial measurement units.</p></section>
+<section class="part"><p>During descent, the lander used three clusters of pulse-modulated engines, each containing four 266-newton hydrazine monopropellant thrusters. Altitude during landing was measured by a Doppler radar system, and an attitude and articulation control subsystem (AACS) controlled the attitude to ensure the spacecraft landed at the optimal azimuth to maximize solar collection and telecommunication with the lander.</p></section>
+<section class="part"><p>The lander was launched with two hydrazine tanks containing 64 kilograms of propellant and pressurized with helium. Each spherical tank was located at the underside of the lander and provided propellant during the cruise and descent stages.</p></section>
+<section class="part"><p>During the cruise stage, communications with the spacecraft were conducted over the X band using a medium-gain, horn-shaped antenna and redundant solid state power amplifiers. For contingency measures, a low-gain omnidirectional antenna was also included.</p></section>
+<section class="part"><p>The lander was originally intended to communicate data through the failed Mars Climate Orbiter via the UHF antenna. With the orbiter lost on September 23, 1999, the lander would still be able to communicate directly to the NASA Deep Space Network through the Direct-To-Earth (DTE) link, an X band, steerable, medium-gain, parabolic antenna located on the deck. Alternatively, Mars Global Surveyor could be used as a relay using the UHF antenna at multiple times each Martian day. However the Deep Space Network could only receive data from, and not send commands to, the lander using this method. The direct-to-Earth medium-gain antenna provided a 12.6-kbit/s return channel, and the UHF relay path provided a 128-kbit/s return channel. Communications with the spacecraft would be limited to one-hour events, constrained by heat-buildup that would occur in the amplifiers. The number of communication events would also be constrained by power limitations.</p></section>
+<section class="part"><p>The cruise stage included two gallium arsenide solar arrays to power the radio system and maintain power to the batteries in the lander, which kept certain electronics warm.</p></section>
+<section class="part"><p>After descending to the surface, the lander was to deploy two 3.6-meter-wide gallium arsenide solar arrays, located on either side of the spacecraft. Another two auxiliary solar arrays were located on the side to provide additional power for a total of an expected 200 watts and approximately eight to nine hours of operating time per day.</p></section>
+<section class="part"><p>While the Sun would not have set below the horizon during the primary mission, too little light would have reached the solar arrays to remain warm enough for certain electronics to continue functioning. To avoid this problem, a 16-ampere-hour nickel–hydrogen battery was included to be recharged during the day and to power the heater for the thermal enclosure at night. This solution also was expected to limit the life of the lander. As the Martian days would grow colder in late summer, too little power would be supplied to the heater to avoid freezing, resulting in the battery also freezing and signaling the end of the operating life for the lander.</p></section>
+<section class="part"><h2>Launch and trajectory</h2></section>
+<section class="part"><p>Mars Polar Lander was launched on January 3, 1999, at 20:21:10 UTC by the National Aeronautics and Space Administration from Space Launch Complex 17B at the Cape Canaveral Air Force Station in Florida, aboard a Delta II 7425–9.5 launch vehicle. The complete burn sequence lasted for 47.7 minutes after a Thiokol Star 48B solid-fuel third stage booster placed the spacecraft into an 11-month, Mars transfer trajectory at a final velocity of 6.884 km/s (4.278 mi/s) with respect to Mars. During cruise, the spacecraft was stowed inside an aeroshell capsule and a segment known as the cruise stage provided power and communications with Earth.</p></section>
+<section class="part"><h2>Landing zone</h2></section>
+<section class="part"><p>The target landing zone was a region near the south pole of Mars, called Ultimi Scopuli, because it featured a large number of scopuli (lobate or irregular scarps).</p></section>
+<section class="part"><h2>Landing attempt</h2></section>
+<section class="part"><p>On December 3, 1999, Mars Polar Lander arrived at Mars and mission operators began preparations for landing. At 14:39:00 UTC, the cruise stage was jettisoned, which began a planned communication dropout to last until the spacecraft had touched down on the surface. Six minutes prior to atmospheric entry, a programmed 80-second thruster firing turned the spacecraft to the proper entry orientation, with the heat shield positioned to absorb the 1,650 °C heat that would be generated as the descent capsule passed through the atmosphere.</p></section>
+<section class="part"><p>Traveling at 6.9 kilometers per second, the entry capsule entered the Martian atmosphere at 20:10:00 UTC, and was expected to land in the vicinity of 76°S 195°W﻿ / ﻿76°S 195°W﻿ / -76; -195﻿ (Mars Polar Lander) in a region known as Planum Australe. Reestablishment of communication was anticipated for 20:39:00 UTC, after landing. However communication was not reestablished, and the lander was declared lost.</p></section>
+<section class="part"><h2>Intended operations</h2></section>
+<section class="part"><p>Traveling at approximately 6.9 km/s (4.3 mi/s) and 125 km (78 mi) above the surface, the spacecraft entered the atmosphere and was initially decelerated by using a 2.4 meter ablation heat shield, located on the bottom of the entry body, to aerobrake through 116 km (72 mi) of the atmosphere. Three minutes after entry, the spacecraft had slowed to 496 m/s (1,630 ft/s), signaling an 8.4-meter polyester parachute to deploy from a mortar, followed immediately by heat shield separation and MARDI powering on while 8.8 km (5.5 mi) above the surface. The parachute further slowed the speed of the spacecraft to 85 m/s (280 ft/s) when the ground radar began tracking surface features to detect the best possible landing location and determine the vertical speed via the Doppler effect for thrust control.</p></section>
+<section class="part"><p>When the spacecraft had slowed to 80 m/s (260 ft/s), one minute after parachute deployment, the lander separated from the backshell and began a powered descent at 1.3 km (0.81 mi) aloft. Vertical speed was intended to drop to 2.4 meters per second at 12 m height and then be constant until touchdown. Below 40 meters, the radar would become unreliable by raised dust and was switched off already at that height; for the final seconds, the thrust would be controlled by inertial sensors. A function to switch off the thrust immediately at touchdown was also armed at 40 meters. Touchdown was expected at 20:01 UTC, given as 20:15 ″Earth-received time″.</p></section>
+<section class="part"><p>Lander operations were to begin five minutes after touchdown, first unfolding the stowed solar arrays, followed by orienting the medium-gain, direct-to-Earth antenna to allow for the first communication with the NASA Deep Space Network. A 45-minute transmission was to be broadcast to Earth containing 30 landing images acquired by MARDI and distributed on the Internet. Arrival of that signal of a successful landing was expected at 20:39 UTC. The lander would then power down for six hours to allow the batteries to charge. On the following days, the spacecraft instruments would be checked by operators and science experiments were to begin on December 7 and last for at least the following 90 Martian Sols, with the possibility of an extended mission.</p></section>
+<section class="part"><h2>Loss of communications</h2></section>
+<section class="part"><p>On December 3, 1999, at 14:39:00 UTC, the last telemetry from Mars Polar Lander was sent, just prior to cruise stage separation and the subsequent atmospheric entry. No further signals were received from the spacecraft. Attempts were made by the Mars Global Surveyor to photograph the area in which the lander was believed to be. In January 2000, a photograph was acquired with two visible objects that were believed to be the lander and parachute. However, subsequent imaging in September 2005 resulted in the identified objects being ruled out. Mars Polar Lander remains lost.</p></section>
+<section class="part"><p>The cause of the communication loss is not known. However, the Failure Review Board concluded that the most likely cause of the mishap was a software error that incorrectly identified vibrations, caused by the deployment of the stowed legs, as surface touchdown. The resulting action by the spacecraft was the shutdown of the descent engines, while still likely 40 meters above the surface. Although it was known that leg deployment could create the false indication, the software&#x27;s design instructions did not account for that eventuality.</p></section>
+<section class="part"><p>In addition to the premature shutdown of the descent engines, the Failure Review Board also assessed other potential modes of failure. Lacking substantial evidence for the mode of failure, the following possibilities could not be excluded:</p></section>
+<section class="part"><p>The failure of Mars Polar Lander took place two and a half months after the loss of the Mars Climate Orbiter. Inadequate funding and poor management have been cited as underlying causes of the failures. According to Thomas Young, chairman of the Mars Program Independent Assessment Team, the program &quot;was under funded by at least 30%.&quot;</p></section>
+<section class="part"><p>&quot;A magnetic sensor is provided in each of the three landing legs to sense touchdown when the lander contacts the surface, initiating the shutdown of the descent engines. Data from MPL engineering development unit deployment tests, MPL flight unit deployment tests, and Mars 2001 deployment tests showed that a spurious touchdown indication occurs in the Hall Effect touchdown sensor during landing leg deployment (while the lander is connected to the parachute). The software logic accepts this transient signal as a valid touchdown event if it persists for two consecutive readings of the sensor. The tests showed that most of the transient signals at leg deployment are indeed long enough to be accepted as valid events, therefore, it is almost a certainty that at least one of the three would have generated a spurious touchdown indication that the software accepted as valid.</p></section>
+<section class="part"><p>The software—intended to ignore touchdown indications prior to the enabling of the touchdown sensing logic—was not properly implemented, and the spurious touchdown indication was retained. The touchdown sensing logic is enabled at 40 meters altitude, and the software would have issued a descent engine thrust termination at this time in response to a (spurious) touchdown indication.</p></section>
+<section class="part"><p>At 40 meters altitude, the lander has a velocity of approximately 13 meters per second, which, in the absence of thrust, is accelerated by Mars gravity to a surface impact velocity of approximately 22 meters per second (the nominal touchdown velocity is 2.4 meters per second). At this impact velocity, the lander could not have survived.&quot;</p></section>
+<section class="part"><p>Planum Australe, which served as the exploration target for the lander and the two Deep Space 2 probes, would in later years be explored by European Space Agency&#x27;s MARSIS radar, which examined and analyzed the site from Mars&#x27;s orbit.</p></section>
+<section class="part"><h2>Further reading</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2001_mars_odyssey_wizja.jpg/120px-2001_mars_odyssey_wizja.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>NASA/JPL/Corby Waste, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:2001_mars_odyssey_wizja.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Phoenix_landing_%28PIA09943_cropped%29.jpg/120px-Phoenix_landing_%28PIA09943_cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>NASA/JPL/Corby Waste, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Phoenix_landing_%28PIA09943_cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/MSL_Artist_Concept_%28PIA14164_crop%29.jpg/120px-MSL_Artist_Concept_%28PIA14164_crop%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>NASA/JPL-Caltech, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:MSL_Artist_Concept_%28PIA14164_crop%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>وكان لاندر المريخي، المعروف أيضا باسم مساح المريخ &#x27; 98 لاندر`، هو أرض فضائي غير ملغومة طوله 290 كيلوغرام أطلقته ناسا في 3 كانون الثاني/يناير 1999، لدراسة التربة والمناخ في منطقة بلانوم أوسترالي، وهي منطقة قرب القطب الجنوبي على المريخ. وقد شكل جزءا من بعثة ممسوح المريخ 98. غير أنه في 3 كانون الأول/ديسمبر 1999، وبعد أن كان من المتوقع أن تكتمل مرحلة الهبوط، لم يتمكن المهبط من إعادة الاتصال بالأرض. وقد حدد تحليل أجري بعد الوفاة السبب الأكثر احتمالاً للحادثة هو الإنهاء السابق لأوانه لإطلاق المحرك قبل أن يلمس المهبط السطح، مما يجعله يضرب الكوكب بسرعة عالية.</p></section>
+<section class="part"><p>وبلغت التكلفة الإجمالية للاندر المريخ القطبي 165 مليون دولار. وقدرت تكلفة تطوير المركبات الفضائية بمبلغ 110 ملايين دولار، وتقدر تكلفة الإطلاق بمبلغ 45 مليون دولار، وتقدر تكلفة عمليات البعثات بمبلغ 10 ملايين دولار.</p></section>
+<section class="part"><h2>تاريخ التاريخ</h2></section>
+<section class="part"><p>وكجزء من بعثة مساسا المريخ لعام 98، طُلبت طائرة أرضية كوسيلة لجمع البيانات المناخية من الأرض بالاقتران مع مركبة مدارية. ويشتبه ناسا في أن كمية كبيرة من المياه المجمدة قد تكون موجودة تحت طبقة رقيقة من الغبار في القطب الجنوبي. وعند التخطيط للاندر المريخي، كان المحتوى المائي المحتمل في القطب الجنوبي المريخي هو العامل الحاسم الأقوى لاختيار موقع الهبوط. وقد وضع على متن المركبة الفضائية قرص مدمج يحتوي على أسماء مليون طفل من جميع أنحاء العالم كجزء من برنامج &quot;ارسل اسمك إلى المريخ&quot; الذي صمم لتشجيع الاهتمام ببرنامج الفضاء بين الأطفال.</p></section>
+<section class="part"><h2>الفضاء الـذيـع</h2></section>
+<section class="part"><p>حمل لاندر المريخ القطبي مسبارين صغيرين متطابقين من مسبار الارتطام يعرفان باسم &quot;Deep Space 2 A and B&quot;. وكان القصد من المسبارات ضرب السطح بسرعة عالية تبلغ نحو ٣٧ درجة مئوية و٠١١ درجة مئوية وواط و٣٧ درجة مئوية و٠١٢ درجة مئوية و٠٧ درجة و٣٩ درجة مئوية؛ و٠١٢ )الفضاء الممتد( لاختراق التربة المريخية ودراسة التركيب السطحي حتى متر في العمق. لكن بعد دخول الغلاف الجوي المريخي ، فشلت محاولات الاتصال بالمسبارين.</p></section>
+<section class="part"><p>ويمول برنامج الألفية الجديدة الفضاء العميق 2، وبلغت تكاليف تنميتها 28 مليون دولار.</p></section>
+<section class="part"><h2>تصميم تصميم تصميمي لـ تصميم</h2></section>
+<section class="part"><p>وقد قيست المركبة الفضائية عرضها 3.6 أمتار وطولها 1.06 متر مع نشر السيقان والمصفوفات الشمسية بالكامل. وقد شيدت القاعدة أساساً بطبقة من العسل الألومنيوم، وأغطية مركبة من الغرافيت - البوكسي تشكل الحافة، وثلاثة أرجل من الألومنيوم. وأثناء الهبوط، كان من المقرر أن تنتشر الساقين من موقع مُقَطَّع مع ينابيع ضغط وأن تمتص قوة الهبوط بمُدخلات من المقابس العسلية اللونونية القابلة للسحق في كل ساق. وعلى سطح الأرض، كان هناك قفص صغير حراري في فاراداي يضم مكونات الحاسوب، وتوزيع الطاقة الإلكترونية والبطاريات، والإلكترونيات في الاتصالات السلكية واللاسلكية، ومكونات أنابيب التدفئة في دورة ضخ الشعر الشعيرية، التي حافظت على درجة حرارة قابلة للتشغيل. ويشمل كل عنصر من هذه المكونات وحدات زائدة في حالة احتمال فشل عنصر واحد.</p></section>
+<section class="part"><p>وأثناء السفر إلى المريخ، كانت مرحلة الرحلة البحرية مثبتة بثلاثة محاور مع أربع وحدات من وحدات محركات التفاعل ذاتي البروبيلات الأحادية التفاعل، وهي وحدات هيدرازينية، بما في ذلك قوة دفع من 22 نيوتن في مسار الإصلاح، للدفع، وجهاز دفع من 4 نيوتن لنظام التحكم في التفاعل للتحكم في المواقف (التوجيه). وقد تم توجيه المركبة الفضائية باستخدام وحدات قياس قياسية للقصر.</p></section>
+<section class="part"><p>وخلال الهبوط، استخدم المهبط ثلاث مجموعات من المحركات المكيفة للنبض، تحتوي كل منها على أربع دفعات من الهيدرازين أحادية الدفع من البوليفلات تبلغ كل منها 266 نيوتن. وقد قيس الارتفاع أثناء الهبوط بواسطة نظام رادار دوبلر، وتحكم نظام فرعي لمراقبة الوضع والارتباط في الموقف لضمان هبوط المركبة الفضائية عند أقصى درجة من السمة المثلى لزيادة الجمع الشمسي والاتصالات السلكية واللاسلكية مع المهبط إلى أقصى حد.</p></section>
+<section class="part"><p>وقد أُطلقت هذه الأرض بخزانتين هيدرازين تحتويان على 64 كيلوغراما من الوقود الدفعي وتُضغطان بالهيليوم. ويقع كل صهريج كروي في الجانب السفلي من الأرض ويوفر وقوداً دُفّساً أثناء مرحلتي الرحلة والهبوط.</p></section>
+<section class="part"><p>وخلال مرحلة الرحلة البحرية، أجريت اتصالات مع المركبة الفضائية على النطاق X باستخدام هوائي متوسط المكسب وعلى شكل قرن ومضخمات طاقة زائدة من الدولة الصلبة. وفيما يتعلق بتدابير الطوارئ، أدرج أيضا هوائي توجيهي منخفض المكسب.</p></section>
+<section class="part"><p>وكان الغرض من هذا الهاوية أصلا هو نقل البيانات من خلال المدار المناخي المنهار للمريخ عبر هوائي التردد فوق العالي. ومع فقدان المركبة المدارية في 23 أيلول/سبتمبر 1999، سيظل بإمكان المركبة الأرضية الاتصال مباشرة بشبكة ناسا الفضائية العميقة من خلال الوصلة المباشرة إلى الأرض، وهي نطاق X، وهوائي مكافئات يمكن توجيهه ومتوسط الكسب، يقع على سطح السفينة. وبدلا من ذلك، يمكن استخدام مساح المريخ العالمي كمرحّل باستخدام هوائي التردد فوق العالي في عدة مرات كل يوم من أيام المريخ. بيد أن شبكة الفضاء العميق لا تستطيع أن تتلقى سوى بيانات من المهبط الذي يستخدم هذه الطريقة، ولا ترسل أوامر إليه. وقد وفّر الهوائي المتوسط المكسب المباشر إلى الأرض قناة عودة من 12.6 كيلوبايت/ثانية، كما وفّر مسار الترحيل الموجّه فوق العالي قناة إعادة من 128 كيلوبايت/ثانية. وستقتصر الاتصالات مع المركبة الفضائية على أحداث تستغرق ساعة واحدة، يحد منها تراكم الحرارة الذي سيحدث في المضخمات. كما أن عدد الأحداث الاتصالية سيقيده أيضاً تقييدات في السلطة.</p></section>
+<section class="part"><p>وشملت المرحلة السياحية صفيفتين شمسيتين من الغاليوم استرنيد لتشغيل نظام الراديو والحفاظ على الطاقة للبطاريات الموجودة في البطاريات في اليابسة، التي أبقت بعض الإلكترونيات دافئة.</p></section>
+<section class="part"><p>وبعد الهبوط إلى السطح، كان من المقرر أن ينشر المهبط صفيفتين شمسيتين من الغاليوم الاستنيد الغاليومي على نطاق 3.6 متر، تقعان على جانبي المركبة الفضائية. وتقع صفقتان شمسيتان إضافيتان أخريان على الجانب لتوفير طاقة إضافية لما مجموعه 200 واط متوقع وحوالي 8 إلى 9 ساعات من وقت العمل يوميا.</p></section>
+<section class="part"><p>وفي حين أن الشمس لم تكن لتوضع تحت الأفق أثناء البعثة الأولية، فإن الضوء الصغير جداً كان سيصل إلى الصفات الشمسية ليبقى دافئاً بما يكفي لكي تواصل بعض الإلكترونيات عملها. ولتفادي هذه المشكلة، أدرجت بطارية من النيكل - هيدروجين مدتها 16 ساعة لإعادة تغذيتها أثناء النهار ولتشغيل المدفئات للضمادات الحرارية ليلاً. وكان من المتوقع أيضا أن يحد هذا الحل من حياة الأرض. وبما ان ايام المريخ ستبرد في اواخر الصيف ، لن تُزوَّد المدفأة بطاقتها الكافية لتجنب التجميد ، مما يؤدي الى تجميد البطارية ايضا وإشارة نهاية حياة عمل المهبط.</p></section>
+<section class="part"><h2>الإطلاق والمسار</h2></section>
+<section class="part"><p>أطلقت الإدارة الوطنية للملاحة الجوية والفضاء من مركز الإطلاق الفضائي 17B في محطة كيب كانافيرال الجوية للقوات الجوية في فلوريدا، على متن مركبة إطلاق دلتا ثانية 74225-9.5. واستمرت سلسلة الحرق الكاملة لمدة 47.7 دقيقة بعد أن وضعت مركبة تعزيز المرحلة الثالثة من الوقود الصلب من طراز Thiokol Star 48B المركبة الفضائية في مسار انتقالي للمريخ لمدة 11 شهراً بسرعة نهائية قدرها 6.884 كم/ث (4.278 ميل/ث) فيما يتعلق بالمريخ. وأثناء الرحلة البحرية، تم وضع المركبة الفضائية داخل كبسولة هيروهلزلية، ووفر جزء يعرف بمرحلة الرحلة البحرية الطاقة والاتصالات مع الأرض.</p></section>
+<section class="part"><h2>منطقة الإسناد</h2></section>
+<section class="part"><p>وكانت منطقة الهبوط المستهدفة منطقة قرب القطب الجنوبي للمريخ، يسمى Ultimi Scopoli، لأنها تضم عددا كبيرا من السكوبولي (الرطب أو الندوب غير العادية).</p></section>
+<section class="part"><h2>محاولة سقوط</h2></section>
+<section class="part"><p>وفي 3 كانون الأول/ديسمبر 1999، وصل المريخ القطبي لاندر إلى المريخ وبدأ مشغلو البعثة في التحضير للهبوط. وفي الساعة 39/14 بالتوقيت العالمي المنسّق، أُغُطيت مرحلة الرحلة البحرية، التي بدأت انقطاعاً مخططاً للاتصالات إلى أن تهبط المركبة الفضائية على السطح. وقبل دخول الغلاف الجوي بست دقائق، أدى إطلاق دفع مبرمج مدته 80 ثانية إلى تحويل المركبة الفضائية إلى الاتجاه الصحيح للدخول، مع وضع درع الحرارة في وضع يسمح لها بامتصاص الحرارة البالغة 650 1 درجة مئوية التي ستولد مع مرور الكبسولة المنحدرة عبر الغلاف الجوي.</p></section>
+<section class="part"><p>وعند السفر عند 6.9 كيلومترات في الثانية، دخلت كبسولة الدخول الغلاف الجوي المريخي عند الساعة 10/20 بالتوقيت العالمي المنسّق، وكان من المتوقع أن تهبط بالقرب من درجة حرارة 76 درجة مئوية 195 درجة مئوية في درجة حرارة 76 درجة مئوية في درجة حرارة 195 درجة مئوية في الثانية؛ - 195 (الأرض القطبية البحرية) في منطقة تعرف باسم &quot; أسترالي بلانوم &quot;. ومن المتوقع إعادة الاتصال في الساعة 39/20 بالتوقيت العالمي المنسَّق، بعد الهبوط. غير أن البلاغ لم يُعاد، وأُعلن فقدان الأرض.</p></section>
+<section class="part"><h2>العمليات</h2></section>
+<section class="part"><p>وقد دخلت المركبة الفضائية الغلاف الجوي، حيث كانت تسافر على مسافة تقارب 6.9 كم/ث (4.3 ميل/ثاني) و125 كيلومترا (78 كم) فوق السطح، وتباطأت في البداية باستخدام درع حراري تشعُّبي بمقدار 2.4 متر، يقع في قاع جسم الدخول، إلى فرشاة هوائية خلال 116 كيلومترا (72 ميل) من الغلاف الجوي. وبعد دخول المركبة الفضائية بثلاث دقائق، تباطأت إلى 496 مترا/ثانية (630 1 قدما/ثانية)، مما يشير إلى وجود مظلة بوليسترية طولها 8.4 أمتار لتنتشر من هاون، يليها مباشرة فصل الدرع الحراري والطاقة تحت الحمراء في حين أن 8.8 كيلومترات (5.5 ميغامتر) فوق السطح. كما أبطأت المظلة سرعة المركبة الفضائية إلى 85 مترا/ثانيا (280 قدما/ث) عندما بدأ الرادار الأرضي في تتبع المعالم السطحية لكشف أفضل موقع ممكن للهبوط وتحديد السرعة الرأسية من خلال تأثير دوبلر للتحكم في الدفع.</p></section>
+<section class="part"><p>وعندما تباطأت المركبة الفضائية إلى 80 مترا/ثانية (260 قدما/ثانية)، وبعد دقيقة واحدة من نشرها، انفصلت المركبة الأرضية عن الصدف الخلفي وبدأت هبوطا كهربائيا عند 1.3 كم (0.81 ميل) أعلى أوفت. وكان القصد من السرعة الرأسية هو الهبوط إلى 2.4 متر في الثانية عند ارتفاع 12 متراً ثم تكون ثابتة حتى الهبوط. وتحت 40 متراً، يصبح الرادار غير موثوق به من خلال الغبار المُرتفع، وقد أُغلق بالفعل عند ذلك الارتفاع؛ وبالنسبة للثواني النهائية، سيتحكم في الدفع أجهزة الاستشعار الذاتي. كما كانت هناك وظيفة لإغلاق الدفع مباشرة عند الهبوط كانت مسلحة أيضاً على مسافة 40 متراً. وكان من المتوقع أن يكون الهبوط في الساعة 1:20 بالتوقيت العالمي المنسّق، مع مراعاة أن الساعة:15:20: TM TM TM- وقت استقبال الأرض TM TM TM TM TM TM TM TM TM TM.</p></section>
+<section class="part"><p>وكان من المقرر أن تبدأ عمليات الهبوط بعد خمس دقائق من الهبوط، فتكشف أولا المصفوفات الشمسية المتطاورة، ثم توجه الهوائي المتوسط المكسب، المباشر إلى الأرض، لإتاحة أول اتصال مع شبكة ناسا الفضائية العميقة. ومن المقرر بث بث بث مدته 45 دقيقة إلى الأرض يحتوي على 30 صورة هبوط حصلت عليها الرابطة ووزعت على الإنترنت. وكان من المتوقع وصول إشارة الهبوط بنجاح عند الساعة 20: 39 بالتوقيت العالمي المنسّق. ثم تُشغل الأرض بالطاقة لست ساعات للسماح للبطاريات بالشحن. وفي الأيام التالية، سيفحص مشغلو أجهزة المركبات الفضائية أجهزة المركبات الفضائية، وستبدأ التجارب العلمية في 7 كانون الأول/ديسمبر وتستمر على الأقل بالنسبة لأجهزة سول المريخ التسعين التالية، مع إمكانية تمديد البعثة.</p></section>
+<section class="part"><h2>فقدان كسب كسب كسب في البلاغات</h2></section>
+<section class="part"><p>وفي 3 كانون الأول/ديسمبر 1999، الساعة 39/14 بالتوقيت العالمي المنسّق، أُرسل آخر قياس عن بعد من المريخ القطبي لاندر، قبيل فصل مرحلة الانسيابية وما تلا ذلك من دخول الغلاف الجوي. ولم ترد أي إشارات أخرى من المركبة الفضائية. وقد حاول المساح العالمي للمريخ تصوير المنطقة التي يعتقد أن المهبط فيها. وفي كانون الثاني/يناير 2000، تم الحصول على صورة فوتوغرافية بجسمين مرئيين يعتقد أنهما المهبط والمظلة. غير أن التصوير اللاحق في أيلول/سبتمبر 2005 أدى إلى استبعاد الأجسام المحددة. ما زال المريخ لاندر مفقوداً</p></section>
+<section class="part"><p>ولا يعرف سبب الخسارة في البلاغ. غير أن مجلس استعراض الفشل خلص إلى أن السبب الأكثر احتمالاً للحادثة هو خطأ في البرامج الحاسوبية حدد بشكل غير صحيح الاهتزازات، التي نجمت عن نشر الساقين المتطاوَرين، كهبوط سطحي. وكان الإجراء الناتج عن ذلك من جانب المركبة الفضائية هو إغلاق المحركات المنحدرة، بينما لا يزال من المرجح أن يكون ارتفاع 40 متراً فوق السطح. ورغم أنه من المعروف أن نشر الأرجل يمكن أن يخلق إشارة كاذبة، فإن تعليمات تصميم البرنامج لا تفسر هذا الاحتمال.</p></section>
+<section class="part"><p>وبالإضافة إلى إغلاق محركات الهبوط قبل الأوان، قام مجلس استعراض الفشل أيضا بتقييم أساليب أخرى محتملة للفشل. ونظرا لعدم وجود أدلة كافية على طريقة الفشل، لم يمكن استبعاد الاحتمالات التالية:</p></section>
+<section class="part"><p>فشل المريخ القطبي لاندر حدث بعد شهرين ونصف من فقدان مدار مناخ المريخ. وقد أشير إلى عدم كفاية التمويل وسوء الإدارة باعتبارهما السببين الأساسيين لحالات الفشل. وفقاً لتوماس يونغ، رئيس فريق التقييم المستقل لبرنامج المريخ، كان البرنامج &quot;ممولاً بنسبة 30% على الأقل&quot;.</p></section>
+<section class="part"><p>&quot;يُقدَّم الاستشعار المغناطيسي في كل من أرجل الهبوط الثلاثة لاشعال الهبوط عند اتصال الهبوط بالسطح، مما يُبدئ في إغلاق محركات الهبوط. وقد بينت بيانات من اختبارات نشر وحدات التطوير الهندسي لشبكة MPL واختبارات نشر وحدات الطيران الخاصة بمحطة MPL واختبارات نشر وحدة MARS2001 أن إشارة ارتطام زائفة تحدث في جهاز استشعار تأثير هبوط القاعة أثناء نشر المهبط (بينما المهبط متصل بالمظلة). منطق البرمجيات يقبل هذه الإشارة العابرة كحدث هبوطي صالح إذا استمر لقارعتين متتاليتين من الاستشعار. وقد أظهرت الاختبارات أن معظم الإشارات العابرة عند نشر الأرجل هي في الواقع طويلة بما يكفي لقبولها كأحداث صحيحة، ولذلك، يكاد يكون من المؤكد أن واحدة على الأقل من هذه الإشارات الثلاثة كانت ستولد إشارة ارتداد زائفة إلى أن البرنامج الحاسوبي مقبول على أنه صحيح.</p></section>
+<section class="part"><p>ولم يكن البرنامج الحاسوبي - الذي كان يهدف إلى تجاهل مؤشرات الهبوط قبل التمكين من تطبيق منطق الاستشعار الهبوطي - ينفذ تنفيذاً سليماً، واحتفظ بالمؤشر الوهمي للهبوط التنازلي. منطق الاستشعار التنازلي ممكن على ارتفاع 40 مترا، والبرمجيات كان من الممكن أن تصدر قوة دفع المحرك المنحدرة في هذا الوقت استجابة لمؤشر (مريح) هبوط.</p></section>
+<section class="part"><p>وعند ارتفاع 40 مترا، تبلغ سرعة الأرض 13 مترا تقريبا في الثانية، وفي غياب قوة الدفع، تتسارع هذه السرعة بفعل الجاذبية المريخية إلى سرعة ارتطام سطحية تبلغ نحو 22 مترا في الثانية (السرعة الاسمية للهبوط هي 2.4 متر في الثانية). عند سرعة الاصطدام هذه، لا يمكن أن يكون المهبط قد نجا. &quot;</p></section>
+<section class="part"><p>وفي السنوات اللاحقة، سيستكشف رادار مارسيس التابع لوكالة الفضاء الأوروبية، الذي فحص الموقع من مدار المريخ وحلله، موقع الساتل من مدار المريخ.</p></section>
+<section class="part"><h2>مستنسخا</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2001_mars_odyssey_wizja.jpg/120px-2001_mars_odyssey_wizja.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>NASA/JPL/Corby Waste, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:2001_mars_odyssey_wizja.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Phoenix_landing_%28PIA09943_cropped%29.jpg/120px-Phoenix_landing_%28PIA09943_cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>NASA/JPL/Corby Waste, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Phoenix_landing_%28PIA09943_cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/MSL_Artist_Concept_%28PIA14164_crop%29.jpg/120px-MSL_Artist_Concept_%28PIA14164_crop%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>NASA/JPL-Caltech, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:MSL_Artist_Concept_%28PIA14164_crop%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="genesis-spacecraft">Genesis (spacecraft)</a></div></div></div>
+
+<div class="rate" data-k="mars-polar-lander" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Mars_Polar_Lander" target="_blank" rel="noopener">Wikipedia &mdash; Mars Polar Lander</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: NASA / JPL, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Mars_Polar_Lander" target="_blank" rel="noopener">ويكيبيديا &mdash; Mars Polar Lander</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: NASA / JPL, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

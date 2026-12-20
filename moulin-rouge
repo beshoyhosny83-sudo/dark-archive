@@ -1,0 +1,309 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Moulin Rouge" data-title-ar="Moulin Rouge"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moulin Rouge &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/moulin-rouge"><meta property="og:url" content="https://strange-history.pages.dev/moulin-rouge"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Moulin Rouge"><meta property="og:description" content="&#x27;Red Mill&#x27;) is a cabaret in Paris, on the Boulevard de Clichy, at the Place Blanche, the intersection and end of the Rue Blanche.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/9/97/Moulin_rouge.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Great fires" data-ar="الحرائق الكبرى">Great fires</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/9/97/Moulin_rouge.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Great fires" data-ar="الحرائق الكبرى">Great fires</div><h1 data-en="Moulin Rouge" data-ar="Moulin Rouge">Moulin Rouge</h1>
+<p class="hook" data-en="Moulin Rouge (/ˌmuːlæ̃ ˈruːʒ/, French: [mulɛ̃ ʁuʒ]; lit." data-ar="">Moulin Rouge (/ˌmuːlæ̃ ˈruːʒ/, French: [mulɛ̃ ʁuʒ]; lit.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>8 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,962 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Moulin Rouge (/ˌmuːlæ̃ ˈruːʒ/, French: [mulɛ̃ ʁuʒ]; lit. &#x27;Red Mill&#x27;) is a cabaret in Paris, on the Boulevard de Clichy, at the Place Blanche, the intersection and end of the Rue Blanche.</p></section>
+<section class="part"><p>In 1889, the Moulin Rouge was co-founded by Charles Zidler and Joseph Oller, who also owned the Paris Olympia. The original venue was destroyed by fire in 1915, reopening in 1925 after rebuilding. Moulin Rouge is southwest of Montmartre, in the Paris district of Pigalle on Boulevard de Clichy in the 18th arrondissement, and has a landmark red windmill on its roof. The closest Paris Métro station is Blanche.</p></section>
+<section class="part"><p>Moulin Rouge is best known as the birthplace of the modern form of the can-can dance. Originally introduced as a seductive dance by the courtesans who operated from the site, the can-can dance revue evolved into a form of entertainment of its own and led to the introduction of cabarets across Europe. Today, the Moulin Rouge is a tourist attraction, offering predominantly musical dance entertainment for visitors from around the world. The club&#x27;s decor retains much of the romance of Belle Époque France.</p></section>
+<section class="part"><h2>Creation and early success</h2></section>
+<section class="part"><p>On 6 October 1889, the Moulin Rouge opened as the Jardin de Paris, an outdoor garden café-concert, at the foot of the Montmartre hill. Its creator Joseph Oller and his Manager Charles Zidler were formidable businessmen who understood the public&#x27;s tastes. The aim was to attract wealthy individuals to experience the ambiance of the fashionable district of Montmartre, which was perceived as a form of slumming. The elaborate setting, featuring a garden adorned with a large elephant, provided an environment where individuals from various social strata could interact. This included workers, local residents, artists, the middle class, businessmen, stylish women, and tourists passing through Paris. Nicknamed &quot;The First Palace of Women&quot; by Oller and Zidler, the cabaret swiftly garnered significant acclaim. Key factors contributing to its success included:</p></section>
+<section class="part"><h2>Greatest moments</h2></section>
+<section class="part"><p>During its early years, the Moulin Rouge featured extravagant shows inspired by the circus, along with attractions that gained widespread fame, such as comedian and entertainer Pétomane. Concert-dances were organized daily at 10 pm. Between 1886 and 1910, the comic duo Footit and Chocolat, comprising a white authoritarian clown and a black long-suffering Auguste, gained popularity and were frequently featured on Moulin Rouge posters. On 19 April 1890, the first revue, &quot;Circassiens et Circassiennes,&quot; debuted. On 26 October 1890, during a private visit to Paris, the Prince of Wales, later Edward VII, reserved a table to witness a quadrille at the Moulin Rouge, where La Goulue famously greeted him with the exclamation, &quot;Hey, Wales, the champagne&#x27;s on you!&quot; In 1891, Toulouse-Lautrec created his first poster for the Moulin Rouge, featuring La Goulue.</p></section>
+<section class="part"><p>In 1893, the &quot;Bal des Quat&#x27;z&#x27;Arts&quot; sparked scandal with its procession featuring a nude Cleopatra surrounded by young naked women. On 12 November 1897, the Moulin Rouge closed for the first time to mourn the passing of its manager and co-founder, Charles Zidler. Yvette Guilbert paid homage to him, saying, &quot;You have the knack of creating popular pleasure, in the finest sense of the word, of entertaining crowds with subtlety, according to the status of those to be entertained.&quot;</p></section>
+<section class="part"><p>In 1900, the Universal Exhibition attracted visitors from around the world to the Moulin Rouge, solidifying Paris&#x27;s reputation as a city of decadent pleasure. This led to the establishment of imitation &quot;Moulin Rouges&quot; and &quot;Montmartres&quot; in many other countries.</p></section>
+<section class="part"><h2>Operetta and grand shows</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Th%C3%A9atre-Concert_du_Moulin-Rouge_1904.jpg/250px-Th%C3%A9atre-Concert_du_Moulin-Rouge_1904.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Share certificate of 500 francs, sold to raise funds to build a theatre building at the outdoor venue, issued 15 February 1904 - Unbekannte Autoren und Grafiker; Scan vom EDHAC e.V., Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Th%C3%A9atre-Concert_du_Moulin-Rouge_1904.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In January 1903, the Moulin Rouge underwent renovation and improvement under the direction of Édouard Niermans, a prominent architect of the Belle Époque era, amongst other works he designed the brasserie Mollard, the Casino de Paris, the Folies Bergère in Paris, the Palace Hôtel in Ostend in Belgium, the rebuilding of the Hôtel du Palais in Biarritz, and the creation of the Hotel Negresco on the Promenade des Anglais in Nice. This included the addition of aperitif concerts, attracting the fashionable elite for dining and entertainment in a luxurious setting. Until the outbreak of the First World War, the Moulin Rouge became renowned for its operetta performances. Successful shows during this period included Voluptata, La Feuille de Vigne, Le Rêve d&#x27;Egypte, Tais-toi tu m&#x27;affoles, among others, each with evocative titles.</p></section>
+<section class="part"><p>On 3 January 1907, during the performance of Le Rêve d&#x27;Egypte, Colette exchanged scandalous kisses that revealed her connection to the Duchess of Morny, leading to the show being banned. Mistinguett made her debut at the Moulin Rouge on 29 July 1907 in the Revue de la Femme, showcasing her undeniable talent. She quickly rose to fame, achieving immense success the following year with Max Dearly in La Valse chaloupée. Born into poverty, Mistinguett had a sharp wit and determination that propelled her to become a successful businesswoman, touring extensively across Europe and the United States. On 9 April 1910, a former lady-in-waiting to Empress Eugénie attended a showing of the Revue Amoureuse at the Moulin Rouge and was so captivated by the faithful recreation of a ceremony for the return of troops from Italy that she exclaimed, &quot;Long Live the Empress!&quot;</p></section>
+<section class="part"><p>Tragically, on 27 February 1915, the Moulin Rouge was destroyed by fire during building works, resulting in a nine-year closure. In 1925, the rebuilt Moulin Rouge reopened its doors to the public.</p></section>
+<section class="part"><h2>Mistinguett years</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Mistinguett_Moulin_Rouge.jpg/250px-Mistinguett_Moulin_Rouge.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Mistinguett, at the Moulin Rouge (1907–1929) - Unknown authorUnknown author, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Mistinguett_Moulin_Rouge.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Following World War I, Francis Salabert assumed management of the Moulin Rouge. As a businessman rather than a showman, he entrusted Jacques-Charles, a prominent impresario, with revitalizing the cabaret. The Moulin Rouge experienced a resurgence with the performances of stars such as Mistinguett, Jeanne Aubert, and Maurice Chevalier, as well as the introduction of American revues featuring the Hoffmann Girls.</p></section>
+<section class="part"><p>In 1923, composer and conductor Raphaël Beretta proposed a reconstruction of the Moulin Rouge&#x27;s music hall on a larger scale. The iconic mill structure, supported by a central facade adorned with oval dormers, was designed by Gesmar, a 20-year-old set designer whose work became synonymous with the venue.</p></section>
+<section class="part"><p>Jacques-Charles and Mistinguett collaborated on several acclaimed revues, including:</p></section>
+<section class="part"><p>During a 1927 performance, an incident occurred when female dancers emerged from multi-tiered artificial cakes covered in real frosting. The slippery cake cream on their high heels caused them to repeatedly slip and fall on stage, resulting in disruptions to the show.</p></section>
+<section class="part"><p>Mistinguett&#x27;s tenure at the Moulin Rouge produced enduring songs such as &quot;Valencia,&quot; &quot;Ça c&#x27;est Paris&quot; (both by Jose Padilla), &quot;Il m&#x27;a vue nue,&quot; &quot;On m&#x27; suit,&quot; and &quot;La Java de Doudoune,&quot; the latter performed with Jean Gabin.</p></section>
+<section class="part"><h2>After Mistinguett</h2></section>
+<section class="part"><p>In 1929, Mistinguett retired from the stage, leading to the transformation of the Moulin Rouge&#x27;s ballroom into an ultra-modern Night Club.</p></section>
+<section class="part"><p>From June to August 1929, the revue Lew Leslie&#x27;s Blackbirds, featuring jazz singer and Broadway star Adelaide Hall, along with a troop of a hundred black artists accompanied by the Jazz Plantation Orchestra, became the hit of the season at the Moulin Rouge.</p></section>
+<section class="part"><p>In 1937, the Cotton Club, renowned in New York, was showcased at the Moulin Rouge, alongside performances by Ray Ventura and his Collegians.</p></section>
+<section class="part"><p>During the Second World War, the Wehrmacht won the Battle of France in June 1940. Parts of France were occupied by Nazi Germany until 1944. The Moulin Rouge was highlighted in the German Occupation Guide as a must-visit attraction in Paris. Its stage shows continued for the occupation troops and were mentioned in autobiographies of German officers such as Ernst Jünger and Gerhard Heller. The Germans facilitated &quot;recreational visits&quot; in Paris for their troops, promoting the motto &quot;Jeder einmal in Paris&quot; (everyone once in Paris). The widespread prostitution during the occupation eventually led to the implementation of the Loi Marthe Richard in April 1946, which closed bordellos and reduced stage shows to dancing events.</p></section>
+<section class="part"><p>In 1944, shortly after the liberation of Paris, Edith Piaf, who had performed frequently at social gatherings for Wehrmacht forces during the war, returned to the stage at the Moulin Rouge. She was accompanied by Yves Montand, a newcomer chosen to perform with her.</p></section>
+<section class="part"><h2>Renewal</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Moulin_Rouge%2C_Paris_April_2011.jpg/250px-Moulin_Rouge%2C_Paris_April_2011.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Moulin Rouge, midnight, April 2011 - Christine Zenino, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Moulin_Rouge%2C_Paris_April_2011.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Moulin_Rouge_in_Paris_-_3.jpg/250px-Moulin_Rouge_in_Paris_-_3.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Moulin Rouge entrance - APK, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Moulin_Rouge_in_Paris_-_3.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>On 22 June 1951, Georges France, also known as Jo France, founder of the Balajo [fr] in Paris, acquired the Moulin Rouge and initiated extensive renovation efforts. Architects Pierre Devinoy, Bernard de La Tour d’Auvergne, and Marion Tournon-Branly were tasked with enhancing and outfitting the new auditorium. The envisioned décor by Jo France, largely executed by Henri Mahé, a prominent designer of the era, remains intact to this day.</p></section>
+<section class="part"><p>The return of evening dances, acts, and the iconic French cancan marked a revival at the Moulin Rouge. On 19 May 1953, the 25th &quot;Bal des Petits Lits Blancs,&quot; organized by novelist Guy des Cars, attracted notable figures such as French President Vincent Auriol and featured Bing Crosby&#x27;s European stage debut. Between 1951 and 1960, the stage saw performances by renowned artists including Luis Mariano, Charles Trénet, and Josephine Baker.</p></section>
+<section class="part"><p>In 1955, Jo France transferred ownership to brothers Joseph and Louis Clérico, proprietors of Le Lido, with Jean Bauchet assuming the managerial role. The tradition of the French cancan continued, choreographed by Ruggero Angeletti. Doris Haug established the &quot;Doris&#x27;s Girls&quot; troop in 1957, initially comprising four girls and later expanding to sixty.</p></section>
+<section class="part"><p>Transformations in 1959 included renovations to the Moulin Rouge&#x27;s kitchens, while the introduction of The Revue Japonaise in 1960 showcased Japanese artists and popularized Kabuki in Montmartre. In 1962, Jacki Clérico, son of Joseph Clérico, assumed leadership, ushering in an era of expansion with the enlargement of the auditorium, installation of a giant aquarium, and the introduction of the first aquatic ballet. The Revue Cancan, devised by Doris Haug and Ruggero Angeletti, premiered the same year.</p></section>
+<section class="part"><p>Since 1963, following the success of the Frou-Frou revue, Jacki Clérico adopted a tradition of naming revues with titles beginning with the letter F. Throughout these productions, the famed French cancan remained a staple feature:</p></section>
+<section class="part"><p>On 7 September 1979, the Moulin Rouge marked its 90th anniversary, reaffirming its status as a prominent fixture in Parisian nightlife. The celebration featured an array of stars, including Ginger Rogers, Thierry Le Luron, Dalida, and Charles Aznavour, among others. Notable events followed, including a special presentation of the show to Her Majesty Queen Elizabeth II on 23 November 1981. The venue hosted renowned performers such as Liza Minnelli in February 1982, followed by gala performances with Dean Martin in July 1984 and Frank Sinatra in September 1984. A milestone occurred on 1 December 1986, when world-renowned dancer Mikhail Baryshnikov premiered an original ballet by Maurice Béjart at the Moulin Rouge.</p></section>
+<section class="part"><p>In February 1988, despite the original building&#x27;s destruction in 1915, the Moulin Rouge celebrated its centenary with the premiere of the revue &quot;Formidable,&quot; a prestigious event attended by Prince Edward. Subsequent events included performances in London and gala celebrations featuring an array of luminaries, including Aznavour, Ella Fitzgerald, and Jerry Lewis, and La Toya Jackson. Over the years, the Moulin Rouge continued to host charitable events, such as the Cartier gala in support of the Artists&#x27; Foundation against AIDS in 1994, and the Lancôme gala in 1995. The centenary revue &quot;Formidable&quot; concluded in November 1999, paving the way for the debut of the new revue &quot;Féerie&quot; in December 1999.</p></section>
+<section class="part"><p>In 2008, soloist dancer Aleksandar Josipović served as master of ceremonies at the 53rd Eurovision Song Contest. The venue&#x27;s global reach extended further in February 2009 when it was showcased as part of the Year of France in Brazil and the Rio Carnival on Copacabana Beach. However, on 13 January 2013, Moulin Rouge owner Jacki Clérico died, followed by the death of Doris Haug, founder of the Doris&#x27;s Girls, on 10 August 2014. Despite these losses, the Moulin Rouge celebrated its 125th anniversary on 6 October 2014.</p></section>
+<section class="part"><p>On 25 April 2024, the cabaret&#x27;s windmill blades collapsed onto the street, resulting in damage to the facade. No injuries were reported. The windmill was restored on 5 July that year, in time for the Olympic torch relay that passed through the area on 15 July.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>مولان روج (/ ˌmuːlæ̃ ˈruːʒ /، الفرنسية: [mulɛ̃ ʁuʒ]؛ مضاءة "Red Mill") هو ملهى ليلي في باريس، في بوليفارد دي كليشي، في ساحة بلانش، تقاطع ونهاية شارع بلانش.</p></section>
+<section class="part"><p>في عام 1889، شارك في تأسيس مولان روج تشارلز زيدلر وجوزيف أولر، الذي كان يمتلك أيضًا باريس أولمبيا. تم تدمير المكان الأصلي بنيران عام 1915، وأعيد افتتاحه عام 1925 بعد إعادة بنائه. يقع مولان روج جنوب غرب مونتمارتر، في منطقة بيجال الباريسية في شارع بوليفارد دي كليشي في الدائرة الثامنة عشر، وله طاحونة هوائية حمراء بارزة على سطحه. أقرب محطة مترو باريس هي بلانش.</p></section>
+<section class="part"><p>تشتهر مولان روج بأنها مسقط رأس الشكل الحديث لرقصة الكان-كان. تم تقديم رقصة كان-كان في الأصل على أنها رقصة مغرية من قبل المحظيات اللاتي عملن من الموقع، وقد تطورت مسرحية رقص كان-كان إلى شكل من أشكال الترفيه الخاصة بها وأدت إلى إدخال الملاهي الليلية في جميع أنحاء أوروبا. اليوم، يعد مولان روج منطقة جذب سياحي، حيث يقدم في الغالب عروض الرقص الموسيقية الترفيهية للزوار من جميع أنحاء العالم. يحتفظ ديكور النادي بالكثير من رومانسية Belle Époque France.</p></section>
+<section class="part"><h2>الخلق والنجاح المبكر</h2></section>
+<section class="part"><p>في 6 أكتوبر 1889، تم افتتاح مولان روج باسم جاردان دو باريس، وهو مقهى وحفل موسيقي في الهواء الطلق في الحديقة، عند سفح تل مونمارتر. كان منشئها جوزيف أولر ومديره تشارلز زيدلر من رجال الأعمال الهائلين الذين فهموا أذواق الجمهور. كان الهدف هو جذب الأفراد الأثرياء لتجربة أجواء منطقة مونمارتر العصرية، والتي كان يُنظر إليها على أنها شكل من أشكال الأحياء الفقيرة. يوفر المكان المتقن، الذي يضم حديقة مزينة بفيل كبير، بيئة يمكن للأفراد من مختلف الطبقات الاجتماعية أن يتفاعلوا فيها. وشمل ذلك العمال والسكان المحليين والفنانين والطبقة الوسطى ورجال الأعمال والنساء الأنيقات والسياح الذين يمرون عبر باريس. أطلق أولر وزيدلر على الملهى لقب "قصر المرأة الأول" وسرعان ما نال استحسانًا كبيرًا. ومن بين العوامل الرئيسية التي ساهمت في نجاحها ما يلي:</p></section>
+<section class="part"><h2>أعظم اللحظات</h2></section>
+<section class="part"><p>خلال سنواته الأولى، قدم مولان روج عروضًا باهظة مستوحاة من السيرك، إلى جانب المعالم السياحية التي اكتسبت شهرة واسعة، مثل الممثل الكوميدي والفنان بيتوماني. تم تنظيم حفلات موسيقية يوميًا في الساعة 10 مساءً. بين عامي 1886 و1910، اكتسب الثنائي الهزلي فوتيت وشوكولات، الذي يتألف من مهرج استبدادي أبيض وأوغست أسود طالت معاناته، شعبية وظهر بشكل متكرر على ملصقات مولان روج. في 19 أبريل 1890، صدرت أول مسرحية مسرحية بعنوان "الشركس والشركس". في 26 أكتوبر 1890، خلال زيارة خاصة إلى باريس، حجز أمير ويلز، إدوارد السابع لاحقًا، طاولة لمشاهدة كوادريل في مولان روج، حيث استقبله لا جولوي بعلامة التعجب، "مرحبًا، ويلز، الشمبانيا عليك!" في عام 1891، أنشأ تولوز لوتريك أول ملصق له لمولين روج، والذي يضم La Goulue.</p></section>
+<section class="part"><p>في عام 1893، أثار "Bal des Quat'z'Arts" فضيحة بموكبه الذي ظهر فيه كليوباترا عارية محاطة بنساء شابات عاريات. في 12 نوفمبر 1897، أُغلق مولان روج للمرة الأولى حدادًا على وفاة مديره ومؤسسه المشارك تشارلز زيدلر. أشادت إيفيت جيلبرت به قائلة: "لديك موهبة خلق المتعة الشعبية، بأرقى معاني الكلمة، وتسلية الحشود ببراعة، وفقًا لمكانة أولئك الذين سيتم الترفيه عنهم."</p></section>
+<section class="part"><p>في عام 1900، اجتذب المعرض العالمي الزوار من جميع أنحاء العالم إلى مولان روج، مما عزز سمعة باريس كمدينة للمتعة المنحلة. وأدى ذلك إلى ظهور تقليد "مولان روج" و"مونتمارتر" في العديد من البلدان الأخرى.</p></section>
+<section class="part"><h2>الأوبريت والعروض الكبرى</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Th%C3%A9atre-Concert_du_Moulin-Rouge_1904.jpg/250px-Th%C3%A9atre-Concert_du_Moulin-Rouge_1904.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Share certificate of 500 francs, sold to raise funds to build a theatre building at the outdoor venue, issued 15 February 1904 - Unbekannte Autoren und Grafiker; Scan vom EDHAC e.V., Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Th%C3%A9atre-Concert_du_Moulin-Rouge_1904.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في يناير 1903، خضع مولان روج للتجديد والتحسين تحت إشراف إدوارد نيرمان، وهو مهندس معماري بارز في عصر بيل إيبوك، ومن بين أعمال أخرى قام بتصميم براسيري مولارد، وكازينو باريس، وفوليس بيرجير في باريس، وفندق بالاس في أوستند في بلجيكا، وإعادة بناء فندق دو باليه في بياريتز، وإنشاء فندق نيجريسكو على ممشى قصر بروميناد. الإنجليزية في نيس. وشمل ذلك إضافة حفلات المقبلات الكحولية التي تجتذب النخبة العصرية لتناول الطعام والترفيه في أجواء فاخرة. حتى اندلاع الحرب العالمية الأولى، اشتهر مولان روج بعروض الأوبريت. تضمنت العروض الناجحة خلال هذه الفترة Voluptata، وLa Feuille de Vigne، وLe Rêve d'Egypte، وTais-toi tu m'affoles، من بين آخرين، ولكل منها عناوين مثيرة للذكريات.</p></section>
+<section class="part"><p>في 3 يناير 1907، أثناء عرض مسرحية "حلم مصر"، تبادلت كوليت قبلات فاضحة كشفت عن علاقتها بدوقة مورني، مما أدى إلى حظر العرض. ظهرت ميستنجيت لأول مرة في مولان روج في 29 يوليو 1907 في Revue de la Femme، حيث عرضت موهبتها التي لا يمكن إنكارها. وسرعان ما صعدت إلى الشهرة وحققت نجاحًا هائلاً في العام التالي مع Max Dearly في La Valse chaloupée. ولدت مستنغيت في أسرة فقيرة، وكانت تتمتع بذكاء حاد وإصرار دفعها إلى أن تصبح سيدة أعمال ناجحة، وتقوم بجولات واسعة النطاق في جميع أنحاء أوروبا والولايات المتحدة. في 9 أبريل 1910، حضرت وصيفة سابقة للإمبراطورة أوجيني عرضًا لـ Revue Amoureuse في مولان روج، وكانت مفتونة جدًا بالإعادة الصادقة لمراسم عودة القوات من إيطاليا لدرجة أنها صرخت، "تحيا الإمبراطورة!"</p></section>
+<section class="part"><p>بشكل مأساوي، في 27 فبراير 1915، دمرت النيران مولان روج أثناء أعمال البناء، مما أدى إلى إغلاقه لمدة تسع سنوات. في عام 1925، أعاد مولان روج الذي أعيد بناؤه فتح أبوابه للجمهور.</p></section>
+<section class="part"><h2>سنوات ميستينجيت</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Mistinguett_Moulin_Rouge.jpg/250px-Mistinguett_Moulin_Rouge.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Mistinguett, at the Moulin Rouge (1907–1929) - Unknown authorUnknown author, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Mistinguett_Moulin_Rouge.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>بعد الحرب العالمية الأولى، تولى فرانسيس سالابيرت إدارة مولان روج. بصفته رجل أعمال وليس رجل استعراض، عهد إلى جاك تشارلز، وهو متعهد بارز، بتنشيط الملهى. شهد مولان روج انتعاشًا من جديد مع أداء نجوم مثل ميستينجيت، وجين أوبيرت، وموريس شوفالييه، بالإضافة إلى تقديم مسرحيات أمريكية تضم فتيات هوفمان.</p></section>
+<section class="part"><p>في عام 1923، اقترح الملحن وقائد الفرقة الموسيقية رافائيل بيريتا إعادة بناء قاعة الموسيقى في مولان روج على نطاق أوسع. تم تصميم هيكل الطاحونة الشهير، المدعوم بواجهة مركزية مزينة بنوافذ ناتئة بيضاوية، على يد جيسمار، وهو مصمم ديكور يبلغ من العمر 20 عامًا أصبح عمله مرادفًا للمكان.</p></section>
+<section class="part"><p>تعاون جاك تشارلز وميستانغيت في العديد من الأعمال المسرحية المشهورة، بما في ذلك:</p></section>
+<section class="part"><p>خلال عرض عام 1927، وقعت حادثة عندما خرجت الراقصات من كعكات صناعية متعددة الطبقات مغطاة بالثلج الحقيقي. تسببت كريمة الكعكة الزلقة الموجودة على كعوبهن العالية في انزلاقهن وسقوطهن بشكل متكرر على المسرح، مما أدى إلى تعطيل العرض.</p></section>
+<section class="part"><p>أنتجت فترة ميستينجيت في مولان روج أغانٍ دائمة مثل "Valencia" و"ça c'est Paris" (كلاهما لخوسيه باديلا)، و"Il m'a vue nue"، و"On m'suit"، و"La Java de Doudoune"، وقد أدى الأخير مع جان غابين.</p></section>
+<section class="part"><h2>بعد مستنغت</h2></section>
+<section class="part"><p>في عام 1929، اعتزل ميستينجيت المسرح، مما أدى إلى تحويل قاعة مولان روج إلى ملهى ليلي حديث للغاية.</p></section>
+<section class="part"><p>من يونيو إلى أغسطس 1929، أصبحت مسرحية Lew Leslie's Blackbirds، التي تضم مغني الجاز ونجم برودواي Adelaide Hall، إلى جانب فرقة مكونة من مائة فنان أسود برفقة أوركسترا Jazz Plantation، هي الأكثر نجاحًا لهذا الموسم في مولان روج.</p></section>
+<section class="part"><p>في عام 1937، تم عرض نادي القطن الشهير في نيويورك في مولان روج، إلى جانب عروض راي فينتورا وزملائه.</p></section>
+<section class="part"><p>خلال الحرب العالمية الثانية، فاز الفيرماخت في معركة فرنسا في يونيو 1940. واحتلت ألمانيا النازية أجزاء من فرنسا حتى عام 1944. وقد تم تسليط الضوء على مولان روج في دليل الاحتلال الألماني باعتباره معلم جذب يجب زيارته في باريس. استمرت عروضها المسرحية لقوات الاحتلال وتم ذكرها في السير الذاتية للضباط الألمان مثل إرنست يونغر وجيرهارد هيلر. قام الألمان بتسهيل "الزيارات الترفيهية" لقواتهم في باريس، وروجوا لشعار "Jeder einmal in Paris" (الجميع مرة واحدة في باريس). أدى انتشار الدعارة على نطاق واسع أثناء الاحتلال في النهاية إلى تنفيذ قانون لوي مارثي ريتشارد في أبريل 1946، الذي أغلق بيوت الدعارة واختصر العروض المسرحية إلى أحداث الرقص.</p></section>
+<section class="part"><p>في عام 1944، بعد وقت قصير من تحرير باريس، عادت إديث بياف، التي كانت تؤدي عروضها بشكل متكرر في التجمعات الاجتماعية لقوات الفيرماخت خلال الحرب، إلى المسرح في مولان روج. وكان برفقتها إيف مونتاند، الوافد الجديد الذي تم اختياره ليؤدي معها.</p></section>
+<section class="part"><h2>التجديد</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Moulin_Rouge%2C_Paris_April_2011.jpg/250px-Moulin_Rouge%2C_Paris_April_2011.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Moulin Rouge, midnight, April 2011 - Christine Zenino, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Moulin_Rouge%2C_Paris_April_2011.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Moulin_Rouge_in_Paris_-_3.jpg/250px-Moulin_Rouge_in_Paris_-_3.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Moulin Rouge entrance - APK, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Moulin_Rouge_in_Paris_-_3.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في 22 يونيو 1951، استحوذ جورج فرانس، المعروف أيضًا باسم جو فرانس، مؤسس بالاجو [الاب] في باريس، على مولان روج وبدأ جهود تجديد واسعة النطاق. تم تكليف المهندسين المعماريين بيير ديفينوي، وبرنارد دي لا تور دوفيرني، وماريون تورنون برانلي بتعزيز وتجهيز القاعة الجديدة. الديكور المتصور من قبل جو فرانس، والذي تم تنفيذه إلى حد كبير من قبل هنري ماهي، وهو مصمم بارز في تلك الحقبة، لا يزال سليما حتى يومنا هذا.</p></section>
+<section class="part"><p>كانت عودة الرقصات المسائية والعروض وموسيقى الكانكان الفرنسية الشهيرة بمثابة إحياء في مولان روج. في 19 مايو 1953، اجتذبت الدورة الخامسة والعشرون لـ "Bal des Petits Lits Blancs"، التي نظمها الروائي غي دي كار، شخصيات بارزة مثل الرئيس الفرنسي فنسنت أوريول وشهدت ظهور بنج كروسبي لأول مرة على المسرح الأوروبي. بين عامي 1951 و1960، شهد المسرح عروضًا لفنانين مشهورين من بينهم لويس ماريانو، وتشارلز ترينيت، وجوزفين بيكر.</p></section>
+<section class="part"><p>في عام 1955، نقلت جو فرانس الملكية إلى الأخوين جوزيف ولويس كليريكو، مالكي لو ليدو، مع تولي جان بوشيه الدور الإداري. استمر تقليد الكانكان الفرنسي، الذي صممه روجيرو أنجيليتي. أنشأت دوريس هوج فرقة "فتيات دوريس" في عام 1957، وكانت تتألف في البداية من أربع فتيات ثم توسعت فيما بعد إلى ستين.</p></section>
+<section class="part"><p>تضمنت التحولات في عام 1959 تجديدات لمطابخ مولان روج، في حين عرض تقديم The Revue Japonaise في عام 1960 فنانين يابانيين وأشاع الكابوكي في مونمارتر. في عام 1962، تولى جاكي كليريكو، ابن جوزيف كليريكو، القيادة، إيذانا ببدء حقبة من التوسع مع توسيع القاعة، وتركيب حوض أسماك عملاق، وإدخال أول باليه مائي. تم عرض The Revue Cancan، الذي ابتكره Doris Haug وRuggero Angeletti، لأول مرة في نفس العام.</p></section>
+<section class="part"><p>منذ عام 1963، بعد نجاح مسرحية Frou-Frou، تبنى جاكي كليريكو تقليدًا في تسمية المسرحيات بعناوين تبدأ بالحرف F. طوال هذه الإنتاجات، ظل الكانكان الفرنسي الشهير سمة أساسية:</p></section>
+<section class="part"><p>في 7 سبتمبر 1979، احتفل مولان روج بالذكرى التسعين لتأسيسه، مؤكدًا مكانته كأحد المعالم البارزة في الحياة الليلية الباريسية. وشهد الاحتفال نخبة من النجوم، من بينهم جينجر روجرز، وتييري لورون، وداليدا، وتشارلز أزنافور، وغيرهم. تلا ذلك أحداث بارزة، بما في ذلك عرض خاص للعرض لجلالة الملكة إليزابيث الثانية في 23 نوفمبر 1981. استضاف المكان فنانين مشهورين مثل ليزا مينيلي في فبراير 1982، تلاها عروض احتفالية مع دين مارتن في يوليو 1984 وفرانك سيناترا في سبتمبر 1984. حدث حدث بارز في 1 ديسمبر 1986، عندما قدم الراقص المشهور عالميًا ميخائيل باريشنيكوف عرض الباليه الأصلي لموريس. بيجار في مولان روج.</p></section>
+<section class="part"><p>في فبراير 1988، على الرغم من تدمير المبنى الأصلي في عام 1915، احتفل مولان روج بالذكرى المئوية لتأسيسه مع العرض الأول للمسرحية "Formidable"، وهو حدث مرموق حضره الأمير إدوارد. وتضمنت الأحداث اللاحقة عروضاً في لندن واحتفالات احتفالية ضمت مجموعة من الشخصيات البارزة، بما في ذلك أزنافور، وإيلا فيتزجيرالد، وجيري لويس، ولا تويا جاكسون. على مر السنين، واصل مولان روج استضافة الأحداث الخيرية، مثل حفل كارتييه لدعم مؤسسة الفنانين ضد الإيدز في عام 1994، وحفل لانكوم في عام 1995. اختتمت المسرحية المئوية "Formidable" في نوفمبر 1999، مما مهد الطريق لظهور المسرحية الجديدة "Féerie" في ديسمبر 1999.</p></section>
+<section class="part"><p>في عام 2008، كان الراقص المنفرد ألكسندر يوسيبوفيتش بمثابة رئيس التشريفات في مسابقة الأغنية الأوروبية الثالثة والخمسين. امتد الانتشار العالمي للمكان بشكل أكبر في فبراير 2009 عندما تم عرضه كجزء من عام فرنسا في البرازيل وكرنفال ريو على شاطئ كوباكابانا. ومع ذلك، في 13 يناير 2013، توفي مالك مولان روج جاكي كليريكو، تلاه وفاة دوريس هوج، مؤسسة دوريس جيرلز، في 10 أغسطس 2014. على الرغم من هذه الخسائر، احتفل مولان روج بالذكرى 125 لتأسيسه في 6 أكتوبر 2014.</p></section>
+<section class="part"><p>في 25 أبريل 2024، انهارت شفرات طاحونة الهواء الخاصة بالملهى على الشارع، مما أدى إلى تلف الواجهة. ولم يتم الإبلاغ عن وقوع إصابات. تم ترميم الطاحونة في 5 يوليو من ذلك العام، في الوقت المناسب لتتابع الشعلة الأولمبية التي مرت عبر المنطقة في 15 يوليو.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="134th-new-york-state-legislature">134th New York State Legislature</a></div></div></div>
+
+<div class="rate" data-k="moulin-rouge" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=48.8842,2.3325" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Moulin_Rouge" target="_blank" rel="noopener">Wikipedia &mdash; Moulin Rouge</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: CC BY-SA 3.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Moulin_Rouge" target="_blank" rel="noopener">ويكيبيديا &mdash; Moulin Rouge</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: CC BY-SA 3.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>
