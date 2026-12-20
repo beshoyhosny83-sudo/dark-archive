@@ -1,0 +1,297 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Toynbee tiles" data-title-ar="Toynbee tiles"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toynbee tiles &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/toynbee-tiles"><meta property="og:url" content="https://strange-history.pages.dev/toynbee-tiles"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Toynbee tiles"><meta property="og:description" content="The material used for making the tiles was initially unknown, but evidence has emerged that they may be primarily made of layers of linoleum and asphalt crack-filling compound.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/7/7c/Toynbee_tile_at_franklin_square_2002.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Unexplained" data-ar="ظواهر غير مفسرة">Unexplained</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Toynbee_tile_at_franklin_square_2002.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Unexplained" data-ar="ظواهر غير مفسرة">Unexplained</div><h1 data-en="Toynbee tiles" data-ar="Toynbee tiles">Toynbee tiles</h1>
+<p class="hook" data-en="The Toynbee tiles, also called Toynbee plaques, are messages of unknown origin found embedded in asphalt of streets in about two dozen major cities in the United States and three South American cities." data-ar="">The Toynbee tiles, also called Toynbee plaques, are messages of unknown origin found embedded in asphalt of streets in about two dozen major cities in the United States and three South American cities.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 4/5</span><span>9 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,041 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Toynbee tiles, also called Toynbee plaques, are messages of unknown origin found embedded in asphalt of streets in about two dozen major cities in the United States and three South American cities. Since the 1980s, several hundred tiles have been discovered. They are generally about the size of an American license plate (roughly 30 by 15 cm or 12 by 6 in), but sometimes considerably larger. They contain some variation of the following inscription:</p></section>
+<section class="part"><p>Some of the more elaborate tiles also feature cryptic political statements or exhort readers to create and install similar tiles. The material used for making the tiles was initially unknown, but evidence has emerged that they may be primarily made of layers of linoleum and asphalt crack-filling compound. Articles about the tiles began appearing in the mid-1990s, though references may have begun to appear in the mid-1980s.</p></section>
+<section class="part"><h2>History</h2></section>
+<section class="part"><p>The first confirmed sighting of the Toynbee tiles was in Philadelphia in 1983, and their first known reference in the media came in 1994 in The Baltimore Sun. A 1983 letter to The Philadelphia Inquirer referenced a Philadelphia-based campaign with themes similar to those mentioned in the tiles (e.g., resurrecting the dead on Jupiter, Stanley Kubrick, and Arnold J. Toynbee) but did not refer to tiles.</p></section>
+<section class="part"><p>In the United States, tiles have officially been sighted as far west as Kansas City, Missouri, as far north as Boston, Massachusetts, and as far south as Richmond, Virginia. Since 2002, very few new tiles considered to be the work of the original artist have appeared outside of the immediate Philadelphia, Pennsylvania area, although one notable sighting appeared in suburban Connecticut in 2006, and one appeared in Edison, New Jersey in 2007. Presumed copycat tiles have been spotted in Noblesville, Indiana; Buffalo, New York; Syracuse, New York; San Francisco, California; Portland, Oregon; and Roswell, New Mexico as well as a 1997 sighting in Detroit, Michigan and a 2013 sighting in Tulsa, Oklahoma. Many older tiles considered to be the work of the original tiler have been eroded by traffic, but as of 2011[update] older tiles remain in Pittsburgh, Pennsylvania; St. Louis, Missouri; Cincinnati, Ohio, Cleveland, Ohio; and South America, among other locations.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Toynbeetilenyc.jpg/250px-Toynbeetilenyc.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A Toynbee tile in New York City, 2013 - Htetrasme, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Toynbeetilenyc.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>On June 19, 2013, tiles resembling the Toynbee tiles appeared on a street in Topeka, Kansas. They were removed by the evening of the next day. Less than a month later, on July 17, 2013, a tile resembling the Toynbee tiles appeared on a street in Salt Lake City, Utah.</p></section>
+<section class="part"><p>Newer tiles have been embedded on several major highways in Pennsylvania, including Interstate 476 in Delaware County, and on Interstate 95. About six more were found on U.S. 1 northbound starting in Drexel Hill in Delaware County, Pennsylvania in 2007 and 2008. The plates are much larger than the originals and have red italic writing on them. In 2016, some tiles started re-appearing in Philadelphia.</p></section>
+<section class="part"><h2>People and things referred to</h2></section>
+<section class="part"><p>In a documentary film about the tiles, Justin Duerr assumes that &quot;Toynbee&quot; refers to the 20th century British historian Arnold J. Toynbee, and that &quot;Kubrick&#x27;s 2001&quot; is a reference to the 1968 film 2001: A Space Odyssey, a film co-written and directed by filmmaker Stanley Kubrick, about a crewed mission to Jupiter. The former speculation site toynbee.net theorized that &#x27;Toynbee&#x27; referred to Ray Bradbury&#x27;s short story &quot;The Toynbee Convector&quot;.</p></section>
+<section class="part"><p>The majority of tiles contain text similar to that above, although a second set is often found nearby. Several of these allude to a mass conspiracy between the press (including newspaper magnate John S. Knight of Knight-Ridder), the U.S. government, the USSR (including tiles seemingly made years after the Soviet Union&#x27;s dissolution), and &quot;hellion Jews&quot;.</p></section>
+<section class="part"><p>A tile that used to be located in Santiago de Chile mentions a street address: 2624 S. 7th Philadelphia, Pennsylvania. In 2006, the occupants of the house stated that they knew nothing about the tiles and were annoyed by people who asked, although the house was the former residence of a named recluse and alleged tile-maker, as shown in the 2011 documentary film Resurrect Dead: The Mystery of the Toynbee Tiles. Toynbee-tile enthusiasts believe that a native Philadelphian created the Toynbee tiles because of the large number that appear in the city, their apparent age, the variety of carving styles, the presence of the &quot;tile creator&#x27;s screed,&quot; and the Philadelphia address on the Santiago tile.</p></section>
+<section class="part"><h2>Possible subjects</h2></section>
+<section class="part"><p>According to letters written by the tiler, allegedly uncovered by Toynbee tile researchers in Philadelphia in 2006,[unreliable source?] &quot;Toynbee&#x27;s idea&quot; stems from a passage in Arnold Toynbee&#x27;s book Experiences:</p></section>
+<section class="part"><p>Human nature presents human minds with a puzzle which they have not yet solved and may never succeed in solving, for all that we can tell. The dichotomy of a human being into &#x27;soul&#x27; and &#x27;body&#x27; is not a datum of experience. No one has ever been, or ever met, a living human soul without a body. Someone who accepts—as I myself do, taking it on trust—the present-day scientific account of the Universe may find it impossible to believe that a living creature, once dead, can come to life again; but, if he did entertain this belief, he would be thinking more &#x27;scientifically&#x27; if he thought in the Christian terms of a psychosomatic resurrection than if he thought in the shamanistic terms of a disembodied spirit.</p></section>
+<section class="part"><p>Another possible interpretation is that the Toynbee reference comes from the science fiction writer Ray Bradbury&#x27;s short story &quot;The Toynbee Convector&quot;, which alludes to Toynbee&#x27;s idea that to survive, humankind must always rush to meet the future and believe in a better world, and must always aim far beyond what is practically possible, to achieve something barely within reach. Thus the message might be that humanity ought to strive to colonize Jupiter—as in Clarke&#x27;s work—or something greater, to survive.</p></section>
+<section class="part"><p>Arthur C. Clarke&#x27;s short story &quot;Jupiter V&quot; involves a space ship named the Arnold Toynbee on a mission to Jupiter. It contains many ideas and concepts Clarke would later reuse when writing 2001.</p></section>
+<section class="part"><p>Playwright David Mamet has spoken of his belief that the tiles are an homage to one of his plays, and has described it as &quot;the weirdest thing that ever happened&quot;. In his 1983 work &quot;4 A.M.&quot; (published in the collection Goldberg Street: Short Plays and Monologues in 1985), a radio host based on Larry King impatiently listens to a caller who contends that the movie 2001, based on the writings of Arnold Toynbee, speaks of the plan to reconstitute life on Jupiter. The radio show host quickly points out the factual errors in the caller&#x27;s assertion and the logical fallacies of his plan.</p></section>
+<section class="part"><p>Researchers for the 2011 documentary Resurrect Dead: The Mystery of the Toynbee Tiles claim to have uncovered several pieces of evidence that predate Mamet&#x27;s play, including an actual 1980 call by the tiler to Larry King&#x27;s radio show. They cite a 1983 article in The Philadelphia Inquirer which mentions a local man &quot;contacting talk shows and newspapers to spread the message&quot; about bringing the dead to life on Jupiter, as depicted in the film 2001.</p></section>
+<section class="part"><h2>Potential creators</h2></section>
+<section class="part"><p>In 1983, a man identifying himself as a social worker named James Morasco contacted talk shows and newspapers with his theory of colonizing Jupiter with the dead inhabitants of Earth, claiming to have come across the idea while reading a book by historian Arnold Toynbee. In a conversation with The Philadelphia Inquirer, Morasco discussed how Toynbee&#x27;s book contained a theory on bringing dead molecules back to life and that this was later depicted in the movie 2001: A Space Odyssey. The caller had founded what the Inquirer called a &quot;Jupiter colonization organization&quot;, known as the Minority Association.</p></section>
+<section class="part"><p>In 1996, the Kansas City Star editor Doug Worgul discovered a &quot;Toynbee Tile&quot; at the corner of 13th and Grand in downtown Kansas City. Investigating the story seven years later, he found that the tile was still there, and he determined that the street had last been resurfaced in 1996. Comparing the tile to those in other cities, a local police detective felt that &quot;clearly it was created by the same hand&quot; and concluded that despite referring to a &quot;movement&quot;, the creator was acting alone.</p></section>
+<section class="part"><p>In 2003, Worgul called the only James Morasco in the Philadelphia telephone book and was told by the man&#x27;s wife that her husband had died in March that year, aged 88. When asked about the tiles, Morasco&#x27;s widow said that her husband &quot;didn&#x27;t know anything about it.&quot; Worgul doubted that this was the tile maker. Action News Philadelphia spoke to the widow of a man named James Joseph Morasco and identified him as a Philadelphia carpenter who had died in 2003, aged 87. His wife did not recognise the tiles and said her husband had had no interest in Jupiter. If Morasco had died at either age in 2003, he would have been in his seventies when most of the tiles were laid.</p></section>
+<section class="part"><p>In the 2011 documentary Resurrect Dead: The Mystery of the Toynbee Tiles, artist and Toynbee Tile enthusiast Justin Duerr said that he considered the tiles to be the work of a single person and attributed them to the reclusive Philadelphia resident Severino &quot;Sevy&quot; Verna. Duerr believed Verna used the name &quot;James Morasco&quot; as an alias. The streets surrounding Verna&#x27;s residence were littered with small &quot;proto-tiles&quot; that Duerr believed were tests, and ham radio enthusiasts reported Verna might have broadcast a message via short wave radio about his theories. Based on comments from Verna&#x27;s neighbors about him driving a car without a passenger seat, Duerr suspected Verna placed the tiles through a hole in the floor of his car.</p></section>
+<section class="part"><p>New tiles have been seen in Philadelphia since 2003. Between 2002 and 2007, many such tiles displayed a different font and styling than the older tiles and tended to leave out words that were found on the originals: &quot;raise&quot; is often substituted for &quot;resurrect,&quot; and prepositions are frequently omitted. Beginning in 2007, tiles were discovered in Philadelphia that are quite similar to the original tiles, leading some to believe that everything has been the work of the same person throughout the life of the tile phenomenon. The font and message are the same as the old ones, and the subtext is a return to some of the older ideas as well. These tiles were glued with a thicker layer of asphalt glue or sealant than older ones.</p></section>
+<section class="part"><h2>Deployment</h2></section>
+<section class="part"><p>Toynbee-tile enthusiast Justin Duerr claims to have once found and examined a newly installed tile. This new tile was wrapped in tar paper and placed on a busy street early in the morning. From this find and other evidence, Duerr believes that the pressure exerted by cars driving over the tile for weeks on end pushes the tile into the road surface. Eventually, the tar paper wears away, exposing the message.</p></section>
+<section class="part"><h2>Destruction, conservation, and public acknowledgment</h2></section>
+<section class="part"><p>Tiles that are located in the middle of busy streets and near traffic exchanges tend to quickly disintegrate due to normal traffic flow and road repair. In contrast, smaller tiles and those located closer to pedestrian crosswalks tend to be in better condition.</p></section>
+<section class="part"><p>Hundreds of tiles have been destroyed during the course of regular road maintenance. The city of Chicago has declared the tiles &quot;vandalism&quot; and removes any tiles that it finds, considering them to be &quot;no different than graffiti.&quot;</p></section>
+<section class="part"><p>A large tile complex, the tile maker&#x27;s apparent rant against his enemies, was destroyed when Chestnut Street in Philadelphia was repaved. One tile has been damaged and unreadable since 1996. It is located at the corners of Talcahuano and Santa Fé streets in Buenos Aires, Argentina.</p></section>
+<section class="part"><p>There is no public or private agency dedicated to conserving Toynbee tiles. Many tiles now exist only as photographs taken before their destruction. The tiles have enjoyed attention from American and European media outlets, including from The New York Times, The Chicago Sun-Times, Spiegel Online, and NPR. In 2011, Philadelphia-based filmmakers Justin Duerr, Jon Foy, Colin Smith, and Steve Weinik released Resurrect Dead: The Mystery of the Toynbee Tiles, an independent documentary film about the tiles. The film was selected for the 2011 Sundance Film Festival in the U.S. Documentary category, and Foy won the category&#x27;s Directing Award.</p></section>
+<section class="part"><p>As of October 2015[update], the Streets Department of Philadelphia recognizes Toynbee Tiles as street art, and &quot;will save one or two of the Toynbee Tiles only if there is a fast and affordable method for removing them.&quot;</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>بلاط توينبي، المعروف أيضًا باسم لوحات توينبي، عبارة عن رسائل مجهولة المصدر تم العثور عليها مدفونة في أسفلت الشوارع في حوالي عشرين مدينة رئيسية في الولايات المتحدة وثلاث مدن في أمريكا الجنوبية. منذ الثمانينات، تم اكتشاف عدة مئات من البلاط. وهي بشكل عام بحجم لوحة الترخيص الأمريكية (حوالي 30 × 15 سم أو 12 × 6 بوصة)، ولكنها في بعض الأحيان أكبر بكثير. تحتوي على بعض الاختلافات في النقش التالي:</p></section>
+<section class="part"><p>تحتوي بعض المربعات الأكثر تفصيلاً أيضًا على بيانات سياسية غامضة أو تحث القراء على إنشاء مربعات مماثلة وتثبيتها. لم تكن المواد المستخدمة في صنع البلاط معروفة في البداية، ولكن ظهرت أدلة على أنها قد تكون مصنوعة في المقام الأول من طبقات المشمع ومركب ملء الشقوق الإسفلتية. بدأت المقالات حول البلاط في الظهور في منتصف التسعينيات، على الرغم من أن المراجع ربما بدأت في الظهور في منتصف الثمانينيات.</p></section>
+<section class="part"><h2>التاريخ</h2></section>
+<section class="part"><p>أول رؤية مؤكدة لبلاطات توينبي كانت في فيلادلفيا عام 1983، وأول إشارة معروفة لها في وسائل الإعلام جاءت في عام 1994 في صحيفة بالتيمور صن. أشارت رسالة عام 1983 إلى فيلادلفيا إنكوايرر إلى حملة مقرها فيلادلفيا بموضوعات مشابهة لتلك المذكورة في البلاط (على سبيل المثال، إحياء الموتى على كوكب المشتري، وستانلي كوبريك، وأرنولد جيه توينبي) ولكنها لم تشر إلى البلاط.</p></section>
+<section class="part"><p>في الولايات المتحدة، تم رؤية البلاط رسميًا في أقصى الغرب مثل مدينة كانساس سيتي بولاية ميسوري، وحتى الشمال مثل بوسطن، ماساتشوستس، وجنوبًا حتى ريتشموند، فيرجينيا. منذ عام 2002، ظهر عدد قليل جدًا من البلاطات الجديدة التي تعتبر من عمل الفنان الأصلي خارج منطقة فيلادلفيا، بنسلفانيا، على الرغم من ظهور مشهد واحد ملحوظ في ضواحي كونيتيكت في عام 2006، وظهر واحد في إديسون، نيو جيرسي في عام 2007. وقد تم رصد بلاطات مقلدة مفترضة في نوبلسفيل، إنديانا؛ بوفالو، نيويورك؛ سيراكيوز، نيويورك؛ سان فرانسيسكو، كاليفورنيا؛ بورتلاند، أوريغون؛ وروزويل، نيو مكسيكو بالإضافة إلى رؤية عام 1997 في ديترويت، ميشيغان ومشاهدة عام 2013 في تولسا، أوكلاهوما. لقد تآكلت العديد من البلاطات القديمة التي تعتبر من عمل المُبلِّط الأصلي بسبب حركة المرور، ولكن اعتبارًا من عام 2011، بقيت البلاطات القديمة في بيتسبرغ، بنسلفانيا؛ وسانت لويس بولاية ميسوري؛ سينسيناتي، أوهايو، كليفلاند، أوهايو؛ وأمريكا الجنوبية، من بين مواقع أخرى.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Toynbeetilenyc.jpg/250px-Toynbeetilenyc.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A Toynbee tile in New York City, 2013 - Htetrasme, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Toynbeetilenyc.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في 19 يونيو 2013، ظهر بلاط يشبه بلاط توينبي في أحد شوارع توبيكا، كانساس. تمت إزالتها بحلول مساء اليوم التالي. وبعد أقل من شهر، في 17 يوليو 2013، ظهرت بلاطة تشبه بلاط توينبي في أحد شوارع سولت ليك سيتي بولاية يوتا.</p></section>
+<section class="part"><p>تم وضع بلاطات أحدث على العديد من الطرق السريعة الرئيسية في ولاية بنسلفانيا، بما في ذلك الطريق السريع 476 في مقاطعة ديلاوير، وعلى الطريق السريع 95. وتم العثور على حوالي ستة بلاطات أخرى على طريق الولايات المتحدة 1 المتجه شمالًا بدءًا من دريكسيل هيل في مقاطعة ديلاوير، بنسلفانيا في عامي 2007 و2008. اللوحات أكبر بكثير من اللوحات الأصلية وعليها كتابة مائلة حمراء. في عام 2016، بدأت بعض البلاط في الظهور مرة أخرى في فيلادلفيا.</p></section>
+<section class="part"><h2>الأشخاص والأشياء المشار إليها</h2></section>
+<section class="part"><p>في فيلم وثائقي عن البلاط، يفترض جاستن دوير أن "توينبي" يشير إلى المؤرخ البريطاني أرنولد توينبي في القرن العشرين، وأن "Kubrick's 2001" هو إشارة إلى فيلم عام 1968 2001: رحلة فضائية، وهو فيلم شارك في كتابته وإخراجه المخرج ستانلي كوبريك، حول مهمة مأهولة إلى كوكب المشتري. افترض موقع التكهنات السابق Toynbee.net أن كلمة "Toynbee" تشير إلى قصة راي برادبري القصيرة "The Toynbee Convector".</p></section>
+<section class="part"><p>تحتوي غالبية المربعات على نص مشابه لما ورد أعلاه، على الرغم من وجود مجموعة ثانية في مكان قريب غالبًا. يلمح العديد من هؤلاء إلى مؤامرة جماعية بين الصحافة (بما في ذلك قطب الصحف جون س. نايت أوف نايت رايدر)، والحكومة الأمريكية، والاتحاد السوفييتي (بما في ذلك البلاط الذي يبدو أنه صنع بعد سنوات من تفكك الاتحاد السوفيتي)، و"يهود الجحيم".</p></section>
+<section class="part"><p>تشير إحدى البلاطات التي كانت موجودة في سانتياغو دي تشيلي إلى عنوان الشارع: 2624 S. 7th Philadelphia، Pennsylvania. في عام 2006، ذكر سكان المنزل أنهم لا يعرفون شيئًا عن البلاط وكانوا منزعجين من الأشخاص الذين سألوا، على الرغم من أن المنزل كان المقر السابق لشخص منعزل وصانع بلاط مزعوم، كما هو موضح في الفيلم الوثائقي لعام 2011 إحياء الموتى: سر بلاط توينبي. يعتقد المتحمسون لبلاط توينبي أن أحد سكان فيلادلفيا الأصليين هو من صنع بلاط توينبي بسبب العدد الكبير الذي يظهر في المدينة، وعمرها الظاهري، وتنوع أساليب النحت، ووجود "ذراع التسوية الخاص بمبدع البلاط"، وعنوان فيلادلفيا على بلاط سانتياغو.</p></section>
+<section class="part"><h2>المواضيع المحتملة</h2></section>
+<section class="part"><p>وفقًا للرسائل التي كتبها عامل البلاط، والتي يُزعم أن باحثي بلاط توينبي اكتشفوها في فيلادلفيا عام 2006، [مصدر غير موثوق؟] "فكرة توينبي" تنبع من مقطع في كتاب أرنولد توينبي "التجارب":</p></section>
+<section class="part"><p>إن الطبيعة البشرية تقدم لعقول البشر لغزًا لم يحلوه بعد، وربما لن ينجحوا أبدًا في حله، على الرغم من كل ما يمكننا قوله. إن انقسام الإنسان إلى "نفس" و"جسد" ليس مرجعًا للخبرة. لم يسبق لأحد أن كان أو التقى بروح بشرية حية بدون جسد. إن أي شخص يقبل - كما أفعل أنا شخصيًا، آخذًا الثقة بها - الرواية العلمية الحالية للكون قد يجد أنه من المستحيل تصديق أن كائنًا حيًا، بمجرد موته، يمكن أن يعود إلى الحياة مرة أخرى؛ ولكن، إذا كان لديه هذا الاعتقاد، فسوف يفكر بشكل "علمي" أكثر إذا فكر بالمصطلحات المسيحية للقيامة النفسية الجسدية مما لو فكر بالمصطلحات الشامانية للروح غير المجسدة.</p></section>
+<section class="part"><p>تفسير آخر محتمل هو أن إشارة توينبي تأتي من القصة القصيرة لكاتب الخيال العلمي راي برادبري "The Toynbee Convector"، والتي تلمح إلى فكرة توينبي أنه من أجل البقاء، يجب على البشرية دائمًا أن تندفع نحو المستقبل وتؤمن بعالم أفضل، ويجب أن تهدف دائمًا إلى ما هو أبعد مما هو ممكن عمليًا، لتحقيق شيء بالكاد في متناول اليد. وبالتالي قد تكون الرسالة هي أن البشرية يجب أن تسعى جاهدة لاستعمار كوكب المشتري - كما هو الحال في عمل كلارك - أو شيء أكبر، من أجل البقاء.</p></section>
+<section class="part"><p>قصة آرثر سي كلارك القصيرة "جوبيتر الخامس" تتضمن سفينة فضائية تدعى أرنولد توينبي في مهمة إلى كوكب المشتري. يحتوي على العديد من الأفكار والمفاهيم التي أعاد كلارك استخدامها لاحقًا عند كتابته عام 2001.</p></section>
+<section class="part"><p>تحدث الكاتب المسرحي ديفيد ماميت عن اعتقاده بأن البلاط هو تكريم لإحدى مسرحياته، ووصفه بأنه "أغرب شيء حدث على الإطلاق". في عمله عام 1983 "4 صباحًا". (نُشرت في مجموعة Goldberg Street: Short Plays and Monologues في عام 1985)، يستمع مذيع إذاعي يعتمد على شخصية لاري كينج بفارغ الصبر إلى المتصل الذي يؤكد أن فيلم 2001، المبني على كتابات أرنولد توينبي، يتحدث عن خطة إعادة تشكيل الحياة على كوكب المشتري. يشير مقدم البرنامج الإذاعي بسرعة إلى الأخطاء الواقعية في تأكيد المتصل والمغالطات المنطقية في خطته.</p></section>
+<section class="part"><p>يزعم الباحثون في الفيلم الوثائقي Resurrect Dead: The Mystery of the Toynbee Tiles لعام 2011 أنهم اكتشفوا العديد من الأدلة التي سبقت مسرحية ماميت، بما في ذلك مكالمة فعلية عام 1980 من قبل المبلط لبرنامج لاري كينغ الإذاعي. يستشهدون بمقالة نشرت عام 1983 في فيلادلفيا إنكويرر والتي تذكر رجلاً محليًا "يتصل بالبرامج الحوارية والصحف لنشر الرسالة" حول إعادة الموتى إلى الحياة على كوكب المشتري، كما هو موضح في فيلم 2001.</p></section>
+<section class="part"><h2>المبدعين المحتملين</h2></section>
+<section class="part"><p>في عام 1983، اتصل رجل عرّف عن نفسه بأنه عامل اجتماعي يُدعى جيمس موراسكو بالبرامج الحوارية والصحف وأخبره بنظريته حول استعمار كوكب المشتري مع سكان الأرض الموتى، مدعيًا أنه توصل إلى الفكرة أثناء قراءة كتاب للمؤرخ أرنولد توينبي. في محادثة مع فيلادلفيا انكوايرر، ناقش موراسكو كيف احتوى كتاب توينبي على نظرية حول إعادة الجزيئات الميتة إلى الحياة والتي تم تصويرها لاحقًا في الفيلم 2001: رحلة فضائية. وكان المتصل قد أسس ما أسمته صحيفة إنكويرر "منظمة استعمار المشتري" المعروفة باسم جمعية الأقليات.</p></section>
+<section class="part"><p>في عام 1996، اكتشف محرر Kansas City Star، دوج وورجول، "بلاطة توينبي" عند زاوية شارع 13 وجراند في وسط مدينة كانساس سيتي. وبعد التحقيق في القصة بعد سبع سنوات، وجد أن البلاط لا يزال موجودًا، وقرر أن الشارع قد أعيد رصفه آخر مرة في عام 1996. وبمقارنة البلاط بتلك الموجودة في مدن أخرى، شعر محقق الشرطة المحلية أنه "من الواضح أنه تم إنشاؤه بواسطة نفس اليد" وخلص إلى أنه على الرغم من الإشارة إلى "حركة"، كان المبدع يتصرف بمفرده.</p></section>
+<section class="part"><p>في عام 2003، اتصل Worgul بجيمس موراسكو الوحيد في دليل هاتف فيلادلفيا وأخبرته زوجة الرجل أن زوجها توفي في مارس من ذلك العام عن عمر يناهز 88 عامًا. وعندما سُئلت أرملة موراسكو عن البلاط، قالت إن زوجها "لا يعرف شيئًا عنه". شكك Worgul في أن هذا هو صانع البلاط. تحدثت أكشن نيوز فيلادلفيا إلى أرملة رجل يدعى جيمس جوزيف موراسكو وتعرفت عليه على أنه نجار من فيلادلفيا توفي عام 2003 عن عمر يناهز 87 عامًا. ولم تتعرف زوجته على البلاط وقالت إن زوجها لم يكن مهتمًا بكوكب المشتري. ولو كان موراسكو قد توفي في أي من عمره في عام 2003، لكان في السبعينيات من عمره عندما تم وضع معظم البلاط.</p></section>
+<section class="part"><p>في الفيلم الوثائقي Resurrect Dead: The Mystery of the Toynbee Tiles لعام 2011، قال الفنان وعشاق توينبي بلاط جاستن دوير إنه يعتبر البلاط من عمل شخص واحد ونسبه إلى سيفيرينو "سيفي" فيرنا المنعزل في فيلادلفيا. يعتقد دوير أن فيرنا استخدمت اسم "جيمس موراسكو" كاسم مستعار. كانت الشوارع المحيطة بمقر إقامة فيرنا مليئة بـ "البلاطات الأولية" الصغيرة التي يعتقد دوير أنها اختبارات، وأفاد عشاق الراديو أن فيرنا ربما بث رسالة عبر موجات الراديو القصيرة حول نظرياته. بناءً على تعليقات جيران فيرنا حول قيادته سيارة بدون مقعد للراكب، اشتبه دوير في أن فيرنا قام بوضع البلاط من خلال فتحة في أرضية سيارته.</p></section>
+<section class="part"><p>شوهدت بلاطات جديدة في فيلادلفيا منذ عام 2003. بين عامي 2002 و2007، عرضت العديد من هذه البلاطات خطًا وتصميمًا مختلفًا عن البلاطات القديمة وتميل إلى حذف الكلمات التي تم العثور عليها في النسخ الأصلية: غالبًا ما يتم استبدال كلمة "رفع" بكلمة "إحياء"، وكثيرًا ما يتم حذف حروف الجر. ابتداءً من عام 2007، تم اكتشاف بلاطات في فيلادلفيا تشبه إلى حد كبير البلاط الأصلي، مما دفع البعض إلى الاعتقاد بأن كل شيء كان من عمل نفس الشخص طوال حياة ظاهرة البلاط. الخط والرسالة هما نفس الخطين القديمين، والنص الفرعي هو عودة إلى بعض الأفكار القديمة أيضًا. تم لصق هذه البلاطات بطبقة أكثر سمكًا من الغراء الإسفلتي أو مادة مانعة للتسرب مقارنة بالطبقات القديمة.</p></section>
+<section class="part"><h2>النشر</h2></section>
+<section class="part"><p>يدعي جاستن دوير، المتحمس لبلاط توينبي، أنه عثر ذات مرة على بلاطة تم تركيبها حديثًا وفحصها. تم لف هذا البلاط الجديد بورق القطران ووضعه في شارع مزدحم في الصباح الباكر. من هذا الاكتشاف والأدلة الأخرى، يعتقد دوير أن الضغط الذي تمارسه السيارات التي تسير فوق البلاط لأسابيع متتالية يدفع البلاط إلى سطح الطريق. في النهاية، تتآكل ورقة القطران، مما يؤدي إلى كشف الرسالة.</p></section>
+<section class="part"><h2>التدمير والحفظ والاعتراف العام</h2></section>
+<section class="part"><p>يميل البلاط الموجود في منتصف الشوارع المزدحمة وبالقرب من تبادلات المرور إلى التفكك بسرعة بسبب تدفق حركة المرور العادي وإصلاح الطرق. في المقابل، تميل البلاطات الأصغر حجمًا وتلك الموجودة بالقرب من ممرات المشاة إلى أن تكون في حالة أفضل.</p></section>
+<section class="part"><p>وقد تم تدمير المئات من قطع البلاط خلال أعمال الصيانة الدورية للطرق. أعلنت مدينة شيكاغو أن البلاط "تخريب" وأزالت أي بلاط تجده، معتبرة إياه "لا يختلف عن الكتابة على الجدران".</p></section>
+<section class="part"><p>تم تدمير مجمع كبير من البلاط، وهو ما كان واضحًا على أنه صراخ صانع البلاط ضد أعدائه، عندما تم إعادة رصف شارع تشستنَت في فيلادلفيا. لقد تعرض أحد البلاط للتلف وأصبح غير قابل للقراءة منذ عام 1996. وهو يقع في زوايا شارعي تالكاهوانو وسانتا في في بوينس آيرس، الأرجنتين.</p></section>
+<section class="part"><p>لا توجد وكالة عامة أو خاصة مخصصة للحفاظ على بلاط توينبي. العديد من البلاطات موجودة الآن فقط كصور تم التقاطها قبل تدميرها. حظيت البلاطات باهتمام وسائل الإعلام الأمريكية والأوروبية، بما في ذلك صحيفة نيويورك تايمز، وشيكاغو صن تايمز، وشبيغل أونلاين، والإذاعة الوطنية العامة. في عام 2011، أصدر صانعو الأفلام جاستن دوير، وجون فوي، وكولين سميث، وستيف وينيك، ومقرهم فيلادلفيا، فيلم Resurrect Dead: The Mystery of the Toynbee Tiles، وهو فيلم وثائقي مستقل عن البلاط. تم اختيار الفيلم لمهرجان صندانس السينمائي لعام 2011 في فئة الأفلام الوثائقية الأمريكية، وفاز فوي بجائزة الإخراج لهذه الفئة.</p></section>
+<section class="part"><p>اعتبارًا من أكتوبر 2015 [تحديث]، تعترف إدارة الشوارع في فيلادلفيا بأن توينبي تايلز هو فن الشارع، و"سوف تنقذ واحدًا أو اثنين من بلاطات توينبي فقط إذا كانت هناك طريقة سريعة وبأسعار معقولة لإزالتها".</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="poltergeist">Poltergeist</a></div></div></div>
+<div class="film" style="margin-top:26px;padding:18px 22px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Film: " data-ar="فيلم: ">Film: </span><b style="color:var(--acc);font-weight:500">Resurrect Dead: The Mystery of the Toynbee Tiles (2011)</b></div>
+<div class="rate" data-k="toynbee-tiles" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Toynbee_tiles" target="_blank" rel="noopener">Wikipedia &mdash; Toynbee tiles</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: The original uploader was Erifnam at English Wikipedia., CC BY-SA 3.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Toynbee_tiles" target="_blank" rel="noopener">ويكيبيديا &mdash; Toynbee tiles</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: The original uploader was Erifnam at English Wikipedia., CC BY-SA 3.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

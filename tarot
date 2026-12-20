@@ -1,0 +1,319 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Tarot" data-title-ar="Tarot"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tarot &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/tarot"><meta property="og:url" content="https://strange-history.pages.dev/tarot"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Tarot"><meta property="og:description" content="Some authorities seek to put it back as far as the ancient Egyptian Mysteries; others try to bring it forward as late as the fifteenth or even the sixteenth century.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Occult" data-ar="السحر والتنجيم">Occult</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Occult" data-ar="السحر والتنجيم">Occult</div><h1 data-en="Tarot" data-ar="Tarot">Tarot</h1>
+<p class="hook" data-en="Tarot (/ˈtæroʊ/, first known as trionfi and later as tarocchi or tarocks) is a set of playing cards used in Tarot card games and fortune-telling or divination." data-ar="">Tarot (/ˈtæroʊ/, first known as trionfi and later as tarocchi or tarocks) is a set of playing cards used in Tarot card games and fortune-telling or divination.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>12 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,677 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Tarot (/ˈtæroʊ/, first known as trionfi and later as tarocchi or tarocks) is a set of playing cards used in Tarot card games and fortune-telling or divination. From at least the mid-15th century, the tarot was used to play trick-taking card games such as Tarocchini.[page needed] From their Italian roots, tarot games spread to most of Europe, evolving into new forms including German Grosstarok and modern examples such as French Tarot and Austrian Königrufen.</p></section>
+<section class="part"><p>Tarot is commonly found in many countries, especially in English- and Spanish-speaking countries where tarot games are not as widely played, in the form of specially designed cartomantic decks used primarily for tarot card reading, in which each card corresponds to an assigned archetype or interpretation for divination, fortune-telling or for other non-gaming uses.</p></section>
+<section class="part"><p>The emergence of custom decks for use in divination via tarot card reading and cartomancy began after French occultists made elaborate, but unsubstantiated, claims about their history and meaning in the late 18th century. Thus, there are two distinct types of tarot packs in circulation: those used for card games and those used for divination. However, some older patterns, such as the Tarot de Marseille and the Swiss 1JJ Tarot, originally intended for playing card games, are also used for cartomancy.</p></section>
+<section class="part"><p>Tarot has four suits that vary by region: French suits are used in western, central and eastern Europe, and Latin suits in southern Europe. Each suit has 14 cards: ten pip cards numbering from one (or Ace) to ten; and four face cards: King, Queen, Knight, and Jack/Knave/Page. In addition, the tarot also has a separate 21-card trump suit and a single card known as the Fool. Depending on the game, the Fool may act as the top trump or may be played to avoid following suit. These tarot cards are still used throughout much of Europe to play trick-taking card games.</p></section>
+<section class="part"><h2>Distribution</h2></section>
+<section class="part"><p>The use of tarot for trick-taking games was at one time widespread across the whole of Europe except the British Isles, the Iberian Peninsula, and the Balkans. Having fallen into decline by the 20th century, the games later experienced a renaissance in some countries and regions. For example, French Tarot was largely confined to Provence in the 18th century, but took off in the 1950s to such an extent that, in 1973, the French Tarot Association (Fédération Française de Tarot) was formed and French Tarot itself is now the second most popular card game in France. Tarock games like Königrufen have experienced significant growth in Austria where international tournaments are held with other nations, especially those from eastern Europe that still play such games, including Hungary, Romania, Slovakia and Slovenia.</p></section>
+<section class="part"><p>Denmark appears to be the only Scandinavian country that still plays tarot games, Danish Tarok being a derivative of historical German Grosstarock. The game of Cego has grown in popularity again in the south German region of Baden. Italy continues to play regionally popular games with their distinctive Tarot packs. These include: Ottocento in Bologna and Sicilian Tarocchi in parts of Sicily. Meanwhile Troccas and Troggu are still played locally in parts of Switzerland.</p></section>
+<section class="part"><h2>Playing cards</h2></section>
+<section class="part"><p>Tarot cards, then known as tarocchi (Italian), first appeared in Ferrara and Milan in northern Italy, with the Fool and 21 trumps (then called trionfi) being added to the standard Italian pack of four suits: batons, coins, cups and swords. Scholarship has established that early European playing cards were probably based on the Egyptian Mamluk deck invented in or before the 14th century, which followed the introduction of paper from Asia into Western Europe. By the late 1300s, Europeans were producing their own cards, the earliest patterns being based on the Mamluk deck but with variations to the suit symbols and court cards.</p></section>
+<section class="part"><p>The first records of playing cards in Europe date to 1367 in Bern and they appear to have spread very rapidly across the whole of Europe, as may be seen from the records, mainly of card games being banned. Little is known about the appearance and number of these cards, the only significant information being provided by a text by John of Rheinfelden in 1377 from Freiburg im Breisgau, who, in addition to other versions, describes the basic pack as containing the still-current 4 suits of 13 cards, the courts usually being the King, Ober and Unter (&quot;marshals&quot;), although Dames and Queens were already known by then.</p></section>
+<section class="part"><p>An early pattern of playing cards used the suits of batons or clubs, coins, swords, and cups. These suits are still used in traditional Italian, Spanish and Portuguese playing card decks, and are also used in modern (occult) tarot divination cards that first appeared in the late 18th century.</p></section>
+<section class="part"><h2>Early tarot decks</h2></section>
+<section class="part"><p>A lost tarot-like pack was commissioned by Duke Filippo Maria Visconti and described by Martiano da Tortona, probably between 1418 and 1425 since the painter he mentions, Michelino da Besozzo, returned to Milan in 1418, while Martiano himself died in 1425. He described a 60-card deck with 16 cards having images of the Roman gods and suits depicting four kinds of birds. The 16 cards were regarded as &quot;trumps&quot; since, in 1449, Jacopo Antonio Marcello recalled that the now deceased duke had invented a novum quoddam et exquisitum triumphorum genus, or &quot;a new and exquisite kind of triumphs.&quot; Other early decks showcasing classical motifs include the Boiardo–Viti and Sola Busca tarots of the 1490s.</p></section>
+<section class="part"><p>The first documented tarot decks were recorded between 1440 and 1450 in Milan, Ferrara, Florence and Bologna, when additional trump cards with allegorical illustrations were added to the common four-suit pack. These new decks were called carte da trionfi, triumph cards, and the additional cards known simply as trionfi, which became &quot;trumps&quot; in English. The earliest documentation of trionfi is found in a written statement in the court records of Florence, in 1440, regarding the transfer of two decks to Sigismondo Pandolfo Malatesta.</p></section>
+<section class="part"><p>The oldest surviving tarot cards are the 15 or so decks of the Visconti-Sforza Tarot painted in the mid-15th century for the rulers of the Duchy of Milan. In 15th century Italy, the set of cards that was included in tarot packs, including trumps, seems to have been consistent, even if naming and ordering varied. There are two main exceptions:</p></section>
+<section class="part"><p>Although a Dominican preacher inveighed against the evil inherent in playing cards, chiefly because of their use in gambling, in a sermon in the 15th century, no routine condemnations of tarot were found during its early history.</p></section>
+<section class="part"><h2>Propagation</h2></section>
+<section class="part"><p>Because the earliest tarot cards were hand-painted, the number of the decks produced is thought to have been small. It was only after the invention of the printing press that mass production of cards became possible. The expansion of tarot outside of Italy, first to France and Switzerland, occurred during the Italian Wars. The most prominent tarot deck version used in these two countries was the Tarot of Marseilles, of Milanese origin. The oldest Tarot deck produced in Marseille is that of Philippe Vachier, dated 1639.</p></section>
+<section class="part"><p>While the set of trumps was generally consistent, their order varied by region, perhaps as early as the 1440s. Michael Dummett placed them into three categories. In Bologna and Florence, the highest trump is the Angel, followed by the World. This group spread mainly southward through the Papal States, the Kingdom of Naples, and finally down to the Kingdom of Sicily but was also known in the Savoyard states. In Ferrara, the World was the highest, followed by Justice and the Angel. This group spread mainly to the northeast to Venice and Trento where it was only a passing fad. By the end of the 16th century, this order became extinct. In Milan, the World was highest, followed by the Angel; this ordering is used in the Tarot of Marseilles. Dummett also wrote about a possible fourth lineage that may have existed along the Franco-Italian border. It spread north through France until its last descendant, the Belgian Tarot, went extinct around 1800.</p></section>
+<section class="part"><p>In Florence, an expanded deck called Minchiate was later used. This deck of 97 cards includes astrological symbols and the four elements, as well as traditional tarot motifs. The earliest known mention of this game, under the name of germini, dates to 1506.</p></section>
+<section class="part"><h2>Etymology</h2></section>
+<section class="part"><p>The word &quot;tarot&quot; and German Tarock derive from the Italian Tarocchi, the origin of which is uncertain, although taroch was used as a synonym for foolishness in the late 15th and early 16th centuries. The decks were known exclusively as Trionfi during the fifteenth century. The new name first appeared in Brescia around 1502 as Tarocho. During the 16th century, a new game played with a standard deck but sharing a very similar name (Trionfa) was quickly becoming popular. This coincided with the older game being renamed tarocchi. In modern Italian, the singular term is Tarocco, which, as a noun, is a cultivar of blood orange. The attribute Tarocco and the verb Taroccare are used regionally to indicate that something is fake or forged. This meaning is directly derived from the tarocchi game as played in Italy, in which tarocco indicates a card that can be played in place of another card.</p></section>
+<section class="part"><h2>Playing card decks</h2></section>
+<section class="part"><p>The original purpose of tarot cards was to play games. A very cursory explanation of rules for a tarot-like deck is given in a manuscript by Martiano da Tortona before 1425. Vague descriptions of game play or game terminology follow for the next two centuries until the earliest known complete description of rules for a French variant in 1637. The game of tarot has many regional variations. Tarocchini has survived in Bologna and there are still others played in Piedmont and Sicily, but in Italy the game is generally less popular than elsewhere.</p></section>
+<section class="part"><p>The 18th century saw tarot&#x27;s greatest revival, during which it became one of the most popular card games in Europe, played everywhere except Ireland and Britain, the Iberian peninsula, and the Ottoman Balkans. French tarot experienced another revival, beginning in the 1970s, and France has the strongest tarot gaming community. Regional tarot games—often known as tarock, tarok, or tarokk—are widely played in central Europe within the borders of the former Austro-Hungarian empire.</p></section>
+<section class="part"><h2>Italian-suited decks</h2></section>
+<section class="part"><p>Italian-suited decks were first devised in the 15th century in northern Italy. Three decks of this category are still used to play certain games:</p></section>
+<section class="part"><h2>Italo-Portuguese-suited deck</h2></section>
+<section class="part"><p>The Tarocco Siciliano is the only deck to use the so-called Portuguese suit system, which uses Spanish pips but intersects them like Italian pips. Some of the trumps are different such as the lowest trump, Miseria (destitution). It omits the Two and Three of coins, and numerals one to four in clubs, swords and cups: it thus has 64 cards, but the ace of coins is not used, being the bearer of the former stamp tax. The cards are quite small and not reversible.</p></section>
+<section class="part"><h2>Spanish-suited deck</h2></section>
+<section class="part"><p>The sole surviving example of a Spanish-suited deck was produced around 1820 by Giacomo Recchi of Oneglia, Liguria and destined for Sardinia. The plain suit cards are copied from the Sardinian pattern designed just ten years earlier by José Martinez de Castro for Clemente Roxas in Madrid but with the addition of 10s and queens. The trumps are largely copied from an early version of the Tarocco Piemontese. At that time, Liguria, Sardinia, and Piedmont were all territories of the Savoyard state.</p></section>
+<section class="part"><h2>French-suited decks</h2></section>
+<section class="part"><p>French suited tarot cards use the suit signs of clubs, diamonds, hearts, and spades. With the exception of novelty decks, French-suited tarot cards are almost exclusively used for card games. The earliest French-suited tarot decks were made by the de Poilly family of engravers, beginning with a Minchiate deck by François de Poilly in the late 1650s. Aside from these early outliers, the first generation of French-suited tarots depicted scenes of animals on the trumps and were thus called &quot;Tiertarock&quot; (Tier being German for &quot;animal&quot;) and first appeared around 1740. Around 1800, a greater variety of decks were produced, mostly with genre art or veduta. The German states used to produce a variety of 78-card tarot packs using Italian suits, but later switching to French suited cards; some were imported to France. There remain only two French-suited patterns of Cego packs - the Cego Adler pack manufactured by ASS Altenburger and one with genre scenes by F.X. Schmid, which may reflect the mainstream German cards of the 19th century. Current French-suited tarot decks come in these patterns:</p></section>
+<section class="part"><h2>German-suited Tarock cards</h2></section>
+<section class="part"><p>From the late 18th century, in addition to producing their own true Tarot packs, the south German states manufactured German-suited packs labeled &quot;Taroc&quot;, &quot;Tarock&quot; or &quot;Deutsch-Tarok&quot;. These survive as &quot;Schafkopf/Tarock&quot; packs of the Bavarian and Franconian pattern. These are not true tarot packs, but standard 36-card German-suited decks for games like German Tarok, Bauerntarock, Württemberg Tarock and Bavarian Tarock. Until the 1980s there were also Tarock packs in the Württemberg pattern. There are 36 cards; the pip cards ranging from 6 to 10, Under Knave (Unter), Over Knave (Ober), King, and Ace. These use ace–ten ranking, like klaverjas, where ace is the highest followed by 10, king, Ober, Unter, then 9 to 6. The heart suit is the default trump suit. The Bavarian pack is also used to play Schafkopf by excluding the Sixes.</p></section>
+<section class="part"><h2>Cartomancy</h2></section>
+<section class="part"><p>In countries where tarot trick taking games are not widely played, such as English-speaking countries, only specially designed cartomantic tarot cards, used primarily for novelty and divination, are readily available. The early French occultists claimed that tarot cards had esoteric links to ancient Egypt, Kabbalah, the Indic Tantra, or I Ching, claims that have been frequently repeated by authors on card divination. However, scholarly research has demonstrated that tarot cards were invented in northern Italy in the mid-15th century and confirmed that there is no historical evidence of any significant use of tarot cards for divination until the late 18th century. The tarot&#x27;s esoteric ties and obscured origins proposed in theories by freemasons and occultists during this period led to the implied authority of the deck and its users. Historians such as Michael Dummett have described the Tarot pack as &quot;the subject of the most successful propaganda campaign ever launched [.] An entire false history and false interpretation of the Tarot pack was concocted by the occultists and it is all but universally believed.&quot;</p></section>
+<section class="part"><p>The earliest evidence of a tarot deck used for cartomancy comes from an anonymous manuscript from around 1750 which documents rudimentary divinatory meanings for the cards of the Tarocco Bolognese. The popularization of esoteric tarot started with Antoine Court and Jean-Baptiste Alliette (Etteilla) in Paris during the 1780s, using the Tarot of Marseilles. French tarot players abandoned the Marseilles tarot in favor of the Tarot Nouveau around 1900, with the result that the Marseilles pattern is now used mostly by cartomancers.</p></section>
+<section class="part"><p>Etteilla was the first to produce a bespoke tarot deck specifically designed for occult purposes around 1789. In keeping with the unsubstantiated belief that such cards were derived from the Book of Thoth, Etteilla&#x27;s tarot contained themes related to ancient Egypt.</p></section>
+<section class="part"><p>In the occult tradition, tarot cards are referred to as &quot;arcana&quot;, with the Fool and 21 trumps being termed the Major Arcana and the suit cards the Minor Arcana, terms not used by players of tarot card games.</p></section>
+<section class="part"><p>The 78-card tarot deck used by esotericists has two distinct parts:</p></section>
+<section class="part"><p>The terms &quot;Major Arcana&quot; and &quot;Minor Arcana&quot; were first used by Jean-Baptiste Pitois (also known as Paul Christian), but are not used in relation to tarot card games. Some decks exist primarily as artwork, and such art decks sometimes contain only the 22 Major Arcana.</p></section>
+<section class="part"><p>The three most common decks used in esoteric tarot are the Tarot of Marseilles (a playing card pack), the Rider–Waite Tarot, and the Thoth Tarot.</p></section>
+<section class="part"><p>Aleister Crowley, who devised the Thoth deck along with Lady Frieda Harris, stated of the tarot: &quot;The origin of this pack of cards is very obscure. Some authorities seek to put it back as far as the ancient Egyptian Mysteries; others try to bring it forward as late as the fifteenth or even the sixteenth century. [but] The only theory of ultimate interest about the tarot is that it is an admirable symbolic picture of the Universe, based on the data of the Holy Qabalah.&quot;</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>التارو (/ˈtæroʊ/، عُرف لأول مرة باسم trionfi ثم أصبح فيما بعد تاروتشي أو تاروكس) عبارة عن مجموعة من أوراق اللعب المستخدمة في ألعاب ورق التاروت وقراءة الطالع أو العرافة. منذ منتصف القرن الخامس عشر على الأقل، تم استخدام التارو للعب ألعاب الورق مثل تاروتشيني. [الصفحة مطلوبة] انتشرت ألعاب التاروت من جذورها الإيطالية إلى معظم أنحاء أوروبا، وتطورت إلى أشكال جديدة بما في ذلك غروسستاروك الألمانية وأمثلة حديثة مثل التارو الفرنسي وكونيجروفين النمساوي.</p></section>
+<section class="part"><p>يوجد التارو بشكل شائع في العديد من البلدان، خاصة في البلدان الناطقة باللغة الإنجليزية والإسبانية حيث لا يتم لعب ألعاب التارو على نطاق واسع، في شكل مجموعات كارتومانتيكية مصممة خصيصًا تستخدم في المقام الأول لقراءة بطاقات التارو، حيث تتوافق كل بطاقة مع نموذج أصلي أو تفسير مخصص للعرافة أو قراءة الطالع أو لاستخدامات أخرى غير الألعاب.</p></section>
+<section class="part"><p>بدأ ظهور تشكيلات مخصصة للاستخدام في العرافة عبر قراءة بطاقة التارو والكارتومانس بعد أن قدم علماء التنجيم الفرنسيون ادعاءات مفصلة، ولكن غير مثبتة، حول تاريخها ومعناها في أواخر القرن الثامن عشر. وبالتالي، هناك نوعان متميزان من حزم التاروت المتداولة: تلك المستخدمة في ألعاب الورق وتلك المستخدمة في العرافة. ومع ذلك، فإن بعض الأنماط القديمة، مثل Tarot de Marseille وSwiss 1JJ Tarot، المخصصة أصلاً للعب ألعاب الورق، تُستخدم أيضًا في الكارتومانسي.</p></section>
+<section class="part"><p>يحتوي التارو على أربع بدلات تختلف حسب المنطقة: البدلات الفرنسية تستخدم في غرب ووسط وشرق أوروبا، والبدلات اللاتينية في جنوب أوروبا. تحتوي كل مجموعة على 14 بطاقة: عشر بطاقات ذات نقاط مرقمة من واحد (أو الآس) إلى عشرة؛ وأربع بطاقات وجه: الملك والملكة والفارس وجاك/كناف/صفحة. بالإضافة إلى ذلك، يحتوي التارو أيضًا على بدلة رابحة منفصلة مكونة من 21 ورقة وبطاقة واحدة تُعرف باسم الأحمق. اعتمادًا على اللعبة، قد يكون الأحمق بمثابة الورقة الرابحة العليا أو يمكن اللعب به لتجنب اتباع نفس الشيء. لا تزال بطاقات التاروت هذه تُستخدم في معظم أنحاء أوروبا للعب ألعاب الورق الخادعة.</p></section>
+<section class="part"><h2>التوزيع</h2></section>
+<section class="part"><p>كان استخدام التارو في ألعاب الخدع منتشرًا في وقت ما في جميع أنحاء أوروبا باستثناء الجزر البريطانية وشبه الجزيرة الأيبيرية ومنطقة البلقان. بعد أن تراجعت الألعاب بحلول القرن العشرين، شهدت الألعاب لاحقًا نهضة في بعض البلدان والمناطق. على سبيل المثال، كانت لعبة التاروت الفرنسية مقتصرة إلى حد كبير على منطقة بروفانس في القرن الثامن عشر، ولكنها انطلقت في الخمسينيات من القرن العشرين إلى حد أنه في عام 1973، تم تشكيل جمعية التاروت الفرنسية (Fédération Française de Tarot) وأصبحت لعبة التاروت الفرنسية نفسها الآن ثاني أكثر ألعاب الورق شعبية في فرنسا. شهدت ألعاب تاروك مثل كونيجروفن نموًا كبيرًا في النمسا حيث تقام البطولات الدولية مع دول أخرى، وخاصة دول أوروبا الشرقية التي لا تزال تلعب مثل هذه الألعاب، بما في ذلك المجر ورومانيا وسلوفاكيا وسلوفينيا.</p></section>
+<section class="part"><p>يبدو أن الدنمارك هي الدولة الإسكندنافية الوحيدة التي لا تزال تلعب ألعاب التاروت، حيث أن لعبة التاروك الدنماركية مشتقة من لعبة جروستاروك الألمانية التاريخية. زادت شعبية لعبة سيجو مرة أخرى في منطقة بادن بجنوب ألمانيا. تواصل إيطاليا ممارسة الألعاب ذات الشعبية الإقليمية من خلال حزم التاروت المميزة الخاصة بها. وتشمل هذه: أوتوسينتو في بولونيا وتاروتشي الصقلية في أجزاء من صقلية. وفي الوقت نفسه، لا تزال لعبة تروكاس وتروغو تُلعب محليًا في أجزاء من سويسرا.</p></section>
+<section class="part"><h2>لعب الورق</h2></section>
+<section class="part"><p>ظهرت بطاقات التاروت، المعروفة آنذاك باسم تاروتشي (الإيطالية)، لأول مرة في فيرارا وميلانو في شمال إيطاليا، مع إضافة الكذبة و21 ورقة رابحة (التي كانت تسمى آنذاك تريونفي) إلى الحزمة الإيطالية القياسية المكونة من أربع بدلات: الهراوات والعملات المعدنية والأكواب والسيوف. أثبتت الأبحاث أن أوراق اللعب الأوروبية المبكرة ربما كانت تعتمد على مجموعة الورق المملوكية المصرية التي تم اختراعها في القرن الرابع عشر أو قبله، والتي أعقبت إدخال الورق من آسيا إلى أوروبا الغربية. وبحلول أواخر القرن الرابع عشر الميلادي، كان الأوروبيون ينتجون بطاقاتهم الخاصة، وكانت الأنماط الأولى تعتمد على السطح المملوكي ولكن مع وجود اختلافات في رموز البدلة وبطاقات المحكمة.</p></section>
+<section class="part"><p>تعود السجلات الأولى لأوراق اللعب في أوروبا إلى عام 1367 في برن ويبدو أنها انتشرت بسرعة كبيرة في جميع أنحاء أوروبا، كما يمكن رؤيته من السجلات، خاصة فيما يتعلق بألعاب الورق المحظورة. لا يُعرف سوى القليل عن مظهر هذه البطاقات وعددها، والمعلومات المهمة الوحيدة المقدمة من خلال نص بقلم جون راينفيلدن في عام 1377 من فرايبورغ إم بريسغاو، الذي يصف، بالإضافة إلى الإصدارات الأخرى، الحزمة الأساسية بأنها تحتوي على 4 مجموعات لا تزال موجودة من 13 بطاقة، وعادةً ما تكون المحاكم هي الملك وأوبر وأونتر ("الحراس")، على الرغم من أن السيدات والملكات كانت معروفة بالفعل في ذلك الوقت.</p></section>
+<section class="part"><p>استخدم نمط مبكر من أوراق اللعب بدلات الهراوات أو الهراوات والعملات المعدنية والسيوف والأكواب. لا تزال هذه البدلات تُستخدم في مجموعات أوراق اللعب التقليدية الإيطالية والإسبانية والبرتغالية، كما تُستخدم أيضًا في بطاقات التاروت الحديثة (الغامضة) التي ظهرت لأول مرة في أواخر القرن الثامن عشر.</p></section>
+<section class="part"><h2>الطوابق التارو في وقت مبكر</h2></section>
+<section class="part"><p>تم إنشاء حزمة مفقودة تشبه التاروت بتكليف من الدوق فيليبو ماريا فيسكونتي ووصفها مارتيانو دا تورتونا، ربما بين عامي 1418 و1425 منذ أن عاد الرسام الذي ذكره، ميشيلينو دا بيسوزو، إلى ميلانو في عام 1418، بينما توفي مارتيانو نفسه في عام 1425. ووصف مجموعة مكونة من 60 بطاقة تحتوي على 16 بطاقة تحتوي على صور للآلهة الرومانية وبدلات تصور أربعة أنواع من الطيور. تم اعتبار البطاقات الـ 16 بمثابة "أوراق رابحة" منذ أن أشار جاكوبو أنطونيو مارسيلو في عام 1449 إلى أن الدوق المتوفى الآن قد اخترع جنسًا جديدًا ورائعًا من الانتصارات، أو "نوعًا جديدًا ورائعًا من الانتصارات". تشمل الطوابق المبكرة الأخرى التي تعرض الزخارف الكلاسيكية تاروت بوياردو-فيتي وسولا بوسكا في تسعينيات القرن التاسع عشر.</p></section>
+<section class="part"><p>تم تسجيل أول أوراق التاروت الموثقة بين عامي 1440 و1450 في ميلانو وفيرارا وفلورنسا وبولونيا، عندما تمت إضافة بطاقات رابحة إضافية تحتوي على رسوم توضيحية مجازية إلى مجموعة البدلات الأربع الشائعة. كانت تسمى هذه الطوابق الجديدة carte da trionfi، وبطاقات النصر، والبطاقات الإضافية المعروفة ببساطة باسم trionfi، والتي أصبحت "ورقة رابحة" باللغة الإنجليزية. تم العثور على أقدم توثيق لـ trionfi في بيان مكتوب في سجلات المحكمة في فلورنسا، في عام 1440، فيما يتعلق بنقل الطابقين إلى Sigismondo Pandolfo Malatesta.</p></section>
+<section class="part"><p>أقدم بطاقات التاروت الباقية هي 15 مجموعة أو نحو ذلك من بطاقات فيسكونتي-سفورزا تاروت التي تم رسمها في منتصف القرن الخامس عشر لحكام دوقية ميلانو. في إيطاليا في القرن الخامس عشر، يبدو أن مجموعة البطاقات التي تم تضمينها في حزم التارو، بما في ذلك الأوراق الرابحة، كانت متسقة، حتى لو اختلفت التسمية والترتيب. هناك استثناءان رئيسيان:</p></section>
+<section class="part"><p>على الرغم من أن واعظ الدومينيكان انتقد الشر الكامن في أوراق اللعب، وذلك بسبب استخدامها في المقامرة بشكل رئيسي، في خطبة ألقاها في القرن الخامس عشر، إلا أنه لم يتم العثور على إدانات روتينية للتاروت خلال تاريخه المبكر.</p></section>
+<section class="part"><h2>الانتشار</h2></section>
+<section class="part"><p>نظرًا لأن بطاقات التاروت الأولى كانت مرسومة يدويًا، يُعتقد أن عدد الطوابق التي تم إنتاجها كان صغيرًا. فقط بعد اختراع المطبعة أصبح الإنتاج الضخم للبطاقات ممكنًا. حدث توسع التارو خارج إيطاليا، أولاً إلى فرنسا وسويسرا، خلال الحروب الإيطالية. أبرز نسخة من أوراق التاروت المستخدمة في هذين البلدين كانت تارو مرسيليا، من أصل ميلانو. أقدم مجموعة تاروت تم إنتاجها في مرسيليا هي مجموعة فيليب فاشير، بتاريخ 1639.</p></section>
+<section class="part"><p>في حين أن مجموعة الأوراق الرابحة كانت متسقة بشكل عام، إلا أن ترتيبها يختلف حسب المنطقة، ربما منذ أربعينيات القرن الخامس عشر. صنفهم مايكل دوميت إلى ثلاث فئات. في بولونيا وفلورنسا، أعلى ورقة رابحة هي الملاك، يليه العالم. انتشرت هذه المجموعة بشكل رئيسي جنوبًا عبر الولايات البابوية، ومملكة نابولي، وأخيرًا وصولاً إلى مملكة صقلية ولكنها كانت معروفة أيضًا في ولايات سافويارد. في فيرارا، كان العالم هو الأعلى، يليه العدل والملاك. انتشرت هذه المجموعة بشكل رئيسي إلى الشمال الشرقي إلى البندقية وترينتو حيث كانت مجرد بدعة عابرة. وبحلول نهاية القرن السادس عشر، انقرض هذا النظام. في ميلانو، كان العالم هو الأعلى، يليه الملاك؛ يتم استخدام هذا الترتيب في تارو مرسيليا. كتب دوميت أيضًا عن سلالة رابعة محتملة ربما كانت موجودة على طول الحدود الفرنسية الإيطالية. وانتشر شمالًا عبر فرنسا حتى انقرض آخر سليل له، التارو البلجيكي، حوالي عام 1800.</p></section>
+<section class="part"><p>في فلورنسا، تم استخدام سطح موسع يسمى Minchiate لاحقًا. تشتمل هذه المجموعة المكونة من 97 بطاقة على رموز فلكية والعناصر الأربعة، بالإضافة إلى زخارف التارو التقليدية. أول ذكر معروف لهذه اللعبة، تحت اسم جيرميني، يعود إلى عام 1506.</p></section>
+<section class="part"><h2>أصل الكلمة</h2></section>
+<section class="part"><p>كلمة "تاروت" وكلمة تاروك الألمانية مشتقة من الكلمة الإيطالية تاروتشي، وأصلها غير مؤكد، على الرغم من استخدام التاروت كمرادف للحماقة في أواخر القرن الخامس عشر وأوائل القرن السادس عشر. عُرفت الطوابق حصريًا باسم Trionfi خلال القرن الخامس عشر. ظهر الاسم الجديد لأول مرة في بريشيا حوالي عام 1502 باسم تاروتشو. خلال القرن السادس عشر، ظهرت لعبة جديدة يتم لعبها بأوراق لعب قياسية ولكنها تحمل اسمًا مشابهًا جدًا (Trionfa) وسرعان ما أصبحت شائعة. تزامن هذا مع إعادة تسمية اللعبة القديمة باسم Tarocchi. في اللغة الإيطالية الحديثة، المصطلح المفرد هو تاروكو، وهو، كاسم، صنف من البرتقال الدموي. يتم استخدام السمة Tarocco والفعل Taroccare إقليميًا للإشارة إلى أن شيئًا ما مزيف أو مزور. هذا المعنى مشتق مباشرة من لعبة التاروتشي التي يتم لعبها في إيطاليا، حيث يشير التاروكو إلى بطاقة يمكن لعبها بدلاً من بطاقة أخرى.</p></section>
+<section class="part"><h2>لعب أوراق اللعب</h2></section>
+<section class="part"><p>كان الغرض الأصلي من بطاقات التارو هو ممارسة الألعاب. يوجد شرح سريع جدًا لقواعد مجموعة تشبه التاروت في مخطوطة كتبها مارتيانو دا تورتونا قبل عام 1425. وتتبع الأوصاف الغامضة للعبة أو مصطلحات اللعبة على مدار القرنين التاليين حتى أقدم وصف كامل معروف لقواعد النسخة الفرنسية في عام 1637. تحتوي لعبة التارو على العديد من الاختلافات الإقليمية. لقد نجت لعبة تاروتشيني في بولونيا ولا تزال هناك ألعاب أخرى تُلعب في بيدمونت وصقلية، لكن اللعبة في إيطاليا أقل شعبية بشكل عام من أي مكان آخر.</p></section>
+<section class="part"><p>شهد القرن الثامن عشر أعظم انتعاش للتاروت، حيث أصبحت خلاله واحدة من أكثر ألعاب الورق شعبية في أوروبا، وتُلعب في كل مكان باستثناء أيرلندا وبريطانيا وشبه الجزيرة الأيبيرية ومنطقة البلقان العثمانية. شهد التارو الفرنسي انتعاشًا آخر، بدءًا من السبعينيات، وتمتلك فرنسا أقوى مجتمع لألعاب التاروت. ألعاب التاروت الإقليمية - المعروفة غالبًا باسم تاروك، أو تاروك، أو تاروك - تُلعب على نطاق واسع في أوروبا الوسطى داخل حدود الإمبراطورية النمساوية المجرية السابقة.</p></section>
+<section class="part"><h2>الطوابق الإيطالية المناسبة</h2></section>
+<section class="part"><p>تم تصميم الطوابق المناسبة لإيطاليا لأول مرة في القرن الخامس عشر في شمال إيطاليا. لا تزال ثلاثة طوابق من هذه الفئة تستخدم للعب ألعاب معينة:</p></section>
+<section class="part"><h2>سطح السفينة الإيطالي-البرتغالي مناسب</h2></section>
+<section class="part"><p>إن Tarocco Siciliano هو السطح الوحيد الذي يستخدم ما يسمى بنظام البدلة البرتغالية، والذي يستخدم النقاط الإسبانية ولكنه يتقاطع معها مثل النقاط الإيطالية. بعض الأوراق الرابحة مختلفة مثل الورقة الرابحة الأدنى، البؤس (العوز). إنها تحذف الرقمين اثنين وثلاثة من العملات المعدنية، والأرقام من واحد إلى أربعة في الهراوات والسيوف والأكواب: وبالتالي فهي تحتوي على 64 بطاقة، لكن الآس من العملات المعدنية لا يستخدم، كونه حامل ضريبة الدمغة السابقة. البطاقات صغيرة جدًا ولا يمكن عكسها.</p></section>
+<section class="part"><h2>سطح مناسب للإسبانية</h2></section>
+<section class="part"><p>تم إنتاج المثال الوحيد الباقي للسطح المناسب للإسبانية حوالي عام 1820 بواسطة جياكومو ريكي من أونيجليا، ليغوريا ومتجه إلى سردينيا. تم نسخ بطاقات البدلة العادية من نمط سردينيا الذي صممه خوسيه مارتينيز دي كاسترو قبل عشر سنوات فقط لكليمنتي روكساس في مدريد ولكن مع إضافة العشرات والملكات. تم نسخ الأوراق الرابحة إلى حد كبير من نسخة مبكرة من Tarocco Piemontese. في ذلك الوقت، كانت ليغوريا وسردينيا وبييمونتي كلها أراضي تابعة لولاية سافويارد.</p></section>
+<section class="part"><h2>الطوابق الفرنسية المناسبة</h2></section>
+<section class="part"><p>تستخدم بطاقات التارو الفرنسية المناسبة علامات البدلة الخاصة بالهراوات والماس والقلوب والبستوني. باستثناء الطوابق الجديدة، تُستخدم بطاقات التارو المناسبة لفرنسا بشكل حصري تقريبًا في ألعاب الورق. تم صنع أقدم أسطح التاروت المناسبة للفرنسيين من قبل عائلة النحاتين دي بويلي، بدءًا من سطح التاروت المنشياتي بواسطة فرانسوا دي بويلي في أواخر خمسينيات القرن السابع عشر. وبصرف النظر عن هذه القيم المتطرفة المبكرة، فإن الجيل الأول من التاروت المناسب للفرنسيين يصور مشاهد لحيوانات على الورقة الرابحة، وبالتالي أطلق عليها اسم "Tiertarock" (Tier هي كلمة ألمانية تعني "حيوان") وظهرت لأول مرة حوالي عام 1740. حوالي عام 1800، تم إنتاج مجموعة أكبر من التشكيلات، معظمها من النوع الفني أو veduta. اعتادت الولايات الألمانية إنتاج مجموعة متنوعة من حزم التارو المكونة من 78 بطاقة باستخدام البدلات الإيطالية، ولكنها تحولت لاحقًا إلى البطاقات الفرنسية المناسبة؛ تم استيراد بعضها إلى فرنسا. لم يتبق سوى نمطين مناسبين للفرنسيين من حزم Cego - حزمة Cego Adler المصنعة بواسطة ASS Altenburger وواحدة بمشاهد من النوع بواسطة F.X. شميد، والتي قد تعكس البطاقات الألمانية السائدة في القرن التاسع عشر. مجموعات التاروت الحالية المناسبة للفرنسيين تأتي في هذه الأنماط:</p></section>
+<section class="part"><h2>بطاقات Tarock المناسبة للألمانية</h2></section>
+<section class="part"><p>منذ أواخر القرن الثامن عشر، بالإضافة إلى إنتاج حزم التاروت الحقيقية الخاصة بها، قامت ولايات جنوب ألمانيا بتصنيع حزم مناسبة للألمان تحمل علامة "تاروك" أو "تاروك" أو "دويتش-تاروك". تبقى هذه على شكل حزم "شافكوبف/تاروك" من النمط البافاري والفرانكوني. هذه ليست حزم التاروت الحقيقية، ولكنها مجموعات قياسية من 36 بطاقة مناسبة للألمان لألعاب مثل German Tarok، وBauerntarock، وWürttemberg Tarock، وBavarian Tarock. حتى الثمانينيات كانت هناك أيضًا عبوات تاروك بنمط فورتمبيرغ. هناك 36 بطاقة؛ تتراوح بطاقات النقاط من 6 إلى 10، وUnder Knave (Unter)، وOver Knave (Ober)، وKing، وAce. تستخدم هذه الترتيبات الآس-عشرة، مثل klaverjas، حيث الآس هو الأعلى يليه 10، الملك، أوبر، أونتر، ثم 9 إلى 6. بدلة القلب هي البدلة الرابحة الافتراضية. تُستخدم الحزمة البافارية أيضًا للعب شافكوبف عن طريق استبعاد الستة.</p></section>
+<section class="part"><h2>كارتومانسي</h2></section>
+<section class="part"><p>في البلدان التي لا يتم فيها لعب ألعاب خدعة التارو على نطاق واسع، مثل البلدان الناطقة باللغة الإنجليزية، لا تتوفر بسهولة سوى بطاقات التارو الكارتومانية المصممة خصيصًا، والتي تستخدم في المقام الأول للتجديد والعرافة. ادعى علماء السحر والتنجيم الفرنسيون الأوائل أن بطاقات التاروت لها روابط مقصورة على فئة معينة بمصر القديمة، أو الكابالا، أو التانترا الهندية، أو آي تشينغ، وهي ادعاءات كررها المؤلفون بشكل متكرر حول عرافة البطاقات. ومع ذلك، فقد أثبتت الأبحاث العلمية أن بطاقات التارو تم اختراعها في شمال إيطاليا في منتصف القرن الخامس عشر وأكدت أنه لا يوجد دليل تاريخي على أي استخدام مهم لبطاقات التارو للعرافة حتى أواخر القرن الثامن عشر. أدت روابط التارو الباطنية والأصول الغامضة المقترحة في نظريات الماسونيين وعلماء التنجيم خلال هذه الفترة إلى السلطة الضمنية للسطح ومستخدميه. وصف المؤرخون مثل مايكل دوميت حزمة التاروت بأنها "موضوع أنجح حملة دعائية تم إطلاقها على الإطلاق [.] تم اختلاق تاريخ زائف بالكامل وتفسير خاطئ لحزمة التاروت من قبل علماء السحر والتنجيم وهو أمر مؤمن به عالميًا."</p></section>
+<section class="part"><p>أقرب دليل على مجموعة التاروت المستخدمة في الكارتومانسي يأتي من مخطوطة مجهولة المصدر من حوالي عام 1750 والتي توثق معاني عرافة بدائية لبطاقات تاروكو بولونيز. بدأ تعميم التارو الباطني مع أنطوان كورت وجان بابتيست ألييت (إيتييلا) في باريس خلال ثمانينيات القرن الثامن عشر، باستخدام تارو مرسيليا. تخلى لاعبو التاروت الفرنسيون عن تارو مرسيليا لصالح تارو نوفو حوالي عام 1900، وكانت النتيجة أن نمط مرسيليا يستخدم الآن في الغالب من قبل عازفي الكارتومانز.</p></section>
+<section class="part"><p>كان إيتيلا أول من أنتج مجموعة التاروت المصممة خصيصًا لأغراض غامضة حوالي عام 1789. تماشيًا مع الاعتقاد غير المؤكد بأن مثل هذه البطاقات مشتقة من كتاب تحوت، احتوى تارو إيتيلا على موضوعات تتعلق بمصر القديمة.</p></section>
+<section class="part"><p>في التقليد الغامض، يُشار إلى بطاقات التاروت باسم "أركانا"، حيث يُطلق على Fool و21 ورقة رابحة اسم Major Arcana وبطاقات الدعوى باسم Minor Arcana، وهي مصطلحات لا يستخدمها لاعبو ألعاب ورق التاروت.</p></section>
+<section class="part"><p>تتكون مجموعة التارو المكونة من 78 بطاقة والتي يستخدمها الباطنيون من جزأين متميزين:</p></section>
+<section class="part"><p>تم استخدام المصطلحين "Major Arcana" و"Minor Arcana" لأول مرة بواسطة Jean-Baptiste Pitois (المعروف أيضًا باسم Paul Christian)، ولكن لا يتم استخدامهما فيما يتعلق بألعاب ورق التاروت. توجد بعض الطوابق في المقام الأول كعمل فني، وتحتوي هذه الطوابق الفنية أحيانًا على 22 الرائد أركانا فقط.</p></section>
+<section class="part"><p>الطوابق الثلاثة الأكثر شيوعًا المستخدمة في التارو الباطني هي Tarot of Marseilles (حزمة أوراق اللعب)، وRider–Waite Tarot، وThoth Tarot.</p></section>
+<section class="part"><p>صرح أليستر كراولي، الذي ابتكر مجموعة تحوت مع الليدي فريدا هاريس، عن التارو: "أصل حزمة البطاقات هذه غامض للغاية. تسعى بعض السلطات إلى إعادتها إلى مستوى الألغاز المصرية القديمة؛ بينما يحاول البعض الآخر إعادتها إلى أواخر القرن الخامس عشر أو حتى القرن السادس عشر. [لكن] النظرية الوحيدة ذات الاهتمام المطلق حول التارو هي أنها صورة رمزية رائعة للكون، بناءً على بيانات الكتاب المقدس. القبلة."</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="kabbalah">Kabbalah</a></div></div></div>
+
+<div class="rate" data-k="tarot" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Tarot" target="_blank" rel="noopener">Wikipedia &mdash; Tarot</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Tarot" target="_blank" rel="noopener">ويكيبيديا &mdash; Tarot</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

@@ -1,0 +1,277 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Storm Gloria" data-title-ar="Storm Gloria"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Storm Gloria &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/storm-gloria"><meta property="og:url" content="https://strange-history.pages.dev/storm-gloria"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Storm Gloria"><meta property="og:description" content="The system was named Gloria by the Spanish meteorological agency AEMET on 18 January, becoming the tenth named storm of the 2019–20 European windstorm season.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/1/13/Storm_Gloria.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Floods" data-ar="الفيضانات">Floods</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/1/13/Storm_Gloria.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Floods" data-ar="الفيضانات">Floods</div><h1 data-en="Storm Gloria" data-ar="Storm Gloria">Storm Gloria</h1>
+<p class="hook" data-en="Storm Gloria affected eastern Spain and southernmost France with high winds and heavy rainfall." data-ar="">Storm Gloria affected eastern Spain and southernmost France with high winds and heavy rainfall.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>5 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,273 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Storm Gloria affected eastern Spain and southernmost France with high winds and heavy rainfall. The system was named Gloria by the Spanish meteorological agency AEMET on 18 January, becoming the tenth named storm of the 2019–20 European windstorm season. The Free University of Berlin named the system Ilka.</p></section>
+<section class="part"><p>After making landfall and crossing northern Spain as a weak cyclone, Gloria stalled for several days over the western Mediterranean Sea, bringing heavy rainfall, snowfall and high winds to many areas across southern Europe and north Africa. Southeastern Spain and the Balearic Islands were particularly hard-hit by flooding associated with Gloria between 19 and 21 January. In total across Spain, 13 people were killed while four more remain missing.</p></section>
+<section class="part"><h2>Meteorological history</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gloria_2020_track.png/330px-Gloria_2020_track.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Map plotting the track of Gloria according to the Ocean Prediction Center@media all and (max-width:500px){}Map keySaffir–Simpson scale Tropical depression (≤38 mph, ≤62 km/h) Tropical storm (39–73 mph, 63–118 km/h) Category 1 (74–95 mph, 119–153 km/h) Category 2 (96–110 mph, 154–177 km/h) Category 3 (111–129 mph, 178–208 km/h) Category 4 (130–156 mph, 209–251 km/h) Category 5 (≥157 mph, ≥252 km/h) Unknown Storm type Tropical cyclone Subtropical cyclone Extratropical cyclone, remnant low, tropical disturbance, or monsoon depression - DarkShadowTNT, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Gloria_2020_track.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The system that would eventually become Storm Gloria was first noted as a developing complex of low-pressure systems over the central United States on 9 January; the strongest of these organised sufficiently to be named Winter Storm Isaiah by The Weather Channel later that day. A large trough associated with Isaiah dug into the Southwestern United States from 10 January, providing a path for cold air that had been settled over Canada to move southwards and clash with warm, moist air moving northward from the Gulf of Mexico. In the warm sector of the system, severe thunderstorms and tornadoes developed across the south-central United States on the morning of 10 January. Isaiah continued to develop and intensify as it moved eastwards across the United States before exiting into the north Atlantic on 13 January.</p></section>
+<section class="part"><p>After stalling off the coast of North America for several days, the system was first noted as Cyclone Ilka by the Free University of Berlin – who name all low-pressure areas affecting Europe – on 17 January, while moving steadily eastwards across the open Atlantic. AEMET, the Spanish meteorological agency, began issuing warnings on Storm Gloria on 18 January as the system was approaching the Iberian Peninsula. After turning southeastwards and entering the Bay of Biscay, Gloria subsequently made landfall close to Santander in northern Spain on 19 January.</p></section>
+<section class="part"><p>Gloria quickly passed over northern Spain as a weak cyclone and then emerged into the western Mediterranean Sea, where it stalled for several days. After remaining nearly stationary near the Balearic Islands for around 48 hours, Gloria began to slowly drift southwards and then westwards, passing over the Strait of Gibraltar and northern Morocco on 22 January before emerging into the far eastern Atlantic on 23 January. After looping for several days offshore to the south and west of Portugal, Gloria dissipated on 25 January off the country&#x27;s southern coast.</p></section>
+<section class="part"><h2>Spain</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Pont_del_Petroli_despr%C3%A9s_del_temporal_Gl%C3%B2ria_%28cropped%29.jpg/250px-Pont_del_Petroli_despr%C3%A9s_del_temporal_Gl%C3%B2ria_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Damage to Pont del Petroli, a commercial pier near Barcelona. - Joan GarciaBadalona, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Pont_del_Petroli_despr%C3%A9s_del_temporal_Gl%C3%B2ria_%28cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/44/David_i_Goliat_-_caigut_per_borrasca_Gloria_-_3.jpg/250px-David_i_Goliat_-_caigut_per_borrasca_Gloria_-_3.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Wind damage from Storm Gloria in Barcelona. - Toniher, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:David_i_Goliat_-_caigut_per_borrasca_Gloria_-_3.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>After rapidly crossing the Atlantic, Gloria made landfall in northern Spain on 19 January with high winds and heavy rainfall, exacerbated by the system stalling off the east coast of Spain shortly after landfall. Heavy rainfall caused widespread flooding and mudslides which killed 14 people across the country and left three missing. Across the Balearic Islands, particularly on Mallorca, historic high winds caused widespread damage to houses, and many villages were evacuated. Catalonia, Valencia, Murcia and Andalusia on the southeastern mainland were all impacted by record-breaking rainfall totals and, over higher ground, heavy snowfall and blizzards.</p></section>
+<section class="part"><p>In Alcoi, Alicante, a 75-year-old woman was killed when high winds caused her house to collapse while she was inside sheltering from the storm. A 50-year-old man was killed in L&#x27;Ametlla de Mar, Catalonia after being washed away from the shore whilst fishing, while the body of a man was discovered inside a car washed away by flooding in the nearby town of Cabacés. In Ávila, a 63-year-old man was struck and killed by flying roof tiles.</p></section>
+<section class="part"><p>Gloria also caused a strong storm surge which caused flooding along the east coast of mainland Spain. The worst coastal flooding was reported around the Ebro river delta south of Barcelona, where the storm surge swept up to 3 kilometres (1.9 mi) inland through low-lying rice paddies. In Lloret de Mar and Tossa de Mar, sea foam whipped up by high winds moved inland from the beach, blocking streets. At the Port of Barcelona, waves crashed as high as 7 metres (23 ft) over defences, flooding coastal properties; several boats broke free from their moorings, and at least one sank entirely. Two people, including a British citizen, remain missing after being dragged out to sea on the island of Ibiza.</p></section>
+<section class="part"><p>Heavy snowfall caused problems over higher ground inland. Alicante Airport was closed after heavy snowfall blocked the runway, while heavy snowfall was also reported over the Pyrenees and near Madrid and Valencia, where a 54-year-old homeless woman died from hypothermia. Another hypothermia-related death was reported in Moixent, while blizzard conditions resulted in a single fatality in a road accident in Asturias. Severe weather conditions caused widespread school closures, with 130,000 students missing classes across Catalonia alone.</p></section>
+<section class="part"><h2>France</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/20200122_-_Tech_crue_4.jpg/250px-20200122_-_Tech_crue_4.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Heavy rainfall caused flooding of several rivers in southern France, including the River Tech. - Fabricio Cardenas, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:20200122_-_Tech_crue_4.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Storm Gloria was the worst storm to affect the department Pyrénées-Orientales in southern France since January 1982. Flooding was reported in the Pyrénées-Orientales department of southern France between 19 and 21 January, as Gloria stalled just offshore to the south; dozens of extra police and firefighters were deployed to the area, and the A9 motorway was closed as a precaution prior to Gloria&#x27;s arrival.</p></section>
+<section class="part"><p>Red flood warnings, the highest level, were issued prior to the storm for the Aude and Agly Rivers, later extended to also include the Ariège and Hers-Vif; flooding was also reported along the River Tech. Severe river flooding and landslides resulted in the evacuation of 2,000 homes across southern France. High winds and flooding disrupted electricity supplies, leaving 23,000 homes without power at the height of the storm.</p></section>
+<section class="part"><p>The route nationale N116 road was closed between Fontpédrouse and Mont-Louis after heavy rainfall caused a landslide which blocked an irrigation canal adjacent to the roadway, subsequently causing the road to be blocked by flooding. This flooding caused further landslides alongside the road, which in turn caused severe damage to the road surface; it remained closed for over three weeks after the storm for landslide repairs.</p></section>
+<section class="part"><h2>Records</h2></section>
+<section class="part"><p>Storm Gloria set numerous meteorological records in Spain across a range of categories. Between 19 and 23 January, seven separate weather stations across the country recorded more than 300 mm (12 in) of rain. During this time period the station at Barx set the highest total of 433 mm (17.0 in), more than four times the total monthly average rainfall for the month of January at this location. At Málaga Airport, 21 mm (0.83 in) of rainfall was recorded in one hour, and 265 mm (10.4 in) in total between 22 and 25 January. Storm Gloria set new rainfall records at the Daroca and Tortosa weather stations that were more than double the previous record.</p></section>
+<section class="part"><p>On 20 January, significant wave heights in the western Mediterranean Sea – a measure of the mean height of the highest third of any set of waves – reached 8.44 m (27.7 ft) at a buoy off the coast of Valencia, breaking the previous record significant wave height for the entire Mediterranean of 8.15 m (26.7 ft) registered near Mahón in January 2003. Since this is a mean value, individual wave heights were even higher – a buoy near Dragonera recorded a maximum wave height of 14.2 m (47 ft) during the storm.</p></section>
+<section class="part"><p>At Vilafranca, 86 cm (34 in) of snow fell on 21 January alone, breaking the Spanish national record for the heaviest recorded snowfall in a 24-hour period; this previously stood at 80 cm (31 in) at the same site, recorded on 7 March 1968. Also on 21 January, there were 3,035 recorded lightning strikes in the Valencian Community alone, the highest-ever daily lightning strike count for that province.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>أثرت العاصفة غلوريا على شرق إسبانيا وأقصى جنوب فرنسا برياح شديدة وأمطار غزيرة. تم تسمية النظام باسم غلوريا من قبل وكالة الأرصاد الجوية الإسبانية AEMET في 18 يناير، ليصبح عاشر عاصفة مسماة في موسم العواصف الأوروبية 2019-2020. قامت جامعة برلين الحرة بتسمية النظام إيلكا.</p></section>
+<section class="part"><p>بعد وصوله إلى اليابسة وعبوره شمال إسبانيا كإعصار ضعيف، توقف غلوريا لعدة أيام فوق غرب البحر الأبيض المتوسط، مما أدى إلى هطول أمطار غزيرة وتساقط ثلوج ورياح عاتية في العديد من المناطق عبر جنوب أوروبا وشمال إفريقيا. تضرر جنوب شرق إسبانيا وجزر البليار بشكل خاص من الفيضانات المرتبطة بغلوريا في الفترة ما بين 19 و21 يناير. وفي جميع أنحاء إسبانيا، قُتل 13 شخصًا بينما لا يزال أربعة آخرون في عداد المفقودين.</p></section>
+<section class="part"><h2>تاريخ الأرصاد الجوية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gloria_2020_track.png/330px-Gloria_2020_track.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Map plotting the track of Gloria according to the Ocean Prediction Center@media all and (max-width:500px){}Map keySaffir–Simpson scale Tropical depression (≤38 mph, ≤62 km/h) Tropical storm (39–73 mph, 63–118 km/h) Category 1 (74–95 mph, 119–153 km/h) Category 2 (96–110 mph, 154–177 km/h) Category 3 (111–129 mph, 178–208 km/h) Category 4 (130–156 mph, 209–251 km/h) Category 5 (≥157 mph, ≥252 km/h) Unknown Storm type Tropical cyclone Subtropical cyclone Extratropical cyclone, remnant low, tropical disturbance, or monsoon depression - DarkShadowTNT, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Gloria_2020_track.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تمت الإشارة إلى النظام الذي سيصبح في النهاية Storm Gloria لأول مرة على أنه مجمع متطور لأنظمة الضغط المنخفض فوق وسط الولايات المتحدة في 9 يناير؛ أقوى هذه المنظمات تم تنظيمها بما يكفي ليتم تسميتها بعاصفة الشتاء إشعياء بواسطة قناة الطقس في وقت لاحق من ذلك اليوم. تم حفر حوض كبير مرتبط بإشعياء في جنوب غرب الولايات المتحدة اعتبارًا من 10 يناير، مما يوفر طريقًا للهواء البارد الذي استقر فوق كندا ليتحرك جنوبًا ويصطدم بالهواء الدافئ الرطب المتحرك شمالًا من خليج المكسيك. في القطاع الدافئ من النظام، تطورت عواصف رعدية شديدة وأعاصير عبر جنوب وسط الولايات المتحدة في صباح يوم 10 يناير. واصل إشعياء التطور والتكثيف أثناء تحركه شرقًا عبر الولايات المتحدة قبل أن يخرج إلى شمال المحيط الأطلسي في 13 يناير.</p></section>
+<section class="part"><p>وبعد توقفه قبالة سواحل أمريكا الشمالية لعدة أيام، تم الإشارة إلى النظام لأول مرة على أنه إعصار إيلكا من قبل جامعة برلين الحرة - التي تحدد جميع مناطق الضغط المنخفض التي تؤثر على أوروبا - في 17 يناير، بينما كان يتحرك بثبات شرقًا عبر المحيط الأطلسي المفتوح. بدأت وكالة الأرصاد الجوية الإسبانية AEMET، في إصدار تحذيرات بشأن العاصفة غلوريا في 18 يناير، بينما كان النظام يقترب من شبه الجزيرة الأيبيرية. بعد التوجه نحو الجنوب الشرقي ودخول خليج بسكاي، جلوريا وصلت بعد ذلك إلى اليابسة بالقرب من سانتاندر في شمال إسبانيا في 19 يناير.</p></section>
+<section class="part"><p>وسرعان ما مر جلوريا فوق شمال إسبانيا كإعصار ضعيف ثم خرج إلى غرب البحر الأبيض المتوسط، حيث توقف لعدة أيام. بعد أن ظلت ثابتة تقريبًا بالقرب من جزر البليار لمدة 48 ساعة تقريبًا، بدأت غلوريا في الانجراف ببطء جنوبًا ثم غربًا، مروراً بمضيق جبل طارق وشمال المغرب في 22 يناير قبل أن تخرج إلى أقصى شرق المحيط الأطلسي في 23 يناير. بعد أن حلق لعدة أيام بعيدًا عن الشاطئ إلى جنوب وغرب البرتغال، تبددت جلوريا في 25 يناير قبالة الساحل الجنوبي للبلاد.</p></section>
+<section class="part"><h2>اسبانيا</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Pont_del_Petroli_despr%C3%A9s_del_temporal_Gl%C3%B2ria_%28cropped%29.jpg/250px-Pont_del_Petroli_despr%C3%A9s_del_temporal_Gl%C3%B2ria_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Damage to Pont del Petroli, a commercial pier near Barcelona. - Joan GarciaBadalona, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Pont_del_Petroli_despr%C3%A9s_del_temporal_Gl%C3%B2ria_%28cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/44/David_i_Goliat_-_caigut_per_borrasca_Gloria_-_3.jpg/250px-David_i_Goliat_-_caigut_per_borrasca_Gloria_-_3.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Wind damage from Storm Gloria in Barcelona. - Toniher, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:David_i_Goliat_-_caigut_per_borrasca_Gloria_-_3.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>بعد عبور المحيط الأطلسي بسرعة، وصلت جلوريا إلى اليابسة في شمال إسبانيا في 19 يناير مصحوبة برياح شديدة وأمطار غزيرة، والتي تفاقمت بسبب توقف النظام قبالة الساحل الشرقي لإسبانيا بعد وقت قصير من وصولها إلى اليابسة. تسببت الأمطار الغزيرة في حدوث فيضانات وانهيارات طينية واسعة النطاق، مما أسفر عن مقتل 14 شخصًا في جميع أنحاء البلاد وفقد ثلاثة آخرين. عبر جزر البليار، وخاصة في مايوركا، تسببت الرياح العاتية التاريخية في أضرار واسعة النطاق للمنازل، وتم إخلاء العديد من القرى. وتأثرت كل من كاتالونيا وفالنسيا ومورسيا والأندلس في البر الرئيسي الجنوبي الشرقي بمجاميع هطول الأمطار القياسية، وتساقط الثلوج بغزارة والعواصف الثلجية على الأراضي المرتفعة.</p></section>
+<section class="part"><p>وفي ألكوي، أليكانتي، قُتلت امرأة تبلغ من العمر 75 عامًا عندما تسببت الرياح العاتية في انهيار منزلها بينما كانت بداخله تحتمي من العاصفة. قُتل رجل يبلغ من العمر 50 عامًا في لاميتلا دي مار بكاتالونيا بعد أن جرفته المياه بعيدًا عن الشاطئ أثناء الصيد، بينما تم اكتشاف جثة رجل داخل سيارة جرفتها الفيضانات في بلدة كاباسيس القريبة. في أفيلا، قُتل رجل يبلغ من العمر 63 عامًا بسبب تطاير بلاط السقف.</p></section>
+<section class="part"><p>تسببت جلوريا أيضًا في حدوث عاصفة قوية تسببت في فيضانات على طول الساحل الشرقي للبر الرئيسي لإسبانيا. تم الإبلاغ عن أسوأ فيضانات ساحلية حول دلتا نهر إيبرو جنوب برشلونة، حيث اجتاحت العاصفة ما يصل إلى 3 كيلومترات (1.9 ميل) إلى الداخل عبر حقول الأرز المنخفضة. وفي يوريت دي مار وتوسا دي مار، تحركت رغوة البحر التي اثارتها الرياح العاتية إلى الداخل من الشاطئ، مما أدى إلى سد الشوارع. في ميناء برشلونة، تحطمت الأمواج بارتفاع يصل إلى 7 أمتار (23 قدمًا) فوق الدفاعات، مما أدى إلى إغراق الممتلكات الساحلية؛ تحررت عدة قوارب من مراسيها، وغرق واحد على الأقل بالكامل. ولا يزال شخصان، أحدهما مواطن بريطاني، في عداد المفقودين بعد جرهما إلى البحر في جزيرة إيبيزا.</p></section>
+<section class="part"><p>تسبب تساقط الثلوج بغزارة في مشاكل على الأراضي المرتفعة في الداخل. تم إغلاق مطار أليكانتي بعد أن أدى تساقط الثلوج بكثافة إلى سد المدرج، بينما تم الإبلاغ عن تساقط ثلوج كثيفة أيضًا فوق جبال البرانس وبالقرب من مدريد وفالنسيا، حيث توفيت امرأة بلا مأوى تبلغ من العمر 54 عامًا بسبب انخفاض حرارة الجسم. تم الإبلاغ عن حالة وفاة أخرى مرتبطة بانخفاض حرارة الجسم في مويكسنت، في حين أدت ظروف العاصفة الثلجية إلى وفاة شخص واحد في حادث سير في أستورياس. وتسببت الظروف الجوية القاسية في إغلاق المدارس على نطاق واسع، حيث تغيب 130 ألف طالب عن الفصول الدراسية في جميع أنحاء كاتالونيا وحدها.</p></section>
+<section class="part"><h2>فرنسا</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/20200122_-_Tech_crue_4.jpg/250px-20200122_-_Tech_crue_4.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Heavy rainfall caused flooding of several rivers in southern France, including the River Tech. - Fabricio Cardenas, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:20200122_-_Tech_crue_4.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>كانت العاصفة غلوريا أسوأ عاصفة تؤثر على مقاطعة بيرينيه أورينتاليس في جنوب فرنسا منذ يناير 1982. تم الإبلاغ عن فيضانات في مقاطعة بيرينيه أورينتاليس في جنوب فرنسا بين 19 و21 يناير، حيث توقفت غلوريا قبالة الشاطئ إلى الجنوب مباشرةً. وتم نشر العشرات من رجال الشرطة ورجال الإطفاء الإضافيين في المنطقة، وتم إغلاق الطريق السريع A9 كإجراء احترازي قبل وصول غلوريا.</p></section>
+<section class="part"><p>تم إصدار تحذيرات من الفيضانات الحمراء، وهو أعلى مستوى، قبل العاصفة لنهري Aude وAgly، وامتدت لاحقًا لتشمل أيضًا نهري Ariège وHers-Vif؛ كما تم الإبلاغ عن فيضانات على طول نهر تك. أدت الفيضانات الشديدة في الأنهار والانهيارات الأرضية إلى إخلاء 2000 منزل في جنوب فرنسا. وتسببت الرياح العاتية والفيضانات في انقطاع إمدادات الكهرباء، مما أدى إلى انقطاع الكهرباء عن 23 ألف منزل في ذروة العاصفة.</p></section>
+<section class="part"><p>تم إغلاق الطريق الوطني N116 بين Fontpédrouse وMont-Louis بعد أن تسببت الأمطار الغزيرة في حدوث انهيار أرضي أدى إلى سد قناة الري المجاورة للطريق، مما تسبب لاحقًا في إغلاق الطريق بسبب الفيضانات. وتسببت هذه الفيضانات في حدوث المزيد من الانهيارات الأرضية على طول الطريق، والتي بدورها تسببت في أضرار جسيمة لسطح الطريق؛ وظل مغلقًا لأكثر من ثلاثة أسابيع بعد العاصفة لإصلاح الانهيارات الأرضية.</p></section>
+<section class="part"><h2>السجلات</h2></section>
+<section class="part"><p>سجلت العاصفة غلوريا العديد من سجلات الأرصاد الجوية في إسبانيا عبر مجموعة من الفئات. بين 19 و23 يناير، سجلت سبع محطات أرصاد جوية منفصلة في جميع أنحاء البلاد أكثر من 300 ملم (12 بوصة) من الأمطار. خلال هذه الفترة الزمنية، سجلت المحطة في باركس أعلى إجمالي قدره 433 ملم (17.0 بوصة)، أي أكثر من أربعة أضعاف إجمالي متوسط ​​هطول الأمطار الشهري لشهر يناير في هذا الموقع. في مطار مالقة، تم تسجيل 21 ملم (0.83 بوصة) من الأمطار في ساعة واحدة، و265 ملم (10.4 بوصة) في المجموع بين 22 و25 يناير. سجلت العاصفة غلوريا أرقامًا قياسية جديدة لهطول الأمطار في محطتي الأرصاد الجوية داروكا وطرطوشة والتي كانت أكثر من ضعف الرقم القياسي السابق.</p></section>
+<section class="part"><p>في 20 يناير، وصلت ارتفاعات الأمواج الكبيرة في غرب البحر الأبيض المتوسط - وهو مقياس لمتوسط ارتفاع الثلث الأعلى من أي مجموعة من الأمواج - إلى 8.44 مترًا (27.7 قدمًا) عند عوامة قبالة ساحل فالنسيا، محطمة الرقم القياسي السابق لارتفاع الموجة الكبير لكامل البحر الأبيض المتوسط البالغ 8.15 مترًا (26.7 قدمًا) المسجل بالقرب من ماهون في يناير 2003. وبما أن هذه قيمة متوسطة، فقد كانت ارتفاعات الأمواج الفردية أعلى من ذلك - عوامة بالقرب من سجلت Dragonera أقصى ارتفاع للموجة يبلغ 14.2 مترًا (47 قدمًا) أثناء العاصفة.</p></section>
+<section class="part"><p>في فيلافرانكا، تساقطت ثلوج بارتفاع 86 سم (34 بوصة) في 21 يناير وحده، محطمة الرقم القياسي الوطني الإسباني لأكبر تساقط ثلوج مسجل خلال فترة 24 ساعة؛ بلغ هذا سابقًا 80 سم (31 بوصة) في نفس الموقع، وتم تسجيله في 7 مارس 1968. وفي 21 يناير أيضًا، تم تسجيل 3035 ضربة صاعقة في مجتمع بلنسية وحده، وهو أعلى عدد من ضربات البرق اليومية على الإطلاق لتلك المقاطعة.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="1996-oman-cyclone">1996 Oman cyclone</a></div></div></div>
+
+<div class="rate" data-k="storm-gloria" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Storm_Gloria" target="_blank" rel="noopener">Wikipedia &mdash; Storm Gloria</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: NASA Worldview, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Storm_Gloria" target="_blank" rel="noopener">ويكيبيديا &mdash; Storm Gloria</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: NASA Worldview, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

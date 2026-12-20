@@ -1,0 +1,301 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Treetops Hotel" data-title-ar="Treetops Hotel"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Treetops Hotel &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/treetops-hotel"><meta property="og:url" content="https://strange-history.pages.dev/treetops-hotel"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Treetops Hotel"><meta property="og:description" content="First opened in November 1932 by Eric Sherbrooke Walker, it was built into the tops of the trees of Aberdare National Park as a treehouse, offering the guests a close view of the local wildlife.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/1/1e/Treetops.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Great fires" data-ar="الحرائق الكبرى">Great fires</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Treetops.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Great fires" data-ar="الحرائق الكبرى">Great fires</div><h1 data-en="Treetops Hotel" data-ar="Treetops Hotel">Treetops Hotel</h1>
+<p class="hook" data-en="Treetops Hotel is a hotel in Aberdare National Park in Kenya ten miles (16 km) from the township of Nyeri, 1,966 metres (6,450 ft) above sea level on the Aberdare Range and in sight of Mount Kenya." data-ar="">Treetops Hotel is a hotel in Aberdare National Park in Kenya ten miles (16 km) from the township of Nyeri, 1,966 metres (6,450 ft) above sea level on the Aberdare Range and in sight of Mount Kenya.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>6 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,532 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Treetops Hotel is a hotel in Aberdare National Park in Kenya ten miles (16 km) from the township of Nyeri, 1,966 metres (6,450 ft) above sea level on the Aberdare Range and in sight of Mount Kenya. First opened in November 1932 by Eric Sherbrooke Walker, it was built into the tops of the trees of Aberdare National Park as a treehouse, offering the guests a close view of the local wildlife. The idea was to provide a machan (hunting platform on a tree during shikar in India) experience in relative safety and comfort. From the original modest two-room tree house built into the top of a tree, it grew into a 35-room hotel. The original structure was replaced by a larger structure, also in the tree, but additionally supported on legs; this was burnt down by the Kenya Land and Freedom Army (KLFA) in 1954 during the Mau Mau Uprising. The hotel was rebuilt near the same waterhole and became fashionable for wealthy clientele. It includes observation lounges and ground-level photographic hides from which guests can observe the local wildlife at the nearby waterholes.</p></section>
+<section class="part"><p>Treetops is where Elizabeth II (then Princess Elizabeth) was staying in 1952 when she acceded to the thrones of the United Kingdom and the other Commonwealth realms, upon the death in England of her father, King George VI.</p></section>
+<section class="part"><h2>Beginnings</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1935_from_Treetops_071.jpg/250px-1935_from_Treetops_071.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The view of the waterholes from Treetops, 1935 - RobinClay, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:1935_from_Treetops_071.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/1935_Treetops_071.jpg/250px-1935_Treetops_071.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The first structure, photographed in 1935 - RobinClay, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:1935_Treetops_071.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/1935_Treetops_082_%283%29.jpg/250px-1935_Treetops_082_%283%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Treetops in 1935 - RobinClay, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:1935_Treetops_082_%283%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/86/1935_Treetops.jpg/250px-1935_Treetops.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Treetops in 1935, in context - RobinClay, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:1935_Treetops.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The original idea of Major Eric Sherbrooke Walker, who owned land in the Aberdare Range, was to build a treehouse for his wife Lady Bettie. The idea grew, and in 1932 the couple oversaw the construction of a two-room treehouse in a huge 300-year-old fig tree well away from Nyeri itself; this was intended as an adjunct facility to the Outspan Hotel in Nyeri, which they had also built and owned. Initial construction was hampered by the presence of wild animals, as the treehouse was purposely built beside animal trails leading to a nearby waterhole. Labourers and supervisors were often chased away by wild animals, which led to increased labour costs.</p></section>
+<section class="part"><p>This first structure was open only on Wednesday nights as a night-viewing platform for guests staying at the Outspan Hotel; although beds were provided, these were intended for resting or dozing, rather than sleeping. Rising demand prompted the Walkers to expand to accommodate more visitors. The visit of Princess Elizabeth and her husband Prince Philip, Duke of Edinburgh in 1952 included a visit to Treetops as personal guests of the Walkers. The Treetops was reinforced, and its capacity increased to four rooms, including one for a resident hunter.</p></section>
+<section class="part"><h2>Royal visit</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Treetops_Plaque.jpg/250px-Treetops_Plaque.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Commemorative Plaque at the Treetops Hotel (2005) - User:Mikerigg, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Treetops_Plaque.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The visit of Princess Elizabeth and her husband Prince Philip, Duke of Edinburgh to Kenya in 1952 included a visit to Treetops as personal guests of the Walkers. The visit cemented the fame of the Treetops. The princess&#x27; stay, which coincided with the death of her father King George VI on the night of 5–6 February 1952, and consequently her succession to the throne, involved the Treetops in the worldwide publicity surrounding these events. The same night, before the event was known, Sir Horace Hearne, then Chief Justice of Kenya, had escorted the princess and her husband, Prince Philip, to a state dinner at Treetops. After word of George VI&#x27;s death reached the new Queen the following day – when she had already left Treetops and was by this time at Sagana Lodge – she returned immediately to Britain. She was the first British monarch since King George I to be outside the country at the moment of succession.</p></section>
+<section class="part"><p>The renowned hunter Jim Corbett, who was invited by the princess to accompany them during their stay there, wrote in the visitors&#x27; book:</p></section>
+<section class="part"><p>For the first time in the history of the world, a young girl climbed into a tree one day a Princess and after having what she described as her most thrilling experience she climbed down from the tree next day a Queen – God bless her.</p></section>
+<section class="part"><p>Corbett, the resident &quot;hunter&quot; at Treetops, also wrote about the visit in his final book Tree Tops, which was published by the Oxford University Press in October 1955, six months after Corbett&#x27;s death (19 April 1955). Archival footage of the royal visit has also survived. Queen Elizabeth II made a return visit in 1983.</p></section>
+<section class="part"><h2>Political unrest</h2></section>
+<section class="part"><p>The Mau Mau Uprising, which began as a protest in 1951 and 1952 of British control in the Kikuyu homeland quickly became a violent uprising. It was suppressed by the British over the period 1952–1956. In 1953, the Aberdare forest provided refuge to many hundreds of Mau Mau rebels, led by Dedan Kimathi. In June 1953, the entire region was declared off-limits for Africans, and orders to shoot Africans on sight were set in place. A major military operation in late 1953 (&quot;Operation Blitz&quot;) left 125 guerillas dead. This was followed in January 1954 by &quot;Operation Hammer&quot;, led by the King&#x27;s African Rifles, which however failed to encounter many guerillas as most had already left the area. As a protest against the shoot-on-sight orders, and repeated military action, Mau Mau rebels burnt down the Treetops Hotel (which acted as a lookout for the King&#x27;s African Rifles) on 27 May 1954 in a contentious military action or act of terror. The incident took place as the uprising was slowly being brought to an end by British military action.</p></section>
+<section class="part"><h2>Second structure and enlargement</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/1940_Treetops.jpg/250px-1940_Treetops.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The second structure, on one level - RobinClay, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:1940_Treetops.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Treetops was rebuilt in a nearby chestnut tree overlooking the same waterhole and salt lick near the elephant migration pathway to Mount Kenya. The facility became so popular that rising demand required a new, larger structure, and this was supported further by poles as well as the tree itself.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/67/19520203_Treetops_237.jpg/250px-19520203_Treetops_237.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Two-level structure - RobinClay, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:19520203_Treetops_237.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Further demand required the Walkers to accommodate more visitors. Treetops had another level added, and was reinforced - see picture below right. Its capacity was increased to four rooms, including one for a resident hunter.</p></section>
+<section class="part"><h2>Recent years</h2></section>
+<section class="part"><p>Further increased demand flowing from the publicity surrounding the Queen&#x27;s accession there, the name Treetops was transferred, with the addition of the word &quot;Hotel&quot; to a new 35-room structure on additional stilt supports. It had four decks and a rooftop viewing platform. Due to the quick change in profile of the rustic tree lodge, National Geographic ran an article A New Look at Kenya&#x27;s &quot;Treetops&quot; in October 1956.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/View_of_Treetops.JPG/250px-View_of_Treetops.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The view of the waterholes from the Treetops Hotel - ASH, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:View_of_Treetops.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Treetops&#x27; popularity was additionally due to its &quot;no see, no pay&quot; policy during their early years – a common business policy on safaris, where guests were not charged for services if they failed to see any big game. Visitors could observe the wildlife from the top deck, the viewing windows in the communal space, or from ground level hides. They could also take motor tours from the Treetops. While on overnight destination, only overnight luggage was allowed, with visitors being driven in from the Outspan Hotel for the night. Other facilities included a thousand-watt artificial moon used to illuminate animals at the waterhole during darkness. Another unusual restriction at the Treetops was a low-decibel noise-level restriction due to the hearing sensitivity of many animals; this included a ban on all hard-soled footwear.</p></section>
+<section class="part"><p>The hotel closed in October 2021; it had been unable to host any guests for over a year due to a drop in tourism caused by the COVID-19 pandemic. It reopened in August 2024 during a ceremony which was attended by Deputy President Rigathi Gachagua and other dignitaries, including British High Commissioner Neil Wigan.</p></section>
+<section class="part"><h2>Management</h2></section>
+<section class="part"><p>In 1966, when Eric Walker was 79, he sold the Outspan Hotel, and with it, Treetops, to the Block Hotel group. Eric Walker died in 1976, aged 89. Aberdare Safari Hotels acquired the two properties in 1978. Following the success of Treetops, another treetop lodge – the Shimba, was opened by the Aberdare Safari Hotels group in the Shimba Hills National Reserve.</p></section>
+<section class="part"><p>Aberdare Safari Hotels embarked on an initiative dubbed &quot;Return the Bush&quot; in conjunction with the Kenya Wildlife Service. The initiative involved the rehabilitation of 125 hectares (310 acres) of the Aberdare National Park, that had been degraded by the impact of the fenced-in elephant population on the ecosystem. Electric fencing for the paddock covering an area of 16.5 ha (41 acres) around the lodge was installed. The paddocking allowed reforestation as well as the natural regeneration of the local flora within the paddock.</p></section>
+<section class="part"><h2>Notable visitors</h2></section>
+<section class="part"><p>Famous personalities who have visited the Treetops include Charlie Chaplin, Joan Crawford and Lord Mountbatten, and a return visit by Elizabeth II in 1983.</p></section>
+<section class="part"><p>Lord Baden-Powell, founder of the Boy Scouts movement, was a resident of Nyeri and a frequent visitor to Treetops. In 1938, he commissioned a cottage on the grounds of The Outspan Hotel, which he named Paxtu. The final resting place of Lord and Lady Baden-Powell is located nearby. Jim Corbett — hunter, conservationist, and author — who accompanied Elizabeth II during her stay at Treetops on 6 February 1952, lived in the same house as Baden-Powell, and is buried nearby, next to Lord Baden-Powell and his wife Olave, Lady Baden-Powell.</p></section>
+<section class="part"><p>Author Willard Price visited while researching his novel Safari Adventure.</p></section>
+<section class="part"><p>Paul McCartney and Beatles roadie Mal Evans stayed at the hotel while on safari in 1966. Returning from the safari trip, McCartney stated that he came up with the concept of &quot;Sgt. Pepper&#x27;s Lonely Hearts Club Band&quot; on the flight from Nairobi to London.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>فندق تريتوبس هو فندق يقع في حديقة أبيردار الوطنية في كينيا على بعد عشرة أميال (16 كم) من بلدة نييري، على ارتفاع 1,966 مترًا (6,450 قدمًا) فوق مستوى سطح البحر على سلسلة جبال أبيردار وعلى مرمى البصر من جبل كينيا. تم افتتاحه لأول مرة في نوفمبر 1932 على يد إريك شيربروك ووكر، وتم بناؤه على قمم أشجار منتزه أبيردار الوطني كمنزل شجرة، مما يوفر للضيوف إطلالة قريبة على الحياة البرية المحلية. كانت الفكرة هي توفير تجربة ماشان (منصة صيد على شجرة أثناء شيكار في الهند) في أمان وراحة نسبيين. من منزل الشجرة الأصلي المتواضع المكون من غرفتين والمبني في أعلى شجرة، تطور إلى فندق مكون من 35 غرفة. تم استبدال الهيكل الأصلي بهيكل أكبر، موجود أيضًا في الشجرة، ولكنه مدعوم بشكل إضافي على الأرجل؛ تم إحراق هذا من قبل جيش الأرض والحرية الكيني (KLFA) في عام 1954 أثناء انتفاضة ماو ماو. أعيد بناء الفندق بالقرب من نفس حفرة المياه وأصبح عصريًا للعملاء الأثرياء. ويشمل صالات مراقبة ومخبأة للتصوير الفوتوغرافي على مستوى الأرض حيث يمكن للضيوف مراقبة الحياة البرية المحلية في آبار المياه القريبة.</p></section>
+<section class="part"><p>تريتوبس هو المكان الذي كانت تقيم فيه إليزابيث الثانية (الأميرة إليزابيث آنذاك) في عام 1952 عندما اعتلت عروش المملكة المتحدة وممالك الكومنولث الأخرى، بعد وفاة والدها الملك جورج السادس في إنجلترا.</p></section>
+<section class="part"><h2>البدايات</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1935_from_Treetops_071.jpg/250px-1935_from_Treetops_071.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The view of the waterholes from Treetops, 1935 - RobinClay, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:1935_from_Treetops_071.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/1935_Treetops_071.jpg/250px-1935_Treetops_071.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The first structure, photographed in 1935 - RobinClay, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:1935_Treetops_071.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/1935_Treetops_082_%283%29.jpg/250px-1935_Treetops_082_%283%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Treetops in 1935 - RobinClay, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:1935_Treetops_082_%283%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/86/1935_Treetops.jpg/250px-1935_Treetops.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Treetops in 1935, in context - RobinClay, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:1935_Treetops.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>كانت الفكرة الأصلية للرائد إريك شيربروك ووكر، الذي كان يمتلك أرضًا في سلسلة جبال أبيردار، هي بناء منزل شجرة لزوجته الليدي بيتي. نمت الفكرة، وفي عام 1932 أشرف الزوجان على بناء منزل شجرة من غرفتين في شجرة تين ضخمة يبلغ عمرها 300 عام بعيدًا عن نييري نفسها؛ كان المقصود من هذا أن يكون مرفقًا مساعدًا لفندق Outspan في Nyeri، والذي قاموا ببنائه وامتلاكه أيضًا. تم إعاقة البناء الأولي بسبب وجود الحيوانات البرية، حيث تم بناء بيت الشجرة عمدا بجانب مسارات الحيوانات المؤدية إلى حفرة مياه قريبة. وكثيراً ما كانت الحيوانات البرية تطرد العمال والمشرفين، مما أدى إلى زيادة تكاليف العمالة.</p></section>
+<section class="part"><p>كان هذا المبنى الأول مفتوحًا فقط في ليالي الأربعاء كمنصة مشاهدة ليلية للضيوف المقيمين في فندق Outspan. على الرغم من توفير الأسرة، إلا أنها كانت مخصصة للراحة أو النوم، بدلاً من النوم. دفع الطلب المتزايد شركة Walkers إلى التوسع لاستيعاب المزيد من الزوار. تضمنت زيارة الأميرة إليزابيث وزوجها الأمير فيليب دوق إدنبرة عام 1952 زيارة تريتوبس كضيوف شخصيين على ووكرز. تم تعزيز رؤوس الأشجار، وزادت سعتها إلى أربع غرف، بما في ذلك غرفة للصياد المقيم.</p></section>
+<section class="part"><h2>الزيارة الملكية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Treetops_Plaque.jpg/250px-Treetops_Plaque.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Commemorative Plaque at the Treetops Hotel (2005) - User:Mikerigg, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Treetops_Plaque.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تضمنت زيارة الأميرة إليزابيث وزوجها الأمير فيليب دوق إدنبرة إلى كينيا في عام 1952 زيارة تريتوبس كضيوف شخصيين على ووكرز. عززت الزيارة شهرة Treetops. إن إقامة الأميرة، التي تزامنت مع وفاة والدها الملك جورج السادس ليلة 5-6 فبراير 1952، وبالتالي خلافتها على العرش، أشركت Treetops في الدعاية العالمية المحيطة بهذه الأحداث. في الليلة نفسها، قبل الإعلان عن الحدث، اصطحب السير هوراس هيرن، رئيس قضاة كينيا آنذاك، الأميرة وزوجها الأمير فيليب إلى مأدبة عشاء رسمية في تريتوبس. بعد أن وصلت أنباء وفاة جورج السادس إلى الملكة الجديدة في اليوم التالي - عندما كانت قد غادرت تريتوبس بالفعل وكانت في ذلك الوقت في ساجانا لودج - عادت على الفور إلى بريطانيا. وكانت أول ملكة بريطانية منذ الملك جورج الأول تكون خارج البلاد لحظة الخلافة.</p></section>
+<section class="part"><p>وكتب الصياد الشهير جيم كوربيت، الذي دعته الأميرة لمرافقتهم أثناء إقامتهم هناك، في كتاب الزوار:</p></section>
+<section class="part"><p>لأول مرة في تاريخ العالم، تسلقت فتاة صغيرة شجرة ذات يوم وهي أميرة، وبعد أن خاضت ما وصفته بتجربتها الأكثر إثارة، نزلت من الشجرة في اليوم التالي كملكة - بارك الله فيها.</p></section>
+<section class="part"><p>كوربيت، "الصياد" المقيم في تريتوبس، كتب أيضًا عن الزيارة في كتابه الأخير قمم الأشجار، والذي نشرته مطبعة جامعة أكسفورد في أكتوبر 1955، بعد ستة أشهر من وفاة كوربيت (19 أبريل 1955). كما نجت أيضًا لقطات أرشيفية للزيارة الملكية. قامت الملكة إليزابيث الثانية بزيارة عودة في عام 1983.</p></section>
+<section class="part"><h2>الاضطرابات السياسية</h2></section>
+<section class="part"><p>انتفاضة ماو ماو، التي بدأت كاحتجاج في عامي 1951 و1952 ضد السيطرة البريطانية على موطن الكيكويو، سرعان ما تحولت إلى انتفاضة عنيفة. تم قمعها من قبل البريطانيين خلال الفترة 1952-1956. في عام 1953، وفرت غابة أبيردار ملجأً لمئات من متمردي الماو ماو، بقيادة ديدان كيماثي. في يونيو 1953، أُعلن أن المنطقة بأكملها محظورة على الأفارقة، وصدرت أوامر بإطلاق النار على الأفارقة فور رؤيتهم. أدت عملية عسكرية كبرى في أواخر عام 1953 ("العملية الخاطفة") إلى مقتل 125 من رجال حرب العصابات. تبع ذلك في يناير 1954 "عملية المطرقة" بقيادة بنادق الملك الأفريقية، والتي فشلت في مواجهة العديد من رجال حرب العصابات لأن معظمهم غادروا المنطقة بالفعل. احتجاجًا على أوامر إطلاق النار فورًا والعمل العسكري المتكرر، قام متمردو ماو ماو بإحراق فندق تريتوبس (الذي كان بمثابة نقطة مراقبة لبنادق الملك الأفريقية) في 27 مايو 1954 في عمل عسكري مثير للجدل أو عمل إرهابي. وقع الحادث بينما كانت الانتفاضة على وشك الانتهاء ببطء من خلال العمل العسكري البريطاني.</p></section>
+<section class="part"><h2>الهيكل الثاني والتوسيع</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/1940_Treetops.jpg/250px-1940_Treetops.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The second structure, on one level - RobinClay, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:1940_Treetops.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>أعيد بناء رؤوس الأشجار في شجرة كستناء قريبة تطل على نفس حفرة المياه ولعق الملح بالقرب من مسار هجرة الأفيال إلى جبل كينيا. أصبحت المنشأة شائعة جدًا لدرجة أن الطلب المتزايد تطلب هيكلًا جديدًا أكبر حجمًا، وكان هذا مدعومًا بشكل أكبر بالأعمدة بالإضافة إلى الشجرة نفسها.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/6/67/19520203_Treetops_237.jpg/250px-19520203_Treetops_237.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Two-level structure - RobinClay, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:19520203_Treetops_237.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>تطلب المزيد من الطلب من Walkers استيعاب المزيد من الزوار. تمت إضافة مستوى آخر إلى رؤوس الأشجار وتم تعزيزه - انظر الصورة أدناه على اليمين. تمت زيادة سعته إلى أربع غرف، بما في ذلك غرفة للصياد المقيم.</p></section>
+<section class="part"><h2>السنوات الأخيرة</h2></section>
+<section class="part"><p>بسبب زيادة الطلب المتزايد بسبب الدعاية المحيطة بانضمام الملكة هناك، تم نقل اسم Treetops، مع إضافة كلمة "فندق" إلى الهيكل الجديد المكون من 35 غرفة على دعامات إضافية. كان يحتوي على أربعة طوابق ومنصة عرض على السطح. نظرًا للتغير السريع في المظهر الجانبي لكوخ الشجرة الريفي، نشرت ناشيونال جيوغرافيك مقالًا بعنوان "نظرة جديدة على رؤوس الأشجار" في كينيا في أكتوبر 1956.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/View_of_Treetops.JPG/250px-View_of_Treetops.JPG?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The view of the waterholes from the Treetops Hotel - ASH, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:View_of_Treetops.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>ترجع شعبية Treetops بالإضافة إلى ذلك إلى سياسة "لا رؤية ولا دفع" خلال سنواتها الأولى - وهي سياسة عمل مشتركة في رحلات السفاري، حيث لا يتم تحصيل رسوم من الضيوف مقابل الخدمات إذا فشلوا في مشاهدة أي لعبة كبيرة. يمكن للزوار مراقبة الحياة البرية من السطح العلوي، أو نوافذ المشاهدة في المساحة المشتركة، أو من جلود مستوى الأرض. يمكنهم أيضًا القيام بجولات بالسيارات من Treetops. أثناء وجودك في الوجهة الليلية، سُمح فقط بالأمتعة الليلية، مع نقل الزوار من فندق Outspan طوال الليل. وشملت المرافق الأخرى قمرًا صناعيًا بقدرة ألف واط يستخدم لإضاءة الحيوانات عند حفرة المياه أثناء الظلام. كان هناك قيد آخر غير عادي في Treetops وهو تقييد مستوى الضوضاء المنخفض بالديسيبل بسبب حساسية السمع لدى العديد من الحيوانات؛ وشمل ذلك فرض حظر على جميع الأحذية ذات النعال الصلبة.</p></section>
+<section class="part"><p>تم إغلاق الفندق في أكتوبر 2021؛ لم تتمكن من استضافة أي ضيوف لأكثر من عام بسبب انخفاض السياحة بسبب جائحة كوفيد -19. أعيد افتتاحه في أغسطس 2024 خلال حفل حضره نائب الرئيس ريغاتي جاتشاغوا وشخصيات بارزة أخرى، بما في ذلك المفوض السامي البريطاني نيل ويجان.</p></section>
+<section class="part"><h2>الإدارة</h2></section>
+<section class="part"><p>في عام 1966، عندما كان إريك ووكر يبلغ من العمر 79 عامًا، باع فندق Outspan ومعه Treetops إلى مجموعة Block Hotel. توفي إريك ووكر في عام 1976 عن عمر يناهز 89 عامًا. استحوذت فنادق أبيردار سفاري على العقارين في عام 1978. وبعد نجاح تريتوبس، افتتحت مجموعة فنادق أبيردار سفاري نزلًا آخر على قمة الشجرة - شيمبا، في محمية شيمبا هيلز الوطنية.</p></section>
+<section class="part"><p>شرعت فنادق Aberdare Safari في مبادرة أطلق عليها اسم "Return the Bush" بالتعاون مع خدمة الحياة البرية في كينيا. تضمنت المبادرة إعادة تأهيل 125 هكتارًا (310 فدانًا) من حديقة أبيردار الوطنية، التي تدهورت بسبب تأثير أعداد الأفيال المسيجة على النظام البيئي. تم تركيب سياج كهربائي للمرعى الذي يغطي مساحة 16.5 هكتارًا (41 فدانًا) حول النزل. سمح الرعي بإعادة التشجير بالإضافة إلى التجديد الطبيعي للنباتات المحلية داخل الرعي.</p></section>
+<section class="part"><h2>الزوار البارزين</h2></section>
+<section class="part"><p>من الشخصيات الشهيرة التي زارت Treetops تشارلي شابلن، وجوان كروفورد، واللورد ماونتباتن، وزيارة العودة التي قامت بها إليزابيث الثانية في عام 1983.</p></section>
+<section class="part"><p>كان اللورد بادن باول، مؤسس حركة الكشافة، مقيمًا في نييري وزائرًا متكررًا إلى تريتوبس. في عام 1938، قام بتشييد كوخ على أراضي فندق The Outspan، والذي أطلق عليه اسم Paxtu. يقع المثوى الأخير للورد والسيدة بادن باول في مكان قريب. جيم كوربيت - صياد ومدافع عن البيئة ومؤلف - الذي رافق إليزابيث الثانية أثناء إقامتها في تريتوبس في 6 فبراير 1952، عاش في نفس المنزل الذي كان يعيش فيه بادن باول، ودُفن في مكان قريب بجوار اللورد بادن باول وزوجته أولاف، الليدي بادن باول.</p></section>
+<section class="part"><p>زارها المؤلف ويلارد برايس أثناء بحثه عن روايته Safari Adventure.</p></section>
+<section class="part"><p>بول مكارتني وبيتلز رودي مال إيفانز أقاموا في الفندق أثناء قيامهم برحلة سفاري في عام 1966. بعد عودته من رحلة السفاري، صرح مكارتني أنه توصل إلى مفهوم "فرقة نادي الرقيب بيبر لونلي هارتس" على متن الرحلة من نيروبي إلى لندن.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="health-and-safety-executive">Health and Safety Executive</a></div></div></div>
+
+<div class="rate" data-k="treetops-hotel" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=-0.36,36.9006" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Treetops_Hotel" target="_blank" rel="noopener">Wikipedia &mdash; Treetops Hotel</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: The original uploader was Pradiptaray at English Wikipedia., CC BY-SA 2.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Treetops_Hotel" target="_blank" rel="noopener">ويكيبيديا &mdash; Treetops Hotel</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: The original uploader was Pradiptaray at English Wikipedia., CC BY-SA 2.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

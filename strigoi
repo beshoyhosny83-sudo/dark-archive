@@ -1,0 +1,295 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Strigoi" data-title-ar="Strigoi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strigoi &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/strigoi"><meta property="og:url" content="https://strange-history.pages.dev/strigoi"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Strigoi"><meta property="og:description" content="In 1909, Franz Hartmann mentioned in his article &quot;An Authenticated Vampire Story&quot;, published in The Occult Review, that peasant children from a village in the Carpathian Mountains started to die mysteriously.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Folklore" data-ar="الفولكلور">Folklore</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Folklore" data-ar="الفولكلور">Folklore</div><h1 data-en="Strigoi" data-ar="Strigoi">Strigoi</h1>
+<p class="hook" data-en="Strigoi in Romanian mythology are troubled spirits that are said to have risen from the grave." data-ar="">Strigoi in Romanian mythology are troubled spirits that are said to have risen from the grave.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>6 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,421 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Strigoi in Romanian mythology are troubled spirits that are said to have risen from the grave. They are attributed with the abilities to transform into a beast, become invisible, and to gain vitality from the blood of their victims. Bram Stoker&#x27;s Dracula may be a modern interpretation of the Strigoi through their historic links with vampirism.</p></section>
+<section class="part"><h2>Etymology</h2></section>
+<section class="part"><p>Strigòi is a Romanian word that originated from a root related to the Latin terms strix or striga with the addition of the augmentative suffix -oi (feminine -oaică). Otila Hedeşan notes that the same augmentative suffix appears in the related terms moroi and bosorcoi (borrowed from Hungarian boszorka) and considers this parallel derivation to indicate membership in the same &quot;mythological micro-system.&quot; The -oi suffix notably converts feminine terms to the masculine gender as well as often investing it with a complex mixture of augmentation and pejoration. The root has been related particularly to owls. Cognates are found throughout the Romance languages, such as the Italian words strega or the Venetian word strìga which mean &quot;witch&quot;. The Italian stregone even has the parallel cognate augmentative suffix and means &quot;sorcerer.&quot; In French, stryge means a bird-woman who sucks the blood of children. Jules Verne used the term &quot;stryges&quot; in Chapter II of his novel The Carpathian Castle, published in 1892. The Greek word strix, Polish strzyga, Hungarian sztriga, and the Albanian word shtriga are also cognate.</p></section>
+<section class="part"><p>In the late Roman period the word became associated with witches or a type of ill-omened nocturnal flying creature. A strix (Late Latin striga, Greek στρίγξ), referred to night-time entities that craved human flesh and blood, particularly infants&#x27;.</p></section>
+<section class="part"><p>It is related to the Romanian verb a striga, which means &quot;to scream&quot;.</p></section>
+<section class="part"><h2>Early reports</h2></section>
+<section class="part"><p>One of the earliest mentions of a historical strigoi is the story of Jure Grando Alilović (1579–1656) from the region of Istria. The villager is believed to have been the first real person described as a vampire because he was referred to as a strigoi, štrigon or štrigun in contemporary local records. Grando is supposed to have terrorized his former village sixteen years after his death. Eventually he was decapitated by the local priest and villagers. The Carniolan scientist Johann Weikhard von Valvasor wrote about Jure Grando Alilović&#x27;s life and afterlife in his extensive work The Glory of the Duchy of Carniola when he visited Kringa during his travels. This was the first written document on vampires. Grando was also mentioned in writings by Erasmus Francisci and Johann Joseph von Goerres (La mystique divine, naturelle, et diabolique, Paris 1855), whose story was much more elaborate, full of fantastic details to make the story more interesting and sensational. In modern times, the Croatian writer Boris Perić has researched the legend and written a book (The Vampire) on the story.</p></section>
+<section class="part"><p>Striga are mentioned by the Moldavian statesman and soldier Dimitrie Cantemir in his work Descriptio Moldaviae (1714–1716). He thought that the striga were mostly Moldavian and Transylvanian beliefs. However, he associated them with witches or warlocks rather than blood-drinking undead vampires. The book mentions dunking – a traditional test for witchcraft – as a method of identifying a striga.</p></section>
+<section class="part"><h2>Modern writings</h2></section>
+<section class="part"><p>An 1865 article on Transylvanian folklore by Wilhelm Schmidt describes the strigoi as nocturnal creatures that preyed on infants. He reports a tradition in which, upon the birth of a child, one tosses a stone behind oneself and exclaims &quot;This into the mouth of the strigoi!&quot;</p></section>
+<section class="part"><p>In 1909, Franz Hartmann mentioned in his article &quot;An Authenticated Vampire Story&quot;, published in The Occult Review, that peasant children from a village in the Carpathian Mountains started to die mysteriously. The villagers began to suspect a recently deceased count was a vampire, dwelling in his old fortress. Frightened villagers burned the castle to stop the deaths.</p></section>
+<section class="part"><h2>Communist era</h2></section>
+<section class="part"><p>In his book In Search of Dracula, The History of Dracula and Vampires, Radu Florescu mentions an event in 1969 in the city of Căpățâneni, where after the death of an old man, several family members began to die in suspicious circumstances. Unearthed, the corpse did not show signs of decomposition, his eyes were wide open, and his face was red and twisted. The corpse was burned to save his soul.</p></section>
+<section class="part"><p>During the Romanian Revolution of 1989, the corpse of Nicolae Ceaușescu did not receive a proper burial. This made the ghost of the former dictator a threat in the minds of superstitious Romanians. A revolutionary activist, Gelu Voican Voiculescu, who had participated in the Ceaușescu trial and execution, carpeted his own apartment with braids of garlic, allegedly as a traditional remedy against the strigoi.</p></section>
+<section class="part"><h2>Post-communist era</h2></section>
+<section class="part"><p>In February 2004, a woman from the village of Marotinu de Sus in Dolj County claimed that she had been visited by her late uncle, a 76-year-old Romanian man named Petre Toma who had died in December the previous year. Fearing the deceased might have become a strigoi, the woman&#x27;s brother-in-law, Gheorghe Marinescu, organized a vampire hunting group made up of several family members. After drinking some alcohol, they dug up the coffin of Petre Toma, made an incision in his chest, and tore the heart out. After removal of the heart, the body was burned and the ashes were mixed in water and drunk by Toma&#x27;s niece, believing that this would put an end to the haunting. Dolj County police later arrested six of the family members who participated in the ritual, charging them with &quot;disturbing the peace of the dead&quot;. They were sentenced to six months&#x27; imprisonment and ordered to pay damages to the family of the deceased. Since then, in the nearby village of Amărăştii de Sus, people drive a fire-hardened stake through the heart or belly of the dead as a &quot;preventive measure&quot;.</p></section>
+<section class="part"><h2>Creation</h2></section>
+<section class="part"><p>The encyclopedist Dimitrie Cantemir and the folklorist Teodor Burada in his book Datinile Poporului român la înmormântări published in 1882 refer to cases of strigoism. The strigoi can be a living man, born under certain conditions:</p></section>
+<section class="part"><p>The strigoi are said to be bald on top of the head, do not eat garlic or onions, avoid incense, and towards the feast of Saint Andrew (30 November) they sleep outdoors. Their spine is elongated in the shape of a tail, covered with hair.</p></section>
+<section class="part"><p>If there is a drought in a village, it means that there is a strigoi that prevents the rains. If it rains with stones (hail), God punishes the strigoi who does not let &quot;clean rain fall&quot;, and if it rains with sun, it is believed that one of the strigoi has been killed.</p></section>
+<section class="part"><p>The strigoi take the milk from the cows, take the manna of the wheat, the strength of the people, stop the rains, bring hail and bring death among men and cattle. On Saint George&#x27;s day (April 23), the boys water the girls so that they don&#x27;t suffer from strigoi, but also so that they don&#x27;t turn into these creatures.</p></section>
+<section class="part"><p>To kill them, the grave of the supposed strigoi is searched and the order is read to him by the priests and an oak, yew or branch is struck in his heart, it is pierced with a nail or a knife, to remain bound of the coffin and not being able to go out to do mischief.</p></section>
+<section class="part"><h2>Types</h2></section>
+<section class="part"><p>Tudor Pamfile in his book Mitologie românească compiles all appellations of strigoi in Romania strâgoi, Moroi in western Transylvania, Wallachia and Oltenia, vidmă in Bucovina, vârcolacul, Cel-rau, or vampire. The types described are:</p></section>
+<section class="part"><h2>Prevention and protection</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Simion_Florea_Marian_-_Inmormantarea_la_romani%2C_1892.png/250px-Simion_Florea_Marian_-_Inmormantarea_la_romani%2C_1892.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Înmormîntarea la Români (Romanian burial) written by Simion Florea Marian - Simion Florea Marian, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Simion_Florea_Marian_-_Inmormantarea_la_romani%2C_1892.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>A common way used to identify a vampire was to place a 7-year-old boy of &#x27;purity&#x27; dressed in white on a white horse near the graveyard at midday. It was believed that the horse would stop at the grave of the suspected vampire.</p></section>
+<section class="part"><p>In 1887, French geographer Élisée Reclus details burials in Romania: &quot;If the deceased has red hair, he is very concerned that he was back in the form of dog, frog, flea or bedbug, and that it enters into houses at night to suck the blood of beautiful young girls. So it is prudent to nail the coffin heavily, or, better yet, a stake through the chest of the corpse.&quot;</p></section>
+<section class="part"><p>Simeon Florea Marian in Înmormântarea la români (1892) describes another preventive method, unearthing and beheading, then re-interring the corpse and head face-down.</p></section>
+<section class="part"><p>The Dracula Scrapbook by Peter Haining, published by New English Library editions in 1976, reported that the meat of a pig killed on the 17 October, the feast day of Saint Ignatius, was a good way to guard against vampires, according to Romanian legend.</p></section>
+<section class="part"><h2>Other uses</h2></section>
+<section class="part"><p>Strigoiulu (the Strigoi) was the name of a Romanian-language satirical magazine published briefly in 1862 in Pest.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>Strigoi في الأساطير الرومانية هي أرواح مضطربة يقال إنها قامت من القبر. يُنسب إليهم القدرة على التحول إلى وحش، ويصبحون غير مرئيين، ويكتسبون الحيوية من دماء ضحاياهم. قد يكون دراكولا برام ستوكر تفسيرًا حديثًا لـ Strigoi من خلال روابطهم التاريخية مع مصاصي الدماء.</p></section>
+<section class="part"><h2>أصل الكلمة</h2></section>
+<section class="part"><p>Strigòi هي كلمة رومانية نشأت من جذر مرتبط بالمصطلحات اللاتينية strix أو striga مع إضافة اللاحقة المعززة -oi (المؤنث -oaică). تشير أوتيلا هيديشان إلى أن نفس اللاحقة المعززة تظهر في المصطلحين ذات الصلة Moroi وbosorcoi (المستعارة من boszorka المجرية) وتعتبر أن هذا الاشتقاق الموازي يشير إلى العضوية في نفس "النظام الأسطوري الصغير". تقوم اللاحقة -oi بشكل ملحوظ بتحويل المصطلحات المؤنثة إلى الجنس المذكر بالإضافة إلى استثمارها في كثير من الأحيان بمزيج معقد من التكبير والتقليل. يرتبط الجذر بشكل خاص بالبوم. تم العثور على الكلمات المشتركة في جميع أنحاء اللغات الرومانسية، مثل الكلمات الإيطالية strega أو الكلمة الفينيسية strìga والتي تعني "ساحرة". حتى أن كلمة stregone الإيطالية تحتوي على لاحقة معززة موازية وتعني "ساحر". في الفرنسية، ستريج تعني المرأة الطير التي تمتص دماء الأطفال. استخدم جول فيرن مصطلح "stryges" في الفصل الثاني من روايته قلعة الكاربات، التي نُشرت عام 1892. كما أن الكلمة اليونانية strix، والبولندية strzyga، والمجرية sztriga، والكلمة الألبانية shtriga هي أيضًا كلمات مشابهة.</p></section>
+<section class="part"><p>وفي أواخر العصر الروماني أصبحت الكلمة مرتبطة بالسحرة أو بنوع من المخلوقات الطائرة الليلية المشؤومة. أ ستريكس (لاتينية متأخرة ستريجا، اليونانية στρίγξ)، يشير إلى الكيانات الليلية التي تشتهي اللحم والدم البشري، وخاصة الرضع.</p></section>
+<section class="part"><p>إنه مرتبط بالفعل الروماني ستريجا، وهو ما يعني "الصراخ".</p></section>
+<section class="part"><h2>التقارير المبكرة</h2></section>
+<section class="part"><p>واحدة من أقدم الإشارات التاريخية للستريجوي هي قصة جوري غراندو أليلوفيتش (1579–1656) من منطقة استريا. يُعتقد أن القروي كان أول شخص حقيقي يوصف بأنه مصاص دماء لأنه تمت الإشارة إليه باسم strigoi أو štrigon أو štrigun في السجلات المحلية المعاصرة. من المفترض أن غراندو قد أرهب قريته السابقة بعد ستة عشر عامًا من وفاته. وفي النهاية تم قطع رأسه على يد الكاهن المحلي والقرويين. كتب العالم الكارنيولي يوهان ويخارد فون فالفاسور عن حياة جوري غراندو أليلوفيتش وحياته الآخرة في عمله الموسع مجد دوقية كارنيولا عندما زار كرينجا أثناء أسفاره. كانت هذه أول وثيقة مكتوبة عن مصاصي الدماء. تم ذكر غراندو أيضًا في كتابات إيراسموس فرانسيشي ويوهان جوزيف فون جويريس (La Mystique Divine, Naturelle, et Diabolique, Paris 1855)، الذي كانت قصته أكثر تفصيلاً ومليئة بالتفاصيل الرائعة لجعل القصة أكثر تشويقًا وإثارة. وفي العصر الحديث، قام الكاتب الكرواتي بوريس بيريتش بالبحث في الأسطورة وتأليف كتاب (مصاص الدماء) عن القصة.</p></section>
+<section class="part"><p>تم ذكر ستريغا من قبل رجل الدولة والجندي المولدافي ديميتري كانتيمير في عمله وصف مولدافيا (1714–1716). كان يعتقد أن الستريجا كانت في الغالب معتقدات مولدافية وترانسيلفانيا. ومع ذلك، فقد ربطهم بالسحرة أو المشعوذين بدلاً من مصاصي الدماء الذين يشربون الدماء. يذكر الكتاب التغميس - وهو اختبار تقليدي للسحر - كوسيلة للتعرف على الستريجا.</p></section>
+<section class="part"><h2>الكتابات الحديثة</h2></section>
+<section class="part"><p>يصف مقال كتبه فيلهلم شميدت عام 1865 عن الفولكلور الترانسيلفاني، الستريجوي كمخلوقات ليلية تفترس الأطفال. يروي تقليدًا حيث، عند ولادة طفل، يرمي المرء حجرًا خلفه ويصرخ "هذا في فم ستريجوي!"</p></section>
+<section class="part"><p>في عام 1909، ذكر فرانز هارتمان في مقالته "قصة مصاص دماء موثقة"، المنشورة في The Occult Review، أن أطفال الفلاحين من قرية في جبال الكاربات بدأوا يموتون في ظروف غامضة. بدأ القرويون يشتبهون في أن الكونت المتوفى مؤخرًا كان مصاص دماء يسكن في حصنه القديم. أحرق القرويون الخائفون القلعة لوقف الوفيات.</p></section>
+<section class="part"><h2>العصر الشيوعي</h2></section>
+<section class="part"><p>في كتابه البحث عن دراكولا، تاريخ دراكولا ومصاصي الدماء، يذكر رادو فلوريسكو حدثًا وقع عام 1969 في مدينة كابانيني، حيث بدأ العديد من أفراد الأسرة يموتون في ظروف مريبة بعد وفاة رجل عجوز. ولم تظهر على الجثة، التي تم اكتشافها، علامات التحلل، وكانت عيناه مفتوحتين على مصراعيهما، وكان وجهه أحمر وملتويا. تم حرق الجثة لإنقاذ روحه.</p></section>
+<section class="part"><p>أثناء ال الثورة الرومانية عام 1989، لم يتم دفن جثة نيكولاي تشاوشيسكو بشكل لائق. وهذا ما جعل شبح الديكتاتور السابق يشكل تهديدًا في أذهان الرومانيين المؤمنين بالخرافات. الناشط الثوري جيلو فويكان فويكوليسكو، الذي شارك في محاكمة وإعدام تشاوشيسكو، قام بتغطية شقته بضفائر الثوم، كعلاج تقليدي ضد الستريجوي.</p></section>
+<section class="part"><h2>حقبة ما بعد الشيوعية</h2></section>
+<section class="part"><p>في فبراير/شباط 2004، ادعت امرأة من قرية ماروتينو دي سوس في مقاطعة دولج أن عمها الراحل زارها، وهو رجل روماني يبلغ من العمر 76 عامًا يُدعى بيتر توما توفي في ديسمبر/كانون الأول من العام السابق. خوفًا من أن يصبح المتوفى ستريجوي، قام صهر المرأة، جورجي مارينيسكو، بتنظيم مجموعة صيد مصاصي الدماء مكونة من العديد من أفراد الأسرة. وبعد شرب بعض الكحول، استخرجوا نعش بيتري توما، وأحدثوا شقًا في صدره، ومزقوا قلبه. بعد إزالة القلب، تم حرق الجثة وخلط الرماد في الماء وشربته ابنة أخت توما، معتقدة أن هذا سيضع حدًا لهذه المطاردة. وفي وقت لاحق، ألقت شرطة مقاطعة دولج القبض على ستة من أفراد الأسرة الذين شاركوا في الطقوس، واتهمتهم بـ "إزعاج سلام الموتى". وحكم عليهم بالسجن ستة أشهر ودفع تعويضات لأسرة المتوفى. منذ ذلك الحين، في قرية Amărăştii de Sus القريبة، يقوم الناس بغرس وتد متصلب بالنار في قلب أو بطن الموتى "كإجراء وقائي".</p></section>
+<section class="part"><h2>الخلق</h2></section>
+<section class="part"><p>يشير الموسوعي ديميتري كانتمير والفولكلوري تيودور بورادا في كتابه Datinile Poporului român la înmormântări المنشور عام 1882 إلى حالات الستريجية. يمكن أن يكون الستريجوي رجلاً حيًا، ويولد في ظل ظروف معينة:</p></section>
+<section class="part"><p>يقال إن الستريجوي أصلع في أعلى الرأس، ولا يأكلون الثوم أو البصل، ويتجنبون البخور، وقرب عيد القديس أندرو (30 نوفمبر) ينامون في الخارج. عمودهم الفقري ممدود على شكل ذيل ومغطى بالشعر.</p></section>
+<section class="part"><p>إذا كان هناك جفاف في قرية، فهذا يعني أن هناك ستريجوي يمنع هطول الأمطار. إذا هطل المطر بالحجارة (البَرَد)، فإن الله يعاقب الستريجوي الذي لا يسمح بسقوط "مطر نظيف"، وإذا هطل المطر مع الشمس، يُعتقد أن أحد الستريجوي قد قُتل.</p></section>
+<section class="part"><p>يأخذ Strigoi الحليب من الأبقار، ويأخذ من القمح، وقوة الشعب، ويوقف الأمطار، ويجلب البرد، ويجلب الموت بين الرجال والماشية. في يوم القديس جاورجيوس (23 أبريل)، يقوم الأولاد بسقي الفتيات حتى لا يعانين من مرض ستريجوي، ولكن أيضًا حتى لا يتحولن إلى هذه المخلوقات.</p></section>
+<section class="part"><p>لقتلهم، يتم تفتيش قبر ستريجوي المفترض وقراءة الأمر عليه من قبل الكهنة ويتم ضرب شجرة بلوط أو طقسوس أو فرع في قلبه، ويتم ثقبها بمسمار أو سكين، ليظل مقيدًا بالتابوت ولا يتمكن من الخروج لإحداث الأذى.</p></section>
+<section class="part"><h2>أنواع</h2></section>
+<section class="part"><p>قام تيودور بامفيل في كتابه Mitologie românească بتجميع جميع تسميات strigoi في رومانيا strâgoi، وMoroi في ترانسيلفانيا الغربية، وWalachia وOltenia، وvidmă في بوكوفينا، وvârcolacul، وCel-rau، أو مصاص الدماء. الأنواع الموصوفة هي:</p></section>
+<section class="part"><h2>الوقاية والحماية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Simion_Florea_Marian_-_Inmormantarea_la_romani%2C_1892.png/250px-Simion_Florea_Marian_-_Inmormantarea_la_romani%2C_1892.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Înmormîntarea la Români (Romanian burial) written by Simion Florea Marian - Simion Florea Marian, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Simion_Florea_Marian_-_Inmormantarea_la_romani%2C_1892.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>كانت الطريقة الشائعة المستخدمة للتعرف على مصاص الدماء هي وضع طفل "نقاء" يبلغ من العمر 7 سنوات يرتدي ملابس بيضاء على حصان أبيض بالقرب من المقبرة في منتصف النهار. كان يعتقد أن الحصان سيتوقف عند قبر مصاص الدماء المشتبه به.</p></section>
+<section class="part"><p>في عام 1887، ذكر الجغرافي الفرنسي إليسي ريكلوس تفاصيل عمليات الدفن في رومانيا: "إذا كان المتوفى ذو شعر أحمر، فإنه يشعر بالقلق الشديد لأنه عاد على شكل كلب أو ضفدع أو برغوث أو بق الفراش، وأنه يدخل إلى المنازل ليلاً لامتصاص دماء الفتيات الصغيرات الجميلات. لذا فمن الحكمة تثبيت التابوت بشدة، أو الأفضل من ذلك، وتد من خلال صدر الجثة."</p></section>
+<section class="part"><p>يصف سيمون فلوريا ماريان في كتابه Înmormântarea la români (1892) طريقة وقائية أخرى، تتمثل في استخراج الجثة وقطع الرأس، ثم إعادة دفن الجثة ووجهها للأسفل.</p></section>
+<section class="part"><p>أفاد كتاب قصاصات دراكولا لبيتر هاينينغ، الذي نشرته إصدارات المكتبة الإنجليزية الجديدة في عام 1976، أن لحم خنزير قُتل في 17 أكتوبر، وهو يوم عيد القديس إغناطيوس، كان وسيلة جيدة للحماية من مصاصي الدماء، وفقًا للأسطورة الرومانية.</p></section>
+<section class="part"><h2>استخدامات أخرى</h2></section>
+<section class="part"><p>Strigoiulu (Strigoi) كان اسم مجلة ساخرة باللغة الرومانية نُشرت لفترة وجيزة في عام 1862 في بيست.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="vampires-in-slavic-folklore">Vampires in Slavic folklore</a></div></div></div>
+
+<div class="rate" data-k="strigoi" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Strigoi" target="_blank" rel="noopener">Wikipedia &mdash; Strigoi</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Strigoi" target="_blank" rel="noopener">ويكيبيديا &mdash; Strigoi</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

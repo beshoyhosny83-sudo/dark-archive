@@ -1,0 +1,419 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="The Threepenny Opera" data-title-ar="منبر الثلاث بيني"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Threepenny Opera &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/the-threepenny-opera"><meta property="og:url" content="https://strange-history.pages.dev/the-threepenny-opera"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="The Threepenny Opera"><meta property="og:description" content="The libretto also incorporates four ballads by François Villon.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/f/fe/Dreigroschenoper.JPG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Gangsters" data-ar="عصابات المافيا">Gangsters</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/Dreigroschenoper.JPG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Gangsters" data-ar="عصابات المافيا">Gangsters</div><h1 data-en="The Threepenny Opera" data-ar="منبر الثلاث بيني">The Threepenny Opera</h1>
+<p class="hook" data-en="The Threepenny Opera (Die Dreigroschenoper [diː dʁaɪˈɡʁɔʃn̩ˌʔoːpɐ]) is a 1928 German &quot;play with music.&quot; Kurt Weill wrote the music, while the libretto by Bertolt Brecht and Elisabeth Hauptmann was adapted from…" data-ar="أوبرا ثلاثية (Die Die Drigrosschenoper [DIUDDLUAKNLEULUEOIPL]) هي &quot;لعب بالموسيقى&quot; الألمانية عام 1928.">The Threepenny Opera (Die Dreigroschenoper [diː dʁaɪˈɡʁɔʃn̩ˌʔoːpɐ]) is a 1928 German &quot;play with music.&quot; Kurt Weill wrote the music, while the libretto by Bertolt Brecht and Elisabeth Hauptmann was adapted from…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>17 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,812 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Threepenny Opera (Die Dreigroschenoper [diː dʁaɪˈɡʁɔʃn̩ˌʔoːpɐ]) is a 1928 German &quot;play with music.&quot; Kurt Weill wrote the music, while the libretto by Bertolt Brecht and Elisabeth Hauptmann was adapted from Hauptmann&#x27;s translation of John Gay&#x27;s 18th-century English ballad opera The Beggar&#x27;s Opera. The libretto also incorporates four ballads by François Villon. Although the first edition of the work credits Hauptmann only as the translator of the source material, in 1955 Brecht acknowledged that she had been a full partner in the creation of the play, stating that &quot;The ongoing work with Weill and Elisabeth Hauptmann was a true collaboration that progressed step by step.&quot;</p></section>
+<section class="part"><p>The work offers a socialist critique of the capitalist world. It opened on 31 August 1928 at Berlin&#x27;s Theater am Schiffbauerdamm.</p></section>
+<section class="part"><p>With influences from jazz and German dance music, songs from The Threepenny Opera have been widely covered and become standards, most notably &quot;Die Moritat von Mackie Messer&quot; (&quot;The Ballad of Mack the Knife&quot;) and &quot;Seeräuberjenny&quot; (&quot;Pirate Jenny&quot;).</p></section>
+<section class="part"><p>The Threepenny Opera has been performed in the United Kingdom, the United States, France, Russia, Italy, and Hungary. It has also been adapted to film and radio. The German-language version from 1928 entered the public domain in the United States in 2024.</p></section>
+<section class="part"><h2>Origins</h2></section>
+<section class="part"><p>In the winter of 1927–28, Elisabeth Hauptmann, Brecht&#x27;s collaborator at the time, received a copy of Gay&#x27;s play from friends in England and, fascinated by the female characters and its critique of the condition of the London poor, began translating it into German. Brecht initially showed little interest in her project, but in April 1928 he tried to interest the impresario Ernst Josef Aufricht in a play he was writing called Fleischhacker, which was already promised to another producer. Aufricht was seeking a production to launch his new theatre company at the Theater am Schiffbauerdamm in Berlin, but was not impressed by Fleischhacker. Brecht then proposed a German version of The Beggar&#x27;s Opera instead, passing off Hauptmann&#x27;s work as his own. He delivered Hauptmann&#x27;s translation to Aufricht, who immediately signed a contract for it. Brecht proposed Weill to write the music, and the two of them worked with Hauptmann to create the work over the next few months.</p></section>
+<section class="part"><p>Brecht used four songs by the French poet François Villon. Rather than translate the French himself, he used the translations by K. L. Ammer (Karl Anton Klammer [de]), the same source he had been using since his earliest plays.</p></section>
+<section class="part"><p>The first act of both works begins with the same melody (&quot;Peachum&#x27;s Morning Chorale&quot;/&quot;An Old Woman Clothed In Gray&quot;), but that is the only material Weill borrowed from the melodies Johann Christoph Pepusch arranged for The Beggar&#x27;s Opera. The title Die Dreigroschenoper was determined only a week before the opening; it had been previously announced as simply The Beggar&#x27;s Opera (in English), with the subtitle &quot;Die Luden-Oper&quot; (&quot;The Pimp&#x27;s Opera&quot;).</p></section>
+<section class="part"><p>Writing in 1929, Weill made the political and artistic intents of the work clear:</p></section>
+<section class="part"><p>With the Dreigroschenoper we reach a public which either did not know us at all or thought us incapable of captivating listeners. Opera was founded as an aristocratic form of art. If the framework of opera is unable to withstand the impact of the age, then this framework must be destroyed. In the Dreigroschenoper, reconstruction was possible insofar as here we had a chance of starting from scratch.</p></section>
+<section class="part"><p>Weill claimed at the time that &quot;music cannot further the action of the play or create its background&quot;, but achieves its proper value when it interrupts the action at the right moments.&quot;</p></section>
+<section class="part"><h2>Music</h2></section>
+<section class="part"><p>Weill&#x27;s score shows the influence of jazz and German dance music of the time. The orchestration involves a small ensemble with a good deal of doubling-up on instruments (in the original performances, for example, some 7 players covered a total of 23 instrumental parts, though modern performances typically use a few more players).</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Dreigroschenoper_program_notes_1928.png/330px-Dreigroschenoper_program_notes_1928.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Playbill of the premiere performance at Theater am Schiffbauerdamm Berlin, 31 August 1928. The name of Lotte Lenya, who played Jenny, was omitted by mistake. - unbekannt - keine Schöpfungshöhe, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Dreigroschenoper_program_notes_1928.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Germany</h2></section>
+<section class="part"><p>The Threepenny Opera was first performed at the Theater am Schiffbauerdamm in 1928 on a set designed by Caspar Neher. Despite an initially poor reception, it became a great success, playing 400 times in the next two years. The performance was a springboard for one of the best known interpreters of Brecht and Weill&#x27;s work, Lotte Lenya, who was married to Weill. The production became a great favourite of Berlin&#x27;s &quot;smart set&quot; – Count Harry Kessler recorded in his diary meeting at the performance an ambassador and a director of the Dresdner Bank (and their wives), and concluded &quot;One simply has to have been there.&quot;</p></section>
+<section class="part"><p>Critics did not fail to notice that Brecht had included the four Villon songs translated by Ammer. Brecht responded by saying that he had &quot;a fundamental laxity in questions of literary property.&quot;</p></section>
+<section class="part"><p>By 1933, when Weill and Brecht were forced to leave Germany by the Nazi seizure of power, the play had been translated into 18 languages and performed more than 10,000 times on European stages.</p></section>
+<section class="part"><h2>France</h2></section>
+<section class="part"><p>A French version produced by Gaston Baty and written by Ninon Steinhof and André Mauprey was presented in October 1930 at the Théâtre Montparnasse in Paris. It was rendered as L&#x27;Opéra de quat&#x27;sous; (quatre sous, or four pennies being the idiomatically equivalent French expression for Threepenny).</p></section>
+<section class="part"><h2>Russia</h2></section>
+<section class="part"><p>In 1930 the work premiered in Moscow at the Kamerny Theatre, directed by Alexander Tairov. It was the only one of Brecht&#x27;s works to be performed in Russia during his lifetime. Izvestia disapproved: &quot;It is high time that our theatres ceased playing homage to petit-bourgeois bad taste and instead turned to more relevant themes.&quot;</p></section>
+<section class="part"><h2>Hungary</h2></section>
+<section class="part"><p>The first Hungarian performance of the play was at the Comedy Theatre of Budapest (Vígszínház), on 6 September 1930. It was titled A koldus operája, which is a reference to Gay&#x27;s original opera. The play was translated by Jenő Heltai, who mixed Weill and Pepusch&#x27; s music, and also Brecht and Gay&#x27;s texts. The director was Ernő Szabolcs. The cast included Pál Jávor (Mackie), Franciska Gaal (Polly), Gerő Mály (Peachum) and Ella Gombaszögi (Mrs Peachum).</p></section>
+<section class="part"><h2>United States</h2></section>
+<section class="part"><p>America was introduced to the work by the film version of G. W. Pabst, which opened in New York in 1931.</p></section>
+<section class="part"><p>The first American production, adapted into English by Gifford Cochran and Jerrold Krimsky and staged by Francesco von Mendelssohn, featured Robert Chisholm as Macheath. It opened on Broadway at the Empire Theatre, on April 13, 1933, and closed after 12 performances. Mixed reviews praised the music but slammed the production, with the critic Gilbert Gabriel calling it &quot;a dreary enigma&quot;.</p></section>
+<section class="part"><h2>United Kingdom</h2></section>
+<section class="part"><p>In the United Kingdom, the first fully staged performance was given on 9 February 1956, under Berthold Goldschmidt, although there had been a concert performance in 1933, and a semi-staged performance on 28 July 1938. In between, on 8 February 1935 Edward Clark conducted the first British broadcast of the work. It received scathing reviews from Ernest Newman and other critics. But the most savage criticism came from Weill himself, who described it privately as &quot;the worst performance imaginable … the whole thing was completely misunderstood&quot;. But his criticisms seem to have been for the concept of the piece as a Germanised version of The Beggar&#x27;s Opera, rather than for Clark&#x27;s conducting of it, of which Weill made no mention.</p></section>
+<section class="part"><h2>Italy</h2></section>
+<section class="part"><p>The first Italian production, titled L&#x27;opera da tre soldi and directed by Giorgio Strehler, premiered at the Piccolo Teatro in Milan on 27 February 1956 in the presence of Bertolt Brecht. The cast included: Tino Carraro (Mackie), Mario Carotenuto (Peachum), Marina Bonfigli [it] (Polly), Milly (Jenny), Enzo Tarascio [it] (Chief of Police). The conductor was Bruno Maderna. Set designs were by Luciano Damiani and Teo Otto; costume design by Ezio Frigerio.</p></section>
+<section class="part"><h2>Overview</h2></section>
+<section class="part"><p>Set in Victorian London, the play focuses on Macheath, an amoral antihero who leads a criminal gang, committing robbery, arson, rape, and murder.</p></section>
+<section class="part"><p>Macheath (&quot;Mackie,&quot; or &quot;Mack the Knife&quot;) marries Polly Peachum. This displeases her father, who controls the beggars of London, and he endeavours to have Macheath hanged. His attempts are hindered by the fact that the Chief of Police, Tiger Brown, is Macheath&#x27;s old army comrade. Still, Peachum exerts his influence and eventually gets Macheath arrested and sentenced to hang. Macheath escapes this fate via a deus ex machina moments before the execution when, in an unrestrained parody of a happy ending, a messenger from the Queen arrives to pardon Macheath and grant him the title of baron. The details of the original 1928 text have often been substantially modified in later productions.</p></section>
+<section class="part"><p>A draft narration by Brecht for a concert performance begins: &quot;You are about to hear an opera for beggars. Since this opera was intended to be as splendid as only beggars can imagine, and yet cheap enough for beggars to be able to watch, it is called the Threepenny Opera.&quot;</p></section>
+<section class="part"><h2>Prologue</h2></section>
+<section class="part"><p>A street singer entertains the crowd with the illustrated murder ballad or Bänkelsang, titled &quot;Die Moritat von Mackie Messer&quot; (&quot;Ballad of Mack the Knife&quot;). As the song concludes, a well-dressed man leaves the crowd and crosses the stage. This is Macheath, alias &quot;Mack the Knife&quot;.</p></section>
+<section class="part"><h2>Act 1</h2></section>
+<section class="part"><p>Scene 1: &quot;To combat the increasing callousness of mankind, J. Peachum, a man of business, has opened a shop where the poorest of the poor can acquire an exterior that will touch the hardest of hearts.&quot;</p></section>
+<section class="part"><p>The story begins in the shop of Jonathan Jeremiah Peachum, the boss of London&#x27;s beggars, who outfits and trains the beggars in return for a slice of their takings from begging. In the first scene, the extent of Peachum&#x27;s iniquity is immediately exposed. Filch, a new beggar, is obliged to bribe his way into the profession and agree to pay over to Peachum 50 percent of whatever he made; the previous day he had been severely beaten up for begging within the area of jurisdiction of Peachum&#x27;s protection racket.</p></section>
+<section class="part"><p>After finishing with the new man, Peachum becomes aware that his grown daughter Polly did not return home the previous night. Peachum, who sees his daughter as his own private property, concludes that she has become involved with Macheath. This does not suit Peachum at all, and he becomes determined to thwart this relationship and destroy Macheath.</p></section>
+<section class="part"><p>Scene 2: &quot;Deep in the heart of Soho the bandit Mac the Knife is celebrating his marriage to Polly Peachum, the beggar king&#x27;s daughter.&quot;</p></section>
+<section class="part"><p>The scene shifts to an empty stable where Macheath himself is preparing to marry Polly once his gang has stolen and brought all the necessary food and furnishings. No vows are exchanged, but Polly is satisfied, and everyone sits down to a banquet. Since none of the gang members can provide fitting entertainment, Polly gets up and sings &quot;Seeräuberjenny&quot;, a revenge fantasy in which she is a scullery maid turning pirate queen to order the execution of her bosses and customers. The gang becomes nervous when the Chief of Police, Tiger Brown, arrives, but it&#x27;s all part of the act; Brown had served with Mack in England&#x27;s colonial wars and had intervened on numerous occasions to prevent the arrest of Macheath over the years. The old friends duet in the &quot;Kanonen-Song&quot; (&quot;Cannon Song&quot; or &quot;Army Song&quot;).</p></section>
+<section class="part"><p>Scene 3: &quot;For Peachum, conscious of the hardness of the world, the loss of his daughter means utter ruin.&quot;</p></section>
+<section class="part"><p>In the next scene, Polly returns home and defiantly announces that she has married Macheath by singing the &quot;Barbarasong&quot; (&quot;Barbara Song&quot;). She stands fast against her parents&#x27; anger, but she inadvertently reveals Brown&#x27;s connections to Macheath which her parents subsequently use to their advantage. She and her parents sing the first finale on the insecurity of the human condition.</p></section>
+<section class="part"><h2>Act 2</h2></section>
+<section class="part"><p>Scene 4: &quot;Thursday afternoon: Mac the Knife takes leave of his wife and flees from his father-in-law to the heaths of Highgate.&quot;</p></section>
+<section class="part"><p>Polly warns Macheath that her father will try to have him arrested. He is finally convinced that Peachum has enough influence to do it and makes arrangements to leave London, explaining the details of his bandit &quot;business&quot; to Polly so she can manage it in his absence.</p></section>
+<section class="part"><p>Scene 5: &quot;Before the Coronation bells had died away, Mac the Knife was sitting with the whores of Turnbridge! The whores betray him. It is Thursday evening.&quot;</p></section>
+<section class="part"><p>Before he leaves town, he stops at his favorite brothel, where he sees his ex-lover, Jenny. They sing the &quot;Zuhälterballade&quot; (&quot;Pimp&#x27;s Ballad&quot;, one of the Villon songs translated by Ammer) about their days together, but Macheath doesn&#x27;t know Mrs Peachum has bribed Jenny to turn him in.</p></section>
+<section class="part"><p>Scene 6: &quot;Betrayed by the whores, Macheath is freed from prison by the love of yet another woman.&quot;</p></section>
+<section class="part"><p>Despite Brown&#x27;s apologies, there&#x27;s nothing he can do, and Macheath is dragged away to jail. After he sings the &quot;Ballade vom angenehmen Leben&quot; (&quot;Ballad of the Pleasant Life&quot;), another Villon/Ammer song, another girlfriend, Lucy (Brown&#x27;s daughter) and Polly show up at the same time, setting the stage for a nasty argument that builds to the &quot;Eifersuchtsduett&quot; (&quot;Jealousy Duet&quot;). After Polly leaves, Lucy engineers Macheath&#x27;s escape. When Mr Peachum finds out, he confronts Brown and threatens him, telling him that he will unleash all of his beggars during Queen Victoria&#x27;s coronation parade, ruining the ceremony and costing Brown his job. Macheath and Mrs Peachum (Jenny in Brecht&#x27;s 1931 revision) sing the second finale, which critiques the capitalist system with the motto &quot;food is the first thing, morals follow on&quot; and the refrain, &quot;What Keeps Mankind Alive?&quot;.</p></section>
+<section class="part"><h2>Act 3</h2></section>
+<section class="part"><p>Scene 7: &quot;That night Peachum prepares his campaign. He plans to disrupt the Coronation procession by a demonstration of human misery.&quot;</p></section>
+<section class="part"><p>Jenny comes to the Peachums&#x27; shop to demand her money for the betrayal of Macheath, which Mrs Peachum refuses to pay. Jenny reveals that Macheath is at Suky Tawdry&#x27;s house. When Brown arrives, determined to arrest Peachum and the beggars, he is horrified to learn that the beggars are already in position on the parade route and only Mr Peachum can stop them. To placate Peachum, Brown&#x27;s only option is to arrest Macheath and have him executed.</p></section>
+<section class="part"><p>Scene 8: &quot;Friday morning, 5 am. Mac the Knife, who has been with the whores again, has again been betrayed by whores. He is about to be hanged.&quot;</p></section>
+<section class="part"><p>In the next scene, Macheath is back in jail and desperately trying to raise a sufficient bribe to get out again, even as the gallows are being assembled.</p></section>
+<section class="part"><p>Soon it becomes clear that neither Polly nor the gang members can, or are willing to, raise any money, and Macheath prepares to die. He laments his fate and poses the &#x27;Marxist&#x27; questions: &quot;What&#x27;s picking a lock compared to buying shares? What&#x27;s breaking into a bank compared to founding one? What&#x27;s murdering a man compared to employing one?&quot; (These questions did not appear in the original version of the work, but first appeared in the musical Happy End, another Brecht/Weill/Hauptmann collaboration, in 1929 – they may in fact have been written not by Brecht, but by Hauptmann).</p></section>
+<section class="part"><p>Macheath asks everyone for forgiveness (&quot;Grave Inscription&quot;). Then a sudden and intentionally comical reversal: Peachum announces that in this opera mercy will prevail over justice and that a messenger on horseback will arrive (&quot;Walk to the Gallows&quot;); Brown arrives as that messenger and announces that Macheath has been pardoned by the queen and granted a title, a castle and a pension. The cast then sings the Finale, which ends with a plea that wrongdoing not be punished too harshly as life is harsh enough.</p></section>
+<section class="part"><h2>Prelude</h2></section>
+<section class="part"><p>11. Ouverture 12. Die Moritat von Mackie Messer (&quot;The Ballad of Mack the Knife&quot; – Street singer)</p></section>
+<section class="part"><h2>Act 1</h2></section>
+<section class="part"><p>13. Morgenchoral des Peachum (Peachum&#x27;s Morning Choral – Peachum, Mrs Peachum) 14. Anstatt-dass-Song (The &quot;Instead of&quot; Song – Peachum, Mrs Peachum) 15. Hochzeits-Lied (Wedding Song – Four Gangsters) 16. Seeräuberjenny (Pirate Jenny – Polly) 17. Kanonen-Song (Cannon Song – Macheath, Brown) 18. Liebeslied (Love Song – Polly, Macheath) 19. Barbarasong (Barbara Song – Polly) 10. I. Dreigroschenfinale (First Threepenny Finale – Polly, Peachum, Mrs Peachum)</p></section>
+<section class="part"><h2>Act 2</h2></section>
+<section class="part"><p>11.a Melodram (Melodrama – Macheath) 11a. Polly&#x27;s Lied (Polly&#x27;s Song – Polly) 12.a Ballade von der sexuellen Hörigkeit (Ballad of Sexual Dependency – Mrs Peachum)[d] 13.a Zuhälterballade (Pimp&#x27;s Ballad or Tango Ballad – Jenny, Macheath) 14.a Ballade vom angenehmen Leben (Ballad of the Pleasant Life – Macheath) 15.a Eifersuchtsduett (Jealousy Duet – Lucy, Polly) 15b. Arie der Lucy (Aria of Lucy – Lucy) 16.a II. Dreigroschenfinale (Second Threepenny Finale – Macheath, Mrs Peachum, Chorus)[e]</p></section>
+<section class="part"><h2>Act 3</h2></section>
+<section class="part"><p>17.a Lied von der Unzulänglichkeit menschlichen Strebens (Song of the Insufficiency of Human Struggling – Peachum) 17a. Reminiszenz (Reminiscence) 18.a Salomonsong (Solomon Song – Jenny) 19.a Ruf aus der Gruft (Call from the Grave – Macheath) 20.a Grabschrift (Grave Inscription – Macheath) 20a. Gang zum Galgen (Walk to the Gallows – Peachum) 21.a III. Dreigroschenfinale (Third Threepenny Finale – Brown, Mrs Peachum, Peachum, Macheath, Polly, Chorus)</p></section>
+<section class="part"><h2>Opera or musical theatre?</h2></section>
+<section class="part"><p>The ambivalent nature of The Threepenny Opera, derived from an 18th-century ballad opera but conceived in terms of 20th-century musical theatre, has led to discussion as to how it can best be characterised. According to critic and musicologist Hans Keller, the work is &quot;the weightiest possible lowbrow opera for highbrows and the most full-blooded highbrow musical for lowbrows&quot;.</p></section>
+<section class="part"><p>The Weill authority Stephen Hinton notes that &quot;generic ambiguity is a key to the work&#x27;s enduring success&quot;, and points out the work&#x27;s deliberate hybrid status:</p></section>
+<section class="part"><p>For Weill [The Threepenny Opera] was not just &#x27;the most consistent reaction to [Richard] Wagner&#x27;; it also marked a positive step towards an operatic reform. By explicitly and implicitly shunning the more earnest traditions of the opera house, Weill created a mixed form which incorporated spoken theatre and popular musical idioms. Parody of operatic convention – of Romantic lyricism and happy endings – constitutes a central device.</p></section>
+<section class="part"><h2>&quot;Mack the Knife&quot;</h2></section>
+<section class="part"><p>The work&#x27;s opening and closing lament, &quot;Die Moritat von Mackie Messer,&quot; was written just before the Berlin premiere, when actor Harald Paulsen (Macheath) threatened to quit if his character did not receive an introduction; this creative emergency resulted in what would become the work&#x27;s most popular song, later translated into English by Marc Blitzstein as &quot;Mack the Knife&quot;, and now a jazz standard that Louis Armstrong, Bobby Darin, Ella Fitzgerald, Sonny Rollins, Frank Sinatra, Peggy Lee, Michael Bublé, Robbie Williams and countless others have performed. In 2015, the Library of Congress added the recordings of &quot;Mack the Knife&quot; by Louis Armstrong and Bobby Darin to the National Recording Registry. It has been named one of the hundred most popular songs of the twentieth century.</p></section>
+<section class="part"><p>In 1986, American fast-food chain McDonald&#x27;s launched an advertising campaign featuring a new mascot &quot;Mac Tonight&quot; loosely based on the lyrics &quot;Mack the Knife&quot; featuring a parody of the song. The advert, which was associated with a 10% increase in later diners in some Californian restaurants at the time, led to a lawsuit by Bobby Darin&#x27;s son, Dodd Mitchell Darin. The lawsuit concerned the parody created by McDonald&#x27;s stated that it was in violation of copyright law. The case was settled outside of court without requiring a court hearing. Following this the mascot was mostly dropped from McDonalds marketing.</p></section>
+<section class="part"><h2>&quot;Pirate Jenny&quot;</h2></section>
+<section class="part"><p>&quot;Pirate Jenny&quot; is another well-known song from the work, which has since been recorded by Nina Simone, Judy Collins, Tania Tsanaklidou, and Marc Almond, among others. In addition, Steeleye Span recorded it under the alternative title &quot;The Black Freighter&quot;. Recently, the drag queen Sasha Velour has made an adaptation by the same name for an installment of One Dollar Drags, an anthology of short films.</p></section>
+<section class="part"><h2>&quot;The Second Threepenny Finale&quot;</h2></section>
+<section class="part"><p>Under the title &quot;What Keeps Mankind Alive?&quot;, this number has been recorded by the Pet Shop Boys on the B-side of their 1993 single &quot;Can You Forgive Her?&quot;, and on two albums. Tom Waits covered it on two albums, and William S. Burroughs performed it in a 1994 documentary.</p></section>
+<section class="part"><h2>Germany</h2></section>
+<section class="part"><p>After World War II, the first stage performance in Berlin was a rough production of The Threepenny Opera at the Theater am Schiffbauerdamm. Wolf Von Eckardt described the 1945 performance where audience members climbed over ruins and passed through a tunnel to reach the open-air auditorium deprived of its ceiling. In addition to the smell of dead bodies trapped beneath the rubble, Eckardt recollects the actors themselves were &quot;haggard, starved, [and] in genuine rags. Many of the actors. had only just been released from concentration camp. They sang not well, but free.&quot; Barrie Kosky produced the work again at the Theater am Schiffbauerdamm in 2021. The production travelled to the Ruhrfestspiele in 2022, the Internationaal Theater Amsterdam, Teatro Argentina, Rome, the Edinburgh International Festival in 2023, to the 2024 Adelaide Festival and the Brooklyn Academy of Music in 2025.</p></section>
+<section class="part"><h2>France</h2></section>
+<section class="part"><p>The Pabst film The Threepenny Opera was shown in its French version in 1931. In 1937 there was a production by Ernst Josef Aufricht at the Théâtre de l&#x27;Étoile which failed, though Brecht himself had attended rehearsals. The work was not revived in France until after World War II.</p></section>
+<section class="part"><h2>United Kingdom</h2></section>
+<section class="part"><p>In 2014, the Robert David MacDonald and Jeremy Sams translation (previously used in 1994 at the Donmar Warehouse) toured the UK, presented by the Graeae Theatre Company with Nottingham Playhouse, New Wolsey Theatre Ipswich, Birmingham Repertory Theatre and West Yorkshire Playhouse.</p></section>
+<section class="part"><h2>United States</h2></section>
+<section class="part"><p>In 1946, four performances of the work were given at the University of Illinois Urbana-Champaign, and Northwestern University gave six performances in 1948 in Evanston, Illinois. In 1952, Leonard Bernstein conducted a concert performance of the work at the Brandeis University Creative Arts Festival in the Adolph Ullman Amphitheatre, Waltham, Massachusetts, to an audience of nearly 5,000. Marc Blitzstein, who translated the work, narrated.</p></section>
+<section class="part"><p>At least five Broadway and Off-Broadway revivals have been mounted in New York City.</p></section>
+<section class="part"><h2>Film adaptations</h2></section>
+<section class="part"><p>German director G. W. Pabst made a 1931 German- and French-language version simultaneously, a common practice in the early days of sound films.</p></section>
+<section class="part"><p>Wolfgang Staudte&#x27;s 1963 German film starred Curd Jürgens as Macheath, Hildegard Knef as Jenny, Gert Fröbe as Peachum, and Sammy Davis Jr. as Moritat singer.</p></section>
+<section class="part"><p>Menahem Golan directed a 1989 American version titled Mack the Knife, with Raul Julia as Macheath, Richard Harris as Peachum, Julie Walters as Mrs Peachum, Bill Nighy as Tiger Brown, Julia Migenes as Jenny, and Roger Daltrey as the Street Singer.</p></section>
+<section class="part"><h2>Radio adaptations</h2></section>
+<section class="part"><p>In October 1978, BBC Radio 3 broadcast a complete radio production of the Ralph Manheim/John Willett translation directed by Ian Cotterell and Elaine Padmore to celebrate the 50th anniversary of The Threepenny Opera &#x27;s publication. The cast included Paul Bentley as Macheath, Sarah Badel as Polly (with her songs being sung by Elaine Padmore), Johanna Peters as Mrs Peachum, Harold Kasket as Mr. Peachum, Jan Waters as Lucy, Julia McKenzie as Jenny, Peter Pratt as Tiger Brown, Roderick Horn as the Ballad Singer and John Hollis as The Narrator.</p></section>
+<section class="part"><p>In 2009, BBC Radio 3 in collaboration with the BBC Philharmonic broadcast a complete radio production of the Michael Feingold translation directed by Nadia Molinari with the music performed by the BBC Philharmonic. The cast included Joseph Millson as Macheath, Elen Rhys as Polly/Whore, Ruth Alexander-Rubin as Mrs Peachum/Whore, Zubin Varla as Mr. Peachum/Rev. Kimball, Rosalie Craig as Lucy/Whore, Ute Gfrerer as Jenny, Conrad Nelson as Tiger Brown and HK Gruber (who also conducted the orchestra) as the Ballad Singer.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>أوبرا ثلاثية (Die Die Drigrosschenoper [DIUDDLUAKNLEULUEOIPL]) هي &quot;لعب بالموسيقى&quot; الألمانية عام 1928. كتب كورت وايل الموسيقى، في حين تم تكييف الشريط المزخرف من قبل بيرتولت بريتش وإليزابيث هابتمان من ترجمة هابتمان لترجمة جون غاي في القرن الثامن عشر من اللغة الإنجليزية للفيلق الإنجليزي أوبرا الـ Biggggar&#x27;s الأوبرا. ويتضمّن هذا الشريط أيضاً أربعة أعمدة موسيقية من قبل فرانسوا فيلون. على الرغم من أن الطبعة الأولى من العمل تعتبر هاوبتمان مترجماً فقط للمواد المصدرية، في عام 1955 اعترف بريخت بأنها كانت شريكاً كاملاً في إنشاء المسرحية، قائلاً إن &quot;العمل الجاري مع وييل وإليزابيث هاوبتمان كان تعاوناً حقيقياً يتقدم خطوة خطوة.&quot;</p></section>
+<section class="part"><p>العمل يقدم نقد اشتراكي للعالم الرأسمالي فتحت في 31 أغسطس 1928 في مسرح برلين في شارع شيفباوردام.</p></section>
+<section class="part"><p>مع التأثيرات من موسيقى الجاز والرقص الألماني، كانت الأغاني من أوبرا التربيني مغطاة على نطاق واسع وأصبحت معايير، وعلى الأخص &quot;Die Moretat فون ماكي ماكي ميسر&quot; (&quot;بالاد ماك الكينيفي&quot;) و&quot;Syräoberjenny&quot; (&quot;Piarate جيني&quot;).</p></section>
+<section class="part"><p>وقد تم تنفيذ أوبرا ثلاثي السلوبيني في المملكة المتحدة والولايات المتحدة وفرنسا وروسيا وإيطاليا وهنغاريا. كما تم تكييفه مع الأفلام والإذاعة. دخلت النسخة الألمانية من عام 1928 المجال العام في الولايات المتحدة في عام 2024.</p></section>
+<section class="part"><h2>)</h2></section>
+<section class="part"><p>في شتاء 1927–28، تلقت إليزابيث هاوبتمان، متعاونة بريخت في ذلك الوقت، نسخة من مسرحية غاي من الأصدقاء في إنجلترا، وبدأت بترجمة هذه اللعبة إلى الألمانية، بعد أن فُتنت بالشخصيات النسائية وانتقاداتها لحالة فقراء لندن. في البداية لم تبد بريخت اهتماماً كبيراً بمشروعها، ولكن في أبريل 1928 حاول أن يثير اهتمام الروفسور إرنست جوزيف أوفريتشت في مسرحية كان يكتبها ويدعى فلايشاكر، والتي وعد بها منتج آخر. كان أوفريشت يسعى إلى إنتاج لإطلاق شركته المسرحية الجديدة في مسرح أم شيفباوردام في برلين، ولكن لم يكن معجبا من فلايشاكر. اقترح (بريخت) نسخة ألمانية من أوبرا (البيغغار) بدلاً من ذلك، مُلغياً عمل (هابتمان) كعمله الخاص. لقد سلم ترجمة (هاوبتمان) إلى (أوفريشت) الذي وقع على الفور عقداً من أجلها اقترح (بريخت) على (ويل) كتابة الموسيقى، وكلاهما عمل مع (هاوبتمان) لإنشاء العمل خلال الأشهر القليلة القادمة.</p></section>
+<section class="part"><p>استخدم (بريخت) أربعة أغاني للشاعر الفرنسي (فرانسوا فيلون) فبدلا من ترجمة الفرنسية بنفسه ، استخدم ترجمة ك. L. (Karl Anton Klamer [de])، نفس المصدر الذي كان يستخدمه منذ أول مسرحياته.</p></section>
+<section class="part"><p>يبدأ أول عمل من كلا العملين بنفس اللحن (&quot;Pebusum&#x27;s ornorth Currale&quot;/&quot;امرأة قديمة مستنسخ في الرماد&quot;)، ولكن هذه هي المادة الوحيدة التي استعارت من الملوّثات يوهان كريستوف بيبوش، تم ترتيبها لأوبرا الـ &quot;التسغار&quot;. تم تحديد عنوان Die Dreegrosschenoper قبل أسبوع فقط من الافتتاح؛ كان قد أعلن سابقا على أنه مجرد أوبرا الـ Biggar (بالإنكليزية)، مع عنوان فرعي &quot;Die Luden-Oper&quot; (&quot;الأوبرا&quot;).</p></section>
+<section class="part"><p>في عام 1929، أوضح وييل النوايا السياسية والفنية للعمل:</p></section>
+<section class="part"><p>مع الدرايغروشينبر نصل إلى جمهور إما لم يعرفنا على الإطلاق أو ظننا غير قادرين على الإصغاء للمستمعين تأسست أوبرا كشكل من أشكال الفن الأرستقراطي. وإذا كان إطار الأوبرا غير قادر على تحمل أثر العمر، فإنه يجب تدمير هذا الإطار. في الدريغروشينوبر، كان إعادة الإعمار ممكنة بقدر ما كان لدينا فرصة هنا للبدء من الصفر.</p></section>
+<section class="part"><p>ادعى ويل في ذلك الوقت أن &quot;الموسيق لا يستطيع أن يعزز عمل المسرحية أو إنشاء خلفيتها&quot; ، ولكن يحقق قيمتها الصحيحة عندما يقطع العمل في اللحظات المناسبة.</p></section>
+<section class="part"><h2>موسيقى</h2></section>
+<section class="part"><p>نتائج (ويل) تظهر تأثير موسيقى الجاز والرقص الألماني في ذلك الوقت وينطوي الاوركتشن على مجموعة صغيرة مع قدر كبير من مضاعفة على الأدوات (في الأداء الأصلي، على سبيل المثال، غطت 7 لاعبين ما مجموعه 23 جزءا من الأدوات، على الرغم من أن الأداء الحديث عادة ما يستخدم عدد قليل من اللاعبين الآخرين).</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Dreigroschenoper_program_notes_1928.png/330px-Dreigroschenoper_program_notes_1928.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Playbill of the premiere performance at Theater am Schiffbauerdamm Berlin, 31 August 1928. The name of Lotte Lenya, who played Jenny, was omitted by mistake. - unbekannt - keine Schöpfungshöhe, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Dreigroschenoper_program_notes_1928.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>ألمانيا</h2></section>
+<section class="part"><p>تم تنفيذ أوبرا ثلاثية الأبعاد لأول مرة في مسرح أم Schiffbaurderdamm في عام 1928 على مجموعة مصممة من قبل كاسبر نيهر. على الرغم من أن الاستقبال كان سيئاً في البداية، فقد أصبح نجاحاً عظيماً، حيث لعب 400 مرة في السنتين القادمتين. وكان الأداء بمثابة نقطة انطلاق لأحد أفضل المترجمين الشفويين المعروفين لعمل بريت وويل، لوتي لينيا، الذي كان متزوجا من وييل. أصبح الإنتاج المفضل لـ &quot;مجموعة ذكية&quot; برلين ـ الكونت هاري كيسلر المسجل في مفكرته في اجتماعه في أداء السفير ومدير بنك دريزدنر (وزوجاتهم)، وخلص إلى &quot;واحد ببساطة لابد أن يكون هناك&quot;.</p></section>
+<section class="part"><p>لم يغفل النقاد عن ملاحظة أن بريخت قد أدرجت أغاني فيلون الأربع التي ترجمها عامر. رد (بريشت) قائلاً أن لديه &quot;تهاون أساسي في أسئلة الملكية الأدبية&quot;</p></section>
+<section class="part"><p>وبحلول عام 1933، عندما اضطر وييل وبريشت إلى مغادرة ألمانيا بسبب استيلاء النازيين على السلطة، ترجمت المسرحية إلى 18 لغة وأنجزت أكثر من 000 10 مرة على مراحل أوروبية.</p></section>
+<section class="part"><h2>فرنسا</h2></section>
+<section class="part"><p>وفي تشرين الأول/أكتوبر 1930، قدمت نسخة فرنسية من إنتاج غاستون باتي، وكتبها نيون شتاينهوف وأندريه ماوبري، في ثياتر مونتبارناس في باريس. كان يُطلق على شكل L&#x27;Opéra de quat&#x27;asus; (الكوتر سوس، أو أربعة بنسات هي التعبير الفرنسي المكافئ idematicaly express for terpeny).</p></section>
+<section class="part"><h2>روسيا</h2></section>
+<section class="part"><p>في عام 1930، تم عرض العمل في موسكو في مسرح كامرني، الذي قاده ألكسندر تايروف. كان الوحيد من أعمال (بريخت) التي تم أداؤها في روسيا خلال حياته رفضت إزفيستيا: &quot;حان الوقت لكي تتوقف مسارحنا عن لعب التحية لتذوق سيء بتيتو - بورجيوزي</p></section>
+<section class="part"><h2>هنغاريا هنغاريا</h2></section>
+<section class="part"><p>وكان أول عرض هنغاري للمسرح في مسرح الكوميديا في بودابست (Vígszinház)، في 6 أيلول/سبتمبر 1930. كان عنوانه &quot;الكولدوس أوبرا&quot; والذي هو إشارة إلى أوبرا (غاي) الأصلية تمت ترجمة المسرحية من قبل جين هيلتاي، الذي خلط موسيقى وييل و بيبوشتش، وأيضاً نصوص بريخت وغاي. المدير كان إيرنوس سزابولكس وكان من بين أفراد التشكيلة بال جعفر (ماكي)، وفرانسيسكا غال (بولي)، وجيرش مالي (بيتشيوم)، وإيلا غومباسوغي (السيدة بيتشيوم).</p></section>
+<section class="part"><h2>الولايات المتحدة الأمريكية</h2></section>
+<section class="part"><p>تم تقديم أمريكا إلى العمل من قبل النسخة الفيلمية من G. و. بابست، الذي افتتح في نيويورك في عام 1931.</p></section>
+<section class="part"><p>أول إنتاج أمريكي، تم تكييفه إلى الإنجليزية بواسطة جيفورد كوكران وجيرولد كريمسكي ونظّمه فرانسسكو فون مندلسون، فُتح على برودواي في مسرح الإمبراطورية، في 13 أبريل 1933، وأُغلق بعد 12 عرض. تمدح الاستعراضات المختلطة الموسيقى لكنها أطاحت بالإنتاج، مع الناقد جيلبرت غابرييل دعاها &quot;أحجية الكدري&quot;.</p></section>
+<section class="part"><h2>المملكة المتحدة</h2></section>
+<section class="part"><p>وفي المملكة المتحدة، تم الأداء الأول على مراحل كاملة في 9 شباط/فبراير 1956، تحت حكم بيرتولد غولدششميدت، رغم أنه كان هناك أداء موسيقي في عام 1933، وأداء شبه مسرحي في 28 تموز/يوليه 1938. في الفترة الفاصلة، في 8 فبراير 1935 إدوارد كلارك أدار أول بث بريطاني للعمل. تلقى مراجعات مثيرة من (إيرنست نيومان) ومن نقاد آخرين لكن النقد الأكثر وحشية جاء من وييل نفسه، الذي وصفه على انفراد بأنه &quot;أسوء أداء يمكن تخيله. لكن انتقاداته كانت على ما يبدو لمفهوم القطعة كنسخة ألمانية من أوبرا الـ (التسوغ) بدلاً من أن يكون لـ (كلارك) سلوكه في هذا الأمر، والذي لم يذكره (ويل)</p></section>
+<section class="part"><h2>إيطاليا</h2></section>
+<section class="part"><p>أول إنتاج إيطالي، بعنوان L&#x27;opira dat tre lasii، واداره جورجيو سترايهلر، الذي تم عرضه في بيتكولو تيترو في ميلانو في 27 فبراير 1956 في حضور بيرتولت بريخت. وكان من بين أفراد الطاقم: تينو كارارو (ماكي)، ماريو كاروتنوتو (بيشيوم)، مارينا بونفيغلي (باللي)، ميلي (جيني)، إنزو تاراسيو (رئيس الشرطة). كان قائد القيادة هو برونو ماديرنا تصميمات التصميم كانت من قبل لوتشيانو دامياني وتيو أوتو؛ تصميم الأزياء من قبل إيزيو فريجيريو.</p></section>
+<section class="part"><h2>أولا - لمحة</h2></section>
+<section class="part"><p>في (فيكتوريا لندن) ، المسرحية تركز على (ماتشيث) بطل مضاد للآداب الذي يقود عصابة إجرامية</p></section>
+<section class="part"><p>(&quot;ماكي&quot; أو &quot;ماكي سكين&quot;) تزوج بولي بيزوم. وهذا يغضب والدها الذي يسيطر على متسولي لندن ، وهو يسعى الى شنق مائيث. محاولاته تعرقلها حقيقة أن رئيس الشرطة، تايجر براون، هو الرفيق القديم في الجيش ماتشياث. لكنَّ بيشيوم يمارس نفوذه ويُعتقل في النهاية ويُحكم عليه بالشنق. ماشياث يهرب من هذا المصير من خلال مضاجعة قبل لحظات من الإعدام عندما، في نهاية سعيدة غير مقيدة، رسول من الملكة يصل للعفو عن ماتشياث ومنحه لقب البارون. وكثيراً ما تم تعديل تفاصيل النص الأصلي لعام 1928 تعديلاً جوهرياً في المنتجات اللاحقة.</p></section>
+<section class="part"><p>مشروع رواية من قبل بريخت لعرض حفل موسيقي يبدأ: &quot;أنت على وشك سماع أوبرا للمتسولين. بما أن هذه الأوبرا كانت مصممة لتكون رائعة كما يمكن فقط للتسول أن يتخيل، ومع ذلك رخيصة بما فيه الكفاية للمتسولين ليكونوا قادرين على المشاهدة،</p></section>
+<section class="part"><h2>تنفيذ</h2></section>
+<section class="part"><p>يُسلّي مغنية شارع الجمهور بالفيلاد أو ببنكلسانج، المعنون &quot;Die Moreitat von Makeie Messer&quot; (&quot;Balad of Mak the Knife&quot;). وكما تنتهي الأغنية، يترك رجل يرتدي ملابس جيدة الجمهور ويعبر المسرح. هذا ماتشيث، اسم مستعار &quot;ماك السكين&quot;.</p></section>
+<section class="part"><h2>1</h2></section>
+<section class="part"><p>المشهد 1: &quot;لمكافحة قسوة البشرية المتزايدة&quot; بيتشيوم رجل أعمال، فتح متجراً حيث يمكن لأفقر الفقراء أن يكتسبوا من الخارج</p></section>
+<section class="part"><p>تبدأ القصة في متجر جوناثان ارميا بيشيوم، رئيس شحاذي لندن، الذي يرتدى ويدرب المتسولين مقابل شريحة من أخذهم من التسول. في المشهد الاول ، يتم كشف مدى اثم فيسشوم فورا. فيتش، متسول جديد، مجبر على رشوة طريقه إلى المهنة والموافقة على دفع أكثر من Pichesum 50 في المئة من أي شيء صنعه؛ في اليوم السابق كان قد ضرب ضربا مبرحا للتسول في منطقة الولاية القضائية لPichum لضرب حماية بيشوم.</p></section>
+<section class="part"><p>وبعد الانتهاء من التعامل مع الرجل الجديد، يدرك بيشيوم أن ابنته البالغة بولي لم تعد إلى المنزل في الليلة السابقة. ويستنتج بيتشيوم، الذي يرى أن ابنته هي ملك خاص له، أنها أصبحت متورطة في ماتشيث. هذا لا يناسب بيسيوم على الإطلاق، ويصير مصمماً على إحباط هذه العلاقة وتدمير ماتشياث.</p></section>
+<section class="part"><p>المشهد 2: &quot;إمتد في قلب سوهو قاطع الطريق ماس السكين يحتفل بزواجه من بولي بيتشيوم، ابنة الملك المتسول.&quot;</p></section>
+<section class="part"><p>تحول المشهد إلى إسطبل فارغ حيث يجهز (ماياث) نفسه للزواج من (بولي) بمجرد أن تسرق عصابته وتحضر كل الطعام و الأثاث الضروري لا يوجد عهود تتبادل لكن بولي راضية و الجميع يجلسون الى المأدبة وبما أن أياً من أعضاء العصابة لا يستطيع توفير الترفيه المناسب، تنهض بولي وتغني &quot;سيرايوبرجيني&quot;، وهي خيال انتقامي حيث أنها خادمة مفترسة تحول ملكة القراصنة إلى ملكة لتأمر بتنفيذ حكم الإعدام على رؤسائها وزبائنها. تصبح العصابة متوترة عندما يصل رئيس الشرطة، تايجر براون، لكن كل هذا جزء من الفعل؛ كان براون قد خدم مع ماك في الحروب الاستعمارية في إنجلترا وتدخل في مناسبات عديدة لمنع اعتقال ماتشياث على مر السنين. &quot;الأصدقاء القدامى في &quot;كانونين سونغ&quot; (&quot;كانون سونغ&quot; أو &quot;الجيش سونغ&quot;).</p></section>
+<section class="part"><p>المشهد 3: &quot;لبيشوم، واعية من صلابة العالم، فقدان ابنته يعني الخراب المطلق.&quot;</p></section>
+<section class="part"><p>في المشهد التالي، تعود بولي إلى المنزل وتعلن بتحد أنها تزوجت ماتشياث بغناء &quot;بارباراسونغ&quot; (&quot;باربارا سونغ&quot;). إنها تقف ضد غضب والديها لكنها عن غير قصد تكشف عن صلات براون مع ماتشياث والتي يستخدمها والداها لاحقاً لمصلحتهم وهي ووالديها يغنيان أول نتيجة عن انعدام الأمن في حالة الإنسان.</p></section>
+<section class="part"><h2>القانون رقم 2</h2></section>
+<section class="part"><p>المشهد 4: &quot;بعد ظهر اليوم: ما يُعطي السكين إجازة من امرأته ويهرب من حميه إلى طقس عاليات.&quot;</p></section>
+<section class="part"><p>(بولي) تحذر (ماشيت) أن والدها سيحاول أن يعتقله وهو مقتنع أخيراً بأن بيشيوم لديه نفوذ كاف للقيام بذلك ويرتب لمغادرة لندن، يشرح تفاصيل &quot;عمل&quot; قاطع الطرق الخاص به إلى بولي حتى تتمكن من إدارة ذلك في غيابه.</p></section>
+<section class="part"><p>المشهد 5: &quot;قبل أن تموت أجراس التتويج، كان ماك سكين يجلس مع عاهرات منعطف! العاهرات يخونونه إنه يوم الخميس</p></section>
+<section class="part"><p>قبل أن يغادر المدينة، يتوقف في بيت دعارته المفضل حيث يرى حبيبته السابقة، (جيني) يغنون أغنية &quot;زوه تير بالاد&quot; (&quot;Pimp&#x27;s Balad&quot;)، أحد أغاني فيلون ترجمتها أمر) حول أيامهم معا، ولكن ماتشياث لا يعرف السيدة بيتشيوم قد رشا جيني لتسليمه.</p></section>
+<section class="part"><p>المشهد 6: &quot;العاهرات يُطلق من السجن &quot;مايحاث&quot; مُطَلَقٌ من قبل العاهرات&quot; &quot;بحب امرأة أخرى&quot;</p></section>
+<section class="part"><p>على الرغم من اعتذارات براون لا يوجد شيء يمكنه فعله و ماتياث يتم سحبه للسجن بعد أن يغني &quot;Balladade voum agenehmen Leben&quot; (&quot;الخلاص للحياة المبهجة&quot;)، أغنية أخرى فيلون/آمر، صديقة أخرى، لوسي (ابنة براون) وبولي تظهر في نفس الوقت، مما يهيئ المسرح لحجة سيئة التي تبني إلى &quot;Eifersucitsssduit&quot; (&quot;Jealousey diet&quot;). بعد أوراق الشواطئ، (لوسي) مهندسي هروب (ماشيت) عندما يكتشف السيد (بيشوم) ذلك، يواجه (براون) ويهدده، يخبره أنه سيطلق سراح كل متسوليه خلال عرض تأليف الملكة (فيكتوريا)، ماتشياث والسيدة بيشيوم (Jenny in Brecht&#x27;s 1931&#x27; s Rev.31) يغنيان النهايات الثانية، التي تنتقد النظام الرأسمالي مع شعار &quot;الغذاء هو أول شيء، والأخلاق تتبع&quot; والامتناع، &quot;ما الذي يبقي البشرية على قيد الحياة؟&quot;.</p></section>
+<section class="part"><h2>القانون رقم 3</h2></section>
+<section class="part"><p>المشهد 7: &quot;تلك الليلة (بيزوم) يُعد حملته. يخطط لعرقلة مسيرة التتويج من خلال مظاهر البؤس البشري</p></section>
+<section class="part"><p>تأتي (جيني) إلى متجر (بيزوم) لطلب مالها من أجل خيانة (ماتشيث) والتي ترفض السيدة (بيزوم) دفعها جيني تكشف أن مايتشاث في منزل سوكي وادري وعندما يصل براون، مصمماً على اعتقال بيشيوم والمتسولين، فإنه يشعر بالفزع عندما يعلم أن المتسولين هم بالفعل في موقعهم على طريق العرض وأن السيد بيشيوم وحده هو الذي يستطيع إيقافهم. (لإرضاء (بيشوم الخيار الوحيد لـ(براون هو اعتقال (مايتشيث) وإعدامه</p></section>
+<section class="part"><p>المشهد 8: &quot;صباح الجمعة، 5 صباحاً. ماك سكين الذي كان مع العاهرات مرة أخرى مرة أخرى قد خان من قبل العاهرات &quot;إنه على وشك أن يشنق&quot;</p></section>
+<section class="part"><p>في المشهد التالي، يعود (ماتشياث) للسجن ويحاول بشدة جمع رشوة كافية للخروج مجدداً حتى مع تجميع مشنقة المشنقة</p></section>
+<section class="part"><p>وسرعان ما يتضح انه لا بولي ولا اعضاء العصابة يستطيعون ، او يرغبون ، ان يجمعوا اي مال ، ويستعد ماخياث للموت. إنه يشفق على مصيره ويطرح أسئلة &quot;ماركسية&quot;: &quot;ما هو فتح القفل مقارنة بشراء الأسهم؟ ما الذي يقتحم بنكاً مقارنةً بمؤسسته؟ ما الذي يقتل رجلاً مقارنة باستخدامه؟&quot; (هذه الأسئلة لم تظهر في النسخة الأصلية من العمل، ولكن ظهرت لأول مرة في الموسيقى هابي إند، تعاون آخر بين Brecht/Wil/ Haubtmann، في 1929 - ربما في الواقع لم تكن مكتوبة من قبل Brecht، ولكن من قبل Haupptmann).</p></section>
+<section class="part"><p>يطلب ماشياث من الجميع المغفرة (&quot;تجنيد الحجاب&quot;). ثم انقلاب مفاجئ وهزلي متعمد: يعلن بيشيوم أن الرحمة في هذه الأوبرا سوف تتغلب على العدالة وأن رسولاً على ظهر الحصان سيصل (&quot;اسلك إلى جالوس&quot;)؛ براون يصل كذاك الرسول ويعلن أن ماياث قد عفا عنه الملكة ومنح لقباً، قلعة ومعاش تقاعدي. ثم يغني فريق الالعاب في النهاية ، الذي ينتهي بمناشدة ان لا يعاقب الخطيئة بقسوة كما الحياة قاسية بما فيه الكفاية.</p></section>
+<section class="part"><h2>الترويدة</h2></section>
+<section class="part"><p>١١ (أ) أُعيد إلى 12 سنة. (&quot;مغنية الشوارع&quot;)</p></section>
+<section class="part"><h2>1</h2></section>
+<section class="part"><p>13 - مورغنتشوال دي بيشيوم (محرقة بيشيوم الصباحية - بيشيوم، السيدة بيشيوم) 14. (الأغنية &quot;بدلاً من&quot; - بيشيوم، السيدة بيشيوم) 15 16 - هوزيت - ليد (أغنية الزفاف - أربعة عصابات) 16 17 - لا يوجد أي دليل على وجود أي من هذه العناصر. كانونين - سونغ (مكان سونغ - ماشيت، براون) 18 ليزليد (أغنية الحب - بولي، ماشيت) 19 10 - باربراسونغ (بربارا سونغ - بولي) 10. درايغروسشين في النهايـة (أول ثلاثة منيي في النهاية - بولي، بيشيوم، السيدة بيتشيوم)</p></section>
+<section class="part"><h2>القانون رقم 2</h2></section>
+<section class="part"><p>11أ ميلودرام (ميلودراما - ماشيت) 11أ. (أ) Balade hoade hommen angenehmen Leben (الانعدام عن الحياة الجنسية - ماشيات) 15 (أ) Eefersuxtotsduet (Jealouse dut - لوسي، بولي). أراي دير لوسي (أريا لوسي - لوسي) 16أ. درايغروسشين فيلاين (الثلاثة الثانية مني فيل (النهائيات - ماتشياث، السيدة بيشيوم، الكوروس) [هـ]</p></section>
+<section class="part"><h2>القانون رقم 3</h2></section>
+<section class="part"><p>17 أ: ليتـر فون در أونزولا ننغليكيت الرجال شـشليشن ستريبينـز (Song of the Infalaigage of Human Stargleing - Pipishom) 17 أ. reminaszenz (التذكير) 18a Salomonsonong (الأغنية السلومونية - جيني) 19a Ruf aus der Gruft (كالمونة من المقبرة - ماتشياث) 20a Graffschrift (الوصفة الكبيرة - ماشياث) 20a. غانغ زوم غالغن (السير إلى المشنقة - بيتشيوم) 21a ثالثا. درايغروسشين فيلاين (الثالث الثالث من ثلاثة ثلاثة أنواع مني فيلي - براون، السيدة بيتشيوم، بيتشيوم، ماتشياث، بولي، شوروس)</p></section>
+<section class="part"><h2>أوبرا أو مسرحاً موسيقياً؟</h2></section>
+<section class="part"><p>وقد أدت الطبيعة المتناقضة لأوبرا التثلبيني، المستمدة من أوبرا بالادغال في القرن الثامن عشر، ولكن تم تصورها من حيث مسرح الموسيقى في القرن العشرين، إلى مناقشة حول كيفية تحديد أفضل طريقة لوصفها. وفقاً للنقاد وعالم الموسيقى هانز كيلر، العمل هو &quot;أثقل أوبرا لرضيع يمكن أن يكون وزنها لحاجب عالي وأكبر موسيقى ذات دم كامل لرضيع عالي لذوي الحواجب المنخفضة&quot;.</p></section>
+<section class="part"><p>تشير سلطة وييل ستيفن هينتون إلى أن &quot;التباس جينيريك هو مفتاح النجاح الدائم للعمل&quot; وتشير إلى حالة التهجين المتعمد للعمل:</p></section>
+<section class="part"><p>بالنسبة لويل [أوبرا الثلاثوبني] لم يكن فقط &#x27;أكثر رد فعل ثابت إلى [ريتشارد] واغنر&#x27;؛ بل كان أيضا خطوة إيجابية نحو إصلاح الأوبرا. وبتجنب التقاليد الأكثر جدية في دار الأوبرا صراحة وضمنا، أنشأ وييل شكلا مختلطا يتضمن المسرح اللفظي والكلمات الموسيقية الشعبية. وتشكل مظاهرة الاتفاقية الأوبرا - أي التأريخ الرومانسي والنهايات السعيدة - أداة مركزية.</p></section>
+<section class="part"><h2>&quot;ماك السكين&quot;</h2></section>
+<section class="part"><p>تم كتابة كتاب &quot;Die Moreitat فون ماكي ميسر&quot; قبل افتتاح برلين مباشرة، عندما هدد الممثل هارالد بولسن (ماشياث) بالتوقف إذا لم تتلق شخصيته مقدمة؛ هذه الحالة الطارئة الإبداعية أسفرت عن ما سيصبح أكثر أغنية شعبية في العمل، ترجمها لاحقا مارك بليتستين إلى الإنجليزية على أنها &quot;ماك الكينيف&quot;، والآن معيار جاز قام به لويس آرمسترونغ، بوبي دارين، إيلا فيتز، سوني رولينز، فرانك سيناترا، بيجي لي، مايكل بوبلي، روبي ويليامز، وآخرون لا حصر لهم. في عام 2015، أضافت مكتبة الكونغرس تسجيلات &quot;ماك السكين&quot; للويس أرمسترونغ وبوبي دارين إلى السجل الوطني للتسجيل. وقد سميت إحدى أكثر الأغاني شعبية في القرن العشرين بمئات المرات.</p></section>
+<section class="part"><p>في عام 1986، بدأت سلسلة ماكدونالدز للغذاء السريع الأمريكية حملة إعلانية تتضمن جالبة جديدة &quot;ماك الليلة&quot; اعتمادا على فضفاضة استنادا على كلمات &quot;ماك السكين&quot; التي تظهر سخرية من الأغنية. الإعلان، الذي كان مرتبطاً بزيادة 10% في المطاعم اللاحقة في بعض المطاعم في كاليفورنيا في ذلك الوقت، أدى إلى دعوى قضائية من قبل ابن بوبي دارين، دود ميتشل دارين. القضية تتعلق بـ &quot;السخرية&quot; التي خلقتها ماكدونالدز والتي ذكرت أنها تنتهك قانون حقوق التأليف والنشر وقد سويت القضية خارج المحكمة دون أن تطلب عقد جلسة استماع أمام المحكمة. بعد ذلك تم إسقاط معظم التعويذة من تسويق شركة ماكدونالدز.</p></section>
+<section class="part"><h2>&quot;البيرات جيني&quot;</h2></section>
+<section class="part"><p>&quot;الجيني&quot; هي أغنية أخرى معروفة من العمل، والتي سجلت منذ ذلك الحين من قبل نينا سيمون، جودي كولينز، تانيا تسانكليدو، ومارك ألموند، من بين آخرين. بالإضافة إلى ذلك، سجلتها شركة ستيليي سبان تحت عنوان بديل هو &quot;الشحن الأسود&quot;. مؤخراً، قامت الملكة (ساشا فيلور) بتعديل بنفس الاسم من أجل عملية دفع دولار واحد، وهو علم أدلوجية أفلام قصيرة.</p></section>
+<section class="part"><h2>&quot;النهائيات الثلاث بيني الثانية&quot;</h2></section>
+<section class="part"><p>تحت عنوان &quot;ما الذي يبقي البشرية حية؟&quot;، تم تسجيل هذا الرقم من قبل الفتيان محل الحيوانات الأليفة على الجانب باء من كل واحد منهم في عام 1993 &quot;هل يمكنك أن تسامحها؟&quot;، وعلى اثنين من الألبومات. قام (توم ويتس) بتغطية الأمر على ألبومين و (ويليام إس) وقد أدّت هذه الرسوم في فيلم وثائقي صدر في عام 1994.</p></section>
+<section class="part"><h2>ألمانيا</h2></section>
+<section class="part"><p>بعد الحرب العالمية الثانية، كان أداء المرحلة الأولى في برلين إنتاج الخام من أوبرا التربيني في مسرح أم شفباوردام. ووصف وولف فون إيكاردت أداء عام 1945 حيث تسلق أعضاء الجمهور فوق أنقاض وعبروا نفقاً للوصول إلى قاعة المحاضرات المفتوحة المحرومة من سقفها. بالإضافة إلى رائحة الجثث المحاصرين تحت الأنقاض، يذكر Eckardt أن الممثلين أنفسهم كانوا &quot;هاجارد، تجويع، [و] في الخرق الحقيقية. العديد من الفاعلين لم يتم إطلاق سراحه من معسكر الاعتقال إلا للتو لم يغنوا بشكل جيد، ولكن مجاناً. &quot;باري كوسكي أنتج العمل مرة أخرى في المسرح في عام 2021. وقد سافر الإنتاج إلى روهرفيفستسبيلي في عام 2022، ومسرح إنتِنيتال أمستردام، وتيترو الأرجنتين، وروما، ومهرجان أدنبرة الدولي في عام 2023، ومهرجان أديلايد 2024، وأكاديمية بروكلين للموسيقى في عام 2025.</p></section>
+<section class="part"><h2>فرنسا</h2></section>
+<section class="part"><p>عرض فيلم &quot;الثلاثي بيني أوبرا&quot; في عام 1931 في النسخة الفرنسية منه. في عام 1937 كان هناك إنتاج من قبل ارنست جوزيف أوفريشت في ثياتر في الأرض التي فشلت، على الرغم من أن بريخت نفسه كان قد حضر البروفات. لم يتم إحياء العمل في فرنسا إلا بعد الحرب العالمية الثانية.</p></section>
+<section class="part"><h2>المملكة المتحدة</h2></section>
+<section class="part"><p>في عام 2014، قامت ترجمة روبرت ديفيد ماكدونالد وجيري سامز (التي كانت تستخدم سابقا في 1994 في مستودع دونمار) بجولة في المملكة المتحدة، قدمتها شركة غراي للمسرح مع Nottingham Playhouse، ونيوولسي المسرح Ipswich، وبرمنغهام مرجع المرجع، وWest Yorkshare Blayhouse.</p></section>
+<section class="part"><h2>الولايات المتحدة الأمريكية</h2></section>
+<section class="part"><p>وفي عام 1946، تم تقديم أربعة عروض من العمل في جامعة إلينوي أوربانا - شامبانين، وقدمت جامعة نورث وسترن ستة عروض في عام 1948 في إيفانستون، إلينوي. في عام 1952، أدار ليونارد برنستين عرضاً موسيقياً للعمل في مهرجان الفنون الإبداعية بجامعة برانديس في أدولف أولمان أمفيتوير، والتهام، ماساتشوستس، إلى جمهور يبلغ حوالي 5000. مارك بليتستين الذي ترجم العمل وكتب</p></section>
+<section class="part"><p>وقد أقيمت على الأقل خمس عمليات إحياء في مدينة نيويورك في برودواي وخارج برودواي.</p></section>
+<section class="part"><h2>:</h2></section>
+<section class="part"><p>مدير ألماني و. صنع بابست نسخة من عام 1931 باللغتين الألمانية والفرنسية في آن واحد، وهي ممارسة شائعة في الأيام الأولى من الأفلام الصوتية.</p></section>
+<section class="part"><p>في عام 1963، نجمة فيلم ألمانية مثل ماتشياث، وهيلديغارد كنيف مثل جيني، وجيرت فروبي مثل بيتشيوم، وسامي ديفيز الابن. كمغنية موريتات</p></section>
+<section class="part"><p>ووجّهت الجولان مناعم نسخة أمريكية في عام 1989 بعنوان &quot;ماك الكينيفي&quot;، مع راوول جوليا على أنها ماتشيث، وريتشارد هاريس على أنها بيتشيوم، وجولي والترز على أنها السيدة بيتشيوم، وبيل نيج على أنها نمر براون، وجوليا ميغينيس على أنها جيني، وروجر دالتري على أنها ستنجر الشارع.</p></section>
+<section class="part"><h2>تكييف</h2></section>
+<section class="part"><p>وفي تشرين الأول/أكتوبر 1978، بثت إذاعة الإذاعة البريطانية 3 برنامجا إذاعيا كاملا لترجمة رالف مانهايم/جون ويليت التي قدمها إيان كوتريل وإلين بادمور للاحتفال بالذكرى السنوية الخمسين لنشرة أوبرا التربيني. وكان من بين أعضاء فريق التمثيل بول بنتلي كما ماتشياث، وسارة بادل كما بولي (مع أغانيها التي تعزفها إلين بادمور)، ويوهانا بيترز السيدة بيتشيوم، وهارولد ككيت كالسيد أ. بيتشيوم، جان ووترز كوسي، جوليا ماكنزي كجيني، بيتر برات كتايغر براون، رودريك هورن كبالاد سينغر وجون هوليس كذا واراي.</p></section>
+<section class="part"><p>في عام 2009، بثت هيئة الإذاعة البريطانية 3 بالتعاون مع هيئة الإذاعة البريطانية فيلهارمونيك إنتاجاً إذاعياً كاملاً لترجمة مايكل فينغولد التي قدمتها نادية موليناري مع الموسيقى التي تقوم بها هيئة الإذاعة البريطانية فيلهارمونيك. وكان من بين أعضاء فريق الممثلين جوزيف ميلسون بوصفه ماتشياث، وإلن ريس بوصفه بولي/مهبل، وروث ألكسندر - روبين بوصفه السيدة بيتشيوم/مهبل، وزوبين فارلا بوصفه السيد بيتشيوم/مهبل، وزوبين فارلا بوصفه السيد أ. Phishum/Rev. كيمبل، روزالي كريغ كوسي/مهرج، أوتي غفرير كجيني، كونراد نيلسون كتايغر براون، وهك ك غروبر (الذي أدار أيضا الأوركسترا) كبالاد سينغر.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="nationalist-movement-party">Nationalist Movement Party</a></div></div></div>
+
+<div class="rate" data-k="the-threepenny-opera" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/The_Threepenny_Opera" target="_blank" rel="noopener">Wikipedia &mdash; The Threepenny Opera</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Caspar Neher, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/The_Threepenny_Opera" target="_blank" rel="noopener">ويكيبيديا &mdash; The Threepenny Opera</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Caspar Neher, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

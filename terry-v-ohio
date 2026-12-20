@@ -1,0 +1,301 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Terry v. Ohio" data-title-ar="Terry v. Ohio"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terry v. Ohio &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/terry-v-ohio"><meta property="og:url" content="https://strange-history.pages.dev/terry-v-ohio"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Terry v. Ohio"><meta property="og:description" content="Ohio, 392 U.S.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Famous trials" data-ar="محاكمات شهيرة">Famous trials</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Famous trials" data-ar="محاكمات شهيرة">Famous trials</div><h1 data-en="Terry v. Ohio" data-ar="Terry v. Ohio">Terry v. Ohio</h1>
+<p class="hook" data-en="Terry v." data-ar="">Terry v.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>10 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,410 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Terry v. Ohio, 392 U.S. 1 (1968), is a landmark U.S. Supreme Court decision in which the court ruled that it is constitutional for American police to &quot;stop and frisk&quot; a person they reasonably suspect to be armed and involved in a crime. Specifically, the decision held that a police officer does not violate the Fourth Amendment to the U.S. Constitution&#x27;s prohibition on unreasonable searches and seizures when questioning someone even though the officer lacks probable cause to arrest the person, so long as the police officer has a reasonable suspicion that the person has committed, is committing, or is about to commit a crime. The court also ruled that the police officer may perform a quick surface search of the person&#x27;s outer clothing for weapons if they have reasonable suspicion that the person stopped is &quot;armed and presently dangerous.&quot; This reasonable suspicion must be based on &quot;specific and articulable facts,&quot; and not merely upon an officer&#x27;s hunch.</p></section>
+<section class="part"><p>This permitted police action has subsequently been referred to in short as a &quot;stop and frisk&quot;, &quot;stop, question, and frisk,&quot; or simply a &quot;Terry stop.&quot; The Terry standard was later extended to temporary detentions of persons in vehicles, known as traffic stops; see Terry stop for a summary of subsequent jurisprudence. The rationale behind the Supreme Court decision revolves around the notion that, as the opinion argues, &quot;the exclusionary rule has its limitations.&quot; According to the court, the meaning of the rule is to protect persons from unreasonable searches and seizures aimed at gathering evidence, not searches and seizures for other purposes (like prevention of crime or personal protection of police officers).</p></section>
+<section class="part"><p>Legal scholars have criticized this ruling stating that &quot;the people&#x27;s constitutional right against the use of abusive police power&quot; has been sacrificed in favor of a &quot;police-purported need for a workable tool short of probable cause to use in temporary investigatory detentions.&quot; Critics also state that it has led to negative legislative outcomes and permitting instances of racial profiling.</p></section>
+<section class="part"><h2>Legal history</h2></section>
+<section class="part"><p>&quot;Stop-and-frisk&quot; is a practice in which a police officer stops a person suspected of involvement in a crime, briefly searches the person&#x27;s clothing for weapons, and then questions the person, all without requiring the person&#x27;s consent and without enough grounds to execute a lawful arrest. All major American police forces routinely employed the stop-and-frisk practice. It was historically viewed as a &quot;low visibility&quot; police procedure and was &quot;largely ignored by commentators and dealt with ambiguously by most courts.&quot;</p></section>
+<section class="part"><p>In the early 1960s, several major changes in American criminal law raised the issue&#x27;s importance. In its 1961 decision Mapp v. Ohio, the U.S. Supreme Court ruled that the exclusionary rule—which prevents the government from using evidence in criminal prosecutions if it had been illegally obtained—applies to the U.S. states as well as to the federal government. In 1966, the Supreme Court ruled in Miranda v. Arizona that the Fifth Amendment requires courts to suppress confessions that law-enforcement personnel obtain without first providing certain specific legal warnings to an arrestee. Stop-and-frisk quickly became a popular topic for law-review articles. Several cases forced state supreme courts to address the practice more directly, such as the Supreme Court of California&#x27;s 1963 decision in People v. Mickelson.</p></section>
+<section class="part"><h2>Case background</h2></section>
+<section class="part"><p>On October 31, 1963, police officer Martin McFadden was on duty in downtown Cleveland, Ohio when he noticed two men standing on a street corner. McFadden watched one of the men, John W. Terry, walk down the street, look through a store window, then walk a short distance further before turning around and returning to where he had started, stopping to peer in the store window again on his way back. The other man, Richard Chilton, then repeated Terry&#x27;s movements. As McFadden watched, the pair repeated this routine many times. A third man then joined them and the three began walking down the street toward the store. McFadden suspected the men had been &quot;casing&quot; the store in preparation for robbing it, so he followed and confronted them. He asked their names, but they offered only noncommittal, mumbling answers. McFadden then grabbed Terry and Chilton and frisked them, discovering they both had pistols in their jacket pockets.</p></section>
+<section class="part"><p>McFadden arrested Terry and Chilton for suspicion of carrying illegally concealed weapons. Both men were charged and tried in the Ohio Court of Common Pleas for Cuyahoga County. Terry&#x27;s lawyer filed a motion to suppress the evidence of the discovered pistol, arguing McFadden&#x27;s frisk had been a violation of Terry&#x27;s Fourth Amendment rights and that the pistol should be excluded from evidence under the exclusionary rule. The trial judge denied his motion on the basis that the stop-and-frisk was generally presumed legal, and Terry was convicted. He appealed to the Ohio District Court of Appeals, which affirmed his conviction, and then to the Supreme Court of Ohio, which dismissed his appeal. He then appealed to the U.S. Supreme Court, which agreed to hear his case and granted certiorari.</p></section>
+<section class="part"><h2>Supreme Court decision</h2></section>
+<section class="part"><p>On June 10, 1968, the U.S. Supreme Court issued an 8–1 decision against Terry that upheld the constitutionality of the &quot;stop-and-frisk&quot; procedure as long as the police officer has a &quot;reasonable suspicion&quot; that the person is about to commit a crime, has committed a crime or is in the process of committing a crime, and may be &quot;armed and presently dangerous.&quot;</p></section>
+<section class="part"><h2>Opinion of the court</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Earl_Warren.jpg/250px-Earl_Warren.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Chief Justice Earl Warren, the author of the majority opinion in Terry - Harris &amp; Ewing photography firm, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Earl_Warren.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Eight justices formed the majority and joined an opinion written by Chief Justice Earl Warren. The court began by accepting Terry&#x27;s arguments, which Ohio had disputed, that policeman McFadden&#x27;s stopping, questioning, and frisking of Terry and Chilton constituted actual searches and seizures under the Fourth Amendment. But the court ruled that the Fourth Amendment &quot;searches&quot; and &quot;seizures&quot; that occurred during a &quot;stop-and-frisk&quot; were not &quot;unreasonable&quot; under the Amendment&#x27;s first clause. Both the initial &quot;stop&quot; and the subsequent &quot;frisk&quot; were so &quot;limited&quot; and &quot;brief&quot; that a lesser justification sufficed, rather than requiring the police to have probable cause beforehand.</p></section>
+<section class="part"><p>If this case involved police conduct subject to the Warrant Clause of the Fourth Amendment, we would have to ascertain whether &quot;probable cause&quot; existed to justify the search and seizure which took place. However, that is not the case. We do not retreat from our holdings that the police must, whenever practicable, obtain advance judicial approval of searches and seizures through the warrant procedure, or that in most instances failure to comply with the warrant requirement can only be excused by exigent circumstances. But we deal here with an entire rubric of police conduct—necessarily swift action predicated upon the on-the-spot observations of the officer on the beat—which historically has not been, and as a practical matter could not be, subjected to the warrant procedure. Instead, the conduct involved in this case must be tested by the Fourth Amendment&#x27;s general proscription against unreasonable searches and seizures.</p></section>
+<section class="part"><p>Reasoning that police officers&#x27; need to protect themselves outweighed the limited intrusions involved, the court ruled that officers could &quot;stop&quot; a person if they had &quot;reasonable suspicion&quot; that criminal activity was afoot, and could then &quot;frisk&quot; the person who was stopped if they had &quot;reasonable suspicion&quot; that the person was &quot;armed and presently dangerous.&quot; Neither intrusion required that police have the higher level of &quot;probable cause&quot; that would be needed to arrest or to conduct a full search. The court defined this new, lesser standard of &quot;reasonable suspicion&quot; as being less than &quot;probable cause&quot; but more than just a hunch, stating that &quot;the police officer must be able to point to specific and articulable facts which, taken together with rational inferences from those facts, reasonably warrant [the] intrusion.&quot;</p></section>
+<section class="part"><p>Our evaluation of the proper balance that has to be struck in this type of case leads us to conclude that there must be a narrowly drawn authority to permit a reasonable search for weapons for the protection of the police officer, where he has reason to believe that he is dealing with an armed and dangerous individual, regardless of whether he has probable cause to arrest the individual for a crime. The officer need not be absolutely certain that the individual is armed; the issue is whether a reasonably prudent man in the circumstances would be warranted in the belief that his safety or that of others was in danger. And in determining whether the officer acted reasonably in such circumstances, due weight must be given, not to his inchoate and unparticularized suspicion or &quot;hunch,&quot; but to the specific reasonable inferences which he is entitled to draw from the facts in light of his experience.</p></section>
+<section class="part"><p>The court held that this &quot;reasonable suspicion&quot; standard must apply to both the initial stop and the frisk. It said that a police officer must have reasonable suspicion to stop a suspect in the first place and that an officer could then frisk a stopped suspect if he or she had reasonable suspicion that the suspect was armed and dangerous, or if, in the officer&#x27;s experience, the suspected criminal activity was of a type that was &quot;likely&quot; to involve weapons. The sole purpose of the officer&#x27;s frisk could only be to ensure the suspect was not armed, and so had to be limited to a pat-down of the suspect&#x27;s outer clothing.</p></section>
+<section class="part"><p>The court then applied these legal principles to McFadden&#x27;s actions with Terry and found that they comported with the &quot;reasonable suspicion&quot; standard. McFadden had years of experience as a policeman and was able to articulate the observations that led him to suspect that Terry and the other men were preparing to rob the store. Since McFadden reasonably suspected that the men were preparing for armed robbery, he reasonably suspected that Terry was armed, and so his frisk of Terry&#x27;s clothing was permissible and did not violate Terry&#x27;s Fourth Amendment rights.</p></section>
+<section class="part"><p>The court ended its opinion by framing the issue very narrowly, saying the question it was answering was &quot;whether it is always unreasonable for a policeman to seize a person and subject him to a limited search for weapons unless there is probable cause for an arrest.&quot; In answer to this limited question, the court said it was not. It ruled that when a policeman observes &quot;unusual conduct which leads him reasonably to conclude in light of his experience that criminal activity may be afoot and that the persons with whom he is dealing may be armed and presently dangerous,&quot; it is not a violation of the Fourth Amendment for the policeman to conduct a &quot;stop-and-frisk&quot; of the people whom he suspects.</p></section>
+<section class="part"><h2>Concurring opinion of Justice White</h2></section>
+<section class="part"><p>Justice Byron White joined the opinion of the court but suggested:</p></section>
+<section class="part"><p>There is nothing in the Constitution which prevents a policeman from addressing questions to anyone on the streets. Absent special circumstances, the person approached may not be detained or frisked but may refuse to cooperate and go on his way. However, given the proper circumstances, such as those in this case, it seems to me the person may be briefly detained against his will while pertinent questions are directed to him. Of course, the person stopped is not obliged to answer, answers may not be compelled, and refusal to answer furnishes no basis for an arrest, although it may alert the officer to the need for continued observation.</p></section>
+<section class="part"><p>With regard to the lack of obligation to respond when detained under circumstances of Terry, this opinion came to be regarded as persuasive authority in some jurisdictions, and the court cited these remarks in dicta in Berkemer v. McCarty, 468 U.S. 420 (1984), at 439. However, in Hiibel v. Sixth Judicial District Court of Nevada, 542 U.S. 177 (2004), the court held that neither of these remarks was controlling in a situation in which a state law required a detained person to identify himself.</p></section>
+<section class="part"><h2>Dissenting opinion of Justice Douglas</h2></section>
+<section class="part"><p>Justice William O. Douglas strongly disagreed with the permissibility of performing a stop-and-frisk action absent probable cause:</p></section>
+<section class="part"><p>We hold today that the police have greater authority to make a &#x27;seizure&#x27; and conduct a &#x27;search&#x27; than a judge has to authorize such action. We have said precisely the opposite over and over again.</p></section>
+<section class="part"><p>To give the police greater power than a magistrate is to take a long step down the totalitarian path. Perhaps such a step is desirable to cope with modern forms of lawlessness. But if it is taken, it should be the deliberate choice of the people through a constitutional amendment.</p></section>
+<section class="part"><h2>Later criticism</h2></section>
+<section class="part"><p>Lewis Katz criticized Terry in 1997 for inaccurately summarizing the facts of the case itself. He also criticized it for &quot;fail[ing] to strike a meaningful Fourth Amendment balance between effective law enforcement and individual freedom.&quot;</p></section>
+<section class="part"><h2>Subsequent jurisprudence</h2></section>
+<section class="part"><p>Terry set precedent for a wide assortment of Fourth Amendment cases. The cases range from street stop-and-frisks to traffic stops in which pat-down searches could be conducted on the driver or passengers. In Michigan v. Long, the Supreme Court ruled that car compartments could be constitutionally searched if an officer has reasonable suspicion that the suspect is armed and dangerous. The compartments are thus viewed as an extension of the suspect&#x27;s person. This is known as &quot;frisking the lunge area,&quot; as an officer may protect himself by searching any areas from which the suspect could grab a weapon.</p></section>
+<section class="part"><p>The Terry doctrine was markedly extended in the 2004 case of Hiibel v. Sixth Judicial District Court of Nevada, 542 U.S. 177 (2004), in which the Supreme Court held that a state law requiring the suspect to identify himself during a Terry stop did not necessarily violate the Fourth Amendment prohibitions of unreasonable searches and seizures or the Fifth Amendment privilege against self-incrimination (although it potentially could violate the Fifth Amendment if the citizen reasonably believed that such identification could be used to incriminate him). As of 2026, 26 states have passed such &quot;stop and identify&quot; laws.</p></section>
+<section class="part"><p>The court most recently cited Terry v. Ohio in the 2009 case of Arizona v. Johnson, in which the court unanimously ruled to further expand Terry, granting police the ability to frisk an individual in a stopped vehicle if there is reasonable suspicion to believe the individual is armed and dangerous. This fulfills only the second prong of Terry (the first prong—reasonable suspicion that a crime has, is or will be committed—is fulfilled by the traffic violation that prompted the initial stop). According to Whren v. United States, any traffic violation, no matter how small, is a legitimate basis for a traffic stop.</p></section>
+<section class="part"><p>In Heien v. North Carolina, an 8–1 decision in December 2014, the court expanded the &quot;reasonable suspicion&quot; factor of the Terry decision to cover a police officer&#x27;s reasonable mistake of law that gives rise to &quot;reasonable suspicion&quot; that justifies a traffic stop under the Fourth Amendment.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>تيري ضد أوهايو، 392 الولايات المتحدة 1 (1968)، هو قرار تاريخي للمحكمة العليا الأمريكية قضت فيه المحكمة بأنه من الدستوري للشرطة الأمريكية "إيقاف وتفتيش" أي شخص يشتبه بشكل معقول في أنه مسلح ومتورط في جريمة. على وجه التحديد، نص القرار على أن ضابط الشرطة لا ينتهك التعديل الرابع للدستور الأمريكي الذي يحظر عمليات التفتيش والمصادرة غير المعقولة عند استجواب شخص ما حتى لو كان الضابط يفتقر إلى سبب محتمل لاعتقال الشخص، طالما أن ضابط الشرطة لديه شك معقول في أن الشخص قد ارتكب جريمة أو يرتكبها أو على وشك ارتكابها. وقضت المحكمة أيضًا بأنه يجوز لضابط الشرطة إجراء تفتيش سطحي سريع لملابس الشخص الخارجية بحثًا عن أسلحة إذا كان لديه شك معقول في أن الشخص الذي تم إيقافه "مسلح وخطير حاليًا". ويجب أن يستند هذا الشك المعقول إلى "حقائق محددة وواضحة"، وليس فقط على حدس الضابط.</p></section>
+<section class="part"><p>تمت الإشارة لاحقًا إلى هذا الإجراء المسموح به للشرطة باختصار باسم "التوقف والتفتيش" أو "التوقف والاستجواب والتفتيش" أو ببساطة "توقف تيري". تم توسيع معيار تيري لاحقًا ليشمل الاحتجاز المؤقت للأشخاص في المركبات، والمعروف باسم توقف حركة المرور؛ انظر توقف تيري للحصول على ملخص للاجتهادات القضائية اللاحقة. الأساس المنطقي وراء قرار المحكمة العليا يدور حول فكرة مفادها أن "قاعدة الاستثناء لها حدودها"، كما يقول الرأي. وفقًا للمحكمة، فإن معنى القاعدة هو حماية الأشخاص من عمليات التفتيش والمصادرة غير المعقولة بهدف جمع الأدلة، وليس عمليات التفتيش والمصادرة لأغراض أخرى (مثل منع الجريمة أو الحماية الشخصية لضباط الشرطة).</p></section>
+<section class="part"><p>وقد انتقد علماء القانون هذا الحكم قائلين إنه "تم التضحية بالحق الدستوري للشعب ضد الاستخدام التعسفي لسلطة الشرطة" لصالح "حاجة الشرطة المزعومة إلى أداة عملية لا تحتوي على سبب محتمل لاستخدامها في الاعتقالات التحقيقية المؤقتة". يذكر النقاد أيضًا أنه أدى إلى نتائج تشريعية سلبية والسماح بحالات التنميط العنصري.</p></section>
+<section class="part"><h2>التاريخ القانوني</h2></section>
+<section class="part"><p>"الإيقاف والتفتيش" هي ممارسة يقوم فيها ضابط الشرطة بإيقاف شخص يشتبه في تورطه في جريمة، ويقوم بتفتيش ملابس الشخص لفترة وجيزة بحثًا عن أسلحة، ثم يستجوب الشخص، كل ذلك دون الحاجة إلى موافقة الشخص ودون أسباب كافية لتنفيذ اعتقال قانوني. استخدمت جميع قوات الشرطة الأمريكية الكبرى بشكل روتيني ممارسة الإيقاف والتفتيش. كان يُنظر إليه تاريخيًا على أنه إجراء شرطة "منخفض الرؤية" وتم "تجاهله إلى حد كبير من قبل المعلقين وتم التعامل معه بشكل غامض من قبل معظم المحاكم".</p></section>
+<section class="part"><p>في أوائل الستينيات، أدت العديد من التغييرات الرئيسية في القانون الجنائي الأمريكي إلى زيادة أهمية هذه القضية. في قرارها الصادر عام 1961 في قضية ماب ضد أوهايو، قضت المحكمة العليا الأمريكية بأن قاعدة الاستثناء - التي تمنع الحكومة من استخدام الأدلة في الملاحقات الجنائية إذا تم الحصول عليها بشكل غير قانوني - تنطبق على الولايات الأمريكية وكذلك على الحكومة الفيدرالية. في عام 1966، قضت المحكمة العليا في قضية ميراندا ضد أريزونا بأن التعديل الخامس للدستور يلزم المحاكم بقمع الاعترافات التي يحصل عليها الموظفون المكلفون بإنفاذ القانون دون تقديم تحذيرات قانونية محددة أولاً للمعتقل. سرعان ما أصبح الإيقاف والتفتيش موضوعًا شائعًا لمقالات مراجعة القانون. أجبرت العديد من القضايا المحاكم العليا في الولاية على معالجة هذه الممارسة بشكل مباشر أكثر، مثل قرار المحكمة العليا في كاليفورنيا عام 1963 في قضية بيبول ضد ميكلسون.</p></section>
+<section class="part"><h2>خلفية القضية</h2></section>
+<section class="part"><p>في 31 أكتوبر 1963، كان ضابط الشرطة مارتن ماكفادين في الخدمة في وسط مدينة كليفلاند بولاية أوهايو عندما لاحظ رجلين يقفان على زاوية الشارع. شاهد ماكفادين أحد الرجال، وهو جون دبليو تيري، يسير في الشارع، وينظر من خلال نافذة متجر، ثم يمشي لمسافة قصيرة قبل أن يستدير ويعود إلى حيث بدأ، ويتوقف لينظر إلى نافذة المتجر مرة أخرى في طريق عودته. ثم كرر الرجل الآخر، ريتشارد شيلتون، حركات تيري. وبينما كان ماكفادين يراقب، كرر الثنائي هذا الروتين عدة مرات. ثم انضم إليهم رجل ثالث وبدأ الثلاثة يسيرون في الشارع باتجاه المتجر. اشتبه ماكفادين في أن الرجال كانوا "يغطون" المتجر استعدادًا لسرقته، فتبعهم وواجههم. سألهم عن أسمائهم، لكنهم لم يقدموا سوى إجابات غير ملتزمة ومغمغمة. ثم أمسك ماكفادين بتيري وشيلتون وقام بتفتيشهما، واكتشف أنهما يحملان مسدسات في جيوب سترتهما.</p></section>
+<section class="part"><p>اعتقل ماكفادين تيري وشيلتون للاشتباه في حملهما أسلحة مخبأة بشكل غير قانوني. تم اتهام كلا الرجلين وحوكما في محكمة أوهايو للنداءات العامة لمقاطعة كوياهوغا. قدم محامي تيري طلبًا لقمع الأدلة الخاصة بالمسدس المكتشف، بحجة أن تفتيش مكفادين كان انتهاكًا لحقوق التعديل الرابع لتيري وأنه يجب استبعاد المسدس من الأدلة بموجب قاعدة الاستبعاد. رفض قاضي المحاكمة طلبه على أساس أن الإيقاف والتفتيش يُفترض أنه قانوني بشكل عام، وأُدين تيري. استأنف أمام محكمة الاستئناف في مقاطعة أوهايو، التي أكدت إدانته، ثم أمام المحكمة العليا في ولاية أوهايو، التي رفضت استئنافه. ثم استأنف أمام المحكمة العليا في الولايات المتحدة، التي وافقت على الاستماع إلى قضيته ومنحت تحويل الدعوى.</p></section>
+<section class="part"><h2>قرار المحكمة العليا</h2></section>
+<section class="part"><p>في 10 يونيو 1968، أصدرت المحكمة العليا الأمريكية قرارًا بأغلبية 8-1 ضد تيري، أيد دستورية إجراء "الإيقاف والتفتيش" طالما أن ضابط الشرطة لديه "شك معقول" في أن الشخص على وشك ارتكاب جريمة، أو ارتكب جريمة، أو في طور ارتكاب جريمة، وقد يكون "مسلحًا وخطيرًا حاليًا".</p></section>
+<section class="part"><h2>رأي المحكمة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Earl_Warren.jpg/250px-Earl_Warren.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Chief Justice Earl Warren, the author of the majority opinion in Terry - Harris &amp; Ewing photography firm, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Earl_Warren.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>شكل ثمانية قضاة الأغلبية وانضموا إلى الرأي الذي كتبه رئيس المحكمة العليا إيرل وارن. بدأت المحكمة بقبول حجج تيري، التي اعترضت عليها ولاية أوهايو، بأن إيقاف الشرطي ماكفادين واستجوابه وتفتيشه لتيري وشيلتون يشكل عمليات تفتيش ومصادرة فعلية بموجب التعديل الرابع. لكن المحكمة قضت بأن عمليات "التفتيش" و"الاعتقالات" المنصوص عليها في التعديل الرابع والتي حدثت أثناء "التوقيف والتفتيش" لم تكن "غير معقولة" بموجب البند الأول من التعديل. كان كل من "الإيقاف" الأولي و"التفتيش" اللاحق "محدودًا" و"قصيرًا" لدرجة أن وجود مبرر أقل كان كافيًا، بدلاً من مطالبة الشرطة بالحصول على سبب محتمل مسبقًا.</p></section>
+<section class="part"><p>إذا كانت هذه القضية تتعلق بسلوك الشرطة بموجب بند مذكرة التعديل الرابع، فيتعين علينا التأكد مما إذا كان هناك "سبب محتمل" لتبرير التفتيش والمصادرة الذي حدث. ومع ذلك، ليس هذا هو الحال. نحن لا نتراجع عن اعتقادنا بأنه يجب على الشرطة، كلما كان ذلك ممكنًا، الحصول على موافقة قضائية مسبقة لعمليات التفتيش والمصادرة من خلال إجراء أمر الاعتقال، أو أنه في معظم الحالات لا يمكن تبرير عدم الامتثال لمتطلبات أمر الاعتقال إلا في ظروف ملحة. لكننا نتعامل هنا مع عنوان كامل لسلوك الشرطة - وهو إجراء سريع بالضرورة يعتمد على الملاحظات الفورية للضابط أثناء الضرب - والذي لم يخضع تاريخيًا، ولا يمكن أن يخضع لإجراءات الاعتقال من الناحية العملية. وبدلاً من ذلك، يجب اختبار السلوك المتضمن في هذه القضية من خلال الحظر العام الذي ينص عليه التعديل الرابع ضد عمليات التفتيش والمصادرة غير المعقولة.</p></section>
+<section class="part"><p>ولأن حاجة ضباط الشرطة لحماية أنفسهم تفوق التدخلات المحدودة المعنية، قضت المحكمة بأن الضباط يمكنهم "إيقاف" أي شخص إذا كان لديهم "شك معقول" في أن نشاطًا إجراميًا يجري على قدم وساق، ويمكنهم بعد ذلك "تفتيش" الشخص الذي تم إيقافه إذا كان لديهم "شك معقول" في أن الشخص "مسلح وخطير حاليًا". لم يتطلب أي من التدخلين أن يكون لدى الشرطة مستوى أعلى من "السبب المحتمل" الذي قد يكون ضروريًا للاعتقال أو إجراء تفتيش كامل. حددت المحكمة هذا المعيار الجديد الأقل أهمية "للشك المعقول" بأنه أقل من "سبب محتمل" ولكنه أكثر من مجرد حدس، مشيرة إلى أنه "يجب أن يكون ضابط الشرطة قادرًا على الإشارة إلى حقائق محددة وواضحة، والتي، عند أخذها مع الاستنتاجات العقلانية من تلك الحقائق، تبرر بشكل معقول التدخل".</p></section>
+<section class="part"><p>إن تقييمنا للتوازن المناسب الذي يجب تحقيقه في هذا النوع من القضايا يقودنا إلى استنتاج أنه يجب أن تكون هناك سلطة محددة للسماح بالبحث المعقول عن الأسلحة لحماية ضابط الشرطة، عندما يكون لديه سبب للاعتقاد بأنه يتعامل مع فرد مسلح وخطير، بغض النظر عما إذا كان لديه سبب محتمل لاعتقال الفرد لارتكابه جريمة. ولا يلزم أن يكون الضابط على يقين تام من أن الفرد مسلح؛ والمسألة هي ما إذا كان هناك ما يبرر رجلاً حكيماً إلى حد معقول في هذه الظروف أن يعتقد أن سلامته أو سلامة الآخرين في خطر. وعند تحديد ما إذا كان الضابط قد تصرف بشكل معقول في مثل هذه الظروف، يجب إعطاء الوزن الواجب، ليس لشكوكه أو "حدسه" غير المكتملة وغير المحددة، ولكن للاستدلالات المعقولة المحددة التي يحق له استخلاصها من الحقائق في ضوء خبرته.</p></section>
+<section class="part"><p>ورأت المحكمة أن معيار "الشك المعقول" يجب أن ينطبق على كل من الإيقاف الأولي والتفتيش. وقالت إن ضابط الشرطة يجب أن يكون لديه شك معقول لإيقاف المشتبه به في المقام الأول، وأنه يمكن للضابط بعد ذلك تفتيش المشتبه به الموقوف إذا كان لديه شك معقول في أن المشتبه به مسلح وخطير، أو إذا كان النشاط الإجرامي المشتبه به، من وجهة نظر الضابط، من النوع الذي "يحتمل" أن يتضمن أسلحة. الغرض الوحيد من تفتيش الضابط هو التأكد من أن المشتبه به ليس مسلحًا، وبالتالي يجب أن يقتصر على تفتيش ملابس المشتبه به الخارجية.</p></section>
+<section class="part"><p>ثم طبقت المحكمة هذه المبادئ القانونية على تصرفات مكفادين مع تيري ووجدت أنها تتوافق مع معيار "الشك المعقول". يتمتع ماكفادين بسنوات من الخبرة كشرطي وكان قادرًا على توضيح الملاحظات التي دفعته إلى الشك في أن تيري والرجال الآخرين كانوا يستعدون لسرقة المتجر. نظرًا لأن ماكفادين اشتبه بشكل معقول في أن الرجال كانوا يستعدون للسطو المسلح، فقد اشتبه بشكل معقول في أن تيري كان مسلحًا، وبالتالي فإن تفتيش ملابس تيري كان مسموحًا به ولم ينتهك حقوق تيري في التعديل الرابع.</p></section>
+<section class="part"><p>وأنهت المحكمة رأيها بصياغة القضية في نطاق ضيق للغاية، قائلة إن السؤال الذي كانت تجيب عليه هو "ما إذا كان من غير المعقول دائمًا أن يقوم شرطي بالقبض على شخص وإخضاعه لتفتيش محدود بحثًا عن أسلحة ما لم يكن هناك سبب محتمل للاعتقال". وردا على هذا السؤال المحدود، قالت المحكمة إن الأمر ليس كذلك. وقضت بأنه عندما يلاحظ شرطي "سلوكًا غير عادي يدفعه إلى الاستنتاج بشكل معقول في ضوء خبرته أن النشاط الإجرامي قد يكون على قدم وساق وأن الأشخاص الذين يتعامل معهم قد يكونون مسلحين وخطرين حاليًا"، فإن قيام الشرطي بإجراء "توقيف وتفتيش" للأشخاص الذين يشتبه فيهم ليس انتهاكًا للتعديل الرابع.</p></section>
+<section class="part"><h2>الرأي المتفق عليه من القاضي وايت</h2></section>
+<section class="part"><p>انضم القاضي بايرون وايت إلى رأي المحكمة لكنه اقترح:</p></section>
+<section class="part"><p>لا يوجد في الدستور ما يمنع الشرطي من توجيه الأسئلة لأي شخص في الشارع. في حالة عدم وجود ظروف خاصة، لا يجوز احتجاز الشخص الذي يتم الاقتراب منه أو تفتيشه، ولكن يجوز له رفض التعاون والمضي في طريقه. ومع ذلك، في ظل الظروف المناسبة، مثل تلك الموجودة في هذه القضية، يبدو لي أن الشخص قد يتم احتجازه لفترة وجيزة ضد إرادته بينما يتم توجيه الأسئلة ذات الصلة إليه. وبطبيعة الحال، فإن الشخص الموقوف غير ملزم بالإجابة، ولا يجوز إجبار الإجابات، كما أن رفض الإجابة لا يشكل أي أساس للاعتقال، رغم أنه قد ينبه الضابط إلى ضرورة استمرار المراقبة.</p></section>
+<section class="part"><p>فيما يتعلق بعدم الالتزام بالرد عند الاحتجاز في ظروف تيري، أصبح هذا الرأي يعتبر سلطة مقنعة في بعض الولايات القضائية، واستشهدت المحكمة بهذه الملاحظات في حكمها في قضية بيركيمر ضد مكارتي، 468 الولايات المتحدة 420 (1984)، في 439. ومع ذلك، في قضية هيبل ضد محكمة المقاطعة القضائية السادسة في نيفادا، 542 الولايات المتحدة 177 (2004)، ورأت المحكمة أن أيًا من هذه الملاحظات لم يكن مسيطرًا في موقف يتطلب فيه قانون الولاية من الشخص المحتجز التعريف عن نفسه.</p></section>
+<section class="part"><h2>الرأي المخالف للقاضي دوغلاس</h2></section>
+<section class="part"><p>اختلف القاضي ويليام أو. دوغلاس بشدة مع جواز تنفيذ إجراء الإيقاف والتفتيش في غياب سبب محتمل:</p></section>
+<section class="part"><p>نعتقد اليوم أن الشرطة تتمتع بسلطة أكبر لإجراء "المصادرة" وإجراء "التفتيش" من سلطة القاضي الذي يأذن بمثل هذا الإجراء. لقد قلنا العكس تماما مرارا وتكرارا.</p></section>
+<section class="part"><p>إن منح الشرطة سلطة أكبر من القاضي يعني اتخاذ خطوة طويلة على المسار الشمولي. ولعل مثل هذه الخطوة مرغوبة للتعامل مع الأشكال الحديثة من الفوضى. أما إذا تم اتخاذه فيجب أن يكون اختياراً مقصوداً للشعب من خلال تعديل دستوري.</p></section>
+<section class="part"><h2>انتقادات لاحقة</h2></section>
+<section class="part"><p>انتقد لويس كاتز تيري في عام 1997 بسبب تلخيصه غير الدقيق لحقائق القضية نفسها. كما انتقدها "لفشلها في تحقيق توازن حقيقي في التعديل الرابع بين إنفاذ القانون الفعال والحرية الفردية".</p></section>
+<section class="part"><h2>الفقه اللاحق</h2></section>
+<section class="part"><p>شكل تيري سابقة لمجموعة واسعة من قضايا التعديل الرابع. تتراوح الحالات من التوقف والتفتيش في الشوارع إلى توقف حركة المرور حيث يمكن إجراء عمليات تفتيش للسائق أو الركاب. في قضية ميشيغان ضد لونغ، قضت المحكمة العليا بأنه يمكن تفتيش مقصورات السيارات بشكل دستوري إذا كان لدى الضابط شك معقول في أن المشتبه به مسلح وخطير. وبالتالي يُنظر إلى المقصورات على أنها امتداد لشخص المشتبه فيه. يُعرف هذا باسم "تفتيش منطقة الاندفاع"، حيث يمكن للضابط حماية نفسه من خلال تفتيش أي منطقة يمكن للمشتبه فيه أن يحصل منها على سلاح.</p></section>
+<section class="part"><p>تم توسيع مبدأ تيري بشكل ملحوظ في قضية هيبل ضد محكمة المقاطعة القضائية السادسة في نيفادا عام 2004، 542 الولايات المتحدة 177 (2004)، حيث رأت المحكمة العليا أن قانون الولاية الذي يتطلب من المشتبه به التعريف عن نفسه أثناء توقف تيري لا ينتهك بالضرورة حظر التعديل الرابع لعمليات التفتيش والمصادرة غير المعقولة أو امتياز التعديل الخامس ضد تجريم الذات (على الرغم من أنه من المحتمل أن ينتهك المبدأ الخامس). التعديل إذا كان المواطن يعتقد بشكل معقول أن هذا التعريف يمكن أن يستخدم لتجريمه). اعتبارًا من عام 2026، أصدرت 26 ولاية قوانين "الإيقاف والتحديد" هذه.</p></section>
+<section class="part"><p>استشهدت المحكمة مؤخرًا بتيري ضد أوهايو في قضية أريزونا ضد جونسون لعام 2009، والتي قضت فيها المحكمة بالإجماع بتوسيع نطاق تيري بشكل أكبر، مما يمنح الشرطة القدرة على تفتيش أي فرد في مركبة متوقفة إذا كان هناك شك معقول للاعتقاد بأن الفرد مسلح وخطير. وهذا يحقق الشق الثاني فقط من تيري (الشق الأول - الشك المعقول في ارتكاب جريمة ما أو ارتكابها أو سيتم ارتكابها - يتم تحقيقه من خلال المخالفة المرورية التي أدت إلى التوقف الأولي). وفقًا لقضية ورين ضد الولايات المتحدة، فإن أي انتهاك مروري، مهما كان صغيرًا، يعد أساسًا مشروعًا لإيقاف حركة المرور.</p></section>
+<section class="part"><p>في قضية هاين ضد نورث كارولينا، وهو قرار 8-1 في ديسمبر 2014، وسعت المحكمة عامل "الشك المعقول" في قرار تيري ليشمل الخطأ القانوني المعقول الذي ارتكبه ضابط شرطة والذي يؤدي إلى "شك معقول" يبرر إيقاف حركة المرور بموجب التعديل الرابع.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="salimgarh-fort">Salimgarh Fort</a></div></div></div>
+
+<div class="rate" data-k="terry-v-ohio" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Terry_v._Ohio" target="_blank" rel="noopener">Wikipedia &mdash; Terry v. Ohio</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Terry_v._Ohio" target="_blank" rel="noopener">ويكيبيديا &mdash; Terry v. Ohio</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

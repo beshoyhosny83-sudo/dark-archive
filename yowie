@@ -1,0 +1,307 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Yowie" data-title-ar="Yowie"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yowie &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/yowie"><meta property="og:url" content="https://strange-history.pages.dev/yowie"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Yowie"><meta property="og:description" content="He posits that the Yowie was relatively unknown before the mid-1970s and that its rise in popular culture could be linked to misinterpretations of historical accounts.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/f/f2/Yowie-statue-Kilcoy-Queensland.JPG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Folklore" data-ar="الفولكلور">Folklore</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Yowie-statue-Kilcoy-Queensland.JPG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Folklore" data-ar="الفولكلور">Folklore</div><h1 data-en="Yowie" data-ar="Yowie">Yowie</h1>
+<p class="hook" data-en="The Yowie is one of several names for an Australian folklore entity that is reputed to live in the Outback." data-ar="">The Yowie is one of several names for an Australian folklore entity that is reputed to live in the Outback.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 2/5</span><span>4 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>882 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Yowie is one of several names for an Australian folklore entity that is reputed to live in the Outback. The creature has origins in Aboriginal oral history.</p></section>
+<section class="part"><h2>Description and reported characteristics</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Notes_on_the_Aborigines_of_New_South_Wales_-_Plate_7_A_Yaroma_rushed_out_and_swallowed_the_Man.jpg/250px-Notes_on_the_Aborigines_of_New_South_Wales_-_Plate_7_A_Yaroma_rushed_out_and_swallowed_the_Man.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Yaroma swallowing a man (1907 drawing) - Mathews, R. H., Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Notes_on_the_Aborigines_of_New_South_Wales_-_Plate_7_A_Yaroma_rushed_out_and_swallowed_the_Man.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The Yowie is typically described as a bipedal, hairy, and ape-like creature, standing upright at between 2.1 m (6 ft 11 in) and 3.6 m (12 ft). Reports of Yowie footprints describe them as significantly larger than a human&#x27;s, but alleged Yowie tracks are inconsistent in shape and toe number. The Yowie&#x27;s nose is described as wide and flat.</p></section>
+<section class="part"><p>Descriptions of the Yowie&#x27;s behavior vary; some accounts depict the Yowie as timid and reclusive, while others suggest it can be violent or aggressive.</p></section>
+<section class="part"><h2>Origins of the term</h2></section>
+<section class="part"><p>The exact origin of the name &quot;Yowie&quot; in reference to Australian hominid legends is uncertain. The term was documented in 1875 among the Gamilaraay people by Rev. William Ridley in Kámilarói and Other Australian Languages, where &quot;Yō-wī&quot; was described as a spirit that roams the earth at night.</p></section>
+<section class="part"><p>Some researchers suggest that the term arose through Aboriginal legends of the &quot;Yahoo&quot;. Nineteenth century European accounts describe the creature and deem it the Yahoo, specifically the entry of Robert Holden, who described it saying &quot;The natives of Australia. believe in. [the] Yahoo.&quot;</p></section>
+<section class="part"><p>Another story about the term&#x27;s origins come from an Aboriginal source. One account from Old Bungaree, a Gunedah elder, stating that the Yahoo was an ancient race that once inhabited Australia. He describes conflicts between Yahoos and Aboriginal people in an event called Dreamtime, claiming that the latter usually overpowered them, although the Yahoo is said to be a fast runner.</p></section>
+<section class="part"><p>Additionally, some scholars propose that the Yowie legend may have been influenced by European folklore. Possible sources for this claim include:</p></section>
+<section class="part"><h2>Historical sightings</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bombala_Yowie.jpg/250px-Bombala_Yowie.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The &quot;Bombala Anthropoid&quot;, seen by Charles Harper in southeast Australia in 1912. This fanciful drawing is based on his description in an interview in the Sidney Sun: &quot;A huge man-like animal stood erect not 20 yards from the fire, growling, grimacing, and thumping his breast with his huge hand-like paws.&quot; - Will Donald, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bombala_Yowie.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Early reports (19th century)</h2></section>
+<section class="part"><p>In a 1987 column in The Sydney Morning Herald, columnist Margaret Jones suggested that the first reported Yowie sighting in Australia occurred as early as 1795.</p></section>
+<section class="part"><p>By the 1850s, accounts of &quot;indigenous apes&quot; appeared in the Australian Town and Country Journal. The earliest account in November 1876 alluded to reports of Aboriginal peoples recounting &quot;some unearthly animal or inhuman creature. namely the Yahoo-Devil Devil, or hairy man of the wood.&quot;</p></section>
+<section class="part"><p>In 1882, amateur naturalist Henry James McCooey claimed to have seen an &quot;indigenous ape&quot; on the New South Wales south coast, between Batemans Bay and Ulladulla. He described the creature as tailless, covered in long black hair, with reddish fur around the throat and chest. He estimated its height at nearly five feet tall when standing upright and noted that its small, restless eyes were partially obscured by matted hair. McCooey claimed to have thrown a stone at the creature, prompting it to flee.</p></section>
+<section class="part"><p>McCooey offered to capture an ape for the Australian Museum for a reward of £40. According to researcher Robert Holden, a second outbreak of reported ape sightings appeared in 1912.</p></section>
+<section class="part"><p>The Yowie also appeared in Australian folklore and literature, including Donald Friend&#x27;s Hillendiana, a collection of writings about the goldfields near Hill End, New South Wales, where it was described as a species of bunyip. Holden also cites the appearance of the Yowie&#x27;s presence in a number of Australian tall stories in the late 19th and early 20th centuries.</p></section>
+<section class="part"><h2>Modern sightings</h2></section>
+<section class="part"><p>Modern reports of the Yowie continue, often associated with cryptozoology investigations.</p></section>
+<section class="part"><p>One such case involved &quot;Top End Yowie investigator&quot; Andrew McGinn who claimed the death and mutilation of a pet dog near Darwin could have been the result of an attack by a Yowie.</p></section>
+<section class="part"><h2>Northern Territory</h2></section>
+<section class="part"><p>In the late 1990s, several reports of Yowie sightings emerged in the area around Acacia Hills.</p></section>
+<section class="part"><h2>New South Wales</h2></section>
+<section class="part"><p>In the mid-1970s, the Queanbeyan Festival Board and 2CA offered a AU$200,000 reward for the capture and presentation of a Yowie. The reward remains unclaimed.</p></section>
+<section class="part"><h2>Queensland</h2></section>
+<section class="part"><p>The Springbrook region in south-east Queensland has had more Yowie reports than anywhere else in Australia.</p></section>
+<section class="part"><h2>Rex Gilroy</h2></section>
+<section class="part"><p>Since the mid-1970s, paranormal enthusiast and self-described cryptozoologist Rex Gilroy attempted to popularize the Yowie legend. He claimed to have collected over 3,000 reports of Yowie encounters and theorized that they represented a relict population of extinct apes or early Homo species.</p></section>
+<section class="part"><p>Rex Gilroy believed that the Yowie is related to the North American Bigfoot. Along with his partner Heather Gilroy, he spent fifty years amassing his Yowie collection.</p></section>
+<section class="part"><h2>Tim the Yowie Man</h2></section>
+<section class="part"><p>Tim the Yowie Man is a published author who claims to have seen a Yowie in the Brindabella Ranges in 1994. Since then, Tim the Yowie Man has investigated Yowie sightings and other paranormal phenomena.</p></section>
+<section class="part"><p>In 2004, Tim the Yowie Man won a legal case against Cadbury, a popular British confectionery company. Cadbury had claimed that his moniker was too similar to their range of Yowie confectionery.</p></section>
+<section class="part"><h2>Gary Opit</h2></section>
+<section class="part"><p>Gary Opit is an ABC Local Radio wildlife presenter with an interest in cryptozoology.</p></section>
+<section class="part"><h2>Graham Joyner&#x27;s perspective</h2></section>
+<section class="part"><p>Australian historian Graham Joyner has extensively researched the &quot;yahoo&quot;, also referred to as the hairy man, Australian ape, or Australian gorilla, which was a subject of various reports in the nineteenth century. Joyner compiled these accounts in his 1977 publication, The Hairy Man of South Eastern Australia, aiming to shed light on this phenomenon.</p></section>
+<section class="part"><p>In his research, Joyner suggests that the contemporary concept of the Yowie may have emerged from a misunderstanding or conflation with earlier &quot;yahoo&quot; reports. He posits that the Yowie was relatively unknown before the mid-1970s and that its rise in popular culture could be linked to misinterpretations of historical accounts.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>يعد Yowie واحدًا من عدة أسماء لكيان فولكلوري أسترالي معروف بأنه يعيش في المناطق النائية. تعود أصول المخلوق إلى التاريخ الشفهي للسكان الأصليين.</p></section>
+<section class="part"><h2>الوصف والخصائص المبلغ عنها</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Notes_on_the_Aborigines_of_New_South_Wales_-_Plate_7_A_Yaroma_rushed_out_and_swallowed_the_Man.jpg/250px-Notes_on_the_Aborigines_of_New_South_Wales_-_Plate_7_A_Yaroma_rushed_out_and_swallowed_the_Man.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Yaroma swallowing a man (1907 drawing) - Mathews, R. H., Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Notes_on_the_Aborigines_of_New_South_Wales_-_Plate_7_A_Yaroma_rushed_out_and_swallowed_the_Man.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يوصف Yowie عادة بأنه مخلوق ذو قدمين، مشعر، وشبيه بالقرد، يقف منتصبا على ارتفاع يتراوح بين 2.1 متر (6 قدم 11 بوصة) و 3.6 متر (12 قدم). تصف التقارير عن آثار أقدام Yowie أنها أكبر بكثير من آثار أقدام الإنسان، لكن آثار أقدام Yowie المزعومة غير متناسقة في الشكل وعدد أصابع القدم. يوصف أنف Yowie بأنه واسع ومسطح.</p></section>
+<section class="part"><p>تختلف أوصاف سلوك Yowie؛ تصور بعض الروايات Yowie على أنها خجولة ومنعزلة، بينما تشير روايات أخرى إلى أنها يمكن أن تكون عنيفة أو عدوانية.</p></section>
+<section class="part"><h2>أصول المصطلح</h2></section>
+<section class="part"><p>الأصل الدقيق لاسم "Yowie" في إشارة إلى الأساطير الأسترالية غير مؤكد. تم توثيق المصطلح في عام 1875 بين شعب جاميلاراي من قبل القس ويليام ريدلي في كاميلاروي واللغات الأسترالية الأخرى، حيث تم وصف "Yō-wī" على أنها روح تجوب الأرض ليلاً.</p></section>
+<section class="part"><p>يقترح بعض الباحثين أن المصطلح نشأ من خلال أساطير السكان الأصليين لـ "ياهو". تصف الروايات الأوروبية في القرن التاسع عشر المخلوق وتعتبره ياهو، وبالتحديد دخول روبرت هولدن الذي وصفه قائلاً "إن سكان أستراليا الأصليين. يؤمنون بـ ياهو".</p></section>
+<section class="part"><p>قصة أخرى حول أصول المصطلح تأتي من مصدر من السكان الأصليين. إحدى الروايات من Old Bungaree، أحد كبار السن في Gunedah، تشير إلى أن Yahoo كان عرقًا قديمًا كان يسكن أستراليا ذات يوم. ويصف الصراعات بين ياهو والسكان الأصليين في حدث يسمى وقت الحلم، مدعيا أن الأخير عادة ما يتغلب عليهم، على الرغم من أن ياهو يقال إنه عداء سريع.</p></section>
+<section class="part"><p>بالإضافة إلى ذلك، يقترح بعض العلماء أن أسطورة اليوي قد تكون متأثرة بالفولكلور الأوروبي. تشمل المصادر المحتملة لهذا الادعاء ما يلي:</p></section>
+<section class="part"><h2>مشاهد تاريخية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bombala_Yowie.jpg/250px-Bombala_Yowie.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The &quot;Bombala Anthropoid&quot;, seen by Charles Harper in southeast Australia in 1912. This fanciful drawing is based on his description in an interview in the Sidney Sun: &quot;A huge man-like animal stood erect not 20 yards from the fire, growling, grimacing, and thumping his breast with his huge hand-like paws.&quot; - Will Donald, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Bombala_Yowie.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>التقارير المبكرة (القرن التاسع عشر)</h2></section>
+<section class="part"><p>في عمود عام 1987 في صحيفة سيدني مورنينغ هيرالد، اقترحت كاتبة العمود مارغريت جونز أن أول رؤية لليوي في أستراليا حدثت في وقت مبكر من عام 1795.</p></section>
+<section class="part"><p>بحلول خمسينيات القرن التاسع عشر، ظهرت روايات عن "القردة الأصلية" في صحيفة تاون آند كانتري جورنال الأسترالية. أشارت أول رواية في نوفمبر 1876 إلى تقارير عن السكان الأصليين الذين يروون "بعض الحيوانات غير الأرضية أو المخلوقات اللاإنسانية. وهي شيطان ياهو الشيطان، أو رجل الغابة المشعر."</p></section>
+<section class="part"><p>في عام 1882، ادعى عالم الطبيعة الهاوي هنري جيمس مكوي أنه رأى "قردًا أصليًا" على الساحل الجنوبي لنيو ساوث ويلز، بين خليج باتمان وأولادولا. ووصف المخلوق بأنه عديم الذيل، ومغطى بشعر أسود طويل، وفراء محمر حول الحلق والصدر. وقدر ارتفاعه بحوالي خمسة أقدام عند الوقوف في وضع مستقيم، وأشار إلى أن عينيه الصغيرتين المضطربتين كانتا محجوبتين جزئيًا بالشعر المتلبد. وادعى ماكوي أنه ألقى حجرًا على المخلوق مما دفعه إلى الفرار.</p></section>
+<section class="part"><p>عرض مكوي القبض على قرد للمتحف الأسترالي مقابل مكافأة قدرها 40 جنيهًا إسترلينيًا. وفقًا للباحث روبرت هولدن، ظهرت موجة ثانية من مشاهدات القردة المبلغ عنها في عام 1912.</p></section>
+<section class="part"><p>ظهر Yowie أيضًا في الفولكلور والأدب الأسترالي، بما في ذلك Hillendiana لدونالد فريند، وهي مجموعة من الكتابات حول حقول الذهب بالقرب من هيل إند، نيو ساوث ويلز، حيث تم وصفه على أنه نوع من أنواع البونييب. يستشهد هولدن أيضًا بظهور وجود Yowie في عدد من القصص الأسترالية الطويلة في أواخر القرن التاسع عشر وأوائل القرن العشرين.</p></section>
+<section class="part"><h2>مشاهد حديثة</h2></section>
+<section class="part"><p>تستمر التقارير الحديثة عن Yowie، وغالبًا ما ترتبط بتحقيقات علم التشفير.</p></section>
+<section class="part"><p>إحدى هذه الحالات تتعلق بـ "محقق Top End Yowie" أندرو ماكجين الذي ادعى أن وفاة وتشويه كلب أليف بالقرب من داروين كان من الممكن أن يكون نتيجة لهجوم من قبل Yowie.</p></section>
+<section class="part"><h2>الإقليم الشمالي</h2></section>
+<section class="part"><p>في أواخر التسعينيات، ظهرت عدة تقارير عن مشاهدات يووي في المنطقة المحيطة بتلال أكاسيا.</p></section>
+<section class="part"><h2>نيو ساوث ويلز</h2></section>
+<section class="part"><p>في منتصف السبعينيات، عرض مجلس مهرجان كوينبيان و2CA مكافأة قدرها 200 ألف دولار أسترالي مقابل التقاط وتقديم Yowie. المكافأة لا تزال غير مطالب بها.</p></section>
+<section class="part"><h2>كوينزلاند</h2></section>
+<section class="part"><p>شهدت منطقة سبرينجبروك في جنوب شرق كوينزلاند عددًا أكبر من التقارير عن Yowie أكثر من أي مكان آخر في أستراليا.</p></section>
+<section class="part"><h2>ريكس جيلروي</h2></section>
+<section class="part"><p>منذ منتصف سبعينيات القرن العشرين، حاول ريكس غيلروي، المتحمس للخوارق والذي وصف نفسه بعالم التشفير، نشر أسطورة Yowie. وادعى أنه جمع أكثر من 3000 تقرير عن لقاءات Yowie وافترض أنها تمثل مجموعة بقايا من القرود المنقرضة أو أنواع Homo المبكرة.</p></section>
+<section class="part"><p>يعتقد ريكس جيلروي أن Yowie مرتبط بـ Bigfoot في أمريكا الشمالية. أمضى مع شريكته هيذر جيلروي خمسين عامًا في جمع مجموعة Yowie الخاصة به.</p></section>
+<section class="part"><h2>تيم رجل اليوي</h2></section>
+<section class="part"><p>Tim the Yowie Man هو مؤلف منشور يدعي أنه رأى Yowie في جبال Brindabella في عام 1994. ومنذ ذلك الحين، قام Tim the Yowie Man بالتحقيق في مشاهدات Yowie وغيرها من الظواهر الخارقة.</p></section>
+<section class="part"><p>في عام 2004، فاز Tim the Yowie Man بقضية قانونية ضد شركة Cadbury، وهي شركة حلويات بريطانية شهيرة. ادعى كادبوري أن لقبه كان مشابهًا جدًا لمجموعة حلويات Yowie الخاصة بهم.</p></section>
+<section class="part"><h2>غاري أوبيت</h2></section>
+<section class="part"><p>غاري أوبيت هو مقدم برامج الحياة البرية في إذاعة ABC المحلية وله اهتمام بعلم الحيوانات المشفرة.</p></section>
+<section class="part"><h2>وجهة نظر غراهام جوينر</h2></section>
+<section class="part"><p>أجرى المؤرخ الأسترالي جراهام جوينر أبحاثًا مكثفة حول "الياهو"، والذي يشار إليه أيضًا باسم الرجل المشعر، أو القرد الأسترالي، أو الغوريلا الأسترالية، والذي كان موضوعًا لتقارير مختلفة في القرن التاسع عشر. جمع جوينر هذه الروايات في منشوره عام 1977، الرجل المشعر في جنوب شرق أستراليا، بهدف تسليط الضوء على هذه الظاهرة.</p></section>
+<section class="part"><p>يشير جوينر في بحثه إلى أن المفهوم المعاصر لـ Yowie ربما نشأ من سوء فهم أو خلط مع تقارير "ياهو" السابقة. ويفترض أن الياوي لم يكن معروفًا نسبيًا قبل منتصف السبعينيات وأن صعوده في الثقافة الشعبية يمكن أن يكون مرتبطًا بالتفسيرات الخاطئة للروايات التاريخية.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="el-silb-n">El Silbón</a></div></div></div>
+
+<div class="rate" data-k="yowie" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Yowie" target="_blank" rel="noopener">Wikipedia &mdash; Yowie</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Seo75, CC BY 2.5.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Yowie" target="_blank" rel="noopener">ويكيبيديا &mdash; Yowie</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Seo75, CC BY 2.5.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

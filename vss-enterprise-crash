@@ -1,0 +1,303 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="VSS Enterprise crash" data-title-ar="تحطم طائرة طائرة"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VSS Enterprise crash &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/vss-enterprise-crash"><meta property="og:url" content="https://strange-history.pages.dev/vss-enterprise-crash"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="VSS Enterprise crash"><meta property="og:description" content="Co-pilot Michael Alsbury was killed and pilot Peter Siebold was seriously injured.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/0/0b/SpaceShip_2_VSS_Enterprise.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Air disasters" data-ar="كوارث الطيران">Air disasters</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/SpaceShip_2_VSS_Enterprise.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Air disasters" data-ar="كوارث الطيران">Air disasters</div><h1 data-en="VSS Enterprise crash" data-ar="تحطم طائرة طائرة">VSS Enterprise crash</h1>
+<p class="hook" data-en="The VSS Enterprise crash occurred on October 31, 2014, when VSS Enterprise, a SpaceShipTwo experimental spaceflight test vehicle operated by Virgin Galactic, suffered a catastrophic in-flight breakup during a test…" data-ar="وقع حادث تحطم مشروع VSS في 31 أكتوبر 2014، عندما تعرضت شركة VSS Enterprise، وهي مركبة تجريبية لاختبار الطيران الفضائي من طراز Space Shippen Teching Technology، التي تديرها المجرة العذراء، لحادث تحطم كارثي أثناء…">The VSS Enterprise crash occurred on October 31, 2014, when VSS Enterprise, a SpaceShipTwo experimental spaceflight test vehicle operated by Virgin Galactic, suffered a catastrophic in-flight breakup during a test…</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>11 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,524 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The VSS Enterprise crash occurred on October 31, 2014, when VSS Enterprise, a SpaceShipTwo experimental spaceflight test vehicle operated by Virgin Galactic, suffered a catastrophic in-flight breakup during a test flight and crashed in the Mojave Desert near Cantil, California. Co-pilot Michael Alsbury was killed and pilot Peter Siebold was seriously injured.</p></section>
+<section class="part"><p>The National Transportation Safety Board later concluded that the breakup was caused by Alsbury&#x27;s premature unlocking of the air brake device used for atmospheric re-entry. The NTSB said other important factors in the accident were inadequate design safeguards, poor pilot training and lack of rigorous oversight by the Federal Aviation Administration (FAA).</p></section>
+<section class="part"><h2>Accident</h2></section>
+<section class="part"><p>On the day of the accident, Enterprise was performing a test flight – powered flight 4 (PF04) – in which it was dropped from the WhiteKnightTwo carrier aircraft, VMS Eve, after taking off from the Mojave Air and Space Port. The test flight was the aircraft&#x27;s first powered flight in nine months, and was to include the first flight testing of a new, more powerful and steadier-thrust hybrid rocket engine whose fuel grain was composed of nylon instead of rubber. The flight was the aircraft&#x27;s 55th, and its 35th free flight. VSS Enterprise was crewed by pilot Peter Siebold and co-pilot Michael Alsbury.</p></section>
+<section class="part"><p>According to the NTSB briefing, SpaceShipTwo (SS2) dropped from the mother ship as planned and fired its new hybrid rocket engine normally. About eleven seconds later, the space plane violently broke apart, substantially giving the appearance of an explosion, and creating a 35-mile-long (55-kilometer) debris field. Witnesses reported seeing a parachute before the aircraft crashed. Alsbury was killed in the crash. Siebold survived with serious injuries and was transported to Antelope Valley Hospital in nearby Lancaster. The carrier aircraft, VMS Eve, landed safely.</p></section>
+<section class="part"><p>There was initial conjecture from some industry experts that the new rocket engine was at fault, but this was quickly disproved when the craft&#x27;s engine and propellant tanks were recovered intact; indicating there was no explosion due to either the solid (nylon-based) or liquid (nitrous oxide) components of the hybrid engine.</p></section>
+<section class="part"><p>A preliminary investigation and cockpit video subsequently indicated that the feathering system, the ship&#x27;s air-braking descent device, deployed too early. Two seconds later, while still under rocket propulsion, the craft disintegrated. The feathering system requires two levers to operate. The system was unlocked by Michael Alsbury, but the feathering control was not moved, indicating an uncommanded feathering as &quot;that action alone should not have been enough to pivot the tails upright&quot; according to the NTSB. The feathering system had been deliberately deployed at supersonic speeds during earlier powered flight tests of SS2, but previous activation either occurred in thinner air at higher altitudes, or at much lower speeds than the flight on October 31.</p></section>
+<section class="part"><p>Regarding the possibility of pilot error being the proximate cause of the crash, acting NTSB chairman Christopher Hart said: &quot;We are not ruling anything out. We are looking at all of these issues to determine what was the root cause of this mishap … We are looking at a number of possibilities, including that possibility (of pilot error).&quot;</p></section>
+<section class="part"><p>The incident resulted in the first fatality on a spacecraft in flight since the Space Shuttle Columbia disaster in 2003. The survival of pilot Peter Siebold also marks the first time in history that anyone has survived the destruction of a spacecraft during a flight when others on board have died. Investigators were initially puzzled about how Siebold managed to get out of the rocket plane and parachute to the ground from an altitude of roughly 50,000 feet (15,000 meters), where the atmosphere is virtually devoid of oxygen. On November 7, Siebold told investigators that the aircraft broke up around him. He was still strapped into his seat. He released the straps and his parachute later deployed automatically. Siebold was not wearing a pressure suit.</p></section>
+<section class="part"><h2>Aircraft</h2></section>
+<section class="part"><p>The vehicle in the accident, VSS Enterprise, registration N339SS, was the sole Scaled Composites Model 339 SpaceShipTwo test vehicle. It was the first of the five SpaceShipTwo craft planned by Virgin Galactic. Since October 2010, VSS Enterprise had flown 20 captive flights while remaining attached to its WhiteKnightTwo carrier aircraft, 31 unpowered glide-to-landing tests, and three rocket-powered test flights. There were several performance issues during the ship engine&#x27;s development in 2012 and 2013.</p></section>
+<section class="part"><p>A rocket-powered test flight of SpaceShipTwo took place on April 29, 2013, with an engine burn of 16 seconds duration. The brief flight began at an altitude of 47,000 feet (14,000 m), and reached a maximum altitude of 55,000 feet (17,000 m) and a speed of Mach 1.2 (920 mph or 1,480 km/h).</p></section>
+<section class="part"><p>A second SS2 vehicle, VSS Unity, was rolled out in February 2016.</p></section>
+<section class="part"><h2>Investigation</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NTSB_Go-Team_inspects_a_tail_section_of_VSS_Enterprise.jpg/250px-NTSB_Go-Team_inspects_a_tail_section_of_VSS_Enterprise.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>NTSB Go-Team inspects a tail section of VSS Enterprise - National Transportation Safety Board, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:NTSB_Go-Team_inspects_a_tail_section_of_VSS_Enterprise.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The National Transportation Safety Board (NTSB) investigated the accident. A Go Team was dispatched to the accident site on October 31, 2014. The team, consisting of around fifteen personnel, arrived at the Mojave Air and Space Port on November 1. They began their investigation that day.</p></section>
+<section class="part"><p>At a news conference on November 2, NTSB acting chairman Christopher Hart said the lock–unlock lever for the vehicle&#x27;s feathering mechanism was moved to the unlocked position at slightly above Mach 1. SpaceShipTwo&#x27;s feathering mechanism then began moving even though that motion had not been commanded. The on-site investigation was scheduled to take four to seven days. It was reported on November 12 that the on-site investigation had been completed and that parts of the wreckage had been placed in secure storage should they be needed for further investigation. It was expected to take about a year for the final report to be released.</p></section>
+<section class="part"><p>During a hearing in Washington D.C. on July 28, 2015, and a press release on the same day, the NTSB cited inadequate design safeguards, poor pilot training, lack of rigorous federal oversight and a potentially anxious co-pilot without recent flight experience as important factors in the 2014 crash. They determined that the co-pilot, who died in the accident, prematurely unlocked a movable tail section some ten seconds after SpaceShipTwo fired its rocket engine and was breaking the sound barrier, resulting in the craft breaking apart. The Board also found that the Scaled Composites unit of Northrop Grumman, which designed and flew the prototype space tourism vehicle, did not properly prepare for potential human slip-ups by providing a fail-safe system that could have guarded against such premature deployment. &quot;A single-point human failure has to be anticipated,&quot; board member Robert Sumwalt said. Instead, Scaled Composites &quot;put all their eggs in the basket of the pilots doing it correctly.&quot;</p></section>
+<section class="part"><p>The report&#x27;s details of the final moments of the flight reveal that the feather system was unlocked as SS2 accelerated under rocket power through Mach 0.92 at 10.07:28, 9 seconds after release from the WhiteKnightTwo (WK2) carrier aircraft and 14 seconds before the vehicle would have reached Mach 1.4, the minimum speed at which the tail was designed to be unlocked. Telemetry, in-cockpit video and audio data confirmed that co-pilot Michael Alsbury announced &quot;unlocking&quot; as Mach 0.92 was passed and vehicle breakup occurred within the next 4 seconds. The feathering device, conceived by Scaled Composites designer Burt Rutan, is deployed after reaching maximum altitude, increasing drag and slowing descent as a carefree and stable reentry method for recovery of SpaceShipOne. The system operates by rotating the vehicle&#x27;s twin tail booms upward about the trailing edge of the wing by around 65 degrees; following reentry, the actuators rotate the booms down into the flush position for approach and landing. Aerodynamic forces when accelerating through the transonic moments of the flight, above Mach 0.85 and below Mach 1.34, push upwards on the tail; releasing the locks before the vehicle passes these speeds means that a pair of actuators were the only things keeping the tail in place against these powerful forces, which had unintentionally been sufficient on earlier test flights.</p></section>
+<section class="part"><p>Investigators said the developer of the spacecraft failed to include systems to protect against human error, believing that highly trained test pilots were simply incapable of making a wrong move, and that co-pilot Michael Alsbury may have been influenced by time pressure, along with strong vibration and acceleration forces he had not experienced since his last powered test flight in April 2013. The combination &quot;could have increased the co-pilot&#x27;s stress.&quot; The board found that during years of development and flight tests, engineers at Scaled Composites assumed that any pilot mistakes would occur only in reaction to systems failures, not as the cause of such failures. The Flight Test Data Card for this mission, giving information on the test vehicle and the step-by-step mission plan, called for the feathering system to be unlocked at Mach 1.4, but did not indicate that unlocking early could be a danger. The NTSB investigators also found just one email, from 2010, and one presentation slide, from 2011, that even mentioned the risks of unlocking before completing the transonic stage of the acceleration. The NTSB members also criticized the FAA, which approved the experimental test flights, for failing to pay enough attention to human factors or to provide necessary guidance to the nascent commercial space flight industry on the topic. They also cited pressure from some FAA managers to quickly approve experimental flight permits, sometimes without fully understanding technical issues or the details of the spacecraft.</p></section>
+<section class="part"><p>In its submission to the NTSB, Virgin Galactic says the second SS2, nearing completion, had been modified with an automatic mechanical inhibit device to prevent locking or unlocking of the feather during safety-critical phases. An explicit warning about the dangers of premature unlocking has also been added to the checklist and operating handbook, and a formalized crew resource management (CRM) approach, already used by Virgin for its WK2 operations, is being adopted for SS2. This will include call-outs and a challenge/response protocol. While the report cites CRM issues as a likely contributing cause, Virgin says there is no plan to modify the cockpit display system.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Acting_Chairman_Hart_w_Virgin_Galactic_pilot_Todd_Ericson_%26_investigators_at_SpaceShipTwo_accident_site_%2815705681362%29.jpg/250px-Acting_Chairman_Hart_w_Virgin_Galactic_pilot_Todd_Ericson_%26_investigators_at_SpaceShipTwo_accident_site_%2815705681362%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>NTSB staff talk with Virgin Galactic pilot Todd Ericson - National Transportation Safety Board, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Acting_Chairman_Hart_w_Virgin_Galactic_pilot_Todd_Ericson_%26_investigators_at_SpaceShipTwo_accident_site_%2815705681362%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>NTSB chairman Christopher Hart said that, as the Board had learned &quot;with a high degree of certainty the events that resulted in the breakup&quot;, he hoped the investigation would prevent such an accident from happening again. &quot;Many of the safety issues that we will hear about today arose not from the novelty of a space launch test flight, but from human factors that were already known elsewhere in transportation.&quot; Hart added &quot;for commercial spaceflight to successfully mature, we must meticulously seek out and mitigate known hazards, as a prerequisite to identifying and mitigating new hazards.&quot; Virgin Galactic is proceeding with its plans for space flight and is building another craft; company officials said that their commitment to commercial spacecraft had not wavered despite the crash and they expected the company to resume test flights later in 2015, though that date subsequently slipped. On 19 February 2016, Enterprise&#x27;s successor, VSS Unity, was unveiled by Scaled Composites and Virgin Galactic.</p></section>
+<section class="part"><h2>Responses</h2></section>
+<section class="part"><p>Virgin Galactic CEO George T. Whitesides, in a news conference following the incident, said that &quot;Space is hard and today was a tough day.&quot; Virgin founder Richard Branson said after the crash: &quot;We do understand the risks involved and we are not going to push on blindly—to do so would be an insult to all those affected by this tragedy. We are going to learn from what went wrong, discover how we can improve safety and performance and then move forwards together,&quot; and &quot;Space is hard, but worth it.&quot;</p></section>
+<section class="part"><p>Michael Moses, Head of Operations for Virgin Galactic, admitted to tensions between Richard Branson&#x27;s upbeat projections and the persistent hurdles that challenged the company&#x27;s technical experts. &quot;There&#x27;s a difference between the marketing and the engineering sides of the company&quot;, Mr. Moses said on November 10, 2014.</p></section>
+<section class="part"><p>The International Association for the Advancement of Space Safety (IAASS) heavily criticized Virgin Galactic within hours of the accident. Tommaso Sgobba, Executive Director of the IAASS, claimed that Virgin Galactic had refused to let IAASS scientists review its procedures and snubbed industry gatherings. He stated: &quot;They operated in secrecy, which is difficult to understand. They don&#x27;t use modern techniques in putting safety into the design. They use outdated methods like testing and then seeing what happens. There has been no independent oversight. There is no peer review. I have been saying for some years now this was an accident waiting to happen.&quot; Sgobba, the former head of flight safety for the European Space Agency, said on November 6, 2014, that industry best practice called for operators to build in &quot;two-failure tolerance&quot;, or sufficient safeguards to survive two separate, unrelated failures—two human errors, two mechanical errors or one of each. &quot;What we see in the incident is what we call &#x27;zero-failure tolerance&#x27;,&quot; Mr Sgobba said. &quot;So you make the mistake—you have a catastrophe. The design would not be acceptable in other safety-critical industries, such as aircraft manufacture.&quot;</p></section>
+<section class="part"><p>Other members of the IAASS were quick to provide public comment on the rocket propulsion system before the completion of the NTSB investigation. Rocket-powered dragster builder and IAASS spokesperson Carolynne Campbell-Knight said that Virgin Galactic &quot;should stop, give up. Go away and do something they might be good at like selling mobile phones. They should stay out of the space business.&quot;. Geoff Daly wrote to the U.S. Chemical Safety Board in July 2013 describing his safety concerns over SpaceShipTwo. Daly&#x27;s concerns centered around the use of nitrous oxide in the hybrid propulsion system. Despite these public criticisms, the final NTSB report found that the propulsion system did not in fact contribute to the breakup of the vehicle.</p></section>
+<section class="part"><p>Several key employees had resigned from Virgin Galactic within the year leading up to the crash, including the Vice-President of Safety, Jon Turnipseed, and Vice-President of Propulsion, Thomas Markusic.</p></section>
+<section class="part"><p>In an editorial in Time magazine on October 31, 2014, Jeffrey Kluger concluded, &quot;A fatal accident in the Mojave Desert is a lesson in the perils of space hubris. It&#x27;s hard not to be angry, even disgusted, with Branson himself. He is, as today&#x27;s tragedy shows, a man driven by too much hubris, too much hucksterism and too little knowledge of the head-crackingly complex business of engineering. For the 21st century billionaire, space travel is what buying a professional sports team was for the rich boys of an earlier era: the biggest, coolest, most impressive toy imaginable.&quot;</p></section>
+<section class="part"><p>On November 13, 2014, the Wall Street Journal published an article discussing the history of safety and technical problems of the aircraft, citing unnamed engineers and a former government official involved with the project. According to the article, the official said that nagging vibrations were &quot;very distressing to pilots because they simply couldn&#x27;t read their instruments&quot;; Virgin Galactic denies this claim. The engine did not have enough power to lift six passengers into space, so Virgin Galactic switched to a new nylon-based fuel, the Journal reported. At a test of the new fuel earlier in 2013, &quot;an explosion all but obliterated the test stand&quot;, according to the Journal&#x27;s sources.</p></section>
+<section class="part"><p>In 2021, both Alsbury (posthumously) and Siebold were honorarily awarded the FAA Commercial Astronaut Wings.</p></section>
+<section class="part"><h2>In popular culture</h2></section>
+<section class="part"><p>The incident was featured in the 2018 episode &quot;Deadly Mission&quot; of the Canadian TV series Mayday.</p></section>
+<section class="part"><h2>References</h2></section>
+<section class="part"><p>This article incorporates public domain material from websites or documents of the National Transportation Safety Board.body.skin-vector-2022 body.skin-vector-2022</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>وقع حادث تحطم مشروع VSS في 31 أكتوبر 2014، عندما تعرضت شركة VSS Enterprise، وهي مركبة تجريبية لاختبار الطيران الفضائي من طراز Space Shippen Teching Technology، التي تديرها المجرة العذراء، لحادث تحطم كارثي أثناء الطيران أثناء رحلة اختبارية وتحطمت في صحراء موجافي بالقرب من كانتل، كاليفورنيا. وقتل مساعد الطيار مايكل ألسبيري وأصيب الطيار بيتر سيبولد بجروح خطيرة.</p></section>
+<section class="part"><p>وخلص المجلس الوطني لسلامة النقل فيما بعد إلى أن هذا التفكك كان نتيجة لفتح شركة ألسبيري السابق لأوانه لجهاز فرامل الهواء المستخدم للعودة إلى الغلاف الجوي. وقال المجلس الوطني للطب الشرعي إن العوامل الهامة الأخرى التي أدت إلى الحادث هي عدم كفاية ضمانات التصميم، وسوء التدريب التجريبي، وعدم وجود رقابة صارمة من جانب إدارة الطيران الاتحادية.</p></section>
+<section class="part"><h2>:</h2></section>
+<section class="part"><p>في يوم الحادث، كانت المؤسسة تقوم برحلة تجريبية - الرحلة 4 المزوّدة بالطاقة (PF04) - التي أُسقطت فيها من الطائرة الحاملة Whitekwinatwe White، VMS إيف، بعد أن أقلعت من ميناء موجافي الجوي والفضاء. وكانت الرحلة التجريبية أول رحلة جوية تعمل بها الطائرة منذ تسعة أشهر، وكان من المقرر أن تشمل أول اختبار طيران لمحرك صاروخي هجين جديد أكثر قوة وثباتا ودواء، يتكون وقوده من النايلون بدلا من المطاط. كانت الرحلة في الـ55 من عمر الطائرة و الرحلة 35 حرّة طاقم شركة VSS تم أطقمها من قبل الطيار بيتر سيبولد و مساعد الطيار مايكل ألسبيري.</p></section>
+<section class="part"><p>ووفقا لما جاء في الإحاطة الإعلامية التي قدمها مجلس NTSB، فإن شركة Space Shippuin (SS2) قد سقطت من السفينة الأم كما كان مخططا لها وأطلقت محركها الجديد للصواريخ الهجينة عادة. وبعد حوالي إحدى عشرة ثانية، تفتت الطائرة الفضائية بعنف، مما أعطى مظهراً كبيراً لانفجار، وخلق حقل حطام بطول 35 ميلاً (55 كيلومتر). وأفاد شهود عيان بأنهم رأوا مظلة قبل تحطم الطائرة. (آلسبيري) قتل في الحادث ونجو سيبولد من إصابات خطيرة ونُقل إلى مستشفى أنتلوبي فالي في لانكستر المجاورة. وهبطت الطائرة الحاملة، VMS حواء، بأمان.</p></section>
+<section class="part"><p>وكان هناك تخمين أولي من بعض خبراء الصناعة بأن محرك الصاروخ الجديد كان معطوبا، ولكن سرعان ما تم دحض ذلك عندما استرد محرك المركبة وخزانات الوقود الدفعي سليمة؛ وأشار إلى عدم حدوث انفجار بسبب المكونات الصلبة (القائمة على نيلون) أو السائلة (أكسيد النيتروز) للمحرك الهجين.</p></section>
+<section class="part"><p>وقد أشار تحقيق أولي وفيديو لقمرة القيادة بعد ذلك إلى أن نظام الريش، وهو جهاز السفينة للنزول من المكابح الجوية، قد بدأ العمل في وقت مبكر جدا. وبعد ذلك بثانيتين، بينما كانت المركبة لا تزال تحت دفع صاروخي، تفككت. نظام الريش يتطلب رافعتين للعمل النظام كان غير مقفل من قبل مايكل ألسبيري، ولكن السيطرة على الريش لم تكن تتحرك، مما يشير إلى الريش غير موصدة على أنه &quot;أن العمل وحده لا ينبغي أن يكون كافيا لتحويل ذيول مستقيمة&quot; وفقا NTSB. وكان نظام الريش قد تم نشره عمداً بسرعة فوق صوتية خلال اختبارات الطيران السابقة التي تم تشغيلها باستخدام الطاقة لـ SS2، ولكن التشغيل السابق إما حدث في الهواء الرفّاف على ارتفاعات أعلى، أو بسرعة أقل بكثير من الطيران في 31 تشرين الأول/أكتوبر.</p></section>
+<section class="part"><p>وفيما يتعلق بإمكانية أن يكون الخطأ التجريبي السبب المباشر للتحطم، قال كريستوفر هارت، رئيس هيئة النقل والتخزين الوطنية بالنيابة عن هيئة النقل والتخزين والتهريب: &quot;نحن لا نستبعد أي شيء. نحن ننظر في كل هذه المسائل لتحديد السبب الجذري لهذا الخطأ. نحن ننظر إلى عدد من الاحتمالات، بما في ذلك تلك الإمكانية (للخطأ التجريبي)&quot;.</p></section>
+<section class="part"><p>وقد أسفر الحادث عن أول وفاة على مركبة فضائية أثناء تحليقها منذ كارثة مكوك الفضاء كولومبيا في عام 2003. كما أن بقاء الطيار بيتر سيبولد على قيد الحياة هو المرة الأولى في التاريخ التي ينجو فيها أي شخص من تدمير مركبة فضائية أثناء رحلة عندما يموت آخرون على متنها. وقد حُلِّل المحققون في البداية حول الكيفية التي تمكن بها سيبولد من الخروج من الطائرة الصاروخية ومن المظلة إلى الأرض من ارتفاع يقارب 000 50 قدم (000 15 متر)، حيث يكاد الغلاف الجوي يكون خاليا من الأكسجين. وفي 7 تشرين الثاني/نوفمبر، أبلغ سيبولد المحققين أن الطائرة انقسمت حوله. كان لا يزال مقيداً في مقعده وأطلق الأحزمة ثم بدأ العمل بمظلته تلقائياً. ولم يكن سيبولد يرتدي بدلة ضغط.</p></section>
+<section class="part"><h2>الطائرات الطائرات</h2></section>
+<section class="part"><p>وكانت المركبة التي وقعت في الحادث، وهي VSS Enterprise، المسجلة N339SS، هي المركبة الوحيدة المركبة ذات النطاق المقاس رقم 339 من طراز Space ShippTure. كانت أول مركبة من بين خمس مركبات فضائية من طراز &quot;شيب تو&quot; التي خططت لها &quot;جلاكتشن&quot; العذراء. ومنذ تشرين الأول/أكتوبر 2010، قامت شركة VSS Enterprise بـ 20 رحلة جوية أسيرة بينما ظلت مرتبطة بطائرتها الحاملة WhiteKwin White، و 31 اختباراً للهبوط من الطائرة إلى الطائرة غير المشغلة، وثلاث رحلات تجريبية باستخدام الصواريخ. وكانت هناك عدة قضايا تتعلق بالأداء أثناء تطوير محرك السفينة في عامي 2012 و 2013.</p></section>
+<section class="part"><p>وقد جرت رحلة اختبارية لسفينة Space ShipToun في 29 نيسان/أبريل 2013، باستخدام الصواريخ، مع حرق محركات لمدة 16 ثانية. وقد بدأ التحليق القصير على ارتفاع ٠٠٠ ٤٧ قدم )٠٠٠ ١٤ متر( وبلغ أقصى ارتفاع له ٠٠٠ ٥٥ قدم )٠٠٠ ١٧ متر( وسرعة ماش ١,٢ )٩٢٠ ساعة في الساعة أو ٤٨٠ ١ كم في الساعة(.</p></section>
+<section class="part"><p>وقد بدأ في شباط/فبراير 2016 تنفيذ مركبة ثانية من طراز SS2، هي VSS Unity.</p></section>
+<section class="part"><h2>التحقيق</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NTSB_Go-Team_inspects_a_tail_section_of_VSS_Enterprise.jpg/250px-NTSB_Go-Team_inspects_a_tail_section_of_VSS_Enterprise.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>NTSB Go-Team inspects a tail section of VSS Enterprise - National Transportation Safety Board, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:NTSB_Go-Team_inspects_a_tail_section_of_VSS_Enterprise.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وقد حقق المجلس الوطني لسلامة النقل في الحادث. تم إرسال فريق غو إلى موقع الحادث في 31 أكتوبر 2014. ووصل الفريق، الذي يتألف من حوالي خمسة عشر فردا، إلى ميناء موجافي الجوي والفضاء في تشرين الثاني/نوفمبر. بدأوا التحقيق في ذلك اليوم</p></section>
+<section class="part"><p>في مؤتمر صحفي في نوفمبر 2، قال رئيس مجلس النقل الوطني في نوفمبر/تشرين الثاني بالنيابة كريستوفر هارت أن القفل - غير مقفل الرافعة لآلية الريش في السيارة تم نقلها إلى الموقع غير المكشوف في أعلى بقليل من 1 ماخ. ثم بدأت آلية ريشة شركة &quot;سبيس شيبثان&quot; بالتحرك رغم أن الحركة لم تكن تحت القيادة. وكان من المقرر أن يستغرق التحقيق الموقعي ما بين أربعة وسبعة أيام. وأفيد في 12 تشرين الثاني/نوفمبر بأن التحقيق الموقعي قد اكتمل وأن أجزاء من الحطام قد وضعت في مخزن مأمون إذا ما دعت الحاجة إلى ذلك لإجراء مزيد من التحقيق. ومن المتوقع أن يستغرق إصدار التقرير النهائي نحو سنة.</p></section>
+<section class="part"><p>أثناء جلسة استماع في واشنطن العاصمة وفي 28 تموز/يوليه 2015، وبلاغ صحفي صدر في نفس اليوم، ذكرت الهيئة عدم كفاية ضمانات التصميم، وسوء التدريب التجريبي، وعدم وجود رقابة اتحادية صارمة، واحتمال وجود طيار مشارك متلهف دون تجربة طيران حديثة كعوامل هامة في حادث تحطم عام 2014. وقد قرروا أن مساعد الطيار، الذي توفي في الحادث، فتح قبل الأوان قسم ذيل نقل بعد عشر ثوان من إطلاق شركة Space Shippin لمحرك صاروخها وكان يكسر حاجز الصوت، مما أدى إلى تكسر المركبة. كما وجد المجلس أن وحدة مجمعات نورثروب غرومان، التي صممت وطارت بالنموذج الأولي لمركبة سياحية فضائية، لم تستعد على النحو المناسب لاحتمال حدوث أخطاء بشرية بتوفيرها نظاماً مأموناً من الفشل كان يمكن أن يحذر من هذا النشر السابق لأوانه. قال عضو مجلس الإدارة روبرت سومولت &quot;يجب توقع فشل بشري من نقطة واحدة&quot; بدلاً من ذلك، فإنّها عبارة عن مجموعة من المُحَدّدات &quot;ضع كلّ بيضهم في سلة الطيارين الذين يقومون بذلك بشكل صحيح.&quot;</p></section>
+<section class="part"><p>وتكشف تفاصيل التقرير عن اللحظات الأخيرة من الرحلة أن نظام الريش قد تم فتحه لأن SS2 تم تسريعه تحت قوة صاروخية من خلال ماتش 0.92 في الساعة 10.07:28، وبعد 9 ثوان من إطلاق سراح الطائرة الحاملة WhiteKwin (WK2) و 14 ثانية قبل أن تصل المركبة إلى ماخ 1.4، وهي أدنى سرعة صمم بها الذيل ليفتح. التّقارع، الفيديو في الطّبيبة، والبيانات الصوتية أكّدت أنّ الطيار المشارك (مايكل ألسبيري) أعلن &quot;أغلاق&quot; حيث مرّ ماش 0.92 وتحطمت المركبة في غضون الأربع ثوان القادمة. ويُنشر جهاز الريش، الذي صممه مصمم مجموعة كومبوسيتسات من طراز &quot; Stabled &quot; ، بيرت روتان، بعد بلوغه أقصى ارتفاع له، مما يزيد من سحبه ويبطئ هبوطه كطريقة عودة آمنة ومستقرة لاستعادة مركبة &quot; Space Ship One &quot;. ويعمل النظام عن طريق تدوير طفرات ذيل المركبة التوأم صعوداً نحو حافة الجناح المُمَرِّدة بنحو 65 درجة؛ وبعد العودة إلى الغلاف، تدور المحركات إلى أسفل إلى موقع الجذب من أجل الاقتراب والهبوط. القوى الهوائية الدينامية عند التسارع خلال اللحظات الترانسونية من الطيران، فوق ماخ 0.85 وأقل ماخ 1.34، تدفع إلى الأعلى على الذيل؛ وإطلاق الأقفال قبل مرور المركبة هذه السرعة يعني أن زوجا من المشغلين كان الشيء الوحيد الذي يبقي الذيل في مكانه ضد هذه القوى القوية، التي كانت كافية عن غير قصد في رحلات الاختبار السابقة.</p></section>
+<section class="part"><p>وقال المحققون إن مطور المركبة الفضائية فشل في إدراج نظم للحماية من الخطأ البشري، اعتقاداً منهم بأن طياري الاختبار المدربين تدريباً عالياً لا يستطيعون ببساطة القيام بحركة خاطئة، وأن الطيار المشارك مايكل ألسبيري ربما يكون قد تأثر بضغط الوقت، إلى جانب قوة الاهتزاز والتسارع القوية التي لم يختبرها منذ آخر رحلة اختبارية له في نيسان/أبريل 2013. وقد وجد المجلس أنه خلال سنوات من التطوير واختبارات الطيران، افترض المهندسون في شركة Cabled Cumposites أن أي أخطاء تجريبية لن تحدث إلا في رد فعل على فشل النظم، وليس كسبب لهذه الإخفاقات. وقد دعت بطاقة بيانات اختبار الطيران لهذه البعثة، التي تقدم معلومات عن مركبة الاختبار وخطة البعثة على مراحل، إلى فتح نظام الريش في ماخ 1-4، ولكنها لم تبين أن الفتح المبكر قد يكون خطرا. كما وجد محققو الهيئة الوطنية أيضاً رسالة بريد إلكتروني واحدة فقط، من عام 2010، و شريحة عرض واحدة، من عام 2011، حتى أنها أشارت إلى مخاطر الفتح قبل إكمال المرحلة الترانزونية من التسارع. وانتقد أعضاء الهيئة أيضاً وكالة الفضاء الاتحادية، التي وافقت على رحلات الاختبار التجريبية، لعدم إيلائها ما يكفي من الاهتمام للعوامل البشرية أو لتقديم التوجيه اللازم لصناعة الرحلات الفضائية التجارية الناشئة بشأن هذا الموضوع. كما أشاروا إلى الضغط الذي مارسه بعض مديري وكالة الطيران الاتحادية من أجل الموافقة بسرعة على تراخيص الطيران التجريبية، وأحيانا دون فهم المسائل التقنية أو تفاصيل المركبة الفضائية فهما كاملا.</p></section>
+<section class="part"><p>وتقول منظمة &quot; فرجن جلاكتستك &quot; في تقريرها المقدم إلى الهيئة الوطنية الانتقالية، إن الدورة الثانية من الدورة الاستثنائية الثانية، التي شارفت على الانتهاء، قد عدلت بجهاز آلي آلي آلي لمنع قفل أو فتح الريشة أثناء مراحل السلامة الحرجة. وأضيف أيضا تحذير صريح بشأن مخاطر إطلاقها قبل الأوان إلى القائمة المرجعية ودليل التشغيل، ويجري اعتماد نهج رسمي لإدارة موارد الأطقم، تستخدمه فيرجن بالفعل في عملياتها المتعلقة بمسألة WK2، في الدورة الاستثنائية الثانية. وسيشمل ذلك عمليات النداء، ومواجهة التحديات/وبروتوكول الاستجابة. وفي حين يشير التقرير إلى قضايا العلاقة مع الزبائن باعتبارها سببا محتملا للمساهمة في ذلك، تقول فرجن إنه لا توجد خطة لتعديل نظام عرض قمرة القيادة.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Acting_Chairman_Hart_w_Virgin_Galactic_pilot_Todd_Ericson_%26_investigators_at_SpaceShipTwo_accident_site_%2815705681362%29.jpg/250px-Acting_Chairman_Hart_w_Virgin_Galactic_pilot_Todd_Ericson_%26_investigators_at_SpaceShipTwo_accident_site_%2815705681362%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>NTSB staff talk with Virgin Galactic pilot Todd Ericson - National Transportation Safety Board, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Acting_Chairman_Hart_w_Virgin_Galactic_pilot_Todd_Ericson_%26_investigators_at_SpaceShipTwo_accident_site_%2815705681362%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>وقال كريستوفر هارت رئيس الهيئة الوطنية الانتقالية الانتقالية إنه يأمل، كما علم المجلس &quot;بدرجة عالية من اليقين بشأن الأحداث التي أدت إلى الانفصال&quot;، أن يحول التحقيق دون تكرار وقوع مثل هذا الحادث. &quot;الكثير من مسائل السلامة التي سنسمع عنها اليوم لم تنشأ عن ابتكار رحلة اختبار إطلاق فضائي، بل عن عوامل بشرية كانت معروفة في أماكن أخرى في مجال النقل.&quot; أضاف هارت &quot;لكي تنجح الرحلة الفضائية التجارية في النضوج، يجب علينا أن نبحث بدقة عن الأخطار المعروفة وتخفيف حدتها، كشرط مسبق لتحديد الأخطار الجديدة والتخفيف من حدتها.&quot; وتمضي المجرة في مجال فرجن في خططها للطيران الفضائي، وهي تبني مركبا آخر؛ وقال مسؤولو الشركة إن التزامهم بالمركبة الفضائية التجارية لم يتراجع رغم تحطم الطائرة، وتوقعوا من الشركة أن تستأنف رحلات الاختبار في وقت لاحق من عام 2015، رغم أن ذلك التاريخ قد انزلق لاحقا. في 19 فبراير 2016، تم الكشف عن خليفته، VSS Unit، من قبل مجموعة من الموائع وفضائل فيرجن المجرة.</p></section>
+<section class="part"><h2>باء - تنظيم الأعمال</h2></section>
+<section class="part"><p>رئيس إدارة شركة (جورج ت) وقال ريتشارد برانسون، مؤسس العذراء بعد الحادث: &quot;نحن نفهم المخاطر التي ينطوي عليها الأمر ولن نضغط على نحو أعمى - إن القيام بذلك سيكون إهانة لجميع المتضررين من هذه المأساة. سوف نتعلم من الخطأ الذي حدث، نكتشف كيف يمكننا تحسين السلامة والأداء ثم نتقدم معاً، و &quot;الفضاء صعب، لكنه يستحق ذلك.&quot;</p></section>
+<section class="part"><p>مايكل موسس، رئيس العمليات في المجرة العذراء، اعترف بالتوترات بين توقعات ريتشارد برانسون المتفائلة والعقبات المستمرة التي تحدت الخبراء الفنيين للشركة. &quot;هناك فرق بين التسويق و الجوانب الهندسية للشركة&quot; ، السيد. قال موسى في ١٠ تشرين الثاني ( نوفمبر ) ٢٠١٤.</p></section>
+<section class="part"><p>انتقدت الرابطة الدولية للنهوض بسلامة الفضاء (IASS) بشدة المجرة العذراء في غضون ساعات من وقوع الحادث. وادعى توماسو سغوبابا، المدير التنفيذي للرابطة الدولية لعلوم الفضاء، أن المجرة العذراء رفضت السماح لعلماء الرابطة باستعراض إجراءاتها وحجب التجمعات الصناعية. قال: &quot;عملوا في سرية، وهو أمر يصعب فهمه. لا يستخدمون تقنيات حديثة في وضع الأمان في التصميم يستخدمون طرق عتيقة مثل الاختبار ثم يرون ما يحدث ولم يكن هناك أي رقابة مستقلة. ولا يوجد استعراض أقران. لقد كنت أقول منذ عدة سنوات الآن أن هذا كان حادثاً ينتظر الحدوث. &quot;قال سجوبا، الرئيس السابق لسلامة الطيران لوكالة الفضاء الأوروبية، في 6 نوفمبر 2014، أن أفضل الممارسات الصناعية تتطلب من المشغلين بناء &quot;احتمال الفشل المزدوج&quot;، أو ضمانات كافية للبقاء على قيد الحياة على فشلين منفصلين، غير مرتبطين - خطأين بشريين، خطأين ميكانيكيين أو خطأ واحد من كل منهما. &quot;ما نراه في الحادث هو ما نسميه &quot;التسامح الصفري الفشلي&quot; ، وقال السيد سجوبا. &quot;لذا أنت تَجْعلُ الخطأَ - عِنْدَكَ a كارثة. التصميم لن يكون مقبولاً في صناعات أخرى آمنة مثل صناعة الطائرات</p></section>
+<section class="part"><p>وسارع أعضاء آخرون في الرابطة الدولية لسواتل الملاحة إلى تقديم تعليقات عامة على نظام دفع الصواريخ قبل إتمام التحقيق الذي تجريه الهيئة الوطنية لسواتل الملاحة. (بنّاء سحب ذو محرك صاروخي و المتحدث باسم (آي أس أس) (كارولين كامبل - نايت قال أن المجرة العذراء &quot;يجب أن تتوقف، تستسلم&quot; اذهب بعيداً وافعل شيئاً قد يكون جيداً في بيع الهواتف النقالة يجب أن يبقوا بعيداً عن الأعمال الفضائية كتب جيف دالي إلى الولايات المتحدة. في تموز/يوليه 2013، وصف مجلس السلامة الكيميائية شواغله بشأن السلامة على شركة Space ShippTwin. تتمحور مخاوف دالي حول استخدام أكسيد النيتروز في نظام الدفع الهجين ورغم هذه الانتقادات العامة، خلص التقرير النهائي للهيئة إلى أن نظام الدفع لم يسهم في الواقع في تفكيك المركبة.</p></section>
+<section class="part"><p>واستقال عدة موظفين رئيسيين من المجرة في غضون السنة التي سبقت وقوع الحادث، بمن فيهم نائب رئيس السلامة، جون ترنيبسيد، ونائب رئيس الدفع، توماس ماركوسيتش.</p></section>
+<section class="part"><p>في افتتاحية في مجلة تايم في 31 أكتوبر 2014، استنتج جيفري كلوغر، &quot;حادث مميت في صحراء موجافي هو درس في مخاطر الغطرسة الفضائية. من الصعب ألا تكون غاضباً، حتى مشمئزاً، مع (برانسون) نفسه. كما تظهر مأساة اليوم، رجل يقوده هوس أكثر من اللازم، وهستريزمية أكثر مما ينبغي، وقليل من المعرفة عن الأعمال الهندسية المعقدة للغاية. بالنسبة لبليونيري القرن الحادي والعشرين، السفر الفضائي هو ما كان شراء فريق رياضي محترف كان للأولاد الأغنياء في عصر سابق: أكبر وأروع وأروع وأروع لعبة يمكن تصورها.</p></section>
+<section class="part"><p>وفي 13 تشرين الثاني/نوفمبر 2014، نشرت صحيفة وول ستريت جورنال مقالاً يناقش تاريخ السلامة والمشاكل التقنية التي تواجهها الطائرة، مستشهدة بمهندسين غير مسماين ومسؤول حكومي سابق معني بالمشروع. وفقاً للمقال، قال المسؤول أن الإهتزازات المزعجة كانت &quot;مزعجة جداً للطيارين لأنهم ببساطة لم يستطيعوا قراءة أدواتهم&quot;؛ فيرجن المجرة تنفي هذا الادعاء. ولم تكن لدى المحرك طاقة كافية لنقل ستة ركاب إلى الفضاء، ولذلك تحولت المجرة العذراء إلى وقود جديد قائم على النايلون، كما ورد في اليومية. في اختبار الوقود الجديد في وقت سابق من عام 2013، &quot;انفجار كل شيء ولكن طمس منصة الاختبار&quot; ، وفقا لمصادر اليومية.</p></section>
+<section class="part"><p>وفي عام 2021، مُنح كل من ألسبيري (بعد سفره) وسيبولد بشرف جناحي الملاحين الفضائيين التجاريين التابعين للقوات المسلحة الأنغولية.</p></section>
+<section class="part"><h2>في الثقافة الشعبية</h2></section>
+<section class="part"><p>وقد ظهر الحادث في حلقة &quot;البعثة السيئة&quot; في سلسلة المسلسل التلفزيوني الكندية مايداي.</p></section>
+<section class="part"><h2>المراجع</h2></section>
+<section class="part"><p>تتضمن هذه المادة مواد ملكية عامة من مواقع المجلس الوطني لسلامة النقل على شبكة الإنترنت أو وثائقه.bod.skin-vctor-2022 thomber.skin-vctor-2022.skin-vctor-2022</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="2007-united-states-air-force-nuclear-weapons-incident">2007 United States Air Force nuclear weapons incident</a></div></div></div>
+
+<div class="rate" data-k="vss-enterprise-crash" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/VSS_Enterprise_crash" target="_blank" rel="noopener">Wikipedia &mdash; VSS Enterprise crash</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Steve Jurvetson from Menlo Park, USA, CC BY 2.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/VSS_Enterprise_crash" target="_blank" rel="noopener">ويكيبيديا &mdash; VSS Enterprise crash</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Steve Jurvetson from Menlo Park, USA, CC BY 2.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

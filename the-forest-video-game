@@ -1,0 +1,277 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="The Forest (video game)" data-title-ar="The Forest (video game)"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Forest (video game) &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/the-forest-video-game"><meta property="og:url" content="https://strange-history.pages.dev/the-forest-video-game"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="The Forest (video game)"><meta property="og:description" content="Alongside the core survival gameplay, the game features an optional, gradually unfolding mystery-adventure.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Survival" data-ar="البقاء">Survival</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Survival" data-ar="البقاء">Survival</div><h1 data-en="The Forest (video game)" data-ar="The Forest (video game)">The Forest (video game)</h1>
+<p class="hook" data-en="The Forest is a survival horror video game developed and published by Endnight Games." data-ar="">The Forest is a survival horror video game developed and published by Endnight Games.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 3/5</span><span>7 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,632 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Forest is a survival horror video game developed and published by Endnight Games. Its core gameplay loop consists of a non-linear open-world survival experience built around traditional video game survival mechanics extended by the game&#x27;s signature threat management system in which players must survive against the Cannibals and Mutants that inhabit the environment by gathering resources, crafting weapons and traps, constructing defensive fortifications, and engaging in or avoiding combat.</p></section>
+<section class="part"><p>Alongside the core survival gameplay, the game features an optional, gradually unfolding mystery-adventure. The otherwise open-ended structure increasingly gives way to a more linear narrative. Having survived a plane crash at the start of the game, stranded player-protagonist Eric LeBlanc explores the peninsula and investigate its caves and sinister hidden facilities in search of his abducted son Timmy. The narrative is revealed primarily through environmental storytelling and exploration, allowing players to either pursue Eric&#x27;s search to its conclusion or remain indefinitely within the open-world survival sandbox.</p></section>
+<section class="part"><p>Whereas enemies in many contemporary survival games simply attacked on sight, The Forest&#x27;s enemies engage in seemingly unexplainable and unpredictable behaviour. They observe, stalk, surround, intimidate, and probe the player before committing to open combat, creating prolonged tension. Combined with the game&#x27;s dense forests, dark cave systems, limited visibility, and sparse use of music, this unpredictability reinforces an atmosphere in which psychological horror arises as much as the body horror from the grotesque enemies, macabre buildings, decaying corpses, and heads impaled on sticks.</p></section>
+<section class="part"><p>Following a four-year long early access beta phase releasing in 2014, the finished game was released for Windows in April 2018, and for the PlayStation 4 in November 2018. The game was a commercial success, selling over five million copies by the end of 2018. In 2020, Rock Paper Shotgun placed the game 9th on their &quot;The best survival games on PC&quot; list.</p></section>
+<section class="part"><h2>Gameplay</h2></section>
+<section class="part"><p>In The Forest, players control Eric LeBlanc and must survive on a forested island and search for his missing son Timmy after a devastating plane crash. Players must survive by creating shelter, weapons, and other survival tools. Inhabiting the island, along with various woodland creatures, are a tribe of cannibalistic mutants, who dwell in villages on the surface and in deep caves beneath the island. While they are not necessarily always hostile to the player, their usual behaviour is aggressive, especially during the night.</p></section>
+<section class="part"><p>However, the developers wanted players to question whether the island&#x27;s cannibalistic tribe is the enemy of the player or vice versa. For example, when first encountering the player, the cannibals may hesitate to attack and instead observe the player from a distance, attempt to communicate with the player through effigies, and send patrols around the player&#x27;s base camp. In combat, they regularly attempt to protect one another from injury, remove torches, surround the player, hide behind cover, drag wounded tribesmen to safety, keep their distance, use tactical decisions, not overextend into unknown territory, and occasionally surrender out of fear. They are also afraid of fire, and will sometimes refrain from approaching the player if there is a campfire or torch nearby. However, the more aggressive the player is towards the cannibals, the more relentless they will become in their attacks on the player&#x27;s base camp; if a player takes their time and avoids the cannibals upon encountering them, it is possible for cannibals to remain neutral or less aggressive for many in-game days. Though there are no set missions, there is an optional conclusion to the game.</p></section>
+<section class="part"><p>As the player progresses through the game and explores the caves underneath the forest surface, they will encounter increasingly bizarre mutations, including deformed babies and mutants with several extra appendages. The game also features a day and night cycle, with the player able to build a shelter and traps, hunt animals and collect supplies during the day, and defend themselves against the mutants by night.</p></section>
+<section class="part"><p>The player is given a survival guide book, with notes about discovered wildlife on the island, and a basic to-do list to help guide players. The guidebook also allows players to place blueprints for the various structures (such as bonfires, walls, tree-houses and traps) in the game. Simply select a blueprint, then place it in the open-world. Once placed, gather the necessary resources (like rocks and logs) in order to complete the structure. Most shelters feature an option for saving the game, since there is no autosave in the game.</p></section>
+<section class="part"><p>Items that the player gathers in the world (like herbs, animals furs, or tools) can be stored in the inventory. The inventory includes a crafting system, based on the player&#x27;s knowledge and experimentation with creating items. To craft a basic axe, the player needs to collect then combine a stick, rock, and rope, once all items are placed on the crafting space a gear icon indicates the player can combine them. Here, the player may also choose four items for quick-select.</p></section>
+<section class="part"><p>The HUD displays the player&#x27;s total health, energy, stamina, hunger, and thirst levels. Water can be obtained from lakes and rivers, but most are contaminated causing side effects to the player. Polluted water can be boiled to purify it, or a water collector built to collect clean rainwater. Food has to be obtained from animals, plants, and other humans in the world. The survival/crafting book also contains traditional character attributes like strength, weight, athleticism and sanity. At sufficiently low sanities, the player character can build their own effigies.</p></section>
+<section class="part"><h2>Plot</h2></section>
+<section class="part"><p>The game begins with Eric LeBlanc, a survival television actor, sitting in an airplane with his son, Timmy, before it suddenly crashes on a remote heavily forested peninsula. Despite being the sole survivors of the crash, a disoriented Eric watches helplessly as Timmy is kidnapped by a man covered in red paint before falling unconscious. Upon awakening in the wreckage, Eric goes out in search of his son but discovers that the peninsula is occupied by feral cannibalistic mutants, and is forced to defend himself while surviving on the land. In his search, Eric finds clues of Timmy&#x27;s whereabouts in the form of crayon drawings in several caverns. Eric may also spot the man in red from a distance, who will flee if approached.</p></section>
+<section class="part"><p>Eric eventually reaches an abandoned underground lab complex owned by Sahara Therapeutics, a large research company responsible for experimenting with creatures on the peninsula. Upon entering the lab, Eric finds the lab&#x27;s personnel dead and discovers that they were studying an artifact called the Resurrection Obelisk. Created by a mysterious group called the Ancient Ones, the artifact has the power to resurrect the dead but requires a child sacrifice. Eric also learns that his son&#x27;s kidnapper, Dr. Matthew Cross, was a chief researcher at the facility before losing his daughter Megan to an escaped mutant. Driven insane by his daughter&#x27;s death, Cross resorted to using the artifact and kidnapped Timmy as a sacrifice to revive Megan.</p></section>
+<section class="part"><p>Eric soon finds Cross dead and then the artifact, only to find Timmy&#x27;s corpse inside; having already been sacrificed to revive Megan. Despite being too late to save his son, Eric realizes that the machine connected to the artifact can still be used to resurrect Timmy and goes deeper into the facility in search of a sacrifice. Eric eventually encounters the revived Megan but discovers that the machine has turned her into a mutant and is forced to kill her when she mutates further. He then attempts to use her dead body as a sacrifice to bring back Timmy, though it ultimately ends in failure as a live sacrifice is needed. He then reaches the facility&#x27;s observatory and discovers a second artifact known as the Power Obelisk, which functions as a type of EMP device capable of bringing down planes when activated, implying that Cross used it to cause the plane crash. Eric is then faced with either activating the artifact as a passenger flight passes overhead or shutting it down.</p></section>
+<section class="part"><h2>Development</h2></section>
+<section class="part"><p>The Forest was inspired by cult films such as The Descent and Cannibal Holocaust and video games like Don&#x27;t Starve, and was accepted as part of Steam Greenlight in 2013. Canadian-based developers Endnight Games have said that Disney was an inspiration for the game, commenting that they do not want the whole game to be entirely &quot;dark and depressing.&quot; The game received an update in May 2018 that added compatibility for the Oculus Rift and HTC Vive virtual reality headsets with a later update supporting the Valve Index. After adding a co-op mode option during development, the team stated that they wished for the game to stay away from the massive multiplayer feel of other games, such as DayZ and Rust.</p></section>
+<section class="part"><p>The development team has a background in film visual effects, having worked on films such as The Amazing Spider-Man 2 and Tron: Legacy. The initial budget for the game was $125,000. The game was first released for Windows via early access on 30 May 2014 before it officially released on 30 April 2018. It was later released for the PlayStation 4 on November 6, 2018. The game was built using the Unity engine.</p></section>
+<section class="part"><h2>Reception</h2></section>
+<section class="part"><p>The game received positive reception during its early access period. The game sold over 5.3 million copies on Windows by November 2018. IGN called the game a &quot;memorable survival horror experience&quot;, praising the game for its enemy AI and multi-layered story but criticized its display settings, mentioning that the game can get too dark at times. The game&#x27;s success spawned a sequel, titled Sons of the Forest which was released on February 23, 2023.</p></section>
+<section class="part"><p>In 2020, Rock Paper Shotgun placed The Forest ninth on their &quot;The best survival games on PC&quot; list. On their updated list in 2023, The Forest placed 21st.</p></section>
+<section class="part"><h2>Sequels</h2></section>
+<section class="part"><p>A sequel game, Sons of the Forest, was released in Early Access for Windows on February 23, 2023. A second sequel, Forest 3, was announced in December 2025.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>The Forest هي لعبة فيديو من نوع رعب البقاء تم تطويرها ونشرها بواسطة Endnight Games. تتكون حلقة اللعب الأساسية الخاصة بها من تجربة بقاء غير خطية في عالم مفتوح مبنية على آليات البقاء على قيد الحياة التقليدية في ألعاب الفيديو والتي يوسعها نظام إدارة التهديدات المميز للعبة حيث يجب على اللاعبين البقاء على قيد الحياة ضد أكلة لحوم البشر والمتحولين الذين يسكنون البيئة من خلال جمع الموارد، وصياغة الأسلحة والفخاخ، وبناء التحصينات الدفاعية، والانخراط في القتال أو تجنبه.</p></section>
+<section class="part"><p>إلى جانب أسلوب اللعب الأساسي للبقاء على قيد الحياة، تتميز اللعبة بمغامرة غامضة اختيارية تتكشف تدريجيًا. إن البنية ذات النهاية المفتوحة تفسح المجال بشكل متزايد لسرد أكثر خطية. بعد أن نجا من حادث تحطم طائرة في بداية اللعبة، يستكشف اللاعب وبطل الرواية إريك ليبلانك الذي تقطعت به السبل شبه الجزيرة ويحقق في كهوفها ومنشآتها المخفية الشريرة بحثًا عن ابنه المختطف تيمي. يتم الكشف عن السرد بشكل أساسي من خلال سرد القصص والاستكشاف البيئي، مما يسمح للاعبين إما بمتابعة بحث إيريك حتى نهايته أو البقاء إلى أجل غير مسمى داخل صندوق الحماية للبقاء على قيد الحياة في العالم المفتوح.</p></section>
+<section class="part"><p>في حين أن الأعداء في العديد من ألعاب البقاء المعاصرة يقومون بالهجوم بمجرد رؤيتهم، فإن أعداء The Forest ينخرطون في سلوك يبدو غير قابل للتفسير ولا يمكن التنبؤ به. إنهم يراقبون اللاعب ويطاردونه ويحيطون به ويخيفونه ويحققون معه قبل الالتزام بالقتال المفتوح، مما يخلق توترًا طويل الأمد. إلى جانب غابات اللعبة الكثيفة، وأنظمة الكهوف المظلمة، والرؤية المحدودة، والاستخدام المتناثر للموسيقى، فإن عدم القدرة على التنبؤ هذا يعزز الجو الذي ينشأ فيه الرعب النفسي بقدر ما ينشأ رعب الجسد من الأعداء البشعين، والمباني المروعة، والجثث المتحللة، والرؤوس المخوزقة على العصي.</p></section>
+<section class="part"><p>بعد إطلاق المرحلة التجريبية للوصول المبكر لمدة أربع سنوات في عام 2014، تم إصدار اللعبة النهائية لنظام التشغيل Windows في أبريل 2018، ولجهاز PlayStation 4 في نوفمبر 2018. وحققت اللعبة نجاحًا تجاريًا، حيث بيعت أكثر من خمسة ملايين نسخة بحلول نهاية عام 2018. في عام 2020، وضعت Rock Paper Shotgun اللعبة في المرتبة التاسعة في قائمة "أفضل ألعاب البقاء على قيد الحياة على الكمبيوتر الشخصي".</p></section>
+<section class="part"><h2>طريقة اللعب</h2></section>
+<section class="part"><p>في The Forest، يتحكم اللاعبون في Eric LeBlanc ويجب عليهم البقاء على قيد الحياة في جزيرة غابات والبحث عن ابنه المفقود تيمي بعد حادث تحطم طائرة مدمر. يجب على اللاعبين البقاء على قيد الحياة من خلال إنشاء المأوى والأسلحة وأدوات البقاء الأخرى. تسكن الجزيرة، جنبًا إلى جنب مع العديد من مخلوقات الغابات، قبيلة من المتحولين آكلي لحوم البشر، الذين يسكنون في قرى على السطح وفي كهوف عميقة أسفل الجزيرة. على الرغم من أنهم ليسوا بالضرورة معاديين دائمًا للاعب، إلا أن سلوكهم المعتاد يكون عدوانيًا، خاصة أثناء الليل.</p></section>
+<section class="part"><p>ومع ذلك، أراد المطورون من اللاعبين أن يتساءلوا عما إذا كانت قبيلة آكلة لحوم البشر في الجزيرة هي عدو اللاعب أم العكس. على سبيل المثال، عند مواجهة اللاعب لأول مرة، قد يتردد أكلة لحوم البشر في الهجوم وبدلاً من ذلك يراقب اللاعب من مسافة بعيدة، ويحاول التواصل مع اللاعب من خلال الدمى، ويرسل دوريات حول المعسكر الأساسي للاعب. في القتال، يحاولون بانتظام حماية بعضهم البعض من الإصابة، وإزالة المشاعل، وتطويق اللاعب، والاختباء خلف الغطاء، وسحب رجال القبائل الجرحى إلى بر الأمان، والحفاظ على مسافة بينهم، واستخدام القرارات التكتيكية، وعدم التوسع في منطقة غير معروفة، والاستسلام أحيانًا بسبب الخوف. كما أنهم يخافون من النار، ويمتنعون أحيانًا عن الاقتراب من اللاعب إذا كانت هناك نار أو شعلة قريبة. ومع ذلك، كلما كان اللاعب أكثر عدوانية تجاه أكلة لحوم البشر، كلما أصبحوا أكثر قسوة في هجماتهم على المعسكر الأساسي للاعب؛ إذا أخذ اللاعب وقته وتجنب أكلة لحوم البشر عند مواجهتهم، فمن الممكن أن يظل أكلة لحوم البشر محايدًا أو أقل عدوانية لعدة أيام داخل اللعبة. على الرغم من عدم وجود مهام محددة، إلا أن هناك خاتمة اختيارية للعبة.</p></section>
+<section class="part"><p>مع تقدم اللاعب خلال اللعبة واستكشاف الكهوف الموجودة أسفل سطح الغابة، سيواجه طفرات غريبة بشكل متزايد، بما في ذلك الأطفال المشوهين والطفرات مع العديد من الزوائد الإضافية. تتميز اللعبة أيضًا بدورة ليلية ونهارية، حيث يستطيع اللاعب بناء ملجأ وفخاخ، واصطياد الحيوانات وجمع الإمدادات خلال النهار، والدفاع عن نفسه ضد المتحولين ليلاً.</p></section>
+<section class="part"><p>يتم منح اللاعب كتاب دليل البقاء، مع ملاحظات حول الحياة البرية المكتشفة في الجزيرة، وقائمة المهام الأساسية للمساعدة في توجيه اللاعبين. يسمح الدليل أيضًا للاعبين بوضع مخططات للهياكل المختلفة (مثل النيران والجدران وبيوت الأشجار والفخاخ) في اللعبة. ما عليك سوى اختيار مخطط، ثم وضعه في العالم المفتوح. بمجرد وضعها، قم بجمع الموارد اللازمة (مثل الصخور وجذوع الأشجار) لإكمال الهيكل. تحتوي معظم الملاجئ على خيار لحفظ اللعبة، حيث لا يوجد حفظ تلقائي في اللعبة.</p></section>
+<section class="part"><p>يمكن تخزين العناصر التي يجمعها اللاعب في العالم (مثل الأعشاب أو فراء الحيوانات أو الأدوات) في المخزون. يتضمن المخزون نظام صياغة يعتمد على معرفة اللاعب وتجربته في إنشاء العناصر. لصياغة فأس أساسي، يحتاج اللاعب إلى جمع العصا والصخور والحبل ثم دمجها، وبمجرد وضع جميع العناصر في مساحة التصنيع، يشير رمز الترس إلى أنه يمكن للاعب الجمع بينها. هنا، يمكن للاعب أيضًا اختيار أربعة عناصر للاختيار السريع.</p></section>
+<section class="part"><p>يعرض HUD إجمالي مستويات الصحة والطاقة والقدرة على التحمل والجوع والعطش للاعب. يمكن الحصول على المياه من البحيرات والأنهار ولكن معظمها ملوث مما يسبب آثار جانبية للاعب. ويمكن غلي المياه الملوثة لتنقيتها، أو بناء مجمع للمياه لتجميع مياه الأمطار النظيفة. يجب الحصول على الغذاء من الحيوانات والنباتات والبشر الآخرين في العالم. يحتوي كتاب البقاء/الصياغة أيضًا على سمات الشخصية التقليدية مثل القوة والوزن واللياقة البدنية والعقل. عند مستوى عقل منخفض بما فيه الكفاية، يمكن لشخصية اللاعب بناء تماثيل خاصة به.</p></section>
+<section class="part"><h2>مؤامرة</h2></section>
+<section class="part"><p>تبدأ اللعبة مع إيريك ليبلانك، ممثل تلفزيوني للبقاء على قيد الحياة، يجلس في طائرة مع ابنه تيمي، قبل أن تتحطم فجأة في شبه جزيرة نائية مليئة بالغابات. على الرغم من كونه الناجي الوحيد من الحادث، إلا أن إريك المشوش يراقب بلا حول ولا قوة بينما يتم اختطاف تيمي من قبل رجل مغطى بالطلاء الأحمر قبل أن يفقد وعيه. عند الاستيقاظ في الحطام، يخرج إريك بحثًا عن ابنه لكنه يكتشف أن شبه الجزيرة محتلة من قبل طفرات آكلة لحوم البشر الوحشية، ويضطر للدفاع عن نفسه أثناء بقائه على قيد الحياة على الأرض. في بحثه، يجد إريك أدلة حول مكان وجود تيمي في شكل رسومات بقلم التلوين في العديد من الكهوف. قد يكتشف إريك أيضًا الرجل ذو الرداء الأحمر من مسافة بعيدة، والذي سيهرب إذا اقترب منه.</p></section>
+<section class="part"><p>وصل إريك في النهاية إلى مجمع مختبرات مهجور تحت الأرض مملوك لشركة Sahara Therapeutics، وهي شركة أبحاث كبيرة مسؤولة عن تجربة الكائنات في شبه الجزيرة. عند دخول المختبر، وجد إريك أن العاملين في المختبر ماتوا واكتشف أنهم كانوا يدرسون قطعة أثرية تسمى مسلة القيامة. تم إنشاء هذه القطعة الأثرية من قبل مجموعة غامضة تسمى Ancient Ones، ولديها القدرة على إحياء الموتى ولكنها تتطلب تضحية بالأطفال. يعلم إريك أيضًا أن خاطف ابنه، الدكتور ماثيو كروس، كان كبير الباحثين في المنشأة قبل أن يفقد ابنته ميغان أمام متحولة هاربة. بعد أن أصيب كروس بالجنون بسبب وفاة ابنته، لجأ إلى استخدام القطعة الأثرية واختطف تيمي كذبيحة لإحياء ميغان.</p></section>
+<section class="part"><p>سرعان ما وجد إريك كروس ميتًا ثم القطعة الأثرية، ليجد جثة تيمي بالداخل؛ بعد أن تم التضحية به بالفعل لإحياء ميغان. على الرغم من فوات الأوان لإنقاذ ابنه، يدرك إريك أن الآلة المتصلة بالقطعة الأثرية لا يزال من الممكن استخدامها لإحياء تيمي ويتعمق في المنشأة بحثًا عن تضحية. واجه إريك في النهاية ميغان التي تم إحياؤها لكنه اكتشف أن الآلة حولتها إلى متحولة وأجبرت على قتلها عندما تتحور أكثر. ثم يحاول استخدام جثتها كذبيحة لإعادة تيمي، على الرغم من أن ذلك ينتهي في النهاية بالفشل لأن هناك حاجة إلى تضحية حية. يصل بعد ذلك إلى مرصد المنشأة ويكتشف قطعة أثرية ثانية تُعرف باسم Power Obelisk، والتي تعمل كنوع من أجهزة النبضات الكهرومغناطيسية القادرة على إسقاط الطائرات عند تنشيطها، مما يعني أن Cross استخدمها للتسبب في تحطم الطائرة. يواجه إريك بعد ذلك إما تنشيط القطعة الأثرية أثناء مرور رحلة ركاب في سماء المنطقة أو إغلاقها.</p></section>
+<section class="part"><h2>التنمية</h2></section>
+<section class="part"><p>الغابة مستوحاة من أفلام عبادة مثل النسب ومحرقة أكلة لحوم البشر وألعاب الفيديو مثل لا تجوع، وتم قبولها كجزء من Steam Greenlight في عام 2013. قال مطورو Endnight Games ومقرهم كندا إن ديزني كانت مصدر إلهام للعبة، وعلقوا على أنهم لا يريدون أن تكون اللعبة بأكملها "مظلمة ومحبطة" تمامًا. تلقت اللعبة تحديثًا في مايو 2018 أضاف التوافق لسماعات الواقع الافتراضي Oculus Rift وHTC Vive مع تحديث لاحق يدعم مؤشر Valve Index. بعد إضافة خيار الوضع التعاوني أثناء التطوير، ذكر الفريق أنهم يرغبون في أن تبتعد اللعبة عن الشعور الضخم بتعدد اللاعبين في الألعاب الأخرى، مثل DayZ وRust.</p></section>
+<section class="part"><p>يتمتع فريق التطوير بخلفية في المؤثرات البصرية للأفلام، حيث عمل على أفلام مثل The Amazing Spider-Man 2 وTron: Legacy. كانت الميزانية الأولية للعبة 125000 دولار. تم إصدار اللعبة لأول مرة لنظام التشغيل Windows عبر الوصول المبكر في 30 مايو 2014 قبل إصدارها رسميًا في 30 أبريل 2018. وتم إصدارها لاحقًا لجهاز PlayStation 4 في 6 نوفمبر 2018. تم إنشاء اللعبة باستخدام محرك Unity.</p></section>
+<section class="part"><h2>الاستقبال</h2></section>
+<section class="part"><p>تلقت اللعبة استقبالًا إيجابيًا خلال فترة الوصول المبكر. باعت اللعبة أكثر من 5.3 مليون نسخة على نظام التشغيل Windows بحلول نوفمبر 2018. ووصف موقع IGN اللعبة بأنها "تجربة رعب البقاء التي لا تُنسى"، مشيدًا باللعبة بسبب عدوها الذكاء الاصطناعي وقصتها متعددة الطبقات لكنه انتقد إعدادات العرض الخاصة بها، مشيرًا إلى أن اللعبة يمكن أن تصبح مظلمة للغاية في بعض الأحيان. أدى نجاح اللعبة إلى ظهور تكملة بعنوان Sons of the Forest والتي تم إصدارها في 23 فبراير 2023.</p></section>
+<section class="part"><p>في عام 2020، وضعت Rock Paper Shotgun لعبة The Forest في المركز التاسع في قائمة "أفضل ألعاب البقاء على قيد الحياة على الكمبيوتر الشخصي". في قائمتهم المحدثة في عام 2023، احتلت The Forest المركز الحادي والعشرين.</p></section>
+<section class="part"><h2>تتمة</h2></section>
+<section class="part"><p>تم إصدار لعبة تتمة، أبناء الغابة، في الوصول المبكر لنظام التشغيل Windows في 23 فبراير 2023. تم الإعلان عن تكملة ثانية، الغابة 3، في ديسمبر 2025.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="ys-i">Ys I</a></div></div></div>
+
+<div class="rate" data-k="the-forest-video-game" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/The_Forest_(video_game)" target="_blank" rel="noopener">Wikipedia &mdash; The Forest (video game)</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/The_Forest_(video_game)" target="_blank" rel="noopener">ويكيبيديا &mdash; The Forest (video game)</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

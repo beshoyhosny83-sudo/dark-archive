@@ -1,0 +1,264 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Stone Ocean" data-title-ar="Stone Ocean"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stone Ocean &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/stone-ocean"><meta property="og:url" content="https://strange-history.pages.dev/stone-ocean"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Stone Ocean"><meta property="og:description" content="Set near Port St.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+.next{flex-wrap:wrap;gap:26px}.next>div{min-width:220px}.next .relsep{color:var(--line);margin:0 6px;font-size:16px}
+.hero.nofoto{min-height:auto;padding-top:110px;background:radial-gradient(130% 110% at 18% 0%,#1d1812 0%,#0c0b0a 58%),#0c0b0a}
+.hero.nofoto .veil{background:linear-gradient(180deg,rgba(12,11,10,0) 40%,var(--bg) 100%)}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Prison escapes" data-ar="الهروب من السجون">Prison escapes</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="English">العربية</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero nofoto"><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Prison escapes" data-ar="الهروب من السجون">Prison escapes</div><h1 data-en="Stone Ocean" data-ar="Stone Ocean">Stone Ocean</h1>
+<p class="hook" data-en="Stone Ocean (Japanese: ストーンオーシャン, Hepburn: Sutōn Ōshan) is the sixth main story arc of the Japanese manga series JoJo&#x27;s Bizarre Adventure, written and illustrated by Hirohiko Araki." data-ar="">Stone Ocean (Japanese: ストーンオーシャン, Hepburn: Sutōn Ōshan) is the sixth main story arc of the Japanese manga series JoJo&#x27;s Bizarre Adventure, written and illustrated by Hirohiko Araki.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>5 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,143 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Stone Ocean (Japanese: ストーンオーシャン, Hepburn: Sutōn Ōshan) is the sixth main story arc of the Japanese manga series JoJo&#x27;s Bizarre Adventure, written and illustrated by Hirohiko Araki. Set near Port St. Lucie, Florida in 2011, the story follows Jotaro Kujo&#x27;s estranged daughter Jolyne Cujoh as she serves a 15-year sentence at Green Dolphin Street Prison. When her father&#x27;s Stand ability and memories are stolen by a follower of Dio, Jolyne takes it upon herself to save her father, break out of prison, and put an end to the thief&#x27;s grand machinations.</p></section>
+<section class="part"><p>It was serialized in Shueisha&#x27;s Weekly Shōnen Jump from December 7, 1999, to April 8, 2003, and was collected into 17 tankōbon volumes. In its original publication, it was known as JoJo&#x27;s Bizarre Adventure Part 6 Jolyne Cujoh: Stone Ocean. (ジョジョの奇妙な冒険 第6部 空条徐倫 ―『石作りの海（ストーンオーシャン）』, JoJo no Kimyō na Bōken Dai Roku Bu Kūjō Jorīn: Sutōn Ōshan). It was preceded by Golden Wind and followed by Steel Ball Run. Viz Media digitally released the manga in English through its Shonen Jump service from January 2022 to December 2024, and released the series in nine hardcover volumes from November 2023 to March 2025.</p></section>
+<section class="part"><p>A 38-episode anime adaptation, JoJo&#x27;s Bizarre Adventure: Stone Ocean, was released on Netflix from December 2021 to December 2022.</p></section>
+<section class="part"><h2>Plot</h2></section>
+<section class="part"><p>Jotaro Kujo&#x27;s daughter, Jolyne Cujoh, is convicted of second-degree murder and sentenced to 15 years in Green Dolphin Street Prison, unknowingly taking the fall for her boyfriend. Prior to her incarceration, Jolyne pricks her finger on a pendant given to her by her estranged father, which is revealed to contain a fragment of a Stand-bestowing Arrow. This causes Jolyne to manifest her Stand, Stone Free, before being visited by Jotaro, who attempts to break his daughter out while revealing that she was framed by a follower of Dio, but it is revealed to be a trap set for Jotaro as a Stand named Whitesnake extracts Jotaro&#x27;s memories and Star Platinum in the form of two discs, leaving him in a coma. Jolyne realizes the extent of her father&#x27;s love for her and resolves to recover his discs from Whitesnake&#x27;s user. She is joined by Emporio Alniño, a boy born in prison after his mother was murdered by Whitesnake; Ermes Costello, who entered prison seeking revenge for her sister&#x27;s death; and Foo Fighters, a sentient plankton colony created by Whitesnake to protect his stolen Stand discs, which later inhabits the corpse of a dead inmate. They are soon joined by two inmates: a weather-controlling amnesiac, named Weather Report, and Narciso Anasui, who has an unrelenting love for Jolyne.</p></section>
+<section class="part"><p>Whitesnake&#x27;s user is eventually revealed to be a prison chaplain named Enrico Pucci. Pucci sought Jotaro&#x27;s memories to learn the details of Dio&#x27;s written plan to establish heaven on Earth, which Jotaro had destroyed twenty-two years earlier after killing Dio. After retrieving Jotaro&#x27;s Stand disc and sending it to the Speedwagon Foundation, Jolyne discovers that Whitesnake has used a subordinate to revive one of Dio&#x27;s bones, which eventually absorbs the souls of several prisoners and forms a homunculus named the Green Baby. Jolyne&#x27;s group seizes the Green Baby as bait for Whitesnake&#x27;s user, but Foo Fighters and Anasui are mortally wounded in the ensuing battle, with Foo Fighters using the last of her strength to save Anasui&#x27;s life and retrieve Jotaro&#x27;s memory disc. Pucci successfully fuses with the Green Baby and leaves the prison for Cape Canaveral, where the new moon is expected to bring about the heaven Pucci seeks.</p></section>
+<section class="part"><p>Jolyne and her allies escape from prison to pursue Pucci to Orlando, Florida, arranging to give Jotaro&#x27;s memory disc to the Speedwagon Foundation to revive him while dealing with Pucci&#x27;s final subordinates, three illegitimate sons of Dio. Weather Report eventually regains his own memory disc and remembers his tragic past as Wes Bluemarine, Pucci&#x27;s long-lost twin brother. Weather Report unleashes his ability&#x27;s full extent on Orlando before dying in a confrontation with Pucci, using his final moments to extract his Stand disc for his allies to use. As Pucci reaches Kennedy Space Center, Whitesnake undergoes an evolution into the gravity-manipulating C-Moon and overpowers Jolyne&#x27;s group. Though Jotaro arrives in time to save his daughter, Pucci realizes that he can use C-Moon to replicate the new moon&#x27;s gravity, allowing him to complete his Stand&#x27;s evolution into Made in Heaven, which gives him superhuman speed and exponentially accelerates time (except for living beings). The group makes a desperate stand against Pucci, but Anasui, Ermes, and Jotaro are soon killed, while Jolyne sacrifices herself to allow Emporio to escape as the sole survivor.</p></section>
+<section class="part"><p>Pucci&#x27;s Stand accelerates time until a new cycle of time occurs, where people have subconscious precognition of their fate. Emporio awakens to find himself back at the Green Dolphin Street Prison. Pucci attempts to kill Emporio to tie up loose ends, only to inadvertently insert Weather Report&#x27;s Stand disc into the child&#x27;s head, changing his fate. Pucci reactivates Made in Heaven in order to counter Weather Report, but Emporio uses Weather Report to increase the concentration of the surrounding oxygen to a lethal amount. Poisoned, paralyzed, and unable to deactivate Made in Heaven&#x27;s ability, Pucci pleads with Emporio to spare him until he can make Made in Heaven&#x27;s effect permanent. Emporio refuses and declares that fate follows the path of justice as Weather Report obliterates Pucci&#x27;s head into the floor.</p></section>
+<section class="part"><p>With Pucci&#x27;s death, Made in Heaven&#x27;s effect is undone, erasing Pucci and his universe from existence, Emporio finds himself at a gas station near Green Dolphin Street Prison where he encounters a hitchhiker named Eldis who bears an uncanny resemblance to Ermes. As it begins to rain, the two are offered a ride by a couple named Irene and Anakiss, resembling Jolyne and Anasui, who are on their way to meet Irene&#x27;s father for his marital blessing. Emporio, recognizing the reincarnations of his former friends, tearfully reintroduces himself to Irene. The group departs in Anakiss&#x27;s car, picking up another hitchhiker resembling Weather Report before driving off in the rain.</p></section>
+<section class="part"><h2>Anime</h2></section>
+<section class="part"><p>The anime adaptation of Stone Ocean was personally announced by series creator Hirohiko Araki on the &quot;JoJo&#x27;s Bizarre Adventure the Animation Special Event: JOESTAR Inherited Soul&quot; live stream in April 2021. The first twelve episodes premiered on Netflix worldwide on December 1, 2021; episodes 13–24 were released on September 1, 2022, and episodes 25–38 were released on December 1, 2022.</p></section>
+<section class="part"><h2>One-shot manga</h2></section>
+<section class="part"><p>Fujiko no Kimyō na Shoseijutsu: Whitesnake no Gosan (フジコの奇妙な処世術 -ホワイトスネイクの誤算-; &quot;Fujiko&#x27;s Bizarre Wisdom: Whitesnake&#x27;s Miscalculation&quot;), a one-shot spin-off manga by Shō Aimoto, the creator of Kemono Jihen, was published by Shueisha in their seinen manga magazine Ultra Jump on December 18, 2021.</p></section>
+<section class="part"><h2>Reception</h2></section>
+<section class="part"><p>Kono Manga ga Sugoi! recommended the series, and called Jolyne a distinctive character within the JoJo&#x27;s Bizarre Adventure franchise. In a 2015 poll on Charapedia, Japanese readers ranked Stone Ocean as having the seventeenth most shocking ending of all time in manga and anime.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>المحيط الحجري (اليابانية: ストンオシャン، هيبورن: Sutōn Ōshan) هي القصة الرئيسية السادسة لسلسلة المانجا اليابانية مغامرة جوجو العجيبة، مكتوبة وموضحة بواسطة هيروهيكو أراكي. تدور أحداث القصة بالقرب من بورت سانت لوسي بولاية فلوريدا في عام 2011، وتدور أحداث القصة حول جولين كوجو ابنة جوتارو كوجو المنفصلة وهي تقضي حكمًا بالسجن لمدة 15 عامًا في سجن شارع جرين دولفين. عندما يتم سرقة قدرة والدها على الوقوف وذكرياته من قبل أحد أتباع ديو، تأخذ جولين على عاتقها إنقاذ والدها، والهروب من السجن، ووضع حد لمكائد اللص الكبرى.</p></section>
+<section class="part"><p>تم تسلسلها في مجلة Shueisha's Weekly Shōnen Jump من 7 ديسمبر 1999 إلى 8 أبريل 2003، وتم جمعها في 17 مجلدًا تانكوبون. في منشورها الأصلي، كانت تُعرف باسم مغامرة جوجو العجيبة الجزء السادس، جولين كوجوه: المحيط الحجري. (ジョジョの奇妙な冒険 第6部 空条徐倫 ―『石作りの海(ストンオシャン)』, JoJo no Kimyō na Bōken Dai Roku Bu كوجو جورين: سوتون أوشان). سبقه Golden Wind وتلاه Steel Ball Run. أصدرت Viz Media المانجا رقميًا باللغة الإنجليزية من خلال خدمة Shonen Jump الخاصة بها في الفترة من يناير 2022 إلى ديسمبر 2024، وأصدرت السلسلة في تسعة مجلدات بغلاف مقوى من نوفمبر 2023 إلى مارس 2025.</p></section>
+<section class="part"><p>تم إصدار الأنمي المقتبس من 38 حلقة، JoJo's Bizarre Adventure: Stone Ocean، على Netflix في الفترة من ديسمبر 2021 إلى ديسمبر 2022.</p></section>
+<section class="part"><h2>مؤامرة</h2></section>
+<section class="part"><p>أدينت جولين كوجو، ابنة جوتارو كوجو، بارتكاب جريمة قتل من الدرجة الثانية وحُكم عليها بالسجن لمدة 15 عامًا في سجن شارع جرين دولفين، وتسببت في سقوط صديقها دون قصد. قبل سجنها، وخزت جولين إصبعها على قلادة قدمها لها والدها المنفصل عنها، والتي تبين أنها تحتوي على جزء من سهم يمنحها حاملًا. يؤدي هذا إلى قيام جولين بإظهار موقفها، Stone Free، قبل أن يزورها Jotaro، الذي يحاول الهروب من ابنته بينما يكشف أنها تم تأطيرها من قبل أحد أتباع Dio، ولكن تم الكشف عن أنها فخ تم وضعه لـ Jotaro كحامل اسمه Whitesnake يستخرج ذكريات Jotaro وStar Platinum على شكل قرصين، مما يتركه في غيبوبة. تدرك جولين مدى حب والدها لها وتقرر استعادة أقراصه من مستخدم Whitesnake. انضم إليها إمبوريو ألنينيو، الصبي الذي ولد في السجن بعد مقتل والدته على يد Whitesnake؛ إرميس كوستيلو، التي دخلت السجن سعيًا للانتقام لمقتل أختها؛ و Foo Fighters، وهي مستعمرة العوالق الواعية التي أنشأها Whitesnake لحماية أقراصه المسروقة، والتي تسكن لاحقًا جثة نزيل ميت. وسرعان ما ينضم إليهما سجينان: شخص فاقد للذاكرة يتحكم في الطقس، يُدعى تقرير الطقس، ونارسيسو أناسوي، الذي يكن حبًا لا هوادة فيه لجولين.</p></section>
+<section class="part"><p>تم الكشف في النهاية عن أن مستخدم Whitesnake هو قسيس في السجن يُدعى Enrico Pucci. بحث بوتشي عن ذكريات جوتارو لمعرفة تفاصيل خطة ديو المكتوبة لتأسيس الجنة على الأرض، والتي دمرها جوتارو قبل اثنين وعشرين عامًا بعد قتل ديو. بعد استرداد قرص Jotaro's Stand وإرساله إلى مؤسسة Speedwagon، تكتشف جولين أن Whitesnake استخدم مرؤوسًا لإحياء إحدى عظام Dio، والتي تمتص في النهاية أرواح العديد من السجناء وتشكل قزمًا يُسمى Green Baby. تستولي مجموعة Jolyne على Green Baby كطعم لمستخدم Whitesnake، لكن Foo Fighters وAnasui أصيبا بجروح قاتلة في المعركة التي تلت ذلك، حيث استخدمت Foo Fighters آخر قوتها لإنقاذ حياة Anasui واستعادة قرص ذاكرة Jotaro. نجح بوتشي في الاندماج مع الطفل الأخضر وغادر السجن إلى كيب كانافيرال، حيث من المتوقع أن يجلب القمر الجديد الجنة التي يسعى إليها بوتشي.</p></section>
+<section class="part"><p>تهرب جولين وحلفاؤها من السجن لملاحقة بوتشي إلى أورلاندو، فلوريدا، لترتيب إعطاء قرص ذاكرة جوتارو إلى مؤسسة سبيد واجن لإحيائه أثناء التعامل مع مرؤوسي بوتشي النهائيين، وهم ثلاثة أبناء غير شرعيين لديو. يستعيد تقرير الطقس في النهاية قرص الذاكرة الخاص به ويتذكر ماضيه المأساوي مثل ويس بلومارين، شقيق بوتشي التوأم المفقود منذ فترة طويلة. يطلق تقرير الطقس العنان لقدرته الكاملة في أورلاندو قبل أن يموت في مواجهة مع بوتشي، مستخدمًا لحظاته الأخيرة لاستخراج قرص الحامل الخاص به ليستخدمه حلفاؤه. مع وصول "بوتشي" إلى مركز كينيدي للفضاء، يخضع Whitesnake للتطور إلى "C-Moon" الذي يتلاعب بالجاذبية ويتغلب على مجموعة "جولين". على الرغم من وصول جوتارو في الوقت المناسب لإنقاذ ابنته، يدرك بوتشي أنه يمكنه استخدام C-Moon لتكرار جاذبية القمر الجديد، مما يسمح له بإكمال تطور جناحه إلى Made in Heaven، مما يمنحه سرعة خارقة ويسرع الوقت بشكل كبير (باستثناء الكائنات الحية). تتخذ المجموعة موقفًا يائسًا ضد بوتشي، لكن سرعان ما يُقتل أناسوي وإيرميس وجوتارو، بينما تضحي جولين بنفسها للسماح لإمبوريو بالهروب باعتبارها الناجية الوحيدة.</p></section>
+<section class="part"><p>تعمل مسرحية بوتشي على تسريع الوقت حتى تحدث دورة زمنية جديدة، حيث يكون لدى الناس إدراك مسبق لا واعي لمصيرهم. يستيقظ إمبوريو ليجد نفسه مرة أخرى في سجن شارع جرين دولفين. يحاول Pucci قتل Emporio لربط الأطراف السائبة، فقط لإدخال قرص حامل تقرير الطقس في رأس الطفل عن غير قصد، مما يغير مصيره. يعيد Pucci تنشيط Made in Heaven من أجل مواجهة تقرير الطقس، لكن Emporio يستخدم تقرير الطقس لزيادة تركيز الأكسجين المحيط إلى كمية مميتة. مسمومًا ومشلولًا وغير قادر على إلغاء تنشيط قدرة Made in Heaven، يتوسل Pucci إلى Emporio لتجنيبه حتى يتمكن من جعل تأثير Made in Heaven دائمًا. يرفض إمبوريو ويعلن أن القدر يتبع طريق العدالة حيث يمحو تقرير الطقس رأس بوتشي على الأرض.</p></section>
+<section class="part"><p>مع وفاة بوتشي، تم التراجع عن تأثير Made in Heaven، مما أدى إلى محو Pucci وعالمه من الوجود، ويجد Emporio نفسه في محطة وقود بالقرب من سجن Green Dolphin Street حيث يواجه مسافرًا متنقلًا يُدعى Eldis والذي يشبه بشكل غريب Ermes. عندما بدأ هطول المطر، عرض على الاثنين رحلة من قبل زوجين يُدعى إيرين وأناكيس، يشبهان جوليني وأناسوي، اللذين كانا في طريقهما لمقابلة والد إيرين للحصول على مباركته الزوجية. بعد أن تعرف إمبوريو على تناسخات أصدقائه السابقين، أعاد تقديم نفسه إلى إيرين وهو يبكي. تغادر المجموعة في سيارة Anakiss، وتلتقط مسافرًا آخر يشبه تقرير الطقس قبل القيادة تحت المطر.</p></section>
+<section class="part"><h2>أنيمي</h2></section>
+<section class="part"><p>تم الإعلان شخصيًا عن تعديل الأنمي لـ Stone Ocean من قبل مؤلف المسلسل هيروهيكو أراكي في البث المباشر لـ "JoJo's Bizarre Adventure the Animation Special Event: JOESTAR Inherited Soul" في أبريل 2021. تم عرض أول اثنتي عشرة حلقة لأول مرة على Netflix في جميع أنحاء العالم في 1 ديسمبر 2021؛ تم إصدار الحلقات 13-24 في 1 سبتمبر 2022، وتم إصدار الحلقات 25-38 في 1 ديسمبر 2022.</p></section>
+<section class="part"><h2>مانغا لقطة واحدة</h2></section>
+<section class="part"><p>Fujiko no Kimyō na Shoseijutsu: Whitesnake no Gosan (フジコの奇妙な処世術 -ホワイトスネイクの誤算-؛ "حكمة فوجيكو الغريبة: سوء تقدير الأفعى البيضاء")، أ تم نشر المانجا العرضية ذات اللقطة الواحدة لشو أيموتو، مبتكر Kemono Jihen، بواسطة Shueisha في مجلة مانجا سينين Ultra Jump في 18 ديسمبر 2021.</p></section>
+<section class="part"><h2>الاستقبال</h2></section>
+<section class="part"><p>كونو مانغا جا سوغوي! أوصى بالمسلسل، ووصف جولين بأنها شخصية مميزة ضمن امتياز JoJo's Bizarre Adventure. في استطلاع عام 2015 على Charapedia، صنف القراء اليابانيون Stone Ocean على أنها النهاية السابعة عشرة الأكثر إثارة للصدمة على الإطلاق في المانجا والأنيمي.</p></section></div>
+<div class="next"><div><div class="t" data-en="Related stories" data-ar="قصص ذات صلة">Related stories</div><div class="n"><a href="harry-potter-and-the-prisoner-of-azkaban-video-game">Harry Potter and the Prisoner of Azkaban (video game)</a> <span class="relsep">·</span> <a href="dirty-white-boys">Dirty White Boys</a></div></div></div>
+
+<div class="rate" data-k="stone-ocean" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Stone_Ocean" target="_blank" rel="noopener">Wikipedia &mdash; Stone Ocean</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Stone_Ocean" target="_blank" rel="noopener">ويكيبيديا &mdash; Stone Ocean</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

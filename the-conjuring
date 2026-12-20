@@ -1,0 +1,323 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="The Conjuring" data-title-ar="The Conjuring"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Conjuring &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/the-conjuring"><meta property="og:url" content="https://strange-history.pages.dev/the-conjuring"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="The Conjuring"><meta property="og:description" content="Hayes.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Haunted places" data-ar="الأماكن المسكونة">Haunted places</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Haunted places" data-ar="الأماكن المسكونة">Haunted places</div><h1 data-en="The Conjuring" data-ar="The Conjuring">The Conjuring</h1>
+<p class="hook" data-en="The Conjuring is a 2013 American supernatural horror film directed by James Wan and written by Chad Hayes and Carey W." data-ar="">The Conjuring is a 2013 American supernatural horror film directed by James Wan and written by Chad Hayes and Carey W.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>14 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>3,089 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Conjuring is a 2013 American supernatural horror film directed by James Wan and written by Chad Hayes and Carey W. Hayes. It is the inaugural film in The Conjuring Universe franchise. Patrick Wilson and Vera Farmiga star as Ed and Lorraine Warren, paranormal investigators and authors associated with prominent cases of haunting. Their purportedly real-life reports inspired The Amityville Horror story and the associated film franchise. The Warrens come to the assistance of the Perron family, who experienced increasingly disturbing events in their newly occupied farmhouse in Rhode Island in 1971.</p></section>
+<section class="part"><p>Development of the film began in January 2012 and reports confirmed Wan as the director of a film entitled The Warren Files, later retitled The Conjuring. Production began in Wilmington, North Carolina, in February 2012 and scenes were shot in chronological order. The Conjuring was released in the United States and Canada on July 19, 2013, by Warner Bros. Pictures. It received positive reviews from critics and grossed over $319 million worldwide against its $20 million budget. A sequel, The Conjuring 2, was released in 2016.</p></section>
+<section class="part"><h2>Plot</h2></section>
+<section class="part"><p>In 1968, renowned demonologists Ed and Lorraine Warren investigate the Annabelle case, in which friends Debbie and Camilla have a possessed doll. They allowed a spirit, who claimed to be a seven-year-old girl named Annabelle Higgins, to possess the doll, and the hauntings became increasingly disturbing. The Warrens explain that the doll was never possessed; it was only a conduit for a demonic spirit whose goal was to possess one of the friends.</p></section>
+<section class="part"><p>Three years later, in 1971, Roger and Carolyn Perron move into a farmhouse in Harrisville, Rhode Island, with their five daughters: Andrea, Nancy, Christine, Cindy, and April. Their dog, Sadie, refuses to enter the house. The family discovers a boarded-up cellar in the house and paranormal events occur within the first few nights. Every clock in the house stops at 3:07 a.m. Carolyn awakens with new bruises each morning, and Sadie is found dead in the yard. Carolyn and Christine both encounter a malevolent spirit.</p></section>
+<section class="part"><p>Carolyn contacts the Warrens, who conduct an initial investigation, during which Lorraine, a clairvoyant, sees that a dark entity has latched on to the family so that even leaving the house will not free them. To gather evidence, they place cameras and bells around the house with the help of their assistant Drew Thomas and police officer Brad Hamilton. Research reveals that the house once belonged to an accused witch and Satanist named Bathsheba Sherman (a relative of Mary Towne Eastey), who sacrificed her week-old baby to the devil and killed herself in 1863 at 3:07 in the morning after cursing all who take her land. There have since been reports of numerous murders and suicides through the years in the houses that were built on the land.</p></section>
+<section class="part"><p>Bathsheba completely possesses Carolyn. In the cellar, Lorraine sees the spirit of a woman whom Bathsheba had possessed long ago and forced to kill her child, realizing she will force Carolyn to do the same. The Warrens conclude they have sufficient evidence to receive authorization from the Catholic Church to perform an exorcism, but Father Gordon explains that approval would have to come directly from the Vatican because the Perron family are not members of the church.</p></section>
+<section class="part"><p>The Warrens&#x27; daughter Judy is attacked by Bathsheba as a warning to the Warrens. The Perron family takes refuge at a motel, but Carolyn, possessed, takes Christine and April back to the house to kill them. Running out of time, Ed, Lorraine, and Brad tie Carolyn to a chair and Ed attempts the exorcism himself. Carolyn escapes and attempts to kill April; Lorraine is able to call to her by reminding her of a family memory, allowing Ed to complete the exorcism and condemn Bathsheba back to Hell.</p></section>
+<section class="part"><p>Returning home, Ed adds the haunted music box from the Perron home to their room of cursed artifacts that they have collected from past cases.</p></section>
+<section class="part"><h2>Development</h2></section>
+<section class="part"><p>Producer Tony DeRosa-Grund wrote the original treatment and titled the project The Conjuring. For nearly 14 years, he tried to get the movie made without any success. He landed a deal to make the movie at Gold Circle Films, the production company behind The Haunting in Connecticut, but a contract could not be finalized and the deal was dropped.</p></section>
+<section class="part"><p>DeRosa-Grund allied with producer Peter Safran. Sibling writers Chad and Carey W. Hayes were brought on board to refine the script. Using DeRosa-Grund&#x27;s treatment and the Ed Warren tape, the Hayes brothers changed the story&#x27;s point of view from the Perron family to the Warrens&#x27;. The brothers interviewed Lorraine Warren many times over the phone to clarify details. By mid-2009, the property became the subject of a six-studio bidding war that landed the film at Summit Entertainment. However, DeRosa-Grund and Summit could not conclude the transaction and the film went into turnaround. DeRosa-Grund reconnected with New Line Cinema, who had lost in the original bidding war but who ultimately picked up the film. On November 11, 2009, a deal was made between New Line and DeRosa-Grund&#x27;s Evergreen Media Group.</p></section>
+<section class="part"><h2>Pre-production</h2></section>
+<section class="part"><p>&quot;When Insidious came out and was successful, the story about the Warrens came to me and I was like, &quot;Oh, my gosh, this is really cool.&quot; [.] But I didn&#x27;t just want to make another ghost story or another supernatural film. One thing I had never explored was the chance to tell a story that&#x27;s based on real-life characters, real-life people. So those were the things that led me to The Conjuring.&quot;</p></section>
+<section class="part"><p>Pre-production began in early 2011, with reports surfacing in early June that James Wan was in talks to direct the film. This was later confirmed by Warner Bros. Pictures, which also stated that the film would be loosely based on real-life events surrounding Ed and Lorraine Warren. In January 2012, Vera Farmiga and Patrick Wilson were cast to star in the film. That month, Ron Livingston and Lili Taylor were also confirmed for roles in the film, which at that time was developing under the working title of The Untitled Warren Files Project. The film&#x27;s title was temporarily changed to The Warren Files based on a suggestion by Wan but was later reverted to The Conjuring prior to the start of the film&#x27;s marketing campaign.</p></section>
+<section class="part"><p>In preparation for their roles, Farmiga and Wilson traveled to Connecticut to spend time with Lorraine Warren, who also visited the set during production. Over the course of spending three days at the Warren home, both actors took in information that could not otherwise be achieved from secondary research. &quot;I just wanted to absorb her essence. I wanted to see the details, she has such mad style. I just wanted to see – the way she communicates with her hands, these gestures, her smile, how she moves through space,&quot; said Farmiga on her observations of Warren.</p></section>
+<section class="part"><h2>Filming</h2></section>
+<section class="part"><p>Principal photography began in late February 2012. Lasting for 38 days, shooting took place primarily at EUE/Screen Gems Studios as well as other locations in and around Wilmington, North Carolina. Filming also took place at the University of North Carolina Wilmington in March 2012 while the campus was on its spring break. Diana Walsh Pasulka, professor of Religious Studies at UNC-Wilmington, was the chief religious consultant for the project. Lorraine Warren spent some time observing the shoot and later recalled that she had expressed no qualms to the filmmakers with how her story was adapted. After wrapping up in Wilmington on April 20, the film concluded its principal photography on April 26, 2012. All scenes were shot in chronological order.</p></section>
+<section class="part"><h2>Post-production</h2></section>
+<section class="part"><p>The film was in post-production in August 2012. Around 20 to 30 minutes of footage was removed from the first cut of the film, which initially ran at about two hours in duration. After positive test screenings, the final edit of the film was locked in December 2012 and awaited its summer release.</p></section>
+<section class="part"><h2>Music</h2></section>
+<section class="part"><p>The musical score for The Conjuring was composed by Joseph Bishara, who previously collaborated with director Wan on Insidious (2011). &quot;James asked me early on about [The Conjuring] while the film was still coming together&quot;, explained Bishara on his involvement. &quot;The studio and producers were very supportive in allowing him to bring along who he wanted, with many of his longtime crew from Insidious and even earlier returning.&quot; Further into the development process, Wan offered Bishara the chance to act in the film, which he had previously done in Insidious. &quot;We talked about music first and then James had mentioned that he might want me to play one of the entities in this. After reading the script it turned out it was Bathsheba,&quot; said Bishara. Because of his early involvement, Bishara was given more time to work out the musical palette of the film. &quot;For whatever reason I was hearing brass clustering as an early response to the material, a quiet shimmering flutter tongue effect, and it grew from there&quot;, said Bishara on his creative process.</p></section>
+<section class="part"><p>A soundtrack album was released by La-La Land Records and WaterTower Music on July 16, 2013. In addition to Bishara&#x27;s themes, the soundtrack also includes a track titled &quot;Family Theme&quot; by composer Mark Isham. Avant-garde musician Diamanda Galás also contributed to Bishara&#x27;s score, performing raw vocal improvisation on top of the previously recorded brass instrumentation. Other songs featured in the film include: &quot;In the Room Where you Sleep&quot; by Dead Man&#x27;s Bones, &quot;Sleep Walk&quot; by Betsy Brye and &quot;Time of the Season&quot; by The Zombies.</p></section>
+<section class="part"><h2>Marketing</h2></section>
+<section class="part"><p>The first promotional images were released in November 2012, introducing Farmiga and Wilson as Ed and Lorraine Warren. A teaser trailer, previously shown at the 2012 New York Comic Con, kicked off the film&#x27;s marketing campaign in February 2013. Throughout the campaign, the film was promoted heavily as &quot;based on a true story.&quot; In the weeks leading up to the film&#x27;s release, trailers and TV spots began to feature the real-life Perron family. This was followed by a featurette titled The Devil&#x27;s Hour in which Lorraine Warren and other paranormal investigators explain some of the supernatural occurrences seen in the film.</p></section>
+<section class="part"><h2>Theatrical run</h2></section>
+<section class="part"><p>Warner Bros. and New Line Cinema initially intended to release The Conjuring in early 2013 but decided on a summer release date after gaining a positive reception from test audiences. The film was ultimately released on July 19 in North America, and in the United Kingdom and in India on August 2. Because of this, it is one of the first horror films to receive a wide release in the United States during the months of June or July since 2006&#x27;s The Omen. A trailer and a clip from the film were shown at the 2012 New York Comic Con. In March 2013, the film was given an R-rating by the MPAA for being what Wan described as &quot;too adult.&quot; &quot;When we sent it [to the MPAA], they gave us the R-rating,&quot; said executive producer Walter Hamada. &quot;When we asked them why, they basically said, &#x27;It&#x27;s just so scary. [There are] no specific scenes or tone you could take out to get it PG-13.&#x27;&quot; The film is rated 15 by the BBFC.</p></section>
+<section class="part"><p>The world premiere took place at the closing night of the first edition of Nocturna: Madrid International Fantastic Film Festival on June 8, 2013. This was followed by two screenings of the film at the Los Angeles Film Festival on June 21 that also featured a Q&amp;A segment with director James Wan. A red carpet premiere was then held for the film at Cinerama Dome in Los Angeles on July 15, 2013.</p></section>
+<section class="part"><h2>Home media</h2></section>
+<section class="part"><p>The Conjuring was released in DVD and Blu-ray formats by Warner Home Video on October 22, 2013. On May 31, 2022, it was released alongside other The Conjuring Universe films in Blu-ray format.</p></section>
+<section class="part"><h2>Box office</h2></section>
+<section class="part"><p>The Conjuring grossed $137.4 million in North America and $182.1 million in other territories for a worldwide total of $319.5 million, against a budget of $20 million.</p></section>
+<section class="part"><p>In North America, the film opened on July 19, 2013, alongside Red 2, Turbo and R.I.P.D., and was projected to gross $30–$35 million from 2,903 theaters in its opening weekend. The film earned $3.3 million from its Thursday night showings and $17 million on its first day (including Thursday previews), doing slightly better than The Purge a month earlier. The film went on to gross $41.9 million in its opening weekend, landing in first place and breaking The Purge&#x27;s record as the biggest opening for an original R-rated horror film. For Warner Bros., The Conjuring surpassed the debut weekend of the distributor&#x27;s big-budget film Pacific Rim, which had opened to $37.3 million the weekend prior. While horror films usually drop at least 50% in their second weekend, The Conjuring only dropped 47%, taking in $22.2 million and placing in second behind new release The Wolverine. After its run in theaters, the film was officially named a box office hit, grossing over fifteen times its production budget with a worldwide total of $318 million. Calculating in all production and promotional expenses, Deadline Hollywood estimated that the film made a total profit of $161.7 million.</p></section>
+<section class="part"><p>Outside North America, the film had a total gross of $180.6 million from all its international markets. In Australia, it grossed $1.8 million in its debut weekend, placing third at the box office behind The Heat and This Is the End. Its total gross in Australia was $8.2 million. In the United Kingdom, the film opened on August 6 alongside The Smurfs 2, making £2.6 million ($3.3 million) in its opening weekend, and grossing $16.2 million in total there. It had its biggest international gross in Mexico, opening in first place on August 23, where the film made $18.9 million overall.</p></section>
+<section class="part"><h2>Critical response</h2></section>
+<section class="part"><p>On the review aggregator website Rotten Tomatoes, 86% of 227 critics&#x27; reviews are positive, with an average rating of 7.2/10. The website&#x27;s consensus reads: &quot;Well-crafted and gleefully creepy, The Conjuring ratchets up dread through a series of effective old-school scares.&quot; Metacritic, which uses a weighted average, assigned the film a score of 68 out of 100, based on 35 critics, indicating &quot;generally favorable&quot; reviews. CinemaScore reported that audiences gave The Conjuring an A− grade on a scale of A to F; it was the first horror film to receive an A grade from the company.</p></section>
+<section class="part"><p>In her review following the Los Angeles Film Festival, Sheri Linden of The Hollywood Reporter said, &quot;With its minimal use of digital effects, its strong, sympathetic performances and ace design work, the pic harks back in themes and methods to The Exorcist and The Amityville Horror, not quite attaining the poignancy and depth of the former but far exceeding the latter in sheer cinematic beauty.&quot; Justin Chang of Variety gave the film a positive review, calling the film &quot;a sensationally entertaining old-school freakout and one of the smartest, most viscerally effective thrillers in recent memory&quot;. Alonso Duralde of TheWrap also praised the effectiveness of the film, explaining that it &quot;doesn&#x27;t try to reinvent the tropes of horror movies, whether it&#x27;s ghosts or demons or exorcisms, but Fred Astaire didn&#x27;t invent tap-dancing, either&quot;. Chris Nashawaty of Entertainment Weekly gave the film an A−, citing the effectiveness of &quot;mood and sound effects for shocks that never feel cheap&quot;.</p></section>
+<section class="part"><p>Some critics reacted negatively to the film&#x27;s similarities with films such as The Exorcist and Poltergeist. Indiewire&#x27;s Eric Kohn explained that, &quot;The Warrens may know how to handle demonic possessions, but The Conjuring suffers from a different invading force: the ghosts of familiarity.&quot; Andrew O&#x27;Hehir of Salon said the film provided &quot;all the scream-inducing shocks you could want, right on schedule&quot;, but thought the central concept – that the innocent women accused and executed in the Salem witch trials &quot;actually were witches, who slaughtered children and pledged their love to Satan and everything!&quot; – was &quot;reprehensible and inexcusable bullshit&quot;.</p></section>
+<section class="part"><p>In July 2025, The Hollywood Reporter ranked the film at number nine on its list of the &quot;25 Best Horror Movies of the 21st Century&quot;.</p></section>
+<section class="part"><h2>Legal disputes</h2></section>
+<section class="part"><p>Norma Sutcliffe and Gerald Helfrich, the previous owners of the house on which the film was based, sued James Wan, Warner Bros. and other producers in 2015, on the ground that their property was being vandalized constantly as a consequence of the film. Entertainment Weekly obtained documents in which the owners affirmed various invasions and ratified that they had found numerous objects affiliated with satanic cults. The lawsuit also revealed that the previous owners bought the house in 1987 and lived &quot;in peace&quot; until 2012. Both owners were seeking unspecified damages. When questioned, a spokesperson for Warner Bros. declined to comment on the issue; the case was dismissed in December 2017.</p></section>
+<section class="part"><p>Gerald Brittle, the author of the 1980 book The Demonologist about Ed and Lorraine Warren, filed a lawsuit against Warner Bros., New Line Productions and director James Wan regarding the film. Brittle claimed the film, alongside the subsequent sequel and spin-offs, infringed upon an exclusive contract he had with the Warrens to make any works based on the subject of his book. The film rights were briefly with the original publisher Prentice Hall before reverting to Brittle. Warner Bros. refused to comment on the case. Warner Bros. settled the case with Brittle in December 2017.</p></section>
+<section class="part"><h2>The Conjuring 2</h2></section>
+<section class="part"><p>In June 2013, it was reported that New Line Cinema was already developing a sequel. Both Farmiga and Wilson were signed on to reprise their roles for an additional film. The Conjuring 2 was scheduled to be released on October 23, 2015, but in October 2014, Warner Bros. moved the film&#x27;s release date to an unspecified 2016 release date. On October 21, it was announced that James Wan would return to direct the sequel. On November 11, 2014, the film was set for a June 10, 2016, release. The sequel was later re-written by David Leslie Johnson, with a script from Chad and Carey W. Hayes and Wan. The film deals with the Enfield poltergeist case, which occurred in London from 1977 to 1979. It also depicts the Warrens&#x27; investigation of the Amityville haunting. Principal photography began in September 2015 in Los Angeles, and concluded in December 2015 in London.</p></section>
+<section class="part"><h2>Franchise</h2></section>
+<section class="part"><p>The success of The Conjuring has spawned several related films and sequels. Along with the original film, there is The Conjuring 2 (2016), The Conjuring: The Devil Made Me Do It (2021) and The Conjuring: Last Rites (2025). Three films about the Annabelle doll have been made: 2014&#x27;s Annabelle, its prequel Annabelle: Creation from 2017, and a sequel to both films Annabelle Comes Home from 2019. Two films featuring Valak, the demon nun, have been made: The Nun, released in 2018, and its sequel The Nun II, released in 2023.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>The Conjuring هو فيلم رعب أمريكي خارق للطبيعة لعام 2013 من إخراج جيمس وان وكتبه تشاد هايز وكاري دبليو هايز. إنه الفيلم الافتتاحي في امتياز The Conjuring Universe. يقوم "باتريك ويلسون" و"فيرا فارميجا" بدور "إد" و"لورين وارن"، وهما محققان ومؤلفان في الخوارق مرتبطان بحالات مطاردة بارزة. ألهمت تقاريرهم الواقعية المزعومة قصة Amityville Horror وامتياز الفيلم المرتبط بها. تأتي عائلة وارين لمساعدة عائلة بيرون، التي شهدت أحداثًا مزعجة بشكل متزايد في مزرعتهم المحتلة حديثًا في رود آيلاند في عام 1971.</p></section>
+<section class="part"><p>بدأ تطوير الفيلم في يناير 2012 وأكدت التقارير أن وان هو مخرج فيلم بعنوان The Warren Files، والذي أعيد تسميته لاحقًا The Conjuring. بدأ الإنتاج في ويلمنجتون بولاية نورث كارولينا في فبراير 2012 وتم تصوير المشاهد بالترتيب الزمني. تم إصدار The Conjuring في الولايات المتحدة وكندا في 19 يوليو 2013 بواسطة شركة Warner Bros. لقد تلقى مراجعات إيجابية من النقاد وحقق أكثر من 319 مليون دولار في جميع أنحاء العالم مقابل ميزانيته البالغة 20 مليون دولار. تم إصدار الجزء الثاني The Conjuring 2 في عام 2016.</p></section>
+<section class="part"><h2>مؤامرة</h2></section>
+<section class="part"><p>في عام 1968، يحقق عالما الشياطين الشهيران "إد" و"لورين وارن" في قضية "أنابيل"، حيث يمتلك الصديقان "ديبي" و"كاميلا" دمية ممسوسة. لقد سمحوا لروح، تدعي أنها فتاة تبلغ من العمر سبع سنوات تدعى أنابيل هيغينز، بامتلاك الدمية، وأصبحت المطاردة مزعجة بشكل متزايد. يوضح آل وارن أن الدمية لم تكن مملوكة أبدًا؛ لقد كانت مجرد قناة لروح شيطانية كان هدفها امتلاك أحد الأصدقاء.</p></section>
+<section class="part"><p>بعد ثلاث سنوات، في عام 1971، انتقل روجر وكارولين بيرون إلى مزرعة في هاريسفيل، رود آيلاند، مع بناتهما الخمس: أندريا، ونانسي، وكريستين، وسيندي، وأبريل. كلبهم سادي يرفض دخول المنزل. تكتشف العائلة قبوًا مغلقًا في المنزل وتحدث أحداث خارقة خلال الليالي القليلة الأولى. تتوقف كل ساعة في المنزل عند الساعة 3:07 صباحًا. تستيقظ كارولين كل صباح مصابة بكدمات جديدة، ويتم العثور على سادي ميتة في الفناء. تواجه كارولين وكريستين روحًا شريرة.</p></section>
+<section class="part"><p>تتواصل كارولين مع عائلة وارين، الذين أجروا تحقيقًا أوليًا، رأت خلاله لورين، العراف، أن كيانًا مظلمًا قد تمسك بالعائلة حتى أن مجرد مغادرة المنزل لن يحررهم. لجمع الأدلة، قاموا بوضع الكاميرات والأجراس حول المنزل بمساعدة مساعدهم درو توماس وضابط الشرطة براد هاميلتون. تكشف الأبحاث أن المنزل كان مملوكًا لساحرة متهمة وعبدة شيطان تدعى بثشبع شيرمان (إحدى أقارب ماري تاون إيستي)، التي ضحت بطفلها البالغ من العمر أسبوعًا للشيطان وقتلت نفسها عام 1863 في الساعة 3:07 صباحًا بعد أن شتمت كل من أخذ أرضها. ومنذ ذلك الحين وردت تقارير عن العديد من جرائم القتل والانتحار على مر السنين في المنازل التي بنيت على الأرض.</p></section>
+<section class="part"><p>بثشبع تمتلك كارولين بالكامل. في القبو، ترى لورين روح امرأة امتلكتها بثشبع منذ فترة طويلة وأجبرتها على قتل طفلها، مدركة أنها ستجبر كارولين على فعل الشيء نفسه. خلصت عائلة وارن إلى أن لديهم أدلة كافية للحصول على إذن من الكنيسة الكاثوليكية لأداء طرد الأرواح الشريرة، لكن الأب جوردون يوضح أن الموافقة يجب أن تأتي مباشرة من الفاتيكان لأن عائلة بيرون ليست أعضاء في الكنيسة.</p></section>
+<section class="part"><p>تعرضت جودي ابنة عائلة وارين للهجوم من قبل بثشبع كتحذير لعائلة وارين. تلجأ عائلة بيرون إلى فندق، لكن كارولين، الممسوسة، تأخذ كريستين وأبريل إلى المنزل لقتلهما. نفاد الوقت، قام إد ولورين وبراد بربط كارولين على كرسي وحاول إد طرد الأرواح الشريرة بنفسه. كارولين تهرب وتحاول قتل أبريل. لورين قادرة على الاتصال بها من خلال تذكيرها بذكرى عائلية، مما يسمح لإد بإكمال طرد الأرواح الشريرة وإدانة بثشبع بالعودة إلى الجحيم.</p></section>
+<section class="part"><p>عند عودته إلى المنزل، يضيف "إد" صندوق الموسيقى المسكون من منزل "بيرون" إلى غرفتهم المليئة بالقطع الأثرية الملعونة التي جمعوها من الحالات الماضية.</p></section>
+<section class="part"><h2>تطوير</h2></section>
+<section class="part"><p>كتب المنتج توني ديروزا غروند المعالجة الأصلية وأطلق على المشروع عنوان The Conjuring. لمدة 14 عامًا تقريبًا، حاول إنتاج الفيلم دون أي نجاح. لقد حصل على صفقة لإنتاج الفيلم في Gold Circle Films، شركة الإنتاج التي تقف وراء فيلم The Haunting في ولاية كونيتيكت، ولكن لم يكن بالإمكان إتمام العقد وتم إسقاط الصفقة.</p></section>
+<section class="part"><p>تحالف DeRosa-Grund مع المنتج Peter Safran. تم إحضار الكاتبين الشقيقين تشاد وكاري دبليو هايز لتحسين النص. باستخدام علاج DeRosa-Grund وشريط Ed Warren، غيّر الأخوان Hayes وجهة نظر القصة من عائلة Perron إلى Warrens. أجرى الأخوان مقابلات مع لورين وارن عدة مرات عبر الهاتف لتوضيح التفاصيل. بحلول منتصف عام 2009، أصبح العقار موضوعًا لحرب مزايدة شملت ستة استوديوهات، مما أدى إلى وصول الفيلم إلى Summit Entertainment. ومع ذلك، لم يتمكن DeRosa-Grund وSummit من إتمام الصفقة ودخل الفيلم في مرحلة تحول. أعاد DeRosa-Grund الاتصال بـ New Line Cinema، الذي خسر في حرب المزايدة الأصلية لكنه اختار الفيلم في النهاية. في 11 نوفمبر 2009، تم عقد صفقة بين شركة New Line ومجموعة Evergreen Media Group التابعة لشركة DeRosa-Grund.</p></section>
+<section class="part"><h2>ما قبل الإنتاج</h2></section>
+<section class="part"><p>"عندما تم إصدار Insidious وحقق نجاحًا، خطرت في بالي قصة عائلة Warrens وقلت: "يا إلهي، هذا رائع حقًا." [.] لكنني لم أرغب فقط في صنع قصة أشباح أخرى أو فيلم آخر خارق للطبيعة. الشيء الوحيد الذي لم أستكشفه أبدًا هو فرصة سرد قصة مبنية على شخصيات من الحياة الواقعية، وأشخاص من الحياة الواقعية. لذا كانت تلك هي الأشياء التي قادتني إلى The Conjuring."</p></section>
+<section class="part"><p>بدأت مرحلة ما قبل الإنتاج في أوائل عام 2011، مع ظهور تقارير في أوائل يونيو تفيد بأن جيمس وان كان يجري محادثات لإخراج الفيلم. تم تأكيد ذلك لاحقًا بواسطة صور وارنر براذرز، والتي ذكرت أيضًا أن الفيلم سيعتمد بشكل فضفاض على أحداث الحياة الواقعية المحيطة بـ Ed و Lorraine Warren. في يناير 2012، تم اختيار فيرا فارميجا وباتريك ويلسون للعب دور البطولة في الفيلم. في ذلك الشهر، تم أيضًا تأكيد قيام رون ليفينغستون وليلي تايلور بأدوار في الفيلم، والذي كان في ذلك الوقت يتطور تحت عنوان العمل The Untitled Warren Files Project. تم تغيير عنوان الفيلم مؤقتًا إلى The Warren Files بناءً على اقتراح من Wan ولكن تمت إعادته لاحقًا إلى The Conjuring قبل بدء الحملة التسويقية للفيلم.</p></section>
+<section class="part"><p>استعدادًا لأدوارهما، سافر فارميجا وويلسون إلى ولاية كونيتيكت لقضاء بعض الوقت مع لورين وارن، التي زارت موقع التصوير أيضًا أثناء الإنتاج. على مدار ثلاثة أيام في منزل وارن، حصل كلا الممثلين على معلومات لا يمكن الحصول عليها من البحث الثانوي. "أردت فقط أن أستوعب جوهرها. أردت أن أرى التفاصيل، فهي تتمتع بأسلوب مجنون. أردت فقط أن أرى - الطريقة التي تتواصل بها بيديها، وهذه الإيماءات، وابتسامتها، وكيف تتحرك عبر الفضاء،" قالت فارميجا عن ملاحظاتها لوارن.</p></section>
+<section class="part"><h2>تصوير</h2></section>
+<section class="part"><p>بدأ التصوير الرئيسي في أواخر فبراير 2012. واستمر التصوير لمدة 38 يومًا، وتم التصوير بشكل أساسي في EUE/Screen Gems Studios بالإضافة إلى مواقع أخرى في ويلمنجتون بولاية نورث كارولينا وما حولها. تم التصوير أيضًا في جامعة نورث كارولينا ويلمنجتون في مارس 2012 بينما كان الحرم الجامعي في عطلة الربيع. كانت ديانا والش باسولكا، أستاذة الدراسات الدينية بجامعة نورث كارولينا في ويلمنجتون، المستشارة الدينية الرئيسية للمشروع. أمضت لورين وارين بعض الوقت في مراقبة جلسة التصوير وتذكرت لاحقًا أنها لم تعرب عن أي مخاوف لصانعي الفيلم بشأن كيفية تكييف قصتها. بعد اختتامه في ويلمنجتون في 20 أبريل، اختتم الفيلم تصويره الرئيسي في 26 أبريل 2012. تم تصوير جميع المشاهد بترتيب زمني.</p></section>
+<section class="part"><h2>ما بعد الإنتاج</h2></section>
+<section class="part"><p>كان الفيلم في مرحلة ما بعد الإنتاج في أغسطس 2012. تمت إزالة حوالي 20 إلى 30 دقيقة من اللقطات من المقطع الأول للفيلم، والذي استمر في البداية لمدة ساعتين تقريبًا. بعد عروض الاختبار الإيجابية، أُغلق التحرير النهائي للفيلم في ديسمبر 2012 وكان في انتظار إصداره في الصيف.</p></section>
+<section class="part"><h2>موسيقى</h2></section>
+<section class="part"><p>النوتة الموسيقية لـ The Conjuring من تأليف جوزيف بشارة، الذي تعاون سابقًا مع المخرج وان في فيلم Insidious (2011). وأوضح بشارة عن مشاركته: "سألني جيمس في وقت مبكر عن [The Conjuring] بينما كان الفيلم لا يزال قيد الإعداد". "كان الاستوديو والمنتجون داعمين للغاية في السماح له بإحضار من يريد، مع العديد من طاقمه منذ فترة طويلة من Insidious وحتى العودة في وقت سابق." أثناء عملية التطوير، عرض وان على بشارة فرصة التمثيل في الفيلم، وهو ما سبق أن قام به في فيلم Insidious. قال بشارة: "تحدثنا عن الموسيقى أولاً ثم ذكر جيمس أنه قد يريد مني أن ألعب أحد الكيانات في هذا. وبعد قراءة السيناريو تبين أنها بثشبع". وبسبب مشاركته المبكرة، مُنح بشارة مزيدًا من الوقت لإعداد اللوحة الموسيقية للفيلم. قال بشارة عن عمليته الإبداعية: "لأي سبب كان، كنت أسمع التكتل النحاسي كاستجابة مبكرة للمادة، وتأثير اللسان المتلألئ الهادئ، وقد نما من هناك".</p></section>
+<section class="part"><p>تم إصدار ألبوم صوتي بواسطة La-La Land Records وWaterTower Music في 16 يوليو 2013. بالإضافة إلى موضوعات بشارة، تتضمن الموسيقى التصويرية أيضًا مقطوعة بعنوان "Family Theme" للملحن مارك إيشام. ساهم الموسيقي الطليعي دياماندا جالاس أيضًا في نتيجة بشارة، حيث أدى ارتجالًا صوتيًا خامًا فوق الآلات النحاسية المسجلة مسبقًا. تشمل الأغاني الأخرى التي ظهرت في الفيلم: "In the Room Where you Sleep" لفرقة Dead Man's Bones، و"Sleep Walk" لبيتسي براي و"Time of the Season" لفرقة The Zombies.</p></section>
+<section class="part"><h2>التسويق</h2></section>
+<section class="part"><p>تم إصدار الصور الترويجية الأولى في نوفمبر 2012، حيث قدمت فارميجا وويلسون بدوري إد ولورين وارن. بدأ مقطع دعائي، تم عرضه سابقًا في New York Comic Con 2012، الحملة التسويقية للفيلم في فبراير 2013. طوال الحملة، تم الترويج للفيلم بشكل كبير على أنه "مستند إلى قصة حقيقية". في الأسابيع التي سبقت إصدار الفيلم، بدأت المقطورات والإعلانات التليفزيونية في عرض عائلة بيرون الحقيقية. تبع ذلك فيلم بعنوان ساعة الشيطان حيث تشرح لورين وارن ومحققون آخرون في الخوارق بعض الأحداث الخارقة للطبيعة التي شوهدت في الفيلم.</p></section>
+<section class="part"><h2>تشغيل مسرحي</h2></section>
+<section class="part"><p>كانت شركة Warner Bros. و New Line Cinema تعتزمان إطلاق فيلم The Conjuring في أوائل عام 2013، لكنهما قررتا تحديد تاريخ إصدار في الصيف بعد حصولهما على استقبال إيجابي من جماهير الاختبار. تم إصدار الفيلم في النهاية في 19 يوليو في أمريكا الشمالية، وفي المملكة المتحدة وفي الهند في 2 أغسطس. ولهذا السبب، فهو أحد أفلام الرعب الأولى التي حصلت على إصدار واسع في الولايات المتحدة خلال شهري يونيو أو يوليو منذ فيلم The Omen عام 2006. تم عرض مقطع دعائي ومقطع من الفيلم في 2012 New York Comic Con. في مارس 2013، حصل الفيلم على تصنيف R من قبل MPAA لكونه ما وصفه وان بأنه "بالغ جدًا". قال المنتج التنفيذي والتر حمادة: "عندما أرسلناها [إلى MPAA]، أعطونا تصنيف R". "عندما سألناهم عن السبب، قالوا في الأساس: "إنه أمر مخيف للغاية. [لا توجد] مشاهد أو نغمة محددة يمكنك استخدامها للحصول على PG-13". حصل الفيلم على تصنيف 15 من قبل BBFC.</p></section>
+<section class="part"><p>أقيم العرض العالمي الأول في الليلة الختامية للنسخة الأولى من Nocturna: مهرجان مدريد السينمائي الدولي الرائع في 8 يونيو 2013. وأعقب ذلك عرضان للفيلم في مهرجان لوس أنجلوس السينمائي في 21 يونيو والذي تضمن أيضًا مقطع أسئلة وأجوبة مع المخرج جيمس وان. تم بعد ذلك إقامة العرض الأول للفيلم على السجادة الحمراء في Cinerama Dome في لوس أنجلوس في 15 يوليو 2013.</p></section>
+<section class="part"><h2>وسائل الإعلام المنزلية</h2></section>
+<section class="part"><p>تم إصدار The Conjuring بتنسيقات DVD وBlu-ray بواسطة Warner Home Video في 22 أكتوبر 2013. وفي 31 مايو 2022، تم إصداره جنبًا إلى جنب مع أفلام The Conjuring Universe الأخرى بتنسيق Blu-ray.</p></section>
+<section class="part"><h2>شباك التذاكر</h2></section>
+<section class="part"><p>حقق فيلم The Conjuring 137.4 مليون دولار في أمريكا الشمالية و182.1 مليون دولار في الأقاليم الأخرى ليصبح المجموع العالمي 319.5 مليون دولار، مقابل ميزانية قدرها 20 مليون دولار.</p></section>
+<section class="part"><p>في أمريكا الشمالية، افتتح الفيلم في 19 يوليو 2013، جنبًا إلى جنب مع Red 2 وTurbo وR. I.P.D.، وكان من المتوقع أن يصل إجمالي أرباحه إلى 30-35 مليون دولار من 2903 مسارح في عطلة نهاية الأسبوع الافتتاحية. حصل الفيلم على 3.3 مليون دولار من عروضه ليلة الخميس و17 مليون دولار في يومه الأول (بما في ذلك معاينات يوم الخميس)، وهو أفضل قليلاً من فيلم The Purge قبل شهر. حقق الفيلم إيرادات بلغت 41.9 مليون دولار في عطلة نهاية الأسبوع الافتتاحية، ليحتل المركز الأول ويحطم الرقم القياسي لـ The Purge كأكبر افتتاح لفيلم رعب أصلي من فئة R. بالنسبة لشركة Warner Bros.، تجاوزت The Conjuring عطلة نهاية الأسبوع الأولى لفيلم الموزع ذو الميزانية الكبيرة Pacific Rim، والذي افتتح بمبلغ 37.3 مليون دولار في عطلة نهاية الأسبوع السابقة. في حين أن أفلام الرعب عادة ما تنخفض بنسبة 50% على الأقل في عطلة نهاية الأسبوع الثانية، إلا أن فيلم The Conjuring انخفض بنسبة 47% فقط، محققًا 22.2 مليون دولار واحتلال المركز الثاني بعد الإصدار الجديد The Wolverine. بعد عرضه في دور العرض، حقق الفيلم نجاحًا كبيرًا في شباك التذاكر، حيث حقق أكثر من خمسة عشر ضعف ميزانية الإنتاج بإجمالي عالمي قدره 318 مليون دولار. بحساب جميع نفقات الإنتاج والترويج، قدرت Deadline Hollywood أن الفيلم حقق ربحًا إجماليًا قدره 161.7 مليون دولار.</p></section>
+<section class="part"><p>خارج أمريكا الشمالية، حقق الفيلم إجمالي 180.6 مليون دولار من جميع أسواقه الدولية. في أستراليا، حقق الفيلم 1.8 مليون دولار في عطلة نهاية الأسبوع الأولى، ليحتل المركز الثالث في شباك التذاكر خلف The Heat وThis Is the End. بلغ إجمالي إجماليها في أستراليا 8.2 مليون دولار. في المملكة المتحدة، افتتح الفيلم في 6 أغسطس جنبًا إلى جنب مع السنافر 2، وحقق 2.6 مليون جنيه إسترليني (3.3 مليون دولار) في عطلة نهاية الأسبوع الافتتاحية، وحقق إجمالي 16.2 مليون دولار هناك. حقق أكبر إجمالي إجمالي دولي له في المكسيك، حيث تم افتتاحه في المركز الأول في 23 أغسطس، حيث حقق الفيلم إجمالي 18.9 مليون دولار.</p></section>
+<section class="part"><h2>استجابة حرجة</h2></section>
+<section class="part"><p>على موقع مجمع المراجعة Rotten Tomatoes، كانت 86% من آراء 227 نقادًا إيجابية، بمتوسط تقييم 7.2/10. يقول إجماع الموقع: "تم تصميم The Conjuring بشكل جيد ومخيف بشكل مبهج، مما يزيد من الرهبة من خلال سلسلة من قصص الرعب القديمة الفعالة." ميتاكريتيك، الذي يستخدم المتوسط ​​​​المرجح، أعطى الفيلم درجة 68 من أصل 100، بناءً على 35 نقادًا، مما يشير إلى المراجعات "الإيجابية بشكل عام". ذكرت CinemaScore أن الجماهير أعطت The Conjuring درجة A− على مقياس من A إلى F؛ كان أول فيلم رعب يحصل على درجة A من الشركة.</p></section>
+<section class="part"><p>في مراجعتها بعد مهرجان لوس أنجلوس السينمائي، قالت شيري ليندن من هوليوود ريبورتر، "مع الحد الأدنى من استخدام المؤثرات الرقمية، وأدائها القوي والمتعاطف وأعمال التصميم الرائعة، فإن الصورة ترجع إلى موضوعات وأساليب طارد الأرواح الشريرة ورعب أميتيفيل، ولم تحقق تمامًا تأثير وعمق الأول ولكنها تجاوزت الأخير بكثير في الجمال السينمائي المطلق." أعطى جاستن تشانغ من Variety الفيلم مراجعة إيجابية، واصفًا الفيلم بأنه "فيلم ترفيهي مثير للمدرسة القديمة وواحد من أذكى أفلام الإثارة وأكثرها فعالية في الذاكرة الحديثة". كما أشاد ألونسو دورالدي من TheWrap بفعالية الفيلم، موضحًا أنه "لا يحاول إعادة اختراع مجازات أفلام الرعب، سواء كانت أشباح أو شياطين أو طرد الأرواح الشريرة، لكن فريد أستير لم يخترع الرقص النقري أيضًا". كريس نشواتي من انترتينمنت ويكلي أعطى الفيلم درجة A−، مشيرًا إلى فعالية "المؤثرات المزاجية والصوتية للصدمات التي لا تبدو رخيصة أبدًا".</p></section>
+<section class="part"><p>كان رد فعل بعض النقاد سلبيًا على تشابه الفيلم مع أفلام مثل طارد الأرواح الشريرة وروح شريرة. أوضح إريك كوهن من Indiewire أن "آل Warrens قد يعرفون كيفية التعامل مع الممتلكات الشيطانية، لكن The Conjuring يعاني من قوة غزو مختلفة: أشباح الألفة." قال أندرو أوهير من صالون إن الفيلم قدم "كل الصدمات المسببة للصراخ التي يمكن أن تريدها، في الموعد المحدد تمامًا"، لكنه اعتقد أن المفهوم المركزي - أن النساء الأبرياء المتهمات والمعدمات في محاكمات السحرة في سالم "كانن في الواقع ساحرات، ذبحن الأطفال وتعهدوا بحبهم للشيطان وكل شيء!" - كان "هراء غير مبرر وغير مبرر".</p></section>
+<section class="part"><p>في يوليو 2025، صنفت مجلة هوليوود ريبورتر الفيلم في المرتبة التاسعة في قائمتها لـ "25 فيلم رعب في القرن الحادي والعشرين".</p></section>
+<section class="part"><h2>النزاعات القانونية</h2></section>
+<section class="part"><p>نورما ساتكليف وجيرالد هيلفريش، المالكان السابقان للمنزل الذي استند إليه الفيلم، رفعا دعوى قضائية ضد جيمس وان ووارنر براذرز ومنتجين آخرين في عام 2015، على أساس أن ممتلكاتهم كانت تتعرض للتخريب المستمر نتيجة للفيلم. حصلت مجلة Entertainment Weekly على وثائق أكد فيها أصحابها غزوات مختلفة وصدقوا على عثورهم على العديد من الأشياء المرتبطة بالطوائف الشيطانية. وكشفت الدعوى أيضًا أن المالكين السابقين اشتروا المنزل في عام 1987 وعاشوا "في سلام" حتى عام 2012. وكان كلا المالكين يطالبان بتعويضات غير محددة. عند سؤاله، رفض المتحدث باسم شركة Warner Bros. التعليق على هذه القضية؛ تم رفض القضية في ديسمبر 2017.</p></section>
+<section class="part"><p>جيرالد بريتل، مؤلف كتاب عام 1980 عالم الشياطين عن إد ولورين وارين، رفع دعوى قضائية ضد شركة Warner Bros. وشركة New Line Productions والمخرج جيمس وان بخصوص الفيلم. ادعى بريتل أن الفيلم، جنبًا إلى جنب مع التكملة والعروض اللاحقة، انتهك العقد الحصري الذي أبرمه مع Warrens للقيام بأي أعمال بناءً على موضوع كتابه. كانت حقوق الفيلم لفترة وجيزة مع الناشر الأصلي Prentice Hall قبل العودة إلى Brittle. رفضت شركة Warner Bros. التعليق على القضية. قامت شركة Warner Bros. بتسوية القضية مع شركة Brittle في ديسمبر 2017.</p></section>
+<section class="part"><h2>الشعوذة 2</h2></section>
+<section class="part"><p>في يونيو 2013، أفيد أن شركة New Line Cinema كانت تعمل بالفعل على تطوير تكملة للفيلم. تم توقيع كل من Farmiga و Wilson لإعادة تمثيل أدوارهما في فيلم إضافي. كان من المقرر إصدار The Conjuring 2 في 23 أكتوبر 2015، ولكن في أكتوبر 2014، نقلت شركة Warner Bros. تاريخ إصدار الفيلم إلى تاريخ إصدار غير محدد في 2016. في 21 أكتوبر، أُعلن أن جيمس وان سيعود لإخراج الجزء الثاني. في 11 نوفمبر 2014، تم تحديد موعد إصدار الفيلم في 10 يونيو 2016. تمت إعادة كتابة التكملة لاحقًا بواسطة ديفيد ليزلي جونسون، مع نص من تشاد وكاري دبليو هايز ووان. يتناول الفيلم قضية روح شريرة إنفيلد، التي حدثت في لندن من عام 1977 إلى عام 1979. ويصور أيضًا تحقيق عائلة وارينز في حادثة أميتيفيل المؤرقة. بدأ التصوير الرئيسي في سبتمبر 2015 في لوس أنجلوس، واختتم في ديسمبر 2015 في لندن.</p></section>
+<section class="part"><h2>الامتياز</h2></section>
+<section class="part"><p>أدى نجاح The Conjuring إلى إنتاج العديد من الأفلام والتسلسلات ذات الصلة. إلى جانب الفيلم الأصلي، هناك The Conjuring 2 (2016)، The Conjuring: The Devil Made Me Do It (2021)، وThe Conjuring: Last Rites (2025). تم إنتاج ثلاثة أفلام عن دمية أنابيل: فيلم Annabelle لعام 2014، والفيلم التمهيدي Annabelle: Creation من عام 2017، وتكملة لكلا الفيلمين Annabelle Comes Home من عام 2019. وقد تم إنتاج فيلمين يظهران فالاك، الراهبة الشيطانية: The Nun، الذي صدر في عام 2018، وتكملة له The Nun II، الذي صدر في عام 2023.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="smurl-haunting">Smurl haunting</a></div></div></div>
+
+<div class="rate" data-k="the-conjuring" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/The_Conjuring" target="_blank" rel="noopener">Wikipedia &mdash; The Conjuring</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/The_Conjuring" target="_blank" rel="noopener">ويكيبيديا &mdash; The Conjuring</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

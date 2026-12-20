@@ -1,0 +1,281 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Ulysses Bloodstone" data-title-ar="Ulysses Bloodstone"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ulysses Bloodstone &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/ulysses-bloodstone"><meta property="og:url" content="https://strange-history.pages.dev/ulysses-bloodstone"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Ulysses Bloodstone"><meta property="og:description" content="He is an immortal monster-hunter.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Pirates" data-ar="القراصنة">Pirates</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Pirates" data-ar="القراصنة">Pirates</div><h1 data-en="Ulysses Bloodstone" data-ar="Ulysses Bloodstone">Ulysses Bloodstone</h1>
+<p class="hook" data-en="Ulysses Bloodstone is a fictional character appearing in American comic books published by Marvel Comics." data-ar="">Ulysses Bloodstone is a fictional character appearing in American comic books published by Marvel Comics.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>6 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,385 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Ulysses Bloodstone is a fictional character appearing in American comic books published by Marvel Comics. He is an immortal monster-hunter.</p></section>
+<section class="part"><p>Ulysses Bloodstone appeared in the Marvel Cinematic Universe / Disney+ television special Werewolf by Night, voiced by Richard Dixon.</p></section>
+<section class="part"><h2>Publication history</h2></section>
+<section class="part"><p>Ulysses Bloodstone first appeared in Marvel Presents #1 (Oct 1975) and was created by Len Wein, Marv Wolfman, and John Warner.</p></section>
+<section class="part"><p>John Warner has explained the development of Ulysses Bloodstone: &quot;Len Wein and Marv Wolfman came up with the spark that would become Bloodstone—the premise of a man who fights monsters—and together he [sic] and I began to develop a series idea to take up ten pages of Where Monsters Dwell.&quot; Mike Vosburg was the artist assigned to the first installment, and then Pat Boyette was to do the rest of the series. Warner developed ideas for the ongoing story, describing the planned ideas as &quot;grand and epic and sweeping in scope&quot; and &quot;very cosmic and complex.&quot;</p></section>
+<section class="part"><p>Where Monsters Dwell was cancelled at the same time as The Living Mummy, another title on which Warner was working. However, he was informed that he would get the chance to run part of the story in the first two issues of a new title, Marvel Presents. The first two parts were finished, and they would run in issue one; Warner had to draw everything to a satisfactory close in the second issue. He says, &quot;In the first two episodes I had laid the groundwork for this grand sweeping epic. and all of a sudden I had to tie it off in eighteen pages.&quot; This left a lot of the story untold, and he could only introduce two of the characters he wanted to bring in, Brad Carter and P.D.Q. Warner. Due to the delays Boyette was unavailable for the second issue, whose artwork Sonny Trinidad drew instead.</p></section>
+<section class="part"><p>Most of the rest of the planned stories would appear in the back-up story in The Rampaging Hulk (1977) which led up to Bloodstone&#x27;s death. This was told in #8, after the feature was replaced in #7 by an unrelated feature, and now written by Steve Gerber rather than Warner. Other parts of his history would be told through flashbacks in titles like Captain America: Sentinel of Liberty (1999), and more of the background to his death was filled-in by The Bloodstone Hunt storyline in the regular Captain America comic (1989). His adventures with the Monster Hunters were told in Marvel Universe (1998) and Marvel: The Lost Generation (2000).</p></section>
+<section class="part"><h2>Fictional character biography</h2></section>
+<section class="part"><p>In the Hyborian Age, a meteorite landed on Earth in Northern Vanaheim on the European continent, circa 8250 B.C. It was controlled by an evil extra-dimensional entity called the Hellfire Helix, which wanted to conquer the world. To that end, it sent its agent, Ulluxy&#x27;l Kwan Tae Syn, to get the meteorite and find a host for it. However, a local human hunter/gatherer found the rock, and fought Ulluxy&#x27;l Kwan Tae Syn. In the fight, the meteor was smashed, a part of it (also called the Bloodgem) was imbedded in the human&#x27;s chest, and the explosion killed the human&#x27;s tribe. The human vowed revenge on Ulluxy&#x27;l Kwan Tae Syn. Because of the gem in his chest, he became immortal, and later became known as Ulysses Bloodstone.</p></section>
+<section class="part"><p>Ulysses Bloodstone was one of the most successful mercenaries in the world. His long life allowed him to assemble a vast fortune, which he used to set up a series of outposts, fully staffed and equipped, in various corners of the world. He gained mastery of most of the world&#x27;s weaponry, and a large portion of the world&#x27;s martial arts and languages.</p></section>
+<section class="part"><p>Over the next 10,000 years, Bloodstone would travel all over the world, looking for Ulluxy&#x27;l Kwan Tae Syn. As a result, by the 20th century, he had become immensely wealthy, and could speak most of the world&#x27;s languages. In his hunt for Ulluxy&#x27;l Kwan Tae Syn, he had become a mercenary, adventurer, and soldier-of-fortune, proficient with most of the world&#x27;s weaponry. Due to Ulluxy&#x27;l Kwan Tae Syn&#x27;s ability to summon monsters from another dimension, which Ulluxy&#x27;l did specifically to keep Bloodstone away from him, Bloodstone gained a reputation as a monster hunter. In the 1950s, he became a member of the Monster Hunters, of whom he remained a member until they disbanded.</p></section>
+<section class="part"><p>Bloodstone met two future allies, Brad Carter and P.D.Q. Warner, who sought giant humanoid monsters to battle. A fight between Possessor and Bloodstone occurred during this time in which he was able to defeat his foe with the help of the Bloodgem. He battled the giant undersea humanoid monster Goram while seeking another Bloodstone fragment. Goram was subdued by the technology of Bloodstone Island, and then Ulysses Bloodstone fought Killer Shrike. Bloodstone met Iron Man, then battled Goram and his master Centurius.</p></section>
+<section class="part"><p>Bloodstone&#x27;s vendetta against the Hellfire Helix ends after he learns that the Helix had chosen him as a host. As Bloodstone and Ulluxy&#x27;l Kwan Tae Syn battle, the Helix assembles a group called the Conspiracy to reassemble the meteorite and gain control of Bloodstone. Bloodstone faces off against the Conspirators, who manage to defeat him and remove the Bloodstone from his chest. However, Bloodstone manages to kill Ulluxy&#x27;l Kwan Tae Syn and the Helix before dying.</p></section>
+<section class="part"><h2>Powers and abilities</h2></section>
+<section class="part"><p>The mystic Bloodstone fragment embedded in Ulysses Bloodstone&#x27;s chest emanated magical energy which increased his physical strength, speed, stamina, agility, reflexes, and senses to superhuman levels. The Bloodstone also provided vast regenerative capabilities that enabled his rapid regeneration of injured or missing body tissue with much greater speed and efficiency than an ordinary human. The more extensive the injury, the longer it would take for him to heal it fully. Bloodstone&#x27;s healing ability was sufficiently developed for him to be able to regenerate severed limbs, which he did at least once. On this occasion, Bloodstone entered a state of self-induced hibernation which could last for years. Aside from his greatly enhanced healing, the Bloodgem rendered Bloodstone virtually immortal in the sense that he was immune to the effects of aging and to all known diseases. Bloodstone&#x27;s life was dependent upon the presence of the fragment and, as a result, he had ceased to require food, water, or air to survive. However, if he was forcefully separated from the gem, then that forceful separation would kill him; indeed, when Dr. Bardham removed the fragment from his chest, it did kill him.</p></section>
+<section class="part"><p>Aside from his physical attributes, the Bloodstone provided certain psionic abilities to Ulysses Bloodstone. He possessed a kind of invisible third eye on his forehead that allowed him to see human auras, which enabled him to see people even in total darkness, and the ability to travel mentally onto any one of the various astral planes of existence. Bloodstone also possessed some degree of psychokinesis, the limits of which were never discovered, but which also enabled him to detonate certain explosives by means of such psychokinesis.</p></section>
+<section class="part"><p>Bloodstone&#x27;s greatly extended lifespan afforded him many lifetimes&#x27; worth of time to study virtually anything he wished to learn. Thus, he had acquired a high degree in expertise in virtually all forms of armed and unarmed combat. In the modern era, he used a variety of different weapons, including high-caliber firearms, swords, and knives. He carried a specially designed sawed-off shotgun whose shells he could detonate mentally, as well as a stainless steel Bowie knife and.45 caliber semi-automatic handguns. He wore a flak jacket with storage pouches for a variety of weapons and ammunition.</p></section>
+<section class="part"><h2>Elsa Bloodstone</h2></section>
+<section class="part"><p>Elsa Bloodstone is the daughter of Ulysses Bloodstone. She was the star of her own mini-series simply titled Bloodstone.</p></section>
+<section class="part"><h2>Cullen Bloodstone</h2></section>
+<section class="part"><p>Cullen Bloodstone is the son of Ulysses Bloodstone and a student at the Braddock Academy. He was among the 16 teenagers who were captured by Arcade and brought to Murderworld so that Arcade could have the teenagers fight to the death.</p></section>
+<section class="part"><h2>Earth X</h2></section>
+<section class="part"><p>An alternate universe version of Ulysses Bloodstone appears in Earth X. Following his death, he joins with dozens of other deceased heroes in attempt to stop the genocidal plans of Mephisto and Thanos.[volume and issue needed]</p></section>
+<section class="part"><h2>Nextwave</h2></section>
+<section class="part"><p>Ulysses Bloodstone appears in flashbacks in the series Nextwave, which Marvel editor-in-chief Joe Quesada initially stated to be non-canonical and set in an alternate universe. However, it is later retconned that the events of Nextwave are canon, with the series&#x27; Elsa Bloodstone supplanting the original main continuity version.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>يوليسيس بلودستون هي شخصية خيالية تظهر في الكتب المصورة الأمريكية التي تنشرها مارفيل كوميكس. إنه صياد الوحوش الخالد.</p></section>
+<section class="part"><p>ظهر يوليسيس بلودستون في فيلم Marvel Cinematic Universe / Disney + التلفزيوني الخاص Werewolf by Night، الذي عبر عنه ريتشارد ديكسون.</p></section>
+<section class="part"><h2>تاريخ النشر</h2></section>
+<section class="part"><p>ظهر يوليسيس بلودستون لأول مرة في Marvel Presents # 1 (أكتوبر 1975) وتم إنشاؤه بواسطة Len Wein وMarv Wolfman وJohn Warner.</p></section>
+<section class="part"><p>شرح جون وارنر تطور لعبة Ulysses Bloodstone: "لقد ابتكر Len Wein وMarv Wolfman الشرارة التي ستصبح Bloodstone - فكرة رجل يحارب الوحوش - وبدأنا معًا [هكذا] وأنا في تطوير فكرة سلسلة لتشمل عشر صفحات من حيث تسكن الوحوش." كان مايك فوسبورغ هو الفنان الذي تم تعيينه للدفعة الأولى، وبعد ذلك كان على بات بوييت أن يقوم ببقية السلسلة. طور وارنر أفكارًا للقصة المستمرة، واصفًا الأفكار المخطط لها بأنها "عظيمة وملحمية وواسعة النطاق" و"كونية ومعقدة للغاية".</p></section>
+<section class="part"><p>حيث تم إلغاء Monsters Dwell في نفس الوقت الذي تم فيه إلغاء The Living Mummy، وهو عنوان آخر كان وارنر يعمل عليه. ومع ذلك، أُبلغ أنه سيحصل على فرصة تشغيل جزء من القصة في أول إصدارين من العنوان الجديد، Marvel Presents. تم الانتهاء من الجزأين الأولين، وسيتم تشغيلهما في الإصدار الأول؛ كان على وارنر أن ينهي كل شيء بشكل مرض في الإصدار الثاني. يقول: "في الحلقتين الأوليين كنت قد وضعت الأساس لهذه الملحمة الشاملة الكبرى. وفجأة اضطررت إلى ربطها في ثماني عشرة صفحة." ترك هذا الكثير من القصة غير مروية، ولم يتمكن من تقديم سوى شخصيتين من الشخصيات التي أراد إحضارها، وهما براد كارتر وبي.دي.كيو. وارنر. بسبب التأخير، لم يكن Boyette متاحًا للإصدار الثاني، الذي رسم Sonny Trinidad أعماله الفنية بدلاً من ذلك.</p></section>
+<section class="part"><p>ستظهر معظم القصص المتبقية المخطط لها في القصة الاحتياطية في The Rampaging Hulk (1977) والتي أدت إلى وفاة Bloodstone. تم ذكر ذلك في رقم 8، بعد أن تم استبدال الميزة في رقم 7 بميزة غير ذات صلة، والآن كتبها ستيف جربر بدلاً من وارنر. سيتم سرد أجزاء أخرى من تاريخه من خلال ذكريات الماضي في عناوين مثل Captain America: Sentinel of Liberty (1999)، وتم ملء المزيد من خلفية وفاته من خلال قصة The Bloodstone Hunt في الفيلم الهزلي العادي Captain America (1989). رويت مغامراته مع Monster Hunters في Marvel Universe (1998) وMarvel: The Lost Generation (2000).</p></section>
+<section class="part"><h2>سيرة شخصية خيالية</h2></section>
+<section class="part"><p>في العصر الهيبوري، سقط نيزك على الأرض في شمال فانهايم في القارة الأوروبية، حوالي عام 8250 قبل الميلاد. كان يسيطر عليه كيان شرير ذو أبعاد إضافية يُدعى Hellfire Helix، والذي أراد غزو العالم. ولتحقيق هذه الغاية، أرسلت وكيلها، Ulluxy'l Kwan Tae Syn، للحصول على النيزك والعثور على مضيف له. ومع ذلك، عثر صياد/جامع بشري محلي على الصخرة، وقاتل Ulluxy'l Kwan Tae Syn. في القتال، تحطم النيزك، وكان جزء منه (يُسمى أيضًا جوهرة الدم) مغروسًا في صدر الإنسان، وقتل الانفجار قبيلة الإنسان. تعهد الإنسان بالانتقام من Ulluxy'l Kwan Tae Syn. بسبب الجوهرة الموجودة في صدره، أصبح خالدًا، وأصبح يُعرف فيما بعد باسم حجر دم يوليسيس.</p></section>
+<section class="part"><p>كان يوليسيس بلودستون واحدًا من أنجح المرتزقة في العالم. وقد مكنته حياته الطويلة من جمع ثروة هائلة، استخدمها في إنشاء سلسلة من المواقع الاستيطانية، المجهزة والمجهزة بالكامل، في مختلف أنحاء العالم. وقد أتقن معظم أسلحة العالم، وجزء كبير من الفنون القتالية واللغات العالمية.</p></section>
+<section class="part"><p>على مدار العشرة آلاف عام التالية، كان حجر الدم يسافر في جميع أنحاء العالم بحثًا عن Ulluxy'l Kwan Tae Syn. ونتيجة لذلك، بحلول القرن العشرين، أصبح ثريًا للغاية، وأصبح بإمكانه التحدث بمعظم لغات العالم. في مطاردته لـ Ulluxy'l Kwan Tae Syn، أصبح مرتزقًا ومغامرًا وجنديًا ثروة، ماهرًا في معظم أسلحة العالم. نظرًا لقدرة Ulluxy'l Kwan Tae Syn على استدعاء الوحوش من بُعد آخر، وهو ما فعله Ulluxy'l خصيصًا لإبعاد Bloodstone عنه، اكتسب Bloodstone سمعة باعتباره صيادًا للوحوش. في الخمسينيات من القرن الماضي، أصبح عضوًا في Monster Hunters، وظل عضوًا فيها حتى تم حلهم.</p></section>
+<section class="part"><p>التقى حجر الدم بحليفين مستقبليين، براد كارتر وبي دي كيو. وارنر، الذي سعى إلى وحوش عملاقة تشبه البشر للقتال. حدثت معركة بين المالك وحجر الدم خلال هذا الوقت حيث تمكن من هزيمة خصمه بمساعدة Bloodgem. لقد حارب الوحش العملاق الذي يشبه الإنسان تحت سطح البحر جورام أثناء البحث عن جزء آخر من حجر الدم. تم إخضاع جورام لتكنولوجيا جزيرة بلودستون، ثم حارب يوليسيس بلودستون كيلر شرايك. التقى حجر الدم بالرجل الحديدي، ثم قاتل جورام وسيده سنتوريوس.</p></section>
+<section class="part"><p>ينتهي ثأر Bloodstone ضد Hellfire Helix بعد أن علم أن Helix قد اختاره كمضيف. أثناء معركة Bloodstone وUlluxy'l Kwan Tae Syn، تجمع Helix مجموعة تسمى Conspiracy لإعادة تجميع النيزك والسيطرة على Bloodstone. يواجه حجر الدم المتآمرين الذين تمكنوا من هزيمته وإزالة حجر الدم من صدره. ومع ذلك، تمكن Bloodstone من قتل Ulluxy'l Kwan Tae Syn وHelix قبل أن يموت.</p></section>
+<section class="part"><h2>القوى والقدرات</h2></section>
+<section class="part"><p>جزء حجر الدم الغامض الموجود في صدر يوليسيس حجر الدم انبعث منه طاقة سحرية زادت من قوته البدنية وسرعته وقدرته على التحمل وخفة الحركة وردود الفعل والحواس إلى مستويات فوق طاقة البشر. كما قدم حجر الدم أيضًا قدرات تجديدية هائلة مكنته من التجديد السريع لأنسجة الجسم المصابة أو المفقودة بسرعة وكفاءة أكبر بكثير من الإنسان العادي. كلما كانت الإصابة واسعة النطاق، كلما استغرق الأمر وقتًا أطول للشفاء منها بالكامل. لقد تم تطوير قدرة بلودستون العلاجية بما يكفي ليتمكن من تجديد الأطراف المقطوعة، وهو ما فعله مرة واحدة على الأقل. في هذه المناسبة، دخل حجر الدم في حالة من السبات الذاتي والتي قد تستمر لسنوات. بصرف النظر عن شفاءه المعزز بشكل كبير، فإن جوهرة الدم جعلت حجر الدم خالدًا تقريبًا بمعنى أنه كان محصنًا ضد تأثيرات الشيخوخة وجميع الأمراض المعروفة. كانت حياة حجر الدم تعتمد على وجود القطعة، ونتيجة لذلك، لم يعد بحاجة إلى الطعام أو الماء أو الهواء للبقاء على قيد الحياة. ومع ذلك، إذا تم فصله بالقوة عن الجوهرة، فإن هذا الانفصال القوي سيقتله؛ وبالفعل، عندما أزال الدكتور باردهام الشظية من صدره، قتلته بالفعل.</p></section>
+<section class="part"><p>بصرف النظر عن سماته الجسدية، قدم حجر الدم بعض القدرات الذهنية لـ Ulysses Bloodstone. كان يمتلك نوعًا من العين الثالثة غير المرئية على جبهته والتي سمحت له برؤية الهالات البشرية، مما مكنه من رؤية الناس حتى في الظلام الدامس، والقدرة على السفر عقليًا إلى أي من المستويات النجمية المختلفة للوجود. يمتلك حجر الدم أيضًا درجة معينة من التحريك النفسي، والتي لم يتم اكتشاف حدودها أبدًا، ولكنها مكنته أيضًا من تفجير متفجرات معينة عن طريق هذا التحريك النفسي.</p></section>
+<section class="part"><p>لقد أتاح له عمر بلودستون الممتد إلى حد كبير وقتًا طويلًا لدراسة أي شيء يرغب في تعلمه تقريبًا. وهكذا حصل على درجة عالية من الخبرة في جميع أشكال القتال المسلح وغير المسلح تقريبًا. وفي العصر الحديث، استخدم مجموعة متنوعة من الأسلحة المختلفة، بما في ذلك الأسلحة النارية ذات العيار الثقيل والسيوف والسكاكين. كان يحمل بندقية منشورة مصممة خصيصًا يمكن أن تنفجر قذائفها عقليًا، بالإضافة إلى سكين باوي من الفولاذ المقاوم للصدأ ومسدسات نصف آلية من عيار 45. كان يرتدي سترة واقية من الرصاص مع أكياس تخزين لمجموعة متنوعة من الأسلحة والذخيرة.</p></section>
+<section class="part"><h2>إلسا حجر الدم</h2></section>
+<section class="part"><p>إلسا بلودستون هي ابنة يوليسيس بلودستون. لقد كانت نجمة مسلسلها الصغير الذي يحمل عنوان Bloodstone.</p></section>
+<section class="part"><h2>كولين حجر الدم</h2></section>
+<section class="part"><p>كولين بلودستون هو ابن يوليسيس بلودستون وطالب في أكاديمية برادوك. لقد كان من بين المراهقين الستة عشر الذين تم أسرهم بواسطة Arcade وإحضارهم إلى Murderworld حتى يتمكن Arcade من جعل المراهقين يقاتلون حتى الموت.</p></section>
+<section class="part"><h2>الأرض X</h2></section>
+<section class="part"><p>تظهر نسخة كون بديلة من Ulysses Bloodstone في Earth X. بعد وفاته، ينضم إلى العشرات من الأبطال المتوفين الآخرين في محاولة لوقف خطط الإبادة الجماعية لميفيستو وثانوس.[يلزم المجلد والعدد]</p></section>
+<section class="part"><h2>الموجة التالية</h2></section>
+<section class="part"><p>يظهر Ulysses Bloodstone في ذكريات الماضي في سلسلة Nextwave، والتي ذكر رئيس تحرير Marvel جو كيسادا في البداية أنها غير قانونية وتدور أحداثها في عالم بديل. ومع ذلك، تم إعادة تكوينه لاحقًا أن أحداث Nextwave هي أحداث أساسية، حيث حلت سلسلة Elsa Bloodstone محل نسخة الاستمرارية الرئيسية الأصلية.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="black-zero">Black Zero</a></div></div></div>
+
+<div class="rate" data-k="ulysses-bloodstone" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Ulysses_Bloodstone" target="_blank" rel="noopener">Wikipedia &mdash; Ulysses Bloodstone</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Ulysses_Bloodstone" target="_blank" rel="noopener">ويكيبيديا &mdash; Ulysses Bloodstone</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

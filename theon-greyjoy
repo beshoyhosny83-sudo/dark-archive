@@ -1,0 +1,323 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Theon Greyjoy" data-title-ar="Theon Greyjoy"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theon Greyjoy &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/theon-greyjoy"><meta property="og:url" content="https://strange-history.pages.dev/theon-greyjoy"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Theon Greyjoy"><meta property="og:description" content="R.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Pirates" data-ar="القراصنة">Pirates</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Pirates" data-ar="القراصنة">Pirates</div><h1 data-en="Theon Greyjoy" data-ar="Theon Greyjoy">Theon Greyjoy</h1>
+<p class="hook" data-en="Theon Greyjoy is a fictional character in the A Song of Ice and Fire series of fantasy novels by American author George R." data-ar="">Theon Greyjoy is a fictional character in the A Song of Ice and Fire series of fantasy novels by American author George R.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>10 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,387 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Theon Greyjoy is a fictional character in the A Song of Ice and Fire series of fantasy novels by American author George R. R. Martin and its television adaptation, Game of Thrones. Theon is the youngest son and heir of Balon Greyjoy, taken as a ward by Lord Eddard Stark following Balon&#x27;s failed rebellion. Theon&#x27;s complex and troubled relationship with both his family and his captors is central to the character&#x27;s arc throughout the novels and its television adaptation.</p></section>
+<section class="part"><p>Introduced in 1996&#x27;s A Game of Thrones, Theon subsequently appeared in A Clash of Kings (1998) and A Dance with Dragons (2011), in which he is reintroduced as &quot;Reek&quot;, the tortured victim of Ramsay Bolton. He is one of the major third-person points of view through which Martin narrates both books.</p></section>
+<section class="part"><p>Theon is portrayed by English actor Alfie Allen in the HBO television adaptation, who received widespread acclaim for his performance.</p></section>
+<section class="part"><h2>Character description</h2></section>
+<section class="part"><p>Theon Greyjoy is the heir apparent and only living son of Balon Greyjoy. Theon is the narrator for a total of thirteen chapters in the second and fifth novels, A Clash of Kings and A Dance with Dragons. Theon is 19 in the first novel, and either 21 or 22 in the fifth. He is lean and handsome, and he has long black hair. He always smiles, and he seems to find everything amusing.</p></section>
+<section class="part"><p>Nine years before the events of the series, Theon was taken hostage by Eddard Stark. He would have been executed had his father, Balon, displeased King Robert Baratheon. Theon was raised at Winterfell with the Stark children and developed a close friendship with Robb Stark. As an adult, Theon was arrogant, cocky, and proud until being imprisoned by Ramsay Snow, who is the eldest and bastard son of Roose Bolton. During his imprisonment, Ramsay severely tortured, maimed, and abused Theon physically and psychologically, forcing him to take the name of &quot;Reek&quot;.</p></section>
+<section class="part"><h2>Storylines</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/A_Song_of_Ice_and_Fire_arms_of_House_Greyjoy_black_scroll.png/250px-A_Song_of_Ice_and_Fire_arms_of_House_Greyjoy_black_scroll.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Coat of arms of House Greyjoy - Fernando Estel, CC BY 2.5 &middot; <a href="https://commons.wikimedia.org/wiki/File:A_Song_of_Ice_and_Fire_arms_of_House_Greyjoy_black_scroll.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>A Game of Thrones</h2></section>
+<section class="part"><p>Theon Greyjoy becomes a trusted companion of Robb Stark on the battlefield, participating in the North&#x27;s victories at Riverrun and the Whispering Wood.</p></section>
+<section class="part"><h2>A Clash of Kings</h2></section>
+<section class="part"><p>Robb sends Theon as an envoy to Pyke, seeking Balon Greyjoy&#x27;s aid in his rebellion against House Lannister. Theon arrives to find that Balon instead intends to seize the North while Robb is fighting in the Riverlands. Theon is charged to raid on the Stony Shore, but he decides to take Winterfell. After sending some of his men to besiege Torrhen&#x27;s Square and lure Winterfell&#x27;s garrison away from the castle, Theon and his party invade and capture Winterfell. He releases the prisoner Reek, formerly a servant of House Bolton. When Bran and Rickon Stark apparently escape Winterfell, Reek advises Theon to kill two miller boys and pass their bodies off as those of the Stark children.</p></section>
+<section class="part"><p>Winterfell&#x27;s garrison soon repels the Ironborn at Torrhen&#x27;s Square and besieges Winterfell. When Asha Greyjoy, his sister, refuses to give Theon men to hold the castle, he allows Reek to seek reinforcements from the Dreadfort. Reek returns with several hundred Bolton men; he kills Ser Rodrik Cassel and all the other Northmen, but he then reveals his true identity as Roose Bolton&#x27;s bastard, Ramsay Snow. Ramsay kills the people of Winterfell; he burns the castle and takes Theon prisoner.</p></section>
+<section class="part"><h2>A Storm of Swords and A Feast for Crows</h2></section>
+<section class="part"><p>Ramsay imprisons Theon in the Dreadfort&#x27;s dungeons and tortures him, though most of the Ironborn believed that Theon was dead. At some point, Theon manages to escape with his former bedwarmer, Kyra, though this turns out to be a trick of Ramsay&#x27;s, and the two are soon recaptured; as a result, Kyra gets killed.</p></section>
+<section class="part"><h2>A Dance with Dragons</h2></section>
+<section class="part"><p>Ramsay&#x27;s torture leaves Theon with some of his toes, fingers, and teeth missing. The trauma of this torture causes Theon to lose much of his body weight and turns his hair white. Psychologically broken, he is forced to assume the identity of Reek. When Roose Bolton begins to lead his forces back to the North, Ramsay (who has since been legitimised as a Bolton) forces Theon to convince the Ironborn garrison holding Moat Cailin to surrender but flays them regardless. Theon is forced to give away Jeyne Poole (who is presented as Arya Stark) at her wedding to Ramsay, who later sexually abuses both Theon and Jeyne. Theon later encounters Mance Rayder (disguised as Abel the bard) and his spearwives, who ask for his help in freeing &quot;Arya Stark&quot;, having been sent by Jon Snow. When the alarm is raised, Theon jumps from Winterfell&#x27;s battlements with Jeyne and is captured by Mors Umber, who sends him to Stannis Baratheon&#x27;s camp several days&#x27; ride away. There, he reunites with Asha, who initially does not recognize him.</p></section>
+<section class="part"><h2>The Winds of Winter</h2></section>
+<section class="part"><p>Theon is kept prisoner by Stannis, who notes that he may have useful information about the Boltons but means to execute him for the supposed murders of Bran and Rickon. Asha unsuccessfully tries to ransom Theon before convincing Stannis to behead him rather than burn him alive.</p></section>
+<section class="part"><h2>TV adaptation</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Alfie_Allen_by_Gage_Skidmore_2.jpg/250px-Alfie_Allen_by_Gage_Skidmore_2.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Alfie Allen plays the role of Theon Greyjoy in the television series - Gage Skidmore, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Alfie_Allen_by_Gage_Skidmore_2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Theon Greyjoy is played by Alfie Allen in the television adaptation of the book series.</p></section>
+<section class="part"><h2>Season 1</h2></section>
+<section class="part"><p>Theon is introduced as the hostage and ward of Lord Eddard Stark, stemming from the failed Greyjoy Rebellion. Despite his position, he remains loyal to Eddard and is good friends with his sons Robb and Jon. While he has never questioned his position, he soon begins to have doubts after Tyrion Lannister tells him he is nothing more than a servant to the Starks and that not everyone respects him. Nevertheless, Theon initially remains loyal to Robb after he goes to war with the Lannisters and supports his decision to have the North secede from the Seven Kingdoms and form their own kingdom.</p></section>
+<section class="part"><h2>Season 2</h2></section>
+<section class="part"><p>Theon is sent to the Iron Islands to persuade Balon to ally with the Starks against the Lannisters, but Balon instead intends to conquer the North while its army is fighting in the Westerlands. Theon is insulted when he is given command of a single ship to raid the Stony Shore and contemplates sending a warning to Robb, but ultimately decides to remain loyal to his family. When his crew proves to be disrespectful of Theon&#x27;s station, his first mate, Dagmer Cleftjaw, suggests that Theon prove himself by capturing Winterfell. Theon lures the Stark garrison away from Winterfell and easily captures the castle, but he is forced to execute his old mentor, Ser Rodrik Cassel, when the latter refuses to surrender. The wildling servant Osha seduces Theon to give Bran and Rickon Stark a chance to escape. Theon&#x27;s men fail to recapture the two, and Theon kills two farm boys to pass their bodies off as those of the Stark boys—an act he soon feels guilty about.</p></section>
+<section class="part"><p>Theon asks his sister Yara to bring reinforcements, but instead she arrives with a paltry force to warn Theon of his untenable position and to return to the Iron Islands. Theon refuses, and soon afterwards Winterfell is besieged by men of House Bolton commanded by the then-unnamed Ramsay Snow, the sadistic bastard son of Lord Roose Bolton. Theon attempts to rally his men to fight to the death, but they knock him out and hand him over to Ramsay, hoping for amnesty. Ramsay disobeys his orders to free the Ironborn and instead flays them all and sacks Winterfell, before taking Theon back to the Dreadfort as a prisoner.</p></section>
+<section class="part"><h2>Season 3</h2></section>
+<section class="part"><p>Theon is captured and tortured in an unfamiliar castle but manages to escape with help from a serving boy claiming to serve Yara. However, he is taken back to his captors&#x27; castle, where the boy reveals himself as Ramsay Snow, Theon&#x27;s actual captor. Ramsay then subjects Theon to brutal torture, including flaying and full emasculation, and forces him to adopt the name Reek, beating him until he accepts it. Theon&#x27;s severed penis and testicles are sent in a box to Balon, with Ramsay threatening further mutilation unless the Ironborn withdraw from the North. Balon refuses, believing Theon&#x27;s defiance has rendered him unable to continue the Greyjoy line. In response, Yara declares her intention to rescue him on her own initiative.</p></section>
+<section class="part"><h2>Season 4</h2></section>
+<section class="part"><p>Theon, submitting to his identity as Reek, has been freed from his restraints but remains Ramsay&#x27;s prisoner, living in the kennels with Ramsay&#x27;s hounds. Yara infiltrates the Dreadfort, but he refuses to go with her, and she is forced to flee when Ramsay releases his hounds. Impressed by Theon&#x27;s loyalty, Ramsay has him resume his identity as Theon Greyjoy to gain entry to Moat Cailin, a fortress held by the Ironborn that is blocking Roose Bolton&#x27;s forces from returning North. Theon promises that Ramsay will give the Ironborn amnesty if they surrender, but Ramsay breaks his word and has the garrison flayed. Afterwards, Theon joins Ramsay (now legitimized as a Bolton) and the rest of House Bolton as they move to occupy Winterfell.</p></section>
+<section class="part"><h2>Season 5</h2></section>
+<section class="part"><p>Theon is stunned to find that Ramsay has been betrothed to Sansa Stark. He tries to avoid her until Ramsay&#x27;s psychotic paramour Myranda leads Sansa to Theon&#x27;s sleeping quarters, a cage in the kennels. After learning of their reunion, Ramsay involves Theon in his torment of Sansa by having him give her away at the wedding and then forces him to watch as he rapes her on their wedding night. Sansa asks for Theon&#x27;s assistance to escape from Ramsay, but Theon, wishing to spare her Ramsay&#x27;s wrath, instead warns Ramsay, causing him to flay the maid who had tried to help Sansa escape. When Sansa confronts Theon, he confesses that he did not kill her brothers, but is too scared to give more information.</p></section>
+<section class="part"><p>While Ramsay and the Bolton army attack Stannis Baratheon&#x27;s forces, Sansa makes another escape attempt but is caught and threatened by Myranda. Finally snapping, Theon pushes Myranda off a walkway to her death just as the victorious Boltons return. Instead of facing Ramsay&#x27;s anger, Theon and Sansa jump from the Winterfell battlements into the snow and escape.</p></section>
+<section class="part"><h2>Season 6</h2></section>
+<section class="part"><p>Bolton hunters catch Theon and Sansa in the woods around Winterfell, but they are saved by the arrival of Brienne of Tarth and Podrick Payne, who kill the hunters. Although Sansa and Brienne decide to head for Castle Black, where Jon Snow is Lord Commander of the Night&#x27;s Watch, Theon tells her that he does not deserve the Starks&#x27; forgiveness and instead chooses to return to the Iron Islands. When he gets back, Theon finds that Balon is dead and offers to support Yara at the Kingsmoot, a ceremony whereby the Ironborn choose their new leader. However, the Kingsmoot is won by Theon&#x27;s uncle, Euron Greyjoy, who admits to killing Balon but wins over the Ironborn by promising to conquer Westeros through marriage to Daenerys Targaryen, who has the only known living dragons in the world. Recognizing that Euron will likely have them killed, Theon, Yara, and their loyalists escape the Iron Islands with the best ships of the Iron Fleet. They stop in Volantis for supplies and spend some time at a brothel. Theon remains deeply traumatized by Ramsay&#x27;s torture, showing little interest in anything but his own regrets, but Yara urges him to find courage. They travel to Meereen, where Daenerys has established her seat, and form an alliance with her. During this time, Theon makes amends with Tyrion Lannister, who is advising Daenerys. Theon and Yara then join Daenerys as she sets sail for Westeros.</p></section>
+<section class="part"><h2>Season 7</h2></section>
+<section class="part"><p>After Daenerys seizes Dragonstone as her base for the invasion of Westeros, Theon and Yara are sent with Ellaria Sand and the Sand Snakes to Dorne to transport the Dornish army to besiege King&#x27;s Landing. However, Yara&#x27;s fleet is attacked by Euron in the Narrow Sea, with Euron personally taking Yara captive. Theon is overcome by terror as the carnage breaks his fragile psyche, being rescued some time later by survivors of the battle unimpressed by his cowardice.</p></section>
+<section class="part"><p>Theon returns to Dragonstone, seeking Daenerys&#x27; aid in freeing Yara, but discovers that Daenerys has left to confront the Lannister army on the Roseroad. He is confronted by Jon Snow, now King of the North after defeating Ramsay. Theon asks about Sansa&#x27;s well-being. Jon grabs Theon by the lapels and furiously tells him that his life is only being spared since he helped save Sansa.</p></section>
+<section class="part"><p>After Jon captures a wight beyond the Wall, Theon joins Daenerys, Jon, and their retinues as they present the wight to Queen Cersei Lannister as evidence of the White Walkers&#x27; threat. During the meeting, Theon is confronted by Euron, who threatens to execute Yara if Theon does not bend the knee to him. Returning to Dragonstone, Theon speaks to Jon, who reassures him that Theon is both a Stark and a Greyjoy and forgives him, urging him to find and rescue Yara. Inspired by this, and remembering that Yara was the only one who tried to free him from Ramsay, Theon orders the Ironborn survivors to aid him in freeing Yara. Their leader, Harrag, defies Theon and nearly beats him to death, but Theon eventually gains the upper hand and beats Harrag senseless. Having regained the respect of the Ironborn, Theon leads his men to find Yara.</p></section>
+<section class="part"><h2>Season 8</h2></section>
+<section class="part"><p>Theon and his men infiltrate Euron&#x27;s ship and rescue Yara. Yara decides to retake the Iron Islands while Euron is preoccupied in King&#x27;s Landing, but gives Theon her blessing to travel to Winterfell with his men to stand with the Starks against the White Walkers. He reunites with Sansa and pledges fealty to House Stark for the impending battle.</p></section>
+<section class="part"><p>At the war council before battle, Bran (who has since developed his greenseeing abilities to become the Three-Eyed Raven) declares that he will wait in the Godswood to lure out the Night King, commander of the White Walkers. Theon volunteers to defend him with the Ironborn. While preparing for battle, Theon attempts to apologize to Bran for his misdeeds, but Bran reassures him that his actions ultimately brought him back &quot;home&quot; to Winterfell.</p></section>
+<section class="part"><p>Theon defends Bran against the undead until he is the last survivor, but the Night King arrives. Bran thanks Theon, and Theon charges at the Night King, but he is killed after the Night King impales him with his own spear. In the aftermath of the Long Night, Theon is cremated along with those slain in battle.</p></section>
+<section class="part"><h2>Reception</h2></section>
+<section class="part"><p>Originally auditioning for the role of Jon Snow, English actor Alfie Allen has received critical acclaim for his role as Theon Greyjoy in the TV series, and was nominated for the Outstanding Supporting Actor in a Drama Series for the 2019 Primetime Emmy Awards.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>ثيون جريجوي هي شخصية خيالية في سلسلة روايات أغنية الجليد والنار الخيالية للمؤلف الأمريكي جورج آر آر مارتن وتكييفها التلفزيوني، لعبة العروش. ثيون هو الابن الأصغر ووريث بالون غريجوي، الذي اتخذه اللورد إدارد ستارك كوصي عليه بعد تمرد بالون الفاشل. تعد علاقة ثيون المعقدة والمضطربة مع عائلته وخاطفيه أمرًا أساسيًا في قصة الشخصية طوال الروايات وتكييفها التلفزيوني.</p></section>
+<section class="part"><p>تم تقديمه في لعبة العروش عام 1996، ثم ظهر ثيون لاحقًا في صراع الملوك (1998) ورقصة مع التنانين (2011)، حيث أعيد تقديمه باسم "ريك"، الضحية المعذبة لرامزي بولتون. إنه أحد وجهات النظر الرئيسية بضمير الغائب التي يروي مارتن من خلالها كلا الكتابين.</p></section>
+<section class="part"><p>قام الممثل الإنجليزي ألفي ألين بدور ثيون في المسلسل التلفزيوني المقتبس عن قناة HBO، والذي نال استحسانًا واسع النطاق لأدائه.</p></section>
+<section class="part"><h2>وصف الشخصية</h2></section>
+<section class="part"><p>ثيون جريجوي هو الوريث الواضح والابن الحي الوحيد لبالون جريجوي. ثيون هو الراوي لما مجموعه ثلاثة عشر فصلاً في الروايتين الثانية والخامسة، صراع الملوك والرقص مع التنانين. يبلغ ثيون 19 عامًا في الرواية الأولى، و21 أو 22 عامًا في الرواية الخامسة. وهو نحيف ووسيم، وله شعر أسود طويل. يبتسم دائمًا، ويبدو أنه يجد كل شيء مسليًا.</p></section>
+<section class="part"><p>قبل تسع سنوات من أحداث المسلسل، تم أخذ ثيون كرهينة من قبل إدارد ستارك. وكان من الممكن إعدامه لو أن والده، بالون، أغضب الملك روبرت باراثيون. نشأ ثيون في وينترفيل مع أطفال ستارك وطور صداقة وثيقة مع روب ستارك. كشخص بالغ، كان ثيون متعجرفًا ومغرورًا وفخورًا حتى تم سجنه على يد رامزي سنو، وهو الابن الأكبر والغير شرعي لروز بولتون. أثناء سجنه، قام رامزي بتعذيب ثيون بشدة وتشويهه وإساءة معاملته جسديًا ونفسيًا، مما أجبره على أخذ اسم "ريك".</p></section>
+<section class="part"><h2>الوقائع المنظورة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/A_Song_of_Ice_and_Fire_arms_of_House_Greyjoy_black_scroll.png/250px-A_Song_of_Ice_and_Fire_arms_of_House_Greyjoy_black_scroll.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Coat of arms of House Greyjoy - Fernando Estel, CC BY 2.5 &middot; <a href="https://commons.wikimedia.org/wiki/File:A_Song_of_Ice_and_Fire_arms_of_House_Greyjoy_black_scroll.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>لعبة العروش</h2></section>
+<section class="part"><p>يصبح Theon Greyjoy رفيقًا موثوقًا به لروب ستارك في ساحة المعركة، حيث يشارك في انتصارات الشمال في Riverrun وWhispering Wood.</p></section>
+<section class="part"><h2>صراع الملوك</h2></section>
+<section class="part"><p>يرسل روب ثيون كمبعوث إلى بايك، طالبًا مساعدة بالون جريجوي في تمرده ضد آل لانيستر. يصل ثيون ليجد أن بالون ينوي بدلاً من ذلك الاستيلاء على الشمال بينما يقاتل روب في أراضي النهر. تم تكليف ثيون بمداهمة ستوني شور، لكنه قرر الاستيلاء على وينترفيل. بعد إرسال بعض رجاله لمحاصرة ساحة تورهين وإبعاد حامية وينترفيل عن القلعة، قام ثيون وحزبه بغزو وينترفيل والاستيلاء عليه. أطلق سراح السجين ريك، الذي كان في السابق خادمًا لعائلة بولتون. عندما هرب بران وريكون ستارك من وينترفيل على ما يبدو، نصح ريك ثيون بقتل اثنين من صبيان الطحان وتمرير جثثهم على أنها جثث أطفال ستارك.</p></section>
+<section class="part"><p>سرعان ما قامت حامية وينترفيل بصد آيرونبورن في ساحة تورهين وحاصرت وينترفيل. عندما رفضت أخته آشا غريجوي إعطاء رجال ثيون للاحتفاظ بالقلعة، سمح لريك بطلب تعزيزات من دريدفورت. يعود ريك مع عدة مئات من رجال بولتون. يقتل السير رودريك كاسيل وجميع الشماليين الآخرين، لكنه يكشف بعد ذلك عن هويته الحقيقية باعتباره لقيط روز بولتون، رامزي سنو. رامزي يقتل أهل وينترفيل. أحرق القلعة وأسر ثيون.</p></section>
+<section class="part"><h2>عاصفة السيوف ووليمة للغربان</h2></section>
+<section class="part"><p>يسجن رامزي ثيون في زنزانات دريدفورت ويعذبه، على الرغم من أن معظم سكان آيرونبورن يعتقدون أن ثيون قد مات. في مرحلة ما، تمكن ثيون من الهروب مع مدفئته السابقة، كيرا، على الرغم من أن هذه كانت خدعة من رامزي، وسرعان ما تم القبض على الاثنين مرة أخرى؛ نتيجة لذلك، تُقتل كيرا.</p></section>
+<section class="part"><h2>رقصة مع التنانين</h2></section>
+<section class="part"><p>تعذيب رامزي يترك ثيون مع فقدان بعض أصابع قدميه وأصابعه وأسنانه. تسببت صدمة هذا التعذيب في فقدان ثيون الكثير من وزن جسمه وتحول شعره إلى اللون الأبيض. محطمًا نفسيًا، مجبر على تحمل هوية ريك. عندما يبدأ روز بولتون في قيادة قواته إلى الشمال، يجبر رامزي (الذي تم إضفاء الشرعية عليه منذ ذلك الحين باعتباره بولتون) ثيون على إقناع حامية آيرونبورن التي تحتجز موات كايلين بالاستسلام لكنه يسلخهم بغض النظر. أُجبر ثيون على التخلي عن جين بول (التي تم تقديمها على أنها آريا ستارك) في حفل زفافها إلى رامزي، الذي اعتدى جنسيًا لاحقًا على كل من ثيون وجين. واجه ثيون لاحقًا مانس رايدر (متنكرًا بزي أبيل الشاعر) وزوجات الرماح، اللاتي يطلبن مساعدته في تحرير "آريا ستارك"، بعد أن أرسلها جون سنو. عندما يتم إطلاق الإنذار، يقفز ثيون من أسوار وينترفيل مع جين ويتم القبض عليه من قبل مورس أمبر، الذي يرسله إلى معسكر ستانيس باراثيون على بعد عدة أيام. وهناك يلتقي مجددًا مع آشا التي لم تتعرف عليه في البداية.</p></section>
+<section class="part"><h2>رياح الشتاء</h2></section>
+<section class="part"><p>يتم احتجاز ثيون من قبل ستانيس، الذي يشير إلى أنه قد يكون لديه معلومات مفيدة عن آل بولتون ولكنه ينوي إعدامه بسبب جرائم القتل المفترضة لبران وريكون. تحاول آشا فدية ثيون دون جدوى قبل إقناع ستانيس بقطع رأسه بدلاً من حرقه حياً.</p></section>
+<section class="part"><h2>التكيف التلفزيوني</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Alfie_Allen_by_Gage_Skidmore_2.jpg/250px-Alfie_Allen_by_Gage_Skidmore_2.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Alfie Allen plays the role of Theon Greyjoy in the television series - Gage Skidmore, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Alfie_Allen_by_Gage_Skidmore_2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يلعب Theon Greyjoy دور Alfie Allen في المسلسل التلفزيوني المقتبس من سلسلة الكتب.</p></section>
+<section class="part"><h2>الموسم 1</h2></section>
+<section class="part"><p>تم تقديم ثيون كرهينة وجناح اللورد إدارد ستارك، نتيجة لتمرد جريجوي الفاشل. على الرغم من منصبه، إلا أنه يظل مخلصًا لإدارد وهو صديق جيد لأبنائه روب وجون. على الرغم من أنه لم يشكك أبدًا في منصبه، إلا أنه سرعان ما بدأت تساوره الشكوك بعد أن أخبره تيريون لانيستر أنه ليس أكثر من مجرد خادم لعائلة ستاركس وأن الجميع لا يحترمونه. ومع ذلك، ظل ثيون في البداية مخلصًا لروب بعد أن خاض حربًا مع آل لانستر ودعم قراره بانفصال الشمال عن الممالك السبع وتشكيل مملكتهم الخاصة.</p></section>
+<section class="part"><h2>الموسم 2</h2></section>
+<section class="part"><p>تم إرسال ثيون إلى الجزر الحديدية لإقناع بالون بالتحالف مع آل ستاركس ضد آل لانستر، لكن بالون بدلاً من ذلك ينوي احتلال الشمال بينما يقاتل جيشه في الأراضي الغربية. يتعرض ثيون للإهانة عندما يتم إعطاؤه قيادة سفينة واحدة لمداهمة ستوني شور ويفكر في إرسال تحذير إلى روب، لكنه يقرر في النهاية البقاء مخلصًا لعائلته. عندما يثبت طاقمه عدم احترام محطة ثيون، يقترح زميله الأول، داغمر كليفتجاو، أن يثبت ثيون نفسه من خلال الاستيلاء على وينترفيل. يستدرج ثيون حامية ستارك بعيدًا عن وينترفيل ويسيطر على القلعة بسهولة، لكنه يضطر إلى إعدام معلمه القديم، سير رودريك كاسيل، عندما يرفض الأخير الاستسلام. يقوم الخادم المتوحش أوشا بإغواء ثيون لمنح بران وريكون ستارك فرصة للهروب. فشل رجال ثيون في استعادة الاثنين، وقتل ثيون اثنين من صبيان المزرعة لتمرير جثتيهما على أنها جثتي أولاد ستارك - وهو الفعل الذي سرعان ما شعر بالذنب تجاهه.</p></section>
+<section class="part"><p>يطلب ثيون من أخته يارا إحضار تعزيزات، لكنها تصل بدلاً من ذلك بقوة تافهة لتحذير ثيون من وضعه غير القابل للاستمرار والعودة إلى الجزر الحديدية. يرفض ثيون، وبعد ذلك بوقت قصير يحاصر وينترفيل رجال من آل بولتون بقيادة رامزي سنو الذي لم يذكر اسمه آنذاك، الابن السادي غير الشرعي للورد روز بولتون. يحاول ثيون حشد رجاله للقتال حتى الموت، لكنهم طردوه وسلموه إلى رامزي، على أمل العفو عنه. يعصي رامزي أوامره بإطلاق سراح أيرونبورن، وبدلاً من ذلك يسلخهم جميعًا ويطرد وينترفيل، قبل أن يعيد ثيون إلى دريدفورت كسجين.</p></section>
+<section class="part"><h2>الموسم 3</h2></section>
+<section class="part"><p>تم القبض على ثيون وتعذيبه في قلعة غير مألوفة، لكنه تمكن من الهروب بمساعدة صبي خادم يدعي أنه يخدم يارا. ومع ذلك، تم إعادته إلى قلعة خاطفيه، حيث كشف الصبي عن نفسه على أنه رامزي سنو، آسر ثيون الفعلي. ثم يُخضع رامزي ثيون للتعذيب الوحشي، بما في ذلك السلخ والإخصاء الكامل، ويجبره على تبني اسم ريك، ويضربه حتى يقبله. يتم إرسال قضيب ثيون وخصيتيه المقطوعة في صندوق إلى بالون، مع تهديد رامزي بمزيد من التشويه ما لم ينسحب أيرونبورن من الشمال. يرفض بالون، معتقدًا أن تحدي ثيون جعله غير قادر على مواصلة خط جريجوي. رداً على ذلك، تعلن يارا نيتها إنقاذه بمبادرة منها.</p></section>
+<section class="part"><h2>الموسم 4</h2></section>
+<section class="part"><p>تم تحرير ثيون، الذي خضع لهويته باسم ريك، من قيوده لكنه ظل سجين رامزي، ويعيش في بيوت الكلاب مع كلاب الصيد الخاصة برامزي. تتسلل يارا إلى دريدفورت، لكنه يرفض الذهاب معها، وتضطر إلى الفرار عندما يطلق رامزي كلاب الصيد الخاصة به. أعجب رامزي بولاء ثيون، وطلب منه استئناف هويته باسم ثيون جريجوي ليتمكن من الدخول إلى Moat Cailin، وهي قلعة يسيطر عليها Ironborn والتي تمنع قوات Roose Bolton من العودة إلى الشمال. يعد ثيون بأن رامزي سيمنح آيرونبورن العفو إذا استسلموا، لكن رامزي يخالف كلمته ويسلخ الحامية. بعد ذلك، ينضم ثيون إلى رامزي (الذي أصبح الآن شرعيًا باعتباره أحد أفراد عائلة بولتون) وبقية أفراد آل بولتون أثناء تحركهم لاحتلال وينترفيل.</p></section>
+<section class="part"><h2>الموسم الخامس</h2></section>
+<section class="part"><p>اندهش ثيون عندما اكتشف أن رامزي مخطوبة لسانسا ستارك. يحاول تجنبها حتى تقود ميراندا، عشيقة رامزي الذهانية، سانسا إلى أماكن نوم ثيون، وهو قفص في بيوت الكلاب. بعد أن علم بلم شملهما، قام رامزي بإشراك ثيون في تعذيب سانسا من خلال جعله يتخلى عنها في حفل الزفاف ثم يجبره على مشاهدته وهو يغتصبها في ليلة زفافهما. تطلب سانسا مساعدة ثيون للهروب من رامزي، لكن ثيون، الذي يرغب في تجنب غضب رامزي، يحذر رامزي، مما يجعله يسلخ الخادمة التي حاولت مساعدة سانسا على الهروب. عندما تواجه سانسا ثيون، يعترف بأنه لم يقتل إخوتها، لكنه خائف جدًا من تقديم المزيد من المعلومات.</p></section>
+<section class="part"><p>بينما يهاجم رامزي وجيش بولتون قوات ستانيس باراثيون، تقوم سانسا بمحاولة هروب أخرى لكن ميراندا تم القبض عليها وتهديدها. أخيرًا، دفع ثيون ميراندا بعيدًا عن الممشى حتى وفاتها تمامًا كما عاد بولتون المنتصر. بدلاً من مواجهة غضب رامزي، يقفز ثيون وسانسا من أسوار وينترفيل إلى الثلج ويهربان.</p></section>
+<section class="part"><h2>الموسم السادس</h2></section>
+<section class="part"><p>يصطاد صيادو بولتون ثيون وسانسا في الغابة المحيطة بوينترفيل، لكن يتم إنقاذهم بوصول برين أوف تارث وبودريك باين، اللذين يقتلان الصيادين. على الرغم من أن سانسا وبرين قررا التوجه إلى كاسل بلاك، حيث جون سنو هو اللورد القائد للحرس الليلي، إلا أن ثيون أخبرها أنه لا يستحق مغفرة آل ستاركس وبدلاً من ذلك اختار العودة إلى الجزر الحديدية. عندما يعود، يجد ثيون أن بالون قد مات ويعرض دعم يارا في Kingsmoot، وهو احتفال يختار بموجبه فريق Ironborn زعيمهم الجديد. ومع ذلك، فاز عم ثيون، يورون جريجوي، بملكية Kingsmoot، الذي اعترف بقتل Balon لكنه فاز على Ironborn بوعده بغزو Westeros من خلال الزواج من Daenerys Targaryen، الذي لديه التنانين الحية الوحيدة المعروفة في العالم. مع إدراك أن يورون من المحتمل أن يقتلهم، يهرب ثيون ويارا والموالون لهما من الجزر الحديدية بأفضل سفن الأسطول الحديدي. يتوقفون في فولانتيس للحصول على الإمدادات ويقضون بعض الوقت في بيت للدعارة. يظل ثيون مصدومًا بشدة بسبب تعذيب رامزي، ويظهر القليل من الاهتمام بأي شيء سوى ندمه، لكن يارا تحثه على التحلي بالشجاعة. يسافرون إلى ميرين، حيث أسست دينيريس مقعدها، ويشكلون تحالفًا معها. خلال هذا الوقت، يقوم ثيون بالتعويض مع تيريون لانيستر، الذي يقدم المشورة لدينيريس. ثم ينضم ثيون ويارا إلى دينيريس وهي تبحر إلى ويستروس.</p></section>
+<section class="part"><h2>الموسم 7</h2></section>
+<section class="part"><p>بعد أن استولت Daenerys على Dragonstone كقاعدة لها لغزو Westeros، تم إرسال Theon و Yara مع Ellaria Sand وSand Snakes إلى Dorne لنقل جيش Dornish لمحاصرة King's Landing. ومع ذلك، تعرض أسطول يارا لهجوم من قبل يورون في البحر الضيق، حيث قام يورون شخصيًا بأسر يارا. يتغلب الرعب على ثيون حيث تحطم المذبحة نفسيته الهشة، ويتم إنقاذه بعد مرور بعض الوقت على يد الناجين من المعركة الذين لم يتأثروا بجبنه.</p></section>
+<section class="part"><p>يعود ثيون إلى دراجونستون، طالبًا مساعدة دينيريس في تحرير يارا، لكنه يكتشف أن دينيريس قد غادرت لمواجهة جيش لانيستر على طريق روزرود. يواجهه جون سنو، ملك الشمال الآن بعد هزيمة رامزي. يسأل ثيون عن صحة سانسا. يمسك جون ثيون من طيات صدر السترة ويخبره بغضب أن حياته لم تنجو إلا منذ أن ساعد في إنقاذ سانسا.</p></section>
+<section class="part"><p>بعد أن استولى جون على وزن ما وراء الجدار، انضم ثيون إلى دينيريس وجون وحاشيتهم أثناء تقديمهم للملكة سيرسي لانيستر كدليل على تهديد السائرين البيض. خلال اللقاء يواجه ثيون يورون الذي يهدد بإعدام يارا إذا لم يركع ثيون له. بالعودة إلى دراغونستون، تحدث ثيون إلى جون، الذي أكد له أن ثيون هو ستارك وجريجوي في نفس الوقت، ويغفر له، ويحثه على العثور على يارا وإنقاذها. مستوحاة من هذا، وتذكر أن يارا كانت الوحيدة التي حاولت تحريره من رامزي، أمر ثيون الناجين من أيرونبورن بمساعدته في تحرير يارا. زعيمهم، حرّاج، يتحدى ثيون وكاد أن يضربه حتى الموت، لكن ثيون في النهاية اكتسب اليد العليا وتغلب على حرّاج بلا معنى. بعد أن استعاد احترام أيرونبورن، يقود ثيون رجاله للعثور على يارا.</p></section>
+<section class="part"><h2>الموسم 8</h2></section>
+<section class="part"><p>يتسلل ثيون ورجاله إلى سفينة يورون وينقذون يارا. تقرر يارا استعادة الجزر الحديدية بينما ينشغل يورون في كينغز لاندينغ، لكنها تمنح ثيون مباركتها للسفر إلى وينترفيل مع رجاله للوقوف مع آل ستاركس ضد وايت ووكرز. يجتمع مجددًا مع Sansa ويتعهد بالولاء لـ House Stark في المعركة الوشيكة.</p></section>
+<section class="part"><p>في مجلس الحرب قبل المعركة، أعلن بران (الذي طور منذ ذلك الحين قدراته في رؤية المساحات الخضراء ليصبح الغراب ثلاثي الأعين) أنه سينتظر في غابة الآلهة لإغراء ملك الليل، قائد السائرين البيض. يتطوع ثيون للدفاع عنه مع Ironborn. أثناء الاستعداد للمعركة، يحاول ثيون الاعتذار لبران عن أخطائه، لكن بران يؤكد له أن أفعاله أعادته في النهاية إلى "وطنه" في وينترفيل.</p></section>
+<section class="part"><p>يدافع ثيون عن بران ضد الموتى الأحياء حتى يصبح الناجي الأخير، ولكن يصل ملك الليل. يشكر بران ثيون، ويهاجم ثيون ملك الليل، لكنه يُقتل بعد أن طعنه ملك الليل برمحه. في أعقاب الليلة الطويلة، تم حرق جثة ثيون مع القتلى في المعركة.</p></section>
+<section class="part"><h2>الاستقبال</h2></section>
+<section class="part"><p>تم اختبار الممثل الإنجليزي ألفي ألين في الأصل لدور جون سنو، وقد تلقى إشادة من النقاد لدوره في دور ثيون جريجوي في المسلسل التلفزيوني، وتم ترشيحه لجائزة أفضل ممثل مساعد في مسلسل درامي لجوائز إيمي برايم تايم لعام 2019.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="ridley-metroid">Ridley (Metroid)</a></div></div></div>
+
+<div class="rate" data-k="theon-greyjoy" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Theon_Greyjoy" target="_blank" rel="noopener">Wikipedia &mdash; Theon Greyjoy</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Theon_Greyjoy" target="_blank" rel="noopener">ويكيبيديا &mdash; Theon Greyjoy</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

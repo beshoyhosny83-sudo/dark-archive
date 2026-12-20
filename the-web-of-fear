@@ -1,0 +1,295 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="The Web of Fear" data-title-ar="The Web of Fear"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Web of Fear &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/the-web-of-fear"><meta property="og:url" content="https://strange-history.pages.dev/the-web-of-fear"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="The Web of Fear"><meta property="og:description" content="Written by writers Henry Lincoln and Mervyn Haisman, the serial is a sequel to 1967 serial The Abominable Snowmen.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Cryptids" data-ar="الكائنات الغامضة">Cryptids</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Cryptids" data-ar="الكائنات الغامضة">Cryptids</div><h1 data-en="The Web of Fear" data-ar="The Web of Fear">The Web of Fear</h1>
+<p class="hook" data-en="The Web of Fear is the fifth serial of the fifth season of the British science fiction television series Doctor Who, first broadcast in six weekly parts from 3 February to 9 March 1968." data-ar="">The Web of Fear is the fifth serial of the fifth season of the British science fiction television series Doctor Who, first broadcast in six weekly parts from 3 February to 9 March 1968.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>11 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,494 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>The Web of Fear is the fifth serial of the fifth season of the British science fiction television series Doctor Who, first broadcast in six weekly parts from 3 February to 9 March 1968. Written by writers Henry Lincoln and Mervyn Haisman, the serial is a sequel to 1967 serial The Abominable Snowmen. The plot concerns the incorporeal Great Intelligence and its robotic Yeti minions invading the London Underground in order to lead the time travelling Second Doctor (Patrick Troughton) into a trap where it can drain the Doctor&#x27;s mind of its knowledge. The Web of Fear marks the first appearance of Nicholas Courtney as Colonel Alistair Lethbridge-Stewart, who would serve as a major recurring character in the series going forward.</p></section>
+<section class="part"><p>The serial was commissioned as a result of then story editor Peter Bryant being highly pleased with The Abominable Snowmen, additionally wanting to feature the Yeti more due to a desire to include more &quot;monsters&quot; in the series. Haisman and Lincoln decided to set the story in the London Underground, wanting the serial&#x27;s events to be close to home for viewers. The Yeti were redesigned after their appearance in the prior serial, giving the creatures a &quot;rougher&quot; appearance. Due to difficulties in scheduling the Underground for filming, the Underground was reconstructed as a set at BBC studios, where most of the serial&#x27;s filming took place.</p></section>
+<section class="part"><p>The serial has been regarded as an iconic serial in the series and has received largely positive reviews from retrospective critics. Following the serial&#x27;s airing, the serial&#x27;s episodes were destroyed, rendering the serial as missing. One episode was recovered in 1978, with four other episodes being recovered in Nigeria in 2013. The serial&#x27;s third episode has not been recovered but was reconstructed via animation for a 2021 physical release of the serial.</p></section>
+<section class="part"><h2>Plot</h2></section>
+<section class="part"><p>The TARDIS lands in a deserted London Underground, with London appearing to be completely abandoned. The elderly Professor Travers (Jack Watling) had previously met the Second Doctor (Patrick Troughton) and his companions forty years earlier in Tibet, where the group had fought off the villainous Great Intelligence; Travers had brought back a robotic Yeti with him, which he recently had accidentally re-activated. The Yeti escaped, and in the following days, London was beset by a deadly web-like fungus. Travers and his daughter Anne (Tina Packer) are working with the British military to try and resolve the situation.</p></section>
+<section class="part"><p>The Doctor and his companions encounter the military, who are trying to stem the spread of the fungus by demolishing tunnels with explosives. The explosives are rendered unable to detonate by a number of Yeti, which allows the Doctor to deduce that the Great Intelligence has returned. Travers is able to convince the military that the Doctor will be able to help them stop the Intelligence. Soon after, the group is joined by Lieutenant-Colonel Lethbridge-Stewart (Nicholas Courtney), who takes command.</p></section>
+<section class="part"><p>The fungus begins to expand into the military&#x27;s explosives stores, rendering them unusable. The Doctor discovers a Yeti-attracting beacon at the scene, indicating to him that someone in the base is working with the Intelligence. The base is attacked by Yeti, killing several soldiers and kidnapping Travers. The Doctor tells the military of the TARDIS, and a group is sent to retrieve it to allow for later escape, though all the soldiers barring Lethbridge-Stewart are killed.</p></section>
+<section class="part"><p>Soon after, Travers, possessed by the Intelligence, arrives at the military&#x27;s base. The Intelligence explains that it seeks to drain the Doctor&#x27;s mind of knowledge. The Doctor appears to submit to the Intelligence, but not before reprogramming a Yeti to aid his allies. Later, the traitor is revealed to be one of the soldiers named Arnold (Jack Woolgar), who has been killed and possessed by the Intelligence. As the Doctor enters a device to have his mind drained, the reprogrammed Yeti attacks Arnold while the others drag the Doctor out of the device and destroy it, which causes the Intelligence to disperse. The Doctor reveals he had intended to use the device to drain the Intelligence, and hence the others&#x27; interference has allowed it to escape back into space. The Doctor and his companions depart in the TARDIS.</p></section>
+<section class="part"><h2>Writing and design</h2></section>
+<section class="part"><p>Story editor Peter Bryant was so greatly pleased by Mervyn Haisman and Henry Lincoln&#x27;s previous serial, The Abominable Snowmen, that Bryant commissioned a sequel for the serial to be produced before The Abominable Snowmen had even aired. Bryant sought to include more &quot;monsters&quot; in the series as he believed they were popular with viewers. The Great Intelligence and its Yeti minions were brought back, with Haisman and Lincoln deciding to set the serial in the London Underground in order to provide a familiar backdrop that would &quot;bring the Doctor&#x27;s adventures far closer to home&quot;. Haisman and Lincoln stated that the Underground also served as a logical location for potential invaders of London to try and control. Bryant soon took over as producer for the series, resulting in Derrick Sherwin taking over as script editor. Sherwin found himself having disagreements with Haisman and Lincoln, who were very protective over their scripts.</p></section>
+<section class="part"><p>For their re-appearance in The Web of Fear, the original Yeti costumes had already started to deteriorate, and many had criticised the &quot;cuddly&quot; Yeti designs. As a result, the next design was made to be &quot;rougher&quot; and had glowing eyes. They used yak hair for their construction, were slightly smaller sized than the originals, and wielded &quot;web guns&quot; to attack, unlike before where they solely used their physical strength. They were constructed by freelance prop builders Jack and John Lowell. An original Yeti costume from The Abominable Snowmen was used briefly in the serial as a display piece in a museum, and the old design was transitioned to the new design during the serial&#x27;s events. Brian Hodgson of the BBC Radiophonic Workshop developed a Yeti roar for the Yetis&#x27; second appearance, created by slowing down the sound of a flushing toilet.</p></section>
+<section class="part"><p>The episode&#x27;s credits are played over a glowing, pulsating web, unlike the usual black screen used for the credits. Stock incidental music is used during the serial as a cost-saving measure, including a theme that was previously used in serials depicting the Cybermen.</p></section>
+<section class="part"><h2>Casting and characters</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Nicholas_Courtney%2C_Invasion_2010_%28cropped%29.jpg/250px-Nicholas_Courtney%2C_Invasion_2010_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Web of Fear marks the first appearance of Nicholas Courtney (pictured in 2010) as Brigadier Lethbridge-Stewart, who later became a recurring character in the series. - Tim Drury, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Nicholas_Courtney%2C_Invasion_2010_%28cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Jack Watling reprises his role of Professor Travers from the previous year&#x27;s The Abominable Snowmen, wearing heavy makeup to make it appear as though Travers has aged significantly. John Levene, who portrays a Yeti in this serial, had previously portrayed a Cyberman in 1967&#x27;s The Moonbase, and would later return to the series as the recurring character Sergeant Benton in the 1970s. Tina Packer portrays Anne Travers in the serial, while Jack Woolgar portrays Arnold. Woolgar also portrays the Intelligence&#x27;s voice, albeit in an uncredited role.</p></section>
+<section class="part"><p>Nicholas Courtney portrays Lethbridge-Stewart in the serial. He previously portrayed the role of Bret Vyon in the 1965 serial The Daleks&#x27; Master Plan. Courtney would later reprise the role of Lethbridge-Stewart in 1968&#x27;s The Invasion and would go on to be a recurring character in the series. David Langton was originally cast as Lethbridge-Stewart, but he pulled out before rehearsals and Courtney (originally cast as the character Captain Knight) was given the part instead. Nicholas Selby was also considered for the role, but he was not interested in it. Maurice Brooks briefly portrays the character via boots seen in the serial&#x27;s second part prior to Courtney&#x27;s first on-screen appearance.</p></section>
+<section class="part"><h2>Filming</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/12/London_1969_%28JOKAMAL2A02-22%29.tif/lossy-page1-250px-London_1969_%28JOKAMAL2A02-22%29.tif.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A London Underground tunnel as pictured in 1969 - Markku Lepola, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:London_1969_%28JOKAMAL2A02-22%29.tif" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The production team originally planned to film in the London Underground; according to the BBC&#x27;s The Fourth Dimension guide, the production team was denied permission, while according to the BBC and The Complete History, the production team would have been forced to pay £200 an hour, with a stipulation to film only between 2 and 5 AM. Designer David Myerscough-Jones thus re-created the tunnels at the BBC studios in such detail that the London Underground reportedly contacted the BBC to accuse them of illegally filming there. The same platform set is re-used for the multiple different platforms featured in the serial, with the signage changed to indicate that the characters were at different platforms. Visual effects for the serial were handled by Ron Oates.</p></section>
+<section class="part"><p>Filming for the serial began in December 1967, with much of it being filmed in BBC&#x27;s Television Film Studios in Ealing. Some location filming was performed for scenes depicting the Yeti fighting the military at an old yard in Covent Garden, with further Yeti shots performed on nearby streets. Filming was done early in the morning on a Sunday, allowing for little crowd control to be needed for filming to commence. The scene in which the Yeti is re-activated by Travers was filmed at the Natural History Museum, London. Oates&#x27;s team completed filming using scale models at the Television Centre, London. Patrick Troughton took a week&#x27;s holiday during the rehearsals and recording of Episode 2. Filming finished in January 1968, with further studio recording concluding the following month.</p></section>
+<section class="part"><p>The serial was directed by Douglas Camfield. Camfield found directing easier than his prior serials, which had been with previous lead actor William Hartnell; Camfield found the current lead, Patrick Troughton, easier to work with. The team ran into problems with the Yeti as several action sequences could not be performed, such as a scene where a Yeti lifts and throws a soldier, due to how heavy the costumes were. Camfield grew to dislike the Yeti as he found them limiting in stories.</p></section>
+<section class="part"><h2>Broadcast and ratings</h2></section>
+<section class="part"><p>^† Episode is missing</p></section>
+<section class="part"><p>As a result of the Yeti&#x27;s popularity and the new design, prior to the airing of The Web of Fear, a special trailer featuring Patrick Troughton in character as the Second Doctor was shown, telling audiences to expect far scarier Yeti in the serial. The trailer was broadcast shortly after the final episode of the prior serial, The Enemy of the World (1967) aired. The Web of Fear was broadcast from 3 February 1968 to 9 March 1968. The serial saw an increase in viewing figures from the prior serial, with The Web of Fear&#x27;s sixth episode resulting in the series featuring in the top forty programs for the first time since September 1967. The serial also garnered a healthy audience appreciation rating, ranging from 51 to 55 across the six episodes.</p></section>
+<section class="part"><p>The videotapes for The Web of Fear were ordered to be destroyed in mid-1969, and they were wiped later that year. A 16 mm telerecording of the first episode was recovered by chance in 1978, when BBC Archive selector Sue Malden found it in a pile of film cans returned from Hong Kong that were waiting to be destroyed. The episode was screened at various events over the years. Copies of the remaining five episodes were found at a relay station in Jos, Nigeria by Philip Morris of Television International Enterprises Archive, and all but one were returned to the BBC archives in 2013; the third episode was lost &quot;en route&quot; during the film cans&#x27; retrieval, with Morris presuming it was sold to a private collector. Morris stated in 2018 that he was &quot;close&quot; to recovering the episode, though in 2020 and 2025, he said he was not certain of its whereabouts and was hoping to have it returned.</p></section>
+<section class="part"><h2>Critical response and analysis</h2></section>
+<section class="part"><p>In the years following The Web of Fear&#x27;s release, the serial has been considered highly iconic, with PopMatters writer J.C. Macek III describing it as a &quot;classic&quot;, while The Daily Telegraph&#x27;s Matthew Sweet described the serial as a &quot;restored fragment of our cultural heritage&quot;. Literary critic John Kenneth Muir considered the story to be highly important to the show as a whole, as it established Lethbridge-Stewart, who would go on to be a major character in the series, as well as a style of alien invasion stories that would be repeated with great success throughout the show&#x27;s run. Writing in The Television Companion, David J Howe and Stephen Walker praised the serial, particularly positively highlighting Camfield&#x27;s direction, Myerscough-Jones&#x27;s set design and the usage of the Yeti as antagonists, with their presence in a familiar environment allowing the Yeti to have increased menace as antagonists. Patrick Mulkern from Radio Times praised Camfield&#x27;s direction, the execution of the paranoia caused by the presence of a traitor, and the well-developed side characters, with Mulkern praising the serial as one of the show&#x27;s best.</p></section>
+<section class="part"><p>Macek highlighted the serial&#x27;s dark lighting, which allowed for the Yeti to act as effective antagonists, though felt the Yeti were not as effective in the scenes shot in above ground in daylight. Christopher Bahn, writing for The A.V. Club, praised the serial&#x27;s tension building, usage of the Yeti, and the character of Lethbridge-Stewart, but he felt the serial&#x27;s ending was weak and let down by the lack of a sequel story. Graeme Burk and Stacey Smith?, writing in the book The Doctors Are In: The Essential and Unofficial Guide to Doctor Who&#x27;s Greatest Time Lord, both considered the serial to be strong, with several highly effective moments. Smith?, however, believed the serial was unable to be experienced the same as when it was first aired due to viewers now knowing that Lethbridge-Stewart could not be a culprit due to his recurring role, while Burk felt that many of the culprits were negative stereotypes of various groups, such as the Jewish and Welsh, and that the fights with the Yeti in the daylight were not done well.</p></section>
+<section class="part"><p>Simon Morgan-Russell, writing in the Journal of Popular Film &amp; Television, opined that the serial served as a representation of anxieties present in the British public at the time of its airing. Morgan-Russell wrote that the serial&#x27;s Underground setting evoked a feeling of familiarity in audiences, and the presence of the Intelligence and the Yeti in such a space served to represent how evils and uncertainties of the time, such as Cold War anxieties and home soil reforms, could invade the familiar and commonplace elements of British life.</p></section>
+<section class="part"><h2>Commercial releases</h2></section>
+<section class="part"><p>A novelisation of this serial, written by Terrance Dicks, was published by Target Books in August 1976, entitled Doctor Who and The Web of Fear. Episode 1 of The Web of Fear, then the only surviving episode of the serial, was released on DVD in 2004 as part of the Lost in Time box set. The serial&#x27;s surviving audio was later released on CD and as an MP3 download by the BBC, with linking narration provided by Frazer Hines.</p></section>
+<section class="part"><p>On 11 October 2013, the recovered episodes were released on iTunes, with episode 3 represented with a tele-snap photo reconstruction accompanied by the surviving off-air soundtrack. The iTunes release would become one of the top ten most downloaded releases of that week. The serial was released on VOD in 2013 and on DVD in 2014, which sold 15,000 units the first week in the UK, a record for the Doctor Who classic series line at the time. A special edition, featuring an animated third episode, was released on DVD and Blu-ray on 16 August 2021. A German-language DVD and Blu-ray edition was released by Polyband on 25 March 2022, featuring optional German narration of the third episode&#x27;s telesnap reconstruction by Dominik Seiler.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>شبكة الخوف هو المسلسل الخامس من الموسم الخامس من مسلسل الخيال العلمي التلفزيوني البريطاني دكتور هو، تم بثه لأول مرة في ستة أجزاء أسبوعية من 3 فبراير إلى 9 مارس 1968. المسلسل من تأليف الكاتبين هنري لينكولن وميرفين هايزمان، وهو تكملة لمسلسل عام 1967 رجال الثلج البغيضون. تتعلق الحبكة بالذكاء العظيم غير المادي وأتباعه الآليين من اليتي الذين يغزون مترو أنفاق لندن من أجل قيادة الوقت الذي يسافر فيه الطبيب الثاني (باتريك تروتون) إلى فخ حيث يمكن أن يستنزف عقل الطبيب من معرفته. يمثل The Web of Fear أول ظهور لنيكولاس كورتني في دور العقيد أليستر ليثبريدج ستيوارت، والذي سيكون بمثابة شخصية متكررة رئيسية في المسلسل من الآن فصاعدا.</p></section>
+<section class="part"><p>تم تكليف المسلسل نتيجة لشعور محرر القصة بيتر براينت بسعادة بالغة رجال الثلج البغيضين، بالإضافة إلى الرغبة في إبراز اليتي أكثر بسبب الرغبة في تضمين المزيد من "الوحوش" في السلسلة. قرر هايزمان ولينكولن وضع القصة في مترو أنفاق لندن، وأرادا أن تكون أحداث المسلسل قريبة من منزل المشاهدين. تم إعادة تصميم اليتي بعد ظهورهم في المسلسل السابق، مما أعطى المخلوقات مظهرًا "أكثر خشونة". بسبب الصعوبات في جدولة مترو الأنفاق للتصوير، أعيد بناء مترو الأنفاق كموقع تصوير في استوديوهات بي بي سي، حيث تم تصوير معظم المسلسل.</p></section>
+<section class="part"><p>يُنظر إلى المسلسل على أنه مسلسل مبدع في السلسلة وقد تلقى مراجعات إيجابية إلى حد كبير من النقاد بأثر رجعي. بعد بث المسلسل، تم تدمير حلقات المسلسل، مما جعل المسلسل مفقودًا. تم استرداد حلقة واحدة في عام 1978، مع استعادة أربع حلقات أخرى في نيجيريا في عام 2013. لم يتم استرداد الحلقة الثالثة من المسلسل ولكن أعيد بناؤها عبر الرسوم المتحركة لإصدار فعلي للمسلسل عام 2021.</p></section>
+<section class="part"><h2>مؤامرة</h2></section>
+<section class="part"><p>تهبط TARDIS في مترو أنفاق لندن المهجورة، حيث تبدو لندن مهجورة تمامًا. كان البروفيسور المسن ترافرز (جاك واتلينج) قد التقى سابقًا بالطبيب الثاني (باتريك تروتون) ورفاقه قبل أربعين عامًا في التبت، حيث قاتلت المجموعة المخابرات العظيمة الشريرة؛ أعاد ترافرز معه روبوتًا آليًا، والذي أعاد تنشيطه مؤخرًا عن طريق الخطأ. هرب اليتي، وفي الأيام التالية، عانت لندن من فطر قاتل يشبه الشبكة. يعمل ترافرز وابنته آن (تينا باكر) مع الجيش البريطاني لمحاولة حل الموقف.</p></section>
+<section class="part"><p>يواجه الطبيب ورفاقه الجيش الذي يحاول وقف انتشار الفطر عن طريق هدم الأنفاق بالمتفجرات. أصبحت المتفجرات غير قادرة على الانفجار بواسطة عدد من اليتي، مما يسمح للطبيب باستنتاج أن الذكاء العظيم قد عاد. يستطيع ترافرز إقناع الجيش بأن الطبيب سيكون قادرًا على مساعدتهم في إيقاف المخابرات. بعد فترة وجيزة، انضم إلى المجموعة المقدم ليثبريدج ستيوارت (نيكولاس كورتني)، الذي يتولى القيادة.</p></section>
+<section class="part"><p>يبدأ الفطر في التوسع في مخازن المتفجرات العسكرية، مما يجعلها غير صالحة للاستعمال. يكتشف الطبيب منارة تجذب اليتي في مكان الحادث، مما يشير له إلى أن أحد الأشخاص في القاعدة يعمل مع المخابرات. تعرضت القاعدة للهجوم من قبل اليتي، مما أسفر عن مقتل العديد من الجنود واختطاف ترافرز. يخبر الطبيب الجيش عن TARDIS، ويتم إرسال مجموعة لاستعادته للسماح بالهروب لاحقًا، على الرغم من مقتل جميع الجنود باستثناء ليثبريدج-ستيوارت.</p></section>
+<section class="part"><p>بعد فترة وجيزة، يصل ترافرز، الذي تسيطر عليه المخابرات، إلى القاعدة العسكرية. توضح المخابرات أنها تسعى إلى استنزاف عقل الطبيب من المعرفة. يبدو أن الطبيب يخضع للمخابرات، ولكن ليس قبل إعادة برمجة اليتي لمساعدة حلفائه. لاحقًا، تم الكشف عن أن الخائن هو أحد الجنود يُدعى أرنولد (جاك وولجار)، الذي قتلته المخابرات واستحوذت عليه. عندما يدخل الطبيب إلى جهاز لاستنزاف عقله، يهاجم اليتي المعاد برمجته أرنولد بينما يسحب الآخرون الطبيب من الجهاز ويدمرونه، مما يتسبب في تشتت الذكاء. يكشف الطبيب أنه كان ينوي استخدام الجهاز لاستنزاف المخابرات، ومن ثم سمح له تدخل الآخرين بالهروب مرة أخرى إلى الفضاء. الطبيب ورفاقه يغادرون في التارديس.</p></section>
+<section class="part"><h2>الكتابة والتصميم</h2></section>
+<section class="part"><p>كان محرر القصة بيتر براينت سعيدًا جدًا بالمسلسل السابق لميرفين هايزمان وهنري لينكولن، رجال الثلج البغيضون، لدرجة أن براينت كلف بتكملة للمسلسل ليتم إنتاجه قبل بث رجال الثلج البغيضين. سعى براينت إلى تضمين المزيد من "الوحوش" في المسلسل لأنه يعتقد أنها تحظى بشعبية لدى المشاهدين. تمت إعادة الذكاء العظيم وأتباعه من اليتي، حيث قرر هايزمان ولينكولن وضع المسلسل في مترو أنفاق لندن من أجل توفير خلفية مألوفة من شأنها أن "تجعل مغامرات الطبيب أقرب بكثير إلى المنزل". ذكر هايزمان ولينكولن أن مترو الأنفاق كان أيضًا بمثابة موقع منطقي للغزاة المحتملين للندن لمحاولة السيطرة عليه. سرعان ما تولى براينت منصب المنتج للمسلسل، مما أدى إلى تولي ديريك شيروين منصب محرر السيناريو. وجد شيروين نفسه على خلاف مع هايسمان ولينكولن، اللذين كانا شديدي الحماية بشأن نصوصهما.</p></section>
+<section class="part"><p>من أجل ظهورهم مرة أخرى في شبكة الخوف، بدأت أزياء اليتي الأصلية في التدهور بالفعل، وانتقد الكثيرون تصميمات اليتي "المحبوبة". ونتيجة لذلك، تم تصميم التصميم التالي ليكون "أكثر خشونة" وله عيون متوهجة. لقد استخدموا شعر الياك في بنائهم، وكان حجمهم أصغر قليلاً من النسخ الأصلية، واستخدموا "بنادق شبكية" للهجوم، على عكس السابق حيث استخدموا قوتهم البدنية فقط. تم بناؤها من قبل بناة الدعامة المستقلين جاك وجون لويل. تم استخدام زي اليتي الأصلي من رجال الثلج البغيضين لفترة وجيزة في المسلسل كقطعة عرض في المتحف، وتم نقل التصميم القديم إلى التصميم الجديد خلال أحداث المسلسل. قام بريان هودجسون من ورشة بي بي سي راديوفونيك بتطوير هدير اليتي للظهور الثاني لليتي، والذي تم إنشاؤه عن طريق إبطاء صوت تدفق المرحاض.</p></section>
+<section class="part"><p>يتم تشغيل اعتمادات الحلقة على شبكة ويب متوهجة ونابضة، على عكس الشاشة السوداء المعتادة المستخدمة في الاعتمادات. يتم استخدام الموسيقى العرضية أثناء المسلسل كإجراء لتوفير التكاليف، بما في ذلك الموضوع الذي تم استخدامه سابقًا في المسلسلات التي تصور رجال الإنترنت.</p></section>
+<section class="part"><h2>الصب والشخصيات</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Nicholas_Courtney%2C_Invasion_2010_%28cropped%29.jpg/250px-Nicholas_Courtney%2C_Invasion_2010_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Web of Fear marks the first appearance of Nicholas Courtney (pictured in 2010) as Brigadier Lethbridge-Stewart, who later became a recurring character in the series. - Tim Drury, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Nicholas_Courtney%2C_Invasion_2010_%28cropped%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يعيد جاك واتلينج دور البروفيسور ترافرز من فيلم The Abominable Snowmen للعام السابق، حيث يرتدي مكياجًا ثقيلًا ليبدو كما لو أن ترافرز قد تقدم في السن بشكل كبير. جون ليفين، الذي يصور اليتي في هذا المسلسل، سبق له أن صور سايبرمان في عام 1967 في The Moonbase، وسيعود لاحقًا إلى المسلسل باعتباره الشخصية المتكررة الرقيب بينتون في السبعينيات. تينا باكر تلعب دور آن ترافرز في المسلسل، بينما يقوم جاك وولغار بدور أرنولد. يصور وولجار أيضًا صوت المخابرات، وإن كان ذلك في دور غير معتمد.</p></section>
+<section class="part"><p>نيكولاس كورتني يصور ليثبريدج ستيوارت في المسلسل. سبق له أن صور دور بريت فيون في مسلسل عام 1965 الخطة الرئيسية لداليكس. كررت كورتني لاحقًا دور ليثبريدج ستيوارت في فيلم The Invasion عام 1968 وستظل شخصية متكررة في المسلسل. تم اختيار David Langton في الأصل كـ Lethbridge-Stewart، لكنه انسحب قبل التدريبات وتم منح كورتني (التي تم تمثيلها في الأصل كشخصية Captain Knight) الجزء بدلاً من ذلك. تم ترشيح نيكولاس سيلبي أيضًا لهذا الدور، لكنه لم يكن مهتمًا به. يصور موريس بروكس الشخصية لفترة وجيزة من خلال الأحذية التي شوهدت في الجزء الثاني من المسلسل قبل ظهور كورتني الأول على الشاشة.</p></section>
+<section class="part"><h2>تصوير</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/12/London_1969_%28JOKAMAL2A02-22%29.tif/lossy-page1-250px-London_1969_%28JOKAMAL2A02-22%29.tif.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>A London Underground tunnel as pictured in 1969 - Markku Lepola, CC BY 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:London_1969_%28JOKAMAL2A02-22%29.tif" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>خطط فريق الإنتاج في الأصل للتصوير في مترو أنفاق لندن؛ وفقًا لدليل البعد الرابع لبي بي سي، تم رفض الإذن لفريق الإنتاج، بينما وفقًا لبي بي سي والتاريخ الكامل، كان فريق الإنتاج مجبرًا على دفع 200 جنيه إسترليني للساعة، مع اشتراط التصوير بين الساعة 2 و5 صباحًا فقط. وهكذا أعاد المصمم David Myerscough-Jones إنشاء الأنفاق في استوديوهات بي بي سي بمثل هذه التفاصيل لدرجة أن مترو أنفاق لندن اتصلت بهيئة الإذاعة البريطانية لاتهامهم بالتصوير بشكل غير قانوني هناك. يتم إعادة استخدام نفس مجموعة المنصات للعديد من المنصات المختلفة الموجودة في المسلسل، مع تغيير اللافتة للإشارة إلى أن الشخصيات كانت على منصات مختلفة. تم التعامل مع التأثيرات المرئية للمسلسل بواسطة رون أوتس.</p></section>
+<section class="part"><p>بدأ تصوير المسلسل في ديسمبر 1967، وتم تصوير جزء كبير منه في استوديوهات الأفلام التليفزيونية التابعة لهيئة الإذاعة البريطانية في إيلينغ. تم تصوير بعض المواقع لمشاهد تصور اليتي وهم يقاتلون الجيش في ساحة قديمة في كوفنت غاردن، مع تصوير المزيد من لقطات اليتي في الشوارع المجاورة. تم التصوير في وقت مبكر من صباح يوم الأحد، مما يسمح بالقليل من السيطرة على الحشود لبدء التصوير. تم تصوير المشهد الذي أعاد فيه ترافرز تنشيط اليتي في متحف التاريخ الطبيعي بلندن. أكمل فريق أوتس التصوير باستخدام نماذج مصغرة في مركز التلفزيون بلندن. أخذ باتريك تروتون إجازة لمدة أسبوع أثناء التدريبات وتسجيل الحلقة الثانية. وانتهى التصوير في يناير 1968، مع انتهاء التسجيل الإضافي في الاستوديو في الشهر التالي.</p></section>
+<section class="part"><p>المسلسل من إخراج دوغلاس كامفيلد. وجد كامفيلد أن الإخراج أسهل من مسلسلاته السابقة، والتي كانت مع الممثل الرئيسي السابق ويليام هارتنيل؛ وجد كامفيلد أن العمل مع البطل الحالي، باتريك تروتون، أسهل. واجه الفريق مشاكل مع اليتي حيث تعذر تنفيذ العديد من تسلسلات الحركة، مثل المشهد الذي يرفع فيه اليتي جنديًا ويرميه، بسبب ثقل الأزياء. نما كامفيلد ليكره اليتي لأنه وجدهم محدودين في القصص.</p></section>
+<section class="part"><h2>البث والتقييمات</h2></section>
+<section class="part"><p>^† الحلقة مفقودة</p></section>
+<section class="part"><p>نتيجة لشعبية اليتي والتصميم الجديد، قبل بث شبكة الخوف، تم عرض مقطع دعائي خاص يظهر باتريك تروتون في شخصية الطبيب الثاني، لإخبار الجماهير أن يتوقعوا يتي أكثر رعبًا في المسلسل. تم بث المقطع الدعائي بعد وقت قصير من بث الحلقة الأخيرة من المسلسل السابق عدو العالم (1967). تم بث شبكة الخوف من 3 فبراير 1968 إلى 9 مارس 1968. شهد المسلسل زيادة في أرقام المشاهدة من المسلسل السابق، حيث أدت الحلقة السادسة من شبكة الخوف إلى ظهور المسلسل في أفضل أربعين برنامجًا لأول مرة منذ سبتمبر 1967. حصل المسلسل أيضًا على تصنيف تقدير جيد من الجمهور، يتراوح من 51 إلى 55 عبر الحلقات الست.</p></section>
+<section class="part"><p>صدر أمر بتدمير أشرطة الفيديو الخاصة بـ The Web of Fear في منتصف عام 1969، وتم مسحها في وقت لاحق من ذلك العام. تم استرداد تسجيل عن بعد للحلقة الأولى بحجم 16 ملم عن طريق الصدفة في عام 1978، عندما عثرت سو مالدن، مُحددة أرشيف بي بي سي، على التسجيل في كومة من علب الأفلام التي تم إرجاعها من هونج كونج والتي كانت في انتظار تدميرها. تم عرض الحلقة في مناسبات مختلفة على مر السنين. تم العثور على نسخ من الحلقات الخمس المتبقية في محطة ترحيل في جوس، نيجيريا بواسطة فيليب موريس من أرشيف المؤسسات التليفزيونية الدولية، وتم إرجاعها جميعًا باستثناء واحدة إلى أرشيفات بي بي سي في عام 2013؛ ضاعت الحلقة الثالثة "في الطريق" أثناء استرجاع علب الفيلم، مع افتراض موريس أنها بيعت إلى جامع خاص. صرح موريس في عام 2018 أنه "قريب" من استعادة الحلقة، رغم أنه قال في عامي 2020 و2025 إنه غير متأكد من مكان وجودها ويأمل في استعادتها.</p></section>
+<section class="part"><h2>الاستجابة الحرجة والتحليل</h2></section>
+<section class="part"><p>في السنوات التي أعقبت إصدار The Web of Fear، اعتبر المسلسل مبدعًا للغاية، حيث وصفه كاتب PopMatters J. C. Macek III بأنه "كلاسيكي"، بينما وصف ماثيو سويت من The Daily Telegraph المسلسل بأنه "جزء مستعاد من تراثنا الثقافي". اعتبر الناقد الأدبي جون كينيث موير أن القصة ذات أهمية كبيرة للمسلسل ككل، حيث أسست ليثبريدج ستيوارت، التي ستصبح شخصية رئيسية في المسلسل، بالإضافة إلى أسلوب قصص الغزو الفضائي التي ستتكرر بنجاح كبير طوال فترة العرض. في كتابتهما The Television Companion، أشاد David J Howe وStephen Walker بالمسلسل، وسلطا الضوء بشكل خاص على اتجاه Camfield، وتصميم مجموعة Myerscough-Jones واستخدام اليتي كخصوم، مع وجودهم في بيئة مألوفة مما يسمح لليتي بزيادة الخطر كخصوم. أشاد باتريك مولكيرن من راديو تايمز بتوجيه كامفيلد، وتنفيذ جنون العظمة الناجم عن وجود خائن، والشخصيات الجانبية المتطورة، حيث أشاد مولكيرن بالمسلسل باعتباره أحد أفضل المسلسلات في العرض.</p></section>
+<section class="part"><p>سلط ماسيك الضوء على الإضاءة المظلمة للمسلسل، والتي سمحت لليتي بالعمل كخصوم فعالين، على الرغم من شعوره بأن اليتي لم يكن فعالاً في المشاهد التي تم تصويرها فوق الأرض في وضح النهار. كريستوفر بان، يكتب لـ The A.V. A. V. النادي، أشاد ببناء التوتر في المسلسل، واستخدام اليتي، وشخصية ليثبريدج ستيوارت، لكنه شعر أن نهاية المسلسل كانت ضعيفة ومخيبة للآمال بسبب عدم وجود قصة تكميلية. غرايم بيرك وستايسي سميث؟، يكتبان في كتاب الأطباء موجودون: الدليل الأساسي وغير الرسمي للطبيب الذي أعظم وقت لورد، كلاهما اعتبر المسلسل قويًا، مع عدة لحظات فعالة للغاية. ومع ذلك، يعتقد سميث أنه لم يكن من الممكن تجربة المسلسل بنفس الطريقة التي كان عليها عندما تم بثه لأول مرة نظرًا لأن المشاهدين يعرفون الآن أن ليثبريدج-ستيوارت لا يمكن أن يكون الجاني بسبب دوره المتكرر، في حين شعر بورك أن العديد من الجناة كانوا عبارة عن صور نمطية سلبية لمجموعات مختلفة، مثل اليهود والويلزيين، وأن المعارك مع اليتي في وضح النهار لم تكن جيدة.</p></section>
+<section class="part"><p>رأى سايمون مورغان راسل، الذي يكتب في مجلة السينما والتلفزيون الشعبي، أن المسلسل كان بمثابة تمثيل للقلق الموجود لدى الجمهور البريطاني وقت بثه. كتب مورغان راسل أن أحداث المسلسل تحت الأرض أثارت شعورًا بالألفة لدى المشاهدين، كما أن وجود المخابرات واليتي في مثل هذا المكان كان بمثابة تمثيل لكيفية غزو الشرور والشكوك في ذلك الوقت، مثل مخاوف الحرب الباردة وإصلاحات التربة المنزلية، للعناصر المألوفة والمألوفة للحياة البريطانية.</p></section>
+<section class="part"><h2>الإصدارات التجارية</h2></section>
+<section class="part"><p>رواية لهذا المسلسل كتبها تيرانس ديكس، وتم نشرها بواسطة Target Books في أغسطس 1976، بعنوان Doctor Who and The Web of Fear. تم إصدار الحلقة الأولى من The Web of Fear، الحلقة الوحيدة الباقية من المسلسل، على قرص DVD في عام 2004 كجزء من مجموعة الصناديق Lost in Time. تم إصدار الصوت الباقي من المسلسل لاحقًا على قرص مضغوط وكتنزيل MP3 بواسطة بي بي سي، مع ربط السرد المقدم من فريزر هاينز.</p></section>
+<section class="part"><p>في 11 أكتوبر 2013، تم إصدار الحلقات المستردة على iTunes، مع تمثيل الحلقة 3 بإعادة بناء الصورة عن بعد مصحوبة بالموسيقى التصويرية الباقية خارج الهواء. سيصبح إصدار iTunes واحدًا من أفضل عشرة إصدارات تم تنزيلها في ذلك الأسبوع. تم إصدار المسلسل على VOD في عام 2013 وعلى DVD في عام 2014، والذي باع 15000 وحدة في الأسبوع الأول في المملكة المتحدة، وهو رقم قياسي لخط سلسلة Doctor Who الكلاسيكية في ذلك الوقت. تم إصدار إصدار خاص يضم حلقة ثالثة من الرسوم المتحركة على DVD وBlu-ray في 16 أغسطس 2021. تم إصدار إصدار DVD وBlu-ray باللغة الألمانية بواسطة Polyband في 25 مارس 2022، والذي يتضمن رواية ألمانية اختيارية لإعادة بناء telesnap للحلقة الثالثة بواسطة دومينيك سيلر.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="terror-of-the-zygons">Terror of the Zygons</a></div></div></div>
+
+<div class="rate" data-k="the-web-of-fear" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/The_Web_of_Fear" target="_blank" rel="noopener">Wikipedia &mdash; The Web of Fear</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/The_Web_of_Fear" target="_blank" rel="noopener">ويكيبيديا &mdash; The Web of Fear</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

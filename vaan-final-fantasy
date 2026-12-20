@@ -1,0 +1,261 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Vaan (Final Fantasy)" data-title-ar="Vaan (Final Fantasy)"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vaan (Final Fantasy) &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/vaan-final-fantasy"><meta property="og:url" content="https://strange-history.pages.dev/vaan-final-fantasy"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Vaan (Final Fantasy)"><meta property="og:description" content="Created by Yasumi Matsuno and designed by Akihiko Yoshida, he is the main protagonist of Final Fantasy XII.">
+<meta property="og:type" content="article"><meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Pirates" data-ar="القراصنة">Pirates</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Pirates" data-ar="القراصنة">Pirates</div><h1 data-en="Vaan (Final Fantasy)" data-ar="Vaan (Final Fantasy)">Vaan (Final Fantasy)</h1>
+<p class="hook" data-en="Vaan (Japanese: ヴァン, Hepburn: Van) is a character in the Final Fantasy series from Square Enix." data-ar="">Vaan (Japanese: ヴァン, Hepburn: Van) is a character in the Final Fantasy series from Square Enix.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>7 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>1,751 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Vaan (Japanese: ヴァン, Hepburn: Van) is a character in the Final Fantasy series from Square Enix. Created by Yasumi Matsuno and designed by Akihiko Yoshida, he is the main protagonist of Final Fantasy XII. Final Fantasy XII establishes Vaan as an orphaned teenager from Rabanastre who dreams of becoming a sky pirate. He and his best friend Penelo join Dalmasca Princess Ashe in her fight against the tyranny of the Archadian Empire. Vaan also takes a more active role in the sequel Final Fantasy XII: Revenant Wings and has also been featured in few Final Fantasy crossover games.</p></section>
+<section class="part"><p>Vaan was conceptualized as the main character for Final Fantasy XII in order to contrast the older hero from Square&#x27;s previous title Vagrant Story as a result of negative feedback received by fans. Critical reception to Vaan&#x27;s character has been mixed as a result of his lack of involvement with Final Fantasy XII&#x27;s plot, although various video game publications still found him likable.</p></section>
+<section class="part"><h2>Appearances</h2></section>
+<section class="part"><p>Vaan was first introduced in the 2004 crossover board game Itadaki Street Special for the PlayStation 2. He also appears in Itadaki Street Portable for the PlayStation Portable.</p></section>
+<section class="part"><p>The protagonist of Final Fantasy XII, Vaan is a 17-year-old orphaned street urchin who lost his parents in a plague when he was 12 years old. His only brother, Reks, died two years prior to the start of the game, during the Archadian invasion of Dalmasca. He makes a living as Migelo&#x27;s assistant, running various errands for him, while at the same time pickpocketing from Archadian soldiers while claiming to take back what is Dalmasca&#x27;s. He is a cheerful and energetic boy. Vaan dreams of someday becoming a sky pirate in command of his own airship. He trains to meet this goal by killing dire rats in the sewers of Rabanastre on a daily basis, for which Dalan gave him the nickname &quot;Vaan Ratsbane&quot;. Despite nominally being the protagonist, the majority of the game focuses on the events and conflicts of the world as a whole and of Ashe, rather than Vaan&#x27;s individual problems, with his character instead used as a narrative device to allow the player to follow the events as an outside observer. During the course of the game, Vaan comes to understand that he has spent his time running from his problems and blaming the Archadian empire for them, rather than moving on with his life after his brother and parents&#x27; deaths. Vaan ends the game as a sky pirate, traveling the world along with Penelo. He also reprises his role from Final Fantasy XII in the manga adaptation by Gin Amou.</p></section>
+<section class="part"><p>During the events of Final Fantasy XII: Revenant Wings, Vaan becomes captain of the Airship Galbana and uses it to travel to Lemurés, meeting old friends while making new ones. By Final Fantasy Tactics A2: Grimoire of the Rift Vaan&#x27;s and Penelo&#x27;s adventures take them to the Jylland region of Ivalice, where they get caught up in events surrounding Clan Gully and a boy from another world named Luso Clemens, eventually joining up with the clan for a time.</p></section>
+<section class="part"><p>Vaan also appears in the PlayStation Portable fighting game, Dissidia 012 Final Fantasy, as one of Cosmos&#x27; warriors who seek to eliminate creatures known as Maninkins. He returns in the game&#x27;s sequel, Dissidia NT, as one of Materia&#x27;s champions. He is also featured in the rhythm game Theatrhythm Final Fantasy and its sequels, Curtain Call and Final Bar Line, as the main character representing Final Fantasy XII.</p></section>
+<section class="part"><h2>Concept and creation</h2></section>
+<section class="part"><p>Yasumi Matsuno added Vaan and Penelo to be male and female avatar characters for the player in Final Fantasy XII. They would see and learn about Ivalice in sync with the player over the course of the game but would not be deeply connected to the story. The development team explained that their previous game, Vagrant Story, which featured a &quot;strong man in his prime&quot; as the protagonist had been unsuccessful and unpopular; the change regarding Final Fantasy XII from a &quot;big and tough&quot; protagonist to a more effeminate one was thus decided after targeting demographics were considered. Although originally conceived as more &quot;rugged&quot;, Vaan was changed during development of the game to be more effeminate after &quot;taking into consideration the target demographic&quot;. He was designed by character designer Akihiko Yoshida to look Asian. In response to criticism from Western fans regarding Vaan&#x27;s design executive producer Akitoshi Kawazu noted that while several members from the development team were not feeling Vaan was the right main character owing to his young age, it was common for Japanese RPG to start with an inexperienced characters who grow across the game.</p></section>
+<section class="part"><p>Motomu Toriyama, the writer and director of Final Fantasy XII: Revenant Wings, picked Vaan as his favourite character in the game. In the making of the high-definition of XII, the staff reflected on how &quot;weak&quot; and unreliable he was in the original game. However, they jokingly discussed together that ten years later, he could become more appealing than Balthier, a character Square found appealing. Wanting characters who could appeal to long-term fans and new fans, the team incorporated Vaan and Penelo in Final Fantasy Tactics A2: Grimoire of the Rift. Vaan&#x27;s appearance, which was supposed to mirror that of Balthier, was suggested by Hiroaki Kato. In Dissidia, he is featured in his Final Fantasy XII design, while alternative ones depict him as in Final Fantasy Tactics A2: Grimoire of the Rift, a new one by Yoshitaka Amano and another one featuring him as sea pirate by Akihiko Yoshida. Another Final Fantasy XII centered-title, only known as Fortress, was in plans by Square Enix but was cancelled; in this video game, Vaan would remain with Penelo and live quiet lives due to the plot being more focused on other characters from the previous games, most notably Ashe, Larsa and Basch.</p></section>
+<section class="part"><p>Vaan was voiced in Final Fantasy XII by Bobby Edner in English and by Kouhei Takeda in Japanese. With the casting of Takeda for the voice acting and motion capture, Vaan became a little less feminine and more &quot;active, upbeat bright and positive&quot; than planned. In the making of the English version, some lines involving Vaan had to be changed for its release but without the loss of the real information. When asked how he compares to other Final Fantasy protagonists, Hideo Minaba said that due in part to being designed by a different character designer than before, he did not feel he could be compared to any other Final Fantasy character. Vaan&#x27;s inclusion in Dissidia 012 met difficulties due to the fact Takeda was busy with other works to voice him. However, following a Japanese popularity survey, the staff in charge hired Kenshō Ono to replace Takeda as fans wanted him to appear in Dissidia 012. Edner&#x27;s portrayal of Vaan has been met with mostly positive reception. Cavin Smith praised his acting, stating that he sounds like an actual teenager without sounding whiny. Agustin praised the developers for giving Vaan a voice actor, commenting that it prevents any awkward silences from a silent protagonist. He added however that Vaan is &quot;decidedly quiet&quot;, owing to many of the conversations not requiring his input, which Agustin called a &quot;brilliant interactive storytelling device&quot;.</p></section>
+<section class="part"><h2>Reception</h2></section>
+<section class="part"><p>The similarities between Vaan&#x27;s design and that of Tetsuya Nomura&#x27;s characters have been criticized, which artist Akihiko Yoshida noted was likely due to the similar colours used. In the book Final Fantasy and Philosophy: The Ultimate Walkthrough, he is described by Greg Littmann as a pick pocket and, unlike many of Final Fantasy&#x27;s protagonists, lacking in a &quot;sense of honesty and justice&quot;. G4 TV editor Greg Orlando described him as &quot;eminently likable&quot; due to the game&#x27;s focus on &quot;political intrigue&quot; and Vaan trying to understand it all. Cyril Lachel of GamingNexus said that while he was not a fan of Vaan, he was surprised by how his story turned out. 1UP.com editor Andrew Pfister stated that while everyone was expecting to hate what he describes as an &quot;angsty teen&quot;, this is &quot;tempered by the presence of Balthier and Basch&quot;, two fellow characters. Kotaku&#x27;s Jason Schreier considered Vaan and Penelo the game&#x27;s weak points as they compared them with other characters such as Balthier and Asche whose actions were &quot;interesting&quot;. Christian Nutt of GamesRadar made fun of the character in an article about the best Final Fantasy heroes stating that Vaan would definitely not be included. Meanwhile, USGamer simply described him as a stereotypical character often seen in anime series aimed at young people. Schreier went harsher, to the point of making a podcast titled &quot;Vaan Really Sucks&quot; as he and his partner interacted about video games. He was compared with other kind heroes in the franchise, including Zidane Tribal from Final Fantasy IX and Tidus from Final Fantasy X, because they appear to be less prominent in the main narrative than other featured characters.</p></section>
+<section class="part"><p>Play.tm editor Andrew Macarthy described Vaan as an &quot;undescribing figure&quot;. Eurogamer editor Rob Fahey opined that while &quot;players may initially be somewhat dismayed to find themselves largely following around the cheerful prettyboy Vaan&quot;, the game introduces new characters who &quot;fill out the cast superbly&quot;. Daily Collegian was harsher to the point of listing him as one of the most useless characters in the franchise due to his lack of appeal most notably in comparison to the party members from his game. Worthplaying editor Agustin described the set-up as being &quot;Dragon Quest-like&quot;, and that while he acts as a vehicle for players to view the plot through, he compared him to critically acclaimed characters Crono and Link from the Chrono Trigger and The Legend of Zelda series respectively.</p></section>
+<section class="part"><p>When it came to designs, Vaan was often criticized. GameSpot editor Greg Kasavin described Vaan as the &quot;token androgynous male lead&quot;, also describing him as an &quot;Aladdin-type&quot;. His design change from Final Fantasy XII to Revenant Wings was criticized by RPGFan editor Patrick Gann, for going from a teenage design to what appears to be the design of a 10-year-old Vaan. In the book La Légende Final Fantasy XII et Ivalice, Rémi Lopez noted that Vaan is a character with a chaotic creation that brought him chance to the throne as the main protagonist without affecting his attributes. Lopez further stated that, despite having the cheerful naiveté specific to many Japanese RPG protagonists, Vaan does not lack certain character depth; even while being a 15-year-old that knows nothing of the outside world, he was able to befriend characters of different ages, who saw in him qualities of a leader despite his youth.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>فان (اليابانية: ヴァン، هيبورن: فان) هي شخصية في سلسلة فاينل فانتسي من سكوير إنيكس. ابتكرها ياسومي ماتسونو وصممها أكيهيكو يوشيدا، وهو بطل الرواية الرئيسي في فاينل فانتسي XII. يؤسس Final Fantasy XII Vaan كمراهق يتيم من Rabanastre يحلم بأن يصبح قرصانًا في السماء. ينضم هو وصديقه المفضل بينيلو إلى أميرة دلماسكا آش في معركتها ضد طغيان الإمبراطورية الأركادية. يلعب Vaan أيضًا دورًا أكثر نشاطًا في التكملة Final Fantasy XII: Revenant Wings وقد ظهر أيضًا في عدد قليل من ألعاب Final Fantasy المتقاطعة.</p></section>
+<section class="part"><p>تم تصور Vaan على أنه الشخصية الرئيسية لـ Final Fantasy XII من أجل مقارنة البطل الأكبر من عنوان Square السابق Vagrant Story نتيجة لردود الفعل السلبية التي تلقاها المعجبون. كان الاستقبال النقدي لشخصية Vaan مختلطًا نتيجة عدم مشاركته في مؤامرة Final Fantasy XII، على الرغم من أن العديد من منشورات ألعاب الفيديو لا تزال تجده محبوبًا.</p></section>
+<section class="part"><h2>المظاهر</h2></section>
+<section class="part"><p>تم تقديم Vaan لأول مرة في لعبة اللوحة المتقاطعة عام 2004 Itadaki Street Special لجهاز PlayStation 2. كما ظهر في Itadaki Street Portable لجهاز PlayStation Portable.</p></section>
+<section class="part"><p>بطل الرواية فاينل فانتسي XII، فان هو فتى يتيم يبلغ من العمر 17 عامًا فقد والديه في الطاعون عندما كان عمره 12 عامًا. توفي شقيقه الوحيد، ريكس، قبل عامين من بدء اللعبة، أثناء الغزو الأركاديان لدالماسكا. إنه يكسب عيشه كمساعد ميجيلو، حيث يقوم بمهام مختلفة له، بينما في نفس الوقت ينشل الجنود الأركاديين بينما يدعي استعادة ما هو لدالماسكا. إنه فتى مرح وحيوي. يحلم فان بأن يصبح يومًا ما قرصانًا في السماء يقود منطادًا خاصًا به. يتدرب لتحقيق هذا الهدف عن طريق قتل الفئران الرهيبة في مجاري راباناستر بشكل يومي، ولهذا أطلق عليه دالان لقب "فان راتسبان". على الرغم من كونه بطل الرواية اسميًا، تركز غالبية اللعبة على الأحداث والصراعات في العالم ككل وعلى آش، بدلاً من مشاكل فان الفردية، مع استخدام شخصيته بدلاً من ذلك كأداة سردية للسماح للاعب بمتابعة الأحداث كمراقب خارجي. أثناء سير اللعبة، يدرك فان أنه أمضى وقته في الهروب من مشاكله وإلقاء اللوم على الإمبراطورية الأركادية بسببها، بدلاً من المضي قدمًا في حياته بعد وفاة أخيه ووالديه. ينهي فان اللعبة باعتباره قرصان السماء، ويسافر حول العالم مع بينيلو. كما أنه يعيد تمثيل دوره من Final Fantasy XII في نسخة المانجا التي كتبها Gin Amou.</p></section>
+<section class="part"><p>خلال أحداث Final Fantasy XII: Revenant Wings، أصبح Vaan قائدًا للمنطاد Galbana ويستخدمه للسفر إلى Lemurés، لمقابلة الأصدقاء القدامى أثناء تكوين صداقات جديدة. بواسطة Final Fantasy Tactics A2: تأخذهم مغامرات Grimoire of the Rift Vaan's وPenelo إلى منطقة Jylland في Ivalice، حيث ينخرطون في الأحداث المحيطة بـ Clan Gully وصبي من عالم آخر يُدعى Luso Clemens، وانضموا في النهاية إلى العشيرة لبعض الوقت.</p></section>
+<section class="part"><p>يظهر Vaan أيضًا في لعبة القتال PlayStation Portable، Dissidia 012 Final Fantasy، كأحد محاربي Cosmos الذين يسعون إلى القضاء على الكائنات المعروفة باسم Maninkins. يعود في تكملة اللعبة، Dissidia NT، كأحد أبطال Materia. لقد ظهر أيضًا في لعبة الإيقاع Theatrisk Final Fantasy وتوابعها، Curtain Call وFinal Bar Line، باعتباره الشخصية الرئيسية التي تمثل Final Fantasy XII.</p></section>
+<section class="part"><h2>المفهوم والإبداع</h2></section>
+<section class="part"><p>أضاف ياسومي ماتسونو Vaan و Penelo ليكونا شخصيتين رمزيتين من الذكور والإناث للاعب في Final Fantasy XII. سوف يرون Ivalice ويتعلمون عنه بالتزامن مع اللاعب على مدار اللعبة ولكنهم لن يكونوا مرتبطين بعمق بالقصة. أوضح فريق التطوير أن لعبتهم السابقة، قصة فاغرانت، والتي ظهرت فيها "رجل قوي في مقتبل العمر" حيث كان بطل الرواية غير ناجحة ولا تحظى بشعبية؛ وهكذا تم تحديد التغيير المتعلق بـ Final Fantasy XII من بطل الرواية "الكبير والقوي" إلى بطل أكثر مخنثًا بعد أخذ استهداف التركيبة السكانية بعين الاعتبار. على الرغم من أنه تم تصورها في الأصل على أنها أكثر "وعرة"، فقد تم تغيير Vaan أثناء تطوير اللعبة لتكون أكثر أنوثة بعد "أخذ التركيبة السكانية المستهدفة في الاعتبار". تم تصميمه من قبل مصمم الشخصيات أكيهيكو يوشيدا ليبدو آسيويًا. ردًا على انتقادات المعجبين الغربيين فيما يتعلق بالمنتج التنفيذي لتصميم Vaan، أشار أكيتوشي كاوازو إلى أنه في حين أن العديد من أعضاء فريق التطوير لم يشعروا بأن Vaan هو الشخصية الرئيسية الصحيحة بسبب صغر سنه، كان من الشائع أن تبدأ لعبة تقمص الأدوار اليابانية بشخصيات عديمة الخبرة تنمو عبر اللعبة.</p></section>
+<section class="part"><p>Motomu Toriyama، كاتب ومخرج Final Fantasy XII: Revenant Wings، اختار Vaan باعتباره شخصيته المفضلة في اللعبة. في صنع الدقة العالية للعبة XII، فكر طاقم العمل في مدى "ضعفه" وعدم موثوقيته في اللعبة الأصلية. ومع ذلك، فقد ناقشوا معًا مازحين أنه بعد عشر سنوات، يمكن أن يصبح أكثر جاذبية من بالثير، وهي شخصية وجدها سكوير جذابة. نظرًا لرغبته في الحصول على شخصيات يمكنها جذب المعجبين على المدى الطويل والمشجعين الجدد، قام الفريق بدمج Vaan وPenelo في Final Fantasy Tactics A2: Grimoire of the Rift. مظهر فان، الذي كان من المفترض أن يعكس مظهر بالثير، اقترحه هيرواكي كاتو. في ديسيديا، ظهر في تصميم Final Fantasy XII، بينما تصوره التصاميم البديلة كما في Final Fantasy Tactics A2: Grimoire of the Rift، تصميم جديد ليوشيتاكا أمانو وآخر يظهره على أنه قرصان بحري بواسطة أكيهيكو يوشيدا. عنوان مركزي آخر لـ Final Fantasy XII، يُعرف فقط باسم Fortress، كان ضمن خطط Square Enix ولكن تم إلغاؤه؛ في لعبة الفيديو هذه، سيبقى Vaan مع Penelo ويعيش حياة هادئة نظرًا لكون الحبكة أكثر تركيزًا على شخصيات أخرى من الألعاب السابقة، وأبرزها Ashe وLarsa وBasch.</p></section>
+<section class="part"><p>تم التعبير عن Vaan في Final Fantasy XII بواسطة Bobby Edner باللغة الإنجليزية وبواسطة Kouhei Takeda باللغة اليابانية. مع اختيار تاكيدا للتمثيل الصوتي والتقاط الحركة، أصبح فان أقل أنوثة قليلاً وأكثر "نشاطًا وتفاؤلًا ومشرقًا وإيجابيًا" مما كان مخططًا له. أثناء إعداد النسخة الإنجليزية، كان لا بد من تغيير بعض الأسطر التي تتضمن Vaan لإصدارها ولكن دون فقدان المعلومات الحقيقية. عندما سُئل عن كيفية مقارنته بأبطال Final Fantasy الآخرين، قال Hideo Minaba إنه نظرًا لتصميمه بواسطة مصمم شخصيات مختلف عن ذي قبل، فإنه لا يشعر أنه يمكن مقارنته بأي شخصية أخرى من شخصيات Final Fantasy. واجه إدراج Vaan في Dissidia 012 صعوبات بسبب حقيقة أن Takeda كان مشغولاً بأعمال أخرى للتعبير عنه. ومع ذلك، بعد استطلاع للرأي الياباني، قام الموظفون المسؤولون بتعيين كينشو أونو ليحل محل تاكيدا حيث أراد المعجبون أن يظهر في ديسيديا 012. وقد قوبل تصوير إدنر لفان باستقبال إيجابي في الغالب. أشاد كافين سميث بتمثيله، مشيرًا إلى أنه يبدو وكأنه مراهق حقيقي دون أن يبدو متذمرًا. أشاد Agustin بالمطورين لإعطاء Vaan ممثلًا صوتيًا، وعلق قائلاً إنه يمنع أي صمت محرج من بطل الرواية الصامت. وأضاف مع ذلك أن فان "هادئ تمامًا"، نظرًا لأن العديد من المحادثات لا تتطلب مدخلاته، والتي وصفها أوغستين بأنها "أداة تفاعلية رائعة لسرد القصص".</p></section>
+<section class="part"><h2>الاستقبال</h2></section>
+<section class="part"><p>تم انتقاد أوجه التشابه بين تصميم فان وتصميم شخصيات تيتسويا نومورا، وهو ما أشار الفنان أكيهيكو يوشيدا إلى أنه من المحتمل أن يكون بسبب الألوان المماثلة المستخدمة. في كتاب Final Fantasy and Philosophy: The Ultimate Walkthrough، وصفه جريج ليتمان بأنه جيب صغير، وعلى عكس العديد من أبطال Final Fantasy، يفتقر إلى "الإحساس بالصدق والعدالة". وصفه محرر G4 TV جريج أورلاندو بأنه "محبوب للغاية" بسبب تركيز اللعبة على "المكائد السياسية" ومحاولة فان فهم كل شيء. قال سيريل لاشيل من GamingNexus إنه على الرغم من أنه لم يكن معجبًا بـ Vaan، إلا أنه فوجئ بكيفية ظهور قصته. صرح محرر 1UP.com أندرو فيستر أنه بينما كان الجميع يتوقع أن يكره ما وصفه بـ "المراهق الغاضب"، فإن هذا "يخفف من وجود بالثير وباش"، وهما شخصيتان زميلتان. Kotaku's Jason Schreier اعتبر Vaan و Penelo نقاط الضعف في اللعبة حيث قارناهما بشخصيات أخرى مثل Balthier و Asche الذين كانت تصرفاتهم "مثيرة للاهتمام". سخر كريستيان نات من GamesRadar من الشخصية في مقال عن أفضل أبطال Final Fantasy مشيرًا إلى أنه لن يتم تضمين Vaan بالتأكيد. وفي الوقت نفسه، وصفه موقع USGamer ببساطة بأنه شخصية نمطية غالبًا ما تُرى في مسلسلات الرسوم المتحركة التي تستهدف الشباب. ذهب شراير بشكل أكثر قسوة إلى حد إنشاء بودكاست بعنوان "Vaan حقا تمتص" حيث كان هو وشريكه يتفاعلان حول ألعاب الفيديو. تمت مقارنته بأبطال آخرين في الامتياز، بما في ذلك Zidane Tribal من Final Fantasy IX وTidus من Final Fantasy X، لأنهم يبدون أقل بروزًا في السرد الرئيسي من الشخصيات المميزة الأخرى.</p></section>
+<section class="part"><p>Play.tm وصف المحرر أندرو ماكارثي فان بأنه "شخصية لا توصف". رأى محرر Eurogamer Rob Fahey أنه على الرغم من أن "اللاعبين قد يشعرون بالفزع إلى حد ما في البداية عندما يجدون أنفسهم يتابعون إلى حد كبير الصبي الجميل المبهج Vaan"، فإن اللعبة تقدم شخصيات جديدة "تملأ طاقم الممثلين بشكل رائع". كان Daily Collegian أكثر قسوة لدرجة إدراجه كواحد من أكثر الشخصيات عديمة الفائدة في الامتياز بسبب افتقاره إلى الجاذبية على الأخص مقارنة بأعضاء المجموعة من لعبته. وصف محرر Worthplaying Agustin الإعداد بأنه "شبيه بـ Dragon Quest"، وأنه بينما يعمل كوسيلة للاعبين لمشاهدة الحبكة من خلالها، فقد قارنه بالشخصيات التي نالت استحسان النقاد Crono و Link من سلسلة Chrono Trigger و The Legend of Zelda على التوالي.</p></section>
+<section class="part"><p>عندما يتعلق الأمر بالتصاميم، كثيرًا ما تعرض فان للانتقاد. وصف محرر GameSpot جريج كاسافين فان بأنه "القائد الذكوري المخنث"، واصفًا إياه أيضًا بأنه "من نوع علاء الدين". تم انتقاد تغيير تصميمه من Final Fantasy XII إلى Revenant Wings من قبل محرر RPGFan باتريك جان، لانتقاله من تصميم المراهقين إلى ما يبدو أنه تصميم Vaan البالغ من العمر 10 سنوات. في كتاب La Légende Final Fantasy XII et Ivalice، أشار ريمي لوبيز إلى أن فان هي شخصية ذات خلق فوضوي أتاح له الفرصة للعرش بصفته بطل الرواية الرئيسي دون التأثير على سماته. صرح لوبيز أيضًا أنه على الرغم من السذاجة المبهجة الخاصة بالعديد من أبطال ألعاب تقمص الأدوار اليابانية، إلا أن فان لا يفتقر إلى عمق معين في الشخصية؛ فحتى وهو في الخامسة عشرة من عمره ولا يعرف شيئًا عن العالم الخارجي، استطاع أن يصادق شخصيات من مختلف الأعمار، ممن رأوا فيه صفات القائد رغم صغر سنه.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="tony-tony-chopper">Tony Tony Chopper</a></div></div></div>
+
+<div class="rate" data-k="vaan-final-fantasy" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Vaan_(Final_Fantasy)" target="_blank" rel="noopener">Wikipedia &mdash; Vaan (Final Fantasy)</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Wikimedia Commons.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Vaan_(Final_Fantasy)" target="_blank" rel="noopener">ويكيبيديا &mdash; Vaan (Final Fantasy)</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Wikimedia Commons.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

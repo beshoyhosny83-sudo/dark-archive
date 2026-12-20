@@ -1,0 +1,277 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Wythenshawe Hall" data-title-ar="Wythenshawe Hall"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wythenshawe Hall &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/wythenshawe-hall"><meta property="og:url" content="https://strange-history.pages.dev/wythenshawe-hall"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Wythenshawe Hall"><meta property="og:description" content="Built for Robert Tatton, it was home to the Tatton family for almost 400 years.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/f/fa/Wyhtenshawe_Hall_in_2005.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Great fires" data-ar="الحرائق الكبرى">Great fires</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Wyhtenshawe_Hall_in_2005.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Great fires" data-ar="الحرائق الكبرى">Great fires</div><h1 data-en="Wythenshawe Hall" data-ar="Wythenshawe Hall">Wythenshawe Hall</h1>
+<p class="hook" data-en="Wythenshawe Hall is a 16th-century timber-framed historic house and former manor house in Wythenshawe, Manchester, England, 5 miles (8.0 km) south of the city centre in Wythenshawe Park." data-ar="">Wythenshawe Hall is a 16th-century timber-framed historic house and former manor house in Wythenshawe, Manchester, England, 5 miles (8.0 km) south of the city centre in Wythenshawe Park.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 1/5</span><span>4 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>954 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Wythenshawe Hall is a 16th-century timber-framed historic house and former manor house in Wythenshawe, Manchester, England, 5 miles (8.0 km) south of the city centre in Wythenshawe Park. Built for Robert Tatton, it was home to the Tatton family for almost 400 years. Its basic plan is a central hall with two projecting wings.</p></section>
+<section class="part"><p>In the winter of 1643–44, the house was besieged by Parliamentarian forces during the English Civil War. Despite the stout defence put up by Tatton and his fellow Royalists, the defenders were overwhelmed by the Roundheads&#x27; superior weaponry.</p></section>
+<section class="part"><p>Rebuilding work was carried out at the end of the 18th century, and various additions made in the 19th century, including a walled garden, an ice house, glass houses and a tenant&#x27;s hall. Wythenshawe Hall and its surrounding parkland were donated to Manchester Corporation in 1926, and in 1930 it was opened to the public as a museum.</p></section>
+<section class="part"><p>The building was badly damaged in an arson attack in March 2016; the hall finally reopened to visitors in September 2022 after extensive repairs.</p></section>
+<section class="part"><h2>History</h2></section>
+<section class="part"><p>A pre-1300 charter mentions an enclosed deer park in Wythenshawe where the Tatton family owned land in 1297. Around 1540, Robert Tatton of Chester built Wythenshawe Hall as the Tatton family residence. The timber-framed Tudor house was the home of the family for almost 400 years and may originally have had a moat.</p></section>
+<section class="part"><p>The hall was besieged during the English Civil War over the winter of 1643–44 by Robert Duckenfield&#x27;s Parliamentarian forces. It was defended by Royalists led by Robert Tatton until the Roundheads brought two cannons to the hall from Manchester, leading to the Royalist surrender on 27 February 1644. The Parliamentarians subsequently confiscated Wythenshawe Hall, but it was returned to the Tatton family on payment of a fine of just over £700. After recovering the estate, the family expanded it to about 2,500 acres (1,000 ha).</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Damage_to_Wythenshawe_Hall_following_suspected_arson_attack.jpg/250px-Damage_to_Wythenshawe_Hall_following_suspected_arson_attack.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Damage to Wythenshawe Hall after the 2016 fire - Ian Betley, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Damage_to_Wythenshawe_Hall_following_suspected_arson_attack.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In 1924 Robert Henry Grenville Tatton inherited the Wythenshawe estate. There was interest from Manchester Corporation, who wanted land to build a garden suburb, ostensibly to rehouse tenants from slum clearance. By April 1926 Wythenshawe Hall and 250 acres (1 km2) of its surrounding estate had been sold to Ernest Simon, 1st Baron Simon of Wythenshawe and Shena Simon, Lady Simon of Wythenshawe, who donated them to Manchester Corporation &quot;to be used solely for the public good&quot;. Later that year, the corporation purchased the rest of the estate, and went on to build one of the largest housing estates in Europe on the land.</p></section>
+<section class="part"><p>Repairs were made to the hall in the 1950s, and it was designated as a Grade II* listed building on 25 February 1952. Its former stable block, to the west of the hall, was Grade II listed in 1974.</p></section>
+<section class="part"><p>The roof of the hall and an upper floor were severely damaged by a fire that started at around 3:30 am on 15 March 2016; the clock tower was also damaged. On 23 March, Jeremy Taylor of Wythenshawe was charged with arson in connection with the fire. In July 2017, after changing his plea and admitting guilt, he was sentenced to four and a half years in prison. The hall was added to the Heritage at Risk Register in October 2016. A planning application to restore the building was submitted in November 2016, with the intention of keeping as much of the original material as possible; the repairs were completed at a cost of £6.7 million and the building reopened to the public in September 2022.</p></section>
+<section class="part"><h2>Architecture</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Wythenshawe_Hall_August_2016_012.jpg/250px-Wythenshawe_Hall_August_2016_012.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Wythenshawe Hall in August 2016, with protective scaffolding and the tower removed - Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Wythenshawe_Hall_August_2016_012.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>The hall was partially rebuilt between 1795 and 1800 by Lewis Wyatt. It was altered around 1840 possibly by Edward Blore. Additions included a walled garden, an ice house, and glass houses. In the Victorian era the dining room was refurbished and a tenant&#x27;s hall was added.</p></section>
+<section class="part"><p>The timber-framed manor house has a hall with two projecting wings, and a porch and dais bays. The entrance hall (also known as the ante-room) is thought to have previously been a chapel, which was subsequently turned into a billiards room, before becoming an entrance hall in the 1870s.</p></section>
+<section class="part"><h2>Museum</h2></section>
+<section class="part"><p>In 1930 the hall was turned into a museum and art gallery. Most of the hall&#x27;s original furniture was removed by the Tatton family in 1926 when they moved out, and most of the furniture and paintings displayed in the hall during its time as a museum were from the Manchester City Galleries collection.</p></section>
+<section class="part"><p>Until 2007 a re-enactment of the 1643 siege of Wythenshawe Hall by Cromwell&#x27;s troops was staged every July.</p></section>
+<section class="part"><p>By 2004 the hall was only open once a week for four months in the year and in 2010 closed completely as a result of council spending cuts. One proposition was that Manchester City Council could sell the building to the National Trust. In summer 2012, the hall re-opened for 10 days for the Wythenshawe Games. A friends group was established in September 2012 to hold monthly open days and regular events at the hall. Furniture installed by the friends group (including a four-poster bed engraved with the Tatton family crest) was not damaged by the fire.</p></section>
+<section class="part"><h2>Park</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wythenshawe_Hall_with_Cromwell_statue.jpg/250px-Wythenshawe_Hall_with_Cromwell_statue.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The statue of Oliver Cromwell in front of Wythenshawe Hall - Cnbrb, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Wythenshawe_Hall_with_Cromwell_statue.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Wythenshawe Park occupies 270 acres (1.1 km2) of land surrounding the hall in Northern Moor. The park contains a mix of woodland, bedding, borders, grassland and meadows, sports and games facilities, and Wythenshawe community farm and a horticulture centre North Lodge, the Grade II listed gate lodge on the park&#x27;s northern boundary was built in the Tudor style in the mid to late 19th century.</p></section>
+<section class="part"><p>Facing the hall stands a 7.16-metre-tall (23.5 ft) bronze statue of Oliver Cromwell on a granite plinth and pedestal, sculpted by Matthew Noble in 1875. Now Grade II listed, it was moved from its original location on Deansgate to the park in 1968.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>Wythenshawe Hall هو منزل تاريخي مؤطر بالخشب يعود تاريخه إلى القرن السادس عشر ومنزل مانور سابق في Wythenshawe، مانشستر، إنجلترا، على بعد 5 أميال (8.0 كم) جنوب وسط المدينة في Wythenshawe Park. تم بناؤه لروبرت تاتون، وكان موطنًا لعائلة تاتون منذ ما يقرب من 400 عام. خطتها الأساسية هي قاعة مركزية بجناحين بارزين.</p></section>
+<section class="part"><p>في شتاء 1643-1644، حاصرت القوات البرلمانية المنزل أثناء الحرب الأهلية الإنجليزية. على الرغم من الدفاع الشجاع الذي قدمه تاتون وزملاؤه الملكيون، إلا أن الأسلحة المتفوقة التي يمتلكها الرؤوس المستديرة طغت على المدافعين.</p></section>
+<section class="part"><p>تم تنفيذ أعمال إعادة البناء في نهاية القرن الثامن عشر، وتم إجراء إضافات مختلفة في القرن التاسع عشر، بما في ذلك حديقة مسورة وبيت جليدي وبيوت زجاجية وقاعة مستأجرين. تم التبرع بقاعة ويثينشو والحدائق المحيطة بها لشركة مانشستر في عام 1926، وفي عام 1930 تم افتتاحها للجمهور كمتحف.</p></section>
+<section class="part"><p>تعرض المبنى لأضرار بالغة في حريق متعمد في مارس/آذار 2016؛ أعيد افتتاح القاعة أخيرًا أمام الزوار في سبتمبر 2022 بعد إصلاحات واسعة النطاق.</p></section>
+<section class="part"><h2>التاريخ</h2></section>
+<section class="part"><p>يذكر ميثاق ما قبل عام 1300 حديقة غزلان مغلقة في ويثينشو حيث امتلكت عائلة تاتون أرضًا في عام 1297. وفي حوالي عام 1540، بنى روبرت تاتون من تشيستر قاعة ويثينشو كمقر إقامة لعائلة تاتون. كان منزل تيودور ذو الإطار الخشبي منزلًا للعائلة منذ ما يقرب من 400 عام وربما كان يحتوي في الأصل على خندق مائي.</p></section>
+<section class="part"><p>تمت محاصرة القاعة خلال الحرب الأهلية الإنجليزية خلال شتاء 1643-1644 من قبل القوات البرلمانية التابعة لروبرت داكنفيلد. تم الدفاع عنها من قبل الملكيين بقيادة روبرت تاتون حتى جلبت الرؤوس المستديرة مدفعين إلى القاعة من مانشستر، مما أدى إلى استسلام الملكيين في 27 فبراير 1644. قام البرلمانيون بعد ذلك بمصادرة قاعة ويثينشو، ولكن تم إعادتها إلى عائلة تاتون بدفع غرامة تزيد قليلاً عن 700 جنيه إسترليني. بعد استعادة الحوزة، قامت الأسرة بتوسيعها إلى حوالي 2500 فدان (1000 هكتار).</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Damage_to_Wythenshawe_Hall_following_suspected_arson_attack.jpg/250px-Damage_to_Wythenshawe_Hall_following_suspected_arson_attack.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Damage to Wythenshawe Hall after the 2016 fire - Ian Betley, CC BY 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Damage_to_Wythenshawe_Hall_following_suspected_arson_attack.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في عام 1924 ورث روبرت هنري جرينفيل تاتون ملكية ويثينشو. كان هناك اهتمام من شركة مانشستر، التي أرادت قطعة أرض لبناء ضاحية حديقة، ظاهريًا لإعادة إسكان المستأجرين من إزالة الأحياء الفقيرة. بحلول أبريل 1926، تم بيع Wythenshawe Hall و250 فدانًا (1 كم2) من العقارات المحيطة بها إلى إرنست سيمون، بارون سيمون الأول من ويثينشو وشينا سيمون، السيدة سيمون من ويثينشو، التي تبرعت بها لشركة مانشستر "لاستخدامها فقط من أجل الصالح العام". وفي وقت لاحق من ذلك العام، اشترت الشركة بقية العقار، وواصلت بناء واحدة من أكبر العقارات السكنية في أوروبا على الأرض.</p></section>
+<section class="part"><p>تم إجراء إصلاحات على القاعة في الخمسينيات من القرن الماضي، وتم تصنيفها كمبنى مدرج من الدرجة الثانية * في 25 فبراير 1952. وكان المبنى المستقر السابق الواقع إلى الغرب من القاعة مدرجًا من الدرجة الثانية في عام 1974.</p></section>
+<section class="part"><p>تعرض سقف القاعة والطابق العلوي لأضرار جسيمة بسبب الحريق الذي اندلع حوالي الساعة 3:30 صباحًا يوم 15 مارس/آذار 2016؛ كما تضرر برج الساعة. في 23 مارس، اتُهم جيريمي تايلور من ويثينشو بالحرق العمد فيما يتعلق بالحريق. في يوليو 2017، بعد تغيير اعترافه بالذنب، حُكم عليه بالسجن لمدة أربع سنوات ونصف. تمت إضافة القاعة إلى سجل التراث المعرض للخطر في أكتوبر 2016. وتم تقديم طلب تخطيط لترميم المبنى في نوفمبر 2016، بهدف الاحتفاظ بأكبر قدر ممكن من المواد الأصلية؛ تم الانتهاء من الإصلاحات بتكلفة 6.7 مليون جنيه إسترليني وأعيد فتح المبنى للجمهور في سبتمبر 2022.</p></section>
+<section class="part"><h2>الهندسة المعمارية</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Wythenshawe_Hall_August_2016_012.jpg/250px-Wythenshawe_Hall_August_2016_012.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Wythenshawe Hall in August 2016, with protective scaffolding and the tower removed - Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Wythenshawe_Hall_August_2016_012.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>أعيد بناء القاعة جزئيًا بين عامي 1795 و1800 على يد لويس وايت. تم تعديله حوالي عام 1840 على يد إدوارد بلور. وشملت الإضافات حديقة مسورة وبيت جليدي وبيوت زجاجية. في العصر الفيكتوري تم تجديد غرفة الطعام وإضافة قاعة المستأجر.</p></section>
+<section class="part"><p>يحتوي المنزل الريفي ذو الإطار الخشبي على قاعة ذات جناحين بارزين وشرفة وخلجان للمنصة. يُعتقد أن قاعة المدخل (المعروفة أيضًا باسم غرفة الانتظار) كانت في السابق عبارة عن كنيسة صغيرة، والتي تم تحويلها لاحقًا إلى غرفة بلياردو، قبل أن تصبح قاعة مدخل في سبعينيات القرن التاسع عشر.</p></section>
+<section class="part"><h2>متحف</h2></section>
+<section class="part"><p>وفي عام 1930 تم تحويل القاعة إلى متحف ومعرض فني. تمت إزالة معظم الأثاث الأصلي للقاعة من قبل عائلة تاتون في عام 1926 عندما انتقلوا إليها، وكانت معظم الأثاث واللوحات المعروضة في القاعة خلال فترة وجودها كمتحف من مجموعة معارض مانشستر سيتي.</p></section>
+<section class="part"><p>حتى عام 2007، تم إعادة تمثيل حصار Wythenshawe Hall عام 1643 من قبل قوات كرومويل في شهر يوليو من كل عام.</p></section>
+<section class="part"><p>بحلول عام 2004، كانت القاعة مفتوحة مرة واحدة فقط في الأسبوع لمدة أربعة أشهر في العام، وفي عام 2010 أغلقت بالكامل نتيجة لتخفيضات إنفاق المجلس. كان أحد الاقتراحات هو أن مجلس مدينة مانشستر يمكنه بيع المبنى إلى الصندوق الوطني. وفي صيف عام 2012، أعيد افتتاح القاعة لمدة 10 أيام لحضور دورة ألعاب ويثينشو. تم إنشاء مجموعة أصدقاء في سبتمبر 2012 لعقد أيام مفتوحة شهرية وفعاليات منتظمة في القاعة. الأثاث الذي قامت مجموعة الأصدقاء بتركيبه (بما في ذلك السرير ذو الأربعة أعمدة المنقوش عليه شعار عائلة تاتون) لم يتضرر من الحريق.</p></section>
+<section class="part"><h2>بارك</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wythenshawe_Hall_with_Cromwell_statue.jpg/250px-Wythenshawe_Hall_with_Cromwell_statue.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The statue of Oliver Cromwell in front of Wythenshawe Hall - Cnbrb, CC BY-SA 4.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Wythenshawe_Hall_with_Cromwell_statue.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>يحتل Wythenshawe Park مساحة 270 فدانًا (1.1 كم) من الأراضي المحيطة بالقاعة في Northern Moor. تحتوي الحديقة على مزيج من الغابات والفراش والحدود والمراعي والمروج والمرافق الرياضية والألعاب ومزرعة مجتمع Wythenshawe ومركز البستنة North Lodge، وقد تم بناء نزل البوابة المدرج من الدرجة الثانية على الحدود الشمالية للمنتزه على طراز تيودور في منتصف إلى أواخر القرن التاسع عشر.</p></section>
+<section class="part"><p>يواجه القاعة تمثالًا برونزيًا يبلغ ارتفاعه 7.16 مترًا (23.5 قدمًا) لأوليفر كرومويل على قاعدة وقاعدة من الجرانيت، نحته ماثيو نوبل في عام 1875. وقد تم إدراجه الآن في الدرجة الثانية، وتم نقله من موقعه الأصلي في دينزجيت إلى الحديقة في عام 1968.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="peshtigo-fire">Peshtigo fire</a></div></div></div>
+
+<div class="rate" data-k="wythenshawe-hall" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><p style="font-family:Inter,sans-serif;font-size:13.5px"><a href="/map?c=53.4048,-2.2778" data-en="Show on the map" data-ar="اعرض على الخريطة">Show on the map</a></p><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Wythenshawe_Hall" target="_blank" rel="noopener">Wikipedia &mdash; Wythenshawe Hall</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Dave Smethurst, CC BY-SA 2.0.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Wythenshawe_Hall" target="_blank" rel="noopener">ويكيبيديا &mdash; Wythenshawe Hall</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Dave Smethurst, CC BY-SA 2.0.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>

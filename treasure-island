@@ -1,0 +1,331 @@
+<!doctype html><html lang="en" dir="ltr" data-title-en="Treasure Island" data-title-ar="Treasure Island"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Treasure Island &mdash; The Dark Archive</title><link rel="canonical" href="https://strange-history.pages.dev/treasure-island"><meta property="og:url" content="https://strange-history.pages.dev/treasure-island"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c0b0a">
+<meta property="og:title" content="Treasure Island"><meta property="og:description" content="They argue about the disposition of a mysterious chart, and &quot;The Captain&quot;, proper name Billy Bones, runs Black Dog off in a cutlass fight before collapsing from a stroke.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/f/fe/Treasure_Island_%28title_page%2C_1883%29.webp?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#ece5d8;--dim:#9c9384;--line:#241f1a;--acc:#c98b3a;--card:#141110}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:14px 26px;background:rgba(12,11,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:Inter,sans-serif;font-weight:600;letter-spacing:.18em;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:6px 9px;border-radius:2px}
+.crumb{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.spacer{flex:1}
+.pill{font-family:Inter,sans-serif;font-size:12px;border:1px solid var(--line);padding:7px 12px;border-radius:99px;color:var(--ink);background:#15120f}
+.pill.acc{border-color:var(--acc);color:var(--acc)}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:30}
+header.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05) brightness(.62)}
+header.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,10,.15) 0%,rgba(12,11,10,.55) 55%,var(--bg) 100%)}
+header.hero .inner{position:relative;max-width:1000px;margin:0 auto;padding:0 26px 54px;width:100%}
+.kicker{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.03;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+.hook{font-size:clamp(17px,2vw,21px);color:#d8cfc0;max-width:46ch;line-height:1.55;font-style:italic}
+.meta{display:flex;gap:16px;align-items:center;margin-top:22px;font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);flex-wrap:wrap}
+.badge{border:1px solid var(--acc);color:var(--acc);padding:4px 10px;border-radius:99px;letter-spacing:.08em}
+main{max-width:700px;margin:0 auto;padding:56px 26px 40px}
+.part h2{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:64px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.part p{font-size:19.5px;line-height:1.78;margin:0 0 22px;color:#e6dfd2}
+.part.first p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;padding:6px 12px 0 0;color:var(--acc)}
+figure{margin:44px -60px}
+figure img{width:100%;display:block;border-radius:2px}
+figcaption{font-family:Inter,sans-serif;font-size:11.5px;color:var(--dim);padding:10px 2px 0;line-height:1.5}
+.pull{margin:44px 0;padding:26px 0 26px 26px;border-left:2px solid var(--acc);font-size:26px;line-height:1.4;font-style:italic;color:#f2ebdd}
+.next{margin:70px 0 0;padding:26px;border:1px solid var(--line);border-radius:3px;background:var(--card);display:flex;gap:18px;align-items:center}
+.next img{width:92px;height:92px;object-fit:cover;border-radius:2px}
+.next .t{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.next .n{font-size:20px;margin-top:6px}
+.src{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:12.5px;color:var(--dim);line-height:1.75}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 26px;text-align:center;font-family:Inter,sans-serif;font-size:12px;color:var(--dim)}
+@media(max-width:760px){figure{margin:34px 0}h1{font-size:40px}.part p{font-size:18px}.crumb{display:none}.bar{gap:10px;padding:12px 16px}}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+
+.bar{direction:ltr}
+.bar .bhmark{flex:0 0 auto;display:block;width:36px;height:36px;line-height:0;border-radius:9px;outline-offset:3px;margin-inline-start:2px}
+.bar .bhmark:focus-visible{outline:2px solid var(--acc)}
+.bar .bhmark svg{display:block}
+.bar a.homelink{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.bar{gap:8px!important;padding:10px 12px!important}.bar .pill{padding:7px 10px;font-size:12px}.bar .crumb{display:none}}
+
+.pill{cursor:pointer;font-family:Inter,system-ui,sans-serif;color:inherit;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--acc);color:var(--acc)}
+.pill[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);background:#1d1710}
+#body-ar{display:none}
+html[dir="rtl"] body{font-family:'Noto Naskh Arabic',Spectral,serif}
+html[dir="rtl"] .part p{font-family:'Noto Naskh Arabic',Spectral,serif;font-size:19px;line-height:2.05;text-align:right}
+html[dir="rtl"] .part h2,html[dir="rtl"] h1,html[dir="rtl"] .hook{font-family:Amiri,'Noto Naskh Arabic',serif;text-align:right}
+html[dir="rtl"] .hero .inner,html[dir="rtl"] main{text-align:right}
+html[dir="rtl"] .next{text-align:right}
+.speaking{background:linear-gradient(90deg,rgba(201,139,58,.14),transparent);border-radius:3px;box-shadow:0 0 0 8px rgba(201,139,58,.14)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d1710;border:1px solid var(--acc);color:var(--ink);
+padding:11px 18px;border-radius:99px;font:13px Inter,sans-serif;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.mt-note{font-size:11.5px;letter-spacing:.04em;color:var(--dim);font-family:Inter,sans-serif;margin:0 0 22px;padding:8px 12px;border-left:2px solid var(--acc)}
+html[dir="rtl"] .mt-note{text-align:right;border-left:0;border-right:2px solid var(--acc)}
+.qwrap{position:relative;flex:0 0 240px}
+#q{width:100%;background:#15120f;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:12.5px Inter,sans-serif;outline:none}
+#q:focus{border-color:var(--acc)}
+#qcount{color:var(--dim);font-size:12px;font-family:Inter,sans-serif;margin:0 26px 6px;max-width:1180px}
+</style></head><body>
+<div id="prog"></div>
+<div class="bar"><a class="homelink" href="/" data-en="The Dark Archive" data-ar="الأرشيف المظلم">The Dark Archive</a><span class="crumb">&middot; <span data-en="Buried treasure" data-ar="الكنوز المدفونة">Buried treasure</span></span><span class="spacer"></span>
+<button class="pill" id="listen" data-listen="Listen" data-listen-ar="استمع" data-stop="Stop" data-stop-ar="إيقاف">Listen</button>
+<button class="pill acc" id="lang" title="العربية">&#1593;</button>
+<button class="pill" id="share" data-en="Share" data-ar="مشاركة">Share</button><a class="bhmark" href="https://portfolio-alpha-ivory-45.vercel.app" aria-label="Beshoy Hosny portfolio (BH)" title="Beshoy Hosny, portfolio" style="width:auto;height:auto;min-width:0;border-radius:0;box-shadow:none;line-height:0;display:inline-flex;align-items:center"><picture><source media="(max-width:640px)" srcset="/logo/mark-gold.svg"><img src="/logo/signature-header-gold.svg" alt="Beshoy Hosny — Full Stack Developer" style="height:32px;width:auto;display:block;max-width:100%"></picture></a></div>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/Treasure_Island_%28title_page%2C_1883%29.webp?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt=""><div class="veil"></div><div class="inner">
+<div class="kicker" data-en="Buried treasure" data-ar="الكنوز المدفونة">Buried treasure</div><h1 data-en="Treasure Island" data-ar="Treasure Island">Treasure Island</h1>
+<p class="hook" data-en="Treasure Island is an adventure and historical novel by Scottish novelist Robert Louis Stevenson." data-ar="">Treasure Island is an adventure and historical novel by Scottish novelist Robert Louis Stevenson.</p>
+<div class="meta"><span class="badge"><span data-en="Mystery level" data-ar="مستوى الغموض">Mystery level</span> 4/5</span><span>11 <span data-en="min read" data-ar="دقيقة قراءة">min read</span></span><span>2,470 <span data-en="words" data-ar="كلمة">words</span></span></div>
+</div></header>
+<main>
+<div id="body-en"><section class="part first"><p>Treasure Island is an adventure and historical novel by Scottish novelist Robert Louis Stevenson. It was published as a book in 1883, but is set in the 18th century, and tells a story of &quot;buccaneers and buried gold&quot;. It is considered a coming-of-age story, and is noted for its atmosphere, characters, and action.</p></section>
+<section class="part"><p>The author used the working title The Sea Cook: A Story for Boys, and the pseudonym &quot;Captain George North&quot;. When it was first published as a serial from 1881 to 1882 in the children&#x27;s magazine Young Folks the title became Treasure Island or the Mutiny of the Hispaniola. It was first published as a book on 14 November 1883 by Cassell &amp; Co. It has since become one of the most-often dramatised and adapted novels.</p></section>
+<section class="part"><p>Since its publication Treasure Island has significantly influenced depictions of pirates in popular culture, including elements such as deserted tropical islands, treasure maps marked with an &quot;X&quot;, and one-legged seamen with parrots perched on their shoulders.</p></section>
+<section class="part"><h2>Plot summary</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Treasure-island01.png/250px-Treasure-island01.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Jim Hawkins hiding in the apple-barrel, listening to the pirates - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Treasure-island01.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>In the mid-18th century, an old sailor who identifies himself as &quot;The Captain&quot; lodges at the rural Admiral Benbow Inn near Bristol. He spends his mornings walking on the local beaches and cliffs watching for ships with a spyglass. Afternoons and evenings, he intimidates the other guests by singing pirate songs and telling wild sea stories. He tells the innkeeper&#x27;s son, Jim Hawkins, to beware of &quot;a seafaring man with one-leg&quot;.</p></section>
+<section class="part"><p>A rogue known as Black Dog confronts &quot;The Captain&quot;, a former shipmate. They argue about the disposition of a mysterious chart, and &quot;The Captain&quot;, proper name Billy Bones, runs Black Dog off in a cutlass fight before collapsing from a stroke. That night, Jim&#x27;s father dies from poor health. Days later, Pew, a blind beggar who is also a former pirate, delivers a summons to Bones which he calls &quot;the black spot&quot;. Shortly thereafter, Bones dies of a stroke.</p></section>
+<section class="part"><p>Pew and his accomplices attack the inn but are attacked and routed by mounted excise officers, and Pew is trampled to death by one of their horses. Jim and his mother escape with a packet from Bones&#x27; sea chest, which is found to contain a map of the island on which the infamous pirate Captain Flint hid his treasure, called on the map Skeleton Island. Jim shows the map to physician Dr. Livesey who is also a magistrate, and the local gentry, Squire Trelawney, and they decide to make an expedition to the island, with Jim serving as a cabin boy.</p></section>
+<section class="part"><p>They recruit a crew and set sail from Bristol on a schooner chartered by Trelawney, the Hispaniola, under Captain Alexander Smollett. Jim forms a strong bond with the ship&#x27;s one-legged cook, Long John Silver. The crew suffers a tragedy when first mate Mr. Arrow, a drunkard, is washed overboard during a storm. Late one night, Jim hides when he overhears several crewmen, led by Silver, discussing their pasts as pirates on Flint’s crew. They plan to mutiny after the salvage of the treasure, and to murder the captain and the few remaining loyal crew. Jim secretly informs Captain Smollett, Trelawney, and Livesey.</p></section>
+<section class="part"><p>Arriving at the island and going ashore, Jim flees into the jungle after witnessing Silver murder a sailor for refusing to join the mutiny. He meets a marooned pirate named Ben Gunn, who is also a former member of Flint&#x27;s crew. The mutineers arm themselves and take the ship, while Jim and Smollett&#x27;s loyal band take refuge in an abandoned stockade on the island. After a brief truce, the mutineers attack the stockade, with casualties on both sides of the battle. Jim makes his way to the Hispaniola and cuts the ship from its anchor, drifting it along the ebb tide. He boards the ship and encounters the pirate Israel Hands, who had been injured in a drunken dispute with one of his companions. Hands helps Jim beach the schooner in the northern bay, then attempts to kill Jim with a dagger, but Jim shoots him dead with two pistols.</p></section>
+<section class="part"><p>Jim goes ashore and returns to the stockade, where he is horrified to find only Silver and the pirates. Silver tells Jim that when everyone found the ship was gone, Captain Smollett&#x27;s party had agreed to a truce whereby the pirates take the map and allow the besieged party to leave. In the morning, Livesey arrives to treat the wounded and sick pirates, and tells Silver to look out for trouble once he&#x27;s found the site of the treasure. After a dispute over leadership, Silver and the others set out with the map, taking Jim along as a hostage. They find a skeleton with its arms oriented toward the treasure, unnerving the party. Ben Gunn shouts Captain Flint&#x27;s last words from the forest, making the superstitious pirates believe that Flint&#x27;s ghost is haunting the island. They eventually find a treasure cache, but it is empty.</p></section>
+<section class="part"><p>The pirates prepare to kill Silver and Jim, but they are driven off by the doctor&#x27;s party, including Gunn. Livesey explains that Gunn had already found the bulk of the treasure and taken it to his cave, long ago. The expedition members load this portion of the treasure onto the Hispaniola and depart the island, with Silver as their only prisoner, marooning the other three surviving pirates. At their first port, in Spanish America, Silver steals a bag of money and escapes. The remaining crew sail back to Bristol and divide up the treasure. Some treasure was never found, but Jim refuses to return to the &quot;accursed&quot; island to look for it.</p></section>
+<section class="part"><h2>Inspiration</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Treasure_Island_by_George_Wylie_Hutchinson.png/250px-Treasure_Island_by_George_Wylie_Hutchinson.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Treasure Island, illustrated by George Wylie Hutchinson (1894) - George Wylie Hutchinson, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Treasure_Island_by_George_Wylie_Hutchinson.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Treasure Island was written by Stevenson after returning from his first trip to America, where he was married. Still a relatively unknown author, inspiration came to him in summer of 1881 in Braemar, Scotland, when bad weather kept the family inside. To amuse his 12-year old stepson Lloyd Osbourne, he used the idea of a secret map as the basis of a story about hidden treasure. He had clearly started work by 25 August, writing in a letter to a friend: @media(min-width:500px){}</p></section>
+<section class="part"><p>If this don&#x27;t fetch the kids, why, they have gone rotten since my day. Will you be surprised to learn that it is about Buccaneers, that it begins in the Admiral Benbow public house on the Devon coast, that it&#x27;s all about a map and a treasure and a mutiny and a derelict ship. It&#x27;s quite silly and horrid fun – and what I want is the best book about Buccaneers that can be had.</p></section>
+<section class="part"><p>Stevenson wanted to title the book The Sea Cook. One month after conceiving of the book, chapters began to appear in the pages of the Young Folks magazine, but the editor went with a different title. After completing several chapters rapidly, Stevenson was interrupted by illness. He left Scotland and continued working on the first draft near London, where he and his father discussed points of the tale, and his father suggested elements that he included. The novel eventually ran in seventeen weekly instalments from 1 October 1881 to 28 January 1882. The book was later republished as the novel Treasure Island and proved to be Stevenson&#x27;s first financial and critical success.</p></section>
+<section class="part"><p>The growth of the desert island genre can be traced back to 1719 when Daniel Defoe&#x27;s Robinson Crusoe was published. A century later, novels such as S. H. Burney&#x27;s The Shipwreck (1816), and Sir Walter Scott&#x27;s The Pirate (1822) continued to expand upon Defoe&#x27;s classic. Other authors in the mid-19th century continued this trend, with works including James Fenimore Cooper&#x27;s The Pilot (1823). During the same period, Edgar Allan Poe wrote &quot;MS Found in a Bottle&quot; (1833) and &quot;The Gold-Bug&quot; (1843). All of these works influenced Stevenson&#x27;s end product.</p></section>
+<section class="part"><p>Stevenson also consciously borrowed material from previous authors. In a letter from July 1884 to Sidney Colvin, he wrote that, &quot;Treasure Island came out of Kingsley&#x27;s At Last, where I got the Dead Man&#x27;s Chest — and that was the seed — and out of the great Captain Johnson&#x27;s History of the Notorious Pirates.&quot; Stevenson also admits that he took the idea of Captain Flint&#x27;s pointing skeleton from Poe&#x27;s The Gold-Bug and he constructed Billy Bones&#x27;s history from the &quot;Money-Diggers&quot; section (&quot;Golden Dreams&quot; in particular) of Tales of a Traveller by Washington Irving, one of his favourite writers.</p></section>
+<section class="part"><h2>Minor</h2></section>
+<section class="part"><p>Among other minor characters whose names are not revealed are the four pirates who were killed in an attack on the stockade along with Job Anderson; the pirate killed by the honest men minus Jim Hawkins the day before the attack on the stockade; the pirate killed by Ben Gunn the night before the attack; the pirate shot by Squire Trelawney when aiming at Israel Hands, who later died of his injuries; and the pirate marooned on the island along with Tom Morgan and Dick Johnson (features as Jerry Wilkins in the 1963 sequel Der Piratenkapitän, see below).</p></section>
+<section class="part"><h2>Real pirates and piracy</h2></section>
+<section class="part"><p>The historian Luis Junco suggests that Treasure Island is a combination of the story of the murder of Captain George Glas aboard the Earl of Sandwich in 1765 and the taking of the ship Walrus off the island of La Graciosa near Tenerife. The pirates of La Graciosa buried their treasure there, and were subsequently all killed in a bloody battle with the Royal Navy; the treasure was never recovered.</p></section>
+<section class="part"><p>In his book Pirates of the Carraigin, David Kelly deals with the piracy and murder of Captain Glas and others by the ship&#x27;s cook and his gang aboard a ship travelling from Tenerife to London. The perpetrators of this crime also buried the considerable treasure they had stolen but most of it was later recovered. They were all executed in Dublin in 1766. In his research, Kelly showed that Stevenson was a neighbour of the named victim in Edinburgh, and so was aware from an early age of these events, which had been a scandal at the time. Stevenson and his family were members of a church congregation set up by the victim&#x27;s father. Although he never visited Ireland, Stevenson based at least two other books, Kidnapped and Catriona on real crimes that were perpetrated in Dublin; these crimes were all reported in detail in The Gentleman&#x27;s Magazine, published in Dublin and Edinburgh.</p></section>
+<section class="part"><h2>Other allusions</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Robert_Louis_Stevenson%2C_1885.jpg/250px-Robert_Louis_Stevenson%2C_1885.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Robert Louis Stevenson - Lloyd Osbourne, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Robert_Louis_Stevenson%2C_1885.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>Possible allusions</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Norman_Island_01.jpg/250px-Norman_Island_01.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Norman Island - Legis at English Wikipedia, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Norman_Island_01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/DeadchestPeterIsland_BVI_2.jpg/250px-DeadchestPeterIsland_BVI_2.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Dead Chest Island as viewed from Deadman&#x27;s Bay, Peter Island - John Sievert, CC BY 2.5 &middot; <a href="https://commons.wikimedia.org/wiki/File:DeadchestPeterIsland_BVI_2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ycraigs_2.jpg/250px-Ycraigs_2.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>View of Fidra from Yellowcraigs - Shadercok at English Wikipedia, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Ycraigs_2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Stevenson himself never said he based the island on a real place. He did say Dead Chest Island, a barren rock in the British Virgin Islands, which Stevenson found mentioned in Charles Kingsley&#x27;s At Last: A Christmas in the West Indies, &quot;was the seed&quot; for the phrase &quot;Dead Man&#x27;s Chest&quot;. Beyond this there is no evidence, by Stevenson, that the island was anything other than an imaginative piece of fiction. Nevertheless this has not stopped many places from capitalizing on the name attempting to lay claim as the &quot;real&quot; island. These claimants include:</p></section>
+<section class="part"><p>In August 2022 Mick Whitley, then the member of Parliament for Birkenhead, supported the findings of a local historian named John Lamb that Stevenson had set his classic novel Treasure Island in the towns of Birkenhead and Wallasey on the Wirral Peninsula lying opposite Liverpool. This followed a previous announcement by Alan Evans of Wirral Borough Council that the French science fiction writer Jules Verne had also set his 1874 novel The Mysterious Island in Birkenhead. Their letters of support for Mr Lamb&#x27;s claims were posted on the Jules Verne and the Heroes of Birkenhead website in August 2022.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Stevenson%27s_Cave.jpg/250px-Stevenson%27s_Cave.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>&quot;Stevenson&#x27;s Cave&quot; in Bridge of Allan. - McPhail, CC0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Stevenson%27s_Cave.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>As a child, Stevenson repeatedly summered in the spa town of Bridge of Allan. &quot;Stevenson&#x27;s cave&quot; in Bridge of Allan was reportedly the inspiration for Ben Gunn&#x27;s dwelling on Treasure Island.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Admiral_Benbow._-_panoramio.jpg/250px-Admiral_Benbow._-_panoramio.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Admiral Benbow in Penzance, reportedly an inspiration for Stevenson&#x27;s Inn - Jane White, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Admiral_Benbow._-_panoramio.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>Both the Llandoger Trow in Bristol, and the Admiral Benbow in Penzance, have claimed to be an inspiration for the Admiral Benbow Inn. Stevenson visited Cornwall and Penzance in August 1877, and as the inn is described in the book as being in a rural area and it was necessary to travel to Bristol, Penzance&#x27;s &quot;Benbow Brandy Men&quot; may have inspired him to feature the Penzance Benbow in Treasure Island. The Hole in the Wall, in Bristol, is claimed to be the Spyglass Tavern. Pirates&#x27; House in Savannah is where Captain Flint is claimed to have spent his last days, and his ghost is claimed to haunt the property.</p></section>
+<section class="part"><h2>Literature</h2></section>
+<section class="part"><p>Stevenson&#x27;s Treasure Island has spawned an enormous amount of literature based upon the original novel:</p></section>
+<section class="part"><h2>Film and television</h2></section>
+<section class="part"><p>Several sequels have also been produced in film and television, including:</p></section>
+<section class="part"><h2>Adaptations</h2></section>
+<section class="part"><p>There have been over 50 film and TV adaptations of Treasure Island.</p></section>
+<section class="part"><h2>Theatre</h2></section>
+<section class="part"><p>There have been over 24 major stage adaptations made, though the number of minor adaptations remains countless. The story is also a popular plot and setting for a traditional pantomime wherein Mrs. Hawkins, Jim&#x27;s mother is the dame.</p></section>
+<section class="part"><h2>Pirates of the Caribbean</h2></section>
+<section class="part"><p>Disney&#x27;s Pirates of the Caribbean franchise references Treasure Island many times. In the 2006 revamp of the original attraction, the island port was officially named Isla Tesoro, with the Spanish translation of Treasure Island is La isla del tesoro. In making Pirates of the Caribbean: The Curse of the Black Pearl, Treasure Island was one of many inspirations behind making the film, noted by the filmmakers like producer Jerry Bruckheimer, who regarded the 1950 Walt Disney Studio feature.</p></section>
+<section class="part"><p>In writing Captain Jack Sparrow, screenwriters Ted Elliott and Terry Rossio took from their experience on Treasure Planet, and asked the question, &quot;Is Long John Silver a delightful Falstaffian character or a contemptible villain?&quot; Hector Barbossa&#x27;s pet monkey, named &quot;Jack&quot; after Jack Sparrow, is a reference to Long John Silver&#x27;s pet parrot Captain Flint. Both animals are named after their owner&#x27;s former captain.</p></section>
+<section class="part"><p>Of the films in the series, Dead Man&#x27;s Chest features the most references.</p></section>
+<section class="part"><p>Pirates of the Caribbean: On Stranger Tides has Hector Barbossa begin wearing a wooden peg leg where a real one used to be, revealed to have been lost in an off-screen encounter with Blackbeard. Barbossa is feared as an omen of death and referred to as &quot;the one legged man&quot; by Blackbeard and his daughter Angelica, which is a parallel to Billy Bones having feared John Silver and ominously referred to him by the same moniker. Regarding this change in Barbossa, actor Geoffrey Rush noted Robert Newton playing Long John Silver in Treasure Island.</p></section>
+<section class="part"><p>Terry Rossio references Treasure Island and Treasure Planet in the annotations for his screenplay draft for Pirates of the Caribbean: Dead Men Tell No Tales, which features a character named Captain (later Admiral) John Benbow as a reference to the Admiral Benbow Inn. One of Chris Schweizer&#x27;s early ideas for the Pirates of the Caribbean comic book series was to have Will Turner and Elizabeth Swann&#x27;s 12-or-13-year-old son be involved in Jack Sparrow&#x27;s search for Anamaria who had disappeared while searching for a mystical treasure, with the boy eventually growing up and becoming Billy Bones, a character from Treasure Island. A phantom pirate named Black Dog Briar appears in the video game expansion.</p></section></div>
+<div id="body-ar" lang="ar" dir="rtl"><p class="mt-note">ترجمة آلية من النص الإنجليزي، لم تُراجع يدويًا بعد. النص الأصلي: ويكيبيديا الإنجليزية.</p><section class="part first"><p>جزيرة الكنز هي رواية مغامرة وتاريخية للروائي الاسكتلندي روبرت لويس ستيفنسون. تم نشره ككتاب عام 1883، ولكن تدور أحداثه في القرن الثامن عشر، ويحكي قصة "القراصنة والذهب المدفون". تعتبر قصة عن بلوغ سن الرشد، وتشتهر بجوها وشخصياتها وحركتها.</p></section>
+<section class="part"><p>استخدم المؤلف عنوان العمل The Sea Cook: A Story for Boys والاسم المستعار "الكابتن جورج نورث". عندما تم نشرها لأول مرة كمسلسل من عام 1881 إلى عام 1882 في مجلة الأطفال Young Folks أصبح العنوان جزيرة الكنز أو تمرد هيسبانيولا. تم نشرها لأول مرة ككتاب في 14 نوفمبر 1883 من قبل شركة Cassell &amp; Co. وأصبحت منذ ذلك الحين واحدة من أكثر الروايات الدرامية والمقتبسة.</p></section>
+<section class="part"><p>منذ نشرها، أثرت جزيرة الكنز بشكل كبير على تصوير القراصنة في الثقافة الشعبية، بما في ذلك عناصر مثل الجزر الاستوائية المهجورة، وخرائط الكنز المميزة بعلامة "X"، والبحارة ذوي الأرجل الواحدة مع الببغاوات التي تجلس على أكتافهم.</p></section>
+<section class="part"><h2>ملخص المؤامرة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Treasure-island01.png/250px-Treasure-island01.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Jim Hawkins hiding in the apple-barrel, listening to the pirates - Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Treasure-island01.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>في منتصف القرن الثامن عشر، كان بحار عجوز يعرّف نفسه على أنه "الكابتن" يقيم في فندق Admiral Benbow Inn الريفي بالقرب من بريستول. يقضي صباحه في المشي على الشواطئ والمنحدرات المحلية في مراقبة السفن باستخدام المنظار. في فترة ما بعد الظهر والمساء، يقوم بترهيب الضيوف الآخرين من خلال غناء أغاني القراصنة وسرد قصص البحر البري. يقول لابن صاحب الحانة، جيم هوكينز، أن يحذر من "رجل بحار ذو ساق واحدة".</p></section>
+<section class="part"><p>يواجه أحد المارقين المعروفين باسم Black Dog "الكابتن"، زميل السفينة السابق. يتجادلون حول التخلص من مخطط غامض، و"الكابتن"، الاسم الصحيح بيلي بونز، يدير بلاك دوج في معركة بالسيف قبل أن ينهار من سكتة دماغية. في تلك الليلة، مات والد جيم بسبب اعتلال صحته. بعد أيام، قام بيو، وهو متسول أعمى وهو أيضًا قرصان سابق، بتسليم استدعاء إلى بونز والذي يسميه "البقعة السوداء". بعد ذلك بوقت قصير، مات بونز بسبب سكتة دماغية.</p></section>
+<section class="part"><p>يهاجم بيو وشركاؤه النزل ولكن يتم مهاجمتهم وتوجيههم من قبل ضباط المكوس الخيالة، ويتم دهس بيو حتى الموت بواسطة أحد خيولهم. يهرب جيم ووالدته بحزمة من صندوق بونز البحري، والذي وجد أنه يحتوي على خريطة للجزيرة التي قام القرصان سيئ السمعة الكابتن فلينت بإخفاء كنزه، المسمى على خريطة جزيرة الهيكل العظمي. يعرض جيم الخريطة للطبيب الدكتور ليفيسي وهو أيضًا قاضٍ، وطبقة النبلاء المحلية، سكواير تريلاوني، وقرروا القيام برحلة استكشافية إلى الجزيرة، حيث يعمل جيم كصبي مقصورة.</p></section>
+<section class="part"><p>قاموا بتجنيد طاقم وأبحروا من بريستول على متن مركب شراعي استأجره تريلاوني، وهيسبانيولا، تحت قيادة الكابتن ألكسندر سموليت. يشكل جيم علاقة قوية مع طباخ السفينة ذو الأرجل الواحدة، لونج جون سيلفر. يعاني الطاقم من مأساة عندما يتم غسل زميله الأول السيد آرو، وهو سكير، في البحر أثناء عاصفة. في وقت متأخر من إحدى الليالي، يختبئ جيم عندما يسمع العديد من أفراد الطاقم، بقيادة سيلفر، يناقشون ماضيهم كقراصنة في طاقم فلينت. إنهم يخططون للتمرد بعد إنقاذ الكنز، وقتل القبطان والعدد القليل المتبقي من أفراد الطاقم المخلصين. يقوم جيم بإبلاغ الكابتن سموليت وتريلاوني وليفسي سرًا.</p></section>
+<section class="part"><p>عند وصوله إلى الجزيرة وتوجهه إلى الشاطئ، يهرب جيم إلى الغابة بعد أن شهد مقتل سيلفر بحارًا لرفضه الانضمام إلى التمرد. يلتقي بقرصان تقطعت به السبل يُدعى بن غان، وهو أيضًا عضو سابق في طاقم فلينت. يسلح المتمردون أنفسهم ويستولون على السفينة، بينما تلجأ فرقة "جيم" و"سموليت" الموالية إلى حاجز مهجور على الجزيرة. بعد هدنة قصيرة، هاجم المتمردون الحاجز، مما أدى إلى سقوط ضحايا من طرفي المعركة. يشق جيم طريقه إلى هيسبانيولا ويقطع السفينة من مرساتها، وينجرف بها على طول المد والجزر. صعد على متن السفينة وواجه القرصان Israel Hands الذي أصيب في نزاع مخمور مع أحد رفاقه. تساعد الأيدي جيم على شاطئ المركب الشراعي في الخليج الشمالي، ثم تحاول قتل جيم بخنجر، لكن جيم يطلق عليه الرصاص بمسدسين.</p></section>
+<section class="part"><p>يذهب جيم إلى الشاطئ ويعود إلى الحاجز، حيث يشعر بالرعب عندما يجد فقط سيلفر والقراصنة. يخبر سيلفر جيم أنه عندما اكتشف الجميع أن السفينة قد اختفت، وافق فريق الكابتن سموليت على هدنة يأخذ القراصنة بموجبها الخريطة ويسمحون للطرف المحاصر بالمغادرة. في الصباح، يصل Livesey لعلاج القراصنة الجرحى والمرضى، ويطلب من Silver البحث عن المشاكل بمجرد العثور على موقع الكنز. بعد خلاف حول القيادة، انطلق سيلفر والآخرون بالخريطة، وأخذوا جيم كرهينة. وجدوا هيكلًا عظميًا وذراعيه موجهتين نحو الكنز، مما أثار أعصاب الحفلة. يصرخ "بن غان" بالكلمات الأخيرة للكابتن "فلينت" من الغابة، مما يجعل القراصنة المؤمنين بالخرافات يعتقدون أن شبح "فلينت" يطارد الجزيرة. وجدوا في النهاية مخبأ للكنز، لكنه فارغ.</p></section>
+<section class="part"><p>يستعد القراصنة لقتل سيلفر وجيم، لكن يتم طردهم من قبل مجموعة الطبيب، بما في ذلك غان. يوضح Livesey أن Gunn قد عثر بالفعل على الجزء الأكبر من الكنز وأخذه إلى كهفه منذ فترة طويلة. يقوم أعضاء البعثة بتحميل هذا الجزء من الكنز على هيسبانيولا ويغادرون الجزيرة، مع سيلفر باعتباره السجين الوحيد لهم، ويقطعون المسافة عن القراصنة الثلاثة الآخرين الباقين على قيد الحياة. في أول ميناء لهم، في أمريكا الإسبانية، يسرق سيلفر كيسًا من المال ويهرب. يبحر الطاقم المتبقي إلى بريستول ويقسمون الكنز. لم يتم العثور على بعض الكنوز مطلقًا، لكن جيم يرفض العودة إلى الجزيرة "الملعونة" للبحث عنها.</p></section>
+<section class="part"><h2>الإلهام</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Treasure_Island_by_George_Wylie_Hutchinson.png/250px-Treasure_Island_by_George_Wylie_Hutchinson.png?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Treasure Island, illustrated by George Wylie Hutchinson (1894) - George Wylie Hutchinson, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Treasure_Island_by_George_Wylie_Hutchinson.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>جزيرة الكنز كتبها ستيفنسون بعد عودته من رحلته الأولى إلى أمريكا، حيث كان متزوجا. لا يزال مؤلفًا غير معروف نسبيًا، وقد جاءه الإلهام في صيف عام 1881 في برايمار، اسكتلندا، عندما أدى الطقس السيئ إلى إبقاء العائلة في الداخل. لتسلية ابن زوجته لويد أوزبورن البالغ من العمر 12 عامًا، استخدم فكرة الخريطة السرية كأساس لقصة عن الكنز المخفي. من الواضح أنه بدأ العمل بحلول 25 أغسطس، حيث كتب رسالة إلى صديق: @media(min-width:500px){}</p></section>
+<section class="part"><p>إذا كان هذا لا يجلب الأطفال، فلماذا، لقد أصبحوا فاسدين منذ يومي. هل ستفاجأ عندما تعلم أن الفيلم يدور حول القراصنة، وأنه يبدأ في منزل الأدميرال بينبو العام على ساحل ديفون، وأن الأمر كله يدور حول خريطة وكنز وتمرد وسفينة مهجورة. إنها متعة سخيفة ومروعة للغاية - وما أريده هو أفضل كتاب يمكن الحصول عليه عن القراصنة.</p></section>
+<section class="part"><p>أراد ستيفنسون تسمية الكتاب The Sea Cook. وبعد شهر من تصور الكتاب، بدأت الفصول بالظهور على صفحات مجلة Young Folks، لكن المحرر اختار عنوانًا مختلفًا. بعد الانتهاء من عدة فصول بسرعة، توقف ستيفنسون بسبب المرض. غادر اسكتلندا وواصل العمل على المسودة الأولى بالقرب من لندن، حيث ناقش هو ووالده نقاط الحكاية، واقترح والده العناصر التي أدرجها. نُشرت الرواية أخيرًا في سبعة عشر جزءًا أسبوعيًا من 1 أكتوبر 1881 إلى 28 يناير 1882. أعيد نشر الكتاب لاحقًا باسم رواية جزيرة الكنز وأثبت أنه أول نجاح مالي ونقدي لستيفنسون.</p></section>
+<section class="part"><p>يمكن إرجاع نمو هذا النوع من الجزيرة الصحراوية إلى عام 1719 عندما تم نشر رواية روبنسون كروزو لدانييل ديفو. وبعد قرن من الزمان، استمرت روايات مثل "حطام السفينة" (1816) للكاتب إس إتش بيرني، و"القرصان" (1822) للسير والتر سكوت (1822) في التوسع على رواية ديفو الكلاسيكية. واصل مؤلفون آخرون في منتصف القرن التاسع عشر هذا الاتجاه، بما في ذلك أعمال جيمس فينيمور كوبر "الطيار" (1823). خلال نفس الفترة، كتب إدغار آلان بو "MS Found in a Bottle" (1833) و"The Gold-Bug" (1843). كل هذه الأعمال أثرت على المنتج النهائي لستيفنسون.</p></section>
+<section class="part"><p>كما استعار ستيفنسون المواد بوعي من مؤلفين سابقين. في رسالة بتاريخ يوليو 1884 إلى سيدني كولفين، كتب أن "جزيرة الكنز خرجت من كتاب كينجسلي أخيرًا، حيث حصلت على صندوق الرجل الميت - وكانت تلك البذرة - ومن كتاب الكابتن جونسون العظيم تاريخ القراصنة سيئي السمعة." يعترف ستيفنسون أيضًا أنه أخذ فكرة الهيكل العظمي للكابتن فلينت من كتاب The Gold-Bug لبو وقام ببناء تاريخ بيلي بونز من قسم "الحفارين عن المال" ("الأحلام الذهبية" على وجه الخصوص) من حكايات مسافر بقلم واشنطن إيرفينغ، أحد كتابه المفضلين.</p></section>
+<section class="part"><h2>قاصر</h2></section>
+<section class="part"><p>ومن بين الشخصيات الثانوية الأخرى التي لم يتم الكشف عن أسمائها القراصنة الأربعة الذين قتلوا في هجوم على الحاجز مع جوب أندرسون؛ القرصان الذي قُتل على يد الرجال الشرفاء باستثناء جيم هوكينز في اليوم السابق للهجوم على الحاجز؛ القرصان الذي قتله بن غان في الليلة التي سبقت الهجوم؛ القرصان الذي أطلق عليه النار سكواير تريلاوني عندما كان يستهدف إسرائيل هاندز، والذي توفي لاحقًا متأثرًا بجراحه؛ والقرصان تقطعت بهم السبل في الجزيرة مع توم مورغان وديك جونسون (يظهر مثل جيري ويلكنز في تكملة عام 1963 Der Piratenkapitän، انظر أدناه).</p></section>
+<section class="part"><h2>القراصنة الحقيقيون والقرصنة</h2></section>
+<section class="part"><p>يقترح المؤرخ لويس جونكو أن جزيرة الكنز هي مزيج من قصة مقتل الكابتن جورج جلاس على متن إيرل ساندويتش في عام 1765 والاستيلاء على السفينة فالروس قبالة جزيرة لا جراسيوزا بالقرب من تينيريفي. دفن قراصنة La Graciosa كنزهم هناك، ثم قتلوا جميعًا في معركة دامية مع البحرية الملكية؛ لم يتم استرداد الكنز أبدًا.</p></section>
+<section class="part"><p>في كتابه Pirates of the Carraigin، يتناول ديفيد كيلي قضية قرصنة وقتل الكابتن جلاس وآخرين على يد طباخ السفينة وعصابته على متن سفينة مسافرة من تينيريفي إلى لندن. كما قام مرتكبو هذه الجريمة بدفن الكنز الكبير الذي سرقوه، لكن تم استرداد معظمه فيما بعد. تم إعدامهم جميعًا في دبلن عام 1766. أظهر كيلي في بحثه أن ستيفنسون كان جارًا للضحية المذكورة في إدنبرة، وبالتالي كان على علم بهذه الأحداث منذ سن مبكرة، والتي كانت بمثابة فضيحة في ذلك الوقت. كان ستيفنسون وعائلته أعضاء في جماعة الكنيسة التي أنشأها والد الضحية. على الرغم من أنه لم يقم بزيارة أيرلندا مطلقًا، إلا أن ستيفنسون أسس كتابين آخرين على الأقل، "المختطفون" و"كاتريونا"، حول الجرائم الحقيقية التي ارتُكبت في دبلن؛ تم الإبلاغ عن جميع هذه الجرائم بالتفصيل في مجلة The Gentleman's Magazine التي نُشرت في دبلن وإدنبره.</p></section>
+<section class="part"><h2>تلميحات أخرى</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Robert_Louis_Stevenson%2C_1885.jpg/250px-Robert_Louis_Stevenson%2C_1885.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Robert Louis Stevenson - Lloyd Osbourne, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Robert_Louis_Stevenson%2C_1885.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><h2>التلميحات المحتملة</h2></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Norman_Island_01.jpg/250px-Norman_Island_01.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Norman Island - Legis at English Wikipedia, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Norman_Island_01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/DeadchestPeterIsland_BVI_2.jpg/250px-DeadchestPeterIsland_BVI_2.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>Dead Chest Island as viewed from Deadman&#x27;s Bay, Peter Island - John Sievert, CC BY 2.5 &middot; <a href="https://commons.wikimedia.org/wiki/File:DeadchestPeterIsland_BVI_2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ycraigs_2.jpg/250px-Ycraigs_2.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>View of Fidra from Yellowcraigs - Shadercok at English Wikipedia, Public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Ycraigs_2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>لم يقل ستيفنسون نفسه أبدًا أنه أسس الجزيرة على مكان حقيقي. لقد قال جزيرة ديد تشيست، وهي صخرة قاحلة في جزر فيرجن البريطانية، والتي وجدها ستيفنسون مذكورة في كتاب تشارلز كينجسلي أخيرًا: عيد الميلاد في جزر الهند الغربية، "كانت البذرة" لعبارة "صندوق الرجل الميت". وبعيدًا عن هذا، لا يوجد دليل، حسب ستيفنسون، على أن الجزيرة لم تكن سوى قطعة خيالية من الخيال. ومع ذلك، فإن هذا لم يمنع العديد من الأماكن من الاستفادة من الاسم الذي يحاول المطالبة بالجزيرة "الحقيقية". ومن بين هؤلاء المطالبين:</p></section>
+<section class="part"><p>في أغسطس 2022، أيد ميك وايتلي، عضو البرلمان عن بيركينهيد آنذاك، النتائج التي توصل إليها مؤرخ محلي يُدعى جون لامب بأن ستيفنسون قد وضع روايته الكلاسيكية جزيرة الكنز في مدينتي بيركينهيد ووالاسي في شبه جزيرة ويرال الواقعة مقابل ليفربول. جاء ذلك بعد إعلان سابق من آلان إيفانز من مجلس ويرال بورو أن كاتب الخيال العلمي الفرنسي جول فيرن قد وضع أيضًا روايته "الجزيرة الغامضة" عام 1874 في بيركينهيد. تم نشر رسائل الدعم الخاصة بهم لادعاءات السيد لامب على موقع Jules Verne and the Heroes of Birkenhead في أغسطس 2022.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Stevenson%27s_Cave.jpg/250px-Stevenson%27s_Cave.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>&quot;Stevenson&#x27;s Cave&quot; in Bridge of Allan. - McPhail, CC0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Stevenson%27s_Cave.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>عندما كان طفلاً، قضى ستيفنسون الصيف مرارًا وتكرارًا في مدينة السبا بريدج أوف آلان. يقال إن "كهف ستيفنسون" في جسر آلان كان مصدر إلهام لمسكن بن غان في جزيرة الكنز.</p></section>
+<figure><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Admiral_Benbow._-_panoramio.jpg/250px-Admiral_Benbow._-_panoramio.jpg?utm_source=en.wikipedia.org&amp;amp;utm_campaign=parser&amp;amp;utm_content=thumbnail" alt="" loading="lazy"><figcaption>The Admiral Benbow in Penzance, reportedly an inspiration for Stevenson&#x27;s Inn - Jane White, CC BY-SA 3.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:Admiral_Benbow._-_panoramio.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<section class="part"><p>ادعى كل من Llandoger Trow في بريستول، وAdmiral Benbow في Penzance، أنه مصدر إلهام لفندق Admiral Benbow Inn. زار ستيفنسون كورنوال وبينزانس في أغسطس 1877، وبما أن النزل موصوف في الكتاب على أنه يقع في منطقة ريفية وكان من الضروري السفر إلى بريستول، ربما ألهمه "Benbow Brandy Men" في Penzance لعرض Penzance Benbow في جزيرة الكنز. يُزعم أن The Hole in the Wall، في بريستول، هو Spyglass Tavern. بيت القراصنة في سافانا هو المكان الذي يُقال إن الكابتن فلينت قضى أيامه الأخيرة فيه، ويُقال إن شبحه يطارد المنزل.</p></section>
+<section class="part"><h2>الأدب</h2></section>
+<section class="part"><p>أنتجت جزيرة الكنز لستيفنسون قدرًا هائلاً من الأدب المبني على الرواية الأصلية:</p></section>
+<section class="part"><h2>السينما والتلفزيون</h2></section>
+<section class="part"><p>كما تم إنتاج العديد من التتابعات في السينما والتلفزيون، بما في ذلك:</p></section>
+<section class="part"><h2>التكيفات</h2></section>
+<section class="part"><p>كان هناك أكثر من 50 فيلمًا وتليفزيونًا مقتبسًا عن جزيرة الكنز.</p></section>
+<section class="part"><h2>المسرح</h2></section>
+<section class="part"><p>لقد تم إجراء أكثر من 24 تعديلًا رئيسيًا للمرحلة، على الرغم من أن عدد التعديلات الطفيفة لا يزال لا يحصى. تعد القصة أيضًا حبكة شائعة ومكانًا للتمثيل الإيمائي التقليدي حيث تكون السيدة هوكينز، والدة جيم، هي السيدة.</p></section>
+<section class="part"><h2>قراصنة الكاريبي</h2></section>
+<section class="part"><p>يشير امتياز Disney's Pirates of the Caribbean إلى جزيرة الكنز عدة مرات. في تجديد عام 2006 للجاذبية الأصلية، تم تسمية ميناء الجزيرة رسميًا باسم Isla Tesoro، مع الترجمة الإسبانية لجزيرة الكنز هي La isla del tesoro. في صنع فيلم قراصنة الكاريبي: لعنة اللؤلؤة السوداء، كانت جزيرة الكنز واحدة من مصادر الإلهام وراء صنع الفيلم، والتي لاحظها صانعو الأفلام مثل المنتج جيري بروكهايمر، الذي تأثر بفيلم والت ديزني ستوديو عام 1950.</p></section>
+<section class="part"><p>في كتابة الكابتن جاك سبارو، أخذ كاتبا السيناريو تيد إليوت وتيري روسيو من تجربتهما في Treasure Planet، وطرحا السؤال، "هل لونج جون سيلفر شخصية فالستافية مبهجة أم شرير حقير؟" قرد هيكتور باربوسا الأليف، المسمى "جاك" على اسم جاك سبارو، هو إشارة إلى ببغاء لونج جون سيلفر الأليف الكابتن فلينت. تمت تسمية كلا الحيوانين على اسم القبطان السابق لمالكهما.</p></section>
+<section class="part"><p>من بين أفلام السلسلة، يتميز فيلم Dead Man's Chest بأكبر عدد من المراجع.</p></section>
+<section class="part"><p>قراصنة الكاريبي: في فيلم Stranger Tides بدأ هيكتور باربوسا في ارتداء ساق خشبية حيث كانت الساق الحقيقية، والتي تم الكشف عن أنها ضاعت في مواجهة خارج الشاشة مع Blackbeard. يُخشى أن يكون باربوسا نذيرًا للموت ويشار إليه باسم "الرجل ذو الساق الواحدة" من قبل اللحية السوداء وابنته أنجليكا، وهو ما يوازي خوف بيلي بونز من جون سيلفر ويشير إليه بنفس اللقب بشكل مشؤوم. فيما يتعلق بهذا التغيير في باربوسا، أشار الممثل جيفري راش إلى أن روبرت نيوتن لعب دور لونج جون سيلفر في جزيرة الكنز.</p></section>
+<section class="part"><p>يشير تيري روسيو إلى جزيرة الكنز وكوكب الكنز في التعليقات التوضيحية لمسودة السيناريو الخاصة به لفيلم قراصنة الكاريبي: الرجال الموتى لا يروون حكايات، والذي يتميز بشخصية تدعى الكابتن (الأدميرال لاحقًا) جون بينبو كمرجع إلى Admiral Benbow Inn. كانت إحدى أفكار كريس شفايتزر المبكرة لسلسلة الكتب المصورة قراصنة الكاريبي هي مشاركة ابن ويل تورنر وإليزابيث سوان البالغ من العمر 12 أو 13 عامًا في بحث جاك سبارو عن أناماريا الذي اختفى أثناء البحث عن كنز غامض، حيث كبر الصبي في النهاية وأصبح بيلي بونز، شخصية من جزيرة الكنز. يظهر القرصان الوهمي المسمى Black Dog Briar في توسعة لعبة الفيديو.</p></section></div>
+<div class="next"><div><div class="t" data-en="Read next" data-ar="اقرأ بعدها">Read next</div><div class="n"><a href="staffordshire-hoard">Staffordshire Hoard</a></div></div></div>
+
+<div class="rate" data-k="treasure-island" style="margin:30px 0 0;font-family:Inter,sans-serif;font-size:13.5px"><span data-en="Rate this story" data-ar="قيّم هذه القصة">Rate this story</span> <span class="stars" role="group" aria-label="Rating"><button type="button" data-v="1" aria-label="1" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="2" aria-label="2" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="3" aria-label="3" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="4" aria-label="4" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button><button type="button" data-v="5" aria-label="5" style="background:none;border:0;color:#6b6254;font-size:24px;cursor:pointer;padding:2px 3px">★</button></span> <small style="color:#9c9384" data-en="saved on this device only" data-ar="يُحفظ على هذا الجهاز فقط">saved on this device only</small></div><script>(function(){var r=document.querySelector(".rate"),k="rate:"+r.dataset.k,b=r.querySelectorAll("button");function p(v){b.forEach(function(x){x.style.color=+x.dataset.v<=v?"#d4a73a":"#6b6254"})}p(+localStorage.getItem(k)||0);b.forEach(function(x){x.onclick=function(){localStorage.setItem(k,x.dataset.v);p(+x.dataset.v)}})})()</script><div class="src" id="src"><span id="src-en">Source: <a href="https://en.wikipedia.org/wiki/Treasure_Island" target="_blank" rel="noopener">Wikipedia &mdash; Treasure Island</a>. Text from Wikipedia, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos from Wikimedia Commons, each credited under its own licence. Hero photo: Robert Louis Stevenson, Public domain.</span><span id="src-ar" style="display:none">المصدر: <a href="https://en.wikipedia.org/wiki/Treasure_Island" target="_blank" rel="noopener">ويكيبيديا &mdash; Treasure Island</a>. النص من ويكيبيديا برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>، والترجمة العربية آلية ولم تُراجع بعد. الصور من ويكيميديا كومنز، كل صورة برخصتها. صورة الغلاف: Robert Louis Stevenson, Public domain.</span></div>
+<div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:3px;background:var(--card);font-family:Inter,sans-serif;font-size:13.5px;line-height:1.6">
+<span data-en="Watch this story on YouTube: " data-ar="شاهد هذه القصة على يوتيوب: ">Watch this story on YouTube: </span><a href="https://www.youtube.com/@TheDarkArchiveEnglish" target="_blank" rel="noopener">The Dark Archive English</a></div>
+</main>
+<footer><div class="logo" style="display:inline-block;margin-bottom:10px">BH</div><div>Beshoy Hosny &middot; Front-End Developer &middot; +20 155 145 4381 &middot; beshoyhosny83@gmail.com</div><div style="margin-top:8px"><a href="/privacy">Privacy</a></div></footer>
+<script>
+(function(){
+var LK='sda_lang';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function cur(){return document.documentElement.lang==='ar'?'ar':'en'}
+function toast(m){var t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(t._h);t._h=setTimeout(function(){t.className=''},2200)}
+function applyLang(l){
+  var ar=(l==='ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  $$('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')||e.getAttribute('data-en')});
+  $$('[data-phen]').forEach(function(e){e.placeholder=e.getAttribute(ar?'data-par':'data-phen')});
+  var be=$('#body-en'),ba=$('#body-ar');
+  if(be)be.style.display=ar?'none':'block';
+  if(ba)ba.style.display=ar?'block':'none';
+  var se=$('#src-en'),sa=$('#src-ar');if(se&&sa){se.style.display=ar?'none':'';sa.style.display=ar?'':'none'}
+  var lb=$('#lang'); if(lb){lb.textContent=ar?'EN':'\u0639';lb.title=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'}
+  var t=$('html').getAttribute('data-title-ar');
+  if(t){var en=$('html').getAttribute('data-title-en');document.title=ar?t:(en==='The Dark Archive'?en:en+' \u2014 The Dark Archive')}
+  try{localStorage.setItem(LK,l)}catch(e){}
+  if(playing)stop();
+  paintListen();
+  if(window.__filterStories)window.__filterStories();
+}
+var playing=false;
+function paintListen(){var b=$('#listen');if(!b)return;b.textContent=playing?(b.getAttribute(cur()==='ar'?'data-stop-ar':'data-stop')):b.getAttribute(cur()==='ar'?'data-listen-ar':'data-listen');b.setAttribute('aria-pressed',playing?'true':'false')}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch(e){}$$('.speaking').forEach(function(n){n.classList.remove('speaking')});paintListen()}
+function ttsList(){try{return speechSynthesis.getVoices()||[]}catch(e){return[]}}
+function ttsFind(l){
+  var vs=ttsList(),pref=(l==='ar'?['ar-eg','ar-sa','ar']:['en-us','en-gb','en']),p,i,vl;
+  for(p=0;p<pref.length;p++){
+    for(i=0;i<vs.length;i++){
+      vl=(vs[i].lang||'').replace('_','-').toLowerCase();
+      if(vl===pref[p]||(pref[p].length===2&&vl.indexOf(pref[p]+'-')===0))return vs[i];
+    }
+  }
+  return null;
+}
+function ttsWait(l,cb){
+  var v=ttsFind(l);
+  if(v){cb(v);return}
+  if(ttsList().length){cb(null);return}
+  var done=false;
+  function fire(){if(done)return;done=true;cb(ttsFind(l))}
+  try{speechSynthesis.addEventListener('voiceschanged',fire,{once:true})}catch(e){}
+  setTimeout(fire,1500);
+}
+function ttsMissing(l){
+  toast(l==='ar'?'جهازك مافيهوش صوت عربي، فالمتصفح بيقرا النص العربي بصوت تاني. نزّل صوت عربي من إعدادات الجهاز (تحويل النص لكلام) وجرّب تاني.':'This device has no English voice installed, so the text cannot be read in English. Install an English voice in your device settings and try again.');
+}
+function speak(){
+  if(!('speechSynthesis' in window)){toast(cur()==='ar'?'القراءة الصوتية مش مدعومة في المتصفح ده':'Read-aloud is not supported in this browser');return}
+  var l=cur();
+  if(!$('#body-'+l)){toast(l==='ar'?'النسخة العربية من القصة دي لسه مش جاهزة للقراءة':'The English version of this story is not ready to read.');return}
+  var nodes=[],h=$('.hero h1'),hk=$('.hero .hook');
+  if(h)nodes.push(h);
+  if(hk)nodes.push(hk);
+  nodes=nodes.concat($$('#'+(l==='ar'?'body-ar':'body-en')+' .part h2,#'+(l==='ar'?'body-ar':'body-en')+' .part p'));
+  if(!nodes.length)return;
+  var vl=(l==='ar'?'ar-EG':'en-US');
+  ttsWait(l,function(v){
+    if(!v){playing=false;paintListen();ttsMissing(l);return}
+    playing=true;paintListen();
+    var i=0,retried=0;
+    function next(){
+      if(!playing||i>=nodes.length){stop();return}
+      var n=nodes[i++];n.classList.add('speaking');
+      try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}
+      var u=new SpeechSynthesisUtterance((n.textContent||'').replace(/\s+/g,' ').trim());
+      u.lang=v.lang||vl;u.voice=v;u.rate=1;
+      u.onend=function(){n.classList.remove('speaking');retried=0;next()};
+      u.onerror=function(e){
+        window.__ttsErr=(e&&(e.error||e.name))||'unknown';
+        n.classList.remove('speaking');
+        if(retried<1){retried++;i--;setTimeout(next,350);return}
+        playing=false;paintListen();
+        toast(cur()==='ar'?'تعذر القراءة الصوتية غير متاحة في هذا المتصفح':'Read-aloud could not start in this browser')
+      };
+      try{speechSynthesis.speak(u)}catch(e){}
+    }
+    try{speechSynthesis.cancel()}catch(e){}
+    next();
+    window.__ttsState={playing:playing,nodes:nodes.length,lang:v.lang||vl,voice:v.name}
+  });
+}document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';try{saved=localStorage.getItem(LK)||'en'}catch(e){}
+  applyLang(saved);
+  var lb=$('#lang');if(lb)lb.addEventListener('click',function(){applyLang(cur()==='ar'?'en':'ar')});
+  var li=$('#listen');if(li)li.addEventListener('click',function(){playing?stop():speak()});
+  var sh=$('#share');
+  if(sh)sh.addEventListener('click',function(){
+    var d={title:document.title,url:location.href};
+    if(navigator.share){navigator.share(d).catch(function(){})}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){toast(cur()==='ar'?'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637':'\u062a\u0645 \u0646\u0633\u062e \u0627\u0644\u0631\u0627\u0628\u0637')}).catch(function(){toast(location.href)})}
+    else{toast(location.href)}
+  });
+  var q=$('#q');
+  if(q){
+    var cards=$$('.card');
+    window.__filterStories=function(){
+      var v=(q.value||'').trim().toLowerCase(),n=0;
+      cards.forEach(function(c){var s=(c.getAttribute('data-s')||'').toLowerCase();var ok=!v||s.indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      var qc=$('#qcount');if(qc){qc.textContent=v?(cur()==='ar'?(n+' \u0646\u062a\u064a\u062c\u0629'):(n+' result'+(n===1?'':'s'))):''}
+    };
+    q.addEventListener('input',window.__filterStories);
+  }
+});
+addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;var p=$('#prog');if(p)p.style.width=(h>0?scrollY/h*100:0)+'%'});
+})();
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a50398f6aa049629c83987bfc14575f"}'></script><!-- Cloudflare Pages Analytics --></body></html>
